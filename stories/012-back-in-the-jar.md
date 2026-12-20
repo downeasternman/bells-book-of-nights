@@ -28,7 +28,7 @@ The jinni stretched until his shoulders cracked like sails in the wind. Then he 
 
 “Well, little fisherman,” he boomed. “You have opened my jar. I have been shut in there for a very long time. In the first hundred years I said, ‘Whoever frees me, I will make rich.’ No one came. After that I grew cross. I made a proud promise. I said that whoever opened the jar would have to listen to the biggest boast in the world, and then I would choose a silly punishment for him.”
 
-The fisherman swallowed. “I only wanted fish,” he said. “I freed you from the bottom of the sea. I brought you up into the air. Is a boast and a silly punishment a fair thank-you?”
+The fisherman swallowed. “I only wanted fish,” he said. “I freed you from the bottom of the sea. I brought you up into the air. Are a boast and a silly punishment a fair thank-you?”
 
 The jinni folded his huge arms. “A promise is a promise,” he said. “Now choose. Shall I tangle your net so it only catches old boots? Shall I fill your basket with seaweed and singing crabs? Shall I make your donkey come back and sit in your kitchen? Speak quickly. I have waited long enough.”
 
@@ -54,4 +54,4 @@ The jar muttered. The fisherman did not open it. He wrapped the copper jar in a 
 
 The beach was calm again. A wave came in and went out. The gulls settled. The fisherman breathed slowly until his heart stopped racing.
 
-He lifted the jar carefully. It was heavy, but it was shut. He set it in his basket at last. Then he stood up and looked toward home. The copper jar, sealed once more, made no smoke at all.
+He lifted the jar carefully. It was heavy, but it was shut. He set it in his basket at last. Then he stood up and looked towards home. The copper jar, sealed once more, made no smoke at all.

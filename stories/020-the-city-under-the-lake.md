@@ -12,7 +12,7 @@ The Sultan listened with a heavy heart. He looked at the still stone of the prin
 
 “Every night they lift their heads from the water,” said the prince. “They remember that they were people. They wait. And the sorceress comes each day. She does not beat me now as the old tale tells. She makes me sit in a scratchy cloak, and she scolds me, and she goes to mourn the man she loved. Tomorrow at sunrise she will come again.”
 
-The Sultan stayed with him until night. Before dawn he went to the place where the sorceress mourned, dressed himself in that other man’s clothes, and lay down in the dim room. When the sorceress came, she thought her friend could speak again.
+The Sultan stayed with him until night. Before dawn he went to the place where the sorceress mourned, dressed himself in the clothes of the man from the hut, and lay down in the dim room. When the sorceress came, she thought her friend could speak again.
 
 The Sultan kept his voice low. “I cannot rest,” he said, “while the prince sits under your scolding, and while the people of the city cry from the lake. Set them free, and then I may be well.”
 

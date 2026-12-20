@@ -6,7 +6,7 @@ In Baghdad there lived a poor fisherman named Khalifah. He had never been rich, 
 
 One morning he went out early, before the other fishermen came. He tucked up his clothes, stepped into the water, and cast his net. The first cast brought nothing. The second brought nothing. He cast again and again, ten times, and the net came up empty each time. Khalifah stood in the river with wet sleeves and a heavy heart.
 
-“Daily bread is in Allah’s hands,” he said. “When He gives, no one can hold it back. When He withholds, no one can force it.”
+“Daily bread is in God’s hands,” he said. “When He gives, no one can hold it back. When He withholds, no one can force it.”
 
 He sat on the bank and waited for his courage to return. Then he said, “I will make one more cast.”
 
@@ -16,7 +16,7 @@ Khalifah stared. “What luck is this?” he said. “I asked for fish, and the 
 
 He lifted the ape out carefully, because even a strange catch should not be hurt. He tied a light cord to a tree so the ape would not run off, and he raised his hand in annoyance. Before he could scold, the ape spoke in a clear voice.
 
-“O Khalifah, hold your hand. Do not strike me. Leave me by this tree, go back to the river, and cast again. Allah will give you your daily bread.”
+“O Khalifah, hold your hand. Do not strike me. Leave me by this tree, go back to the river, and cast again. God will give you your daily bread.”
 
 Khalifah’s mouth fell open. An ape that talks is enough to make any fisherman forget his empty basket. He went back to the water and cast. The net came up heavy again. This time it held another ape, with dark eyes and a torn cloth around his middle, laughing as if the river were a joke.
 
@@ -46,7 +46,7 @@ Inside was a great cat-fish, as big as a lamb. Khalifah had never caught such a 
 
 He gathered the cat-fish in his arms and carried it back to the apes. The ape of Abu al-Sa’adat nodded, pleased.
 
-“This is the one,” he said. “Now listen carefully, and do exactly as I tell you. Gather green grass. Put half of it in a basket. Lay the cat-fish on the grass, and cover it with the other half. Leave us here. Shoulder the basket and go into Baghdad. If anyone speaks to you on the way, do not answer. Walk on until you come to the market of the money-changers. At the upper end you will find the shop of Abu al-Sa’adat. He will be sitting on a mattress, with a cushion behind him and two chests before him, one for gold and one for silver. Set the basket in front of him and say, ‘O Abu al-Sa’adat, I went out today to fish, and I cast my net in your name, and Allah sent me this fish.’”
+“This is the one,” he said. “Now listen carefully, and do exactly as I tell you. Gather green grass. Put half of it in a basket. Lay the cat-fish on the grass, and cover it with the other half. Leave us here. Shoulder the basket and go into Baghdad. If anyone speaks to you on the way, do not answer. Walk on until you come to the market of the money-changers. At the upper end you will find the shop of Abu al-Sa’adat. He will be sitting on a mattress, with a cushion behind him and two chests before him, one for gold and one for silver. Set the basket in front of him and say, ‘O Abu al-Sa’adat, I went out today to fish, and I cast my net in your name, and God sent me this fish.’”
 
 Khalifah listened with both ears. The ape went on.
 

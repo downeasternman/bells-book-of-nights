@@ -62,7 +62,7 @@ They swam and walked by turns. Sometimes the bottom was sand. Sometimes it was r
 
 Julnar, on the shore, watched the place where they had gone down. The water smoothed. She waited, trusting her brother, and trusting the ring.
 
-Under the sea, Badr Basim kept close to Salih. He was not lost. He was visiting. Ahead of them the water grew deeper and bluer, and Salih pointed toward a distant glow that might have been a city.
+Under the sea, Badr Basim kept close to Salih. He was not lost. He was visiting. Ahead of them the water grew deeper and bluer, and Salih pointed towards a distant glow that might have been a city.
 
 “That way lies my mother’s house,” he said. “We will go slowly. There is no hurry. The sea keeps its wonders for people who look.”
 

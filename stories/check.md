@@ -1,6 +1,6 @@
 # Story check
 
-Checked 91 bedtime stories against the writing plan.
+Checked 91 bedtime stories against the writing plan, then completed a full grammar and sense review.
 
 Word counts are the story body only, counted by whitespace. Titles, label lines, and notes are outside the count.
 
@@ -15,12 +15,16 @@ All 91 stories pass.
 - Label lines are `Edited for content.` and, where the plot was replaced, `Loosely based on Burton’s tale.`
 - No story body contains thee, thou, hath, doth, or saith.
 - No story body uses the American spellings checked: color, favor, honor, center, theater, gray, neighbor, and the related forms.
-- Four stories were short of the 5+ band and were lengthened: 18, 37, 39, and 46.
+- British *towards* is used in place of *toward*.
+- Dialogue quotes are curly `“…”`.
+- Story text uses God, not Allah.
+- The grammar review is logged in `stories/grammar-review.md`.
+- Story 177 was one word under the 5+ band after a sense fix and was restored to 1,001 words.
 - Seven stories use both label lines: 4, 187, 387, 425, 453, 491, and 492.
 
 ## Word counts
 
 - 2+: 5 stories, 700 to 797 words.
-- 3+: 12 stories, 902 to 997 words.
-- 5+: 37 stories, 1000 to 1089 words.
-- 6+: 37 stories, 1103 to 1240 words.
+- 3+: 12 stories, 906 to 997 words.
+- 5+: 37 stories, 1001 to 1089 words.
+- 6+: 37 stories, 1103 to 1245 words.

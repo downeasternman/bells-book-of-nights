@@ -52,7 +52,7 @@ After a time they came to a rise of rock. The merman paused and let his friend l
 
 “This is only the beginning,” said the merman. “My city lies farther on. Today we will walk a little, and then I will bring you back, so your family will not worry.”
 
-They walked a little farther. Abdullah gathered a small shell to show his children. The merman showed him a garden of waving plants where tiny fish hid. Then they turned toward the shore. The walk back was easy. Abdullah rose through the water and stood in the shallows, wet and smiling.
+They walked a little farther. Abdullah gathered a small shell to show his children. The merman showed him a garden of waving plants where tiny fish hid. Then they turned towards the shore. The walk back was easy. Abdullah rose through the water and stood in the shallows, wet and smiling.
 
 On the sand he wiped his face. The magic ointment had done its work and was fading. He put on his cloak. The merman stayed in the water, resting his arms on a rock.
 

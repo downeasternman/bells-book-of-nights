@@ -14,7 +14,7 @@ Badr al-Din Hasan looked up from his work. He saw the boy, and his heart gave a 
 
 “O my lord,” he said, “will you come in and eat? It would gladden me.”
 
-Ajib felt the same strange pull. “My heart yearns toward this cook,” he told the eunuch. “He looks like a man who has a son far away. Let us go in and cheer him. Perhaps kindness will help me find my own father.”
+Ajib felt the same strange pull. “My heart yearns towards this cook,” he told the eunuch. “He looks like a man who has a son far away. Let us go in and cheer him. Perhaps kindness will help me find my own father.”
 
 The eunuch frowned. “The sons of wazirs do not eat in common cookshops. I keep people off you with this staff. I will not have you sit at that counter.”
 
@@ -42,6 +42,6 @@ They passed the spice sellers, and the water carriers, and the gate. They came o
 
 Ajib did not throw a stone. He only lifted his hand and called, “Go back to your shop. The road is free, but the camp is ours.”
 
-Badr al-Din stopped. He understood. He had followed too far. He bowed, and watched the boy walk on toward the tents, and then he turned back toward Damascus with the boy’s face still bright in his mind.
+Badr al-Din stopped. He understood. He had followed too far. He bowed, and watched the boy walk on towards the tents, and then he turned back towards Damascus with the boy’s face still bright in his mind.
 
 That evening he opened his shop again and sold sweets to ordinary customers. A woman bought a pot for her children. A porter bought a spoonful and ate it standing in the doorway. Badr al-Din served them kindly, but his thoughts kept walking the western road after the boy. He did not know that the boy he had fed was his own son. Ajib did not know that the cook who followed him through the city was his own father. The knowing went only one way, and even that knowing was only a feeling, warm and unexplained, like the taste of pomegranate and sugar on a long road. The shop grew quiet. Badr al-Din wiped the counter and kept the boy’s face in his mind until the lamps were put out.

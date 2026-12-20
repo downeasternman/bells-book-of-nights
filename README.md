@@ -32,7 +32,9 @@ The 91 bedtime stories are in `stories/`. Each file matches one picture. `storie
 
 The 91 stories are on GitHub Pages at https://downeasternman.github.io/bells-book-of-nights/
 
-The page files are in `docs/`. The shelf opens on the five 2+ stories in a bright toy layout. The 37 stories for 6+ stay greyed out on every shelf through 5+, and they unlock on 14 May 2027. The password box uses short kid-friendly lines and ticking birthday number tiles down to one tenth of a second. A tap on a title opens the story in cream cards, with the title card, then the story, then the scene card, and the original picture at the end.
+The page files are in `docs/`. The shelf shows all 91 pictures. Only the five pilot stories open: The Bull Who Wanted a Day Off, The Fisherman’s First Catch, Shahrazad’s Brave Offer, The Honey Cake, and Checkmate. The other pictures stay greyed out for now. A tap on an open title opens the story in cream cards, with the title card, then the story, then the scene card, and the original picture at the end.
+
+Five stories also have **Play story!** read-along: The Bull Who Wanted a Day Off, The Fisherman’s First Catch, Shahrazad’s Brave Offer, The Honey Cake, and Checkmate. Play keeps the scene picture on screen, reads the full story in a British voice, and highlights each word as it is spoken. The narrator and the characters use different voices or pitches. The audio was built on this Mac with edge-tts. The stories and the spoken text use God. To rebuild a pilot story, check `batch/tts/segments/NNN.json`, then run `batch/tts/.venv/bin/python batch/tts/build_pilot.py --id NNN`.
 
 ## Still to come
 

@@ -30,7 +30,7 @@ They were kept overnight and brought in the morning before the Caliph. The hall 
 
 No tables came. The Caliph looked at him. “And who are you?” he asked. “Why did you keep company with these men?”
 
-The barber sprang up, chain and all. “O Prince of the Faithful,” he said, “I am the Silent Man. I saw these people boarding a boat, and I thought they were going to a marriage feast. I joined them out of courtesy. When the watch put chains on us, I said nothing, out of courtesy. When we were brought here, I said nothing, out of courtesy. All my life I have been generous, and people repay me strangely.”
+The barber sprang up, chain and all. “O Prince of the Faithful,” he said, “I am the Silent Man. I saw these people boarding a boat, and I thought they were going to a marriage feast. I joined them out of courtesy. When the watch put chains on us, I went along, out of courtesy. When we were brought here, I still hoped a feast would begin, out of courtesy. All my life I have been generous, and people repay me strangely.”
 
 The Caliph stared. Then he laughed, and laughed, until he had to sit back on his cushions. The court tried to look solemn and failed. “O Silent Man,” he said, “you boarded the wrong boat, and you talked your way into a chain. Tell me the rest, if you can do it without calling yourself quiet.”
 

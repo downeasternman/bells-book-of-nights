@@ -22,13 +22,13 @@ It did not stumble into the air. It rose smoothly, as a bird rises when it has d
 
 A cheer went up. A child jumped. King Sabur stood, shading his eyes, and laughed with delight. He had hoped for marvels, and here was a marvel with a rider on its back.
 
-The sage did not fly away to some distant country. This was a showing, not a leaving. He guided the horse in a wide curve over the gardens, over the fountain, and back toward the court. The ebony mane did not stir like hair, because it was carved, yet the horse moved as if it were alive. People pointed. Musicians forgot their drums. Even the golden man at the side of the hall seemed, in the excitement, to be watching.
+The sage did not fly away to some distant country. This was a showing, not a leaving. He guided the horse in a wide curve over the gardens, over the fountain, and back towards the court. The ebony mane did not stir like hair, because it was carved, yet the horse moved as if it were alive. People pointed. Musicians forgot their drums. Even the golden man at the side of the hall seemed, in the excitement, to be watching.
 
 From above, the sage saw the palace as a bird sees it: courtyards like open boxes, gardens like green cloth, and the river beyond the walls shining in a long curve. He did not feel proud in a noisy way. He felt the quiet pride of a maker whose work has done what he promised. He kept the horse steady. A flying gift, he knew, should look calm, so that wonder would not turn into fright.
 
 Then the sage turned the horse downward. It descended as gently as it had risen and set its hooves on the stones of the court with hardly a sound. The sage dismounted, bowed to King Sabur, and said, “My lord, you have seen the virtue of the horse.”
 
-The king came forward and laid a hand on the wooden neck. The wood was warm from the sun, ordinary to the touch, and yet it had just carried a man through the air. “I am certified of the truth of your words,” he said. “This is a gift worthy of a festival, and of a kingdom.”
+The king came forward and laid a hand on the wooden neck. The wood was warm from the sun, ordinary to the touch, and yet it had just carried a man through the air. “I am sure that your words are true,” he said. “This is a gift worthy of a festival, and of a kingdom.”
 
 The Persian sage smiled. He did not boast. He only said that the horse would obey a rider who understood its pins, and that skill mattered as much as wonder.
 

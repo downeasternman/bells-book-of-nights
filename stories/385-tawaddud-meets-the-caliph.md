@@ -44,9 +44,9 @@ One of them said, “I am.”
 
 He asked whether she had read the holy book and knew its verses. She said yes. He asked who her Lord was, who her prophet was, what guided her, and which way she faced in prayer.
 
-She answered, “Allah is my Lord. Mohammed is my prophet. The Koran is my guide. The Ka’abah is the direction of my prayer. The people of faith are my brothers and sisters. Doing good is my path.”
+She answered, “God is my Lord. Mohammed is my prophet. The Koran is my guide. The Ka’abah is the direction of my prayer. The people of faith are my brothers and sisters. Doing good is my path.”
 
-The Caliph marvelled again at her clear speech. The doctor asked how a person knows Allah.
+The Caliph marvelled again at her clear speech. The doctor asked how a person knows God.
 
 “With the understanding,” said Tawaddud.
 

@@ -1,0 +1,414 @@
+{
+  "image": 825,
+  "reviewed": true,
+  "roles": {
+    "fatimah": {
+      "voice": "en-GB-SoniaNeural",
+      "rate": "-5%",
+      "pitch": "+4Hz"
+    },
+    "maaruf": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-5%",
+      "pitch": "+2Hz"
+    },
+    "narrator": {
+      "voice": "en-GB-SoniaNeural",
+      "rate": "-5%",
+      "pitch": "+0Hz"
+    },
+    "seller": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-5%",
+      "pitch": "-6Hz"
+    }
+  },
+  "segments": [
+    {
+      "role": "narrator",
+      "text": "In the city of Cairo there lived a cobbler named Ma’aruf. He patched old shoes for his living. His shop was small. His tools were worn. His hands were clever, and people brought him sandals with loose straps and slippers with tired soles. When the work came, he earned a little. When the work did not come, he sat and waited, and he hoped.",
+      "paraIndex": 0,
+      "charStart": 0,
+      "charEnd": 339
+    },
+    {
+      "role": "narrator",
+      "text": "Ma’aruf had a wife named Fatimah. Fatimah liked things just so. She liked the cushion plumped, and the lamp trimmed, and the supper ready at the right hour. If a thing was not just so, she fussed. She fussed about the dust. She fussed about the noise in the street. She fussed about Ma’aruf’s slow stitching, even when the stitching was neat. Ma’aruf was a mild man. He listened, and he nodded, and he tried to keep the peace, because peace made the little house easier to live in.",
+      "paraIndex": 1,
+      "charStart": 0,
+      "charEnd": 481
+    },
+    {
+      "role": "narrator",
+      "text": "One day Fatimah stood in the doorway of the shop with her arms folded.",
+      "paraIndex": 2,
+      "charStart": 0,
+      "charEnd": 70
+    },
+    {
+      "role": "fatimah",
+      "text": "Ma’aruf,",
+      "paraIndex": 3,
+      "charStart": 1,
+      "charEnd": 9
+    },
+    {
+      "role": "narrator",
+      "text": "she said,",
+      "paraIndex": 3,
+      "charStart": 10,
+      "charEnd": 21
+    },
+    {
+      "role": "fatimah",
+      "text": "I have a wish, and I wish it tonight. Bring me a honey cake. Not a plain cake. A honey cake, sweet and shining, the kind that drips if you are not careful. I have thought about it all afternoon, and now I cannot think about anything else.",
+      "paraIndex": 3,
+      "charStart": 22,
+      "charEnd": 260
+    },
+    {
+      "role": "narrator",
+      "text": "Ma’aruf set down the shoe he was mending. He wiped his hands. He smiled, because a wish for cake is not a wicked wish.",
+      "paraIndex": 4,
+      "charStart": 0,
+      "charEnd": 118
+    },
+    {
+      "role": "maaruf",
+      "text": "If I can find the price,",
+      "paraIndex": 5,
+      "charStart": 1,
+      "charEnd": 25
+    },
+    {
+      "role": "narrator",
+      "text": "he said,",
+      "paraIndex": 5,
+      "charStart": 26,
+      "charEnd": 36
+    },
+    {
+      "role": "maaruf",
+      "text": "I will bring it. Today I have no coins. The work has been slow. But I will try, and perhaps the day will still turn kind.",
+      "paraIndex": 5,
+      "charStart": 37,
+      "charEnd": 158
+    },
+    {
+      "role": "narrator",
+      "text": "Fatimah tapped her foot.",
+      "paraIndex": 6,
+      "charStart": 0,
+      "charEnd": 25
+    },
+    {
+      "role": "fatimah",
+      "text": "I do not want a perhaps. I want a honey cake. Look in your purse. Look in the jar. Look under the mat. Coins hide in silly places.",
+      "paraIndex": 6,
+      "charStart": 26,
+      "charEnd": 156
+    },
+    {
+      "role": "narrator",
+      "text": "Ma’aruf looked. He turned the purse inside out. Two threads and a button fell onto the bench. No coin. He looked in the jar by the door. The jar held nails. He lifted the mat. Under the mat there was dust, and under the dust there was floor.",
+      "paraIndex": 7,
+      "charStart": 0,
+      "charEnd": 241
+    },
+    {
+      "role": "maaruf",
+      "text": "I have no coins today,",
+      "paraIndex": 8,
+      "charStart": 1,
+      "charEnd": 23
+    },
+    {
+      "role": "narrator",
+      "text": "he said gently.",
+      "paraIndex": 8,
+      "charStart": 24,
+      "charEnd": 41
+    },
+    {
+      "role": "maaruf",
+      "text": "Not one.",
+      "paraIndex": 8,
+      "charStart": 42,
+      "charEnd": 50
+    },
+    {
+      "role": "narrator",
+      "text": "Fatimah’s fussing grew louder, but it stayed the fussing of a person who wanted a treat, not the rage of a person who meant harm. She sighed as if the whole city had disappointed her. She pointed at the empty purse as if the purse had done it on purpose.",
+      "paraIndex": 9,
+      "charStart": 0,
+      "charEnd": 254
+    },
+    {
+      "role": "fatimah",
+      "text": "A cobbler should have coins,",
+      "paraIndex": 10,
+      "charStart": 1,
+      "charEnd": 29
+    },
+    {
+      "role": "narrator",
+      "text": "she said.",
+      "paraIndex": 10,
+      "charStart": 30,
+      "charEnd": 41
+    },
+    {
+      "role": "fatimah",
+      "text": "Shoes break every day. People walk. Walking breaks shoes. Why is your bench so quiet?",
+      "paraIndex": 10,
+      "charStart": 42,
+      "charEnd": 127
+    },
+    {
+      "role": "maaruf",
+      "text": "Because today the shoes are holding together,",
+      "paraIndex": 11,
+      "charStart": 1,
+      "charEnd": 46
+    },
+    {
+      "role": "narrator",
+      "text": "said Ma’aruf.",
+      "paraIndex": 11,
+      "charStart": 47,
+      "charEnd": 62
+    },
+    {
+      "role": "maaruf",
+      "text": "I cannot wish holes into other people’s slippers.",
+      "paraIndex": 11,
+      "charStart": 63,
+      "charEnd": 112
+    },
+    {
+      "role": "narrator",
+      "text": "Fatimah almost laughed, and then she remembered that she was fussing, so she folded her arms again.",
+      "paraIndex": 12,
+      "charStart": 0,
+      "charEnd": 99
+    },
+    {
+      "role": "fatimah",
+      "text": "Then go and ask for work,",
+      "paraIndex": 13,
+      "charStart": 1,
+      "charEnd": 26
+    },
+    {
+      "role": "narrator",
+      "text": "she said.",
+      "paraIndex": 13,
+      "charStart": 27,
+      "charEnd": 38
+    },
+    {
+      "role": "fatimah",
+      "text": "Mend something. Carry something. Do not come home talking about empty purses. Come home with a honey cake, or at least with the coins to buy one.",
+      "paraIndex": 13,
+      "charStart": 39,
+      "charEnd": 184
+    },
+    {
+      "role": "narrator",
+      "text": "Ma’aruf nodded. He opened the shop fully and sat where passers-by could see him. He called out, politely, that he could stitch a strap while a person waited. A man walked past with sound shoes. A woman walked past with new slippers. A boy ran past barefoot and did not need a cobbler at all.",
+      "paraIndex": 14,
+      "charStart": 0,
+      "charEnd": 291
+    },
+    {
+      "role": "narrator",
+      "text": "The morning went by. No work came. Ma’aruf’s stomach rumbled. He had not even the price of bread, and a honey cake cost more than bread. He thought of the pastry seller’s stall, where cakes sat on trays and honey shone like a little sun. He could almost smell it. Smelling is free. Buying is not.",
+      "paraIndex": 15,
+      "charStart": 0,
+      "charEnd": 296
+    },
+    {
+      "role": "narrator",
+      "text": "At noon he locked the shop and walked through the market, hoping someone might need a quick mend. He stopped in front of the cake stall and looked. The cakes were golden. The honey caught the light. His pockets were still empty.",
+      "paraIndex": 16,
+      "charStart": 0,
+      "charEnd": 228
+    },
+    {
+      "role": "narrator",
+      "text": "The pastry seller saw his face.",
+      "paraIndex": 17,
+      "charStart": 0,
+      "charEnd": 32
+    },
+    {
+      "role": "seller",
+      "text": "You look as if a cake has called your name,",
+      "paraIndex": 17,
+      "charStart": 33,
+      "charEnd": 76
+    },
+    {
+      "role": "narrator",
+      "text": "he said.",
+      "paraIndex": 17,
+      "charStart": 77,
+      "charEnd": 86
+    },
+    {
+      "role": "maaruf",
+      "text": "My wife has asked for a honey cake,",
+      "paraIndex": 18,
+      "charStart": 1,
+      "charEnd": 36
+    },
+    {
+      "role": "narrator",
+      "text": "said Ma’aruf.",
+      "paraIndex": 18,
+      "charStart": 37,
+      "charEnd": 52
+    },
+    {
+      "role": "maaruf",
+      "text": "I have no coins. I hoped work would come. Work has stayed away.",
+      "paraIndex": 18,
+      "charStart": 53,
+      "charEnd": 116
+    },
+    {
+      "role": "narrator",
+      "text": "The pastry seller was kind, but Ma’aruf had no coins, and the cake stayed on the tray. He thanked the seller for the smile and walked on, still hoping.",
+      "paraIndex": 19,
+      "charStart": 0,
+      "charEnd": 151
+    },
+    {
+      "role": "narrator",
+      "text": "When he came home, Fatimah met him at the door. Her eyes went to his hands. His hands held no parcel.",
+      "paraIndex": 20,
+      "charStart": 0,
+      "charEnd": 101
+    },
+    {
+      "role": "fatimah",
+      "text": "Where is the honey cake?",
+      "paraIndex": 21,
+      "charStart": 1,
+      "charEnd": 25
+    },
+    {
+      "role": "narrator",
+      "text": "she asked.",
+      "paraIndex": 21,
+      "charStart": 26,
+      "charEnd": 37
+    },
+    {
+      "role": "maaruf",
+      "text": "I have no coins,",
+      "paraIndex": 22,
+      "charStart": 1,
+      "charEnd": 17
+    },
+    {
+      "role": "narrator",
+      "text": "said Ma’aruf.",
+      "paraIndex": 22,
+      "charStart": 18,
+      "charEnd": 33
+    },
+    {
+      "role": "maaruf",
+      "text": "I looked in the purse, and the jar, and under the mat. I waited for work. I walked through the market. The cake is there, and the coins are not.",
+      "paraIndex": 22,
+      "charStart": 34,
+      "charEnd": 178
+    },
+    {
+      "role": "narrator",
+      "text": "Fatimah fussed. She fussed about the quiet bench. She fussed about the empty purse. She fussed about a honey cake that existed in the market and did not exist in the house. She did not strike him. She did not throw things. She only sighed and pointed and wished out loud, the way a person wishes when a treat feels very important and the day feels very slow.",
+      "paraIndex": 23,
+      "charStart": 0,
+      "charEnd": 358
+    },
+    {
+      "role": "narrator",
+      "text": "Ma’aruf sat down. He put the empty purse on the table between them.",
+      "paraIndex": 24,
+      "charStart": 0,
+      "charEnd": 67
+    },
+    {
+      "role": "maaruf",
+      "text": "I will try again tomorrow,",
+      "paraIndex": 25,
+      "charStart": 1,
+      "charEnd": 27
+    },
+    {
+      "role": "narrator",
+      "text": "he said.",
+      "paraIndex": 25,
+      "charStart": 28,
+      "charEnd": 38
+    },
+    {
+      "role": "maaruf",
+      "text": "Tonight we have bread if we are careful, and we have each other, and we have a wish that has not yet come true.",
+      "paraIndex": 25,
+      "charStart": 39,
+      "charEnd": 150
+    },
+    {
+      "role": "narrator",
+      "text": "Fatimah looked at the purse. She looked at Ma’aruf’s tired face. Her fussing softened a little, though she still wanted the cake.",
+      "paraIndex": 26,
+      "charStart": 0,
+      "charEnd": 129
+    },
+    {
+      "role": "fatimah",
+      "text": "Tomorrow, then,",
+      "paraIndex": 27,
+      "charStart": 1,
+      "charEnd": 16
+    },
+    {
+      "role": "narrator",
+      "text": "she said.",
+      "paraIndex": 27,
+      "charStart": 17,
+      "charEnd": 28
+    },
+    {
+      "role": "fatimah",
+      "text": "A proper honey cake. With honey.",
+      "paraIndex": 27,
+      "charStart": 29,
+      "charEnd": 61
+    },
+    {
+      "role": "maaruf",
+      "text": "With honey,",
+      "paraIndex": 28,
+      "charStart": 1,
+      "charEnd": 12
+    },
+    {
+      "role": "narrator",
+      "text": "said Ma’aruf.",
+      "paraIndex": 28,
+      "charStart": 13,
+      "charEnd": 27
+    },
+    {
+      "role": "narrator",
+      "text": "The lamp was lit. The little house grew quiet. Outside, Cairo went on walking in shoes that sometimes needed mending. Inside, a cobbler and his wife sat with an empty purse and a wish, and the honey cake remained a hope for another day.",
+      "paraIndex": 29,
+      "charStart": 0,
+      "charEnd": 236
+    }
+  ],
+  "flags": []
+}

@@ -46,7 +46,7 @@ It was a tired laugh, but it was a real one. The donkey flicked both ears. A chi
 
 The fisherman stood up. He patted the donkey’s wet neck. “You are not a fish,” he said, “and I cannot take you home in a basket. Go on, then. Find the road. Someone will know you.”
 
-The donkey seemed to understand. He trotted a few steps, stopped, and looked back, ears high. Then he went up the shore toward the path, leaving round hoofprints that filled slowly with seawater.
+The donkey seemed to understand. He trotted a few steps, stopped, and looked back, ears high. Then he went up the shore towards the path, leaving round hoofprints that filled slowly with seawater.
 
 The fisherman watched until the grey shape grew small. The beach was quiet again. The net lay in a heap, wet and torn. The basket was still empty.
 

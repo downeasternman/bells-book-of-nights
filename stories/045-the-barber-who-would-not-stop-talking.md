@@ -10,7 +10,7 @@ The page came back with an old barber, brown-faced and bright-eyed, carrying a b
 
 “Thank you,” said the young man. “Now shave my head, please, and quickly. I have an appointment.”
 
-The barber did not take out a razor. He took out a cloth, unfolded it, and showed an astrolabe, a round instrument of brass with seven plates. He went into the courtyard, lifted it toward the sun, and stared for a long time.
+The barber did not take out a razor. He took out a cloth, unfolded it, and showed an astrolabe, a round instrument of brass with seven plates. He went into the courtyard, lifted it towards the sun, and stared for a long time.
 
 “Know,” he said when he came back, “that this Friday is a fine day for cutting hair. The stars are in a helpful mood. I can also see that you wish to meet someone, and I advise you to be careful.”
 

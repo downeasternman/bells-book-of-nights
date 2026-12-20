@@ -50,6 +50,6 @@ Naomi did not show the note to anyone. She folded it small and kept it where she
 
 In the shop, Ni’amah waited. Every footstep on the street made him look up. The Persian physician mixed syrups and spoke calmly to customers, but he watched the door as well. When the nurse returned later with thanks and news that Naomi had eaten, Ni’amah had to sit down. “She laughed?” he asked. The nurse said yes, she had laughed, and she had asked for food. Ni’amah pressed his hands together and whispered, “Then she found it.”
 
-That evening Naomi sat by the window and looked toward the city lights. She did not know yet how they would meet, or how they would go home. She only knew that she was not forgotten. Somewhere nearby, Ni’amah was waiting, and a little box had carried his promise across the streets of Damascus.
+That evening Naomi sat by the window and looked towards the city lights. She did not know yet how they would meet, or how they would go home. She only knew that she was not forgotten. Somewhere nearby, Ni’amah was waiting, and a little box had carried his promise across the streets of Damascus.
 
 She folded the note again, tucked it into her sleeve, and slept. For the first time since she had left Cufa, her dreams were quiet, and morning felt like a door that might open.

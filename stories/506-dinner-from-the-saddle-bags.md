@@ -2,7 +2,7 @@
 
 Edited for content.
 
-Once, in Cairo, there lived a young fisherman named Judar. He had a kind heart and a quiet house, and he looked after his mother with whatever the river gave him. Some days the net came up heavy with silver fish. Some days it came up light. On the light days they ate bread and greens and thanked Allah for the little they had.
+Once, in Cairo, there lived a young fisherman named Judar. He had a kind heart and a quiet house, and he looked after his mother with whatever the river gave him. Some days the net came up heavy with silver fish. Some days it came up light. On the light days they ate bread and greens and thanked God for the little they had.
 
 One morning Judar went down to Lake Karun, because the river had given him nothing for a week. He stood on the bank with his net over his shoulder and watched the water shine. Then a stranger rode up on a handsome mule. The stranger wore fine clothes, and gold thread ran along the edges of his saddle-bags. He greeted Judar by name, which was surprising, because Judar had never seen him before.
 
@@ -12,7 +12,7 @@ Judar returned the greeting. Abd al-Samad asked him to wait on the bank while he
 
 “You have been patient and honest,” said Abd al-Samad. “Come with me to the west. I will pay you well, and your mother will have money enough while you are gone.”
 
-Judar went home and told his mother. She blessed him, though she was sorry to see him leave. He gave her the gold Abd al-Samad had promised, kissed her hands, and rode away behind the magician on the mule.
+Judar went home and told his mother. She blessed him, though she was sorry to see him leave. Abd al-Samad had given him gold for his mother. Judar gave her that gold, kissed her hands, and rode away behind the magician on the mule.
 
 They travelled from noon until the middle of the afternoon. The road ran through dry country, and the sun sat high. Judar’s stomach began to speak louder than his manners. He looked at the saddle-bags and saw no basket of bread, no jar of water, no smell of cooking at all.
 
@@ -46,7 +46,7 @@ Judar sat down, still wondering. “O my lord,” he said, “you carry a whole 
 
 Abd al-Samad laughed. “These are magical saddle-bags,” he said. “They have a servant who lives to bring food. If we asked for a thousand dishes in an hour, the servant would bring them.”
 
-“By Allah,” said Judar, “that is a useful thing to keep in a saddle-bag.”
+“By God,” said Judar, “that is a useful thing to keep in a saddle-bag.”
 
 They ate until they were full. Judar had never tasted chicken so tender, or rice so sweet. When they had finished, Abd al-Samad put the empty dishes back into the bags. Then he drew out a ewer of cool water. They drank, washed, and rested in the shade of a thorn tree. The mule cropped a little dry grass and flicked her ears, as if magical dinners were an ordinary part of the day.
 

@@ -16,15 +16,15 @@ Ajib asked him to explain.
 
 “When a ship comes under that mountain,” said the captain, “the nails fly out of the planks. Every piece of iron leaps to the rock, because the mountain is loadstone, and loadstone loves iron. On the top there is a dome of yellow brass on ten columns, and on the dome a horseman of brass with a lance. Many ships have been lost there since old days. The bright spot on the summit is that dome.”
 
-The sailors were afraid. They did not sleep. In the morning the Magnet Mountain stood nearer, black against the sky, and the current pulled them toward it.
+The sailors were afraid. They did not sleep. In the morning the Magnet Mountain stood nearer, black against the sky, and the current pulled them towards it.
 
 When the ships came under the lee of the mountain, the wonder began. The planks opened. Nails flew out like a swarm of bees and stuck to the black rock. Iron fittings, rings, and tools leaped from the decks and clung to the mountain in a dark net. The ships, with nothing left to hold them together, came apart on the water.
 
-The sea was rough around the rocks. Planks floated. Barrels bobbed. Sailors called to one another and swam. Ajib saw men catch hold of spars and drift toward a farther shore. He saw others climb onto floating decks and paddle with boards. The mountain had torn the ships apart, but the people of the fleet were not swallowed. They scattered on the bright water, wet and shaken, and most of them found something that would float.
+The sea was rough around the rocks. Planks floated. Barrels bobbed. Sailors called to one another and swam. Ajib saw men catch hold of spars and drift towards a farther shore. He saw others climb onto floating decks and paddle with boards. The mountain had torn the ships apart, but the people of the fleet were not swallowed. They scattered on the bright water, wet and shaken, and most of them found something that would float.
 
-Ajib himself caught a plank from one of the broken ships. The wind and the waves pushed it toward the foot of the Magnet Mountain. He held on. Spray flew over him. The black rock rose higher and higher, until the plank bumped the shore at the mountain’s feet.
+Ajib himself caught a plank from one of the broken ships. The wind and the waves pushed it towards the foot of the Magnet Mountain. He held on. Spray flew over him. The black rock rose higher and higher, until the plank bumped the shore at the mountain’s feet.
 
-He crawled onto the stone. His clothes streamed. His ship was gone, and the nails of it glittered on the cliff like a thousand dark stars. Above him he saw a path, cut in steps out of the rock, leading toward the summit. On the summit the brass dome shone, and the brass horseman stood against the sky.
+He crawled onto the stone. His clothes streamed. His ship was gone, and the nails of it glittered on the cliff like a thousand dark stars. Above him he saw a path, cut in steps out of the rock, leading towards the summit. On the summit the brass dome shone, and the brass horseman stood against the sky.
 
 Ajib stood on the shore of the Magnet Mountain and looked up. The sea still moved behind him. Far off, some of his sailors were small shapes on floating wood, heading for other land. He called out, and a few answered, but the mountain stood between them. For now he was alone at the foot of the black rock, with the torn ships behind him and the stepped path in front. He wrung the water from his sleeves. He found a little food still tied at his belt, ate a mouthful, and thanked the morning for the solid stone under his feet.
 

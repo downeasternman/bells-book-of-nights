@@ -26,7 +26,7 @@ In all that waving and turning, his turban slipped.
 
 It fell to the ground with a soft thump.
 
-At once the kite forgot the meat. A turban is easier to snatch than a fist. The bird swooped, caught the cloth in its talons, and flew up.
+At once the kite forgot the meat. A loose turban is easier to snatch than meat from a waving hand. The bird swooped, caught the cloth in its talons, and flew up.
 
 Hasan cried out. He ran after it, still holding the meat, still carrying the hemp. “My turban!” he shouted. “Stop that bird!”
 

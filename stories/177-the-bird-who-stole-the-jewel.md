@@ -12,19 +12,19 @@ He stood by the tent flap, turning the stone in his fingers. Two lines of writin
 
 A bird swooped down. It snatched the jewel from his hand, flew a little way, and landed on the grass, as if waiting. The stone flashed once in its beak. Kamar al-Zaman stared, too surprised to shout at first.
 
-Kamar al-Zaman ran after it. He did not want to lose Budur's treasure. The bird hopped, then flew again, always just out of reach. It led him past the last tent, past the tethered horses, and out of the camp. A servant called after him, but the prince did not stop. Behind him the meadow went on. Ahead, the bird flashed between low hills.
+Kamar al-Zaman ran after it. He did not want to lose Budur’s treasure. The bird hopped, then flew again, always just out of reach. It led him past the last tent, past the tethered horses, and out of the camp. A servant called after him, but the prince did not stop. Behind him the meadow went on. Ahead, the bird flashed between low hills.
 
-"Come back!" called the prince. "That is not yours!" The bird only tilted its head, as if the chase were a game.
+“Come back!” called the prince. “That is not yours!” The bird only tilted its head, as if the chase were a game.
 
 The bird did not come back. It flew from rise to rise, never so far that he lost sight of it, never so near that he could catch it. Kamar al-Zaman ran until his breath burned. He looked over his shoulder. The tents had shrunk to pale dots. Then a fold of land hid them altogether.
 
-He might have turned back then, but he did not know the exact path, and the bird still held the jewel. He followed. The afternoon cooled. His fine shoes filled with dust. He drank from a stream and ate wild fruit, because he had left the camp with nothing in his hands but the wish to recover the stone. Once he called Budur's name, but only the hills answered.
+He might have turned back then, but he did not know the exact path, and the bird still held the jewel. He followed. The afternoon cooled. His fine shoes filled with dust. He drank from a stream and ate wild fruit, because he had left the camp with nothing in his hands but the wish to recover the stone. Once he called Budur’s name, but only the hills answered.
 
-When night came, the bird roosted in a high tree. Kamar al-Zaman sat under it, tired and hungry, and a little afraid. The dark was wide, and the camp was far. He told himself the bird would not roost in a place with no morning road. Crickets sang. The jewel, somewhere in the leaves above him, was out of reach. He wrapped his cloak around him and slept.
+When night came, the bird roosted in a high tree. Kamar al-Zaman sat under it, tired and hungry, and a little afraid. The dark was wide, and the camp was far. He told himself that the bird would surely fly on again when morning came. Crickets sang. The jewel, somewhere in the leaves above him, was out of reach. He wrapped his cloak around him and slept.
 
 At dawn the bird woke and flew. Kamar al-Zaman woke too and followed. His cloak was damp with dew, and his legs ached. Today the bird flew more slowly, as if it knew he was stiff from the ground. The prince almost smiled.
 
-"Yesterday you raced me," he said. "Today you wait. You are a strange thief, and a patient one."
+“Yesterday you raced me,” he said. “Today you wait. You are a strange thief, and a patient one.”
 
 He walked on. The bird kept ahead, leading him through valleys and over gentle hills. No wild beast troubled him. Shepherds in the distance lifted a hand in greeting. One shepherd offered bread, and Kamar al-Zaman thanked him and ate. At night the bird chose another tree, and the prince slept beneath it again. This happened day after day. He counted the mornings on his fingers. He was lonely for Budur, and sorry he had taken the jewel without asking, but he was not harmed. The road, though long, stayed open.
 

@@ -10,11 +10,11 @@ While he sat there, a keeper came in with four fine dogs. They wore collars of g
 
 The hungry man stared at the food. He longed to go nearer, but he was afraid. The dogs looked strong, and the hall looked like a place where a stranger should not touch what was not his. He folded his hands and tried to think of something besides the smell of bread and meat.
 
-One of the dogs looked at him. It was not a fierce look. It was a noticing look, the kind a kind creature gives when it understands that someone is in trouble. The dog drew back from the gold dish. It did not eat. It lifted its head and signed to the man, as clearly as a dog can sign, that he should come.
+One of the dogs looked at him. It was not a fierce look. It was a noticing look, the kind a gentle creature gives when it understands that someone is in trouble. The dog drew back from the gold dish. It did not eat. It lifted its head and signed to the man, as clearly as a dog can sign, that he should come.
 
 The man hesitated. The dog waited. At last the man crept forward, knelt, and ate. He ate slowly at first, then with the relief of someone who has been empty for too long. The dog sat beside the dish and watched, calm and patient, as if sharing were the most natural thing in the world.
 
-When the man had eaten enough, he began to draw back. The dog signed to him again. This time the meaning was different. The dog wanted him to take the dish and the food that remained. To make the meaning plain, the dog pushed the gold dish toward him with its fore-paw. The dish slid across the floor with a soft scrape and stopped at the man’s knees.
+When the man had eaten enough, he began to draw back. The dog signed to him again. This time the meaning was different. The dog wanted him to take the dish and the food that remained. To make the meaning plain, the dog pushed the gold dish towards him with its fore-paw. The dish slid across the floor with a soft scrape and stopped at the man’s knees.
 
 The man looked at the dog. The dog looked at the man. No servant came. No one shouted. The other dogs went on with their own meals, as if this gift had been agreed among them.
 
@@ -24,7 +24,7 @@ At night he sometimes dreamed of the gold dish sliding across the floor. In the 
 
 Years later he said to himself, “I must go back. I must thank the owner, and I must pay the worth of what the dog gave me.” He took the price of the dish and a proper present, and he journeyed to that city. When he arrived, he found the grand house changed by time. The owner’s fortunes had turned. The proud hall was no longer proud. The man who had once sat among servants now lived simply, and sadly.
 
-The traveller told him the whole story: the hunger, the four dishes, the dog that drew back, the paw that pushed the gold toward a stranger. He offered the money and the gift.
+The traveller told him the whole story: the hunger, the four dishes, the dog that drew back, the paw that pushed the gold towards a stranger. He offered the money and the gift.
 
 The former owner shook his head. “Keep it,” he said. “If my dog chose to be generous, I will not be meaner than my dog. I would not take back the price of a gift that came from kindness, not even if I had nothing else.”
 

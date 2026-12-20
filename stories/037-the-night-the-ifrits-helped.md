@@ -28,11 +28,11 @@ They came to Cairo and set Badr al-Din down on a stone bench. The city smelled o
 
 “Keep still,” said the ifrit. “I mean you a good turn. Take this fine coat, and this torch, and walk with the wedding crowd. Go into the hall. Stand near the hunchback. When the singers come to you, put your hand in your pocket. You will find it full of gold. Give freely, and fear nothing.”
 
-Badr al-Din did not understand, but the night was already too strange for ordinary questions. He put on the coat. He lit the torch. He joined the people at the bathhouse door and walked with them toward the wedding house.
+Badr al-Din did not understand, but the night was already too strange for ordinary questions. He put on the coat. He lit the torch. He joined the people at the bathhouse door and walked with them towards the wedding house.
 
 The hunchback rode in the procession, looking uncomfortable and small among the lights. Badr al-Din walked with the crowd, and whenever the singers stopped, he threw gold into their tambourines. The gold never ran out. The singers blessed him. People turned to look at his face. Some asked who he was. He could only smile, because he did not yet know the answer himself.
 
-At the wazir’s house the hall was full of lamps. The bride, whose name was Sitt al-Husn, came in among her attendants. She had been promised to the hunchback, and she was not glad of it. When she saw Badr al-Din Hasan, she walked toward him instead, and the guests laughed in surprise. The hunchback was left standing by himself, while the torches gathered around the young man from Bassorah.
+At the wazir’s house the hall was full of lamps. The bride, whose name was Sitt al-Husn, came in among her attendants. She had been promised to the hunchback, and she was not glad of it. When she saw Badr al-Din Hasan, she walked towards him instead, and the guests laughed in surprise. The hunchback was left standing by himself, while the torches gathered around the young man from Bassorah.
 
 Badr al-Din was bewildered. He had gone to sleep in a garden. He had woken in Cairo. Two spirits had carried him across the night to a wedding that was not his, and now the bride who had been promised to the hunchback stood before him in the lamplight. The guests whispered. The singers smiled. The hunchback looked from the bride to the stranger and did not know whether to bow or to frown. Badr al-Din kept the torch steady and waited, because the ifrit had told him to fear nothing, and because the night had already done stranger things than this.
 

@@ -60,6 +60,6 @@ Isaac nearly laughed aloud. “Has Isaac such talent?” he asked, as if he were
 
 They talked of music until the sky began to pale. An old nurse came in and said softly that the hour had come. The lady rose and asked Isaac to keep the evening private, because such meetings were a kindness, not a public show. Isaac promised. A maid showed him the door, and he walked home through streets that were just waking. He said his morning prayer, then slept, with the basket, the poems, and the lute still bright in his mind.
 
-Before he slept, Isaac sat by his own window and looked toward the lane. In daylight the houses seemed ordinary. He wondered if the basket would hang there again, or if the night had been a single kindness. He decided not to hunt for answers. Some doors open once and are enough.
+After he woke, Isaac sat by his own window and looked towards the lane. In daylight the houses seemed ordinary. He wondered if the basket would hang there again, or if the night had been a single kindness. He decided not to hunt for answers. Some doors open once and are enough.
 
 He did not tell the Caliph. He did not boast in the market. He only remembered a night when music had made him merry, a basket had lifted him like a guest, and a house of lamps had welcomed a stranger without unkindness. When he woke, Baghdad was ordinary again: carts, calls, and sunlight on the walls. But Isaac smiled, because some nights are gifts, and a hanging basket can be a door.

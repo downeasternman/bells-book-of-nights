@@ -24,13 +24,13 @@ The ape was wet. One eye was shut. One leg was shorter than the other, so that e
 
 “What luck is this?” said Khalifah. “Ten empty casts, and then an ape. I came for fish. The river has sent me a monkey.”
 
-He lifted the ape out of the net as carefully as he could. The ape did not bite. He only sat on the bank, lame leg tucked, one bright eye watching. Khalifah tied a cord around him and fastened the other end to a tree that grew by the water, so the ape would not wander off while he thought what to do.
+He lifted the ape out of the net as carefully as he could. The ape did not bite. He only sat on the bank, lame leg tucked, one bright eye watching. Khalifah tied a cord around him and fastened the other end to a tree that grew by the water, so the ape would not wander off while he thought about what to do.
 
 Then Khalifah picked up a stick that lay nearby. He was tired and hungry, and the morning had given him nothing for the pot. He raised the stick, meaning to frighten the ape away from any mischief.
 
 Before the stick could come down, the ape spoke.
 
-His voice was clear, like a person talking, not like a chatter from the trees.
+His voice was clear, like a person talking, not like chatter from the trees.
 
 “O Khalifah,” said the ape, “hold your hand. Do not strike me. Leave me tied to this tree, and go down to the river. Cast your net again, and trust that your daily bread will come.”
 
@@ -48,7 +48,7 @@ The ape nodded. Water still dripped from his chin. “Go on,” he said. “The 
 
 Khalifah picked up his net. His hands were steadier now, though his heart still beat fast. He walked down to the water. The shallows were cool around his ankles. Behind him, the ape sat under the tree, lame and one-eyed and oddly calm, as if speaking to fishermen were an ordinary morning’s work.
 
-Khalifah looked back once. The ape lifted a hand and pointed toward the river, bidding him cast again.
+Khalifah looked back once. The ape lifted a hand and pointed towards the river, bidding him cast again.
 
 The fisherman turned to the water. He gathered the net. He swung it out over the bright surface. The meshes opened like a round door and fell.
 
@@ -56,7 +56,7 @@ He held the cords and waited.
 
 The city of Baghdad was waking behind him. Carts would soon rattle. Sellers would soon call. But on this bank there was only a poor fisherman, a wet net, and a speaking ape tied gently to a tree.
 
-Khalifah did not know what the next cast would bring. He only knew that the ape had spoken, and that the ape had bid him try once more. So he stood in the river with the cords in his hands, and the morning held its breath with him.
+Khalifah did not know what the next cast would bring. He only knew that the ape had spoken, and that the ape had told him to try once more. So he stood in the river with the cords in his hands, and the morning held its breath with him.
 
 The ape sat quietly under the tree. His one eye watched the net. His lame leg rested on the cool earth. He had come up from the water like a riddle, and the riddle was not finished, but the first answer had already been given in a clear voice: cast again.
 

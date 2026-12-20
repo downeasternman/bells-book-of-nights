@@ -28,7 +28,7 @@ The King sent the Persian to wait in a locked room, and the whole palace grew qu
 
 Meanwhile the Prince rode higher and higher. The wind rushed past his ears. Clouds slid under the horse’s feet. He felt the horse all over until he found a second pin on the left shoulder. He turned it, and the horse slowed, then began to sink, little by little, towards the earth. Joy filled him. He practised rising and falling until he could guide the horse wherever he wished.
 
-All that day he came down, looking at cities and rivers he had never seen. Near evening he found a fair city among green fields and running water. In the middle stood a high palace with a wide roof. He turned the descent-pin, and the ebony horse settled on the roof as lightly as a tired bird.
+All that day he flew, coming down now and then to look at cities and rivers he had never seen. Near evening he found a fair city among green fields and running water. In the middle stood a high palace with a wide roof. He turned the descent-pin, and the ebony horse settled on the roof as lightly as a tired bird.
 
 The Prince left the horse there and went down to look for food and water, for he had eaten nothing since he left home. Moonlight lay on a marble court. He found a quiet room where a young lady named Shams al-Nahar, daughter of the King of that city, sat with a book. She looked up, surprised, and asked who he was and how he had come.
 

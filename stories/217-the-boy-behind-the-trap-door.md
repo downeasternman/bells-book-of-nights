@@ -6,7 +6,7 @@ In Cairo there lived a merchant named Shams al-Din. He was honest, busy, and wel
 
 When Ala al-Din was seven, his father said, “He shall live in the quiet room under the house until he is older. There he will be safe, and he can learn in peace.”
 
-So a trap-door in the floor led down to a clean, bright chamber. It had rugs, books, a lamp, and a window high in the wall that let in a square of sky. A kind maid brought his meals, and a servant carried the tray. A teacher came to teach him reading, writing, and good manners. Ala al-Din grew tall and clever. He could recite poems, add long sums, and tell a story so well that the maid often lingered on the stairs to hear the end.
+So a trap-door in the floor led down to a clean, bright chamber. It had rugs, books, a lamp, and a window high in the wall that let in a square of sky. A kind maid brought his meals and carried the tray. A teacher came to teach him reading, writing, and good manners. Ala al-Din grew tall and clever. He could recite poems, add long sums, and tell a story so well that the maid often lingered on the stairs to hear the end.
 
 He did not hate the quiet room. He liked his books. Still, he wondered about the world above. He heard footsteps, laughter, and the clink of cups. He heard his mother’s voice greeting guests. Sometimes he pressed his ear to the trap-door and tried to guess who had come to visit.
 
@@ -48,4 +48,4 @@ Ala al-Din looked at the open trap-door, then at the sunny courtyard. He was gla
 
 That evening the lamps were lit, and the house felt larger than it had in the morning. Ala al-Din ate supper at the family table, not on a tray below the floor. His mother told him stories of the city. Outside, Cairo went on with its carts and calls and evening prayers. Inside, a boy who had lived behind a trap-door had walked into the light, and the people who saw him had welcomed him home.
 
-Before bed he went back to the quiet room, not because he had to, but because he wanted to fetch his favourite book. The trap-door stood open. The lamp below made a warm square on the steps. Ala al-Din looked down, then up at the sitting room, and smiled. Both places belonged to him now. He carried the book upstairs, closed the door gently, and slept in a room with a window that opened on the street.
+Before bed he went back to the quiet room, not because he had to, but because he wanted to fetch his favourite book. The trap-door stood open. The lamp below made a warm square on the steps. Ala al-Din looked down, then up at the sitting room, and smiled. Both places belonged to him now. He carried the book upstairs, closed the trap-door gently, and slept in a room with a window that opened on the street.

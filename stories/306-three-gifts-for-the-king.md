@@ -22,7 +22,7 @@ King Sabur asked, “O sage, what is the virtue of this peacock?”
 
 The Greek said, “My lord, as each hour of the day or night passes, the peacock will peck one of its young, cry out, and flap its wings, until all twenty-four hours are counted. When the month ends, it will open its mouth, and you will see the crescent moon inside.”
 
-The king said, “If this is true, I will bring you to your wish.”
+The king said, “If this is true, I will grant your wish.”
 
 Then the Persian sage came forward. He greeted the king and presented a horse of the blackest ebony wood, inlaid with gold and jewels, with saddle, bridle, and stirrups fit for a king. The horse was so well made that people in the hall leaned closer to see the grain of the wood and the shine of the fittings.
 

@@ -40,7 +40,7 @@ The wolf lifted his head. “What proof have you?”
 
 “I went close,” said the fox. “I saw the fruit. The path is ready. Come and look, if you doubt me.”
 
-The wolf’s stomach rumbled. He loved grapes. He loved an easy path even more. He stood up, shook the dust from his coat, and set off toward the vineyard. The fox trotted behind him, a little way back, looking as mild as milk.
+The wolf’s stomach rumbled. He loved grapes. He loved an easy path even more. He stood up, shook the dust from his coat, and set off towards the vineyard. The fox trotted behind him, a little way back, looking as mild as milk.
 
 When they reached the wall, the wolf saw the gap and the green leaves beyond it. His eyes shone. He did not walk around the hole, as the fox had done. He did not sniff the neat mat of twigs. He did not test the ground with one careful paw. He thought only of grapes.
 

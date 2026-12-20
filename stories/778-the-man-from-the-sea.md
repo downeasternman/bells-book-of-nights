@@ -14,7 +14,7 @@ On the way he passed a baker’s oven. People crowded there, because food was sc
 
 “Come here, fisherman,” he said. “Do you want bread?”
 
-Abdullah admitted he had no money. The baker gave him bread and a few coins, and told him to bring fish when he could. Abdullah thanked him and went home. The children ate. His wife said, “Allah is bountiful.”
+Abdullah admitted he had no money. The baker gave him bread and a few coins, and told him to bring fish when he could. Abdullah thanked him and went home. The children ate. His wife said, “God is bountiful.”
 
 The next day the sea was empty again. Abdullah was ashamed to pass the baker, but the baker called him and gave him bread once more. This went on for forty days. Every morning Abdullah fished and caught nothing. Every evening the baker helped him, and never scolded him for the debt.
 
@@ -38,7 +38,7 @@ Abdullah stopped. The voice did not sound like thunder. It sounded like a neighb
 
 “Are you not a spirit?” he asked.
 
-“No,” said the man. “I am a mortal, and I believe in Allah. I am one of the children of the sea. I was going about my way when your net fell over me. I could have torn the meshes, but I chose to wait. If you free me, let us make a promise of friendship.”
+“No,” said the man. “I am a mortal, and I believe in God. I am one of the children of the sea. I was going about my way when your net fell over me. I could have torn the meshes, but I chose to wait. If you free me, let us make a promise of friendship.”
 
 Abdullah’s fear began to loosen. He looked more closely. The stranger had a kind face. Water ran from his hair. He waited patiently in the net, not struggling.
 
@@ -70,6 +70,6 @@ Abdullah stared at the shining heap. Then he thanked his new friend. The merman 
 
 That evening the children ate well. Abdullah told his wife about the man in the net, and how he had first taken him for a sea spirit, and how the man had spoken kindly and asked for friendship. His wife listened, amazed, and told him to be careful and grateful.
 
-Before sleep, Abdullah sat by the door and looked toward the dark line of the sea. He remembered the jump of fear, and the voice from the net, and the moment he understood that the catch was a person. The day that had begun with worry had ended with a promise.
+Before sleep, Abdullah sat by the door and looked towards the dark line of the sea. He remembered the jump of fear, and the voice from the net, and the moment he understood that the catch was a person. The day that had begun with worry had ended with a promise.
 
 Tomorrow he would gather fruit and go back to the shore. He would call the name they now shared. For tonight it was enough to know that the sea had sent him not a monster, but a friend.

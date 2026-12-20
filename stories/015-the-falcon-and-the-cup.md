@@ -12,7 +12,7 @@ The hunters closed in. The gazelle came near the king’s place. She stood on he
 
 The men looked at one another. Some hid smiles. The king felt his cheeks grow warm. “I will follow her,” he said, “until I bring her back.”
 
-He rode after the gazelle until the company was far behind. The trail led to the foot of a mountain, and then to a cave. King Sindibad loosed the falcon. The bird flew like an arrow, turned the gazelle from the cave mouth, and drove her gently back toward the king. The gazelle, tired and puzzled, stopped. The king came up, and because this was a hunting tale of old, the chase ended. He was thirsty then, and so was his horse. The sun stood high. The ground was dry.
+He rode after the gazelle until the company was far behind. The trail led to the foot of a mountain, and then to a cave. King Sindibad loosed the falcon. The bird flew like an arrow, turned the gazelle from the cave mouth, and drove her gently back towards the king. The gazelle, tired and puzzled, stopped. The king came up, and because this was a hunting tale of old, the chase ended. He was thirsty then, and so was his horse. The sun stood high. The ground was dry.
 
 He searched for water. The hills were pale with heat. His horse blew and stamped. King Sindibad’s own mouth was dry. At last he saw a tree whose branches dripped a slow, shining liquid, thick as melted butter. It looked cool. It looked like drink. King Sindibad took the little golden cup from the falcon’s neck, filled it from the dripping boughs, and held it out, first to the bird, as a good hunter should. The falcon had flown hard. Surely she would be glad of a drink.
 
@@ -24,7 +24,7 @@ The king frowned. He filled the cup a third time and offered it to his horse. Th
 
 “Now this is too much,” said King Sindibad. “You keep me from drinking. You keep yourself from drinking. You keep the horse from drinking. What game is this?”
 
-He was hot, and tired, and proud, and for a moment his temper rose. He lifted his hand. The falcon did not fly away. She raised her head and looked, not at him, but up into the tree. She turned her beak toward the high branches and held still, as if she were pointing.
+He was hot, and tired, and proud, and for a moment his temper rose. He lifted his hand. The falcon did not fly away. She raised her head and looked, not at him, but up into the tree. She turned her beak towards the high branches and held still, as if she were pointing.
 
 King Sindibad followed her look.
 
@@ -36,7 +36,7 @@ The king’s anger went out of him like air from a sail. He set the cup down. He
 
 The falcon blinked. The snakes stayed in their tree. The mountain wind moved the leaves, and the false drink still shone, pretty and dangerous, on the bark.
 
-King Sindibad did not drink. He wiped the cup, hung it again at the falcon’s neck, and gave her a scrap from his pouch. Then he mounted, with the bird on his fist, and turned back toward the valley where his people waited.
+King Sindibad did not drink. He wiped the cup, hung it again at the falcon’s neck, and gave her a scrap from his pouch. Then he mounted, with the bird on his fist, and turned back towards the valley where his people waited.
 
 On the ride he kept looking at the falcon. She had struck the cup from his hand three times. She had spoiled his drink, and by spoiling it she had kept him safe. A king can learn from a bird, if he is willing. King Sindibad was willing that day.
 

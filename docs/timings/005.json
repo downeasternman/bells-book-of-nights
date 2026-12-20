@@ -1,0 +1,4975 @@
+{
+  "image": 5,
+  "voice": "multi",
+  "rate": "-5%",
+  "durationMs": 313342,
+  "speakText": "Once there was a merchant who lived in the country with his wife and children. He had fields, camels, and cattle, and he knew how to grow grain and care for the land. God had given him a secret gift. He could understand the talk of beasts and birds. He kept that gift to himself, because he had promised never to tell it to anyone. In his cow-house he kept a Bull and an Ass. Each had his own stall, side by side. The Ass, who was a donkey, had a clean stall, sweet hay, and clear water. People brushed him and spoke kindly to him. Now and then the merchant rode him to town and brought him home again. The Bull had a harder life. Before dawn the farm hands led him out, set a wooden yoke on his neck, and made him pull the plough until the sun went down. At night they gave him beans mixed with straw, and his stall was never as tidy as the Ass’s stall. One afternoon the merchant sat near the cow-house. His children played in the yard. The servants were busy with their work. Then the merchant heard the Bull speak. Good day, Father of Waking, said the Bull to the Ass. You rest, and people wait on you. Your stall is swept and sprinkled with water. Your food is clean barley, and your drink is fresh from the spring. I am led out in the dark. They put the yoke on me, and I pull the plough from morning until evening. I come home tired, and they shut me in with beans and straw. You sleep while I work. You eat your fill while I am still hungry. It is not fair. The Ass turned his long ears towards the Bull. O Broad-o’-Brow, he said, you work too hard, and you never think. When they bring you out, lie down. If they lift you up, lie down again. When they bring your beans, sniff them and leave them. Pretend you are ill for a day or two, and you will have a rest, just as I do. The Bull thanked him. You are a true friend, he said. Tomorrow I will do as you say. The merchant understood every word. He sat very still, startled and amused, and he did not let the animals see that he had heard them. He watched the Bull sigh and the Ass settle down in the clean straw, as if the talk had been nothing more than a neighbourly chat. Next morning the farm hand led the Bull to the field and set the yoke on his neck. The Bull lay down at once. The ploughman scolded and tugged, but the Bull would not pull. He lay in the dust and blinked at the sky. At last they led him home. He left his food and lay still all night. The next morning the farm hand told the merchant that the Bull was ill. The merchant knew better. He had heard the plan. Then put the Ass to the plough, he said, and let the Bull rest today. All day the Ass pulled the plough. He was not used to it. The sun was hot, the field was long, and his legs ached. When evening came he could hardly walk back to the cow-house. The Bull had rested and eaten well. He stood up to greet the Ass. Thank you, Father of Waking, said the Bull. I had a quiet day, and I ate in peace. The Ass was too tired and too cross to answer kindly. He thought, My clever advice has put me in the Bull’s place. I must send him back to work, or I shall never rest again. Later that night the merchant sat outside with his family. The moon was bright over the cow-house. He heard the Ass speak. What will you do tomorrow, Broad-o’-Brow? asked the Ass. I will follow your advice, said the Bull. I will leave my food and pretend to be ill. Do not, said the Ass. I heard the master tell the farm hand that if you will not work, he will send you away to another farm, and we shall never talk again. Eat your food, stand up, and go to the field, or you will lose your home. The Bull believed him. He ate every bean and licked the manger clean. The merchant listened, and he smiled, because he knew the Ass had changed his tune. In the morning the Bull went out gladly and pulled the plough. The Ass had his clean stall again. The merchant kept his secret. The children played in the yard, the cow-house was quiet, and both animals rested when the day was done.",
+  "roles": {
+    "ass": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-5%",
+      "pitch": "+10Hz"
+    },
+    "bull": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-5%",
+      "pitch": "-12Hz"
+    },
+    "merchant": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-5%",
+      "pitch": "+0Hz"
+    },
+    "narrator": {
+      "voice": "en-GB-SoniaNeural",
+      "rate": "-5%",
+      "pitch": "+0Hz"
+    }
+  },
+  "paragraphs": [
+    {
+      "text": "Once there was a merchant who lived in the country with his wife and children. He had fields, camels, and cattle, and he knew how to grow grain and care for the land. God had given him a secret gift. He could understand the talk of beasts and birds. He kept that gift to himself, because he had promised never to tell it to anyone.",
+      "startChar": 0,
+      "endChar": 331,
+      "startMs": 102,
+      "endMs": 23139,
+      "words": [
+        {
+          "text": "Once",
+          "startMs": 102,
+          "endMs": 444,
+          "role": "narrator"
+        },
+        {
+          "text": "there",
+          "startMs": 457,
+          "endMs": 577,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 590,
+          "endMs": 748,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 761,
+          "endMs": 814,
+          "role": "narrator"
+        },
+        {
+          "text": "merchant",
+          "startMs": 827,
+          "endMs": 1419,
+          "role": "narrator"
+        },
+        {
+          "text": "who",
+          "startMs": 1432,
+          "endMs": 1564,
+          "role": "narrator"
+        },
+        {
+          "text": "lived",
+          "startMs": 1577,
+          "endMs": 1828,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 1841,
+          "endMs": 1933,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 1946,
+          "endMs": 2025,
+          "role": "narrator"
+        },
+        {
+          "text": "country",
+          "startMs": 2038,
+          "endMs": 2512,
+          "role": "narrator"
+        },
+        {
+          "text": "with",
+          "startMs": 2525,
+          "endMs": 2657,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 2670,
+          "endMs": 2829,
+          "role": "narrator"
+        },
+        {
+          "text": "wife",
+          "startMs": 2842,
+          "endMs": 3210,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 3224,
+          "endMs": 3342,
+          "role": "narrator"
+        },
+        {
+          "text": "children",
+          "startMs": 3355,
+          "endMs": 3961,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 4872,
+          "endMs": 5031,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 5044,
+          "endMs": 5215,
+          "role": "narrator"
+        },
+        {
+          "text": "fields",
+          "startMs": 5228,
+          "endMs": 5807,
+          "role": "narrator"
+        },
+        {
+          "text": "camels",
+          "startMs": 5978,
+          "endMs": 6611,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 6795,
+          "endMs": 6966,
+          "role": "narrator"
+        },
+        {
+          "text": "cattle",
+          "startMs": 6979,
+          "endMs": 7506,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 7717,
+          "endMs": 7849,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 7862,
+          "endMs": 8033,
+          "role": "narrator"
+        },
+        {
+          "text": "knew",
+          "startMs": 8046,
+          "endMs": 8297,
+          "role": "narrator"
+        },
+        {
+          "text": "how",
+          "startMs": 8310,
+          "endMs": 8494,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 8508,
+          "endMs": 8665,
+          "role": "narrator"
+        },
+        {
+          "text": "grow",
+          "startMs": 8679,
+          "endMs": 9034,
+          "role": "narrator"
+        },
+        {
+          "text": "grain",
+          "startMs": 9047,
+          "endMs": 9456,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 9469,
+          "endMs": 9614,
+          "role": "narrator"
+        },
+        {
+          "text": "care",
+          "startMs": 9627,
+          "endMs": 9903,
+          "role": "narrator"
+        },
+        {
+          "text": "for",
+          "startMs": 9916,
+          "endMs": 10035,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 10048,
+          "endMs": 10166,
+          "role": "narrator"
+        },
+        {
+          "text": "land",
+          "startMs": 10180,
+          "endMs": 10694,
+          "role": "narrator"
+        },
+        {
+          "text": "God",
+          "startMs": 11603,
+          "endMs": 11879,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 11892,
+          "endMs": 12063,
+          "role": "narrator"
+        },
+        {
+          "text": "given",
+          "startMs": 12076,
+          "endMs": 12366,
+          "role": "narrator"
+        },
+        {
+          "text": "him",
+          "startMs": 12379,
+          "endMs": 12524,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 12537,
+          "endMs": 12604,
+          "role": "narrator"
+        },
+        {
+          "text": "secret",
+          "startMs": 12617,
+          "endMs": 13143,
+          "role": "narrator"
+        },
+        {
+          "text": "gift",
+          "startMs": 13156,
+          "endMs": 13669,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 14578,
+          "endMs": 14736,
+          "role": "narrator"
+        },
+        {
+          "text": "could",
+          "startMs": 14749,
+          "endMs": 14921,
+          "role": "narrator"
+        },
+        {
+          "text": "understand",
+          "startMs": 14935,
+          "endMs": 15566,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 15579,
+          "endMs": 15671,
+          "role": "narrator"
+        },
+        {
+          "text": "talk",
+          "startMs": 15685,
+          "endMs": 16001,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 16015,
+          "endMs": 16159,
+          "role": "narrator"
+        },
+        {
+          "text": "beasts",
+          "startMs": 16172,
+          "endMs": 16686,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 16699,
+          "endMs": 16817,
+          "role": "narrator"
+        },
+        {
+          "text": "birds",
+          "startMs": 16830,
+          "endMs": 17463,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 18372,
+          "endMs": 18569,
+          "role": "narrator"
+        },
+        {
+          "text": "kept",
+          "startMs": 18582,
+          "endMs": 18872,
+          "role": "narrator"
+        },
+        {
+          "text": "that",
+          "startMs": 18885,
+          "endMs": 19082,
+          "role": "narrator"
+        },
+        {
+          "text": "gift",
+          "startMs": 19095,
+          "endMs": 19399,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 19412,
+          "endMs": 19491,
+          "role": "narrator"
+        },
+        {
+          "text": "himself",
+          "startMs": 19504,
+          "endMs": 20162,
+          "role": "narrator"
+        },
+        {
+          "text": "because",
+          "startMs": 20400,
+          "endMs": 20703,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 20716,
+          "endMs": 20847,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 20861,
+          "endMs": 21019,
+          "role": "narrator"
+        },
+        {
+          "text": "promised",
+          "startMs": 21032,
+          "endMs": 21533,
+          "role": "narrator"
+        },
+        {
+          "text": "never",
+          "startMs": 21546,
+          "endMs": 21862,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 21875,
+          "endMs": 22006,
+          "role": "narrator"
+        },
+        {
+          "text": "tell",
+          "startMs": 22020,
+          "endMs": 22283,
+          "role": "narrator"
+        },
+        {
+          "text": "it",
+          "startMs": 22296,
+          "endMs": 22442,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 22455,
+          "endMs": 22573,
+          "role": "narrator"
+        },
+        {
+          "text": "anyone",
+          "startMs": 22586,
+          "endMs": 23139,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "In his cow-house he kept a Bull and an Ass. Each had his own stall, side by side. The Ass, who was a donkey, had a clean stall, sweet hay, and clear water. People brushed him and spoke kindly to him. Now and then the merchant rode him to town and brought him home again. The Bull had a harder life. Before dawn the farm hands led him out, set a wooden yoke on his neck, and made him pull the plough until the sun went down. At night they gave him beans mixed with straw, and his stall was never as tidy as the Ass’s stall.",
+      "startChar": 332,
+      "endChar": 854,
+      "startMs": 24172,
+      "endMs": 62077,
+      "words": [
+        {
+          "text": "In",
+          "startMs": 24172,
+          "endMs": 24317,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 24330,
+          "endMs": 24501,
+          "role": "narrator"
+        },
+        {
+          "text": "cow-house",
+          "startMs": 24514,
+          "endMs": 25042,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 25055,
+          "endMs": 25160,
+          "role": "narrator"
+        },
+        {
+          "text": "kept",
+          "startMs": 25173,
+          "endMs": 25476,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 25489,
+          "endMs": 25568,
+          "role": "narrator"
+        },
+        {
+          "text": "Bull",
+          "startMs": 25581,
+          "endMs": 25936,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 25949,
+          "endMs": 26042,
+          "role": "narrator"
+        },
+        {
+          "text": "an",
+          "startMs": 26055,
+          "endMs": 26173,
+          "role": "narrator"
+        },
+        {
+          "text": "Ass",
+          "startMs": 26186,
+          "endMs": 26673,
+          "role": "narrator"
+        },
+        {
+          "text": "Each",
+          "startMs": 27598,
+          "endMs": 27900,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 27914,
+          "endMs": 28098,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 28111,
+          "endMs": 28269,
+          "role": "narrator"
+        },
+        {
+          "text": "own",
+          "startMs": 28282,
+          "endMs": 28507,
+          "role": "narrator"
+        },
+        {
+          "text": "stall",
+          "startMs": 28520,
+          "endMs": 29007,
+          "role": "narrator"
+        },
+        {
+          "text": "side",
+          "startMs": 29217,
+          "endMs": 29559,
+          "role": "narrator"
+        },
+        {
+          "text": "by",
+          "startMs": 29573,
+          "endMs": 29730,
+          "role": "narrator"
+        },
+        {
+          "text": "side",
+          "startMs": 29744,
+          "endMs": 30244,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 31152,
+          "endMs": 31350,
+          "role": "narrator"
+        },
+        {
+          "text": "Ass",
+          "startMs": 31363,
+          "endMs": 31771,
+          "role": "narrator"
+        },
+        {
+          "text": "who",
+          "startMs": 31995,
+          "endMs": 32101,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 32114,
+          "endMs": 32272,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 32285,
+          "endMs": 32364,
+          "role": "narrator"
+        },
+        {
+          "text": "donkey",
+          "startMs": 32377,
+          "endMs": 32917,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 33206,
+          "endMs": 33351,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 33364,
+          "endMs": 33430,
+          "role": "narrator"
+        },
+        {
+          "text": "clean",
+          "startMs": 33443,
+          "endMs": 33772,
+          "role": "narrator"
+        },
+        {
+          "text": "stall",
+          "startMs": 33785,
+          "endMs": 34273,
+          "role": "narrator"
+        },
+        {
+          "text": "sweet",
+          "startMs": 34497,
+          "endMs": 34865,
+          "role": "narrator"
+        },
+        {
+          "text": "hay",
+          "startMs": 34878,
+          "endMs": 35260,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 35470,
+          "endMs": 35629,
+          "role": "narrator"
+        },
+        {
+          "text": "clear",
+          "startMs": 35642,
+          "endMs": 35984,
+          "role": "narrator"
+        },
+        {
+          "text": "water",
+          "startMs": 35998,
+          "endMs": 36550,
+          "role": "narrator"
+        },
+        {
+          "text": "People",
+          "startMs": 37459,
+          "endMs": 37854,
+          "role": "narrator"
+        },
+        {
+          "text": "brushed",
+          "startMs": 37867,
+          "endMs": 38196,
+          "role": "narrator"
+        },
+        {
+          "text": "him",
+          "startMs": 38209,
+          "endMs": 38393,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 38406,
+          "endMs": 38525,
+          "role": "narrator"
+        },
+        {
+          "text": "spoke",
+          "startMs": 38538,
+          "endMs": 38946,
+          "role": "narrator"
+        },
+        {
+          "text": "kindly",
+          "startMs": 38959,
+          "endMs": 39460,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 39473,
+          "endMs": 39592,
+          "role": "narrator"
+        },
+        {
+          "text": "him",
+          "startMs": 39605,
+          "endMs": 39973,
+          "role": "narrator"
+        },
+        {
+          "text": "Now",
+          "startMs": 40882,
+          "endMs": 41211,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 41224,
+          "endMs": 41369,
+          "role": "narrator"
+        },
+        {
+          "text": "then",
+          "startMs": 41382,
+          "endMs": 41580,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 41593,
+          "endMs": 41698,
+          "role": "narrator"
+        },
+        {
+          "text": "merchant",
+          "startMs": 41711,
+          "endMs": 42224,
+          "role": "narrator"
+        },
+        {
+          "text": "rode",
+          "startMs": 42237,
+          "endMs": 42474,
+          "role": "narrator"
+        },
+        {
+          "text": "him",
+          "startMs": 42487,
+          "endMs": 42645,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 42659,
+          "endMs": 42791,
+          "role": "narrator"
+        },
+        {
+          "text": "town",
+          "startMs": 42804,
+          "endMs": 43252,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 43265,
+          "endMs": 43396,
+          "role": "narrator"
+        },
+        {
+          "text": "brought",
+          "startMs": 43409,
+          "endMs": 43752,
+          "role": "narrator"
+        },
+        {
+          "text": "him",
+          "startMs": 43765,
+          "endMs": 43896,
+          "role": "narrator"
+        },
+        {
+          "text": "home",
+          "startMs": 43909,
+          "endMs": 44225,
+          "role": "narrator"
+        },
+        {
+          "text": "again",
+          "startMs": 44238,
+          "endMs": 44753,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 45660,
+          "endMs": 45818,
+          "role": "narrator"
+        },
+        {
+          "text": "Bull",
+          "startMs": 45832,
+          "endMs": 46134,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 46147,
+          "endMs": 46306,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 46319,
+          "endMs": 46372,
+          "role": "narrator"
+        },
+        {
+          "text": "harder",
+          "startMs": 46385,
+          "endMs": 46793,
+          "role": "narrator"
+        },
+        {
+          "text": "life",
+          "startMs": 46806,
+          "endMs": 47359,
+          "role": "narrator"
+        },
+        {
+          "text": "Before",
+          "startMs": 48268,
+          "endMs": 48623,
+          "role": "narrator"
+        },
+        {
+          "text": "dawn",
+          "startMs": 48636,
+          "endMs": 48899,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 48912,
+          "endMs": 49005,
+          "role": "narrator"
+        },
+        {
+          "text": "farm",
+          "startMs": 49018,
+          "endMs": 49360,
+          "role": "narrator"
+        },
+        {
+          "text": "hands",
+          "startMs": 49373,
+          "endMs": 49715,
+          "role": "narrator"
+        },
+        {
+          "text": "led",
+          "startMs": 49729,
+          "endMs": 49953,
+          "role": "narrator"
+        },
+        {
+          "text": "him",
+          "startMs": 49966,
+          "endMs": 50084,
+          "role": "narrator"
+        },
+        {
+          "text": "out",
+          "startMs": 50098,
+          "endMs": 50466,
+          "role": "narrator"
+        },
+        {
+          "text": "set",
+          "startMs": 50637,
+          "endMs": 50900,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 50913,
+          "endMs": 50966,
+          "role": "narrator"
+        },
+        {
+          "text": "wooden",
+          "startMs": 50979,
+          "endMs": 51308,
+          "role": "narrator"
+        },
+        {
+          "text": "yoke",
+          "startMs": 51321,
+          "endMs": 51625,
+          "role": "narrator"
+        },
+        {
+          "text": "on",
+          "startMs": 51638,
+          "endMs": 51757,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 51770,
+          "endMs": 51941,
+          "role": "narrator"
+        },
+        {
+          "text": "neck",
+          "startMs": 51954,
+          "endMs": 52296,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 52625,
+          "endMs": 52730,
+          "role": "narrator"
+        },
+        {
+          "text": "made",
+          "startMs": 52743,
+          "endMs": 52954,
+          "role": "narrator"
+        },
+        {
+          "text": "him",
+          "startMs": 52967,
+          "endMs": 53125,
+          "role": "narrator"
+        },
+        {
+          "text": "pull",
+          "startMs": 53138,
+          "endMs": 53350,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 53363,
+          "endMs": 53468,
+          "role": "narrator"
+        },
+        {
+          "text": "plough",
+          "startMs": 53481,
+          "endMs": 53784,
+          "role": "narrator"
+        },
+        {
+          "text": "until",
+          "startMs": 53797,
+          "endMs": 54165,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 54179,
+          "endMs": 54310,
+          "role": "narrator"
+        },
+        {
+          "text": "sun",
+          "startMs": 54323,
+          "endMs": 54626,
+          "role": "narrator"
+        },
+        {
+          "text": "went",
+          "startMs": 54639,
+          "endMs": 54889,
+          "role": "narrator"
+        },
+        {
+          "text": "down",
+          "startMs": 54902,
+          "endMs": 55351,
+          "role": "narrator"
+        },
+        {
+          "text": "At",
+          "startMs": 56259,
+          "endMs": 56443,
+          "role": "narrator"
+        },
+        {
+          "text": "night",
+          "startMs": 56456,
+          "endMs": 56745,
+          "role": "narrator"
+        },
+        {
+          "text": "they",
+          "startMs": 56759,
+          "endMs": 56878,
+          "role": "narrator"
+        },
+        {
+          "text": "gave",
+          "startMs": 56891,
+          "endMs": 57181,
+          "role": "narrator"
+        },
+        {
+          "text": "him",
+          "startMs": 57194,
+          "endMs": 57352,
+          "role": "narrator"
+        },
+        {
+          "text": "beans",
+          "startMs": 57365,
+          "endMs": 57694,
+          "role": "narrator"
+        },
+        {
+          "text": "mixed",
+          "startMs": 57707,
+          "endMs": 58049,
+          "role": "narrator"
+        },
+        {
+          "text": "with",
+          "startMs": 58062,
+          "endMs": 58207,
+          "role": "narrator"
+        },
+        {
+          "text": "straw",
+          "startMs": 58220,
+          "endMs": 58708,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 59011,
+          "endMs": 59129,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 59142,
+          "endMs": 59313,
+          "role": "narrator"
+        },
+        {
+          "text": "stall",
+          "startMs": 59326,
+          "endMs": 59682,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 59695,
+          "endMs": 59892,
+          "role": "narrator"
+        },
+        {
+          "text": "never",
+          "startMs": 59905,
+          "endMs": 60287,
+          "role": "narrator"
+        },
+        {
+          "text": "as",
+          "startMs": 60300,
+          "endMs": 60459,
+          "role": "narrator"
+        },
+        {
+          "text": "tidy",
+          "startMs": 60472,
+          "endMs": 60919,
+          "role": "narrator"
+        },
+        {
+          "text": "as",
+          "startMs": 60933,
+          "endMs": 61077,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 61091,
+          "endMs": 61222,
+          "role": "narrator"
+        },
+        {
+          "text": "Ass’s",
+          "startMs": 61235,
+          "endMs": 61577,
+          "role": "narrator"
+        },
+        {
+          "text": "stall",
+          "startMs": 61591,
+          "endMs": 62077,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "One afternoon the merchant sat near the cow-house. His children played in the yard. The servants were busy with their work. Then the merchant heard the Bull speak.",
+      "startChar": 855,
+      "endChar": 1018,
+      "startMs": 63098,
+      "endMs": 75002,
+      "words": [
+        {
+          "text": "One",
+          "startMs": 63098,
+          "endMs": 63375,
+          "role": "narrator"
+        },
+        {
+          "text": "afternoon",
+          "startMs": 63389,
+          "endMs": 63969,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 63982,
+          "endMs": 64087,
+          "role": "narrator"
+        },
+        {
+          "text": "merchant",
+          "startMs": 64100,
+          "endMs": 64641,
+          "role": "narrator"
+        },
+        {
+          "text": "sat",
+          "startMs": 64654,
+          "endMs": 64970,
+          "role": "narrator"
+        },
+        {
+          "text": "near",
+          "startMs": 64983,
+          "endMs": 65194,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 65207,
+          "endMs": 65313,
+          "role": "narrator"
+        },
+        {
+          "text": "cow-house",
+          "startMs": 65326,
+          "endMs": 66116,
+          "role": "narrator"
+        },
+        {
+          "text": "His",
+          "startMs": 67042,
+          "endMs": 67252,
+          "role": "narrator"
+        },
+        {
+          "text": "children",
+          "startMs": 67266,
+          "endMs": 67780,
+          "role": "narrator"
+        },
+        {
+          "text": "played",
+          "startMs": 67793,
+          "endMs": 68162,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 68176,
+          "endMs": 68281,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 68294,
+          "endMs": 68386,
+          "role": "narrator"
+        },
+        {
+          "text": "yard",
+          "startMs": 68399,
+          "endMs": 68913,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 69823,
+          "endMs": 69955,
+          "role": "narrator"
+        },
+        {
+          "text": "servants",
+          "startMs": 69968,
+          "endMs": 70535,
+          "role": "narrator"
+        },
+        {
+          "text": "were",
+          "startMs": 70548,
+          "endMs": 70680,
+          "role": "narrator"
+        },
+        {
+          "text": "busy",
+          "startMs": 70693,
+          "endMs": 71049,
+          "role": "narrator"
+        },
+        {
+          "text": "with",
+          "startMs": 71062,
+          "endMs": 71207,
+          "role": "narrator"
+        },
+        {
+          "text": "their",
+          "startMs": 71220,
+          "endMs": 71352,
+          "role": "narrator"
+        },
+        {
+          "text": "work",
+          "startMs": 71365,
+          "endMs": 71932,
+          "role": "narrator"
+        },
+        {
+          "text": "Then",
+          "startMs": 72841,
+          "endMs": 73065,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 73078,
+          "endMs": 73184,
+          "role": "narrator"
+        },
+        {
+          "text": "merchant",
+          "startMs": 73197,
+          "endMs": 73737,
+          "role": "narrator"
+        },
+        {
+          "text": "heard",
+          "startMs": 73750,
+          "endMs": 74054,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 74067,
+          "endMs": 74172,
+          "role": "narrator"
+        },
+        {
+          "text": "Bull",
+          "startMs": 74186,
+          "endMs": 74449,
+          "role": "narrator"
+        },
+        {
+          "text": "speak",
+          "startMs": 74463,
+          "endMs": 75002,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "“Good day, Father of Waking,” said the Bull to the Ass. “You rest, and people wait on you. Your stall is swept and sprinkled with water. Your food is clean barley, and your drink is fresh from the spring. I am led out in the dark. They put the yoke on me, and I pull the plough from morning until evening. I come home tired, and they shut me in with beans and straw. You sleep while I work. You eat your fill while I am still hungry. It is not fair.”",
+      "startChar": 1019,
+      "endChar": 1465,
+      "startMs": 76033,
+      "endMs": 109624,
+      "words": [
+        {
+          "text": "Good",
+          "startMs": 76033,
+          "endMs": 76285,
+          "role": "bull"
+        },
+        {
+          "text": "day",
+          "startMs": 76298,
+          "endMs": 76590,
+          "role": "bull"
+        },
+        {
+          "text": "Father",
+          "startMs": 76776,
+          "endMs": 77147,
+          "role": "bull"
+        },
+        {
+          "text": "of",
+          "startMs": 77161,
+          "endMs": 77253,
+          "role": "bull"
+        },
+        {
+          "text": "Waking",
+          "startMs": 77266,
+          "endMs": 77810,
+          "role": "bull"
+        },
+        {
+          "text": "said",
+          "startMs": 78839,
+          "endMs": 79117,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 79132,
+          "endMs": 79238,
+          "role": "narrator"
+        },
+        {
+          "text": "Bull",
+          "startMs": 79251,
+          "endMs": 79503,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 79516,
+          "endMs": 79622,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 79636,
+          "endMs": 79796,
+          "role": "narrator"
+        },
+        {
+          "text": "Ass",
+          "startMs": 79809,
+          "endMs": 80247,
+          "role": "narrator"
+        },
+        {
+          "text": "You",
+          "startMs": 81284,
+          "endMs": 81429,
+          "role": "bull"
+        },
+        {
+          "text": "rest",
+          "startMs": 81442,
+          "endMs": 81864,
+          "role": "bull"
+        },
+        {
+          "text": "and",
+          "startMs": 82088,
+          "endMs": 82167,
+          "role": "bull"
+        },
+        {
+          "text": "people",
+          "startMs": 82180,
+          "endMs": 82522,
+          "role": "bull"
+        },
+        {
+          "text": "wait",
+          "startMs": 82535,
+          "endMs": 82811,
+          "role": "bull"
+        },
+        {
+          "text": "on",
+          "startMs": 82825,
+          "endMs": 82969,
+          "role": "bull"
+        },
+        {
+          "text": "you",
+          "startMs": 82983,
+          "endMs": 83299,
+          "role": "bull"
+        },
+        {
+          "text": "Your",
+          "startMs": 84223,
+          "endMs": 84433,
+          "role": "bull"
+        },
+        {
+          "text": "stall",
+          "startMs": 84447,
+          "endMs": 84842,
+          "role": "bull"
+        },
+        {
+          "text": "is",
+          "startMs": 84856,
+          "endMs": 84987,
+          "role": "bull"
+        },
+        {
+          "text": "swept",
+          "startMs": 85000,
+          "endMs": 85356,
+          "role": "bull"
+        },
+        {
+          "text": "and",
+          "startMs": 85369,
+          "endMs": 85474,
+          "role": "bull"
+        },
+        {
+          "text": "sprinkled",
+          "startMs": 85487,
+          "endMs": 86001,
+          "role": "bull"
+        },
+        {
+          "text": "with",
+          "startMs": 86014,
+          "endMs": 86172,
+          "role": "bull"
+        },
+        {
+          "text": "water",
+          "startMs": 86186,
+          "endMs": 86712,
+          "role": "bull"
+        },
+        {
+          "text": "Your",
+          "startMs": 87634,
+          "endMs": 87844,
+          "role": "bull"
+        },
+        {
+          "text": "food",
+          "startMs": 87858,
+          "endMs": 88147,
+          "role": "bull"
+        },
+        {
+          "text": "is",
+          "startMs": 88160,
+          "endMs": 88292,
+          "role": "bull"
+        },
+        {
+          "text": "clean",
+          "startMs": 88305,
+          "endMs": 88622,
+          "role": "bull"
+        },
+        {
+          "text": "barley",
+          "startMs": 88635,
+          "endMs": 89056,
+          "role": "bull"
+        },
+        {
+          "text": "and",
+          "startMs": 89280,
+          "endMs": 89359,
+          "role": "bull"
+        },
+        {
+          "text": "your",
+          "startMs": 89372,
+          "endMs": 89543,
+          "role": "bull"
+        },
+        {
+          "text": "drink",
+          "startMs": 89556,
+          "endMs": 89873,
+          "role": "bull"
+        },
+        {
+          "text": "is",
+          "startMs": 89886,
+          "endMs": 90017,
+          "role": "bull"
+        },
+        {
+          "text": "fresh",
+          "startMs": 90031,
+          "endMs": 90360,
+          "role": "bull"
+        },
+        {
+          "text": "from",
+          "startMs": 90373,
+          "endMs": 90531,
+          "role": "bull"
+        },
+        {
+          "text": "the",
+          "startMs": 90544,
+          "endMs": 90636,
+          "role": "bull"
+        },
+        {
+          "text": "spring",
+          "startMs": 90649,
+          "endMs": 91162,
+          "role": "bull"
+        },
+        {
+          "text": "I",
+          "startMs": 92071,
+          "endMs": 92216,
+          "role": "bull"
+        },
+        {
+          "text": "am",
+          "startMs": 92229,
+          "endMs": 92400,
+          "role": "bull"
+        },
+        {
+          "text": "led",
+          "startMs": 92413,
+          "endMs": 92638,
+          "role": "bull"
+        },
+        {
+          "text": "out",
+          "startMs": 92651,
+          "endMs": 92862,
+          "role": "bull"
+        },
+        {
+          "text": "in",
+          "startMs": 92875,
+          "endMs": 92967,
+          "role": "bull"
+        },
+        {
+          "text": "the",
+          "startMs": 92980,
+          "endMs": 93072,
+          "role": "bull"
+        },
+        {
+          "text": "dark",
+          "startMs": 93085,
+          "endMs": 93585,
+          "role": "bull"
+        },
+        {
+          "text": "They",
+          "startMs": 94494,
+          "endMs": 94639,
+          "role": "bull"
+        },
+        {
+          "text": "put",
+          "startMs": 94652,
+          "endMs": 94836,
+          "role": "bull"
+        },
+        {
+          "text": "the",
+          "startMs": 94849,
+          "endMs": 94942,
+          "role": "bull"
+        },
+        {
+          "text": "yoke",
+          "startMs": 94955,
+          "endMs": 95232,
+          "role": "bull"
+        },
+        {
+          "text": "on",
+          "startMs": 95245,
+          "endMs": 95403,
+          "role": "bull"
+        },
+        {
+          "text": "me",
+          "startMs": 95416,
+          "endMs": 95614,
+          "role": "bull"
+        },
+        {
+          "text": "and",
+          "startMs": 95824,
+          "endMs": 95903,
+          "role": "bull"
+        },
+        {
+          "text": "I",
+          "startMs": 95916,
+          "endMs": 96008,
+          "role": "bull"
+        },
+        {
+          "text": "pull",
+          "startMs": 96021,
+          "endMs": 96245,
+          "role": "bull"
+        },
+        {
+          "text": "the",
+          "startMs": 96258,
+          "endMs": 96364,
+          "role": "bull"
+        },
+        {
+          "text": "plough",
+          "startMs": 96377,
+          "endMs": 96693,
+          "role": "bull"
+        },
+        {
+          "text": "from",
+          "startMs": 96707,
+          "endMs": 96904,
+          "role": "bull"
+        },
+        {
+          "text": "morning",
+          "startMs": 96917,
+          "endMs": 97299,
+          "role": "bull"
+        },
+        {
+          "text": "until",
+          "startMs": 97312,
+          "endMs": 97615,
+          "role": "bull"
+        },
+        {
+          "text": "evening",
+          "startMs": 97628,
+          "endMs": 98089,
+          "role": "bull"
+        },
+        {
+          "text": "I",
+          "startMs": 98997,
+          "endMs": 99116,
+          "role": "bull"
+        },
+        {
+          "text": "come",
+          "startMs": 99129,
+          "endMs": 99353,
+          "role": "bull"
+        },
+        {
+          "text": "home",
+          "startMs": 99367,
+          "endMs": 99630,
+          "role": "bull"
+        },
+        {
+          "text": "tired",
+          "startMs": 99643,
+          "endMs": 100103,
+          "role": "bull"
+        },
+        {
+          "text": "and",
+          "startMs": 100288,
+          "endMs": 100367,
+          "role": "bull"
+        },
+        {
+          "text": "they",
+          "startMs": 100380,
+          "endMs": 100511,
+          "role": "bull"
+        },
+        {
+          "text": "shut",
+          "startMs": 100524,
+          "endMs": 100802,
+          "role": "bull"
+        },
+        {
+          "text": "me",
+          "startMs": 100815,
+          "endMs": 100933,
+          "role": "bull"
+        },
+        {
+          "text": "in",
+          "startMs": 100947,
+          "endMs": 101065,
+          "role": "bull"
+        },
+        {
+          "text": "with",
+          "startMs": 101078,
+          "endMs": 101236,
+          "role": "bull"
+        },
+        {
+          "text": "beans",
+          "startMs": 101249,
+          "endMs": 101631,
+          "role": "bull"
+        },
+        {
+          "text": "and",
+          "startMs": 101644,
+          "endMs": 101749,
+          "role": "bull"
+        },
+        {
+          "text": "straw",
+          "startMs": 101762,
+          "endMs": 102342,
+          "role": "bull"
+        },
+        {
+          "text": "You",
+          "startMs": 103251,
+          "endMs": 103422,
+          "role": "bull"
+        },
+        {
+          "text": "sleep",
+          "startMs": 103435,
+          "endMs": 103725,
+          "role": "bull"
+        },
+        {
+          "text": "while",
+          "startMs": 103738,
+          "endMs": 104001,
+          "role": "bull"
+        },
+        {
+          "text": "I",
+          "startMs": 104014,
+          "endMs": 104133,
+          "role": "bull"
+        },
+        {
+          "text": "work",
+          "startMs": 104146,
+          "endMs": 104673,
+          "role": "bull"
+        },
+        {
+          "text": "You",
+          "startMs": 105594,
+          "endMs": 105778,
+          "role": "bull"
+        },
+        {
+          "text": "eat",
+          "startMs": 105792,
+          "endMs": 105951,
+          "role": "bull"
+        },
+        {
+          "text": "your",
+          "startMs": 105964,
+          "endMs": 106082,
+          "role": "bull"
+        },
+        {
+          "text": "fill",
+          "startMs": 106095,
+          "endMs": 106424,
+          "role": "bull"
+        },
+        {
+          "text": "while",
+          "startMs": 106437,
+          "endMs": 106674,
+          "role": "bull"
+        },
+        {
+          "text": "I",
+          "startMs": 106687,
+          "endMs": 106779,
+          "role": "bull"
+        },
+        {
+          "text": "am",
+          "startMs": 106793,
+          "endMs": 106911,
+          "role": "bull"
+        },
+        {
+          "text": "still",
+          "startMs": 106924,
+          "endMs": 107254,
+          "role": "bull"
+        },
+        {
+          "text": "hungry",
+          "startMs": 107267,
+          "endMs": 107728,
+          "role": "bull"
+        },
+        {
+          "text": "It",
+          "startMs": 108650,
+          "endMs": 108795,
+          "role": "bull"
+        },
+        {
+          "text": "is",
+          "startMs": 108808,
+          "endMs": 108939,
+          "role": "bull"
+        },
+        {
+          "text": "not",
+          "startMs": 108953,
+          "endMs": 109189,
+          "role": "bull"
+        },
+        {
+          "text": "fair",
+          "startMs": 109203,
+          "endMs": 109624,
+          "role": "bull"
+        }
+      ]
+    },
+    {
+      "text": "The Ass turned his long ears towards the Bull. “O Broad-o’-Brow,” he said, “you work too hard, and you never think. When they bring you out, lie down. If they lift you up, lie down again. When they bring your beans, sniff them and leave them. Pretend you are ill for a day or two, and you will have a rest, just as I do.”",
+      "startChar": 1466,
+      "endChar": 1783,
+      "startMs": 110635,
+      "endMs": 135538,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 110635,
+          "endMs": 110820,
+          "role": "narrator"
+        },
+        {
+          "text": "Ass",
+          "startMs": 110834,
+          "endMs": 111071,
+          "role": "narrator"
+        },
+        {
+          "text": "turned",
+          "startMs": 111085,
+          "endMs": 111442,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 111455,
+          "endMs": 111614,
+          "role": "narrator"
+        },
+        {
+          "text": "long",
+          "startMs": 111627,
+          "endMs": 111932,
+          "role": "narrator"
+        },
+        {
+          "text": "ears",
+          "startMs": 111945,
+          "endMs": 112236,
+          "role": "narrator"
+        },
+        {
+          "text": "towards",
+          "startMs": 112249,
+          "endMs": 112713,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 112726,
+          "endMs": 112832,
+          "role": "narrator"
+        },
+        {
+          "text": "Bull",
+          "startMs": 112846,
+          "endMs": 113308,
+          "role": "narrator"
+        },
+        {
+          "text": "O",
+          "startMs": 114353,
+          "endMs": 114526,
+          "role": "ass"
+        },
+        {
+          "text": "Broad-o’-Brow",
+          "startMs": 114539,
+          "endMs": 115430,
+          "role": "ass"
+        },
+        {
+          "text": "he",
+          "startMs": 116463,
+          "endMs": 116623,
+          "role": "narrator"
+        },
+        {
+          "text": "said",
+          "startMs": 116636,
+          "endMs": 117062,
+          "role": "narrator"
+        },
+        {
+          "text": "you",
+          "startMs": 118356,
+          "endMs": 118475,
+          "role": "ass"
+        },
+        {
+          "text": "work",
+          "startMs": 118488,
+          "endMs": 118778,
+          "role": "ass"
+        },
+        {
+          "text": "too",
+          "startMs": 118791,
+          "endMs": 119015,
+          "role": "ass"
+        },
+        {
+          "text": "hard",
+          "startMs": 119028,
+          "endMs": 119449,
+          "role": "ass"
+        },
+        {
+          "text": "and",
+          "startMs": 119661,
+          "endMs": 119727,
+          "role": "ass"
+        },
+        {
+          "text": "you",
+          "startMs": 119740,
+          "endMs": 119858,
+          "role": "ass"
+        },
+        {
+          "text": "never",
+          "startMs": 119871,
+          "endMs": 120148,
+          "role": "ass"
+        },
+        {
+          "text": "think",
+          "startMs": 120161,
+          "endMs": 120596,
+          "role": "ass"
+        },
+        {
+          "text": "When",
+          "startMs": 121521,
+          "endMs": 121731,
+          "role": "ass"
+        },
+        {
+          "text": "they",
+          "startMs": 121744,
+          "endMs": 121850,
+          "role": "ass"
+        },
+        {
+          "text": "bring",
+          "startMs": 121863,
+          "endMs": 122114,
+          "role": "ass"
+        },
+        {
+          "text": "you",
+          "startMs": 122127,
+          "endMs": 122285,
+          "role": "ass"
+        },
+        {
+          "text": "out",
+          "startMs": 122298,
+          "endMs": 122574,
+          "role": "ass"
+        },
+        {
+          "text": "lie",
+          "startMs": 122785,
+          "endMs": 123036,
+          "role": "ass"
+        },
+        {
+          "text": "down",
+          "startMs": 123049,
+          "endMs": 123549,
+          "role": "ass"
+        },
+        {
+          "text": "If",
+          "startMs": 124472,
+          "endMs": 124617,
+          "role": "ass"
+        },
+        {
+          "text": "they",
+          "startMs": 124630,
+          "endMs": 124748,
+          "role": "ass"
+        },
+        {
+          "text": "lift",
+          "startMs": 124762,
+          "endMs": 125051,
+          "role": "ass"
+        },
+        {
+          "text": "you",
+          "startMs": 125064,
+          "endMs": 125222,
+          "role": "ass"
+        },
+        {
+          "text": "up",
+          "startMs": 125235,
+          "endMs": 125434,
+          "role": "ass"
+        },
+        {
+          "text": "lie",
+          "startMs": 125670,
+          "endMs": 125868,
+          "role": "ass"
+        },
+        {
+          "text": "down",
+          "startMs": 125881,
+          "endMs": 126198,
+          "role": "ass"
+        },
+        {
+          "text": "again",
+          "startMs": 126211,
+          "endMs": 126685,
+          "role": "ass"
+        },
+        {
+          "text": "When",
+          "startMs": 127593,
+          "endMs": 127805,
+          "role": "ass"
+        },
+        {
+          "text": "they",
+          "startMs": 127818,
+          "endMs": 127937,
+          "role": "ass"
+        },
+        {
+          "text": "bring",
+          "startMs": 127950,
+          "endMs": 128200,
+          "role": "ass"
+        },
+        {
+          "text": "your",
+          "startMs": 128213,
+          "endMs": 128410,
+          "role": "ass"
+        },
+        {
+          "text": "beans",
+          "startMs": 128423,
+          "endMs": 128885,
+          "role": "ass"
+        },
+        {
+          "text": "sniff",
+          "startMs": 129069,
+          "endMs": 129398,
+          "role": "ass"
+        },
+        {
+          "text": "them",
+          "startMs": 129411,
+          "endMs": 129583,
+          "role": "ass"
+        },
+        {
+          "text": "and",
+          "startMs": 129596,
+          "endMs": 129689,
+          "role": "ass"
+        },
+        {
+          "text": "leave",
+          "startMs": 129702,
+          "endMs": 129991,
+          "role": "ass"
+        },
+        {
+          "text": "them",
+          "startMs": 130004,
+          "endMs": 130268,
+          "role": "ass"
+        },
+        {
+          "text": "Pretend",
+          "startMs": 131177,
+          "endMs": 131559,
+          "role": "ass"
+        },
+        {
+          "text": "you",
+          "startMs": 131572,
+          "endMs": 131691,
+          "role": "ass"
+        },
+        {
+          "text": "are",
+          "startMs": 131704,
+          "endMs": 131862,
+          "role": "ass"
+        },
+        {
+          "text": "ill",
+          "startMs": 131875,
+          "endMs": 132099,
+          "role": "ass"
+        },
+        {
+          "text": "for",
+          "startMs": 132113,
+          "endMs": 132257,
+          "role": "ass"
+        },
+        {
+          "text": "a",
+          "startMs": 132271,
+          "endMs": 132336,
+          "role": "ass"
+        },
+        {
+          "text": "day",
+          "startMs": 132349,
+          "endMs": 132586,
+          "role": "ass"
+        },
+        {
+          "text": "or",
+          "startMs": 132599,
+          "endMs": 132745,
+          "role": "ass"
+        },
+        {
+          "text": "two",
+          "startMs": 132758,
+          "endMs": 133127,
+          "role": "ass"
+        },
+        {
+          "text": "and",
+          "startMs": 133350,
+          "endMs": 133429,
+          "role": "ass"
+        },
+        {
+          "text": "you",
+          "startMs": 133443,
+          "endMs": 133548,
+          "role": "ass"
+        },
+        {
+          "text": "will",
+          "startMs": 133562,
+          "endMs": 133720,
+          "role": "ass"
+        },
+        {
+          "text": "have",
+          "startMs": 133733,
+          "endMs": 133891,
+          "role": "ass"
+        },
+        {
+          "text": "a",
+          "startMs": 133904,
+          "endMs": 133957,
+          "role": "ass"
+        },
+        {
+          "text": "rest",
+          "startMs": 133970,
+          "endMs": 134431,
+          "role": "ass"
+        },
+        {
+          "text": "just",
+          "startMs": 134616,
+          "endMs": 134879,
+          "role": "ass"
+        },
+        {
+          "text": "as",
+          "startMs": 134892,
+          "endMs": 134997,
+          "role": "ass"
+        },
+        {
+          "text": "I",
+          "startMs": 135010,
+          "endMs": 135116,
+          "role": "ass"
+        },
+        {
+          "text": "do",
+          "startMs": 135129,
+          "endMs": 135538,
+          "role": "ass"
+        }
+      ]
+    },
+    {
+      "text": "The Bull thanked him. “You are a true friend,” he said. “Tomorrow I will do as you say.”",
+      "startChar": 1784,
+      "endChar": 1868,
+      "startMs": 136547,
+      "endMs": 144862,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 136547,
+          "endMs": 136706,
+          "role": "narrator"
+        },
+        {
+          "text": "Bull",
+          "startMs": 136720,
+          "endMs": 137026,
+          "role": "narrator"
+        },
+        {
+          "text": "thanked",
+          "startMs": 137039,
+          "endMs": 137451,
+          "role": "narrator"
+        },
+        {
+          "text": "him",
+          "startMs": 137464,
+          "endMs": 137835,
+          "role": "narrator"
+        },
+        {
+          "text": "You",
+          "startMs": 138873,
+          "endMs": 139086,
+          "role": "bull"
+        },
+        {
+          "text": "are",
+          "startMs": 139099,
+          "endMs": 139205,
+          "role": "bull"
+        },
+        {
+          "text": "a",
+          "startMs": 139218,
+          "endMs": 139298,
+          "role": "bull"
+        },
+        {
+          "text": "true",
+          "startMs": 139311,
+          "endMs": 139591,
+          "role": "bull"
+        },
+        {
+          "text": "friend",
+          "startMs": 139604,
+          "endMs": 140122,
+          "role": "bull"
+        },
+        {
+          "text": "he",
+          "startMs": 141151,
+          "endMs": 141311,
+          "role": "narrator"
+        },
+        {
+          "text": "said",
+          "startMs": 141324,
+          "endMs": 141750,
+          "role": "narrator"
+        },
+        {
+          "text": "Tomorrow",
+          "startMs": 143045,
+          "endMs": 143496,
+          "role": "bull"
+        },
+        {
+          "text": "I",
+          "startMs": 143509,
+          "endMs": 143615,
+          "role": "bull"
+        },
+        {
+          "text": "will",
+          "startMs": 143628,
+          "endMs": 143827,
+          "role": "bull"
+        },
+        {
+          "text": "do",
+          "startMs": 143841,
+          "endMs": 144079,
+          "role": "bull"
+        },
+        {
+          "text": "as",
+          "startMs": 144093,
+          "endMs": 144199,
+          "role": "bull"
+        },
+        {
+          "text": "you",
+          "startMs": 144212,
+          "endMs": 144358,
+          "role": "bull"
+        },
+        {
+          "text": "say",
+          "startMs": 144371,
+          "endMs": 144862,
+          "role": "bull"
+        }
+      ]
+    },
+    {
+      "text": "The merchant understood every word. He sat very still, startled and amused, and he did not let the animals see that he had heard them. He watched the Bull sigh and the Ass settle down in the clean straw, as if the talk had been nothing more than a neighbourly chat.",
+      "startChar": 1869,
+      "endChar": 2134,
+      "startMs": 145897,
+      "endMs": 162461,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 145897,
+          "endMs": 146042,
+          "role": "narrator"
+        },
+        {
+          "text": "merchant",
+          "startMs": 146055,
+          "endMs": 146635,
+          "role": "narrator"
+        },
+        {
+          "text": "understood",
+          "startMs": 146648,
+          "endMs": 147228,
+          "role": "narrator"
+        },
+        {
+          "text": "every",
+          "startMs": 147242,
+          "endMs": 147571,
+          "role": "narrator"
+        },
+        {
+          "text": "word",
+          "startMs": 147584,
+          "endMs": 148032,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 148944,
+          "endMs": 149089,
+          "role": "narrator"
+        },
+        {
+          "text": "sat",
+          "startMs": 149102,
+          "endMs": 149392,
+          "role": "narrator"
+        },
+        {
+          "text": "very",
+          "startMs": 149406,
+          "endMs": 149722,
+          "role": "narrator"
+        },
+        {
+          "text": "still",
+          "startMs": 149735,
+          "endMs": 150182,
+          "role": "narrator"
+        },
+        {
+          "text": "startled",
+          "startMs": 150341,
+          "endMs": 150946,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 150959,
+          "endMs": 151066,
+          "role": "narrator"
+        },
+        {
+          "text": "amused",
+          "startMs": 151079,
+          "endMs": 151684,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 151922,
+          "endMs": 152053,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 152067,
+          "endMs": 152185,
+          "role": "narrator"
+        },
+        {
+          "text": "did",
+          "startMs": 152198,
+          "endMs": 152382,
+          "role": "narrator"
+        },
+        {
+          "text": "not",
+          "startMs": 152396,
+          "endMs": 152620,
+          "role": "narrator"
+        },
+        {
+          "text": "let",
+          "startMs": 152633,
+          "endMs": 152844,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 152857,
+          "endMs": 153002,
+          "role": "narrator"
+        },
+        {
+          "text": "animals",
+          "startMs": 153015,
+          "endMs": 153529,
+          "role": "narrator"
+        },
+        {
+          "text": "see",
+          "startMs": 153542,
+          "endMs": 153779,
+          "role": "narrator"
+        },
+        {
+          "text": "that",
+          "startMs": 153792,
+          "endMs": 153977,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 153990,
+          "endMs": 154161,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 154174,
+          "endMs": 154320,
+          "role": "narrator"
+        },
+        {
+          "text": "heard",
+          "startMs": 154333,
+          "endMs": 154662,
+          "role": "narrator"
+        },
+        {
+          "text": "them",
+          "startMs": 154675,
+          "endMs": 155018,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 155927,
+          "endMs": 156085,
+          "role": "narrator"
+        },
+        {
+          "text": "watched",
+          "startMs": 156098,
+          "endMs": 156427,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 156440,
+          "endMs": 156545,
+          "role": "narrator"
+        },
+        {
+          "text": "Bull",
+          "startMs": 156559,
+          "endMs": 156810,
+          "role": "narrator"
+        },
+        {
+          "text": "sigh",
+          "startMs": 156823,
+          "endMs": 157112,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 157125,
+          "endMs": 157231,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 157244,
+          "endMs": 157349,
+          "role": "narrator"
+        },
+        {
+          "text": "Ass",
+          "startMs": 157362,
+          "endMs": 157468,
+          "role": "narrator"
+        },
+        {
+          "text": "settle",
+          "startMs": 157482,
+          "endMs": 157863,
+          "role": "narrator"
+        },
+        {
+          "text": "down",
+          "startMs": 157876,
+          "endMs": 158153,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 158166,
+          "endMs": 158259,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 158272,
+          "endMs": 158364,
+          "role": "narrator"
+        },
+        {
+          "text": "clean",
+          "startMs": 158377,
+          "endMs": 158667,
+          "role": "narrator"
+        },
+        {
+          "text": "straw",
+          "startMs": 158680,
+          "endMs": 159141,
+          "role": "narrator"
+        },
+        {
+          "text": "as",
+          "startMs": 159444,
+          "endMs": 159589,
+          "role": "narrator"
+        },
+        {
+          "text": "if",
+          "startMs": 159602,
+          "endMs": 159760,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 159773,
+          "endMs": 159892,
+          "role": "narrator"
+        },
+        {
+          "text": "talk",
+          "startMs": 159906,
+          "endMs": 160221,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 160235,
+          "endMs": 160353,
+          "role": "narrator"
+        },
+        {
+          "text": "been",
+          "startMs": 160366,
+          "endMs": 160537,
+          "role": "narrator"
+        },
+        {
+          "text": "nothing",
+          "startMs": 160550,
+          "endMs": 160972,
+          "role": "narrator"
+        },
+        {
+          "text": "more",
+          "startMs": 160986,
+          "endMs": 161170,
+          "role": "narrator"
+        },
+        {
+          "text": "than",
+          "startMs": 161183,
+          "endMs": 161354,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 161367,
+          "endMs": 161421,
+          "role": "narrator"
+        },
+        {
+          "text": "neighbourly",
+          "startMs": 161434,
+          "endMs": 161908,
+          "role": "narrator"
+        },
+        {
+          "text": "chat",
+          "startMs": 161921,
+          "endMs": 162461,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "Next morning the farm hand led the Bull to the field and set the yoke on his neck. The Bull lay down at once. The ploughman scolded and tugged, but the Bull would not pull. He lay in the dust and blinked at the sky. At last they led him home. He left his food and lay still all night. The next morning the farm hand told the merchant that the Bull was ill.",
+      "startChar": 2135,
+      "endChar": 2491,
+      "startMs": 163488,
+      "endMs": 189235,
+      "words": [
+        {
+          "text": "Next",
+          "startMs": 163488,
+          "endMs": 163896,
+          "role": "narrator"
+        },
+        {
+          "text": "morning",
+          "startMs": 163909,
+          "endMs": 164226,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 164239,
+          "endMs": 164344,
+          "role": "narrator"
+        },
+        {
+          "text": "farm",
+          "startMs": 164358,
+          "endMs": 164726,
+          "role": "narrator"
+        },
+        {
+          "text": "hand",
+          "startMs": 164739,
+          "endMs": 165068,
+          "role": "narrator"
+        },
+        {
+          "text": "led",
+          "startMs": 165081,
+          "endMs": 165319,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 165332,
+          "endMs": 165424,
+          "role": "narrator"
+        },
+        {
+          "text": "Bull",
+          "startMs": 165438,
+          "endMs": 165701,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 165714,
+          "endMs": 165832,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 165845,
+          "endMs": 165964,
+          "role": "narrator"
+        },
+        {
+          "text": "field",
+          "startMs": 165977,
+          "endMs": 166398,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 166411,
+          "endMs": 166557,
+          "role": "narrator"
+        },
+        {
+          "text": "set",
+          "startMs": 166570,
+          "endMs": 166860,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 166873,
+          "endMs": 166978,
+          "role": "narrator"
+        },
+        {
+          "text": "yoke",
+          "startMs": 166991,
+          "endMs": 167333,
+          "role": "narrator"
+        },
+        {
+          "text": "on",
+          "startMs": 167346,
+          "endMs": 167478,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 167491,
+          "endMs": 167663,
+          "role": "narrator"
+        },
+        {
+          "text": "neck",
+          "startMs": 167676,
+          "endMs": 168097,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 169022,
+          "endMs": 169180,
+          "role": "narrator"
+        },
+        {
+          "text": "Bull",
+          "startMs": 169193,
+          "endMs": 169469,
+          "role": "narrator"
+        },
+        {
+          "text": "lay",
+          "startMs": 169483,
+          "endMs": 169680,
+          "role": "narrator"
+        },
+        {
+          "text": "down",
+          "startMs": 169693,
+          "endMs": 170048,
+          "role": "narrator"
+        },
+        {
+          "text": "at",
+          "startMs": 170062,
+          "endMs": 170181,
+          "role": "narrator"
+        },
+        {
+          "text": "once",
+          "startMs": 170194,
+          "endMs": 170747,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 171656,
+          "endMs": 171787,
+          "role": "narrator"
+        },
+        {
+          "text": "ploughman",
+          "startMs": 171800,
+          "endMs": 172274,
+          "role": "narrator"
+        },
+        {
+          "text": "scolded",
+          "startMs": 172287,
+          "endMs": 172867,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 172880,
+          "endMs": 173051,
+          "role": "narrator"
+        },
+        {
+          "text": "tugged",
+          "startMs": 173065,
+          "endMs": 173512,
+          "role": "narrator"
+        },
+        {
+          "text": "but",
+          "startMs": 173763,
+          "endMs": 173908,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 173921,
+          "endMs": 174026,
+          "role": "narrator"
+        },
+        {
+          "text": "Bull",
+          "startMs": 174039,
+          "endMs": 174342,
+          "role": "narrator"
+        },
+        {
+          "text": "would",
+          "startMs": 174355,
+          "endMs": 174526,
+          "role": "narrator"
+        },
+        {
+          "text": "not",
+          "startMs": 174539,
+          "endMs": 174802,
+          "role": "narrator"
+        },
+        {
+          "text": "pull",
+          "startMs": 174816,
+          "endMs": 175224,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 176132,
+          "endMs": 176318,
+          "role": "narrator"
+        },
+        {
+          "text": "lay",
+          "startMs": 176331,
+          "endMs": 176554,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 176568,
+          "endMs": 176699,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 176712,
+          "endMs": 176831,
+          "role": "narrator"
+        },
+        {
+          "text": "dust",
+          "startMs": 176844,
+          "endMs": 177212,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 177225,
+          "endMs": 177357,
+          "role": "narrator"
+        },
+        {
+          "text": "blinked",
+          "startMs": 177370,
+          "endMs": 177779,
+          "role": "narrator"
+        },
+        {
+          "text": "at",
+          "startMs": 177792,
+          "endMs": 177871,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 177884,
+          "endMs": 177976,
+          "role": "narrator"
+        },
+        {
+          "text": "sky",
+          "startMs": 177990,
+          "endMs": 178555,
+          "role": "narrator"
+        },
+        {
+          "text": "At",
+          "startMs": 179477,
+          "endMs": 179648,
+          "role": "narrator"
+        },
+        {
+          "text": "last",
+          "startMs": 179662,
+          "endMs": 180097,
+          "role": "narrator"
+        },
+        {
+          "text": "they",
+          "startMs": 180110,
+          "endMs": 180228,
+          "role": "narrator"
+        },
+        {
+          "text": "led",
+          "startMs": 180242,
+          "endMs": 180478,
+          "role": "narrator"
+        },
+        {
+          "text": "him",
+          "startMs": 180492,
+          "endMs": 180650,
+          "role": "narrator"
+        },
+        {
+          "text": "home",
+          "startMs": 180663,
+          "endMs": 181124,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 182045,
+          "endMs": 182203,
+          "role": "narrator"
+        },
+        {
+          "text": "left",
+          "startMs": 182216,
+          "endMs": 182507,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 182520,
+          "endMs": 182704,
+          "role": "narrator"
+        },
+        {
+          "text": "food",
+          "startMs": 182717,
+          "endMs": 183033,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 183046,
+          "endMs": 183165,
+          "role": "narrator"
+        },
+        {
+          "text": "lay",
+          "startMs": 183178,
+          "endMs": 183428,
+          "role": "narrator"
+        },
+        {
+          "text": "still",
+          "startMs": 183441,
+          "endMs": 183810,
+          "role": "narrator"
+        },
+        {
+          "text": "all",
+          "startMs": 183824,
+          "endMs": 183995,
+          "role": "narrator"
+        },
+        {
+          "text": "night",
+          "startMs": 184008,
+          "endMs": 184547,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 185456,
+          "endMs": 185588,
+          "role": "narrator"
+        },
+        {
+          "text": "next",
+          "startMs": 185601,
+          "endMs": 185983,
+          "role": "narrator"
+        },
+        {
+          "text": "morning",
+          "startMs": 185997,
+          "endMs": 186326,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 186339,
+          "endMs": 186444,
+          "role": "narrator"
+        },
+        {
+          "text": "farm",
+          "startMs": 186457,
+          "endMs": 186839,
+          "role": "narrator"
+        },
+        {
+          "text": "hand",
+          "startMs": 186852,
+          "endMs": 187142,
+          "role": "narrator"
+        },
+        {
+          "text": "told",
+          "startMs": 187156,
+          "endMs": 187419,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 187432,
+          "endMs": 187524,
+          "role": "narrator"
+        },
+        {
+          "text": "merchant",
+          "startMs": 187537,
+          "endMs": 188090,
+          "role": "narrator"
+        },
+        {
+          "text": "that",
+          "startMs": 188103,
+          "endMs": 188248,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 188261,
+          "endMs": 188380,
+          "role": "narrator"
+        },
+        {
+          "text": "Bull",
+          "startMs": 188393,
+          "endMs": 188670,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 188683,
+          "endMs": 188854,
+          "role": "narrator"
+        },
+        {
+          "text": "ill",
+          "startMs": 188867,
+          "endMs": 189235,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "The merchant knew better. He had heard the plan. “Then put the Ass to the plough,” he said, “and let the Bull rest today.”",
+      "startChar": 2492,
+      "endChar": 2610,
+      "startMs": 190270,
+      "endMs": 201078,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 190270,
+          "endMs": 190403,
+          "role": "narrator"
+        },
+        {
+          "text": "merchant",
+          "startMs": 190416,
+          "endMs": 190985,
+          "role": "narrator"
+        },
+        {
+          "text": "knew",
+          "startMs": 190998,
+          "endMs": 191249,
+          "role": "narrator"
+        },
+        {
+          "text": "better",
+          "startMs": 191262,
+          "endMs": 191777,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 192693,
+          "endMs": 192877,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 192891,
+          "endMs": 193036,
+          "role": "narrator"
+        },
+        {
+          "text": "heard",
+          "startMs": 193049,
+          "endMs": 193380,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 193393,
+          "endMs": 193485,
+          "role": "narrator"
+        },
+        {
+          "text": "plan",
+          "startMs": 193498,
+          "endMs": 194014,
+          "role": "narrator"
+        },
+        {
+          "text": "Then",
+          "startMs": 195045,
+          "endMs": 195231,
+          "role": "merchant"
+        },
+        {
+          "text": "put",
+          "startMs": 195245,
+          "endMs": 195430,
+          "role": "merchant"
+        },
+        {
+          "text": "the",
+          "startMs": 195443,
+          "endMs": 195576,
+          "role": "merchant"
+        },
+        {
+          "text": "Ass",
+          "startMs": 195590,
+          "endMs": 195788,
+          "role": "merchant"
+        },
+        {
+          "text": "to",
+          "startMs": 195802,
+          "endMs": 195894,
+          "role": "merchant"
+        },
+        {
+          "text": "the",
+          "startMs": 195908,
+          "endMs": 196028,
+          "role": "merchant"
+        },
+        {
+          "text": "plough",
+          "startMs": 196041,
+          "endMs": 196492,
+          "role": "merchant"
+        },
+        {
+          "text": "he",
+          "startMs": 197539,
+          "endMs": 197699,
+          "role": "narrator"
+        },
+        {
+          "text": "said",
+          "startMs": 197712,
+          "endMs": 198138,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 199433,
+          "endMs": 199579,
+          "role": "merchant"
+        },
+        {
+          "text": "let",
+          "startMs": 199592,
+          "endMs": 199805,
+          "role": "merchant"
+        },
+        {
+          "text": "the",
+          "startMs": 199818,
+          "endMs": 199924,
+          "role": "merchant"
+        },
+        {
+          "text": "Bull",
+          "startMs": 199937,
+          "endMs": 200229,
+          "role": "merchant"
+        },
+        {
+          "text": "rest",
+          "startMs": 200242,
+          "endMs": 200534,
+          "role": "merchant"
+        },
+        {
+          "text": "today",
+          "startMs": 200547,
+          "endMs": 201078,
+          "role": "merchant"
+        }
+      ]
+    },
+    {
+      "text": "All day the Ass pulled the plough. He was not used to it. The sun was hot, the field was long, and his legs ached. When evening came he could hardly walk back to the cow-house. The Bull had rested and eaten well. He stood up to greet the Ass.",
+      "startChar": 2611,
+      "endChar": 2853,
+      "startMs": 202118,
+      "endMs": 220760,
+      "words": [
+        {
+          "text": "All",
+          "startMs": 202118,
+          "endMs": 202355,
+          "role": "narrator"
+        },
+        {
+          "text": "day",
+          "startMs": 202368,
+          "endMs": 202593,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 202606,
+          "endMs": 202764,
+          "role": "narrator"
+        },
+        {
+          "text": "Ass",
+          "startMs": 202777,
+          "endMs": 203014,
+          "role": "narrator"
+        },
+        {
+          "text": "pulled",
+          "startMs": 203027,
+          "endMs": 203316,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 203330,
+          "endMs": 203423,
+          "role": "narrator"
+        },
+        {
+          "text": "plough",
+          "startMs": 203436,
+          "endMs": 203883,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 204808,
+          "endMs": 204953,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 204966,
+          "endMs": 205164,
+          "role": "narrator"
+        },
+        {
+          "text": "not",
+          "startMs": 205177,
+          "endMs": 205467,
+          "role": "narrator"
+        },
+        {
+          "text": "used",
+          "startMs": 205480,
+          "endMs": 205809,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 205822,
+          "endMs": 205941,
+          "role": "narrator"
+        },
+        {
+          "text": "it",
+          "startMs": 205954,
+          "endMs": 206297,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 207206,
+          "endMs": 207337,
+          "role": "narrator"
+        },
+        {
+          "text": "sun",
+          "startMs": 207350,
+          "endMs": 207627,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 207640,
+          "endMs": 207785,
+          "role": "narrator"
+        },
+        {
+          "text": "hot",
+          "startMs": 207798,
+          "endMs": 208220,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 208351,
+          "endMs": 208470,
+          "role": "narrator"
+        },
+        {
+          "text": "field",
+          "startMs": 208483,
+          "endMs": 208866,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 208879,
+          "endMs": 209050,
+          "role": "narrator"
+        },
+        {
+          "text": "long",
+          "startMs": 209063,
+          "endMs": 209497,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 209669,
+          "endMs": 209814,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 209827,
+          "endMs": 209998,
+          "role": "narrator"
+        },
+        {
+          "text": "legs",
+          "startMs": 210011,
+          "endMs": 210340,
+          "role": "narrator"
+        },
+        {
+          "text": "ached",
+          "startMs": 210353,
+          "endMs": 210841,
+          "role": "narrator"
+        },
+        {
+          "text": "When",
+          "startMs": 211763,
+          "endMs": 212000,
+          "role": "narrator"
+        },
+        {
+          "text": "evening",
+          "startMs": 212013,
+          "endMs": 212462,
+          "role": "narrator"
+        },
+        {
+          "text": "came",
+          "startMs": 212475,
+          "endMs": 212725,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 212738,
+          "endMs": 212883,
+          "role": "narrator"
+        },
+        {
+          "text": "could",
+          "startMs": 212896,
+          "endMs": 213054,
+          "role": "narrator"
+        },
+        {
+          "text": "hardly",
+          "startMs": 213067,
+          "endMs": 213476,
+          "role": "narrator"
+        },
+        {
+          "text": "walk",
+          "startMs": 213489,
+          "endMs": 213792,
+          "role": "narrator"
+        },
+        {
+          "text": "back",
+          "startMs": 213805,
+          "endMs": 214082,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 214095,
+          "endMs": 214201,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 214214,
+          "endMs": 214319,
+          "role": "narrator"
+        },
+        {
+          "text": "cow-house",
+          "startMs": 214332,
+          "endMs": 215109,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 216032,
+          "endMs": 216163,
+          "role": "narrator"
+        },
+        {
+          "text": "Bull",
+          "startMs": 216176,
+          "endMs": 216479,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 216492,
+          "endMs": 216650,
+          "role": "narrator"
+        },
+        {
+          "text": "rested",
+          "startMs": 216663,
+          "endMs": 217177,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 217190,
+          "endMs": 217322,
+          "role": "narrator"
+        },
+        {
+          "text": "eaten",
+          "startMs": 217335,
+          "endMs": 217705,
+          "role": "narrator"
+        },
+        {
+          "text": "well",
+          "startMs": 217718,
+          "endMs": 218165,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 219074,
+          "endMs": 219232,
+          "role": "narrator"
+        },
+        {
+          "text": "stood",
+          "startMs": 219245,
+          "endMs": 219509,
+          "role": "narrator"
+        },
+        {
+          "text": "up",
+          "startMs": 219522,
+          "endMs": 219693,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 219707,
+          "endMs": 219825,
+          "role": "narrator"
+        },
+        {
+          "text": "greet",
+          "startMs": 219838,
+          "endMs": 220154,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 220167,
+          "endMs": 220312,
+          "role": "narrator"
+        },
+        {
+          "text": "Ass",
+          "startMs": 220325,
+          "endMs": 220760,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "“Thank you, Father of Waking,” said the Bull. “I had a quiet day, and I ate in peace.”",
+      "startChar": 2854,
+      "endChar": 2936,
+      "startMs": 221773,
+      "endMs": 229160,
+      "words": [
+        {
+          "text": "Thank",
+          "startMs": 221773,
+          "endMs": 222038,
+          "role": "bull"
+        },
+        {
+          "text": "you",
+          "startMs": 222051,
+          "endMs": 222251,
+          "role": "bull"
+        },
+        {
+          "text": "Father",
+          "startMs": 222423,
+          "endMs": 222807,
+          "role": "bull"
+        },
+        {
+          "text": "of",
+          "startMs": 222821,
+          "endMs": 222914,
+          "role": "bull"
+        },
+        {
+          "text": "Waking",
+          "startMs": 222927,
+          "endMs": 223485,
+          "role": "bull"
+        },
+        {
+          "text": "said",
+          "startMs": 224507,
+          "endMs": 224814,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 224827,
+          "endMs": 224946,
+          "role": "narrator"
+        },
+        {
+          "text": "Bull",
+          "startMs": 224960,
+          "endMs": 225425,
+          "role": "narrator"
+        },
+        {
+          "text": "I",
+          "startMs": 226473,
+          "endMs": 226605,
+          "role": "bull"
+        },
+        {
+          "text": "had",
+          "startMs": 226618,
+          "endMs": 226790,
+          "role": "bull"
+        },
+        {
+          "text": "a",
+          "startMs": 226804,
+          "endMs": 226857,
+          "role": "bull"
+        },
+        {
+          "text": "quiet",
+          "startMs": 226870,
+          "endMs": 227293,
+          "role": "bull"
+        },
+        {
+          "text": "day",
+          "startMs": 227307,
+          "endMs": 227677,
+          "role": "bull"
+        },
+        {
+          "text": "and",
+          "startMs": 227968,
+          "endMs": 228074,
+          "role": "bull"
+        },
+        {
+          "text": "I",
+          "startMs": 228087,
+          "endMs": 228233,
+          "role": "bull"
+        },
+        {
+          "text": "ate",
+          "startMs": 228246,
+          "endMs": 228498,
+          "role": "bull"
+        },
+        {
+          "text": "in",
+          "startMs": 228511,
+          "endMs": 228643,
+          "role": "bull"
+        },
+        {
+          "text": "peace",
+          "startMs": 228657,
+          "endMs": 229160,
+          "role": "bull"
+        }
+      ]
+    },
+    {
+      "text": "The Ass was too tired and too cross to answer kindly. He thought, “My clever advice has put me in the Bull’s place. I must send him back to work, or I shall never rest again.”",
+      "startChar": 2937,
+      "endChar": 3110,
+      "startMs": 230190,
+      "endMs": 242820,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 230190,
+          "endMs": 230362,
+          "role": "narrator"
+        },
+        {
+          "text": "Ass",
+          "startMs": 230375,
+          "endMs": 230626,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 230640,
+          "endMs": 230812,
+          "role": "narrator"
+        },
+        {
+          "text": "too",
+          "startMs": 230825,
+          "endMs": 231063,
+          "role": "narrator"
+        },
+        {
+          "text": "tired",
+          "startMs": 231076,
+          "endMs": 231524,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 231537,
+          "endMs": 231657,
+          "role": "narrator"
+        },
+        {
+          "text": "too",
+          "startMs": 231670,
+          "endMs": 231921,
+          "role": "narrator"
+        },
+        {
+          "text": "cross",
+          "startMs": 231934,
+          "endMs": 232290,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 232303,
+          "endMs": 232410,
+          "role": "narrator"
+        },
+        {
+          "text": "answer",
+          "startMs": 232423,
+          "endMs": 232779,
+          "role": "narrator"
+        },
+        {
+          "text": "kindly",
+          "startMs": 232792,
+          "endMs": 233401,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 234327,
+          "endMs": 234486,
+          "role": "narrator"
+        },
+        {
+          "text": "thought",
+          "startMs": 234499,
+          "endMs": 234975,
+          "role": "narrator"
+        },
+        {
+          "text": "My",
+          "startMs": 235996,
+          "endMs": 236208,
+          "role": "ass"
+        },
+        {
+          "text": "clever",
+          "startMs": 236221,
+          "endMs": 236590,
+          "role": "ass"
+        },
+        {
+          "text": "advice",
+          "startMs": 236603,
+          "endMs": 237065,
+          "role": "ass"
+        },
+        {
+          "text": "has",
+          "startMs": 237078,
+          "endMs": 237224,
+          "role": "ass"
+        },
+        {
+          "text": "put",
+          "startMs": 237237,
+          "endMs": 237434,
+          "role": "ass"
+        },
+        {
+          "text": "me",
+          "startMs": 237448,
+          "endMs": 237580,
+          "role": "ass"
+        },
+        {
+          "text": "in",
+          "startMs": 237593,
+          "endMs": 237685,
+          "role": "ass"
+        },
+        {
+          "text": "the",
+          "startMs": 237699,
+          "endMs": 237777,
+          "role": "ass"
+        },
+        {
+          "text": "Bull’s",
+          "startMs": 237791,
+          "endMs": 238134,
+          "role": "ass"
+        },
+        {
+          "text": "place",
+          "startMs": 238147,
+          "endMs": 238675,
+          "role": "ass"
+        },
+        {
+          "text": "I",
+          "startMs": 239601,
+          "endMs": 239720,
+          "role": "ass"
+        },
+        {
+          "text": "must",
+          "startMs": 239733,
+          "endMs": 239998,
+          "role": "ass"
+        },
+        {
+          "text": "send",
+          "startMs": 240011,
+          "endMs": 240234,
+          "role": "ass"
+        },
+        {
+          "text": "him",
+          "startMs": 240248,
+          "endMs": 240380,
+          "role": "ass"
+        },
+        {
+          "text": "back",
+          "startMs": 240393,
+          "endMs": 240591,
+          "role": "ass"
+        },
+        {
+          "text": "to",
+          "startMs": 240604,
+          "endMs": 240696,
+          "role": "ass"
+        },
+        {
+          "text": "work",
+          "startMs": 240710,
+          "endMs": 241080,
+          "role": "ass"
+        },
+        {
+          "text": "or",
+          "startMs": 241290,
+          "endMs": 241449,
+          "role": "ass"
+        },
+        {
+          "text": "I",
+          "startMs": 241462,
+          "endMs": 241581,
+          "role": "ass"
+        },
+        {
+          "text": "shall",
+          "startMs": 241594,
+          "endMs": 241832,
+          "role": "ass"
+        },
+        {
+          "text": "never",
+          "startMs": 241845,
+          "endMs": 242082,
+          "role": "ass"
+        },
+        {
+          "text": "rest",
+          "startMs": 242095,
+          "endMs": 242372,
+          "role": "ass"
+        },
+        {
+          "text": "again",
+          "startMs": 242385,
+          "endMs": 242820,
+          "role": "ass"
+        }
+      ]
+    },
+    {
+      "text": "Later that night the merchant sat outside with his family. The moon was bright over the cow-house. He heard the Ass speak.",
+      "startChar": 3111,
+      "endChar": 3233,
+      "startMs": 243842,
+      "endMs": 252588,
+      "words": [
+        {
+          "text": "Later",
+          "startMs": 243842,
+          "endMs": 244291,
+          "role": "narrator"
+        },
+        {
+          "text": "that",
+          "startMs": 244304,
+          "endMs": 244502,
+          "role": "narrator"
+        },
+        {
+          "text": "night",
+          "startMs": 244515,
+          "endMs": 244818,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 244831,
+          "endMs": 244924,
+          "role": "narrator"
+        },
+        {
+          "text": "merchant",
+          "startMs": 244937,
+          "endMs": 245504,
+          "role": "narrator"
+        },
+        {
+          "text": "sat",
+          "startMs": 245517,
+          "endMs": 245808,
+          "role": "narrator"
+        },
+        {
+          "text": "outside",
+          "startMs": 245821,
+          "endMs": 246335,
+          "role": "narrator"
+        },
+        {
+          "text": "with",
+          "startMs": 246348,
+          "endMs": 246467,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 246480,
+          "endMs": 246652,
+          "role": "narrator"
+        },
+        {
+          "text": "family",
+          "startMs": 246665,
+          "endMs": 247219,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 248131,
+          "endMs": 248263,
+          "role": "narrator"
+        },
+        {
+          "text": "moon",
+          "startMs": 248276,
+          "endMs": 248606,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 248619,
+          "endMs": 248790,
+          "role": "narrator"
+        },
+        {
+          "text": "bright",
+          "startMs": 248803,
+          "endMs": 249199,
+          "role": "narrator"
+        },
+        {
+          "text": "over",
+          "startMs": 249212,
+          "endMs": 249424,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 249437,
+          "endMs": 249529,
+          "role": "narrator"
+        },
+        {
+          "text": "cow-house",
+          "startMs": 249542,
+          "endMs": 250347,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 251270,
+          "endMs": 251441,
+          "role": "narrator"
+        },
+        {
+          "text": "heard",
+          "startMs": 251454,
+          "endMs": 251758,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 251771,
+          "endMs": 251889,
+          "role": "narrator"
+        },
+        {
+          "text": "Ass",
+          "startMs": 251902,
+          "endMs": 252048,
+          "role": "narrator"
+        },
+        {
+          "text": "speak",
+          "startMs": 252061,
+          "endMs": 252588,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "“What will you do tomorrow, Broad-o’-Brow?” asked the Ass.",
+      "startChar": 3234,
+      "endChar": 3290,
+      "startMs": 253609,
+      "endMs": 258024,
+      "words": [
+        {
+          "text": "What",
+          "startMs": 253609,
+          "endMs": 253821,
+          "role": "ass"
+        },
+        {
+          "text": "will",
+          "startMs": 253834,
+          "endMs": 253966,
+          "role": "ass"
+        },
+        {
+          "text": "you",
+          "startMs": 253980,
+          "endMs": 254125,
+          "role": "ass"
+        },
+        {
+          "text": "do",
+          "startMs": 254138,
+          "endMs": 254297,
+          "role": "ass"
+        },
+        {
+          "text": "tomorrow",
+          "startMs": 254311,
+          "endMs": 254827,
+          "role": "ass"
+        },
+        {
+          "text": "Broad-o’-Brow",
+          "startMs": 255105,
+          "endMs": 256006,
+          "role": "ass"
+        },
+        {
+          "text": "asked",
+          "startMs": 257039,
+          "endMs": 257412,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 257425,
+          "endMs": 257571,
+          "role": "narrator"
+        },
+        {
+          "text": "Ass",
+          "startMs": 257585,
+          "endMs": 258024,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "“I will follow your advice,” said the Bull. “I will leave my food and pretend to be ill.”",
+      "startChar": 3291,
+      "endChar": 3376,
+      "startMs": 259053,
+      "endMs": 265855,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 259053,
+          "endMs": 259173,
+          "role": "bull"
+        },
+        {
+          "text": "will",
+          "startMs": 259186,
+          "endMs": 259372,
+          "role": "bull"
+        },
+        {
+          "text": "follow",
+          "startMs": 259385,
+          "endMs": 259690,
+          "role": "bull"
+        },
+        {
+          "text": "your",
+          "startMs": 259704,
+          "endMs": 259889,
+          "role": "bull"
+        },
+        {
+          "text": "advice",
+          "startMs": 259902,
+          "endMs": 260540,
+          "role": "bull"
+        },
+        {
+          "text": "said",
+          "startMs": 261571,
+          "endMs": 261878,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 261891,
+          "endMs": 262010,
+          "role": "narrator"
+        },
+        {
+          "text": "Bull",
+          "startMs": 262024,
+          "endMs": 262489,
+          "role": "narrator"
+        },
+        {
+          "text": "I",
+          "startMs": 263537,
+          "endMs": 263670,
+          "role": "bull"
+        },
+        {
+          "text": "will",
+          "startMs": 263683,
+          "endMs": 263855,
+          "role": "bull"
+        },
+        {
+          "text": "leave",
+          "startMs": 263868,
+          "endMs": 264093,
+          "role": "bull"
+        },
+        {
+          "text": "my",
+          "startMs": 264106,
+          "endMs": 264305,
+          "role": "bull"
+        },
+        {
+          "text": "food",
+          "startMs": 264318,
+          "endMs": 264702,
+          "role": "bull"
+        },
+        {
+          "text": "and",
+          "startMs": 264715,
+          "endMs": 264835,
+          "role": "bull"
+        },
+        {
+          "text": "pretend",
+          "startMs": 264848,
+          "endMs": 265259,
+          "role": "bull"
+        },
+        {
+          "text": "to",
+          "startMs": 265272,
+          "endMs": 265339,
+          "role": "bull"
+        },
+        {
+          "text": "be",
+          "startMs": 265352,
+          "endMs": 265511,
+          "role": "bull"
+        },
+        {
+          "text": "ill",
+          "startMs": 265524,
+          "endMs": 265855,
+          "role": "bull"
+        }
+      ]
+    },
+    {
+      "text": "“Do not,” said the Ass. “I heard the master tell the farm hand that if you will not work, he will send you away to another farm, and we shall never talk again. Eat your food, stand up, and go to the field, or you will lose your home.”",
+      "startChar": 3377,
+      "endChar": 3607,
+      "startMs": 266871,
+      "endMs": 282545,
+      "words": [
+        {
+          "text": "Do",
+          "startMs": 266871,
+          "endMs": 267044,
+          "role": "ass"
+        },
+        {
+          "text": "not",
+          "startMs": 267057,
+          "endMs": 267457,
+          "role": "ass"
+        },
+        {
+          "text": "said",
+          "startMs": 268765,
+          "endMs": 269072,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 269085,
+          "endMs": 269231,
+          "role": "narrator"
+        },
+        {
+          "text": "Ass",
+          "startMs": 269245,
+          "endMs": 269670,
+          "role": "narrator"
+        },
+        {
+          "text": "I",
+          "startMs": 270706,
+          "endMs": 270811,
+          "role": "ass"
+        },
+        {
+          "text": "heard",
+          "startMs": 270825,
+          "endMs": 271062,
+          "role": "ass"
+        },
+        {
+          "text": "the",
+          "startMs": 271076,
+          "endMs": 271154,
+          "role": "ass"
+        },
+        {
+          "text": "master",
+          "startMs": 271168,
+          "endMs": 271563,
+          "role": "ass"
+        },
+        {
+          "text": "tell",
+          "startMs": 271577,
+          "endMs": 271787,
+          "role": "ass"
+        },
+        {
+          "text": "the",
+          "startMs": 271800,
+          "endMs": 271892,
+          "role": "ass"
+        },
+        {
+          "text": "farm",
+          "startMs": 271906,
+          "endMs": 272235,
+          "role": "ass"
+        },
+        {
+          "text": "hand",
+          "startMs": 272249,
+          "endMs": 272512,
+          "role": "ass"
+        },
+        {
+          "text": "that",
+          "startMs": 272525,
+          "endMs": 272684,
+          "role": "ass"
+        },
+        {
+          "text": "if",
+          "startMs": 272697,
+          "endMs": 272815,
+          "role": "ass"
+        },
+        {
+          "text": "you",
+          "startMs": 272829,
+          "endMs": 272934,
+          "role": "ass"
+        },
+        {
+          "text": "will",
+          "startMs": 272947,
+          "endMs": 273118,
+          "role": "ass"
+        },
+        {
+          "text": "not",
+          "startMs": 273131,
+          "endMs": 273343,
+          "role": "ass"
+        },
+        {
+          "text": "work",
+          "startMs": 273356,
+          "endMs": 273672,
+          "role": "ass"
+        },
+        {
+          "text": "he",
+          "startMs": 273975,
+          "endMs": 274054,
+          "role": "ass"
+        },
+        {
+          "text": "will",
+          "startMs": 274067,
+          "endMs": 274225,
+          "role": "ass"
+        },
+        {
+          "text": "send",
+          "startMs": 274238,
+          "endMs": 274516,
+          "role": "ass"
+        },
+        {
+          "text": "you",
+          "startMs": 274529,
+          "endMs": 274621,
+          "role": "ass"
+        },
+        {
+          "text": "away",
+          "startMs": 274634,
+          "endMs": 274884,
+          "role": "ass"
+        },
+        {
+          "text": "to",
+          "startMs": 274897,
+          "endMs": 275043,
+          "role": "ass"
+        },
+        {
+          "text": "another",
+          "startMs": 275056,
+          "endMs": 275372,
+          "role": "ass"
+        },
+        {
+          "text": "farm",
+          "startMs": 275385,
+          "endMs": 275768,
+          "role": "ass"
+        },
+        {
+          "text": "and",
+          "startMs": 275939,
+          "endMs": 276005,
+          "role": "ass"
+        },
+        {
+          "text": "we",
+          "startMs": 276018,
+          "endMs": 276123,
+          "role": "ass"
+        },
+        {
+          "text": "shall",
+          "startMs": 276136,
+          "endMs": 276361,
+          "role": "ass"
+        },
+        {
+          "text": "never",
+          "startMs": 276374,
+          "endMs": 276637,
+          "role": "ass"
+        },
+        {
+          "text": "talk",
+          "startMs": 276650,
+          "endMs": 276928,
+          "role": "ass"
+        },
+        {
+          "text": "again",
+          "startMs": 276941,
+          "endMs": 277415,
+          "role": "ass"
+        },
+        {
+          "text": "Eat",
+          "startMs": 278327,
+          "endMs": 278512,
+          "role": "ass"
+        },
+        {
+          "text": "your",
+          "startMs": 278525,
+          "endMs": 278696,
+          "role": "ass"
+        },
+        {
+          "text": "food",
+          "startMs": 278710,
+          "endMs": 279092,
+          "role": "ass"
+        },
+        {
+          "text": "stand",
+          "startMs": 279303,
+          "endMs": 279605,
+          "role": "ass"
+        },
+        {
+          "text": "up",
+          "startMs": 279619,
+          "endMs": 279817,
+          "role": "ass"
+        },
+        {
+          "text": "and",
+          "startMs": 280027,
+          "endMs": 280120,
+          "role": "ass"
+        },
+        {
+          "text": "go",
+          "startMs": 280133,
+          "endMs": 280305,
+          "role": "ass"
+        },
+        {
+          "text": "to",
+          "startMs": 280318,
+          "endMs": 280423,
+          "role": "ass"
+        },
+        {
+          "text": "the",
+          "startMs": 280436,
+          "endMs": 280542,
+          "role": "ass"
+        },
+        {
+          "text": "field",
+          "startMs": 280555,
+          "endMs": 280990,
+          "role": "ass"
+        },
+        {
+          "text": "or",
+          "startMs": 281240,
+          "endMs": 281253,
+          "role": "ass"
+        },
+        {
+          "text": "you",
+          "startMs": 281266,
+          "endMs": 281398,
+          "role": "ass"
+        },
+        {
+          "text": "will",
+          "startMs": 281411,
+          "endMs": 281570,
+          "role": "ass"
+        },
+        {
+          "text": "lose",
+          "startMs": 281583,
+          "endMs": 281846,
+          "role": "ass"
+        },
+        {
+          "text": "your",
+          "startMs": 281859,
+          "endMs": 282058,
+          "role": "ass"
+        },
+        {
+          "text": "home",
+          "startMs": 282071,
+          "endMs": 282545,
+          "role": "ass"
+        }
+      ]
+    },
+    {
+      "text": "The Bull believed him. He ate every bean and licked the manger clean. The merchant listened, and he smiled, because he knew the Ass had changed his tune.",
+      "startChar": 3608,
+      "endChar": 3761,
+      "startMs": 283568,
+      "endMs": 294196,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 283568,
+          "endMs": 283726,
+          "role": "narrator"
+        },
+        {
+          "text": "Bull",
+          "startMs": 283740,
+          "endMs": 284056,
+          "role": "narrator"
+        },
+        {
+          "text": "believed",
+          "startMs": 284069,
+          "endMs": 284544,
+          "role": "narrator"
+        },
+        {
+          "text": "him",
+          "startMs": 284557,
+          "endMs": 284940,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 285852,
+          "endMs": 286063,
+          "role": "narrator"
+        },
+        {
+          "text": "ate",
+          "startMs": 286076,
+          "endMs": 286247,
+          "role": "narrator"
+        },
+        {
+          "text": "every",
+          "startMs": 286260,
+          "endMs": 286590,
+          "role": "narrator"
+        },
+        {
+          "text": "bean",
+          "startMs": 286603,
+          "endMs": 286840,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 286853,
+          "endMs": 286972,
+          "role": "narrator"
+        },
+        {
+          "text": "licked",
+          "startMs": 286986,
+          "endMs": 287262,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 287275,
+          "endMs": 287367,
+          "role": "narrator"
+        },
+        {
+          "text": "manger",
+          "startMs": 287380,
+          "endMs": 287789,
+          "role": "narrator"
+        },
+        {
+          "text": "clean",
+          "startMs": 287802,
+          "endMs": 288290,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 289200,
+          "endMs": 289319,
+          "role": "narrator"
+        },
+        {
+          "text": "merchant",
+          "startMs": 289332,
+          "endMs": 289859,
+          "role": "narrator"
+        },
+        {
+          "text": "listened",
+          "startMs": 289872,
+          "endMs": 290360,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 290544,
+          "endMs": 290690,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 290703,
+          "endMs": 290835,
+          "role": "narrator"
+        },
+        {
+          "text": "smiled",
+          "startMs": 290848,
+          "endMs": 291441,
+          "role": "narrator"
+        },
+        {
+          "text": "because",
+          "startMs": 291678,
+          "endMs": 291995,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 292008,
+          "endMs": 292153,
+          "role": "narrator"
+        },
+        {
+          "text": "knew",
+          "startMs": 292166,
+          "endMs": 292430,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 292443,
+          "endMs": 292588,
+          "role": "narrator"
+        },
+        {
+          "text": "Ass",
+          "startMs": 292601,
+          "endMs": 292878,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 292891,
+          "endMs": 293049,
+          "role": "narrator"
+        },
+        {
+          "text": "changed",
+          "startMs": 293062,
+          "endMs": 293524,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 293537,
+          "endMs": 293695,
+          "role": "narrator"
+        },
+        {
+          "text": "tune",
+          "startMs": 293708,
+          "endMs": 294196,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "In the morning the Bull went out gladly and pulled the plough. The Ass had his clean stall again. The merchant kept his secret. The children played in the yard, the cow-house was quiet, and both animals rested when the day was done.",
+      "startChar": 3762,
+      "endChar": 3994,
+      "startMs": 295230,
+      "endMs": 311464,
+      "words": [
+        {
+          "text": "In",
+          "startMs": 295230,
+          "endMs": 295401,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 295414,
+          "endMs": 295506,
+          "role": "narrator"
+        },
+        {
+          "text": "morning",
+          "startMs": 295520,
+          "endMs": 295915,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 295929,
+          "endMs": 296034,
+          "role": "narrator"
+        },
+        {
+          "text": "Bull",
+          "startMs": 296047,
+          "endMs": 296403,
+          "role": "narrator"
+        },
+        {
+          "text": "went",
+          "startMs": 296416,
+          "endMs": 296679,
+          "role": "narrator"
+        },
+        {
+          "text": "out",
+          "startMs": 296693,
+          "endMs": 296890,
+          "role": "narrator"
+        },
+        {
+          "text": "gladly",
+          "startMs": 296903,
+          "endMs": 297417,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 297431,
+          "endMs": 297588,
+          "role": "narrator"
+        },
+        {
+          "text": "pulled",
+          "startMs": 297602,
+          "endMs": 297945,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 297958,
+          "endMs": 298050,
+          "role": "narrator"
+        },
+        {
+          "text": "plough",
+          "startMs": 298063,
+          "endMs": 298524,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 299449,
+          "endMs": 299620,
+          "role": "narrator"
+        },
+        {
+          "text": "Ass",
+          "startMs": 299634,
+          "endMs": 299884,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 299897,
+          "endMs": 300081,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 300094,
+          "endMs": 300240,
+          "role": "narrator"
+        },
+        {
+          "text": "clean",
+          "startMs": 300253,
+          "endMs": 300621,
+          "role": "narrator"
+        },
+        {
+          "text": "stall",
+          "startMs": 300635,
+          "endMs": 301030,
+          "role": "narrator"
+        },
+        {
+          "text": "again",
+          "startMs": 301043,
+          "endMs": 301557,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 302465,
+          "endMs": 302598,
+          "role": "narrator"
+        },
+        {
+          "text": "merchant",
+          "startMs": 302611,
+          "endMs": 303190,
+          "role": "narrator"
+        },
+        {
+          "text": "kept",
+          "startMs": 303203,
+          "endMs": 303507,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 303520,
+          "endMs": 303665,
+          "role": "narrator"
+        },
+        {
+          "text": "secret",
+          "startMs": 303678,
+          "endMs": 304350,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 305259,
+          "endMs": 305390,
+          "role": "narrator"
+        },
+        {
+          "text": "children",
+          "startMs": 305404,
+          "endMs": 305878,
+          "role": "narrator"
+        },
+        {
+          "text": "played",
+          "startMs": 305892,
+          "endMs": 306220,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 306234,
+          "endMs": 306339,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 306352,
+          "endMs": 306431,
+          "role": "narrator"
+        },
+        {
+          "text": "yard",
+          "startMs": 306444,
+          "endMs": 306866,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 307050,
+          "endMs": 307169,
+          "role": "narrator"
+        },
+        {
+          "text": "cow-house",
+          "startMs": 307182,
+          "endMs": 307749,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 307762,
+          "endMs": 307920,
+          "role": "narrator"
+        },
+        {
+          "text": "quiet",
+          "startMs": 307933,
+          "endMs": 308513,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 308789,
+          "endMs": 308948,
+          "role": "narrator"
+        },
+        {
+          "text": "both",
+          "startMs": 308961,
+          "endMs": 309264,
+          "role": "narrator"
+        },
+        {
+          "text": "animals",
+          "startMs": 309277,
+          "endMs": 309739,
+          "role": "narrator"
+        },
+        {
+          "text": "rested",
+          "startMs": 309752,
+          "endMs": 310225,
+          "role": "narrator"
+        },
+        {
+          "text": "when",
+          "startMs": 310239,
+          "endMs": 310436,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 310450,
+          "endMs": 310569,
+          "role": "narrator"
+        },
+        {
+          "text": "day",
+          "startMs": 310582,
+          "endMs": 310805,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 310819,
+          "endMs": 311016,
+          "role": "narrator"
+        },
+        {
+          "text": "done",
+          "startMs": 311029,
+          "endMs": 311464,
+          "role": "narrator"
+        }
+      ]
+    }
+  ]
+}

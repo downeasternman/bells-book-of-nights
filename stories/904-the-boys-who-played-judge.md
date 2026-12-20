@@ -4,7 +4,7 @@ Edited for content.
 
 In Baghdad, in the days of the Caliph Harun al-Rashid, there lived a merchant named Ali Khwajah. He bought and sold a small stock of goods and made a plain living. One night he dreamed that a wise old man told him to go on pilgrimage to Meccah. The dream came again the next night, and the next. Ali Khwajah took it to heart. He sold his shop and his goods. He made ready to travel.
 
-Before he left, he had a thousand gold pieces more than he needed for the road. He put the gold into an earthen jar. He filled the jar up with olives, so that anyone looking in would see only fruit. He closed the mouth of the jar and carried it to a merchant friend.
+Before he left, he had a thousand gold pieces more than he needed for the road. He put the gold into an earthen jar. He filled the jar with olives, so that anyone looking in would see only fruit. He closed the mouth of the jar and carried it to a merchant friend.
 
 “I am going on pilgrimage,” he said. “Please keep this jar of olives for me until I return.”
 
@@ -40,7 +40,7 @@ The jar was opened. The boy-judge took an olive and tasted it.
 
 The other boys leaned in. The Caliph leaned in from the dark. The night was quiet except for the small sound of a child tasting fruit as if taste itself could tell the truth.
 
-“How is this?” said the boy-judge. “These olives taste fresh. They are in good state. After seven years, olives would be spoiled. Bring two olive-sellers, and let them give an opinion.”
+“How is this?” said the boy-judge. “These olives taste fresh. They are still fresh. After seven years, olives would be spoiled. Bring two olive-sellers, and let them give an opinion.”
 
 Two boys stepped forward and played the olive-sellers. The boy-judge asked how long olives stay fresh. The play sellers said that even with care, after a few years the fruit changes and is no longer good to eat.
 

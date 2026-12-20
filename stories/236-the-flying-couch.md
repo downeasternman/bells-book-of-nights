@@ -32,15 +32,15 @@ It rose as lightly as a leaf on warm air. The courtyard stones fell away. The ch
 
 They did not rush like a storm. The couch travelled smoothly, as if the night were a quiet road. Stars came out. A thin moon followed them. Below, fields turned silver, then dark, then silver again where rivers caught the light. No one on the ground seemed to notice a couch passing over, and that was a mercy, because the three travellers wanted peace, not a chase.
 
-After a while they came to a valley with no grass and no water. Husn Maryam turned the jewel so that the couch face pointed toward the earth. The couch sank gently and settled on the sand. Then she touched the face with the pavilion, and a tent rose, ready and bright. She touched the face with trees and a river, and green things sprang up, and water ran beside them. She touched the face with the table, and food appeared: bread, fruit, and cool drinks.
+After a while they came to a valley with no grass and no water. Husn Maryam turned the jewel so that the couch face pointed towards the earth. The couch sank gently and settled on the sand. Then she touched the face with the pavilion, and a tent rose, ready and bright. She touched the face with trees and a river, and green things sprang up, and water ran beside them. She touched the face with the table, and food appeared: bread, fruit, and cool drinks.
 
-They washed, ate, and rested. Zubaydah played a soft tune, not a sad one. Ala al-Din thanked Husn Maryam for her help. Husn Maryam said, “A gift is only good if it carries people toward safety.”
+They washed, ate, and rested. Zubaydah played a soft tune, not a sad one. Ala al-Din thanked Husn Maryam for her help. Husn Maryam said, “A gift is only good if it carries people towards safety.”
 
 They talked a little, not about old troubles, but about ordinary things: the taste of the water, the colour of the new leaves, the way the pavilion cloth moved in the river breeze. Zubaydah said the couch had felt like a boat that had forgotten the sea. Husn Maryam checked the jewel, turning it until the carved faces caught the firelight. The valley was quiet, and quiet was what they needed.
 
 When they had eaten, they mounted the couch again. Husn Maryam asked Ala al-Din where he wished to go.
 
-“Alexandria,” he said. “From there we can find our way toward home.”
+“Alexandria,” he said. “From there we can find our way towards home.”
 
 She spoke the words, and the couch rose a second time. The valley fell away. The night opened. In what felt like a few breaths, the lights of Alexandria appeared, and the couch came down outside the city, as softly as it had risen.
 

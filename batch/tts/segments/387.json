@@ -1,0 +1,302 @@
+{
+  "image": 387,
+  "reviewed": true,
+  "roles": {
+    "caliph": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-5%",
+      "pitch": "-8Hz"
+    },
+    "expert": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-5%",
+      "pitch": "-2Hz"
+    },
+    "narrator": {
+      "voice": "en-GB-SoniaNeural",
+      "rate": "-5%",
+      "pitch": "+0Hz"
+    },
+    "tawaddud": {
+      "voice": "en-GB-SoniaNeural",
+      "rate": "-5%",
+      "pitch": "+2Hz"
+    }
+  },
+  "segments": [
+    {
+      "role": "narrator",
+      "text": "In the palace of Harun al-Rashid, the learned girl Tawaddud had already answered many hard questions. Scholars of law, medicine, and poetry had sat before her, and she had spoken clearly. Abu al-Husn, who had brought her to the court, waited nearby and listened with pride. The Caliph was pleased, but he said that one trial remained.",
+      "paraIndex": 0,
+      "charStart": 0,
+      "charEnd": 334
+    },
+    {
+      "role": "caliph",
+      "text": "You offered to show skill in games as well as books,",
+      "paraIndex": 1,
+      "charStart": 1,
+      "charEnd": 53
+    },
+    {
+      "role": "narrator",
+      "text": "he said.",
+      "paraIndex": 1,
+      "charStart": 54,
+      "charEnd": 64
+    },
+    {
+      "role": "caliph",
+      "text": "Let us see you play chess.",
+      "paraIndex": 1,
+      "charStart": 65,
+      "charEnd": 91
+    },
+    {
+      "role": "narrator",
+      "text": "He sent for the best chess player in Baghdad. The expert came in, wearing a tall hat and a fine cloak, and bowed to the Caliph. A board was set between two stools. The pieces were placed in their rows: kings, queens, rooks, knights, bishops, and pawns. Servants brought lamps, though the afternoon was still bright, so that every square could be seen.",
+      "paraIndex": 2,
+      "charStart": 0,
+      "charEnd": 351
+    },
+    {
+      "role": "narrator",
+      "text": "The chess player sat down. Tawaddud sat opposite him. He moved first. She answered. Whatever piece he moved, she found a reply, quiet and quick. The court watched. Abu al-Husn hardly breathed. The expert smiled at first, then stopped smiling. Little by little his king was driven into a corner. Tawaddud moved one last piece and said,",
+      "paraIndex": 3,
+      "charStart": 0,
+      "charEnd": 335
+    },
+    {
+      "role": "tawaddud",
+      "text": "Checkmate.",
+      "paraIndex": 3,
+      "charStart": 336,
+      "charEnd": 346
+    },
+    {
+      "role": "narrator",
+      "text": "The expert blinked.",
+      "paraIndex": 4,
+      "charStart": 0,
+      "charEnd": 20
+    },
+    {
+      "role": "expert",
+      "text": "I was only leading you on,",
+      "paraIndex": 4,
+      "charStart": 21,
+      "charEnd": 47
+    },
+    {
+      "role": "narrator",
+      "text": "he said,",
+      "paraIndex": 4,
+      "charStart": 48,
+      "charEnd": 58
+    },
+    {
+      "role": "expert",
+      "text": "so that you might think yourself skilful. Set the pieces again, and you will see.",
+      "paraIndex": 4,
+      "charStart": 59,
+      "charEnd": 140
+    },
+    {
+      "role": "narrator",
+      "text": "They set the board a second time. He told himself to be careful. He moved nothing without thought. He tapped the table. He frowned. Still she met every plan. At last she said,",
+      "paraIndex": 5,
+      "charStart": 0,
+      "charEnd": 176
+    },
+    {
+      "role": "tawaddud",
+      "text": "Your king cannot escape. Checkmate.",
+      "paraIndex": 5,
+      "charStart": 177,
+      "charEnd": 212
+    },
+    {
+      "role": "narrator",
+      "text": "He was astonished at her speed and her patience. Tawaddud laughed, not unkindly, and said,",
+      "paraIndex": 6,
+      "charStart": 0,
+      "charEnd": 91
+    },
+    {
+      "role": "tawaddud",
+      "text": "O professor, let us make a wager on a third game. I will give you my queen, my right-hand rook, and my left-hand knight. If you win, you may take my cloak. If I win, I will take your hat and your cloak, and you may keep the rest of your clothes.",
+      "paraIndex": 6,
+      "charStart": 92,
+      "charEnd": 337
+    },
+    {
+      "role": "narrator",
+      "text": "The Caliph nodded, for that seemed a fair and modest stake. The expert agreed. He thought the odds would make the game easy. He even joked that a player without a queen was like a singer without a voice.",
+      "paraIndex": 7,
+      "charStart": 0,
+      "charEnd": 203
+    },
+    {
+      "role": "narrator",
+      "text": "They set the pieces. Tawaddud took away her queen, one rook, and one knight, as she had promised. The empty squares looked strange. Then she said,",
+      "paraIndex": 8,
+      "charStart": 0,
+      "charEnd": 147
+    },
+    {
+      "role": "tawaddud",
+      "text": "Move, O master.",
+      "paraIndex": 8,
+      "charStart": 148,
+      "charEnd": 163
+    },
+    {
+      "role": "narrator",
+      "text": "He moved, already planning a strong attack. She answered little by little, never rushing. She pushed a pawn forward, step by step, until it reached the far side of the board and became a queen. Then she brought other pieces up, not all at once, but in a line that drew his eyes. She left one pawn where he could take it.",
+      "paraIndex": 9,
+      "charStart": 0,
+      "charEnd": 320
+    },
+    {
+      "role": "narrator",
+      "text": "He took it. He thought he had won a prize.",
+      "paraIndex": 10,
+      "charStart": 0,
+      "charEnd": 42
+    },
+    {
+      "role": "narrator",
+      "text": "Tawaddud said,",
+      "paraIndex": 11,
+      "charStart": 0,
+      "charEnd": 15
+    },
+    {
+      "role": "tawaddud",
+      "text": "Greed is a poor guide, even on a chessboard. I left that pawn so that you would look at it, and not at your king. See: this is checkmate.",
+      "paraIndex": 11,
+      "charStart": 16,
+      "charEnd": 153
+    },
+    {
+      "role": "narrator",
+      "text": "The expert stared at the board. His king was trapped. There was no square left. He sat back, hat slightly crooked, and understood that he had lost three games, the last one even with extra pieces. The court was silent, then someone clapped once, and others joined.",
+      "paraIndex": 12,
+      "charStart": 0,
+      "charEnd": 264
+    },
+    {
+      "role": "tawaddud",
+      "text": "The wager,",
+      "paraIndex": 13,
+      "charStart": 1,
+      "charEnd": 11
+    },
+    {
+      "role": "narrator",
+      "text": "said Tawaddud gently.",
+      "paraIndex": 13,
+      "charStart": 12,
+      "charEnd": 34
+    },
+    {
+      "role": "narrator",
+      "text": "He stood up. He took off his tall hat and laid it beside the board. Then he unfastened his fine cloak and laid that beside the hat. His tunic, trousers, and shoes stayed on, as the wager had said. He bowed to the Caliph and to Tawaddud.",
+      "paraIndex": 14,
+      "charStart": 0,
+      "charEnd": 236
+    },
+    {
+      "role": "expert",
+      "text": "I will not play another match while you are in Baghdad,",
+      "paraIndex": 15,
+      "charStart": 1,
+      "charEnd": 56
+    },
+    {
+      "role": "narrator",
+      "text": "he said, half smiling, half rueful.",
+      "paraIndex": 15,
+      "charStart": 57,
+      "charEnd": 94
+    },
+    {
+      "role": "expert",
+      "text": "You have beaten me fairly.",
+      "paraIndex": 15,
+      "charStart": 95,
+      "charEnd": 121
+    },
+    {
+      "role": "narrator",
+      "text": "Harun al-Rashid ordered that the expert be given a fresh cloak from the palace stores, so that he need not walk home without one. The hat and the lost cloak remained by the board, as a sign of the game.",
+      "paraIndex": 16,
+      "charStart": 0,
+      "charEnd": 202
+    },
+    {
+      "role": "narrator",
+      "text": "Tawaddud thanked the Caliph. She did not boast. She set the captured pieces back in their box and straightened the board. Abu al-Husn came forward and said she had done well. The scholars who had questioned her earlier nodded to one another. A girl who could answer hard questions could also see a chess trap before it closed.",
+      "paraIndex": 17,
+      "charStart": 0,
+      "charEnd": 326
+    },
+    {
+      "role": "narrator",
+      "text": "The Caliph said the day’s trials were finished. Servants brought sherbet. The expert drank his, put on the new cloak, and left with his hatless head held as high as he could manage. At the door he looked back once at the board, then went out into the courtyard. A page carried the new cloak’s empty wrapping after him.",
+      "paraIndex": 18,
+      "charStart": 0,
+      "charEnd": 318
+    },
+    {
+      "role": "narrator",
+      "text": "Tawaddud sat for a moment longer. The hall grew quieter. Lamps were lit along the walls. She thought of the three games: the first, when the expert had been too sure; the second, when he had been too careful and still too slow; the third, when extra pieces had made him careless.",
+      "paraIndex": 19,
+      "charStart": 0,
+      "charEnd": 279
+    },
+    {
+      "role": "tawaddud",
+      "text": "Chess is like study,",
+      "paraIndex": 20,
+      "charStart": 1,
+      "charEnd": 21
+    },
+    {
+      "role": "narrator",
+      "text": "she said to Abu al-Husn.",
+      "paraIndex": 20,
+      "charStart": 22,
+      "charEnd": 48
+    },
+    {
+      "role": "tawaddud",
+      "text": "If you hurry, you miss the pattern. If you watch, the pattern shows itself.",
+      "paraIndex": 20,
+      "charStart": 49,
+      "charEnd": 124
+    },
+    {
+      "role": "narrator",
+      "text": "They were given supper and a quiet room. Outside, Baghdad settled into evening. In the great hall the chessboard stood empty, and beside it lay a hat and a cloak, the only prize the wager had asked. Tawaddud slept well. The checkmate was done, the court was at peace, and morning would bring other questions, but not tonight.",
+      "paraIndex": 21,
+      "charStart": 0,
+      "charEnd": 325
+    },
+    {
+      "role": "narrator",
+      "text": "In the morning a servant folded the hat and cloak and put them in a chest, so the hall could be used again. The chess expert sent a short note, thanking the Caliph for the fresh cloak and admitting that he had been fairly beaten. Tawaddud read the note and smiled. She did not keep the hat as a boast. She asked that it be returned, if the expert wished, now that the wager had been seen by the court. Harun al-Rashid said that was kindly done. The board was set away. The pieces slept in their box. Checkmate had been spoken, the clothes had stayed on, and the palace day began again, ordinary and bright.",
+      "paraIndex": 22,
+      "charStart": 0,
+      "charEnd": 606
+    },
+    {
+      "role": "narrator",
+      "text": "Abu al-Husn asked Tawaddud whether she had been nervous. She said she had been careful, which was better than nervous. They walked in the palace garden before the next lesson of the day. The chess expert’s hat was no longer on the floor. The game was finished. Tawaddud looked at the fountain and thought of quiet moves, one after another, until the pattern was clear. Then she went in to breakfast, and the court remembered the girl who had said checkmate three times, and had asked only for a hat and a cloak.",
+      "paraIndex": 23,
+      "charStart": 0,
+      "charEnd": 511
+    }
+  ],
+  "flags": []
+}

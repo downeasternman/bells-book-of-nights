@@ -8,7 +8,7 @@ The warders at the gate did not offer him a kind word. They took him by the arms
 
 “What is your name?” she asked. “Where do you come from, and what do you believe?”
 
-“My name is Gharib,” he said. “I am king of Irak, and I worship Allah.”
+“My name is Gharib,” he said. “I am king of Irak, and I worship God.”
 
 Queen Jan Shah pointed to a shrine beside the palace. “In that shrine stands my idol,” she said. “It is made of red carnelian, and it wears pearls. Honour it, and you may stay in my city as a guest.”
 
@@ -16,7 +16,7 @@ Gharib shook his head. “I will not honour a stone,” he said. “A stone cann
 
 The queen frowned. She was not used to guests who refused her. “Then you will spend the night in the shrine,” she said. “Perhaps the quiet will change your mind.”
 
-The warders shut Gharib in the domed shrine and locked the doors. The idol stood on a stand, red and shiny, with pearl collars around its neck. Lamplight made the pearls wink. Gharib sat down on the floor, far from the idol, and said his prayers. He asked Allah to keep him safe and to show him a way home.
+The warders shut Gharib in the domed shrine and locked the doors. The idol stood on a stand, red and shiny, with pearl collars around its neck. Lamplight made the pearls wink. Gharib sat down on the floor, far from the idol, and said his prayers. He asked God to keep him safe and to show him a way home.
 
 In the night the shrine was very still. A wind came under the door. The stand of the idol was old, and one leg was shorter than the others. While Gharib slept, the stand tipped. The idol slid, bumped the floor, and cracked into several pieces. The pearls rolled into corners. Gharib woke at the noise, saw the broken stone, and sat very still until morning.
 
@@ -54,7 +54,7 @@ The queen watched him. After a while her frown loosened. An ape eating dates in 
 
 Gharib followed the servant, walking sometimes on two feet and sometimes on four, because he had not yet decided which way an enchanted king ought to walk. In the closet there was a window with bars of carved wood. Sunlight lay on the mat. A dish of water shone.
 
-He sat by the window and looked at his hands. They were small and clever. He could still remember his own name. He could still remember Allah. The change felt strange, and comic, and not forever. Enchantments that begin with a sprinkle of water often end when the right word is spoken, and Gharib meant to wait for that word.
+He sat by the window and looked at his hands. They were small and clever. He could still remember his own name. He could still remember God. The change felt strange, and comic, and not forever. Enchantments that begin with a sprinkle of water often end when the right word is spoken, and Gharib meant to wait for that word.
 
 Outside, the city went about its day. Inside, the ape who had been Gharib finished the last date, drank from the bowl, and curled up on the mat. His tail wrapped around his feet. His eyes grew heavy.
 

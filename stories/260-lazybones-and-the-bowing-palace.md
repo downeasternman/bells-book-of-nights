@@ -18,7 +18,7 @@ Abu Mohammed said, “Do not think I bring these because I fear anything, or bec
 
 “Do as you wish,” said Harun al-Rashid, “so that we may see.”
 
-Abu Mohammed moved his lips. Then he beckoned toward the palace battlements, the high stone edges of the roof where guards sometimes stood. The battlements inclined towards him. They bowed, as a person bows, slowly and clearly, not breaking, not falling, only leaning in greeting. Courtiers gasped. A page dropped a fan. The Caliph leaned forward on his throne.
+Abu Mohammed moved his lips. Then he beckoned towards the palace battlements, the high stone edges of the roof where guards sometimes stood. The battlements inclined towards him. They bowed, as a person bows, slowly and clearly, not breaking, not falling, only leaning in greeting. Courtiers gasped. A page dropped a fan. The Caliph leaned forward on his throne.
 
 For a breath the whole court forgot to speak. The stone did not crack. No dust fell. The battlements simply bent, as if the palace itself had decided to be polite to a guest from Bassorah. A guard on the roof sat down suddenly, then laughed, because the wall under his hand had bowed and he had not fallen. Abu Mohammed waited until everyone had seen it. Wonder, he knew, should not be rushed.
 
@@ -32,7 +32,7 @@ The Caliph was pleased. He did not mock the nickname. He saw that a man may look
 
 Later, when the court had gone, a young servant asked Abu Mohammed, “Were you ever really so lazy that you would not move out of the sun?”
 
-“I was,” said Abu Mohammed. “Laziness is a poor blanket. It keeps you warm and keeps you small. I am glad I learned to rise. But I keep the old name, so that I remember the boy I was, and so that no one thinks wonder belongs only to people who were busy from the start.”
+“I was,” said Abu Mohammed. “Laziness is a poor blanket. It may feel warm, but it keeps you small. I am glad I learned to rise. But I keep the old name, so that I remember the boy I was, and so that no one thinks wonder belongs only to people who were busy from the start.”
 
 The servant looked up at the battlements. “They bowed to you.”
 

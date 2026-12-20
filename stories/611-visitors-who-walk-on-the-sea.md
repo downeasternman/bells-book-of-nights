@@ -22,7 +22,7 @@ Julnar took two pieces of sweet wood from a small box. She lit a dish of fire an
 
 First the water foamed. Then a young man rose from the waves. He had a bright face, and he looked so like Julnar that the king knew at once this must be her brother. The young man did not swim. He walked. His feet touched the sea as if it were a road, and the water held him up.
 
-After him came an older woman with hair touched by grey. Then came five young women, walking together, their dresses dry, their steps light. They were Julnar’s mother and her cousins. They walked on the sea toward the palace window, and they waved when they saw Julnar waiting.
+After him came an older woman with hair touched by grey. Then came five young women, walking together, their dresses dry, their steps light. They were Julnar’s mother and her cousins. They walked on the sea towards the palace window, and they waved when they saw Julnar waiting.
 
 King Shahriman watched with wide eyes. He had seen ships, and gulls, and storms. He had never seen people stroll across the water as if they were crossing a courtyard.
 
@@ -34,7 +34,7 @@ Julnar kissed her mother’s hands, and her brother’s hands, and her cousins�
 
 They sat together. Julnar told them how she had come to the White City, and how the king had given her a safe room and patient kindness. She told them a child was coming. Her brother’s face grew glad.
 
-“Praised be Allah, who has brought us together again,” he said. “If you are happy here, we are happy too.”
+“Praised be God, who has brought us together again,” he said. “If you are happy here, we are happy too.”
 
 Julnar said she was happy. She said the king was a good man, and that she wished to stay. Her family listened. They looked around the room, at the cushions and the open window and the sea beyond, and they saw that she spoke the truth.
 

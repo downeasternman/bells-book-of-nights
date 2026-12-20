@@ -22,7 +22,7 @@ They opened the windows. They held their noses. Someone fetched a pan. Someone e
 
 Inside the fish lay a great pearl.
 
-The laughter stopped. The smell was forgotten for a moment. The pearl shone, round and pale, as if the sea had hidden a moon in the most unlikely parcel. The family called the man, and he came and looked.
+The laughter stopped. The smell was forgotten for a moment. The pearl shone, round and pale, as if the sea had hidden a moon in the most unlikely parcel. The family stared at the pearl, and the man came closer and looked.
 
 “See if it is pierced,” he said. “If it has a hole, it may belong to someone who lost it. If it has no hole, it may be a gift meant for us.”
 

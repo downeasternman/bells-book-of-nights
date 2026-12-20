@@ -7,8 +7,8 @@
   --button: #ffe14a;
   --button-edge: #ff7a1a;
   --current: #ff7a1a;
-  --locked: #c9b6ff;
-  --badge: #2f6fed;
+  /* --locked: #c9b6ff; */
+  /* --badge: #2f6fed; */
   --pink: #ff4f9a;
   --green: #2dc76a;
   --gold: #ffc94d;
@@ -74,16 +74,16 @@ body::before {
   text-underline-offset: 4px;
 }
 
+/*
 #ages {
   display: flex;
   flex-direction: column;
   gap: 10px;
 }
+*/
 
-#ages button,
 #restore,
 #back,
-.lock-actions button,
 .story-actions button {
   border: 4px solid var(--outline);
   border-radius: 18px;
@@ -97,15 +97,14 @@ body::before {
   transition: transform 0.08s ease, box-shadow 0.08s ease;
 }
 
-#ages button:active,
 #restore:active,
 #back:active,
-.lock-actions button:active,
 .story-actions button:active {
   transform: translateY(3px);
   box-shadow: 0 2px 0 var(--outline);
 }
 
+/*
 #ages button {
   background: var(--button);
   color: var(--ink);
@@ -125,6 +124,7 @@ body::before {
 #ages button.locked {
   background: var(--locked);
 }
+*/
 
 #restore {
   margin-top: auto;
@@ -196,7 +196,6 @@ body::before {
     0 6px 0 #666;
 }
 
-.age-badge,
 .sticker-badge {
   position: absolute;
   font-weight: 800;
@@ -207,12 +206,21 @@ body::before {
   box-shadow: 0 3px 0 rgba(42, 24, 72, 0.35);
 }
 
+/*
 .age-badge {
+  position: absolute;
+  font-weight: 800;
+  border-radius: 999px;
+  padding: 5px 10px;
+  font-size: 0.95rem;
+  border: 3px solid var(--outline);
+  box-shadow: 0 3px 0 rgba(42, 24, 72, 0.35);
   top: 8px;
   right: 8px;
   background: var(--badge);
   color: white;
 }
+*/
 
 .sticker-badge {
   left: 8px;
@@ -232,7 +240,8 @@ body::before {
   text-underline-offset: 2px;
 }
 
-#story-view {
+#story-view,
+#play-view {
   background:
     radial-gradient(circle at 20% 20%, rgba(255, 255, 255, 0.12) 0 2px, transparent 3px),
     radial-gradient(circle at 70% 35%, rgba(255, 255, 255, 0.1) 0 2px, transparent 3px),
@@ -243,10 +252,186 @@ body::before {
   padding: 18px 16px 32px;
 }
 
-#back {
+#back,
+#play-back,
+#play-toggle,
+#play-story {
   background: var(--button);
   color: var(--ink);
+}
+
+#back,
+#play-back {
   margin-bottom: 18px;
+}
+
+#play-story,
+#play-toggle,
+#play-back {
+  border: 4px solid var(--outline);
+  border-radius: 18px;
+  padding: 14px 12px;
+  min-height: 56px;
+  font: inherit;
+  font-size: 1.15rem;
+  font-weight: 800;
+  cursor: pointer;
+  box-shadow: 0 5px 0 var(--outline);
+}
+
+#play-story {
+  display: block;
+  width: 100%;
+  margin: 0 0 16px;
+}
+
+#play-story:active,
+#play-toggle:active,
+#play-back:active {
+  transform: translateY(3px);
+  box-shadow: 0 2px 0 var(--outline);
+}
+
+#play-scene {
+  max-height: 40vh;
+  overflow: hidden;
+}
+
+#play-scene img {
+  max-height: 36vh;
+  object-fit: contain;
+  background: #120c3d;
+}
+
+.karaoke-stage {
+  margin-top: 16px;
+  padding: 16px;
+  border-radius: 18px;
+  background: var(--paper);
+  color: var(--ink);
+  font-size: 1.55rem;
+  line-height: 1.7;
+  border: 4px solid var(--outline);
+  box-shadow: 0 5px 0 rgba(42, 24, 72, 0.45);
+  max-height: 42vh;
+  overflow: auto;
+}
+
+.karaoke-para {
+  margin: 0 0 14px;
+}
+
+.karaoke-sentence {
+  display: inline;
+}
+
+.karaoke-sentence--active {
+  background: rgba(255, 201, 77, 0.35);
+  border-radius: 8px;
+}
+
+.karaoke-word {
+  display: inline-block;
+  margin: 0 0.12em 0.08em 0;
+  padding: 0 0.08em;
+  border-radius: 6px;
+  transition: color 120ms ease, transform 120ms ease, background 120ms ease;
+}
+
+.karaoke-word--past {
+  color: #8a7040;
+}
+
+.karaoke-word--active {
+  font-weight: 800;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  transform: scale(1.08);
+  background: var(--pink);
+  color: white;
+}
+
+.karaoke-word--active.karaoke-word--role-bull,
+.karaoke-word--active.karaoke-word--role-merchant,
+.karaoke-word--active.karaoke-word--role-fisherman,
+.karaoke-word--active.karaoke-word--role-wazir,
+.karaoke-word--active.karaoke-word--role-king,
+.karaoke-word--active.karaoke-word--role-maaruf,
+.karaoke-word--active.karaoke-word--role-seller,
+.karaoke-word--active.karaoke-word--role-caliph,
+.karaoke-word--active.karaoke-word--role-expert,
+.karaoke-word--active.karaoke-word--role-abu,
+.karaoke-word--active.karaoke-word--role-male {
+  background: #3aa0ff;
+}
+
+.karaoke-word--active.karaoke-word--role-ass {
+  background: #7d9a78;
+}
+
+.karaoke-word--active.karaoke-word--role-shahrazad,
+.karaoke-word--active.karaoke-word--role-dunyazad,
+.karaoke-word--active.karaoke-word--role-fatimah,
+.karaoke-word--active.karaoke-word--role-tawaddud,
+.karaoke-word--active.karaoke-word--role-child,
+.karaoke-word--active.karaoke-word--role-female {
+  background: #ff6b9d;
+}
+
+#play-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+  margin-top: 16px;
+}
+
+#play-toggle {
+  flex: 1 1 140px;
+}
+
+#play-progress {
+  flex: 2 1 180px;
+  height: 18px;
+  border: 4px solid var(--outline);
+  border-radius: 999px;
+  background: #fff6d8;
+  overflow: hidden;
+}
+
+#play-progress-fill {
+  display: block;
+  height: 100%;
+  width: 0;
+  background: var(--pink);
+}
+
+#play-error {
+  margin-top: 14px;
+  font-weight: 800;
+  color: var(--gold);
+}
+
+@media (min-width: 700px) and (orientation: landscape) {
+  #play-view {
+    display: grid;
+    grid-template-columns: 45% 55%;
+    grid-template-areas:
+      "back back"
+      "head head"
+      "scene text"
+      "controls controls"
+      "error error";
+    gap: 12px 18px;
+    align-items: start;
+  }
+  #play-back { grid-area: back; }
+  #play-head { grid-area: head; }
+  #play-scene { grid-area: scene; max-height: none; }
+  #play-scene img { max-height: 70vh; }
+  #karaoke-stage { grid-area: text; margin-top: 0; max-height: 70vh; }
+  #play-controls { grid-area: controls; }
+  #play-error { grid-area: error; }
 }
 
 #story {
@@ -269,10 +454,12 @@ body::before {
   text-underline-offset: 6px;
 }
 
+/*
 .story-head .age-badge {
   top: 0;
   right: 0;
 }
+*/
 
 .pic-caption {
   margin: 10px 0 4px;
@@ -355,6 +542,7 @@ body::before {
   flex: 1 1 140px;
 }
 
+/*
 #lock {
   position: fixed;
   inset: 0;
@@ -365,7 +553,15 @@ body::before {
 }
 
 #lock[hidden] { display: none; }
+*/
 
+#play-view[hidden],
+#story-view[hidden],
+#shelf-view[hidden] {
+  display: none;
+}
+
+/*
 #lock-form {
   width: min(400px, 100%);
   background: var(--paper);
@@ -476,6 +672,24 @@ body::before {
   margin-top: 16px;
 }
 
+.lock-actions button {
+  border: 4px solid var(--outline);
+  border-radius: 18px;
+  padding: 14px 12px;
+  min-height: 56px;
+  font: inherit;
+  font-size: 1.15rem;
+  font-weight: 800;
+  cursor: pointer;
+  box-shadow: 0 5px 0 var(--outline);
+  transition: transform 0.08s ease, box-shadow 0.08s ease;
+}
+
+.lock-actions button:active {
+  transform: translateY(3px);
+  box-shadow: 0 2px 0 var(--outline);
+}
+
 .lock-actions button[type="submit"] {
   background: var(--current);
   color: white;
@@ -486,6 +700,7 @@ body::before {
   background: #e8e0ff;
   flex: 1;
 }
+*/
 
 @media (max-width: 700px) {
   #app { grid-template-columns: 1fr; }
@@ -499,8 +714,10 @@ body::before {
   }
   #sidebar h1 { flex: 1 1 100%; }
   #welcome { flex: 1 1 100%; margin-top: -4px; }
+  /*
   #ages { flex-direction: row; flex-wrap: wrap; flex: 1 1 100%; }
   #ages button { flex: 1 1 calc(33% - 8px); text-align: center; min-width: 72px; }
+  */
   #restore { margin-top: 0; flex: 1 1 100%; }
   .story-head h2 { font-size: 1.65rem; }
 }

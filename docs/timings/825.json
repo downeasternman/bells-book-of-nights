@@ -1,0 +1,6217 @@
+{
+  "image": 825,
+  "voice": "multi",
+  "rate": "-5%",
+  "durationMs": 439606,
+  "speakText": "In the city of Cairo there lived a cobbler named Ma’aruf. He patched old shoes for his living. His shop was small. His tools were worn. His hands were clever, and people brought him sandals with loose straps and slippers with tired soles. When the work came, he earned a little. When the work did not come, he sat and waited, and he hoped. Ma’aruf had a wife named Fatimah. Fatimah liked things just so. She liked the cushion plumped, and the lamp trimmed, and the supper ready at the right hour. If a thing was not just so, she fussed. She fussed about the dust. She fussed about the noise in the street. She fussed about Ma’aruf’s slow stitching, even when the stitching was neat. Ma’aruf was a mild man. He listened, and he nodded, and he tried to keep the peace, because peace made the little house easier to live in. One day Fatimah stood in the doorway of the shop with her arms folded. Ma’aruf, she said, I have a wish, and I wish it tonight. Bring me a honey cake. Not a plain cake. A honey cake, sweet and shining, the kind that drips if you are not careful. I have thought about it all afternoon, and now I cannot think about anything else. Ma’aruf set down the shoe he was mending. He wiped his hands. He smiled, because a wish for cake is not a wicked wish. If I can find the price, he said, I will bring it. Today I have no coins. The work has been slow. But I will try, and perhaps the day will still turn kind. Fatimah tapped her foot. I do not want a perhaps. I want a honey cake. Look in your purse. Look in the jar. Look under the mat. Coins hide in silly places. Ma’aruf looked. He turned the purse inside out. Two threads and a button fell onto the bench. No coin. He looked in the jar by the door. The jar held nails. He lifted the mat. Under the mat there was dust, and under the dust there was floor. I have no coins today, he said gently. Not one. Fatimah’s fussing grew louder, but it stayed the fussing of a person who wanted a treat, not the rage of a person who meant harm. She sighed as if the whole city had disappointed her. She pointed at the empty purse as if the purse had done it on purpose. A cobbler should have coins, she said. Shoes break every day. People walk. Walking breaks shoes. Why is your bench so quiet? Because today the shoes are holding together, said Ma’aruf. I cannot wish holes into other people’s slippers. Fatimah almost laughed, and then she remembered that she was fussing, so she folded her arms again. Then go and ask for work, she said. Mend something. Carry something. Do not come home talking about empty purses. Come home with a honey cake, or at least with the coins to buy one. Ma’aruf nodded. He opened the shop fully and sat where passers-by could see him. He called out, politely, that he could stitch a strap while a person waited. A man walked past with sound shoes. A woman walked past with new slippers. A boy ran past barefoot and did not need a cobbler at all. The morning went by. No work came. Ma’aruf’s stomach rumbled. He had not even the price of bread, and a honey cake cost more than bread. He thought of the pastry seller’s stall, where cakes sat on trays and honey shone like a little sun. He could almost smell it. Smelling is free. Buying is not. At noon he locked the shop and walked through the market, hoping someone might need a quick mend. He stopped in front of the cake stall and looked. The cakes were golden. The honey caught the light. His pockets were still empty. The pastry seller saw his face. You look as if a cake has called your name, he said. My wife has asked for a honey cake, said Ma’aruf. I have no coins. I hoped work would come. Work has stayed away. The pastry seller was kind, but Ma’aruf had no coins, and the cake stayed on the tray. He thanked the seller for the smile and walked on, still hoping. When he came home, Fatimah met him at the door. Her eyes went to his hands. His hands held no parcel. Where is the honey cake? she asked. I have no coins, said Ma’aruf. I looked in the purse, and the jar, and under the mat. I waited for work. I walked through the market. The cake is there, and the coins are not. Fatimah fussed. She fussed about the quiet bench. She fussed about the empty purse. She fussed about a honey cake that existed in the market and did not exist in the house. She did not strike him. She did not throw things. She only sighed and pointed and wished out loud, the way a person wishes when a treat feels very important and the day feels very slow. Ma’aruf sat down. He put the empty purse on the table between them. I will try again tomorrow, he said. Tonight we have bread if we are careful, and we have each other, and we have a wish that has not yet come true. Fatimah looked at the purse. She looked at Ma’aruf’s tired face. Her fussing softened a little, though she still wanted the cake. Tomorrow, then, she said. A proper honey cake. With honey. With honey, said Ma’aruf. The lamp was lit. The little house grew quiet. Outside, Cairo went on walking in shoes that sometimes needed mending. Inside, a cobbler and his wife sat with an empty purse and a wish, and the honey cake remained a hope for another day.",
+  "roles": {
+    "fatimah": {
+      "voice": "en-GB-SoniaNeural",
+      "rate": "-5%",
+      "pitch": "+4Hz"
+    },
+    "maaruf": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-5%",
+      "pitch": "+2Hz"
+    },
+    "narrator": {
+      "voice": "en-GB-SoniaNeural",
+      "rate": "-5%",
+      "pitch": "+0Hz"
+    },
+    "seller": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-5%",
+      "pitch": "-6Hz"
+    }
+  },
+  "paragraphs": [
+    {
+      "text": "In the city of Cairo there lived a cobbler named Ma’aruf. He patched old shoes for his living. His shop was small. His tools were worn. His hands were clever, and people brought him sandals with loose straps and slippers with tired soles. When the work came, he earned a little. When the work did not come, he sat and waited, and he hoped.",
+      "startChar": 0,
+      "endChar": 339,
+      "startMs": 102,
+      "endMs": 26086,
+      "words": [
+        {
+          "text": "In",
+          "startMs": 102,
+          "endMs": 260,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 273,
+          "endMs": 365,
+          "role": "narrator"
+        },
+        {
+          "text": "city",
+          "startMs": 378,
+          "endMs": 708,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 722,
+          "endMs": 840,
+          "role": "narrator"
+        },
+        {
+          "text": "Cairo",
+          "startMs": 853,
+          "endMs": 1287,
+          "role": "narrator"
+        },
+        {
+          "text": "there",
+          "startMs": 1301,
+          "endMs": 1445,
+          "role": "narrator"
+        },
+        {
+          "text": "lived",
+          "startMs": 1458,
+          "endMs": 1735,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 1748,
+          "endMs": 1814,
+          "role": "narrator"
+        },
+        {
+          "text": "cobbler",
+          "startMs": 1827,
+          "endMs": 2223,
+          "role": "narrator"
+        },
+        {
+          "text": "named",
+          "startMs": 2236,
+          "endMs": 2604,
+          "role": "narrator"
+        },
+        {
+          "text": "Ma’aruf",
+          "startMs": 2617,
+          "endMs": 3381,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 4292,
+          "endMs": 4451,
+          "role": "narrator"
+        },
+        {
+          "text": "patched",
+          "startMs": 4464,
+          "endMs": 4898,
+          "role": "narrator"
+        },
+        {
+          "text": "old",
+          "startMs": 4911,
+          "endMs": 5188,
+          "role": "narrator"
+        },
+        {
+          "text": "shoes",
+          "startMs": 5201,
+          "endMs": 5570,
+          "role": "narrator"
+        },
+        {
+          "text": "for",
+          "startMs": 5583,
+          "endMs": 5649,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 5662,
+          "endMs": 5860,
+          "role": "narrator"
+        },
+        {
+          "text": "living",
+          "startMs": 5873,
+          "endMs": 6386,
+          "role": "narrator"
+        },
+        {
+          "text": "His",
+          "startMs": 7295,
+          "endMs": 7519,
+          "role": "narrator"
+        },
+        {
+          "text": "shop",
+          "startMs": 7532,
+          "endMs": 7913,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 7927,
+          "endMs": 8112,
+          "role": "narrator"
+        },
+        {
+          "text": "small",
+          "startMs": 8125,
+          "endMs": 8651,
+          "role": "narrator"
+        },
+        {
+          "text": "His",
+          "startMs": 9560,
+          "endMs": 9797,
+          "role": "narrator"
+        },
+        {
+          "text": "tools",
+          "startMs": 9810,
+          "endMs": 10205,
+          "role": "narrator"
+        },
+        {
+          "text": "were",
+          "startMs": 10218,
+          "endMs": 10336,
+          "role": "narrator"
+        },
+        {
+          "text": "worn",
+          "startMs": 10350,
+          "endMs": 10903,
+          "role": "narrator"
+        },
+        {
+          "text": "His",
+          "startMs": 11812,
+          "endMs": 11996,
+          "role": "narrator"
+        },
+        {
+          "text": "hands",
+          "startMs": 12010,
+          "endMs": 12338,
+          "role": "narrator"
+        },
+        {
+          "text": "were",
+          "startMs": 12352,
+          "endMs": 12431,
+          "role": "narrator"
+        },
+        {
+          "text": "clever",
+          "startMs": 12444,
+          "endMs": 12932,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 13182,
+          "endMs": 13313,
+          "role": "narrator"
+        },
+        {
+          "text": "people",
+          "startMs": 13326,
+          "endMs": 13747,
+          "role": "narrator"
+        },
+        {
+          "text": "brought",
+          "startMs": 13761,
+          "endMs": 14050,
+          "role": "narrator"
+        },
+        {
+          "text": "him",
+          "startMs": 14063,
+          "endMs": 14222,
+          "role": "narrator"
+        },
+        {
+          "text": "sandals",
+          "startMs": 14235,
+          "endMs": 14801,
+          "role": "narrator"
+        },
+        {
+          "text": "with",
+          "startMs": 14814,
+          "endMs": 14972,
+          "role": "narrator"
+        },
+        {
+          "text": "loose",
+          "startMs": 14985,
+          "endMs": 15275,
+          "role": "narrator"
+        },
+        {
+          "text": "straps",
+          "startMs": 15288,
+          "endMs": 15789,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 15802,
+          "endMs": 15920,
+          "role": "narrator"
+        },
+        {
+          "text": "slippers",
+          "startMs": 15934,
+          "endMs": 16420,
+          "role": "narrator"
+        },
+        {
+          "text": "with",
+          "startMs": 16434,
+          "endMs": 16632,
+          "role": "narrator"
+        },
+        {
+          "text": "tired",
+          "startMs": 16645,
+          "endMs": 17079,
+          "role": "narrator"
+        },
+        {
+          "text": "soles",
+          "startMs": 17092,
+          "endMs": 17685,
+          "role": "narrator"
+        },
+        {
+          "text": "When",
+          "startMs": 18593,
+          "endMs": 18817,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 18830,
+          "endMs": 18909,
+          "role": "narrator"
+        },
+        {
+          "text": "work",
+          "startMs": 18922,
+          "endMs": 19266,
+          "role": "narrator"
+        },
+        {
+          "text": "came",
+          "startMs": 19279,
+          "endMs": 19687,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 19963,
+          "endMs": 20108,
+          "role": "narrator"
+        },
+        {
+          "text": "earned",
+          "startMs": 20121,
+          "endMs": 20372,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 20385,
+          "endMs": 20438,
+          "role": "narrator"
+        },
+        {
+          "text": "little",
+          "startMs": 20451,
+          "endMs": 20951,
+          "role": "narrator"
+        },
+        {
+          "text": "When",
+          "startMs": 21860,
+          "endMs": 22083,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 22096,
+          "endMs": 22175,
+          "role": "narrator"
+        },
+        {
+          "text": "work",
+          "startMs": 22189,
+          "endMs": 22583,
+          "role": "narrator"
+        },
+        {
+          "text": "did",
+          "startMs": 22596,
+          "endMs": 22782,
+          "role": "narrator"
+        },
+        {
+          "text": "not",
+          "startMs": 22795,
+          "endMs": 23084,
+          "role": "narrator"
+        },
+        {
+          "text": "come",
+          "startMs": 23097,
+          "endMs": 23479,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 23782,
+          "endMs": 23900,
+          "role": "narrator"
+        },
+        {
+          "text": "sat",
+          "startMs": 23913,
+          "endMs": 24283,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 24362,
+          "endMs": 24467,
+          "role": "narrator"
+        },
+        {
+          "text": "waited",
+          "startMs": 24480,
+          "endMs": 25033,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 25231,
+          "endMs": 25376,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 25389,
+          "endMs": 25534,
+          "role": "narrator"
+        },
+        {
+          "text": "hoped",
+          "startMs": 25547,
+          "endMs": 26086,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "Ma’aruf had a wife named Fatimah. Fatimah liked things just so. She liked the cushion plumped, and the lamp trimmed, and the supper ready at the right hour. If a thing was not just so, she fussed. She fussed about the dust. She fussed about the noise in the street. She fussed about Ma’aruf’s slow stitching, even when the stitching was neat. Ma’aruf was a mild man. He listened, and he nodded, and he tried to keep the peace, because peace made the little house easier to live in.",
+      "startChar": 340,
+      "endChar": 821,
+      "startMs": 27100,
+      "endMs": 63097,
+      "words": [
+        {
+          "text": "Ma’aruf",
+          "startMs": 27100,
+          "endMs": 27719,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 27732,
+          "endMs": 27891,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 27904,
+          "endMs": 27970,
+          "role": "narrator"
+        },
+        {
+          "text": "wife",
+          "startMs": 27983,
+          "endMs": 28364,
+          "role": "narrator"
+        },
+        {
+          "text": "named",
+          "startMs": 28377,
+          "endMs": 28720,
+          "role": "narrator"
+        },
+        {
+          "text": "Fatimah",
+          "startMs": 28733,
+          "endMs": 29325,
+          "role": "narrator"
+        },
+        {
+          "text": "Fatimah",
+          "startMs": 30236,
+          "endMs": 30763,
+          "role": "narrator"
+        },
+        {
+          "text": "liked",
+          "startMs": 30776,
+          "endMs": 31144,
+          "role": "narrator"
+        },
+        {
+          "text": "things",
+          "startMs": 31157,
+          "endMs": 31514,
+          "role": "narrator"
+        },
+        {
+          "text": "just",
+          "startMs": 31527,
+          "endMs": 31843,
+          "role": "narrator"
+        },
+        {
+          "text": "so",
+          "startMs": 31856,
+          "endMs": 32303,
+          "role": "narrator"
+        },
+        {
+          "text": "She",
+          "startMs": 33212,
+          "endMs": 33436,
+          "role": "narrator"
+        },
+        {
+          "text": "liked",
+          "startMs": 33449,
+          "endMs": 33738,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 33752,
+          "endMs": 33857,
+          "role": "narrator"
+        },
+        {
+          "text": "cushion",
+          "startMs": 33870,
+          "endMs": 34251,
+          "role": "narrator"
+        },
+        {
+          "text": "plumped",
+          "startMs": 34265,
+          "endMs": 34818,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 35081,
+          "endMs": 35226,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 35239,
+          "endMs": 35345,
+          "role": "narrator"
+        },
+        {
+          "text": "lamp",
+          "startMs": 35358,
+          "endMs": 35700,
+          "role": "narrator"
+        },
+        {
+          "text": "trimmed",
+          "startMs": 35713,
+          "endMs": 36147,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 36346,
+          "endMs": 36477,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 36490,
+          "endMs": 36596,
+          "role": "narrator"
+        },
+        {
+          "text": "supper",
+          "startMs": 36609,
+          "endMs": 36977,
+          "role": "narrator"
+        },
+        {
+          "text": "ready",
+          "startMs": 36990,
+          "endMs": 37319,
+          "role": "narrator"
+        },
+        {
+          "text": "at",
+          "startMs": 37332,
+          "endMs": 37464,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 37477,
+          "endMs": 37582,
+          "role": "narrator"
+        },
+        {
+          "text": "right",
+          "startMs": 37596,
+          "endMs": 37952,
+          "role": "narrator"
+        },
+        {
+          "text": "hour",
+          "startMs": 37965,
+          "endMs": 38412,
+          "role": "narrator"
+        },
+        {
+          "text": "If",
+          "startMs": 39320,
+          "endMs": 39491,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 39505,
+          "endMs": 39583,
+          "role": "narrator"
+        },
+        {
+          "text": "thing",
+          "startMs": 39597,
+          "endMs": 39834,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 39848,
+          "endMs": 40045,
+          "role": "narrator"
+        },
+        {
+          "text": "not",
+          "startMs": 40058,
+          "endMs": 40374,
+          "role": "narrator"
+        },
+        {
+          "text": "just",
+          "startMs": 40387,
+          "endMs": 40716,
+          "role": "narrator"
+        },
+        {
+          "text": "so",
+          "startMs": 40729,
+          "endMs": 41111,
+          "role": "narrator"
+        },
+        {
+          "text": "she",
+          "startMs": 41362,
+          "endMs": 41559,
+          "role": "narrator"
+        },
+        {
+          "text": "fussed",
+          "startMs": 41572,
+          "endMs": 42112,
+          "role": "narrator"
+        },
+        {
+          "text": "She",
+          "startMs": 43021,
+          "endMs": 43257,
+          "role": "narrator"
+        },
+        {
+          "text": "fussed",
+          "startMs": 43271,
+          "endMs": 43613,
+          "role": "narrator"
+        },
+        {
+          "text": "about",
+          "startMs": 43626,
+          "endMs": 43902,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 43915,
+          "endMs": 44021,
+          "role": "narrator"
+        },
+        {
+          "text": "dust",
+          "startMs": 44034,
+          "endMs": 44586,
+          "role": "narrator"
+        },
+        {
+          "text": "She",
+          "startMs": 45509,
+          "endMs": 45732,
+          "role": "narrator"
+        },
+        {
+          "text": "fussed",
+          "startMs": 45745,
+          "endMs": 46087,
+          "role": "narrator"
+        },
+        {
+          "text": "about",
+          "startMs": 46101,
+          "endMs": 46365,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 46378,
+          "endMs": 46470,
+          "role": "narrator"
+        },
+        {
+          "text": "noise",
+          "startMs": 46483,
+          "endMs": 46825,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 46838,
+          "endMs": 46917,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 46931,
+          "endMs": 47036,
+          "role": "narrator"
+        },
+        {
+          "text": "street",
+          "startMs": 47049,
+          "endMs": 47602,
+          "role": "narrator"
+        },
+        {
+          "text": "She",
+          "startMs": 48511,
+          "endMs": 48761,
+          "role": "narrator"
+        },
+        {
+          "text": "fussed",
+          "startMs": 48774,
+          "endMs": 49116,
+          "role": "narrator"
+        },
+        {
+          "text": "about",
+          "startMs": 49129,
+          "endMs": 49405,
+          "role": "narrator"
+        },
+        {
+          "text": "Ma’aruf’s",
+          "startMs": 49418,
+          "endMs": 50012,
+          "role": "narrator"
+        },
+        {
+          "text": "slow",
+          "startMs": 50025,
+          "endMs": 50301,
+          "role": "narrator"
+        },
+        {
+          "text": "stitching",
+          "startMs": 50314,
+          "endMs": 50893,
+          "role": "narrator"
+        },
+        {
+          "text": "even",
+          "startMs": 51143,
+          "endMs": 51486,
+          "role": "narrator"
+        },
+        {
+          "text": "when",
+          "startMs": 51499,
+          "endMs": 51644,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 51657,
+          "endMs": 51763,
+          "role": "narrator"
+        },
+        {
+          "text": "stitching",
+          "startMs": 51776,
+          "endMs": 52249,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 52263,
+          "endMs": 52434,
+          "role": "narrator"
+        },
+        {
+          "text": "neat",
+          "startMs": 52447,
+          "endMs": 52907,
+          "role": "narrator"
+        },
+        {
+          "text": "Ma’aruf",
+          "startMs": 53829,
+          "endMs": 54474,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 54487,
+          "endMs": 54632,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 54645,
+          "endMs": 54711,
+          "role": "narrator"
+        },
+        {
+          "text": "mild",
+          "startMs": 54724,
+          "endMs": 55172,
+          "role": "narrator"
+        },
+        {
+          "text": "man",
+          "startMs": 55186,
+          "endMs": 55633,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 56542,
+          "endMs": 56713,
+          "role": "narrator"
+        },
+        {
+          "text": "listened",
+          "startMs": 56726,
+          "endMs": 57239,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 57397,
+          "endMs": 57555,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 57568,
+          "endMs": 57713,
+          "role": "narrator"
+        },
+        {
+          "text": "nodded",
+          "startMs": 57726,
+          "endMs": 58188,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 58385,
+          "endMs": 58516,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 58530,
+          "endMs": 58635,
+          "role": "narrator"
+        },
+        {
+          "text": "tried",
+          "startMs": 58648,
+          "endMs": 58964,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 58977,
+          "endMs": 59082,
+          "role": "narrator"
+        },
+        {
+          "text": "keep",
+          "startMs": 59095,
+          "endMs": 59332,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 59345,
+          "endMs": 59451,
+          "role": "narrator"
+        },
+        {
+          "text": "peace",
+          "startMs": 59464,
+          "endMs": 59952,
+          "role": "narrator"
+        },
+        {
+          "text": "because",
+          "startMs": 60202,
+          "endMs": 60517,
+          "role": "narrator"
+        },
+        {
+          "text": "peace",
+          "startMs": 60531,
+          "endMs": 60899,
+          "role": "narrator"
+        },
+        {
+          "text": "made",
+          "startMs": 60912,
+          "endMs": 61123,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 61136,
+          "endMs": 61228,
+          "role": "narrator"
+        },
+        {
+          "text": "little",
+          "startMs": 61241,
+          "endMs": 61611,
+          "role": "narrator"
+        },
+        {
+          "text": "house",
+          "startMs": 61624,
+          "endMs": 61966,
+          "role": "narrator"
+        },
+        {
+          "text": "easier",
+          "startMs": 61979,
+          "endMs": 62374,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 62387,
+          "endMs": 62518,
+          "role": "narrator"
+        },
+        {
+          "text": "live",
+          "startMs": 62532,
+          "endMs": 62755,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 62769,
+          "endMs": 63097,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "One day Fatimah stood in the doorway of the shop with her arms folded.",
+      "startChar": 822,
+      "endChar": 892,
+      "startMs": 64130,
+      "endMs": 68096,
+      "words": [
+        {
+          "text": "One",
+          "startMs": 64130,
+          "endMs": 64422,
+          "role": "narrator"
+        },
+        {
+          "text": "day",
+          "startMs": 64435,
+          "endMs": 64659,
+          "role": "narrator"
+        },
+        {
+          "text": "Fatimah",
+          "startMs": 64673,
+          "endMs": 65188,
+          "role": "narrator"
+        },
+        {
+          "text": "stood",
+          "startMs": 65201,
+          "endMs": 65506,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 65519,
+          "endMs": 65611,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 65624,
+          "endMs": 65730,
+          "role": "narrator"
+        },
+        {
+          "text": "doorway",
+          "startMs": 65743,
+          "endMs": 66152,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 66165,
+          "endMs": 66285,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 66298,
+          "endMs": 66377,
+          "role": "narrator"
+        },
+        {
+          "text": "shop",
+          "startMs": 66390,
+          "endMs": 66774,
+          "role": "narrator"
+        },
+        {
+          "text": "with",
+          "startMs": 66787,
+          "endMs": 66906,
+          "role": "narrator"
+        },
+        {
+          "text": "her",
+          "startMs": 66919,
+          "endMs": 67091,
+          "role": "narrator"
+        },
+        {
+          "text": "arms",
+          "startMs": 67105,
+          "endMs": 67487,
+          "role": "narrator"
+        },
+        {
+          "text": "folded",
+          "startMs": 67500,
+          "endMs": 68096,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "“Ma’aruf,” she said, “I have a wish, and I wish it tonight. Bring me a honey cake. Not a plain cake. A honey cake, sweet and shining, the kind that drips if you are not careful. I have thought about it all afternoon, and now I cannot think about anything else.”",
+      "startChar": 893,
+      "endChar": 1150,
+      "startMs": 69121,
+      "endMs": 90787,
+      "words": [
+        {
+          "text": "Ma’aruf",
+          "startMs": 69121,
+          "endMs": 69906,
+          "role": "fatimah"
+        },
+        {
+          "text": "she",
+          "startMs": 71015,
+          "endMs": 71216,
+          "role": "narrator"
+        },
+        {
+          "text": "said",
+          "startMs": 71229,
+          "endMs": 71614,
+          "role": "narrator"
+        },
+        {
+          "text": "I",
+          "startMs": 72908,
+          "endMs": 73027,
+          "role": "fatimah"
+        },
+        {
+          "text": "have",
+          "startMs": 73040,
+          "endMs": 73238,
+          "role": "fatimah"
+        },
+        {
+          "text": "a",
+          "startMs": 73251,
+          "endMs": 73317,
+          "role": "fatimah"
+        },
+        {
+          "text": "wish",
+          "startMs": 73330,
+          "endMs": 73764,
+          "role": "fatimah"
+        },
+        {
+          "text": "and",
+          "startMs": 73988,
+          "endMs": 74093,
+          "role": "fatimah"
+        },
+        {
+          "text": "I",
+          "startMs": 74108,
+          "endMs": 74186,
+          "role": "fatimah"
+        },
+        {
+          "text": "wish",
+          "startMs": 74200,
+          "endMs": 74436,
+          "role": "fatimah"
+        },
+        {
+          "text": "it",
+          "startMs": 74450,
+          "endMs": 74568,
+          "role": "fatimah"
+        },
+        {
+          "text": "tonight",
+          "startMs": 74581,
+          "endMs": 75227,
+          "role": "fatimah"
+        },
+        {
+          "text": "Bring",
+          "startMs": 76138,
+          "endMs": 76388,
+          "role": "fatimah"
+        },
+        {
+          "text": "me",
+          "startMs": 76402,
+          "endMs": 76533,
+          "role": "fatimah"
+        },
+        {
+          "text": "a",
+          "startMs": 76546,
+          "endMs": 76599,
+          "role": "fatimah"
+        },
+        {
+          "text": "honey",
+          "startMs": 76612,
+          "endMs": 76982,
+          "role": "fatimah"
+        },
+        {
+          "text": "cake",
+          "startMs": 76995,
+          "endMs": 77508,
+          "role": "fatimah"
+        },
+        {
+          "text": "Not",
+          "startMs": 78418,
+          "endMs": 78694,
+          "role": "fatimah"
+        },
+        {
+          "text": "a",
+          "startMs": 78707,
+          "endMs": 78786,
+          "role": "fatimah"
+        },
+        {
+          "text": "plain",
+          "startMs": 78799,
+          "endMs": 79181,
+          "role": "fatimah"
+        },
+        {
+          "text": "cake",
+          "startMs": 79194,
+          "endMs": 79735,
+          "role": "fatimah"
+        },
+        {
+          "text": "A",
+          "startMs": 80643,
+          "endMs": 80749,
+          "role": "fatimah"
+        },
+        {
+          "text": "honey",
+          "startMs": 80762,
+          "endMs": 81092,
+          "role": "fatimah"
+        },
+        {
+          "text": "cake",
+          "startMs": 81105,
+          "endMs": 81526,
+          "role": "fatimah"
+        },
+        {
+          "text": "sweet",
+          "startMs": 81697,
+          "endMs": 82040,
+          "role": "fatimah"
+        },
+        {
+          "text": "and",
+          "startMs": 82053,
+          "endMs": 82145,
+          "role": "fatimah"
+        },
+        {
+          "text": "shining",
+          "startMs": 82159,
+          "endMs": 82739,
+          "role": "fatimah"
+        },
+        {
+          "text": "the",
+          "startMs": 82923,
+          "endMs": 83028,
+          "role": "fatimah"
+        },
+        {
+          "text": "kind",
+          "startMs": 83041,
+          "endMs": 83383,
+          "role": "fatimah"
+        },
+        {
+          "text": "that",
+          "startMs": 83396,
+          "endMs": 83541,
+          "role": "fatimah"
+        },
+        {
+          "text": "drips",
+          "startMs": 83555,
+          "endMs": 83937,
+          "role": "fatimah"
+        },
+        {
+          "text": "if",
+          "startMs": 83950,
+          "endMs": 84068,
+          "role": "fatimah"
+        },
+        {
+          "text": "you",
+          "startMs": 84082,
+          "endMs": 84200,
+          "role": "fatimah"
+        },
+        {
+          "text": "are",
+          "startMs": 84213,
+          "endMs": 84305,
+          "role": "fatimah"
+        },
+        {
+          "text": "not",
+          "startMs": 84319,
+          "endMs": 84648,
+          "role": "fatimah"
+        },
+        {
+          "text": "careful",
+          "startMs": 84662,
+          "endMs": 85267,
+          "role": "fatimah"
+        },
+        {
+          "text": "I",
+          "startMs": 86177,
+          "endMs": 86322,
+          "role": "fatimah"
+        },
+        {
+          "text": "have",
+          "startMs": 86335,
+          "endMs": 86532,
+          "role": "fatimah"
+        },
+        {
+          "text": "thought",
+          "startMs": 86545,
+          "endMs": 86821,
+          "role": "fatimah"
+        },
+        {
+          "text": "about",
+          "startMs": 86835,
+          "endMs": 87125,
+          "role": "fatimah"
+        },
+        {
+          "text": "it",
+          "startMs": 87138,
+          "endMs": 87257,
+          "role": "fatimah"
+        },
+        {
+          "text": "all",
+          "startMs": 87270,
+          "endMs": 87441,
+          "role": "fatimah"
+        },
+        {
+          "text": "afternoon",
+          "startMs": 87454,
+          "endMs": 88113,
+          "role": "fatimah"
+        },
+        {
+          "text": "and",
+          "startMs": 88402,
+          "endMs": 88547,
+          "role": "fatimah"
+        },
+        {
+          "text": "now",
+          "startMs": 88560,
+          "endMs": 88772,
+          "role": "fatimah"
+        },
+        {
+          "text": "I",
+          "startMs": 88785,
+          "endMs": 88864,
+          "role": "fatimah"
+        },
+        {
+          "text": "cannot",
+          "startMs": 88877,
+          "endMs": 89298,
+          "role": "fatimah"
+        },
+        {
+          "text": "think",
+          "startMs": 89311,
+          "endMs": 89575,
+          "role": "fatimah"
+        },
+        {
+          "text": "about",
+          "startMs": 89589,
+          "endMs": 89904,
+          "role": "fatimah"
+        },
+        {
+          "text": "anything",
+          "startMs": 89918,
+          "endMs": 90339,
+          "role": "fatimah"
+        },
+        {
+          "text": "else",
+          "startMs": 90352,
+          "endMs": 90787,
+          "role": "fatimah"
+        }
+      ]
+    },
+    {
+      "text": "Ma’aruf set down the shoe he was mending. He wiped his hands. He smiled, because a wish for cake is not a wicked wish.",
+      "startChar": 1151,
+      "endChar": 1269,
+      "startMs": 91818,
+      "endMs": 101025,
+      "words": [
+        {
+          "text": "Ma’aruf",
+          "startMs": 91818,
+          "endMs": 92465,
+          "role": "narrator"
+        },
+        {
+          "text": "set",
+          "startMs": 92478,
+          "endMs": 92781,
+          "role": "narrator"
+        },
+        {
+          "text": "down",
+          "startMs": 92794,
+          "endMs": 93058,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 93071,
+          "endMs": 93150,
+          "role": "narrator"
+        },
+        {
+          "text": "shoe",
+          "startMs": 93163,
+          "endMs": 93454,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 93467,
+          "endMs": 93585,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 93598,
+          "endMs": 93756,
+          "role": "narrator"
+        },
+        {
+          "text": "mending",
+          "startMs": 93770,
+          "endMs": 94364,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 95276,
+          "endMs": 95421,
+          "role": "narrator"
+        },
+        {
+          "text": "wiped",
+          "startMs": 95434,
+          "endMs": 95777,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 95790,
+          "endMs": 95948,
+          "role": "narrator"
+        },
+        {
+          "text": "hands",
+          "startMs": 95961,
+          "endMs": 96568,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 97478,
+          "endMs": 97636,
+          "role": "narrator"
+        },
+        {
+          "text": "smiled",
+          "startMs": 97650,
+          "endMs": 98243,
+          "role": "narrator"
+        },
+        {
+          "text": "because",
+          "startMs": 98440,
+          "endMs": 98730,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 98744,
+          "endMs": 98823,
+          "role": "narrator"
+        },
+        {
+          "text": "wish",
+          "startMs": 98836,
+          "endMs": 99153,
+          "role": "narrator"
+        },
+        {
+          "text": "for",
+          "startMs": 99166,
+          "endMs": 99271,
+          "role": "narrator"
+        },
+        {
+          "text": "cake",
+          "startMs": 99284,
+          "endMs": 99601,
+          "role": "narrator"
+        },
+        {
+          "text": "is",
+          "startMs": 99614,
+          "endMs": 99772,
+          "role": "narrator"
+        },
+        {
+          "text": "not",
+          "startMs": 99785,
+          "endMs": 100076,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 100089,
+          "endMs": 100155,
+          "role": "narrator"
+        },
+        {
+          "text": "wicked",
+          "startMs": 100168,
+          "endMs": 100537,
+          "role": "narrator"
+        },
+        {
+          "text": "wish",
+          "startMs": 100550,
+          "endMs": 101025,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "“If I can find the price,” he said, “I will bring it. Today I have no coins. The work has been slow. But I will try, and perhaps the day will still turn kind.”",
+      "startChar": 1270,
+      "endChar": 1425,
+      "startMs": 102041,
+      "endMs": 116339,
+      "words": [
+        {
+          "text": "If",
+          "startMs": 102041,
+          "endMs": 102241,
+          "role": "maaruf"
+        },
+        {
+          "text": "I",
+          "startMs": 102254,
+          "endMs": 102360,
+          "role": "maaruf"
+        },
+        {
+          "text": "can",
+          "startMs": 102373,
+          "endMs": 102571,
+          "role": "maaruf"
+        },
+        {
+          "text": "find",
+          "startMs": 102586,
+          "endMs": 102890,
+          "role": "maaruf"
+        },
+        {
+          "text": "the",
+          "startMs": 102903,
+          "endMs": 102997,
+          "role": "maaruf"
+        },
+        {
+          "text": "price",
+          "startMs": 103010,
+          "endMs": 103554,
+          "role": "maaruf"
+        },
+        {
+          "text": "he",
+          "startMs": 104607,
+          "endMs": 104767,
+          "role": "narrator"
+        },
+        {
+          "text": "said",
+          "startMs": 104780,
+          "endMs": 105206,
+          "role": "narrator"
+        },
+        {
+          "text": "I",
+          "startMs": 106500,
+          "endMs": 106632,
+          "role": "maaruf"
+        },
+        {
+          "text": "will",
+          "startMs": 106646,
+          "endMs": 106843,
+          "role": "maaruf"
+        },
+        {
+          "text": "bring",
+          "startMs": 106856,
+          "endMs": 107093,
+          "role": "maaruf"
+        },
+        {
+          "text": "it",
+          "startMs": 107106,
+          "endMs": 107371,
+          "role": "maaruf"
+        },
+        {
+          "text": "Today",
+          "startMs": 108296,
+          "endMs": 108666,
+          "role": "maaruf"
+        },
+        {
+          "text": "I",
+          "startMs": 108679,
+          "endMs": 108824,
+          "role": "maaruf"
+        },
+        {
+          "text": "have",
+          "startMs": 108837,
+          "endMs": 109087,
+          "role": "maaruf"
+        },
+        {
+          "text": "no",
+          "startMs": 109100,
+          "endMs": 109311,
+          "role": "maaruf"
+        },
+        {
+          "text": "coins",
+          "startMs": 109325,
+          "endMs": 109918,
+          "role": "maaruf"
+        },
+        {
+          "text": "The",
+          "startMs": 110828,
+          "endMs": 110959,
+          "role": "maaruf"
+        },
+        {
+          "text": "work",
+          "startMs": 110972,
+          "endMs": 111289,
+          "role": "maaruf"
+        },
+        {
+          "text": "has",
+          "startMs": 111302,
+          "endMs": 111434,
+          "role": "maaruf"
+        },
+        {
+          "text": "been",
+          "startMs": 111447,
+          "endMs": 111619,
+          "role": "maaruf"
+        },
+        {
+          "text": "slow",
+          "startMs": 111632,
+          "endMs": 112107,
+          "role": "maaruf"
+        },
+        {
+          "text": "But",
+          "startMs": 113016,
+          "endMs": 113162,
+          "role": "maaruf"
+        },
+        {
+          "text": "I",
+          "startMs": 113175,
+          "endMs": 113280,
+          "role": "maaruf"
+        },
+        {
+          "text": "will",
+          "startMs": 113293,
+          "endMs": 113464,
+          "role": "maaruf"
+        },
+        {
+          "text": "try",
+          "startMs": 113477,
+          "endMs": 113860,
+          "role": "maaruf"
+        },
+        {
+          "text": "and",
+          "startMs": 114058,
+          "endMs": 114137,
+          "role": "maaruf"
+        },
+        {
+          "text": "perhaps",
+          "startMs": 114150,
+          "endMs": 114586,
+          "role": "maaruf"
+        },
+        {
+          "text": "the",
+          "startMs": 114599,
+          "endMs": 114704,
+          "role": "maaruf"
+        },
+        {
+          "text": "day",
+          "startMs": 114717,
+          "endMs": 114901,
+          "role": "maaruf"
+        },
+        {
+          "text": "will",
+          "startMs": 114915,
+          "endMs": 115087,
+          "role": "maaruf"
+        },
+        {
+          "text": "still",
+          "startMs": 115100,
+          "endMs": 115429,
+          "role": "maaruf"
+        },
+        {
+          "text": "turn",
+          "startMs": 115442,
+          "endMs": 115759,
+          "role": "maaruf"
+        },
+        {
+          "text": "kind",
+          "startMs": 115772,
+          "endMs": 116339,
+          "role": "maaruf"
+        }
+      ]
+    },
+    {
+      "text": "Fatimah tapped her foot. “I do not want a perhaps. I want a honey cake. Look in your purse. Look in the jar. Look under the mat. Coins hide in silly places.”",
+      "startChar": 1426,
+      "endChar": 1581,
+      "startMs": 117371,
+      "endMs": 132760,
+      "words": [
+        {
+          "text": "Fatimah",
+          "startMs": 117371,
+          "endMs": 117929,
+          "role": "narrator"
+        },
+        {
+          "text": "tapped",
+          "startMs": 117942,
+          "endMs": 118313,
+          "role": "narrator"
+        },
+        {
+          "text": "her",
+          "startMs": 118327,
+          "endMs": 118472,
+          "role": "narrator"
+        },
+        {
+          "text": "foot",
+          "startMs": 118485,
+          "endMs": 118924,
+          "role": "narrator"
+        },
+        {
+          "text": "I",
+          "startMs": 119960,
+          "endMs": 120079,
+          "role": "fatimah"
+        },
+        {
+          "text": "do",
+          "startMs": 120092,
+          "endMs": 120408,
+          "role": "fatimah"
+        },
+        {
+          "text": "not",
+          "startMs": 120422,
+          "endMs": 120632,
+          "role": "fatimah"
+        },
+        {
+          "text": "want",
+          "startMs": 120645,
+          "endMs": 120909,
+          "role": "fatimah"
+        },
+        {
+          "text": "a",
+          "startMs": 120923,
+          "endMs": 120988,
+          "role": "fatimah"
+        },
+        {
+          "text": "perhaps",
+          "startMs": 121002,
+          "endMs": 121674,
+          "role": "fatimah"
+        },
+        {
+          "text": "I",
+          "startMs": 122585,
+          "endMs": 122731,
+          "role": "fatimah"
+        },
+        {
+          "text": "want",
+          "startMs": 122744,
+          "endMs": 123007,
+          "role": "fatimah"
+        },
+        {
+          "text": "a",
+          "startMs": 123020,
+          "endMs": 123073,
+          "role": "fatimah"
+        },
+        {
+          "text": "honey",
+          "startMs": 123086,
+          "endMs": 123429,
+          "role": "fatimah"
+        },
+        {
+          "text": "cake",
+          "startMs": 123442,
+          "endMs": 123970,
+          "role": "fatimah"
+        },
+        {
+          "text": "Look",
+          "startMs": 124879,
+          "endMs": 125115,
+          "role": "fatimah"
+        },
+        {
+          "text": "in",
+          "startMs": 125129,
+          "endMs": 125235,
+          "role": "fatimah"
+        },
+        {
+          "text": "your",
+          "startMs": 125248,
+          "endMs": 125380,
+          "role": "fatimah"
+        },
+        {
+          "text": "purse",
+          "startMs": 125393,
+          "endMs": 125999,
+          "role": "fatimah"
+        },
+        {
+          "text": "Look",
+          "startMs": 126908,
+          "endMs": 127146,
+          "role": "fatimah"
+        },
+        {
+          "text": "in",
+          "startMs": 127159,
+          "endMs": 127264,
+          "role": "fatimah"
+        },
+        {
+          "text": "the",
+          "startMs": 127277,
+          "endMs": 127383,
+          "role": "fatimah"
+        },
+        {
+          "text": "jar",
+          "startMs": 127396,
+          "endMs": 127831,
+          "role": "fatimah"
+        },
+        {
+          "text": "Look",
+          "startMs": 128740,
+          "endMs": 129004,
+          "role": "fatimah"
+        },
+        {
+          "text": "under",
+          "startMs": 129017,
+          "endMs": 129267,
+          "role": "fatimah"
+        },
+        {
+          "text": "the",
+          "startMs": 129280,
+          "endMs": 129386,
+          "role": "fatimah"
+        },
+        {
+          "text": "mat",
+          "startMs": 129399,
+          "endMs": 129887,
+          "role": "fatimah"
+        },
+        {
+          "text": "Coins",
+          "startMs": 130809,
+          "endMs": 131139,
+          "role": "fatimah"
+        },
+        {
+          "text": "hide",
+          "startMs": 131152,
+          "endMs": 131521,
+          "role": "fatimah"
+        },
+        {
+          "text": "in",
+          "startMs": 131534,
+          "endMs": 131666,
+          "role": "fatimah"
+        },
+        {
+          "text": "silly",
+          "startMs": 131679,
+          "endMs": 132034,
+          "role": "fatimah"
+        },
+        {
+          "text": "places",
+          "startMs": 132048,
+          "endMs": 132760,
+          "role": "fatimah"
+        }
+      ]
+    },
+    {
+      "text": "Ma’aruf looked. He turned the purse inside out. Two threads and a button fell onto the bench. No coin. He looked in the jar by the door. The jar held nails. He lifted the mat. Under the mat there was dust, and under the dust there was floor.",
+      "startChar": 1582,
+      "endChar": 1823,
+      "startMs": 133782,
+      "endMs": 154858,
+      "words": [
+        {
+          "text": "Ma’aruf",
+          "startMs": 133782,
+          "endMs": 134388,
+          "role": "narrator"
+        },
+        {
+          "text": "looked",
+          "startMs": 134402,
+          "endMs": 134888,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 135813,
+          "endMs": 135971,
+          "role": "narrator"
+        },
+        {
+          "text": "turned",
+          "startMs": 135984,
+          "endMs": 136314,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 136327,
+          "endMs": 136419,
+          "role": "narrator"
+        },
+        {
+          "text": "purse",
+          "startMs": 136433,
+          "endMs": 136827,
+          "role": "narrator"
+        },
+        {
+          "text": "inside",
+          "startMs": 136840,
+          "endMs": 137315,
+          "role": "narrator"
+        },
+        {
+          "text": "out",
+          "startMs": 137328,
+          "endMs": 137776,
+          "role": "narrator"
+        },
+        {
+          "text": "Two",
+          "startMs": 138698,
+          "endMs": 138961,
+          "role": "narrator"
+        },
+        {
+          "text": "threads",
+          "startMs": 138974,
+          "endMs": 139409,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 139422,
+          "endMs": 139541,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 139554,
+          "endMs": 139620,
+          "role": "narrator"
+        },
+        {
+          "text": "button",
+          "startMs": 139633,
+          "endMs": 140067,
+          "role": "narrator"
+        },
+        {
+          "text": "fell",
+          "startMs": 140080,
+          "endMs": 140423,
+          "role": "narrator"
+        },
+        {
+          "text": "onto",
+          "startMs": 140437,
+          "endMs": 140700,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 140713,
+          "endMs": 140831,
+          "role": "narrator"
+        },
+        {
+          "text": "bench",
+          "startMs": 140844,
+          "endMs": 141372,
+          "role": "narrator"
+        },
+        {
+          "text": "No",
+          "startMs": 142294,
+          "endMs": 142557,
+          "role": "narrator"
+        },
+        {
+          "text": "coin",
+          "startMs": 142570,
+          "endMs": 143110,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 144018,
+          "endMs": 144176,
+          "role": "narrator"
+        },
+        {
+          "text": "looked",
+          "startMs": 144190,
+          "endMs": 144467,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 144480,
+          "endMs": 144585,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 144598,
+          "endMs": 144691,
+          "role": "narrator"
+        },
+        {
+          "text": "jar",
+          "startMs": 144704,
+          "endMs": 144993,
+          "role": "narrator"
+        },
+        {
+          "text": "by",
+          "startMs": 145006,
+          "endMs": 145151,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 145164,
+          "endMs": 145297,
+          "role": "narrator"
+        },
+        {
+          "text": "door",
+          "startMs": 145310,
+          "endMs": 145757,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 146666,
+          "endMs": 146824,
+          "role": "narrator"
+        },
+        {
+          "text": "jar",
+          "startMs": 146837,
+          "endMs": 147114,
+          "role": "narrator"
+        },
+        {
+          "text": "held",
+          "startMs": 147127,
+          "endMs": 147483,
+          "role": "narrator"
+        },
+        {
+          "text": "nails",
+          "startMs": 147496,
+          "endMs": 148128,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 149037,
+          "endMs": 149195,
+          "role": "narrator"
+        },
+        {
+          "text": "lifted",
+          "startMs": 149208,
+          "endMs": 149656,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 149669,
+          "endMs": 149774,
+          "role": "narrator"
+        },
+        {
+          "text": "mat",
+          "startMs": 149788,
+          "endMs": 150275,
+          "role": "narrator"
+        },
+        {
+          "text": "Under",
+          "startMs": 151197,
+          "endMs": 151500,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 151513,
+          "endMs": 151632,
+          "role": "narrator"
+        },
+        {
+          "text": "mat",
+          "startMs": 151645,
+          "endMs": 151908,
+          "role": "narrator"
+        },
+        {
+          "text": "there",
+          "startMs": 151921,
+          "endMs": 152040,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 152053,
+          "endMs": 152277,
+          "role": "narrator"
+        },
+        {
+          "text": "dust",
+          "startMs": 152291,
+          "endMs": 152777,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 153080,
+          "endMs": 153264,
+          "role": "narrator"
+        },
+        {
+          "text": "under",
+          "startMs": 153278,
+          "endMs": 153555,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 153568,
+          "endMs": 153699,
+          "role": "narrator"
+        },
+        {
+          "text": "dust",
+          "startMs": 153713,
+          "endMs": 154055,
+          "role": "narrator"
+        },
+        {
+          "text": "there",
+          "startMs": 154068,
+          "endMs": 154186,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 154200,
+          "endMs": 154398,
+          "role": "narrator"
+        },
+        {
+          "text": "floor",
+          "startMs": 154411,
+          "endMs": 154858,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "“I have no coins today,” he said gently. “Not one.”",
+      "startChar": 1824,
+      "endChar": 1871,
+      "startMs": 155885,
+      "endMs": 161096,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 155885,
+          "endMs": 155991,
+          "role": "maaruf"
+        },
+        {
+          "text": "have",
+          "startMs": 156005,
+          "endMs": 156204,
+          "role": "maaruf"
+        },
+        {
+          "text": "no",
+          "startMs": 156217,
+          "endMs": 156416,
+          "role": "maaruf"
+        },
+        {
+          "text": "coins",
+          "startMs": 156430,
+          "endMs": 156801,
+          "role": "maaruf"
+        },
+        {
+          "text": "today",
+          "startMs": 156814,
+          "endMs": 157319,
+          "role": "maaruf"
+        },
+        {
+          "text": "he",
+          "startMs": 158355,
+          "endMs": 158515,
+          "role": "narrator"
+        },
+        {
+          "text": "said",
+          "startMs": 158528,
+          "endMs": 158821,
+          "role": "narrator"
+        },
+        {
+          "text": "gently",
+          "startMs": 158834,
+          "endMs": 159379,
+          "role": "narrator"
+        },
+        {
+          "text": "Not",
+          "startMs": 160417,
+          "endMs": 160683,
+          "role": "maaruf"
+        },
+        {
+          "text": "one",
+          "startMs": 160696,
+          "endMs": 161096,
+          "role": "maaruf"
+        }
+      ]
+    },
+    {
+      "text": "Fatimah’s fussing grew louder, but it stayed the fussing of a person who wanted a treat, not the rage of a person who meant harm. She sighed as if the whole city had disappointed her. She pointed at the empty purse as if the purse had done it on purpose.",
+      "startChar": 1872,
+      "endChar": 2126,
+      "startMs": 162310,
+      "endMs": 178505,
+      "words": [
+        {
+          "text": "Fatimah’s",
+          "startMs": 162310,
+          "endMs": 162943,
+          "role": "narrator"
+        },
+        {
+          "text": "fussing",
+          "startMs": 162956,
+          "endMs": 163351,
+          "role": "narrator"
+        },
+        {
+          "text": "grew",
+          "startMs": 163364,
+          "endMs": 163588,
+          "role": "narrator"
+        },
+        {
+          "text": "louder",
+          "startMs": 163602,
+          "endMs": 164049,
+          "role": "narrator"
+        },
+        {
+          "text": "but",
+          "startMs": 164366,
+          "endMs": 164511,
+          "role": "narrator"
+        },
+        {
+          "text": "it",
+          "startMs": 164524,
+          "endMs": 164642,
+          "role": "narrator"
+        },
+        {
+          "text": "stayed",
+          "startMs": 164655,
+          "endMs": 165012,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 165025,
+          "endMs": 165117,
+          "role": "narrator"
+        },
+        {
+          "text": "fussing",
+          "startMs": 165130,
+          "endMs": 165564,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 165577,
+          "endMs": 165669,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 165683,
+          "endMs": 165749,
+          "role": "narrator"
+        },
+        {
+          "text": "person",
+          "startMs": 165763,
+          "endMs": 166223,
+          "role": "narrator"
+        },
+        {
+          "text": "who",
+          "startMs": 166236,
+          "endMs": 166355,
+          "role": "narrator"
+        },
+        {
+          "text": "wanted",
+          "startMs": 166368,
+          "endMs": 166711,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 166724,
+          "endMs": 166790,
+          "role": "narrator"
+        },
+        {
+          "text": "treat",
+          "startMs": 166803,
+          "endMs": 167290,
+          "role": "narrator"
+        },
+        {
+          "text": "not",
+          "startMs": 167528,
+          "endMs": 167764,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 167778,
+          "endMs": 167883,
+          "role": "narrator"
+        },
+        {
+          "text": "rage",
+          "startMs": 167896,
+          "endMs": 168226,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 168239,
+          "endMs": 168344,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 168358,
+          "endMs": 168423,
+          "role": "narrator"
+        },
+        {
+          "text": "person",
+          "startMs": 168437,
+          "endMs": 168911,
+          "role": "narrator"
+        },
+        {
+          "text": "who",
+          "startMs": 168924,
+          "endMs": 169109,
+          "role": "narrator"
+        },
+        {
+          "text": "meant",
+          "startMs": 169122,
+          "endMs": 169385,
+          "role": "narrator"
+        },
+        {
+          "text": "harm",
+          "startMs": 169398,
+          "endMs": 169860,
+          "role": "narrator"
+        },
+        {
+          "text": "She",
+          "startMs": 170771,
+          "endMs": 170995,
+          "role": "narrator"
+        },
+        {
+          "text": "sighed",
+          "startMs": 171008,
+          "endMs": 171364,
+          "role": "narrator"
+        },
+        {
+          "text": "as",
+          "startMs": 171377,
+          "endMs": 171470,
+          "role": "narrator"
+        },
+        {
+          "text": "if",
+          "startMs": 171483,
+          "endMs": 171627,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 171641,
+          "endMs": 171733,
+          "role": "narrator"
+        },
+        {
+          "text": "whole",
+          "startMs": 171746,
+          "endMs": 172049,
+          "role": "narrator"
+        },
+        {
+          "text": "city",
+          "startMs": 172063,
+          "endMs": 172431,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 172444,
+          "endMs": 172615,
+          "role": "narrator"
+        },
+        {
+          "text": "disappointed",
+          "startMs": 172628,
+          "endMs": 173340,
+          "role": "narrator"
+        },
+        {
+          "text": "her",
+          "startMs": 173353,
+          "endMs": 173749,
+          "role": "narrator"
+        },
+        {
+          "text": "She",
+          "startMs": 174671,
+          "endMs": 174881,
+          "role": "narrator"
+        },
+        {
+          "text": "pointed",
+          "startMs": 174895,
+          "endMs": 175343,
+          "role": "narrator"
+        },
+        {
+          "text": "at",
+          "startMs": 175356,
+          "endMs": 175461,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 175475,
+          "endMs": 175593,
+          "role": "narrator"
+        },
+        {
+          "text": "empty",
+          "startMs": 175606,
+          "endMs": 175949,
+          "role": "narrator"
+        },
+        {
+          "text": "purse",
+          "startMs": 175962,
+          "endMs": 176331,
+          "role": "narrator"
+        },
+        {
+          "text": "as",
+          "startMs": 176344,
+          "endMs": 176449,
+          "role": "narrator"
+        },
+        {
+          "text": "if",
+          "startMs": 176462,
+          "endMs": 176594,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 176607,
+          "endMs": 176713,
+          "role": "narrator"
+        },
+        {
+          "text": "purse",
+          "startMs": 176727,
+          "endMs": 177161,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 177174,
+          "endMs": 177319,
+          "role": "narrator"
+        },
+        {
+          "text": "done",
+          "startMs": 177332,
+          "endMs": 177530,
+          "role": "narrator"
+        },
+        {
+          "text": "it",
+          "startMs": 177543,
+          "endMs": 177649,
+          "role": "narrator"
+        },
+        {
+          "text": "on",
+          "startMs": 177662,
+          "endMs": 177793,
+          "role": "narrator"
+        },
+        {
+          "text": "purpose",
+          "startMs": 177806,
+          "endMs": 178505,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "“A cobbler should have coins,” she said. “Shoes break every day. People walk. Walking breaks shoes. Why is your bench so quiet?”",
+      "startChar": 2127,
+      "endChar": 2251,
+      "startMs": 179541,
+      "endMs": 192391,
+      "words": [
+        {
+          "text": "A",
+          "startMs": 179541,
+          "endMs": 179647,
+          "role": "fatimah"
+        },
+        {
+          "text": "cobbler",
+          "startMs": 179661,
+          "endMs": 180071,
+          "role": "fatimah"
+        },
+        {
+          "text": "should",
+          "startMs": 180086,
+          "endMs": 180284,
+          "role": "fatimah"
+        },
+        {
+          "text": "have",
+          "startMs": 180297,
+          "endMs": 180444,
+          "role": "fatimah"
+        },
+        {
+          "text": "coins",
+          "startMs": 180457,
+          "endMs": 181080,
+          "role": "fatimah"
+        },
+        {
+          "text": "she",
+          "startMs": 182107,
+          "endMs": 182308,
+          "role": "narrator"
+        },
+        {
+          "text": "said",
+          "startMs": 182321,
+          "endMs": 182706,
+          "role": "narrator"
+        },
+        {
+          "text": "Shoes",
+          "startMs": 184000,
+          "endMs": 184343,
+          "role": "fatimah"
+        },
+        {
+          "text": "break",
+          "startMs": 184356,
+          "endMs": 184713,
+          "role": "fatimah"
+        },
+        {
+          "text": "every",
+          "startMs": 184726,
+          "endMs": 185043,
+          "role": "fatimah"
+        },
+        {
+          "text": "day",
+          "startMs": 185056,
+          "endMs": 185478,
+          "role": "fatimah"
+        },
+        {
+          "text": "People",
+          "startMs": 186390,
+          "endMs": 186812,
+          "role": "fatimah"
+        },
+        {
+          "text": "walk",
+          "startMs": 186826,
+          "endMs": 187327,
+          "role": "fatimah"
+        },
+        {
+          "text": "Walking",
+          "startMs": 188236,
+          "endMs": 188724,
+          "role": "fatimah"
+        },
+        {
+          "text": "breaks",
+          "startMs": 188737,
+          "endMs": 189107,
+          "role": "fatimah"
+        },
+        {
+          "text": "shoes",
+          "startMs": 189120,
+          "endMs": 189674,
+          "role": "fatimah"
+        },
+        {
+          "text": "Why",
+          "startMs": 190585,
+          "endMs": 190782,
+          "role": "fatimah"
+        },
+        {
+          "text": "is",
+          "startMs": 190795,
+          "endMs": 190953,
+          "role": "fatimah"
+        },
+        {
+          "text": "your",
+          "startMs": 190966,
+          "endMs": 191099,
+          "role": "fatimah"
+        },
+        {
+          "text": "bench",
+          "startMs": 191112,
+          "endMs": 191494,
+          "role": "fatimah"
+        },
+        {
+          "text": "so",
+          "startMs": 191508,
+          "endMs": 191692,
+          "role": "fatimah"
+        },
+        {
+          "text": "quiet",
+          "startMs": 191705,
+          "endMs": 192391,
+          "role": "fatimah"
+        }
+      ]
+    },
+    {
+      "text": "“Because today the shoes are holding together,” said Ma’aruf. “I cannot wish holes into other people’s slippers.”",
+      "startChar": 2252,
+      "endChar": 2361,
+      "startMs": 193431,
+      "endMs": 201648,
+      "words": [
+        {
+          "text": "Because",
+          "startMs": 193431,
+          "endMs": 193709,
+          "role": "maaruf"
+        },
+        {
+          "text": "today",
+          "startMs": 193723,
+          "endMs": 194040,
+          "role": "maaruf"
+        },
+        {
+          "text": "the",
+          "startMs": 194054,
+          "endMs": 194186,
+          "role": "maaruf"
+        },
+        {
+          "text": "shoes",
+          "startMs": 194199,
+          "endMs": 194584,
+          "role": "maaruf"
+        },
+        {
+          "text": "are",
+          "startMs": 194597,
+          "endMs": 194676,
+          "role": "maaruf"
+        },
+        {
+          "text": "holding",
+          "startMs": 194689,
+          "endMs": 195100,
+          "role": "maaruf"
+        },
+        {
+          "text": "together",
+          "startMs": 195113,
+          "endMs": 195643,
+          "role": "maaruf"
+        },
+        {
+          "text": "said",
+          "startMs": 196669,
+          "endMs": 197001,
+          "role": "narrator"
+        },
+        {
+          "text": "Ma’aruf",
+          "startMs": 197015,
+          "endMs": 197759,
+          "role": "narrator"
+        },
+        {
+          "text": "I",
+          "startMs": 198803,
+          "endMs": 198935,
+          "role": "maaruf"
+        },
+        {
+          "text": "cannot",
+          "startMs": 198948,
+          "endMs": 199319,
+          "role": "maaruf"
+        },
+        {
+          "text": "wish",
+          "startMs": 199332,
+          "endMs": 199518,
+          "role": "maaruf"
+        },
+        {
+          "text": "holes",
+          "startMs": 199531,
+          "endMs": 199928,
+          "role": "maaruf"
+        },
+        {
+          "text": "into",
+          "startMs": 199941,
+          "endMs": 200311,
+          "role": "maaruf"
+        },
+        {
+          "text": "other",
+          "startMs": 200324,
+          "endMs": 200576,
+          "role": "maaruf"
+        },
+        {
+          "text": "people’s",
+          "startMs": 200589,
+          "endMs": 201039,
+          "role": "maaruf"
+        },
+        {
+          "text": "slippers",
+          "startMs": 201052,
+          "endMs": 201648,
+          "role": "maaruf"
+        }
+      ]
+    },
+    {
+      "text": "Fatimah almost laughed, and then she remembered that she was fussing, so she folded her arms again.",
+      "startChar": 2362,
+      "endChar": 2461,
+      "startMs": 202664,
+      "endMs": 208736,
+      "words": [
+        {
+          "text": "Fatimah",
+          "startMs": 202664,
+          "endMs": 203232,
+          "role": "narrator"
+        },
+        {
+          "text": "almost",
+          "startMs": 203245,
+          "endMs": 203694,
+          "role": "narrator"
+        },
+        {
+          "text": "laughed",
+          "startMs": 203708,
+          "endMs": 204195,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 204460,
+          "endMs": 204591,
+          "role": "narrator"
+        },
+        {
+          "text": "then",
+          "startMs": 204604,
+          "endMs": 204803,
+          "role": "narrator"
+        },
+        {
+          "text": "she",
+          "startMs": 204816,
+          "endMs": 205001,
+          "role": "narrator"
+        },
+        {
+          "text": "remembered",
+          "startMs": 205014,
+          "endMs": 205528,
+          "role": "narrator"
+        },
+        {
+          "text": "that",
+          "startMs": 205542,
+          "endMs": 205661,
+          "role": "narrator"
+        },
+        {
+          "text": "she",
+          "startMs": 205674,
+          "endMs": 205832,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 205845,
+          "endMs": 206030,
+          "role": "narrator"
+        },
+        {
+          "text": "fussing",
+          "startMs": 206044,
+          "endMs": 206584,
+          "role": "narrator"
+        },
+        {
+          "text": "so",
+          "startMs": 206848,
+          "endMs": 207047,
+          "role": "narrator"
+        },
+        {
+          "text": "she",
+          "startMs": 207060,
+          "endMs": 207258,
+          "role": "narrator"
+        },
+        {
+          "text": "folded",
+          "startMs": 207271,
+          "endMs": 207733,
+          "role": "narrator"
+        },
+        {
+          "text": "her",
+          "startMs": 207746,
+          "endMs": 207918,
+          "role": "narrator"
+        },
+        {
+          "text": "arms",
+          "startMs": 207931,
+          "endMs": 208261,
+          "role": "narrator"
+        },
+        {
+          "text": "again",
+          "startMs": 208274,
+          "endMs": 208736,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "“Then go and ask for work,” she said. “Mend something. Carry something. Do not come home talking about empty purses. Come home with a honey cake, or at least with the coins to buy one.”",
+      "startChar": 2462,
+      "endChar": 2643,
+      "startMs": 209767,
+      "endMs": 225827,
+      "words": [
+        {
+          "text": "Then",
+          "startMs": 209767,
+          "endMs": 209980,
+          "role": "fatimah"
+        },
+        {
+          "text": "go",
+          "startMs": 209993,
+          "endMs": 210245,
+          "role": "fatimah"
+        },
+        {
+          "text": "and",
+          "startMs": 210258,
+          "endMs": 210417,
+          "role": "fatimah"
+        },
+        {
+          "text": "ask",
+          "startMs": 210430,
+          "endMs": 210775,
+          "role": "fatimah"
+        },
+        {
+          "text": "for",
+          "startMs": 210788,
+          "endMs": 210895,
+          "role": "fatimah"
+        },
+        {
+          "text": "work",
+          "startMs": 210908,
+          "endMs": 211438,
+          "role": "fatimah"
+        },
+        {
+          "text": "she",
+          "startMs": 212477,
+          "endMs": 212678,
+          "role": "narrator"
+        },
+        {
+          "text": "said",
+          "startMs": 212691,
+          "endMs": 213076,
+          "role": "narrator"
+        },
+        {
+          "text": "Mend",
+          "startMs": 214370,
+          "endMs": 214713,
+          "role": "fatimah"
+        },
+        {
+          "text": "something",
+          "startMs": 214726,
+          "endMs": 215398,
+          "role": "fatimah"
+        },
+        {
+          "text": "Carry",
+          "startMs": 216311,
+          "endMs": 216653,
+          "role": "fatimah"
+        },
+        {
+          "text": "something",
+          "startMs": 216666,
+          "endMs": 217338,
+          "role": "fatimah"
+        },
+        {
+          "text": "Do",
+          "startMs": 218248,
+          "endMs": 218458,
+          "role": "fatimah"
+        },
+        {
+          "text": "not",
+          "startMs": 218471,
+          "endMs": 218722,
+          "role": "fatimah"
+        },
+        {
+          "text": "come",
+          "startMs": 218735,
+          "endMs": 218946,
+          "role": "fatimah"
+        },
+        {
+          "text": "home",
+          "startMs": 218959,
+          "endMs": 219276,
+          "role": "fatimah"
+        },
+        {
+          "text": "talking",
+          "startMs": 219289,
+          "endMs": 219711,
+          "role": "fatimah"
+        },
+        {
+          "text": "about",
+          "startMs": 219724,
+          "endMs": 220027,
+          "role": "fatimah"
+        },
+        {
+          "text": "empty",
+          "startMs": 220040,
+          "endMs": 220357,
+          "role": "fatimah"
+        },
+        {
+          "text": "purses",
+          "startMs": 220370,
+          "endMs": 221068,
+          "role": "fatimah"
+        },
+        {
+          "text": "Come",
+          "startMs": 221979,
+          "endMs": 222203,
+          "role": "fatimah"
+        },
+        {
+          "text": "home",
+          "startMs": 222216,
+          "endMs": 222506,
+          "role": "fatimah"
+        },
+        {
+          "text": "with",
+          "startMs": 222519,
+          "endMs": 222638,
+          "role": "fatimah"
+        },
+        {
+          "text": "a",
+          "startMs": 222651,
+          "endMs": 222690,
+          "role": "fatimah"
+        },
+        {
+          "text": "honey",
+          "startMs": 222704,
+          "endMs": 223046,
+          "role": "fatimah"
+        },
+        {
+          "text": "cake",
+          "startMs": 223060,
+          "endMs": 223494,
+          "role": "fatimah"
+        },
+        {
+          "text": "or",
+          "startMs": 223719,
+          "endMs": 223890,
+          "role": "fatimah"
+        },
+        {
+          "text": "at",
+          "startMs": 223903,
+          "endMs": 224021,
+          "role": "fatimah"
+        },
+        {
+          "text": "least",
+          "startMs": 224035,
+          "endMs": 224404,
+          "role": "fatimah"
+        },
+        {
+          "text": "with",
+          "startMs": 224417,
+          "endMs": 224535,
+          "role": "fatimah"
+        },
+        {
+          "text": "the",
+          "startMs": 224549,
+          "endMs": 224641,
+          "role": "fatimah"
+        },
+        {
+          "text": "coins",
+          "startMs": 224654,
+          "endMs": 225063,
+          "role": "fatimah"
+        },
+        {
+          "text": "to",
+          "startMs": 225076,
+          "endMs": 225181,
+          "role": "fatimah"
+        },
+        {
+          "text": "buy",
+          "startMs": 225194,
+          "endMs": 225380,
+          "role": "fatimah"
+        },
+        {
+          "text": "one",
+          "startMs": 225393,
+          "endMs": 225827,
+          "role": "fatimah"
+        }
+      ]
+    },
+    {
+      "text": "Ma’aruf nodded. He opened the shop fully and sat where passers-by could see him. He called out, politely, that he could stitch a strap while a person waited. A man walked past with sound shoes. A woman walked past with new slippers. A boy ran past barefoot and did not need a cobbler at all.",
+      "startChar": 2644,
+      "endChar": 2935,
+      "startMs": 226848,
+      "endMs": 248911,
+      "words": [
+        {
+          "text": "Ma’aruf",
+          "startMs": 226848,
+          "endMs": 227533,
+          "role": "narrator"
+        },
+        {
+          "text": "nodded",
+          "startMs": 227547,
+          "endMs": 228047,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 228958,
+          "endMs": 229142,
+          "role": "narrator"
+        },
+        {
+          "text": "opened",
+          "startMs": 229155,
+          "endMs": 229512,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 229525,
+          "endMs": 229617,
+          "role": "narrator"
+        },
+        {
+          "text": "shop",
+          "startMs": 229630,
+          "endMs": 229985,
+          "role": "narrator"
+        },
+        {
+          "text": "fully",
+          "startMs": 229999,
+          "endMs": 230354,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 230367,
+          "endMs": 230513,
+          "role": "narrator"
+        },
+        {
+          "text": "sat",
+          "startMs": 230526,
+          "endMs": 230868,
+          "role": "narrator"
+        },
+        {
+          "text": "where",
+          "startMs": 230881,
+          "endMs": 231026,
+          "role": "narrator"
+        },
+        {
+          "text": "passers-by",
+          "startMs": 231039,
+          "endMs": 231645,
+          "role": "narrator"
+        },
+        {
+          "text": "could",
+          "startMs": 231658,
+          "endMs": 231882,
+          "role": "narrator"
+        },
+        {
+          "text": "see",
+          "startMs": 231895,
+          "endMs": 232158,
+          "role": "narrator"
+        },
+        {
+          "text": "him",
+          "startMs": 232172,
+          "endMs": 232500,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 233423,
+          "endMs": 233581,
+          "role": "narrator"
+        },
+        {
+          "text": "called",
+          "startMs": 233595,
+          "endMs": 233871,
+          "role": "narrator"
+        },
+        {
+          "text": "out",
+          "startMs": 233884,
+          "endMs": 234226,
+          "role": "narrator"
+        },
+        {
+          "text": "politely",
+          "startMs": 234397,
+          "endMs": 235030,
+          "role": "narrator"
+        },
+        {
+          "text": "that",
+          "startMs": 235135,
+          "endMs": 235293,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 235306,
+          "endMs": 235425,
+          "role": "narrator"
+        },
+        {
+          "text": "could",
+          "startMs": 235438,
+          "endMs": 235635,
+          "role": "narrator"
+        },
+        {
+          "text": "stitch",
+          "startMs": 235648,
+          "endMs": 235991,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 236005,
+          "endMs": 236070,
+          "role": "narrator"
+        },
+        {
+          "text": "strap",
+          "startMs": 236083,
+          "endMs": 236544,
+          "role": "narrator"
+        },
+        {
+          "text": "while",
+          "startMs": 236557,
+          "endMs": 236756,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 236769,
+          "endMs": 236834,
+          "role": "narrator"
+        },
+        {
+          "text": "person",
+          "startMs": 236848,
+          "endMs": 237308,
+          "role": "narrator"
+        },
+        {
+          "text": "waited",
+          "startMs": 237321,
+          "endMs": 237875,
+          "role": "narrator"
+        },
+        {
+          "text": "A",
+          "startMs": 238796,
+          "endMs": 238902,
+          "role": "narrator"
+        },
+        {
+          "text": "man",
+          "startMs": 238915,
+          "endMs": 239244,
+          "role": "narrator"
+        },
+        {
+          "text": "walked",
+          "startMs": 239258,
+          "endMs": 239613,
+          "role": "narrator"
+        },
+        {
+          "text": "past",
+          "startMs": 239626,
+          "endMs": 240087,
+          "role": "narrator"
+        },
+        {
+          "text": "with",
+          "startMs": 240101,
+          "endMs": 240259,
+          "role": "narrator"
+        },
+        {
+          "text": "sound",
+          "startMs": 240272,
+          "endMs": 240640,
+          "role": "narrator"
+        },
+        {
+          "text": "shoes",
+          "startMs": 240653,
+          "endMs": 241246,
+          "role": "narrator"
+        },
+        {
+          "text": "A",
+          "startMs": 242155,
+          "endMs": 242247,
+          "role": "narrator"
+        },
+        {
+          "text": "woman",
+          "startMs": 242261,
+          "endMs": 242616,
+          "role": "narrator"
+        },
+        {
+          "text": "walked",
+          "startMs": 242629,
+          "endMs": 242984,
+          "role": "narrator"
+        },
+        {
+          "text": "past",
+          "startMs": 242997,
+          "endMs": 243525,
+          "role": "narrator"
+        },
+        {
+          "text": "with",
+          "startMs": 243538,
+          "endMs": 243735,
+          "role": "narrator"
+        },
+        {
+          "text": "new",
+          "startMs": 243748,
+          "endMs": 243972,
+          "role": "narrator"
+        },
+        {
+          "text": "slippers",
+          "startMs": 243985,
+          "endMs": 244644,
+          "role": "narrator"
+        },
+        {
+          "text": "A",
+          "startMs": 245553,
+          "endMs": 245671,
+          "role": "narrator"
+        },
+        {
+          "text": "boy",
+          "startMs": 245685,
+          "endMs": 245895,
+          "role": "narrator"
+        },
+        {
+          "text": "ran",
+          "startMs": 245908,
+          "endMs": 246212,
+          "role": "narrator"
+        },
+        {
+          "text": "past",
+          "startMs": 246225,
+          "endMs": 246633,
+          "role": "narrator"
+        },
+        {
+          "text": "barefoot",
+          "startMs": 246646,
+          "endMs": 247159,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 247172,
+          "endMs": 247266,
+          "role": "narrator"
+        },
+        {
+          "text": "did",
+          "startMs": 247279,
+          "endMs": 247450,
+          "role": "narrator"
+        },
+        {
+          "text": "not",
+          "startMs": 247463,
+          "endMs": 247687,
+          "role": "narrator"
+        },
+        {
+          "text": "need",
+          "startMs": 247700,
+          "endMs": 247910,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 247923,
+          "endMs": 247976,
+          "role": "narrator"
+        },
+        {
+          "text": "cobbler",
+          "startMs": 247989,
+          "endMs": 248385,
+          "role": "narrator"
+        },
+        {
+          "text": "at",
+          "startMs": 248398,
+          "endMs": 248530,
+          "role": "narrator"
+        },
+        {
+          "text": "all",
+          "startMs": 248543,
+          "endMs": 248911,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "The morning went by. No work came. Ma’aruf’s stomach rumbled. He had not even the price of bread, and a honey cake cost more than bread. He thought of the pastry seller’s stall, where cakes sat on trays and honey shone like a little sun. He could almost smell it. Smelling is free. Buying is not.",
+      "startChar": 2936,
+      "endChar": 3232,
+      "startMs": 249934,
+      "endMs": 274352,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 249934,
+          "endMs": 250066,
+          "role": "narrator"
+        },
+        {
+          "text": "morning",
+          "startMs": 250079,
+          "endMs": 250554,
+          "role": "narrator"
+        },
+        {
+          "text": "went",
+          "startMs": 250567,
+          "endMs": 250856,
+          "role": "narrator"
+        },
+        {
+          "text": "by",
+          "startMs": 250869,
+          "endMs": 251290,
+          "role": "narrator"
+        },
+        {
+          "text": "No",
+          "startMs": 252215,
+          "endMs": 252478,
+          "role": "narrator"
+        },
+        {
+          "text": "work",
+          "startMs": 252491,
+          "endMs": 252821,
+          "role": "narrator"
+        },
+        {
+          "text": "came",
+          "startMs": 252835,
+          "endMs": 253282,
+          "role": "narrator"
+        },
+        {
+          "text": "Ma’aruf’s",
+          "startMs": 254204,
+          "endMs": 254901,
+          "role": "narrator"
+        },
+        {
+          "text": "stomach",
+          "startMs": 254914,
+          "endMs": 255363,
+          "role": "narrator"
+        },
+        {
+          "text": "rumbled",
+          "startMs": 255376,
+          "endMs": 255955,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 256877,
+          "endMs": 257048,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 257061,
+          "endMs": 257219,
+          "role": "narrator"
+        },
+        {
+          "text": "not",
+          "startMs": 257232,
+          "endMs": 257457,
+          "role": "narrator"
+        },
+        {
+          "text": "even",
+          "startMs": 257470,
+          "endMs": 257733,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 257746,
+          "endMs": 257839,
+          "role": "narrator"
+        },
+        {
+          "text": "price",
+          "startMs": 257852,
+          "endMs": 258181,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 258194,
+          "endMs": 258325,
+          "role": "narrator"
+        },
+        {
+          "text": "bread",
+          "startMs": 258339,
+          "endMs": 258708,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 258945,
+          "endMs": 259076,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 259090,
+          "endMs": 259116,
+          "role": "narrator"
+        },
+        {
+          "text": "honey",
+          "startMs": 259129,
+          "endMs": 259484,
+          "role": "narrator"
+        },
+        {
+          "text": "cake",
+          "startMs": 259497,
+          "endMs": 259827,
+          "role": "narrator"
+        },
+        {
+          "text": "cost",
+          "startMs": 259841,
+          "endMs": 260235,
+          "role": "narrator"
+        },
+        {
+          "text": "more",
+          "startMs": 260248,
+          "endMs": 260459,
+          "role": "narrator"
+        },
+        {
+          "text": "than",
+          "startMs": 260472,
+          "endMs": 260669,
+          "role": "narrator"
+        },
+        {
+          "text": "bread",
+          "startMs": 260683,
+          "endMs": 261144,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 262053,
+          "endMs": 262211,
+          "role": "narrator"
+        },
+        {
+          "text": "thought",
+          "startMs": 262224,
+          "endMs": 262487,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 262500,
+          "endMs": 262606,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 262619,
+          "endMs": 262724,
+          "role": "narrator"
+        },
+        {
+          "text": "pastry",
+          "startMs": 262737,
+          "endMs": 263212,
+          "role": "narrator"
+        },
+        {
+          "text": "seller’s",
+          "startMs": 263225,
+          "endMs": 263593,
+          "role": "narrator"
+        },
+        {
+          "text": "stall",
+          "startMs": 263607,
+          "endMs": 264001,
+          "role": "narrator"
+        },
+        {
+          "text": "where",
+          "startMs": 264225,
+          "endMs": 264344,
+          "role": "narrator"
+        },
+        {
+          "text": "cakes",
+          "startMs": 264358,
+          "endMs": 264726,
+          "role": "narrator"
+        },
+        {
+          "text": "sat",
+          "startMs": 264739,
+          "endMs": 265016,
+          "role": "narrator"
+        },
+        {
+          "text": "on",
+          "startMs": 265029,
+          "endMs": 265147,
+          "role": "narrator"
+        },
+        {
+          "text": "trays",
+          "startMs": 265160,
+          "endMs": 265648,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 265661,
+          "endMs": 265780,
+          "role": "narrator"
+        },
+        {
+          "text": "honey",
+          "startMs": 265793,
+          "endMs": 266161,
+          "role": "narrator"
+        },
+        {
+          "text": "shone",
+          "startMs": 266174,
+          "endMs": 266530,
+          "role": "narrator"
+        },
+        {
+          "text": "like",
+          "startMs": 266543,
+          "endMs": 266794,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 266807,
+          "endMs": 266873,
+          "role": "narrator"
+        },
+        {
+          "text": "little",
+          "startMs": 266886,
+          "endMs": 267241,
+          "role": "narrator"
+        },
+        {
+          "text": "sun",
+          "startMs": 267254,
+          "endMs": 267689,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 268598,
+          "endMs": 268769,
+          "role": "narrator"
+        },
+        {
+          "text": "could",
+          "startMs": 268782,
+          "endMs": 268967,
+          "role": "narrator"
+        },
+        {
+          "text": "almost",
+          "startMs": 268980,
+          "endMs": 269506,
+          "role": "narrator"
+        },
+        {
+          "text": "smell",
+          "startMs": 269520,
+          "endMs": 269927,
+          "role": "narrator"
+        },
+        {
+          "text": "it",
+          "startMs": 269941,
+          "endMs": 270271,
+          "role": "narrator"
+        },
+        {
+          "text": "Smelling",
+          "startMs": 271178,
+          "endMs": 271732,
+          "role": "narrator"
+        },
+        {
+          "text": "is",
+          "startMs": 271745,
+          "endMs": 271903,
+          "role": "narrator"
+        },
+        {
+          "text": "free",
+          "startMs": 271916,
+          "endMs": 272404,
+          "role": "narrator"
+        },
+        {
+          "text": "Buying",
+          "startMs": 273312,
+          "endMs": 273708,
+          "role": "narrator"
+        },
+        {
+          "text": "is",
+          "startMs": 273721,
+          "endMs": 273852,
+          "role": "narrator"
+        },
+        {
+          "text": "not",
+          "startMs": 273866,
+          "endMs": 274352,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "At noon he locked the shop and walked through the market, hoping someone might need a quick mend. He stopped in front of the cake stall and looked. The cakes were golden. The honey caught the light. His pockets were still empty.",
+      "startChar": 3233,
+      "endChar": 3461,
+      "startMs": 275372,
+      "endMs": 291540,
+      "words": [
+        {
+          "text": "At",
+          "startMs": 275372,
+          "endMs": 275596,
+          "role": "narrator"
+        },
+        {
+          "text": "noon",
+          "startMs": 275609,
+          "endMs": 275886,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 275899,
+          "endMs": 276044,
+          "role": "narrator"
+        },
+        {
+          "text": "locked",
+          "startMs": 276057,
+          "endMs": 276347,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 276360,
+          "endMs": 276453,
+          "role": "narrator"
+        },
+        {
+          "text": "shop",
+          "startMs": 276466,
+          "endMs": 276848,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 276861,
+          "endMs": 276979,
+          "role": "narrator"
+        },
+        {
+          "text": "walked",
+          "startMs": 276993,
+          "endMs": 277362,
+          "role": "narrator"
+        },
+        {
+          "text": "through",
+          "startMs": 277375,
+          "endMs": 277586,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 277599,
+          "endMs": 277691,
+          "role": "narrator"
+        },
+        {
+          "text": "market",
+          "startMs": 277704,
+          "endMs": 278271,
+          "role": "narrator"
+        },
+        {
+          "text": "hoping",
+          "startMs": 278587,
+          "endMs": 278956,
+          "role": "narrator"
+        },
+        {
+          "text": "someone",
+          "startMs": 278969,
+          "endMs": 279364,
+          "role": "narrator"
+        },
+        {
+          "text": "might",
+          "startMs": 279377,
+          "endMs": 279668,
+          "role": "narrator"
+        },
+        {
+          "text": "need",
+          "startMs": 279681,
+          "endMs": 279918,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 279931,
+          "endMs": 280010,
+          "role": "narrator"
+        },
+        {
+          "text": "quick",
+          "startMs": 280023,
+          "endMs": 280339,
+          "role": "narrator"
+        },
+        {
+          "text": "mend",
+          "startMs": 280353,
+          "endMs": 280826,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 281738,
+          "endMs": 281883,
+          "role": "narrator"
+        },
+        {
+          "text": "stopped",
+          "startMs": 281896,
+          "endMs": 282278,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 282292,
+          "endMs": 282436,
+          "role": "narrator"
+        },
+        {
+          "text": "front",
+          "startMs": 282450,
+          "endMs": 282714,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 282727,
+          "endMs": 282832,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 282845,
+          "endMs": 282951,
+          "role": "narrator"
+        },
+        {
+          "text": "cake",
+          "startMs": 282964,
+          "endMs": 283266,
+          "role": "narrator"
+        },
+        {
+          "text": "stall",
+          "startMs": 283280,
+          "endMs": 283688,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 283702,
+          "endMs": 283820,
+          "role": "narrator"
+        },
+        {
+          "text": "looked",
+          "startMs": 283833,
+          "endMs": 284334,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 285256,
+          "endMs": 285388,
+          "role": "narrator"
+        },
+        {
+          "text": "cakes",
+          "startMs": 285401,
+          "endMs": 285769,
+          "role": "narrator"
+        },
+        {
+          "text": "were",
+          "startMs": 285783,
+          "endMs": 285876,
+          "role": "narrator"
+        },
+        {
+          "text": "golden",
+          "startMs": 285889,
+          "endMs": 286494,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 287404,
+          "endMs": 287535,
+          "role": "narrator"
+        },
+        {
+          "text": "honey",
+          "startMs": 287549,
+          "endMs": 287943,
+          "role": "narrator"
+        },
+        {
+          "text": "caught",
+          "startMs": 287957,
+          "endMs": 288286,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 288300,
+          "endMs": 288405,
+          "role": "narrator"
+        },
+        {
+          "text": "light",
+          "startMs": 288418,
+          "endMs": 288945,
+          "role": "narrator"
+        },
+        {
+          "text": "His",
+          "startMs": 289854,
+          "endMs": 290052,
+          "role": "narrator"
+        },
+        {
+          "text": "pockets",
+          "startMs": 290065,
+          "endMs": 290526,
+          "role": "narrator"
+        },
+        {
+          "text": "were",
+          "startMs": 290540,
+          "endMs": 290645,
+          "role": "narrator"
+        },
+        {
+          "text": "still",
+          "startMs": 290658,
+          "endMs": 291039,
+          "role": "narrator"
+        },
+        {
+          "text": "empty",
+          "startMs": 291053,
+          "endMs": 291540,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "The pastry seller saw his face. “You look as if a cake has called your name,” he said.",
+      "startChar": 3462,
+      "endChar": 3546,
+      "startMs": 292555,
+      "endMs": 299342,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 292555,
+          "endMs": 292714,
+          "role": "narrator"
+        },
+        {
+          "text": "pastry",
+          "startMs": 292727,
+          "endMs": 293204,
+          "role": "narrator"
+        },
+        {
+          "text": "seller",
+          "startMs": 293217,
+          "endMs": 293602,
+          "role": "narrator"
+        },
+        {
+          "text": "saw",
+          "startMs": 293615,
+          "endMs": 293840,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 293854,
+          "endMs": 294078,
+          "role": "narrator"
+        },
+        {
+          "text": "face",
+          "startMs": 294092,
+          "endMs": 294648,
+          "role": "narrator"
+        },
+        {
+          "text": "You",
+          "startMs": 295673,
+          "endMs": 295806,
+          "role": "seller"
+        },
+        {
+          "text": "look",
+          "startMs": 295819,
+          "endMs": 296017,
+          "role": "seller"
+        },
+        {
+          "text": "as",
+          "startMs": 296030,
+          "endMs": 296110,
+          "role": "seller"
+        },
+        {
+          "text": "if",
+          "startMs": 296124,
+          "endMs": 296243,
+          "role": "seller"
+        },
+        {
+          "text": "a",
+          "startMs": 296256,
+          "endMs": 296322,
+          "role": "seller"
+        },
+        {
+          "text": "cake",
+          "startMs": 296335,
+          "endMs": 296627,
+          "role": "seller"
+        },
+        {
+          "text": "has",
+          "startMs": 296641,
+          "endMs": 296746,
+          "role": "seller"
+        },
+        {
+          "text": "called",
+          "startMs": 296760,
+          "endMs": 297038,
+          "role": "seller"
+        },
+        {
+          "text": "your",
+          "startMs": 297052,
+          "endMs": 297224,
+          "role": "seller"
+        },
+        {
+          "text": "name",
+          "startMs": 297237,
+          "endMs": 297700,
+          "role": "seller"
+        },
+        {
+          "text": "he",
+          "startMs": 298743,
+          "endMs": 298903,
+          "role": "narrator"
+        },
+        {
+          "text": "said",
+          "startMs": 298916,
+          "endMs": 299342,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "“My wife has asked for a honey cake,” said Ma’aruf. “I have no coins. I hoped work would come. Work has stayed away.”",
+      "startChar": 3547,
+      "endChar": 3660,
+      "startMs": 300637,
+      "endMs": 311311,
+      "words": [
+        {
+          "text": "My",
+          "startMs": 300637,
+          "endMs": 300836,
+          "role": "maaruf"
+        },
+        {
+          "text": "wife",
+          "startMs": 300849,
+          "endMs": 301167,
+          "role": "maaruf"
+        },
+        {
+          "text": "has",
+          "startMs": 301181,
+          "endMs": 301313,
+          "role": "maaruf"
+        },
+        {
+          "text": "asked",
+          "startMs": 301326,
+          "endMs": 301684,
+          "role": "maaruf"
+        },
+        {
+          "text": "for",
+          "startMs": 301697,
+          "endMs": 301843,
+          "role": "maaruf"
+        },
+        {
+          "text": "a",
+          "startMs": 301857,
+          "endMs": 301883,
+          "role": "maaruf"
+        },
+        {
+          "text": "honey",
+          "startMs": 301896,
+          "endMs": 302214,
+          "role": "maaruf"
+        },
+        {
+          "text": "cake",
+          "startMs": 302227,
+          "endMs": 302664,
+          "role": "maaruf"
+        },
+        {
+          "text": "said",
+          "startMs": 303683,
+          "endMs": 304015,
+          "role": "narrator"
+        },
+        {
+          "text": "Ma’aruf",
+          "startMs": 304029,
+          "endMs": 304773,
+          "role": "narrator"
+        },
+        {
+          "text": "I",
+          "startMs": 305816,
+          "endMs": 305922,
+          "role": "maaruf"
+        },
+        {
+          "text": "have",
+          "startMs": 305936,
+          "endMs": 306146,
+          "role": "maaruf"
+        },
+        {
+          "text": "no",
+          "startMs": 306160,
+          "endMs": 306371,
+          "role": "maaruf"
+        },
+        {
+          "text": "coins",
+          "startMs": 306384,
+          "endMs": 306965,
+          "role": "maaruf"
+        },
+        {
+          "text": "I",
+          "startMs": 307878,
+          "endMs": 307998,
+          "role": "maaruf"
+        },
+        {
+          "text": "hoped",
+          "startMs": 308011,
+          "endMs": 308315,
+          "role": "maaruf"
+        },
+        {
+          "text": "work",
+          "startMs": 308328,
+          "endMs": 308592,
+          "role": "maaruf"
+        },
+        {
+          "text": "would",
+          "startMs": 308605,
+          "endMs": 308750,
+          "role": "maaruf"
+        },
+        {
+          "text": "come",
+          "startMs": 308763,
+          "endMs": 309147,
+          "role": "maaruf"
+        },
+        {
+          "text": "Work",
+          "startMs": 310057,
+          "endMs": 310387,
+          "role": "maaruf"
+        },
+        {
+          "text": "has",
+          "startMs": 310401,
+          "endMs": 310506,
+          "role": "maaruf"
+        },
+        {
+          "text": "stayed",
+          "startMs": 310519,
+          "endMs": 310823,
+          "role": "maaruf"
+        },
+        {
+          "text": "away",
+          "startMs": 310836,
+          "endMs": 311311,
+          "role": "maaruf"
+        }
+      ]
+    },
+    {
+      "text": "The pastry seller was kind, but Ma’aruf had no coins, and the cake stayed on the tray. He thanked the seller for the smile and walked on, still hoping.",
+      "startChar": 3661,
+      "endChar": 3812,
+      "startMs": 312342,
+      "endMs": 322786,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 312342,
+          "endMs": 312487,
+          "role": "narrator"
+        },
+        {
+          "text": "pastry",
+          "startMs": 312500,
+          "endMs": 313001,
+          "role": "narrator"
+        },
+        {
+          "text": "seller",
+          "startMs": 313014,
+          "endMs": 313384,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 313397,
+          "endMs": 313556,
+          "role": "narrator"
+        },
+        {
+          "text": "kind",
+          "startMs": 313569,
+          "endMs": 314070,
+          "role": "narrator"
+        },
+        {
+          "text": "but",
+          "startMs": 314254,
+          "endMs": 314425,
+          "role": "narrator"
+        },
+        {
+          "text": "Ma’aruf",
+          "startMs": 314438,
+          "endMs": 315005,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 315018,
+          "endMs": 315243,
+          "role": "narrator"
+        },
+        {
+          "text": "no",
+          "startMs": 315256,
+          "endMs": 315506,
+          "role": "narrator"
+        },
+        {
+          "text": "coins",
+          "startMs": 315519,
+          "endMs": 316073,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 316337,
+          "endMs": 316469,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 316482,
+          "endMs": 316574,
+          "role": "narrator"
+        },
+        {
+          "text": "cake",
+          "startMs": 316587,
+          "endMs": 316904,
+          "role": "narrator"
+        },
+        {
+          "text": "stayed",
+          "startMs": 316917,
+          "endMs": 317326,
+          "role": "narrator"
+        },
+        {
+          "text": "on",
+          "startMs": 317339,
+          "endMs": 317457,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 317471,
+          "endMs": 317563,
+          "role": "narrator"
+        },
+        {
+          "text": "tray",
+          "startMs": 317576,
+          "endMs": 318077,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 319003,
+          "endMs": 319147,
+          "role": "narrator"
+        },
+        {
+          "text": "thanked",
+          "startMs": 319160,
+          "endMs": 319490,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 319504,
+          "endMs": 319609,
+          "role": "narrator"
+        },
+        {
+          "text": "seller",
+          "startMs": 319622,
+          "endMs": 320004,
+          "role": "narrator"
+        },
+        {
+          "text": "for",
+          "startMs": 320018,
+          "endMs": 320110,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 320123,
+          "endMs": 320254,
+          "role": "narrator"
+        },
+        {
+          "text": "smile",
+          "startMs": 320268,
+          "endMs": 320755,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 320769,
+          "endMs": 320901,
+          "role": "narrator"
+        },
+        {
+          "text": "walked",
+          "startMs": 320914,
+          "endMs": 321296,
+          "role": "narrator"
+        },
+        {
+          "text": "on",
+          "startMs": 321309,
+          "endMs": 321613,
+          "role": "narrator"
+        },
+        {
+          "text": "still",
+          "startMs": 321797,
+          "endMs": 322180,
+          "role": "narrator"
+        },
+        {
+          "text": "hoping",
+          "startMs": 322193,
+          "endMs": 322786,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "When he came home, Fatimah met him at the door. Her eyes went to his hands. His hands held no parcel.",
+      "startChar": 3813,
+      "endChar": 3914,
+      "startMs": 323812,
+      "endMs": 331822,
+      "words": [
+        {
+          "text": "When",
+          "startMs": 323812,
+          "endMs": 324024,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 324037,
+          "endMs": 324155,
+          "role": "narrator"
+        },
+        {
+          "text": "came",
+          "startMs": 324168,
+          "endMs": 324433,
+          "role": "narrator"
+        },
+        {
+          "text": "home",
+          "startMs": 324446,
+          "endMs": 324881,
+          "role": "narrator"
+        },
+        {
+          "text": "Fatimah",
+          "startMs": 325091,
+          "endMs": 325580,
+          "role": "narrator"
+        },
+        {
+          "text": "met",
+          "startMs": 325593,
+          "endMs": 325830,
+          "role": "narrator"
+        },
+        {
+          "text": "him",
+          "startMs": 325843,
+          "endMs": 325976,
+          "role": "narrator"
+        },
+        {
+          "text": "at",
+          "startMs": 325989,
+          "endMs": 326094,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 326108,
+          "endMs": 326200,
+          "role": "narrator"
+        },
+        {
+          "text": "door",
+          "startMs": 326213,
+          "endMs": 326648,
+          "role": "narrator"
+        },
+        {
+          "text": "Her",
+          "startMs": 327561,
+          "endMs": 327759,
+          "role": "narrator"
+        },
+        {
+          "text": "eyes",
+          "startMs": 327772,
+          "endMs": 328049,
+          "role": "narrator"
+        },
+        {
+          "text": "went",
+          "startMs": 328063,
+          "endMs": 328299,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 328313,
+          "endMs": 328405,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 328418,
+          "endMs": 328590,
+          "role": "narrator"
+        },
+        {
+          "text": "hands",
+          "startMs": 328603,
+          "endMs": 329209,
+          "role": "narrator"
+        },
+        {
+          "text": "His",
+          "startMs": 330120,
+          "endMs": 330304,
+          "role": "narrator"
+        },
+        {
+          "text": "hands",
+          "startMs": 330318,
+          "endMs": 330661,
+          "role": "narrator"
+        },
+        {
+          "text": "held",
+          "startMs": 330674,
+          "endMs": 330978,
+          "role": "narrator"
+        },
+        {
+          "text": "no",
+          "startMs": 330991,
+          "endMs": 331188,
+          "role": "narrator"
+        },
+        {
+          "text": "parcel",
+          "startMs": 331201,
+          "endMs": 331822,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "“Where is the honey cake?” she asked.",
+      "startChar": 3915,
+      "endChar": 3950,
+      "startMs": 332835,
+      "endMs": 336083,
+      "words": [
+        {
+          "text": "Where",
+          "startMs": 332835,
+          "endMs": 333035,
+          "role": "fatimah"
+        },
+        {
+          "text": "is",
+          "startMs": 333048,
+          "endMs": 333220,
+          "role": "fatimah"
+        },
+        {
+          "text": "the",
+          "startMs": 333234,
+          "endMs": 333353,
+          "role": "fatimah"
+        },
+        {
+          "text": "honey",
+          "startMs": 333366,
+          "endMs": 333698,
+          "role": "fatimah"
+        },
+        {
+          "text": "cake",
+          "startMs": 333712,
+          "endMs": 334216,
+          "role": "fatimah"
+        },
+        {
+          "text": "she",
+          "startMs": 335257,
+          "endMs": 335484,
+          "role": "narrator"
+        },
+        {
+          "text": "asked",
+          "startMs": 335497,
+          "endMs": 336083,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "“I have no coins,” said Ma’aruf. “I looked in the purse, and the jar, and under the mat. I waited for work. I walked through the market. The cake is there, and the coins are not.”",
+      "startChar": 3951,
+      "endChar": 4126,
+      "startMs": 337151,
+      "endMs": 352052,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 337151,
+          "endMs": 337257,
+          "role": "maaruf"
+        },
+        {
+          "text": "have",
+          "startMs": 337271,
+          "endMs": 337483,
+          "role": "maaruf"
+        },
+        {
+          "text": "no",
+          "startMs": 337496,
+          "endMs": 337710,
+          "role": "maaruf"
+        },
+        {
+          "text": "coins",
+          "startMs": 337723,
+          "endMs": 338321,
+          "role": "maaruf"
+        },
+        {
+          "text": "said",
+          "startMs": 339357,
+          "endMs": 339689,
+          "role": "narrator"
+        },
+        {
+          "text": "Ma’aruf",
+          "startMs": 339703,
+          "endMs": 340447,
+          "role": "narrator"
+        },
+        {
+          "text": "I",
+          "startMs": 341490,
+          "endMs": 341595,
+          "role": "maaruf"
+        },
+        {
+          "text": "looked",
+          "startMs": 341609,
+          "endMs": 341846,
+          "role": "maaruf"
+        },
+        {
+          "text": "in",
+          "startMs": 341860,
+          "endMs": 341938,
+          "role": "maaruf"
+        },
+        {
+          "text": "the",
+          "startMs": 341952,
+          "endMs": 342044,
+          "role": "maaruf"
+        },
+        {
+          "text": "purse",
+          "startMs": 342057,
+          "endMs": 342505,
+          "role": "maaruf"
+        },
+        {
+          "text": "and",
+          "startMs": 342703,
+          "endMs": 342796,
+          "role": "maaruf"
+        },
+        {
+          "text": "the",
+          "startMs": 342809,
+          "endMs": 342914,
+          "role": "maaruf"
+        },
+        {
+          "text": "jar",
+          "startMs": 342927,
+          "endMs": 343323,
+          "role": "maaruf"
+        },
+        {
+          "text": "and",
+          "startMs": 343599,
+          "endMs": 343771,
+          "role": "maaruf"
+        },
+        {
+          "text": "under",
+          "startMs": 343785,
+          "endMs": 344035,
+          "role": "maaruf"
+        },
+        {
+          "text": "the",
+          "startMs": 344048,
+          "endMs": 344140,
+          "role": "maaruf"
+        },
+        {
+          "text": "mat",
+          "startMs": 344153,
+          "endMs": 344575,
+          "role": "maaruf"
+        },
+        {
+          "text": "I",
+          "startMs": 345488,
+          "endMs": 345619,
+          "role": "maaruf"
+        },
+        {
+          "text": "waited",
+          "startMs": 345632,
+          "endMs": 346015,
+          "role": "maaruf"
+        },
+        {
+          "text": "for",
+          "startMs": 346028,
+          "endMs": 346133,
+          "role": "maaruf"
+        },
+        {
+          "text": "work",
+          "startMs": 346147,
+          "endMs": 346648,
+          "role": "maaruf"
+        },
+        {
+          "text": "I",
+          "startMs": 347571,
+          "endMs": 347689,
+          "role": "maaruf"
+        },
+        {
+          "text": "walked",
+          "startMs": 347702,
+          "endMs": 348045,
+          "role": "maaruf"
+        },
+        {
+          "text": "through",
+          "startMs": 348058,
+          "endMs": 348282,
+          "role": "maaruf"
+        },
+        {
+          "text": "the",
+          "startMs": 348295,
+          "endMs": 348401,
+          "role": "maaruf"
+        },
+        {
+          "text": "market",
+          "startMs": 348414,
+          "endMs": 348994,
+          "role": "maaruf"
+        },
+        {
+          "text": "The",
+          "startMs": 349904,
+          "endMs": 350035,
+          "role": "maaruf"
+        },
+        {
+          "text": "cake",
+          "startMs": 350048,
+          "endMs": 350326,
+          "role": "maaruf"
+        },
+        {
+          "text": "is",
+          "startMs": 350339,
+          "endMs": 350483,
+          "role": "maaruf"
+        },
+        {
+          "text": "there",
+          "startMs": 350497,
+          "endMs": 350682,
+          "role": "maaruf"
+        },
+        {
+          "text": "and",
+          "startMs": 350892,
+          "endMs": 350984,
+          "role": "maaruf"
+        },
+        {
+          "text": "the",
+          "startMs": 350998,
+          "endMs": 351090,
+          "role": "maaruf"
+        },
+        {
+          "text": "coins",
+          "startMs": 351103,
+          "endMs": 351472,
+          "role": "maaruf"
+        },
+        {
+          "text": "are",
+          "startMs": 351485,
+          "endMs": 351591,
+          "role": "maaruf"
+        },
+        {
+          "text": "not",
+          "startMs": 351604,
+          "endMs": 352052,
+          "role": "maaruf"
+        }
+      ]
+    },
+    {
+      "text": "Fatimah fussed. She fussed about the quiet bench. She fussed about the empty purse. She fussed about a honey cake that existed in the market and did not exist in the house. She did not strike him. She did not throw things. She only sighed and pointed and wished out loud, the way a person wishes when a treat feels very important and the day feels very slow.",
+      "startChar": 4127,
+      "endChar": 4485,
+      "startMs": 353080,
+      "endMs": 379709,
+      "words": [
+        {
+          "text": "Fatimah",
+          "startMs": 353080,
+          "endMs": 353593,
+          "role": "narrator"
+        },
+        {
+          "text": "fussed",
+          "startMs": 353607,
+          "endMs": 354147,
+          "role": "narrator"
+        },
+        {
+          "text": "She",
+          "startMs": 355058,
+          "endMs": 355282,
+          "role": "narrator"
+        },
+        {
+          "text": "fussed",
+          "startMs": 355295,
+          "endMs": 355651,
+          "role": "narrator"
+        },
+        {
+          "text": "about",
+          "startMs": 355664,
+          "endMs": 355940,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 355953,
+          "endMs": 356058,
+          "role": "narrator"
+        },
+        {
+          "text": "quiet",
+          "startMs": 356072,
+          "endMs": 356559,
+          "role": "narrator"
+        },
+        {
+          "text": "bench",
+          "startMs": 356573,
+          "endMs": 357112,
+          "role": "narrator"
+        },
+        {
+          "text": "She",
+          "startMs": 358034,
+          "endMs": 358271,
+          "role": "narrator"
+        },
+        {
+          "text": "fussed",
+          "startMs": 358284,
+          "endMs": 358626,
+          "role": "narrator"
+        },
+        {
+          "text": "about",
+          "startMs": 358640,
+          "endMs": 358890,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 358904,
+          "endMs": 359035,
+          "role": "narrator"
+        },
+        {
+          "text": "empty",
+          "startMs": 359048,
+          "endMs": 359404,
+          "role": "narrator"
+        },
+        {
+          "text": "purse",
+          "startMs": 359417,
+          "endMs": 359997,
+          "role": "narrator"
+        },
+        {
+          "text": "She",
+          "startMs": 360905,
+          "endMs": 361169,
+          "role": "narrator"
+        },
+        {
+          "text": "fussed",
+          "startMs": 361182,
+          "endMs": 361511,
+          "role": "narrator"
+        },
+        {
+          "text": "about",
+          "startMs": 361524,
+          "endMs": 361827,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 361840,
+          "endMs": 361879,
+          "role": "narrator"
+        },
+        {
+          "text": "honey",
+          "startMs": 361892,
+          "endMs": 362261,
+          "role": "narrator"
+        },
+        {
+          "text": "cake",
+          "startMs": 362274,
+          "endMs": 362578,
+          "role": "narrator"
+        },
+        {
+          "text": "that",
+          "startMs": 362591,
+          "endMs": 362749,
+          "role": "narrator"
+        },
+        {
+          "text": "existed",
+          "startMs": 362762,
+          "endMs": 363367,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 363380,
+          "endMs": 363472,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 363486,
+          "endMs": 363564,
+          "role": "narrator"
+        },
+        {
+          "text": "market",
+          "startMs": 363578,
+          "endMs": 364105,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 364118,
+          "endMs": 364210,
+          "role": "narrator"
+        },
+        {
+          "text": "did",
+          "startMs": 364223,
+          "endMs": 364394,
+          "role": "narrator"
+        },
+        {
+          "text": "not",
+          "startMs": 364408,
+          "endMs": 364644,
+          "role": "narrator"
+        },
+        {
+          "text": "exist",
+          "startMs": 364658,
+          "endMs": 365145,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 365159,
+          "endMs": 365264,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 365277,
+          "endMs": 365330,
+          "role": "narrator"
+        },
+        {
+          "text": "house",
+          "startMs": 365343,
+          "endMs": 365935,
+          "role": "narrator"
+        },
+        {
+          "text": "She",
+          "startMs": 366857,
+          "endMs": 367081,
+          "role": "narrator"
+        },
+        {
+          "text": "did",
+          "startMs": 367094,
+          "endMs": 367291,
+          "role": "narrator"
+        },
+        {
+          "text": "not",
+          "startMs": 367304,
+          "endMs": 367555,
+          "role": "narrator"
+        },
+        {
+          "text": "strike",
+          "startMs": 367568,
+          "endMs": 367937,
+          "role": "narrator"
+        },
+        {
+          "text": "him",
+          "startMs": 367950,
+          "endMs": 368305,
+          "role": "narrator"
+        },
+        {
+          "text": "She",
+          "startMs": 369214,
+          "endMs": 369425,
+          "role": "narrator"
+        },
+        {
+          "text": "did",
+          "startMs": 369438,
+          "endMs": 369635,
+          "role": "narrator"
+        },
+        {
+          "text": "not",
+          "startMs": 369648,
+          "endMs": 369912,
+          "role": "narrator"
+        },
+        {
+          "text": "throw",
+          "startMs": 369925,
+          "endMs": 370241,
+          "role": "narrator"
+        },
+        {
+          "text": "things",
+          "startMs": 370255,
+          "endMs": 370807,
+          "role": "narrator"
+        },
+        {
+          "text": "She",
+          "startMs": 371716,
+          "endMs": 371966,
+          "role": "narrator"
+        },
+        {
+          "text": "only",
+          "startMs": 371979,
+          "endMs": 372282,
+          "role": "narrator"
+        },
+        {
+          "text": "sighed",
+          "startMs": 372295,
+          "endMs": 372665,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 372678,
+          "endMs": 372770,
+          "role": "narrator"
+        },
+        {
+          "text": "pointed",
+          "startMs": 372783,
+          "endMs": 373296,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 373309,
+          "endMs": 373428,
+          "role": "narrator"
+        },
+        {
+          "text": "wished",
+          "startMs": 373441,
+          "endMs": 373784,
+          "role": "narrator"
+        },
+        {
+          "text": "out",
+          "startMs": 373797,
+          "endMs": 374008,
+          "role": "narrator"
+        },
+        {
+          "text": "loud",
+          "startMs": 374021,
+          "endMs": 374416,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 374652,
+          "endMs": 374745,
+          "role": "narrator"
+        },
+        {
+          "text": "way",
+          "startMs": 374758,
+          "endMs": 374955,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 374968,
+          "endMs": 375035,
+          "role": "narrator"
+        },
+        {
+          "text": "person",
+          "startMs": 375048,
+          "endMs": 375496,
+          "role": "narrator"
+        },
+        {
+          "text": "wishes",
+          "startMs": 375509,
+          "endMs": 375982,
+          "role": "narrator"
+        },
+        {
+          "text": "when",
+          "startMs": 375996,
+          "endMs": 376180,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 376193,
+          "endMs": 376260,
+          "role": "narrator"
+        },
+        {
+          "text": "treat",
+          "startMs": 376273,
+          "endMs": 376654,
+          "role": "narrator"
+        },
+        {
+          "text": "feels",
+          "startMs": 376668,
+          "endMs": 377023,
+          "role": "narrator"
+        },
+        {
+          "text": "very",
+          "startMs": 377036,
+          "endMs": 377339,
+          "role": "narrator"
+        },
+        {
+          "text": "important",
+          "startMs": 377352,
+          "endMs": 378011,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 378024,
+          "endMs": 378129,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 378142,
+          "endMs": 378248,
+          "role": "narrator"
+        },
+        {
+          "text": "day",
+          "startMs": 378261,
+          "endMs": 378497,
+          "role": "narrator"
+        },
+        {
+          "text": "feels",
+          "startMs": 378511,
+          "endMs": 378867,
+          "role": "narrator"
+        },
+        {
+          "text": "very",
+          "startMs": 378880,
+          "endMs": 379196,
+          "role": "narrator"
+        },
+        {
+          "text": "slow",
+          "startMs": 379209,
+          "endMs": 379709,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "Ma’aruf sat down. He put the empty purse on the table between them.",
+      "startChar": 4486,
+      "endChar": 4553,
+      "startMs": 380726,
+      "endMs": 385840,
+      "words": [
+        {
+          "text": "Ma’aruf",
+          "startMs": 380726,
+          "endMs": 381361,
+          "role": "narrator"
+        },
+        {
+          "text": "sat",
+          "startMs": 381374,
+          "endMs": 381704,
+          "role": "narrator"
+        },
+        {
+          "text": "down",
+          "startMs": 381717,
+          "endMs": 382193,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 383106,
+          "endMs": 383264,
+          "role": "narrator"
+        },
+        {
+          "text": "put",
+          "startMs": 383278,
+          "endMs": 383476,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 383489,
+          "endMs": 383608,
+          "role": "narrator"
+        },
+        {
+          "text": "empty",
+          "startMs": 383621,
+          "endMs": 383978,
+          "role": "narrator"
+        },
+        {
+          "text": "purse",
+          "startMs": 383991,
+          "endMs": 384360,
+          "role": "narrator"
+        },
+        {
+          "text": "on",
+          "startMs": 384373,
+          "endMs": 384493,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 384506,
+          "endMs": 384598,
+          "role": "narrator"
+        },
+        {
+          "text": "table",
+          "startMs": 384611,
+          "endMs": 385047,
+          "role": "narrator"
+        },
+        {
+          "text": "between",
+          "startMs": 385061,
+          "endMs": 385509,
+          "role": "narrator"
+        },
+        {
+          "text": "them",
+          "startMs": 385523,
+          "endMs": 385840,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "“I will try again tomorrow,” he said. “Tonight we have bread if we are careful, and we have each other, and we have a wish that has not yet come true.”",
+      "startChar": 4554,
+      "endChar": 4701,
+      "startMs": 386869,
+      "endMs": 396582,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 386869,
+          "endMs": 386975,
+          "role": "maaruf"
+        },
+        {
+          "text": "will",
+          "startMs": 386989,
+          "endMs": 387147,
+          "role": "maaruf"
+        },
+        {
+          "text": "try",
+          "startMs": 387162,
+          "endMs": 387400,
+          "role": "maaruf"
+        },
+        {
+          "text": "again",
+          "startMs": 387414,
+          "endMs": 387692,
+          "role": "maaruf"
+        },
+        {
+          "text": "tomorrow",
+          "startMs": 387705,
+          "endMs": 388263,
+          "role": "maaruf"
+        },
+        {
+          "text": "he",
+          "startMs": 389315,
+          "endMs": 389475,
+          "role": "narrator"
+        },
+        {
+          "text": "said",
+          "startMs": 389488,
+          "endMs": 389914,
+          "role": "narrator"
+        },
+        {
+          "text": "Tonight",
+          "startMs": 391208,
+          "endMs": 391592,
+          "role": "maaruf"
+        },
+        {
+          "text": "we",
+          "startMs": 391605,
+          "endMs": 391697,
+          "role": "maaruf"
+        },
+        {
+          "text": "have",
+          "startMs": 391710,
+          "endMs": 391909,
+          "role": "maaruf"
+        },
+        {
+          "text": "bread",
+          "startMs": 391922,
+          "endMs": 392225,
+          "role": "maaruf"
+        },
+        {
+          "text": "if",
+          "startMs": 392238,
+          "endMs": 392370,
+          "role": "maaruf"
+        },
+        {
+          "text": "we",
+          "startMs": 392383,
+          "endMs": 392516,
+          "role": "maaruf"
+        },
+        {
+          "text": "are",
+          "startMs": 392529,
+          "endMs": 392595,
+          "role": "maaruf"
+        },
+        {
+          "text": "careful",
+          "startMs": 392608,
+          "endMs": 393123,
+          "role": "maaruf"
+        },
+        {
+          "text": "and",
+          "startMs": 393241,
+          "endMs": 393335,
+          "role": "maaruf"
+        },
+        {
+          "text": "we",
+          "startMs": 393348,
+          "endMs": 393453,
+          "role": "maaruf"
+        },
+        {
+          "text": "have",
+          "startMs": 393466,
+          "endMs": 393665,
+          "role": "maaruf"
+        },
+        {
+          "text": "each",
+          "startMs": 393678,
+          "endMs": 393862,
+          "role": "maaruf"
+        },
+        {
+          "text": "other",
+          "startMs": 393876,
+          "endMs": 394113,
+          "role": "maaruf"
+        },
+        {
+          "text": "and",
+          "startMs": 394338,
+          "endMs": 394457,
+          "role": "maaruf"
+        },
+        {
+          "text": "we",
+          "startMs": 394470,
+          "endMs": 394575,
+          "role": "maaruf"
+        },
+        {
+          "text": "have",
+          "startMs": 394589,
+          "endMs": 394761,
+          "role": "maaruf"
+        },
+        {
+          "text": "a",
+          "startMs": 394774,
+          "endMs": 394826,
+          "role": "maaruf"
+        },
+        {
+          "text": "wish",
+          "startMs": 394840,
+          "endMs": 395064,
+          "role": "maaruf"
+        },
+        {
+          "text": "that",
+          "startMs": 395077,
+          "endMs": 395262,
+          "role": "maaruf"
+        },
+        {
+          "text": "has",
+          "startMs": 395275,
+          "endMs": 395447,
+          "role": "maaruf"
+        },
+        {
+          "text": "not",
+          "startMs": 395460,
+          "endMs": 395711,
+          "role": "maaruf"
+        },
+        {
+          "text": "yet",
+          "startMs": 395724,
+          "endMs": 395949,
+          "role": "maaruf"
+        },
+        {
+          "text": "come",
+          "startMs": 395962,
+          "endMs": 396186,
+          "role": "maaruf"
+        },
+        {
+          "text": "true",
+          "startMs": 396199,
+          "endMs": 396582,
+          "role": "maaruf"
+        }
+      ]
+    },
+    {
+      "text": "Fatimah looked at the purse. She looked at Ma’aruf’s tired face. Her fussing softened a little, though she still wanted the cake.",
+      "startChar": 4702,
+      "endChar": 4831,
+      "startMs": 397614,
+      "endMs": 406874,
+      "words": [
+        {
+          "text": "Fatimah",
+          "startMs": 397614,
+          "endMs": 398168,
+          "role": "narrator"
+        },
+        {
+          "text": "looked",
+          "startMs": 398181,
+          "endMs": 398498,
+          "role": "narrator"
+        },
+        {
+          "text": "at",
+          "startMs": 398511,
+          "endMs": 398590,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 398603,
+          "endMs": 398696,
+          "role": "narrator"
+        },
+        {
+          "text": "purse",
+          "startMs": 398709,
+          "endMs": 399302,
+          "role": "narrator"
+        },
+        {
+          "text": "She",
+          "startMs": 400215,
+          "endMs": 400425,
+          "role": "narrator"
+        },
+        {
+          "text": "looked",
+          "startMs": 400439,
+          "endMs": 400716,
+          "role": "narrator"
+        },
+        {
+          "text": "at",
+          "startMs": 400729,
+          "endMs": 400834,
+          "role": "narrator"
+        },
+        {
+          "text": "Ma’aruf’s",
+          "startMs": 400847,
+          "endMs": 401441,
+          "role": "narrator"
+        },
+        {
+          "text": "tired",
+          "startMs": 401454,
+          "endMs": 401849,
+          "role": "narrator"
+        },
+        {
+          "text": "face",
+          "startMs": 401863,
+          "endMs": 402457,
+          "role": "narrator"
+        },
+        {
+          "text": "Her",
+          "startMs": 403380,
+          "endMs": 403564,
+          "role": "narrator"
+        },
+        {
+          "text": "fussing",
+          "startMs": 403577,
+          "endMs": 403986,
+          "role": "narrator"
+        },
+        {
+          "text": "softened",
+          "startMs": 403999,
+          "endMs": 404421,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 404434,
+          "endMs": 404487,
+          "role": "narrator"
+        },
+        {
+          "text": "little",
+          "startMs": 404500,
+          "endMs": 404949,
+          "role": "narrator"
+        },
+        {
+          "text": "though",
+          "startMs": 405225,
+          "endMs": 405344,
+          "role": "narrator"
+        },
+        {
+          "text": "she",
+          "startMs": 405357,
+          "endMs": 405542,
+          "role": "narrator"
+        },
+        {
+          "text": "still",
+          "startMs": 405555,
+          "endMs": 405885,
+          "role": "narrator"
+        },
+        {
+          "text": "wanted",
+          "startMs": 405898,
+          "endMs": 406267,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 406281,
+          "endMs": 406359,
+          "role": "narrator"
+        },
+        {
+          "text": "cake",
+          "startMs": 406373,
+          "endMs": 406874,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "“Tomorrow, then,” she said. “A proper honey cake. With honey.”",
+      "startChar": 4832,
+      "endChar": 4890,
+      "startMs": 407909,
+      "endMs": 415111,
+      "words": [
+        {
+          "text": "Tomorrow",
+          "startMs": 407909,
+          "endMs": 408507,
+          "role": "fatimah"
+        },
+        {
+          "text": "then",
+          "startMs": 408759,
+          "endMs": 409184,
+          "role": "fatimah"
+        },
+        {
+          "text": "she",
+          "startMs": 410211,
+          "endMs": 410412,
+          "role": "narrator"
+        },
+        {
+          "text": "said",
+          "startMs": 410425,
+          "endMs": 410810,
+          "role": "narrator"
+        },
+        {
+          "text": "A",
+          "startMs": 412105,
+          "endMs": 412224,
+          "role": "fatimah"
+        },
+        {
+          "text": "proper",
+          "startMs": 412237,
+          "endMs": 412594,
+          "role": "fatimah"
+        },
+        {
+          "text": "honey",
+          "startMs": 412607,
+          "endMs": 412951,
+          "role": "fatimah"
+        },
+        {
+          "text": "cake",
+          "startMs": 412964,
+          "endMs": 413467,
+          "role": "fatimah"
+        },
+        {
+          "text": "With",
+          "startMs": 414383,
+          "endMs": 414581,
+          "role": "fatimah"
+        },
+        {
+          "text": "honey",
+          "startMs": 414594,
+          "endMs": 415111,
+          "role": "fatimah"
+        }
+      ]
+    },
+    {
+      "text": "“With honey,” said Ma’aruf.",
+      "startChar": 4891,
+      "endChar": 4916,
+      "startMs": 416135,
+      "endMs": 419119,
+      "words": [
+        {
+          "text": "With",
+          "startMs": 416135,
+          "endMs": 416308,
+          "role": "maaruf"
+        },
+        {
+          "text": "honey",
+          "startMs": 416321,
+          "endMs": 416695,
+          "role": "maaruf"
+        },
+        {
+          "text": "said",
+          "startMs": 418029,
+          "endMs": 418361,
+          "role": "narrator"
+        },
+        {
+          "text": "Ma’aruf",
+          "startMs": 418375,
+          "endMs": 419119,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "The lamp was lit. The little house grew quiet. Outside, Cairo went on walking in shoes that sometimes needed mending. Inside, a cobbler and his wife sat with an empty purse and a wish, and the honey cake remained a hope for another day.",
+      "startChar": 4917,
+      "endChar": 5153,
+      "startMs": 420162,
+      "endMs": 437278,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 420162,
+          "endMs": 420307,
+          "role": "narrator"
+        },
+        {
+          "text": "lamp",
+          "startMs": 420320,
+          "endMs": 420689,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 420703,
+          "endMs": 420887,
+          "role": "narrator"
+        },
+        {
+          "text": "lit",
+          "startMs": 420900,
+          "endMs": 421322,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 422234,
+          "endMs": 422378,
+          "role": "narrator"
+        },
+        {
+          "text": "little",
+          "startMs": 422391,
+          "endMs": 422760,
+          "role": "narrator"
+        },
+        {
+          "text": "house",
+          "startMs": 422773,
+          "endMs": 423116,
+          "role": "narrator"
+        },
+        {
+          "text": "grew",
+          "startMs": 423129,
+          "endMs": 423366,
+          "role": "narrator"
+        },
+        {
+          "text": "quiet",
+          "startMs": 423379,
+          "endMs": 424078,
+          "role": "narrator"
+        },
+        {
+          "text": "Outside",
+          "startMs": 424987,
+          "endMs": 425593,
+          "role": "narrator"
+        },
+        {
+          "text": "Cairo",
+          "startMs": 425790,
+          "endMs": 426265,
+          "role": "narrator"
+        },
+        {
+          "text": "went",
+          "startMs": 426278,
+          "endMs": 426567,
+          "role": "narrator"
+        },
+        {
+          "text": "on",
+          "startMs": 426581,
+          "endMs": 426725,
+          "role": "narrator"
+        },
+        {
+          "text": "walking",
+          "startMs": 426739,
+          "endMs": 427147,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 427161,
+          "endMs": 427279,
+          "role": "narrator"
+        },
+        {
+          "text": "shoes",
+          "startMs": 427292,
+          "endMs": 427647,
+          "role": "narrator"
+        },
+        {
+          "text": "that",
+          "startMs": 427661,
+          "endMs": 427805,
+          "role": "narrator"
+        },
+        {
+          "text": "sometimes",
+          "startMs": 427819,
+          "endMs": 428372,
+          "role": "narrator"
+        },
+        {
+          "text": "needed",
+          "startMs": 428385,
+          "endMs": 428755,
+          "role": "narrator"
+        },
+        {
+          "text": "mending",
+          "startMs": 428768,
+          "endMs": 429360,
+          "role": "narrator"
+        },
+        {
+          "text": "Inside",
+          "startMs": 430282,
+          "endMs": 430954,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 431125,
+          "endMs": 431191,
+          "role": "narrator"
+        },
+        {
+          "text": "cobbler",
+          "startMs": 431205,
+          "endMs": 431626,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 431639,
+          "endMs": 431731,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 431745,
+          "endMs": 431902,
+          "role": "narrator"
+        },
+        {
+          "text": "wife",
+          "startMs": 431916,
+          "endMs": 432246,
+          "role": "narrator"
+        },
+        {
+          "text": "sat",
+          "startMs": 432259,
+          "endMs": 432614,
+          "role": "narrator"
+        },
+        {
+          "text": "with",
+          "startMs": 432627,
+          "endMs": 432772,
+          "role": "narrator"
+        },
+        {
+          "text": "an",
+          "startMs": 432785,
+          "endMs": 432904,
+          "role": "narrator"
+        },
+        {
+          "text": "empty",
+          "startMs": 432918,
+          "endMs": 433273,
+          "role": "narrator"
+        },
+        {
+          "text": "purse",
+          "startMs": 433286,
+          "endMs": 433654,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 433669,
+          "endMs": 433761,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 433774,
+          "endMs": 433827,
+          "role": "narrator"
+        },
+        {
+          "text": "wish",
+          "startMs": 433840,
+          "endMs": 434287,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 434604,
+          "endMs": 434735,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 434749,
+          "endMs": 434827,
+          "role": "narrator"
+        },
+        {
+          "text": "honey",
+          "startMs": 434841,
+          "endMs": 435183,
+          "role": "narrator"
+        },
+        {
+          "text": "cake",
+          "startMs": 435196,
+          "endMs": 435486,
+          "role": "narrator"
+        },
+        {
+          "text": "remained",
+          "startMs": 435500,
+          "endMs": 435881,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 435894,
+          "endMs": 435947,
+          "role": "narrator"
+        },
+        {
+          "text": "hope",
+          "startMs": 435960,
+          "endMs": 436303,
+          "role": "narrator"
+        },
+        {
+          "text": "for",
+          "startMs": 436316,
+          "endMs": 436461,
+          "role": "narrator"
+        },
+        {
+          "text": "another",
+          "startMs": 436474,
+          "endMs": 436856,
+          "role": "narrator"
+        },
+        {
+          "text": "day",
+          "startMs": 436869,
+          "endMs": 437278,
+          "role": "narrator"
+        }
+      ]
+    }
+  ]
+}

@@ -62,4 +62,4 @@ He did not chase anyone. He did not shout. He only shook his head slowly, the wa
 
 He started back along the road, the empty halter over his arm, already thinking of the tale he would tell.
 
-The dust settled. And that moment stayed clear: a simple man turning on the road, and a stranger standing where the donkey should have been, still wearing the donkey’s halter.
+The dust settled. And that moment stayed clear: a simple man turning on the road, and a stranger standing where the donkey should have been.

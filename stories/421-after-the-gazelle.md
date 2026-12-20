@@ -34,7 +34,7 @@ They came into a quiet bay and drew the boat onto the sand. The gazelle leapt as
 
 They did not know this country. They did not know how they would find the way home. But they were together, the boat was whole, and the gazelle was unhurt. Janshah sat on a rock and looked at the water they had crossed.
 
-He had boarded the fishing boat after the gazelle, and the boat had carried them farther than anyone meant. For now that was enough. They would rest, find food and a stream, and think what to do next. The sea shone behind them. The new land waited, green beyond the sand, and the morning was calm.
+He had boarded the fishing boat after the gazelle, and the boat had carried them farther than anyone meant. For now that was enough. They would rest, find food and a stream, and think about what to do next. The sea shone behind them. The new land waited, green beyond the sand, and the morning was calm.
 
 Janshah stroked the gazelle’s neck once, lightly, and she did not start away. Then she walked a little inland, and he followed, not to catch her, but to see that she found water. His companions pulled the boat higher on the sand. Whatever this new shore held, they would meet it together, after the long night, in the clear light of day.
 

@@ -20,7 +20,7 @@ Hasan asked when the lesson might begin.
 
 Hasan walked home through the evening streets with the promise ringing in his ears. The lamps of Bassorah were being lit. He passed the goldsmiths’ row, where men were putting away hammers and locking shutters. Yesterday those shops had seemed like the whole of his future. Tonight a stranger had spoken of copper turning gold, and the ordinary street felt thinner, as if a hidden door had opened a crack.
 
-Hasan was amazed. He talked with the stranger until evening, then went home and told his mother. She listened, and her face grew worried.
+Hasan was amazed. When he reached home, he told his mother. She listened, and her face grew worried.
 
 “Be careful of smooth talk,” she said. “Some people promise wonders and mean only to trick you. Keep your eyes open.”
 

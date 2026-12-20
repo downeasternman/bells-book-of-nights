@@ -56,7 +56,7 @@ In the evening they climbed to the roof. Cairo lay below them, lamps coming on o
 
 His brothers nodded. The old quarrels felt far away. Al-Ra’ad did not appear again that night. The ring sat quietly on Judar’s finger. The fountain went on speaking in the courtyard.
 
-When the stars came out, they went down to the new rooms. Judar’s mother chose a chamber with a window over the garden. His brothers took rooms of their own. Judar stood a moment in the hall and listened to the quiet of a house that had not existed at breakfast time.
+When the stars came out, they went down to the new rooms. Judar’s mother chose a chamber with a window over the garden. His brothers took rooms of their own. Judar stood a moment in the hall and listened to the quiet of a house that had not existed at dawn.
 
 Then he lay down in a bed that Al-Ra’ad’s helpers had made ready. The palace held the warmth of the day. Somewhere a door settled on its hinges. Judar thought of Abd al-Samad, and of the ring, and of the jinni who could raise a golden house between supper and dawn.
 

@@ -24,7 +24,7 @@ The king said, “Open it carefully. If it is one of Solomon’s vessels, the on
 
 The fisherman broke the lead stopping. At once a smoke came out, blue and twisting, and rose towards the sky. The sailors stepped back. The children hid behind their baskets. The smoke smelled of old metal and sea salt, not of fire.
 
-Then a voice spoke from the smoke, not horrible now, but tired and earnest. “I repent! I repent! Pardon, O Prophet of Allah! I will not return to the trouble I made before.”
+Then a voice spoke from the smoke, not horrible now, but tired and earnest. “I repent! I repent! Pardon, O Prophet of God! I will not return to the trouble I made before.”
 
 The smoke gathered itself into the shape of a tall jinni. He was large, yes, and strange, but his hands were open and his head was bowed. He looked about him, saw the fisherman, the king, and the staring sailors, and seemed to understand that Solomon was not standing on the beach.
 

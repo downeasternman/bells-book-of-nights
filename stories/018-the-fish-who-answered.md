@@ -22,7 +22,7 @@ The fish lifted their heads from the pan. In clear voices they answered, “Yes,
 
 The young lady tipped the pan, and the fish slid. Then she went back into the wall, and the wall closed as if it had never opened. The cook-maiden sat blinking at a pan of spoiled fish and a kitchen that looked ordinary again.
 
-When the wazir came for the Sultan’s supper, he found the cook-maiden still sitting there. She told him everything. The wazir frowned in wonder. “This is a strange matter,” he said. “Fisherman, bring four more fish like those.”
+When the wazir came for the Sultan’s supper, he found the cook-maiden still sitting there. She told him everything. The wazir frowned in wonder. He sent for the fisherman. “This is a strange matter,” he said. “Bring four more fish like those.”
 
 The fisherman went back to the lake and caught four more, white, red, blue, and yellow. The wazir stood in the kitchen and watched. The cook-maiden set the fish in the pan. Before long the wall opened again. The young lady came through with her cane, asked the same question, and the fish answered in the same clear voices. Then she tipped the pan and went away, and the wall shut.
 

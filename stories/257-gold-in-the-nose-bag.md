@@ -34,7 +34,7 @@ Outside, the yard was cool. The mule lifted her head when she heard her master. 
 
 Abu Yusuf thanked Harun al-Rashid, took his leave, and rode home through the sleeping city. The mule walked carefully, as if she knew the bag was no longer for barley. At the door the servant lifted the bag down with both hands and laughed.
 
-“Master,” he said, “this morning I thought I was carrying supper for a mule.”
+“Master,” he said, “when we set out, I thought I was carrying supper for a mule.”
 
 “And so you were,” said Abu Yusuf. “The mule had her supper. The bag had a second use. Never despise a plain thing. It may be exactly what the night requires.”
 
