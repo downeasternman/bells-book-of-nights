@@ -41,34 +41,66 @@ function setUnlockedRank(rank) {
   localStorage.setItem(UNLOCK_KEY, String(rank));
 }
 
+function setShelfStatus(lines) {
+  const arr = Array.isArray(lines) ? lines : [lines];
+  shelfStatus.innerHTML = "";
+  for (const line of arr) {
+    const p = document.createElement("p");
+    p.className = "status-line";
+    p.innerHTML = line;
+    shelfStatus.appendChild(p);
+  }
+}
+
+function setLockPlain(html) {
+  lockMessage.innerHTML = `<p class="lock-plain">${html}</p>`;
+}
+
 function remainingMs(isoDate) {
   return new Date(isoDate + "T00:00:00") - new Date();
 }
 
-function unit(count, singular, plural) {
-  return `${count} ${count === 1 ? singular : plural}`;
-}
-
-function formatCountdown(label, isoDate) {
+function countdownParts(isoDate) {
   const ms = remainingMs(isoDate);
-  if (ms <= 0) return "";
+  if (ms <= 0) return null;
   const tenthsTotal = Math.floor(ms / 100);
-  const days = Math.floor(tenthsTotal / 864000);
-  const hours = Math.floor((tenthsTotal % 864000) / 36000);
-  const minutes = Math.floor((tenthsTotal % 36000) / 600);
-  const seconds = Math.floor((tenthsTotal % 600) / 10);
-  const tenth = tenthsTotal % 10;
-  const secondWord = seconds === 1 && tenth === 0 ? "second" : "seconds";
-  return `${label} in ${unit(days, "day", "days")}, ${unit(hours, "hour", "hours")}, ${unit(minutes, "minute", "minutes")} and ${seconds}.${tenth} ${secondWord}.`;
+  return {
+    days: Math.floor(tenthsTotal / 864000),
+    hours: Math.floor((tenthsTotal % 864000) / 36000),
+    minutes: Math.floor((tenthsTotal % 36000) / 600),
+    seconds: Math.floor((tenthsTotal % 600) / 10),
+    tenth: tenthsTotal % 10,
+  };
 }
 
-function countdownMessage(kind) {
+function countdownLead(kind) {
   if (kind === "6+") {
-    if (remainingMs(MAY_OPEN) <= 0) return "These 37 stories can open now.";
-    return "These 37 stories unlock on his birthday. " + formatCountdown("They open", MAY_OPEN);
+    return "<b>Wait</b> for <i>your</i> <u>birthday</u>!";
   }
-  if (remainingMs(MARCH_OPEN) <= 0) return "3+ can open now.";
-  return "That password does not open 3+ yet. " + formatCountdown("3+ opens", MARCH_OPEN);
+  return "<b>Not</b> <i>yet</i>!";
+}
+
+function renderCountdownTiles(isoDate) {
+  const parts = countdownParts(isoDate);
+  if (!parts) return "";
+  const sec = `${parts.seconds}.${parts.tenth}`;
+  return `
+    <div class="countdown-tiles">
+      <div class="countdown-tile"><span class="count">${parts.days}</span><span class="label">days</span></div>
+      <div class="countdown-tile"><span class="count">${parts.hours}</span><span class="label">hours</span></div>
+      <div class="countdown-tile"><span class="count">${parts.minutes}</span><span class="label">mins</span></div>
+      <div class="countdown-tile seconds"><span class="count">${sec}</span><span class="label">seconds</span></div>
+    </div>`;
+}
+
+function renderLockMessage(kind) {
+  const isoDate = kind === "6+" ? MAY_OPEN : MARCH_OPEN;
+  if (remainingMs(isoDate) <= 0) {
+    setLockPlain("<b>It's time!</b> Type the code.");
+    return;
+  }
+  lockMessage.innerHTML =
+    `<p class="lock-lead">${countdownLead(kind)}</p>${renderCountdownTiles(isoDate)}`;
 }
 
 function stopCountdown() {
@@ -84,7 +116,7 @@ function startCountdown(kind) {
   countdownKind = kind;
   const tick = () => {
     if (!countdownKind) return;
-    lockMessage.textContent = countdownMessage(countdownKind);
+    renderLockMessage(countdownKind);
     const isoDate = countdownKind === "6+" ? MAY_OPEN : MARCH_OPEN;
     if (remainingMs(isoDate) <= 0) stopCountdown();
   };
@@ -96,6 +128,7 @@ function closeLock() {
   stopCountdown();
   pendingAge = null;
   lock.hidden = true;
+  lockMessage.innerHTML = "";
 }
 
 function renderAges() {
@@ -104,8 +137,10 @@ function renderAges() {
   for (const age of AGES) {
     const button = document.createElement("button");
     button.type = "button";
-    button.textContent = age;
     const locked = AGE_RANK[age] > unlocked;
+    button.innerHTML = locked
+      ? `${age}<span class="lock-mark" aria-hidden="true"> 🔒</span>`
+      : age;
     if (locked) button.classList.add("locked");
     if (age === currentAge) button.classList.add("current");
     button.addEventListener("click", () => chooseAge(age));
@@ -118,8 +153,8 @@ function chooseAge(age) {
   if (AGE_RANK[age] > unlockedRank()) {
     pendingAge = age;
     lock.hidden = false;
-    lockTitle.textContent = `Password for ${age}`;
-    lockMessage.textContent = "";
+    lockTitle.textContent = `Secret code for ${age}`;
+    lockMessage.innerHTML = "";
     lockInput.value = "";
     stopCountdown();
     if (age === "6+" && remainingMs(MAY_OPEN) > 0) startCountdown("6+");
@@ -138,6 +173,10 @@ function youngerShelf(age) {
   return age === "2+" || age === "3+" || age === "4+" || age === "5+";
 }
 
+function birthdayStatusSuffix() {
+  return "<u>37 more</u> wake up on <b>your birthday</b>.";
+}
+
 function addTile(item, greyed) {
   const read = loadSet(READ_KEY);
   const button = document.createElement("button");
@@ -151,10 +190,15 @@ function addTile(item, greyed) {
   badge.className = "age-badge";
   badge.textContent = item.age;
   button.append(img, badge);
-  if (!greyed && read.has(item.image)) {
+  if (greyed) {
     const mark = document.createElement("span");
-    mark.className = "read-badge";
-    mark.textContent = "Read";
+    mark.className = "sticker-badge soon-badge";
+    mark.textContent = "Soon!";
+    button.appendChild(mark);
+  } else if (read.has(item.image)) {
+    const mark = document.createElement("span");
+    mark.className = "sticker-badge read-badge";
+    mark.textContent = "Read!";
     button.appendChild(mark);
   }
   button.addEventListener("click", () => {
@@ -179,9 +223,14 @@ function showShelf() {
     : [];
 
   if (currentAge === "4+") {
-    shelfStatus.textContent = greyedSix.length
-      ? "No 4+ stories yet. 37 more unlock on his birthday."
-      : "No 4+ stories yet.";
+    if (greyedSix.length) {
+      setShelfStatus([
+        "No <b>4+</b> stories yet.",
+        birthdayStatusSuffix(),
+      ]);
+    } else {
+      setShelfStatus("No <b>4+</b> stories yet.");
+    }
     for (const item of greyedSix) addTile(item, true);
     return;
   }
@@ -189,35 +238,63 @@ function showShelf() {
   const stories = catalog.filter((item) => item.age === currentAge && !trash.has(item.image));
 
   if (currentAge === "6+" && !sixPlusOpen()) {
-    shelfStatus.textContent = "37 stories, locked until his birthday.";
+    setShelfStatus("These <b>37 stories</b> wake up on <i>your birthday</i>.");
     for (const item of stories) addTile(item, true);
     return;
   }
 
   if (!stories.length && !greyedSix.length) {
-    shelfStatus.textContent = "No stories on this shelf.";
+    setShelfStatus("No stories here yet.");
     return;
   }
 
   if (greyedSix.length) {
     if (currentAge === "2+") {
-      shelfStatus.textContent = `${stories.length} stories to read. 37 more unlock on his birthday.`;
+      setShelfStatus([
+        "<b>Tap</b> a picture!",
+        `${stories.length} stories are <i>ready</i>.`,
+        birthdayStatusSuffix(),
+      ]);
     } else {
-      shelfStatus.textContent = `${stories.length} ${currentAge} ${stories.length === 1 ? "story" : "stories"}. 37 more unlock on his birthday.`;
+      const word = stories.length === 1 ? "story" : "stories";
+      setShelfStatus([
+        `<b>${stories.length}</b> ${currentAge} ${word}!`,
+        birthdayStatusSuffix(),
+      ]);
     }
   } else {
-    shelfStatus.textContent = `${stories.length} ${currentAge} ${stories.length === 1 ? "story" : "stories"}`;
+    const word = stories.length === 1 ? "story" : "stories";
+    setShelfStatus(`<b>${stories.length}</b> ${currentAge} ${word}!`);
   }
   for (const item of stories) addTile(item, false);
   for (const item of greyedSix) addTile(item, true);
 }
 
-function addStoryPicture(src, className, alt) {
+function firstSentenceBold(text) {
+  const match = text.match(/^(.+?[.!?])(\s|$)/);
+  if (!match) return document.createTextNode(text);
+  const strong = document.createElement("strong");
+  strong.textContent = match[1];
+  const frag = document.createDocumentFragment();
+  frag.append(strong);
+  const rest = text.slice(match[1].length);
+  if (rest) frag.append(document.createTextNode(rest));
+  return frag;
+}
+
+function addPictureFrame(src, className, alt, caption) {
+  const cap = document.createElement("p");
+  cap.className = "pic-caption";
+  cap.textContent = caption;
+  storyEl.appendChild(cap);
+  const frame = document.createElement("div");
+  frame.className = "picture-frame";
   const picture = document.createElement("img");
   picture.className = className;
   picture.src = src;
   picture.alt = alt;
-  storyEl.appendChild(picture);
+  frame.appendChild(picture);
+  storyEl.appendChild(frame);
 }
 
 async function openStory(item) {
@@ -238,7 +315,7 @@ async function openStory(item) {
   head.append(title, badge);
   storyEl.appendChild(head);
 
-  addStoryPicture(item.tile, "title-card", item.title);
+  addPictureFrame(item.tile, "title-card", item.title, "The picture!");
 
   for (const label of story.labels) {
     const p = document.createElement("p");
@@ -248,7 +325,8 @@ async function openStory(item) {
   }
   for (const para of story.paragraphs) {
     const p = document.createElement("p");
-    p.textContent = para;
+    p.className = "story-para";
+    p.appendChild(firstSentenceBold(para));
     storyEl.appendChild(p);
   }
   if (story.note) {
@@ -258,23 +336,23 @@ async function openStory(item) {
     storyEl.appendChild(note);
   }
 
-  addStoryPicture(item.scene, "scene", item.title);
-  addStoryPicture(item.original, "original", item.title);
+  addPictureFrame(item.scene, "scene", item.title, "The scene!");
+  addPictureFrame(item.original, "original", item.title, "The old picture!");
 
   const actions = document.createElement("div");
   actions.className = "story-actions";
   const readBtn = document.createElement("button");
   readBtn.type = "button";
-  readBtn.textContent = loadSet(READ_KEY).has(item.image) ? "Read" : "Mark read";
+  readBtn.textContent = loadSet(READ_KEY).has(item.image) ? "Read!" : "I read it!";
   readBtn.addEventListener("click", () => {
     const read = loadSet(READ_KEY);
     read.add(item.image);
     saveSet(READ_KEY, read);
-    readBtn.textContent = "Read";
+    readBtn.textContent = "Read!";
   });
   const trashBtn = document.createElement("button");
   trashBtn.type = "button";
-  trashBtn.textContent = "Trash";
+  trashBtn.textContent = "Hide";
   trashBtn.addEventListener("click", () => {
     const trash = loadSet(TRASH_KEY);
     trash.add(item.image);
@@ -295,10 +373,10 @@ function tryPassword(age, password) {
   if (age === "6+") {
     if (today < may) {
       startCountdown("6+");
-      return { ok: false, message: countdownMessage("6+") };
+      return { ok: false, countdown: true };
     }
     if (password === "1234") return { ok: true, rank: 6 };
-    return { ok: false, message: "That password does not open 6+." };
+    return { ok: false, message: "<b>Nope!</b> Try again." };
   }
 
   if (age === "3+") {
@@ -306,19 +384,19 @@ function tryPassword(age, password) {
     if (password === "12") {
       if (today < march) {
         startCountdown("3+");
-        return { ok: false, message: countdownMessage("3+") };
+        return { ok: false, countdown: true };
       }
       return { ok: true, rank: Math.max(unlockedRank(), 3) };
     }
-    return { ok: false, message: "That password does not open 3+." };
+    return { ok: false, message: "<b>Nope!</b> Try again." };
   }
 
   if (age === "4+" || age === "5+") {
     if (password === "1234") return { ok: true, rank: Math.max(unlockedRank(), 5) };
-    return { ok: false, message: `That password does not open ${age}.` };
+    return { ok: false, message: "<b>Nope!</b> Try again." };
   }
 
-  return { ok: false, message: "That password does not open this shelf." };
+  return { ok: false, message: "<b>Nope!</b> Try again." };
 }
 
 lockForm.addEventListener("submit", (event) => {
@@ -326,7 +404,7 @@ lockForm.addEventListener("submit", (event) => {
   if (!pendingAge) return;
   const result = tryPassword(pendingAge, lockInput.value.trim());
   if (!result.ok) {
-    lockMessage.textContent = result.message;
+    if (!result.countdown) setLockPlain(result.message);
     return;
   }
   setUnlockedRank(result.rank);
@@ -352,5 +430,5 @@ fetch("catalog.json")
     showShelf();
   })
   .catch(() => {
-    shelfStatus.textContent = "The stories could not be loaded.";
+    setShelfStatus("The stories need a moment. <b>Try again.</b>");
   });

@@ -32,7 +32,7 @@ The 91 bedtime stories are in `stories/`. Each file matches one picture. `storie
 
 The 91 stories are on GitHub Pages at https://downeasternman.github.io/bells-book-of-nights/
 
-The page files are in `docs/`. The shelf opens on the five 2+ stories. The 37 stories for 6+ stay greyed out on every shelf through 5+, and they unlock on 14 May 2027. The password dialog shows a live countdown in days, hours, minutes, and seconds to one tenth of a second. A tap on a title opens the story, with the title card, then the story, then the scene card, and the original picture at the end.
+The page files are in `docs/`. The shelf opens on the five 2+ stories in a bright toy layout. The 37 stories for 6+ stay greyed out on every shelf through 5+, and they unlock on 14 May 2027. The password box uses short kid-friendly lines and ticking birthday number tiles down to one tenth of a second. A tap on a title opens the story in cream cards, with the title card, then the story, then the scene card, and the original picture at the end.
 
 ## Still to come
 
