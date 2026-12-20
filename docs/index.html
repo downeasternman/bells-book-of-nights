@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Bell's Book of Nights</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="app">
+    <aside id="sidebar">
+      <h1>Bell's Book of Nights</h1>
+      <nav id="ages" aria-label="Age"></nav>
+      <button type="button" id="restore" hidden>Restore trash</button>
+    </aside>
+    <main id="shelf-view">
+      <p id="shelf-status"></p>
+      <div id="shelf"></div>
+    </main>
+    <main id="story-view" hidden>
+      <button type="button" id="back">Back to stories</button>
+      <article id="story"></article>
+    </main>
+  </div>
+
+  <div id="lock" hidden>
+    <form id="lock-form">
+      <p id="lock-title">Password</p>
+      <label>
+        Password
+        <input id="lock-input" type="password" inputmode="numeric" autocomplete="off">
+      </label>
+      <p id="lock-message" role="status"></p>
+      <div class="lock-actions">
+        <button type="submit">Open</button>
+        <button type="button" id="lock-cancel">Cancel</button>
+      </div>
+    </form>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

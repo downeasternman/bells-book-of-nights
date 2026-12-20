@@ -1,0 +1,264 @@
+:root {
+  --ink: #1b2430;
+  --paper: #fff7e8;
+  --night: #1a1630;
+  --night-ink: #f4efe4;
+  --accent: #ff6b3d;
+  --badge: #2f6fed;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  min-height: 100%;
+  background: #7ec8ff;
+  color: var(--ink);
+  font-family: "Trebuchet MS", "Avenir Next", sans-serif;
+}
+
+#app {
+  display: grid;
+  grid-template-columns: 180px 1fr;
+  min-height: 100vh;
+}
+
+#sidebar {
+  background: #2457d6;
+  color: white;
+  padding: 16px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+#sidebar h1 {
+  margin: 0 0 8px;
+  font-size: 1.15rem;
+  line-height: 1.2;
+}
+
+#ages {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+#ages button,
+#restore,
+#back,
+.lock-actions button,
+.story-actions button {
+  border: 0;
+  border-radius: 14px;
+  padding: 12px 10px;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+#ages button {
+  background: #ffe08a;
+  color: #1b2430;
+}
+
+#ages button.current {
+  background: #ff6b3d;
+  color: white;
+}
+
+#ages button.locked {
+  background: #9eb6f5;
+}
+
+#restore {
+  margin-top: auto;
+  background: white;
+  color: #1b2430;
+}
+
+#shelf-view, #story-view {
+  padding: 16px;
+}
+
+#shelf-status {
+  margin: 0 0 12px;
+  font-weight: 700;
+}
+
+#shelf {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 14px;
+}
+
+.tile {
+  position: relative;
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 4px solid white;
+  border-radius: 18px;
+  overflow: hidden;
+  background: white;
+  box-shadow: 0 6px 0 rgba(20, 40, 90, 0.25);
+  cursor: pointer;
+}
+
+.tile img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.tile.greyed img {
+  filter: grayscale(1);
+  opacity: 0.55;
+}
+
+.tile.greyed {
+  box-shadow: none;
+}
+
+.age-badge {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  background: var(--badge);
+  color: white;
+  font-weight: 800;
+  border-radius: 999px;
+  padding: 4px 8px;
+  font-size: 0.95rem;
+}
+
+.read-badge {
+  position: absolute;
+  left: 8px;
+  bottom: 8px;
+  background: #1f9d55;
+  color: white;
+  border-radius: 999px;
+  padding: 3px 8px;
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+#story-view {
+  background: var(--night);
+  color: var(--night-ink);
+  min-height: 100vh;
+}
+
+#back {
+  background: #ffe08a;
+  color: var(--ink);
+  margin-bottom: 16px;
+}
+
+#story {
+  max-width: 42rem;
+  margin: 0 auto;
+}
+
+.story-head {
+  position: relative;
+  padding-right: 64px;
+  margin-bottom: 12px;
+}
+
+.story-head h2 {
+  margin: 0;
+  font-size: 1.8rem;
+  line-height: 1.2;
+}
+
+.story-head .age-badge {
+  top: 0;
+  right: 0;
+}
+
+.label {
+  margin: 0 0 8px;
+  font-style: italic;
+  color: #ffd27a;
+}
+
+#story p {
+  font-size: 1.15rem;
+  line-height: 1.55;
+}
+
+.note {
+  margin-top: 18px;
+  padding: 12px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.original {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin-top: 22px;
+  border-radius: 16px;
+}
+
+.story-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 18px;
+}
+
+.story-actions button {
+  background: #ffe08a;
+  color: var(--ink);
+}
+
+#lock {
+  position: fixed;
+  inset: 0;
+  background: rgba(10, 16, 32, 0.55);
+  display: grid;
+  place-items: center;
+  padding: 16px;
+}
+
+#lock[hidden] { display: none; }
+
+#lock-form {
+  width: min(360px, 100%);
+  background: white;
+  color: var(--ink);
+  border-radius: 18px;
+  padding: 18px;
+}
+
+#lock-form label {
+  display: grid;
+  gap: 6px;
+  font-weight: 700;
+}
+
+#lock-input {
+  font: inherit;
+  padding: 10px;
+  border-radius: 10px;
+  border: 2px solid #2457d6;
+}
+
+.lock-actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.lock-actions button[type="submit"] { background: #ff6b3d; color: white; }
+#lock-cancel { background: #e6e6e6; }
+
+@media (max-width: 700px) {
+  #app { grid-template-columns: 1fr; }
+  #sidebar { flex-direction: row; flex-wrap: wrap; align-items: center; }
+  #ages { flex-direction: row; flex-wrap: wrap; }
+  #restore { margin-top: 0; }
+}

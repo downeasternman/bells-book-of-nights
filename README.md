@@ -24,6 +24,16 @@ Two pictures differ from the plan. The Checkmate title card prints `CHECKMATE` i
 
 `batch/results.jsonl` is the raw batch download. It stays on this Mac and is not in the GitHub repository.
 
+## Story texts
+
+The 91 bedtime stories are in `stories/`. Each file matches one picture. `stories/index.md` lists the age, title, and word count. `stories/sources.md` names the Burton tale behind each story.
+
+## Bedtime page
+
+The 91 stories are on GitHub Pages at https://downeasternman.github.io/bells-book-of-nights/
+
+The page files are in `docs/`. The shelf opens on the five 2+ stories. The 37 stories for 6+ are shown greyed out and unlock on 14 May 2027. A tap on a title opens the story, and the original picture is at the end.
+
 ## Still to come
 
-The bedtime app, the story texts, and any Roblox game are not in this folder yet.
+Any Roblox game is not in this folder yet.
