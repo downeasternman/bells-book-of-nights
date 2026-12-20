@@ -3,6 +3,8 @@ const AGE_RANK = { "2+": 2, "3+": 3, "4+": 4, "5+": 5, "6+": 6 };
 const UNLOCK_KEY = "bell-nights-unlock";
 const READ_KEY = "bell-nights-read";
 const TRASH_KEY = "bell-nights-trash";
+const MARCH_OPEN = "2027-03-05";
+const MAY_OPEN = "2027-05-14";
 
 const shelfView = document.getElementById("shelf-view");
 const storyView = document.getElementById("story-view");
@@ -21,6 +23,8 @@ let catalog = [];
 let currentAge = "2+";
 let pendingAge = null;
 let openImage = null;
+let countdownTimer = null;
+let countdownKind = null;
 
 function loadSet(key) {
   try { return new Set(JSON.parse(localStorage.getItem(key) || "[]")); }
@@ -37,18 +41,61 @@ function setUnlockedRank(rank) {
   localStorage.setItem(UNLOCK_KEY, String(rank));
 }
 
-function daysUntil(isoDate) {
-  const end = new Date(isoDate + "T00:00:00");
-  const now = new Date();
-  const start = new Date(now.getFullYear(), now.getMonth(), now.getDate());
-  return Math.ceil((end - start) / 86400000);
+function remainingMs(isoDate) {
+  return new Date(isoDate + "T00:00:00") - new Date();
 }
 
-function countdownText(label, isoDate) {
-  const days = daysUntil(isoDate);
-  if (days <= 0) return "";
-  const unit = days === 1 ? "day" : "days";
-  return `${label} in ${days} ${unit}, on ${isoDate}.`;
+function unit(count, singular, plural) {
+  return `${count} ${count === 1 ? singular : plural}`;
+}
+
+function formatCountdown(label, isoDate) {
+  const ms = remainingMs(isoDate);
+  if (ms <= 0) return "";
+  const tenthsTotal = Math.floor(ms / 100);
+  const days = Math.floor(tenthsTotal / 864000);
+  const hours = Math.floor((tenthsTotal % 864000) / 36000);
+  const minutes = Math.floor((tenthsTotal % 36000) / 600);
+  const seconds = Math.floor((tenthsTotal % 600) / 10);
+  const tenth = tenthsTotal % 10;
+  const secondWord = seconds === 1 && tenth === 0 ? "second" : "seconds";
+  return `${label} in ${unit(days, "day", "days")}, ${unit(hours, "hour", "hours")}, ${unit(minutes, "minute", "minutes")} and ${seconds}.${tenth} ${secondWord}.`;
+}
+
+function countdownMessage(kind) {
+  if (kind === "6+") {
+    if (remainingMs(MAY_OPEN) <= 0) return "These 37 stories can open now.";
+    return "These 37 stories unlock on his birthday. " + formatCountdown("They open", MAY_OPEN);
+  }
+  if (remainingMs(MARCH_OPEN) <= 0) return "3+ can open now.";
+  return "That password does not open 3+ yet. " + formatCountdown("3+ opens", MARCH_OPEN);
+}
+
+function stopCountdown() {
+  if (countdownTimer !== null) {
+    clearInterval(countdownTimer);
+    countdownTimer = null;
+  }
+  countdownKind = null;
+}
+
+function startCountdown(kind) {
+  stopCountdown();
+  countdownKind = kind;
+  const tick = () => {
+    if (!countdownKind) return;
+    lockMessage.textContent = countdownMessage(countdownKind);
+    const isoDate = countdownKind === "6+" ? MAY_OPEN : MARCH_OPEN;
+    if (remainingMs(isoDate) <= 0) stopCountdown();
+  };
+  tick();
+  countdownTimer = setInterval(tick, 100);
+}
+
+function closeLock() {
+  stopCountdown();
+  pendingAge = null;
+  lock.hidden = true;
 }
 
 function renderAges() {
@@ -74,6 +121,8 @@ function chooseAge(age) {
     lockTitle.textContent = `Password for ${age}`;
     lockMessage.textContent = "";
     lockInput.value = "";
+    stopCountdown();
+    if (age === "6+" && remainingMs(MAY_OPEN) > 0) startCountdown("6+");
     lockInput.focus();
     return;
   }
@@ -82,7 +131,11 @@ function chooseAge(age) {
 }
 
 function sixPlusOpen() {
-  return unlockedRank() >= 6 && new Date() >= new Date("2027-05-14T00:00:00");
+  return unlockedRank() >= 6 && new Date() >= new Date(MAY_OPEN + "T00:00:00");
+}
+
+function youngerShelf(age) {
+  return age === "2+" || age === "3+" || age === "4+" || age === "5+";
 }
 
 function addTile(item, greyed) {
@@ -121,15 +174,19 @@ function showShelf() {
   renderAges();
   const trash = loadSet(TRASH_KEY);
   shelf.innerHTML = "";
+  const greyedSix = youngerShelf(currentAge) && !sixPlusOpen()
+    ? catalog.filter((item) => item.age === "6+" && !trash.has(item.image))
+    : [];
+
   if (currentAge === "4+") {
-    shelfStatus.textContent = "No 4+ stories yet.";
+    shelfStatus.textContent = greyedSix.length
+      ? "No 4+ stories yet. 37 more unlock on his birthday."
+      : "No 4+ stories yet.";
+    for (const item of greyedSix) addTile(item, true);
     return;
   }
 
   const stories = catalog.filter((item) => item.age === currentAge && !trash.has(item.image));
-  const greyedSix = currentAge === "2+" && !sixPlusOpen()
-    ? catalog.filter((item) => item.age === "6+" && !trash.has(item.image))
-    : [];
 
   if (currentAge === "6+" && !sixPlusOpen()) {
     shelfStatus.textContent = "37 stories, locked until his birthday.";
@@ -142,13 +199,25 @@ function showShelf() {
     return;
   }
 
-  if (currentAge === "2+") {
-    shelfStatus.textContent = `${stories.length} stories to read. 37 more unlock on his birthday.`;
+  if (greyedSix.length) {
+    if (currentAge === "2+") {
+      shelfStatus.textContent = `${stories.length} stories to read. 37 more unlock on his birthday.`;
+    } else {
+      shelfStatus.textContent = `${stories.length} ${currentAge} ${stories.length === 1 ? "story" : "stories"}. 37 more unlock on his birthday.`;
+    }
   } else {
     shelfStatus.textContent = `${stories.length} ${currentAge} ${stories.length === 1 ? "story" : "stories"}`;
   }
   for (const item of stories) addTile(item, false);
   for (const item of greyedSix) addTile(item, true);
+}
+
+function addStoryPicture(src, className, alt) {
+  const picture = document.createElement("img");
+  picture.className = className;
+  picture.src = src;
+  picture.alt = alt;
+  storyEl.appendChild(picture);
 }
 
 async function openStory(item) {
@@ -169,6 +238,8 @@ async function openStory(item) {
   head.append(title, badge);
   storyEl.appendChild(head);
 
+  addStoryPicture(item.tile, "title-card", item.title);
+
   for (const label of story.labels) {
     const p = document.createElement("p");
     p.className = "label";
@@ -187,11 +258,8 @@ async function openStory(item) {
     storyEl.appendChild(note);
   }
 
-  const picture = document.createElement("img");
-  picture.className = "original";
-  picture.src = item.original;
-  picture.alt = item.title;
-  storyEl.appendChild(picture);
+  addStoryPicture(item.scene, "scene", item.title);
+  addStoryPicture(item.original, "original", item.title);
 
   const actions = document.createElement("div");
   actions.className = "story-actions";
@@ -219,13 +287,15 @@ async function openStory(item) {
 }
 
 function tryPassword(age, password) {
+  stopCountdown();
   const today = new Date();
-  const march = new Date("2027-03-05T00:00:00");
-  const may = new Date("2027-05-14T00:00:00");
+  const march = new Date(MARCH_OPEN + "T00:00:00");
+  const may = new Date(MAY_OPEN + "T00:00:00");
 
   if (age === "6+") {
     if (today < may) {
-      return { ok: false, message: "These 37 stories unlock on his birthday. " + countdownText("They open", "2027-05-14") };
+      startCountdown("6+");
+      return { ok: false, message: countdownMessage("6+") };
     }
     if (password === "1234") return { ok: true, rank: 6 };
     return { ok: false, message: "That password does not open 6+." };
@@ -235,7 +305,8 @@ function tryPassword(age, password) {
     if (password === "1234") return { ok: true, rank: Math.max(unlockedRank(), 3) };
     if (password === "12") {
       if (today < march) {
-        return { ok: false, message: "That password does not open 3+ yet. " + countdownText("3+ opens", "2027-03-05") };
+        startCountdown("3+");
+        return { ok: false, message: countdownMessage("3+") };
       }
       return { ok: true, rank: Math.max(unlockedRank(), 3) };
     }
@@ -260,15 +331,11 @@ lockForm.addEventListener("submit", (event) => {
   }
   setUnlockedRank(result.rank);
   currentAge = pendingAge;
-  pendingAge = null;
-  lock.hidden = true;
+  closeLock();
   showShelf();
 });
 
-document.getElementById("lock-cancel").addEventListener("click", () => {
-  pendingAge = null;
-  lock.hidden = true;
-});
+document.getElementById("lock-cancel").addEventListener("click", closeLock);
 
 document.getElementById("back").addEventListener("click", showShelf);
 
