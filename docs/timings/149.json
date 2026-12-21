@@ -1,0 +1,4711 @@
+{
+  "image": 149,
+  "voice": "multi",
+  "rate": "-5%",
+  "durationMs": 294958,
+  "speakText": "Once upon a time a Mouse lived in the house of a merchant who owned much merchandise and a great store of money. The Mouse had a snug hole in the wall, with seventy little openings, so she could come and go as she pleased. She kept to herself, nibbled crumbs, and watched the house from the dark. She knew every corner of the floor, every warm gap behind the chests, and every quiet hour when the lamps went out. One night a Flea took shelter in the merchant’s bed. The merchant’s blanket was soft, and the Flea was restless. He gave the merchant a sharp nip. The merchant sat up at once, rubbing the spot, and called for the serving people. They came running, rolled up their sleeves, and began to search the bed for the Flea. The Flea hopped away as fast as he could. He ran along the floor, turned a corner, and tumbled into the Mouse’s hole. The Mouse looked at him in surprise. What brings you here? she asked. You are not of my kind, and this is my home. I came to hide, said the Flea. They were searching for me, and I needed a safe place. I do not want your house. I only want shelter for a little while. If you help me, I will repay your kindness. The Mouse thought for a moment. Then she said, If that is true, stay. You may rest here by day, and you need not trouble me. Be content with a quiet life, and you will be safer than you were in that bed. So the Flea stayed. A friendship grew between them. At night the Flea visited the merchant’s bed, but he nipped only a little, and never so much that the house woke in a fuss. By day he slept in the Mouse’s hole, and the two of them talked in the quiet dark. The Mouse told him about crumbs and corners. The Flea told her about blankets and the merchant’s sleepy sighs. One evening the merchant came home with a bag of gold coins. He sat by the lamp and turned them over, and the coins chinked and shone. The Mouse put her head out of her hole and stared. She had never seen so much gold. When the merchant slid the bag under his pillow and went to sleep, the Mouse whispered to the Flea. Do you see that gold? Have you a plan to bring it to us? The Flea shook his small head. It is not wise to want what you cannot carry. I could not lift a single coin. You are stronger than I am, but the merchant is lying on the bag. I have seventy openings, said the Mouse, and a safe place for things of price. If you can get the merchant out of the room, I can carry the gold. I can do that, said the Flea. He hopped to the merchant’s bed and gave him a sharp nip, sharper than any nip before. The merchant woke, searched, found nothing, and lay down on his other side. Then the Flea nipped him a second time, even more sharply. The merchant lost patience. He took a blanket, went outside, and lay down on the bench before his door. Soon he was asleep under the stars. While the bitten merchant slept outside, the Mouse came out of her hole. She took the bag of gold and carried it away, coin by coin and then the bag itself, until not one piece was left under the pillow. She stored the gold in her safe place, deep in the wall, and sat beside it with shining eyes. The Flea hopped back to her and bounced on a fold of cloth, pleased with himself. I said I would repay you, he whispered. The Mouse nodded. You did. The merchant is asleep outside, and the gold is here. When morning came, the merchant woke on the bench, stretched, and went inside. He looked under his pillow and found no gold. He frowned, wondered, and searched the room, but the Mouse and the Flea stayed hidden and quiet. The house grew still again. The merchant went about his day, and in the wall the two small friends rested beside their glittering store, safe until night. A small friend can repay a kindness in the night. By morning the gold is gone from the pillow, and the two of them rest beside it in the wall.",
+  "roles": {
+    "flea": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-5%",
+      "pitch": "+14Hz"
+    },
+    "moral": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-15%",
+      "pitch": "-30Hz"
+    },
+    "mouse": {
+      "voice": "en-GB-SoniaNeural",
+      "rate": "-5%",
+      "pitch": "+12Hz"
+    },
+    "narrator": {
+      "voice": "en-GB-SoniaNeural",
+      "rate": "-5%",
+      "pitch": "+0Hz"
+    }
+  },
+  "paragraphs": [
+    {
+      "text": "Once upon a time a Mouse lived in the house of a merchant who owned much merchandise and a great store of money. The Mouse had a snug hole in the wall, with seventy little openings, so she could come and go as she pleased. She kept to herself, nibbled crumbs, and watched the house from the dark. She knew every corner of the floor, every warm gap behind the chests, and every quiet hour when the lamps went out.",
+      "startChar": 0,
+      "endChar": 412,
+      "startMs": 102,
+      "endMs": 27086,
+      "words": [
+        {
+          "text": "Once",
+          "startMs": 102,
+          "endMs": 431,
+          "role": "narrator"
+        },
+        {
+          "text": "upon",
+          "startMs": 444,
+          "endMs": 695,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 708,
+          "endMs": 774,
+          "role": "narrator"
+        },
+        {
+          "text": "time",
+          "startMs": 787,
+          "endMs": 1103,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 1116,
+          "endMs": 1169,
+          "role": "narrator"
+        },
+        {
+          "text": "Mouse",
+          "startMs": 1182,
+          "endMs": 1577,
+          "role": "narrator"
+        },
+        {
+          "text": "lived",
+          "startMs": 1590,
+          "endMs": 1840,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 1853,
+          "endMs": 1946,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 1959,
+          "endMs": 2052,
+          "role": "narrator"
+        },
+        {
+          "text": "house",
+          "startMs": 2065,
+          "endMs": 2407,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 2420,
+          "endMs": 2512,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 2525,
+          "endMs": 2591,
+          "role": "narrator"
+        },
+        {
+          "text": "merchant",
+          "startMs": 2604,
+          "endMs": 3170,
+          "role": "narrator"
+        },
+        {
+          "text": "who",
+          "startMs": 3184,
+          "endMs": 3342,
+          "role": "narrator"
+        },
+        {
+          "text": "owned",
+          "startMs": 3355,
+          "endMs": 3605,
+          "role": "narrator"
+        },
+        {
+          "text": "much",
+          "startMs": 3618,
+          "endMs": 3908,
+          "role": "narrator"
+        },
+        {
+          "text": "merchandise",
+          "startMs": 3921,
+          "endMs": 4764,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 4777,
+          "endMs": 4922,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 4935,
+          "endMs": 5014,
+          "role": "narrator"
+        },
+        {
+          "text": "great",
+          "startMs": 5027,
+          "endMs": 5396,
+          "role": "narrator"
+        },
+        {
+          "text": "store",
+          "startMs": 5409,
+          "endMs": 5711,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 5725,
+          "endMs": 5844,
+          "role": "narrator"
+        },
+        {
+          "text": "money",
+          "startMs": 5857,
+          "endMs": 6305,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 7229,
+          "endMs": 7360,
+          "role": "narrator"
+        },
+        {
+          "text": "Mouse",
+          "startMs": 7373,
+          "endMs": 7702,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 7715,
+          "endMs": 7860,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 7873,
+          "endMs": 7939,
+          "role": "narrator"
+        },
+        {
+          "text": "snug",
+          "startMs": 7952,
+          "endMs": 8348,
+          "role": "narrator"
+        },
+        {
+          "text": "hole",
+          "startMs": 8361,
+          "endMs": 8703,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 8716,
+          "endMs": 8822,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 8835,
+          "endMs": 8914,
+          "role": "narrator"
+        },
+        {
+          "text": "wall",
+          "startMs": 8927,
+          "endMs": 9322,
+          "role": "narrator"
+        },
+        {
+          "text": "with",
+          "startMs": 9599,
+          "endMs": 9770,
+          "role": "narrator"
+        },
+        {
+          "text": "seventy",
+          "startMs": 9783,
+          "endMs": 10270,
+          "role": "narrator"
+        },
+        {
+          "text": "little",
+          "startMs": 10283,
+          "endMs": 10599,
+          "role": "narrator"
+        },
+        {
+          "text": "openings",
+          "startMs": 10612,
+          "endMs": 11179,
+          "role": "narrator"
+        },
+        {
+          "text": "so",
+          "startMs": 11416,
+          "endMs": 11613,
+          "role": "narrator"
+        },
+        {
+          "text": "she",
+          "startMs": 11626,
+          "endMs": 11784,
+          "role": "narrator"
+        },
+        {
+          "text": "could",
+          "startMs": 11797,
+          "endMs": 12021,
+          "role": "narrator"
+        },
+        {
+          "text": "come",
+          "startMs": 12034,
+          "endMs": 12285,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 12298,
+          "endMs": 12404,
+          "role": "narrator"
+        },
+        {
+          "text": "go",
+          "startMs": 12417,
+          "endMs": 12706,
+          "role": "narrator"
+        },
+        {
+          "text": "as",
+          "startMs": 12719,
+          "endMs": 12851,
+          "role": "narrator"
+        },
+        {
+          "text": "she",
+          "startMs": 12864,
+          "endMs": 13009,
+          "role": "narrator"
+        },
+        {
+          "text": "pleased",
+          "startMs": 13022,
+          "endMs": 13589,
+          "role": "narrator"
+        },
+        {
+          "text": "She",
+          "startMs": 14497,
+          "endMs": 14748,
+          "role": "narrator"
+        },
+        {
+          "text": "kept",
+          "startMs": 14762,
+          "endMs": 15064,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 15077,
+          "endMs": 15156,
+          "role": "narrator"
+        },
+        {
+          "text": "herself",
+          "startMs": 15169,
+          "endMs": 15854,
+          "role": "narrator"
+        },
+        {
+          "text": "nibbled",
+          "startMs": 16078,
+          "endMs": 16460,
+          "role": "narrator"
+        },
+        {
+          "text": "crumbs",
+          "startMs": 16473,
+          "endMs": 17026,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 17290,
+          "endMs": 17435,
+          "role": "narrator"
+        },
+        {
+          "text": "watched",
+          "startMs": 17448,
+          "endMs": 17803,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 17816,
+          "endMs": 17895,
+          "role": "narrator"
+        },
+        {
+          "text": "house",
+          "startMs": 17908,
+          "endMs": 18342,
+          "role": "narrator"
+        },
+        {
+          "text": "from",
+          "startMs": 18356,
+          "endMs": 18515,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 18528,
+          "endMs": 18633,
+          "role": "narrator"
+        },
+        {
+          "text": "dark",
+          "startMs": 18646,
+          "endMs": 19199,
+          "role": "narrator"
+        },
+        {
+          "text": "She",
+          "startMs": 20108,
+          "endMs": 20344,
+          "role": "narrator"
+        },
+        {
+          "text": "knew",
+          "startMs": 20358,
+          "endMs": 20608,
+          "role": "narrator"
+        },
+        {
+          "text": "every",
+          "startMs": 20621,
+          "endMs": 20937,
+          "role": "narrator"
+        },
+        {
+          "text": "corner",
+          "startMs": 20950,
+          "endMs": 21306,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 21319,
+          "endMs": 21424,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 21438,
+          "endMs": 21530,
+          "role": "narrator"
+        },
+        {
+          "text": "floor",
+          "startMs": 21543,
+          "endMs": 21964,
+          "role": "narrator"
+        },
+        {
+          "text": "every",
+          "startMs": 22148,
+          "endMs": 22465,
+          "role": "narrator"
+        },
+        {
+          "text": "warm",
+          "startMs": 22478,
+          "endMs": 22781,
+          "role": "narrator"
+        },
+        {
+          "text": "gap",
+          "startMs": 22794,
+          "endMs": 23149,
+          "role": "narrator"
+        },
+        {
+          "text": "behind",
+          "startMs": 23162,
+          "endMs": 23518,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 23531,
+          "endMs": 23624,
+          "role": "narrator"
+        },
+        {
+          "text": "chests",
+          "startMs": 23637,
+          "endMs": 24255,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 24545,
+          "endMs": 24690,
+          "role": "narrator"
+        },
+        {
+          "text": "every",
+          "startMs": 24703,
+          "endMs": 25019,
+          "role": "narrator"
+        },
+        {
+          "text": "quiet",
+          "startMs": 25033,
+          "endMs": 25467,
+          "role": "narrator"
+        },
+        {
+          "text": "hour",
+          "startMs": 25480,
+          "endMs": 25625,
+          "role": "narrator"
+        },
+        {
+          "text": "when",
+          "startMs": 25638,
+          "endMs": 25835,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 25848,
+          "endMs": 25954,
+          "role": "narrator"
+        },
+        {
+          "text": "lamps",
+          "startMs": 25967,
+          "endMs": 26376,
+          "role": "narrator"
+        },
+        {
+          "text": "went",
+          "startMs": 26389,
+          "endMs": 26665,
+          "role": "narrator"
+        },
+        {
+          "text": "out",
+          "startMs": 26678,
+          "endMs": 27086,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "One night a Flea took shelter in the merchant’s bed. The merchant’s blanket was soft, and the Flea was restless. He gave the merchant a sharp nip. The merchant sat up at once, rubbing the spot, and called for the serving people. They came running, rolled up their sleeves, and began to search the bed for the Flea.",
+      "startChar": 413,
+      "endChar": 727,
+      "startMs": 28108,
+      "endMs": 50277,
+      "words": [
+        {
+          "text": "One",
+          "startMs": 28108,
+          "endMs": 28424,
+          "role": "narrator"
+        },
+        {
+          "text": "night",
+          "startMs": 28437,
+          "endMs": 28688,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 28701,
+          "endMs": 28767,
+          "role": "narrator"
+        },
+        {
+          "text": "Flea",
+          "startMs": 28780,
+          "endMs": 29109,
+          "role": "narrator"
+        },
+        {
+          "text": "took",
+          "startMs": 29122,
+          "endMs": 29359,
+          "role": "narrator"
+        },
+        {
+          "text": "shelter",
+          "startMs": 29372,
+          "endMs": 29807,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 29821,
+          "endMs": 29952,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 29965,
+          "endMs": 30044,
+          "role": "narrator"
+        },
+        {
+          "text": "merchant’s",
+          "startMs": 30058,
+          "endMs": 30623,
+          "role": "narrator"
+        },
+        {
+          "text": "bed",
+          "startMs": 30636,
+          "endMs": 31019,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 31931,
+          "endMs": 32062,
+          "role": "narrator"
+        },
+        {
+          "text": "merchant’s",
+          "startMs": 32075,
+          "endMs": 32667,
+          "role": "narrator"
+        },
+        {
+          "text": "blanket",
+          "startMs": 32681,
+          "endMs": 33182,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 33195,
+          "endMs": 33353,
+          "role": "narrator"
+        },
+        {
+          "text": "soft",
+          "startMs": 33366,
+          "endMs": 33893,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 34196,
+          "endMs": 34314,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 34327,
+          "endMs": 34433,
+          "role": "narrator"
+        },
+        {
+          "text": "Flea",
+          "startMs": 34446,
+          "endMs": 34761,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 34775,
+          "endMs": 34934,
+          "role": "narrator"
+        },
+        {
+          "text": "restless",
+          "startMs": 34947,
+          "endMs": 35684,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 36606,
+          "endMs": 36764,
+          "role": "narrator"
+        },
+        {
+          "text": "gave",
+          "startMs": 36777,
+          "endMs": 37067,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 37080,
+          "endMs": 37172,
+          "role": "narrator"
+        },
+        {
+          "text": "merchant",
+          "startMs": 37186,
+          "endMs": 37712,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 37725,
+          "endMs": 37778,
+          "role": "narrator"
+        },
+        {
+          "text": "sharp",
+          "startMs": 37791,
+          "endMs": 38200,
+          "role": "narrator"
+        },
+        {
+          "text": "nip",
+          "startMs": 38213,
+          "endMs": 38581,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 39490,
+          "endMs": 39609,
+          "role": "narrator"
+        },
+        {
+          "text": "merchant",
+          "startMs": 39622,
+          "endMs": 40189,
+          "role": "narrator"
+        },
+        {
+          "text": "sat",
+          "startMs": 40202,
+          "endMs": 40425,
+          "role": "narrator"
+        },
+        {
+          "text": "up",
+          "startMs": 40439,
+          "endMs": 40623,
+          "role": "narrator"
+        },
+        {
+          "text": "at",
+          "startMs": 40636,
+          "endMs": 40741,
+          "role": "narrator"
+        },
+        {
+          "text": "once",
+          "startMs": 40754,
+          "endMs": 41229,
+          "role": "narrator"
+        },
+        {
+          "text": "rubbing",
+          "startMs": 41479,
+          "endMs": 41795,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 41808,
+          "endMs": 41900,
+          "role": "narrator"
+        },
+        {
+          "text": "spot",
+          "startMs": 41913,
+          "endMs": 42362,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 42664,
+          "endMs": 42809,
+          "role": "narrator"
+        },
+        {
+          "text": "called",
+          "startMs": 42822,
+          "endMs": 43164,
+          "role": "narrator"
+        },
+        {
+          "text": "for",
+          "startMs": 43177,
+          "endMs": 43283,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 43297,
+          "endMs": 43428,
+          "role": "narrator"
+        },
+        {
+          "text": "serving",
+          "startMs": 43442,
+          "endMs": 43915,
+          "role": "narrator"
+        },
+        {
+          "text": "people",
+          "startMs": 43928,
+          "endMs": 44482,
+          "role": "narrator"
+        },
+        {
+          "text": "They",
+          "startMs": 45390,
+          "endMs": 45549,
+          "role": "narrator"
+        },
+        {
+          "text": "came",
+          "startMs": 45562,
+          "endMs": 45878,
+          "role": "narrator"
+        },
+        {
+          "text": "running",
+          "startMs": 45891,
+          "endMs": 46338,
+          "role": "narrator"
+        },
+        {
+          "text": "rolled",
+          "startMs": 46576,
+          "endMs": 46879,
+          "role": "narrator"
+        },
+        {
+          "text": "up",
+          "startMs": 46892,
+          "endMs": 47050,
+          "role": "narrator"
+        },
+        {
+          "text": "their",
+          "startMs": 47063,
+          "endMs": 47195,
+          "role": "narrator"
+        },
+        {
+          "text": "sleeves",
+          "startMs": 47208,
+          "endMs": 47788,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 48038,
+          "endMs": 48182,
+          "role": "narrator"
+        },
+        {
+          "text": "began",
+          "startMs": 48196,
+          "endMs": 48538,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 48551,
+          "endMs": 48683,
+          "role": "narrator"
+        },
+        {
+          "text": "search",
+          "startMs": 48697,
+          "endMs": 49065,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 49078,
+          "endMs": 49197,
+          "role": "narrator"
+        },
+        {
+          "text": "bed",
+          "startMs": 49210,
+          "endMs": 49512,
+          "role": "narrator"
+        },
+        {
+          "text": "for",
+          "startMs": 49526,
+          "endMs": 49632,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 49645,
+          "endMs": 49763,
+          "role": "narrator"
+        },
+        {
+          "text": "Flea",
+          "startMs": 49777,
+          "endMs": 50277,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "The Flea hopped away as fast as he could. He ran along the floor, turned a corner, and tumbled into the Mouse’s hole. The Mouse looked at him in surprise.",
+      "startChar": 728,
+      "endChar": 882,
+      "startMs": 51290,
+      "endMs": 62089,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 51290,
+          "endMs": 51435,
+          "role": "narrator"
+        },
+        {
+          "text": "Flea",
+          "startMs": 51448,
+          "endMs": 51752,
+          "role": "narrator"
+        },
+        {
+          "text": "hopped",
+          "startMs": 51765,
+          "endMs": 52068,
+          "role": "narrator"
+        },
+        {
+          "text": "away",
+          "startMs": 52082,
+          "endMs": 52411,
+          "role": "narrator"
+        },
+        {
+          "text": "as",
+          "startMs": 52424,
+          "endMs": 52583,
+          "role": "narrator"
+        },
+        {
+          "text": "fast",
+          "startMs": 52596,
+          "endMs": 53043,
+          "role": "narrator"
+        },
+        {
+          "text": "as",
+          "startMs": 53056,
+          "endMs": 53163,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 53176,
+          "endMs": 53294,
+          "role": "narrator"
+        },
+        {
+          "text": "could",
+          "startMs": 53307,
+          "endMs": 53703,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 54615,
+          "endMs": 54787,
+          "role": "narrator"
+        },
+        {
+          "text": "ran",
+          "startMs": 54800,
+          "endMs": 55063,
+          "role": "narrator"
+        },
+        {
+          "text": "along",
+          "startMs": 55076,
+          "endMs": 55340,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 55353,
+          "endMs": 55432,
+          "role": "narrator"
+        },
+        {
+          "text": "floor",
+          "startMs": 55446,
+          "endMs": 55841,
+          "role": "narrator"
+        },
+        {
+          "text": "turned",
+          "startMs": 56104,
+          "endMs": 56408,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 56421,
+          "endMs": 56487,
+          "role": "narrator"
+        },
+        {
+          "text": "corner",
+          "startMs": 56500,
+          "endMs": 56975,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 57225,
+          "endMs": 57370,
+          "role": "narrator"
+        },
+        {
+          "text": "tumbled",
+          "startMs": 57384,
+          "endMs": 57844,
+          "role": "narrator"
+        },
+        {
+          "text": "into",
+          "startMs": 57857,
+          "endMs": 58187,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 58201,
+          "endMs": 58319,
+          "role": "narrator"
+        },
+        {
+          "text": "Mouse’s",
+          "startMs": 58332,
+          "endMs": 58807,
+          "role": "narrator"
+        },
+        {
+          "text": "hole",
+          "startMs": 58820,
+          "endMs": 59268,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 60191,
+          "endMs": 60310,
+          "role": "narrator"
+        },
+        {
+          "text": "Mouse",
+          "startMs": 60323,
+          "endMs": 60666,
+          "role": "narrator"
+        },
+        {
+          "text": "looked",
+          "startMs": 60679,
+          "endMs": 60969,
+          "role": "narrator"
+        },
+        {
+          "text": "at",
+          "startMs": 60982,
+          "endMs": 61087,
+          "role": "narrator"
+        },
+        {
+          "text": "him",
+          "startMs": 61100,
+          "endMs": 61233,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 61246,
+          "endMs": 61364,
+          "role": "narrator"
+        },
+        {
+          "text": "surprise",
+          "startMs": 61378,
+          "endMs": 62089,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "“What brings you here?” she asked. “You are not of my kind, and this is my home.”",
+      "startChar": 883,
+      "endChar": 960,
+      "startMs": 63121,
+      "endMs": 69913,
+      "words": [
+        {
+          "text": "What",
+          "startMs": 63121,
+          "endMs": 63360,
+          "role": "mouse"
+        },
+        {
+          "text": "brings",
+          "startMs": 63374,
+          "endMs": 63680,
+          "role": "mouse"
+        },
+        {
+          "text": "you",
+          "startMs": 63693,
+          "endMs": 63799,
+          "role": "mouse"
+        },
+        {
+          "text": "here",
+          "startMs": 63812,
+          "endMs": 64237,
+          "role": "mouse"
+        },
+        {
+          "text": "she",
+          "startMs": 65279,
+          "endMs": 65506,
+          "role": "narrator"
+        },
+        {
+          "text": "asked",
+          "startMs": 65519,
+          "endMs": 66105,
+          "role": "narrator"
+        },
+        {
+          "text": "You",
+          "startMs": 67173,
+          "endMs": 67332,
+          "role": "mouse"
+        },
+        {
+          "text": "are",
+          "startMs": 67345,
+          "endMs": 67424,
+          "role": "mouse"
+        },
+        {
+          "text": "not",
+          "startMs": 67437,
+          "endMs": 67716,
+          "role": "mouse"
+        },
+        {
+          "text": "of",
+          "startMs": 67729,
+          "endMs": 67834,
+          "role": "mouse"
+        },
+        {
+          "text": "my",
+          "startMs": 67848,
+          "endMs": 67980,
+          "role": "mouse"
+        },
+        {
+          "text": "kind",
+          "startMs": 67993,
+          "endMs": 68496,
+          "role": "mouse"
+        },
+        {
+          "text": "and",
+          "startMs": 68748,
+          "endMs": 68894,
+          "role": "mouse"
+        },
+        {
+          "text": "this",
+          "startMs": 68907,
+          "endMs": 69105,
+          "role": "mouse"
+        },
+        {
+          "text": "is",
+          "startMs": 69118,
+          "endMs": 69251,
+          "role": "mouse"
+        },
+        {
+          "text": "my",
+          "startMs": 69264,
+          "endMs": 69423,
+          "role": "mouse"
+        },
+        {
+          "text": "home",
+          "startMs": 69436,
+          "endMs": 69913,
+          "role": "mouse"
+        }
+      ]
+    },
+    {
+      "text": "“I came to hide,” said the Flea. “They were searching for me, and I needed a safe place. I do not want your house. I only want shelter for a little while. If you help me, I will repay your kindness.”",
+      "startChar": 961,
+      "endChar": 1156,
+      "startMs": 70939,
+      "endMs": 86813,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 70939,
+          "endMs": 71059,
+          "role": "flea"
+        },
+        {
+          "text": "came",
+          "startMs": 71072,
+          "endMs": 71365,
+          "role": "flea"
+        },
+        {
+          "text": "to",
+          "startMs": 71378,
+          "endMs": 71485,
+          "role": "flea"
+        },
+        {
+          "text": "hide",
+          "startMs": 71498,
+          "endMs": 72016,
+          "role": "flea"
+        },
+        {
+          "text": "said",
+          "startMs": 73049,
+          "endMs": 73356,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 73369,
+          "endMs": 73488,
+          "role": "narrator"
+        },
+        {
+          "text": "Flea",
+          "startMs": 73502,
+          "endMs": 73967,
+          "role": "narrator"
+        },
+        {
+          "text": "They",
+          "startMs": 75014,
+          "endMs": 75159,
+          "role": "flea"
+        },
+        {
+          "text": "were",
+          "startMs": 75172,
+          "endMs": 75291,
+          "role": "flea"
+        },
+        {
+          "text": "searching",
+          "startMs": 75305,
+          "endMs": 75726,
+          "role": "flea"
+        },
+        {
+          "text": "for",
+          "startMs": 75739,
+          "endMs": 75858,
+          "role": "flea"
+        },
+        {
+          "text": "me",
+          "startMs": 75871,
+          "endMs": 76121,
+          "role": "flea"
+        },
+        {
+          "text": "and",
+          "startMs": 76319,
+          "endMs": 76399,
+          "role": "flea"
+        },
+        {
+          "text": "I",
+          "startMs": 76412,
+          "endMs": 76491,
+          "role": "flea"
+        },
+        {
+          "text": "needed",
+          "startMs": 76504,
+          "endMs": 76833,
+          "role": "flea"
+        },
+        {
+          "text": "a",
+          "startMs": 76846,
+          "endMs": 76912,
+          "role": "flea"
+        },
+        {
+          "text": "safe",
+          "startMs": 76925,
+          "endMs": 77242,
+          "role": "flea"
+        },
+        {
+          "text": "place",
+          "startMs": 77255,
+          "endMs": 77769,
+          "role": "flea"
+        },
+        {
+          "text": "I",
+          "startMs": 78681,
+          "endMs": 78813,
+          "role": "flea"
+        },
+        {
+          "text": "do",
+          "startMs": 78826,
+          "endMs": 78984,
+          "role": "flea"
+        },
+        {
+          "text": "not",
+          "startMs": 78997,
+          "endMs": 79247,
+          "role": "flea"
+        },
+        {
+          "text": "want",
+          "startMs": 79261,
+          "endMs": 79498,
+          "role": "flea"
+        },
+        {
+          "text": "your",
+          "startMs": 79512,
+          "endMs": 79709,
+          "role": "flea"
+        },
+        {
+          "text": "house",
+          "startMs": 79722,
+          "endMs": 80276,
+          "role": "flea"
+        },
+        {
+          "text": "I",
+          "startMs": 81199,
+          "endMs": 81370,
+          "role": "flea"
+        },
+        {
+          "text": "only",
+          "startMs": 81383,
+          "endMs": 81607,
+          "role": "flea"
+        },
+        {
+          "text": "want",
+          "startMs": 81621,
+          "endMs": 81884,
+          "role": "flea"
+        },
+        {
+          "text": "shelter",
+          "startMs": 81897,
+          "endMs": 82319,
+          "role": "flea"
+        },
+        {
+          "text": "for",
+          "startMs": 82332,
+          "endMs": 82490,
+          "role": "flea"
+        },
+        {
+          "text": "a",
+          "startMs": 82503,
+          "endMs": 82543,
+          "role": "flea"
+        },
+        {
+          "text": "little",
+          "startMs": 82556,
+          "endMs": 82912,
+          "role": "flea"
+        },
+        {
+          "text": "while",
+          "startMs": 82926,
+          "endMs": 83440,
+          "role": "flea"
+        },
+        {
+          "text": "If",
+          "startMs": 84349,
+          "endMs": 84520,
+          "role": "flea"
+        },
+        {
+          "text": "you",
+          "startMs": 84534,
+          "endMs": 84639,
+          "role": "flea"
+        },
+        {
+          "text": "help",
+          "startMs": 84652,
+          "endMs": 84902,
+          "role": "flea"
+        },
+        {
+          "text": "me",
+          "startMs": 84915,
+          "endMs": 85100,
+          "role": "flea"
+        },
+        {
+          "text": "I",
+          "startMs": 85285,
+          "endMs": 85377,
+          "role": "flea"
+        },
+        {
+          "text": "will",
+          "startMs": 85390,
+          "endMs": 85548,
+          "role": "flea"
+        },
+        {
+          "text": "repay",
+          "startMs": 85561,
+          "endMs": 85891,
+          "role": "flea"
+        },
+        {
+          "text": "your",
+          "startMs": 85904,
+          "endMs": 86088,
+          "role": "flea"
+        },
+        {
+          "text": "kindness",
+          "startMs": 86102,
+          "endMs": 86813,
+          "role": "flea"
+        }
+      ]
+    },
+    {
+      "text": "The Mouse thought for a moment. Then she said, “If that is true, stay. You may rest here by day, and you need not trouble me. Be content with a quiet life, and you will be safer than you were in that bed.”",
+      "startChar": 1157,
+      "endChar": 1360,
+      "startMs": 87828,
+      "endMs": 103527,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 87828,
+          "endMs": 87961,
+          "role": "narrator"
+        },
+        {
+          "text": "Mouse",
+          "startMs": 87974,
+          "endMs": 88344,
+          "role": "narrator"
+        },
+        {
+          "text": "thought",
+          "startMs": 88357,
+          "endMs": 88728,
+          "role": "narrator"
+        },
+        {
+          "text": "for",
+          "startMs": 88741,
+          "endMs": 88887,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 88900,
+          "endMs": 88966,
+          "role": "narrator"
+        },
+        {
+          "text": "moment",
+          "startMs": 88979,
+          "endMs": 89627,
+          "role": "narrator"
+        },
+        {
+          "text": "Then",
+          "startMs": 90542,
+          "endMs": 90793,
+          "role": "narrator"
+        },
+        {
+          "text": "she",
+          "startMs": 90806,
+          "endMs": 90978,
+          "role": "narrator"
+        },
+        {
+          "text": "said",
+          "startMs": 90992,
+          "endMs": 91362,
+          "role": "narrator"
+        },
+        {
+          "text": "If",
+          "startMs": 92386,
+          "endMs": 92571,
+          "role": "mouse"
+        },
+        {
+          "text": "that",
+          "startMs": 92585,
+          "endMs": 92782,
+          "role": "mouse"
+        },
+        {
+          "text": "is",
+          "startMs": 92795,
+          "endMs": 92940,
+          "role": "mouse"
+        },
+        {
+          "text": "true",
+          "startMs": 92953,
+          "endMs": 93362,
+          "role": "mouse"
+        },
+        {
+          "text": "stay",
+          "startMs": 93599,
+          "endMs": 94152,
+          "role": "mouse"
+        },
+        {
+          "text": "You",
+          "startMs": 95065,
+          "endMs": 95223,
+          "role": "mouse"
+        },
+        {
+          "text": "may",
+          "startMs": 95236,
+          "endMs": 95421,
+          "role": "mouse"
+        },
+        {
+          "text": "rest",
+          "startMs": 95434,
+          "endMs": 95750,
+          "role": "mouse"
+        },
+        {
+          "text": "here",
+          "startMs": 95763,
+          "endMs": 95988,
+          "role": "mouse"
+        },
+        {
+          "text": "by",
+          "startMs": 96001,
+          "endMs": 96159,
+          "role": "mouse"
+        },
+        {
+          "text": "day",
+          "startMs": 96172,
+          "endMs": 96581,
+          "role": "mouse"
+        },
+        {
+          "text": "and",
+          "startMs": 96792,
+          "endMs": 96923,
+          "role": "mouse"
+        },
+        {
+          "text": "you",
+          "startMs": 96936,
+          "endMs": 97043,
+          "role": "mouse"
+        },
+        {
+          "text": "need",
+          "startMs": 97056,
+          "endMs": 97306,
+          "role": "mouse"
+        },
+        {
+          "text": "not",
+          "startMs": 97319,
+          "endMs": 97596,
+          "role": "mouse"
+        },
+        {
+          "text": "trouble",
+          "startMs": 97609,
+          "endMs": 97978,
+          "role": "mouse"
+        },
+        {
+          "text": "me",
+          "startMs": 97991,
+          "endMs": 98281,
+          "role": "mouse"
+        },
+        {
+          "text": "Be",
+          "startMs": 99190,
+          "endMs": 99336,
+          "role": "mouse"
+        },
+        {
+          "text": "content",
+          "startMs": 99349,
+          "endMs": 99876,
+          "role": "mouse"
+        },
+        {
+          "text": "with",
+          "startMs": 99890,
+          "endMs": 100008,
+          "role": "mouse"
+        },
+        {
+          "text": "a",
+          "startMs": 100021,
+          "endMs": 100074,
+          "role": "mouse"
+        },
+        {
+          "text": "quiet",
+          "startMs": 100087,
+          "endMs": 100509,
+          "role": "mouse"
+        },
+        {
+          "text": "life",
+          "startMs": 100522,
+          "endMs": 100984,
+          "role": "mouse"
+        },
+        {
+          "text": "and",
+          "startMs": 101221,
+          "endMs": 101352,
+          "role": "mouse"
+        },
+        {
+          "text": "you",
+          "startMs": 101365,
+          "endMs": 101498,
+          "role": "mouse"
+        },
+        {
+          "text": "will",
+          "startMs": 101511,
+          "endMs": 101616,
+          "role": "mouse"
+        },
+        {
+          "text": "be",
+          "startMs": 101629,
+          "endMs": 101748,
+          "role": "mouse"
+        },
+        {
+          "text": "safer",
+          "startMs": 101761,
+          "endMs": 102223,
+          "role": "mouse"
+        },
+        {
+          "text": "than",
+          "startMs": 102236,
+          "endMs": 102407,
+          "role": "mouse"
+        },
+        {
+          "text": "you",
+          "startMs": 102420,
+          "endMs": 102552,
+          "role": "mouse"
+        },
+        {
+          "text": "were",
+          "startMs": 102566,
+          "endMs": 102776,
+          "role": "mouse"
+        },
+        {
+          "text": "in",
+          "startMs": 102789,
+          "endMs": 102921,
+          "role": "mouse"
+        },
+        {
+          "text": "that",
+          "startMs": 102934,
+          "endMs": 103132,
+          "role": "mouse"
+        },
+        {
+          "text": "bed",
+          "startMs": 103146,
+          "endMs": 103527,
+          "role": "mouse"
+        }
+      ]
+    },
+    {
+      "text": "So the Flea stayed. A friendship grew between them. At night the Flea visited the merchant’s bed, but he nipped only a little, and never so much that the house woke in a fuss. By day he slept in the Mouse’s hole, and the two of them talked in the quiet dark. The Mouse told him about crumbs and corners. The Flea told her about blankets and the merchant’s sleepy sighs.",
+      "startChar": 1361,
+      "endChar": 1730,
+      "startMs": 104552,
+      "endMs": 130747,
+      "words": [
+        {
+          "text": "So",
+          "startMs": 104552,
+          "endMs": 104828,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 104842,
+          "endMs": 104973,
+          "role": "narrator"
+        },
+        {
+          "text": "Flea",
+          "startMs": 104986,
+          "endMs": 105290,
+          "role": "narrator"
+        },
+        {
+          "text": "stayed",
+          "startMs": 105303,
+          "endMs": 105843,
+          "role": "narrator"
+        },
+        {
+          "text": "A",
+          "startMs": 106754,
+          "endMs": 106859,
+          "role": "narrator"
+        },
+        {
+          "text": "friendship",
+          "startMs": 106873,
+          "endMs": 107465,
+          "role": "narrator"
+        },
+        {
+          "text": "grew",
+          "startMs": 107478,
+          "endMs": 107742,
+          "role": "narrator"
+        },
+        {
+          "text": "between",
+          "startMs": 107755,
+          "endMs": 108242,
+          "role": "narrator"
+        },
+        {
+          "text": "them",
+          "startMs": 108255,
+          "endMs": 108597,
+          "role": "narrator"
+        },
+        {
+          "text": "At",
+          "startMs": 109519,
+          "endMs": 109717,
+          "role": "narrator"
+        },
+        {
+          "text": "night",
+          "startMs": 109730,
+          "endMs": 110006,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 110019,
+          "endMs": 110126,
+          "role": "narrator"
+        },
+        {
+          "text": "Flea",
+          "startMs": 110139,
+          "endMs": 110441,
+          "role": "narrator"
+        },
+        {
+          "text": "visited",
+          "startMs": 110455,
+          "endMs": 110902,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 110915,
+          "endMs": 111007,
+          "role": "narrator"
+        },
+        {
+          "text": "merchant’s",
+          "startMs": 111020,
+          "endMs": 111600,
+          "role": "narrator"
+        },
+        {
+          "text": "bed",
+          "startMs": 111613,
+          "endMs": 111969,
+          "role": "narrator"
+        },
+        {
+          "text": "but",
+          "startMs": 112206,
+          "endMs": 112377,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 112390,
+          "endMs": 112522,
+          "role": "narrator"
+        },
+        {
+          "text": "nipped",
+          "startMs": 112535,
+          "endMs": 112825,
+          "role": "narrator"
+        },
+        {
+          "text": "only",
+          "startMs": 112838,
+          "endMs": 113141,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 113154,
+          "endMs": 113220,
+          "role": "narrator"
+        },
+        {
+          "text": "little",
+          "startMs": 113233,
+          "endMs": 113680,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 113984,
+          "endMs": 114129,
+          "role": "narrator"
+        },
+        {
+          "text": "never",
+          "startMs": 114142,
+          "endMs": 114471,
+          "role": "narrator"
+        },
+        {
+          "text": "so",
+          "startMs": 114484,
+          "endMs": 114760,
+          "role": "narrator"
+        },
+        {
+          "text": "much",
+          "startMs": 114773,
+          "endMs": 115130,
+          "role": "narrator"
+        },
+        {
+          "text": "that",
+          "startMs": 115143,
+          "endMs": 115287,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 115301,
+          "endMs": 115393,
+          "role": "narrator"
+        },
+        {
+          "text": "house",
+          "startMs": 115406,
+          "endMs": 115761,
+          "role": "narrator"
+        },
+        {
+          "text": "woke",
+          "startMs": 115774,
+          "endMs": 116077,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 116090,
+          "endMs": 116208,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 116223,
+          "endMs": 116288,
+          "role": "narrator"
+        },
+        {
+          "text": "fuss",
+          "startMs": 116302,
+          "endMs": 116841,
+          "role": "narrator"
+        },
+        {
+          "text": "By",
+          "startMs": 117763,
+          "endMs": 117934,
+          "role": "narrator"
+        },
+        {
+          "text": "day",
+          "startMs": 117947,
+          "endMs": 118237,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 118250,
+          "endMs": 118408,
+          "role": "narrator"
+        },
+        {
+          "text": "slept",
+          "startMs": 118421,
+          "endMs": 118830,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 118843,
+          "endMs": 118961,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 118975,
+          "endMs": 119067,
+          "role": "narrator"
+        },
+        {
+          "text": "Mouse’s",
+          "startMs": 119080,
+          "endMs": 119540,
+          "role": "narrator"
+        },
+        {
+          "text": "hole",
+          "startMs": 119554,
+          "endMs": 119949,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 120239,
+          "endMs": 120344,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 120357,
+          "endMs": 120476,
+          "role": "narrator"
+        },
+        {
+          "text": "two",
+          "startMs": 120489,
+          "endMs": 120739,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 120752,
+          "endMs": 120870,
+          "role": "narrator"
+        },
+        {
+          "text": "them",
+          "startMs": 120884,
+          "endMs": 121068,
+          "role": "narrator"
+        },
+        {
+          "text": "talked",
+          "startMs": 121081,
+          "endMs": 121503,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 121516,
+          "endMs": 121621,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 121635,
+          "endMs": 121713,
+          "role": "narrator"
+        },
+        {
+          "text": "quiet",
+          "startMs": 121727,
+          "endMs": 122161,
+          "role": "narrator"
+        },
+        {
+          "text": "dark",
+          "startMs": 122174,
+          "endMs": 122701,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 123609,
+          "endMs": 123729,
+          "role": "narrator"
+        },
+        {
+          "text": "Mouse",
+          "startMs": 123742,
+          "endMs": 124110,
+          "role": "narrator"
+        },
+        {
+          "text": "told",
+          "startMs": 124123,
+          "endMs": 124413,
+          "role": "narrator"
+        },
+        {
+          "text": "him",
+          "startMs": 124426,
+          "endMs": 124544,
+          "role": "narrator"
+        },
+        {
+          "text": "about",
+          "startMs": 124558,
+          "endMs": 124860,
+          "role": "narrator"
+        },
+        {
+          "text": "crumbs",
+          "startMs": 124873,
+          "endMs": 125269,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 125282,
+          "endMs": 125401,
+          "role": "narrator"
+        },
+        {
+          "text": "corners",
+          "startMs": 125414,
+          "endMs": 126059,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 126968,
+          "endMs": 127112,
+          "role": "narrator"
+        },
+        {
+          "text": "Flea",
+          "startMs": 127125,
+          "endMs": 127455,
+          "role": "narrator"
+        },
+        {
+          "text": "told",
+          "startMs": 127469,
+          "endMs": 127745,
+          "role": "narrator"
+        },
+        {
+          "text": "her",
+          "startMs": 127758,
+          "endMs": 127890,
+          "role": "narrator"
+        },
+        {
+          "text": "about",
+          "startMs": 127903,
+          "endMs": 128192,
+          "role": "narrator"
+        },
+        {
+          "text": "blankets",
+          "startMs": 128205,
+          "endMs": 128877,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 128891,
+          "endMs": 128996,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 129009,
+          "endMs": 129101,
+          "role": "narrator"
+        },
+        {
+          "text": "merchant’s",
+          "startMs": 129114,
+          "endMs": 129733,
+          "role": "narrator"
+        },
+        {
+          "text": "sleepy",
+          "startMs": 129746,
+          "endMs": 130155,
+          "role": "narrator"
+        },
+        {
+          "text": "sighs",
+          "startMs": 130168,
+          "endMs": 130747,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "One evening the merchant came home with a bag of gold coins. He sat by the lamp and turned them over, and the coins chinked and shone. The Mouse put her head out of her hole and stared. She had never seen so much gold. When the merchant slid the bag under his pillow and went to sleep, the Mouse whispered to the Flea.",
+      "startChar": 1731,
+      "endChar": 2049,
+      "startMs": 131790,
+      "endMs": 153603,
+      "words": [
+        {
+          "text": "One",
+          "startMs": 131790,
+          "endMs": 132053,
+          "role": "narrator"
+        },
+        {
+          "text": "evening",
+          "startMs": 132066,
+          "endMs": 132436,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 132449,
+          "endMs": 132554,
+          "role": "narrator"
+        },
+        {
+          "text": "merchant",
+          "startMs": 132567,
+          "endMs": 133146,
+          "role": "narrator"
+        },
+        {
+          "text": "came",
+          "startMs": 133160,
+          "endMs": 133397,
+          "role": "narrator"
+        },
+        {
+          "text": "home",
+          "startMs": 133411,
+          "endMs": 133779,
+          "role": "narrator"
+        },
+        {
+          "text": "with",
+          "startMs": 133792,
+          "endMs": 133924,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 133937,
+          "endMs": 134003,
+          "role": "narrator"
+        },
+        {
+          "text": "bag",
+          "startMs": 134016,
+          "endMs": 134333,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 134346,
+          "endMs": 134477,
+          "role": "narrator"
+        },
+        {
+          "text": "gold",
+          "startMs": 134491,
+          "endMs": 134846,
+          "role": "narrator"
+        },
+        {
+          "text": "coins",
+          "startMs": 134859,
+          "endMs": 135478,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 136403,
+          "endMs": 136548,
+          "role": "narrator"
+        },
+        {
+          "text": "sat",
+          "startMs": 136561,
+          "endMs": 136877,
+          "role": "narrator"
+        },
+        {
+          "text": "by",
+          "startMs": 136890,
+          "endMs": 137021,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 137035,
+          "endMs": 137166,
+          "role": "narrator"
+        },
+        {
+          "text": "lamp",
+          "startMs": 137179,
+          "endMs": 137562,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 137575,
+          "endMs": 137693,
+          "role": "narrator"
+        },
+        {
+          "text": "turned",
+          "startMs": 137707,
+          "endMs": 138009,
+          "role": "narrator"
+        },
+        {
+          "text": "them",
+          "startMs": 138022,
+          "endMs": 138154,
+          "role": "narrator"
+        },
+        {
+          "text": "over",
+          "startMs": 138167,
+          "endMs": 138602,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 138866,
+          "endMs": 138984,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 138997,
+          "endMs": 139089,
+          "role": "narrator"
+        },
+        {
+          "text": "coins",
+          "startMs": 139102,
+          "endMs": 139538,
+          "role": "narrator"
+        },
+        {
+          "text": "chinked",
+          "startMs": 139551,
+          "endMs": 139972,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 139985,
+          "endMs": 140090,
+          "role": "narrator"
+        },
+        {
+          "text": "shone",
+          "startMs": 140103,
+          "endMs": 140618,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 141525,
+          "endMs": 141645,
+          "role": "narrator"
+        },
+        {
+          "text": "Mouse",
+          "startMs": 141658,
+          "endMs": 141987,
+          "role": "narrator"
+        },
+        {
+          "text": "put",
+          "startMs": 142000,
+          "endMs": 142211,
+          "role": "narrator"
+        },
+        {
+          "text": "her",
+          "startMs": 142224,
+          "endMs": 142342,
+          "role": "narrator"
+        },
+        {
+          "text": "head",
+          "startMs": 142355,
+          "endMs": 142566,
+          "role": "narrator"
+        },
+        {
+          "text": "out",
+          "startMs": 142579,
+          "endMs": 142777,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 142791,
+          "endMs": 142883,
+          "role": "narrator"
+        },
+        {
+          "text": "her",
+          "startMs": 142896,
+          "endMs": 143041,
+          "role": "narrator"
+        },
+        {
+          "text": "hole",
+          "startMs": 143054,
+          "endMs": 143449,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 143462,
+          "endMs": 143580,
+          "role": "narrator"
+        },
+        {
+          "text": "stared",
+          "startMs": 143593,
+          "endMs": 144147,
+          "role": "narrator"
+        },
+        {
+          "text": "She",
+          "startMs": 145056,
+          "endMs": 145266,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 145279,
+          "endMs": 145490,
+          "role": "narrator"
+        },
+        {
+          "text": "never",
+          "startMs": 145503,
+          "endMs": 145873,
+          "role": "narrator"
+        },
+        {
+          "text": "seen",
+          "startMs": 145886,
+          "endMs": 146228,
+          "role": "narrator"
+        },
+        {
+          "text": "so",
+          "startMs": 146241,
+          "endMs": 146530,
+          "role": "narrator"
+        },
+        {
+          "text": "much",
+          "startMs": 146544,
+          "endMs": 146860,
+          "role": "narrator"
+        },
+        {
+          "text": "gold",
+          "startMs": 146874,
+          "endMs": 147374,
+          "role": "narrator"
+        },
+        {
+          "text": "When",
+          "startMs": 148282,
+          "endMs": 148493,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 148506,
+          "endMs": 148598,
+          "role": "narrator"
+        },
+        {
+          "text": "merchant",
+          "startMs": 148611,
+          "endMs": 149178,
+          "role": "narrator"
+        },
+        {
+          "text": "slid",
+          "startMs": 149191,
+          "endMs": 149507,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 149520,
+          "endMs": 149612,
+          "role": "narrator"
+        },
+        {
+          "text": "bag",
+          "startMs": 149626,
+          "endMs": 149982,
+          "role": "narrator"
+        },
+        {
+          "text": "under",
+          "startMs": 149995,
+          "endMs": 150232,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 150245,
+          "endMs": 150429,
+          "role": "narrator"
+        },
+        {
+          "text": "pillow",
+          "startMs": 150442,
+          "endMs": 150811,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 150824,
+          "endMs": 150956,
+          "role": "narrator"
+        },
+        {
+          "text": "went",
+          "startMs": 150970,
+          "endMs": 151193,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 151207,
+          "endMs": 151299,
+          "role": "narrator"
+        },
+        {
+          "text": "sleep",
+          "startMs": 151312,
+          "endMs": 151759,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 151997,
+          "endMs": 152115,
+          "role": "narrator"
+        },
+        {
+          "text": "Mouse",
+          "startMs": 152129,
+          "endMs": 152457,
+          "role": "narrator"
+        },
+        {
+          "text": "whispered",
+          "startMs": 152471,
+          "endMs": 152865,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 152879,
+          "endMs": 152971,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 152985,
+          "endMs": 153090,
+          "role": "narrator"
+        },
+        {
+          "text": "Flea",
+          "startMs": 153103,
+          "endMs": 153603,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "“Do you see that gold? Have you a plan to bring it to us?”",
+      "startChar": 2050,
+      "endChar": 2106,
+      "startMs": 154636,
+      "endMs": 158749,
+      "words": [
+        {
+          "text": "Do",
+          "startMs": 154636,
+          "endMs": 154769,
+          "role": "mouse"
+        },
+        {
+          "text": "you",
+          "startMs": 154782,
+          "endMs": 154928,
+          "role": "mouse"
+        },
+        {
+          "text": "see",
+          "startMs": 154941,
+          "endMs": 155165,
+          "role": "mouse"
+        },
+        {
+          "text": "that",
+          "startMs": 155179,
+          "endMs": 155403,
+          "role": "mouse"
+        },
+        {
+          "text": "gold",
+          "startMs": 155416,
+          "endMs": 155918,
+          "role": "mouse"
+        },
+        {
+          "text": "Have",
+          "startMs": 156833,
+          "endMs": 157031,
+          "role": "mouse"
+        },
+        {
+          "text": "you",
+          "startMs": 157045,
+          "endMs": 157176,
+          "role": "mouse"
+        },
+        {
+          "text": "a",
+          "startMs": 157189,
+          "endMs": 157256,
+          "role": "mouse"
+        },
+        {
+          "text": "plan",
+          "startMs": 157269,
+          "endMs": 157599,
+          "role": "mouse"
+        },
+        {
+          "text": "to",
+          "startMs": 157612,
+          "endMs": 157732,
+          "role": "mouse"
+        },
+        {
+          "text": "bring",
+          "startMs": 157745,
+          "endMs": 157983,
+          "role": "mouse"
+        },
+        {
+          "text": "it",
+          "startMs": 157996,
+          "endMs": 158127,
+          "role": "mouse"
+        },
+        {
+          "text": "to",
+          "startMs": 158141,
+          "endMs": 158300,
+          "role": "mouse"
+        },
+        {
+          "text": "us",
+          "startMs": 158313,
+          "endMs": 158749,
+          "role": "mouse"
+        }
+      ]
+    },
+    {
+      "text": "The Flea shook his small head. “It is not wise to want what you cannot carry. I could not lift a single coin. You are stronger than I am, but the merchant is lying on the bag.”",
+      "startChar": 2107,
+      "endChar": 2281,
+      "startMs": 159771,
+      "endMs": 172318,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 159771,
+          "endMs": 159917,
+          "role": "narrator"
+        },
+        {
+          "text": "Flea",
+          "startMs": 159930,
+          "endMs": 160248,
+          "role": "narrator"
+        },
+        {
+          "text": "shook",
+          "startMs": 160262,
+          "endMs": 160553,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 160567,
+          "endMs": 160739,
+          "role": "narrator"
+        },
+        {
+          "text": "small",
+          "startMs": 160752,
+          "endMs": 161164,
+          "role": "narrator"
+        },
+        {
+          "text": "head",
+          "startMs": 161177,
+          "endMs": 161588,
+          "role": "narrator"
+        },
+        {
+          "text": "It",
+          "startMs": 162624,
+          "endMs": 162770,
+          "role": "flea"
+        },
+        {
+          "text": "is",
+          "startMs": 162783,
+          "endMs": 162915,
+          "role": "flea"
+        },
+        {
+          "text": "not",
+          "startMs": 162928,
+          "endMs": 163191,
+          "role": "flea"
+        },
+        {
+          "text": "wise",
+          "startMs": 163204,
+          "endMs": 163534,
+          "role": "flea"
+        },
+        {
+          "text": "to",
+          "startMs": 163547,
+          "endMs": 163652,
+          "role": "flea"
+        },
+        {
+          "text": "want",
+          "startMs": 163666,
+          "endMs": 163969,
+          "role": "flea"
+        },
+        {
+          "text": "what",
+          "startMs": 163982,
+          "endMs": 164153,
+          "role": "flea"
+        },
+        {
+          "text": "you",
+          "startMs": 164167,
+          "endMs": 164286,
+          "role": "flea"
+        },
+        {
+          "text": "cannot",
+          "startMs": 164299,
+          "endMs": 164681,
+          "role": "flea"
+        },
+        {
+          "text": "carry",
+          "startMs": 164694,
+          "endMs": 165090,
+          "role": "flea"
+        },
+        {
+          "text": "I",
+          "startMs": 166002,
+          "endMs": 166134,
+          "role": "flea"
+        },
+        {
+          "text": "could",
+          "startMs": 166147,
+          "endMs": 166332,
+          "role": "flea"
+        },
+        {
+          "text": "not",
+          "startMs": 166345,
+          "endMs": 166569,
+          "role": "flea"
+        },
+        {
+          "text": "lift",
+          "startMs": 166582,
+          "endMs": 166846,
+          "role": "flea"
+        },
+        {
+          "text": "a",
+          "startMs": 166859,
+          "endMs": 166925,
+          "role": "flea"
+        },
+        {
+          "text": "single",
+          "startMs": 166938,
+          "endMs": 167347,
+          "role": "flea"
+        },
+        {
+          "text": "coin",
+          "startMs": 167360,
+          "endMs": 167848,
+          "role": "flea"
+        },
+        {
+          "text": "You",
+          "startMs": 168758,
+          "endMs": 168942,
+          "role": "flea"
+        },
+        {
+          "text": "are",
+          "startMs": 168956,
+          "endMs": 169034,
+          "role": "flea"
+        },
+        {
+          "text": "stronger",
+          "startMs": 169048,
+          "endMs": 169483,
+          "role": "flea"
+        },
+        {
+          "text": "than",
+          "startMs": 169496,
+          "endMs": 169642,
+          "role": "flea"
+        },
+        {
+          "text": "I",
+          "startMs": 169655,
+          "endMs": 169813,
+          "role": "flea"
+        },
+        {
+          "text": "am",
+          "startMs": 169826,
+          "endMs": 170103,
+          "role": "flea"
+        },
+        {
+          "text": "but",
+          "startMs": 170340,
+          "endMs": 170459,
+          "role": "flea"
+        },
+        {
+          "text": "the",
+          "startMs": 170472,
+          "endMs": 170564,
+          "role": "flea"
+        },
+        {
+          "text": "merchant",
+          "startMs": 170578,
+          "endMs": 171038,
+          "role": "flea"
+        },
+        {
+          "text": "is",
+          "startMs": 171052,
+          "endMs": 171171,
+          "role": "flea"
+        },
+        {
+          "text": "lying",
+          "startMs": 171184,
+          "endMs": 171593,
+          "role": "flea"
+        },
+        {
+          "text": "on",
+          "startMs": 171606,
+          "endMs": 171725,
+          "role": "flea"
+        },
+        {
+          "text": "the",
+          "startMs": 171738,
+          "endMs": 171830,
+          "role": "flea"
+        },
+        {
+          "text": "bag",
+          "startMs": 171843,
+          "endMs": 172318,
+          "role": "flea"
+        }
+      ]
+    },
+    {
+      "text": "“I have seventy openings,” said the Mouse, “and a safe place for things of price. If you can get the merchant out of the room, I can carry the gold.”",
+      "startChar": 2282,
+      "endChar": 2427,
+      "startMs": 173351,
+      "endMs": 184610,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 173351,
+          "endMs": 173484,
+          "role": "mouse"
+        },
+        {
+          "text": "have",
+          "startMs": 173497,
+          "endMs": 173657,
+          "role": "mouse"
+        },
+        {
+          "text": "seventy",
+          "startMs": 173670,
+          "endMs": 174174,
+          "role": "mouse"
+        },
+        {
+          "text": "openings",
+          "startMs": 174187,
+          "endMs": 174851,
+          "role": "mouse"
+        },
+        {
+          "text": "said",
+          "startMs": 175893,
+          "endMs": 176213,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 176226,
+          "endMs": 176332,
+          "role": "narrator"
+        },
+        {
+          "text": "Mouse",
+          "startMs": 176346,
+          "endMs": 176891,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 177930,
+          "endMs": 178089,
+          "role": "mouse"
+        },
+        {
+          "text": "a",
+          "startMs": 178102,
+          "endMs": 178168,
+          "role": "mouse"
+        },
+        {
+          "text": "safe",
+          "startMs": 178181,
+          "endMs": 178537,
+          "role": "mouse"
+        },
+        {
+          "text": "place",
+          "startMs": 178551,
+          "endMs": 178933,
+          "role": "mouse"
+        },
+        {
+          "text": "for",
+          "startMs": 178946,
+          "endMs": 179052,
+          "role": "mouse"
+        },
+        {
+          "text": "things",
+          "startMs": 179066,
+          "endMs": 179381,
+          "role": "mouse"
+        },
+        {
+          "text": "of",
+          "startMs": 179395,
+          "endMs": 179501,
+          "role": "mouse"
+        },
+        {
+          "text": "price",
+          "startMs": 179514,
+          "endMs": 180121,
+          "role": "mouse"
+        },
+        {
+          "text": "If",
+          "startMs": 181034,
+          "endMs": 181193,
+          "role": "mouse"
+        },
+        {
+          "text": "you",
+          "startMs": 181206,
+          "endMs": 181298,
+          "role": "mouse"
+        },
+        {
+          "text": "can",
+          "startMs": 181311,
+          "endMs": 181469,
+          "role": "mouse"
+        },
+        {
+          "text": "get",
+          "startMs": 181482,
+          "endMs": 181667,
+          "role": "mouse"
+        },
+        {
+          "text": "the",
+          "startMs": 181681,
+          "endMs": 181773,
+          "role": "mouse"
+        },
+        {
+          "text": "merchant",
+          "startMs": 181786,
+          "endMs": 182288,
+          "role": "mouse"
+        },
+        {
+          "text": "out",
+          "startMs": 182301,
+          "endMs": 182485,
+          "role": "mouse"
+        },
+        {
+          "text": "of",
+          "startMs": 182498,
+          "endMs": 182605,
+          "role": "mouse"
+        },
+        {
+          "text": "the",
+          "startMs": 182618,
+          "endMs": 182710,
+          "role": "mouse"
+        },
+        {
+          "text": "room",
+          "startMs": 182723,
+          "endMs": 183119,
+          "role": "mouse"
+        },
+        {
+          "text": "I",
+          "startMs": 183357,
+          "endMs": 183396,
+          "role": "mouse"
+        },
+        {
+          "text": "can",
+          "startMs": 183409,
+          "endMs": 183607,
+          "role": "mouse"
+        },
+        {
+          "text": "carry",
+          "startMs": 183620,
+          "endMs": 183977,
+          "role": "mouse"
+        },
+        {
+          "text": "the",
+          "startMs": 183990,
+          "endMs": 184096,
+          "role": "mouse"
+        },
+        {
+          "text": "gold",
+          "startMs": 184109,
+          "endMs": 184610,
+          "role": "mouse"
+        }
+      ]
+    },
+    {
+      "text": "“I can do that,” said the Flea.",
+      "startChar": 2428,
+      "endChar": 2457,
+      "startMs": 185657,
+      "endMs": 188541,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 185657,
+          "endMs": 185763,
+          "role": "flea"
+        },
+        {
+          "text": "can",
+          "startMs": 185778,
+          "endMs": 185964,
+          "role": "flea"
+        },
+        {
+          "text": "do",
+          "startMs": 185977,
+          "endMs": 186189,
+          "role": "flea"
+        },
+        {
+          "text": "that",
+          "startMs": 186203,
+          "endMs": 186589,
+          "role": "flea"
+        },
+        {
+          "text": "said",
+          "startMs": 187623,
+          "endMs": 187930,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 187943,
+          "endMs": 188062,
+          "role": "narrator"
+        },
+        {
+          "text": "Flea",
+          "startMs": 188076,
+          "endMs": 188541,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "He hopped to the merchant’s bed and gave him a sharp nip, sharper than any nip before. The merchant woke, searched, found nothing, and lay down on his other side. Then the Flea nipped him a second time, even more sharply. The merchant lost patience. He took a blanket, went outside, and lay down on the bench before his door. Soon he was asleep under the stars.",
+      "startChar": 2458,
+      "endChar": 2819,
+      "startMs": 189588,
+      "endMs": 216638,
+      "words": [
+        {
+          "text": "He",
+          "startMs": 189588,
+          "endMs": 189720,
+          "role": "narrator"
+        },
+        {
+          "text": "hopped",
+          "startMs": 189733,
+          "endMs": 189970,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 189983,
+          "endMs": 190075,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 190088,
+          "endMs": 190194,
+          "role": "narrator"
+        },
+        {
+          "text": "merchant’s",
+          "startMs": 190208,
+          "endMs": 190786,
+          "role": "narrator"
+        },
+        {
+          "text": "bed",
+          "startMs": 190800,
+          "endMs": 191129,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 191142,
+          "endMs": 191260,
+          "role": "narrator"
+        },
+        {
+          "text": "gave",
+          "startMs": 191273,
+          "endMs": 191537,
+          "role": "narrator"
+        },
+        {
+          "text": "him",
+          "startMs": 191551,
+          "endMs": 191669,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 191682,
+          "endMs": 191735,
+          "role": "narrator"
+        },
+        {
+          "text": "sharp",
+          "startMs": 191748,
+          "endMs": 192143,
+          "role": "narrator"
+        },
+        {
+          "text": "nip",
+          "startMs": 192156,
+          "endMs": 192472,
+          "role": "narrator"
+        },
+        {
+          "text": "sharper",
+          "startMs": 192696,
+          "endMs": 193170,
+          "role": "narrator"
+        },
+        {
+          "text": "than",
+          "startMs": 193183,
+          "endMs": 193381,
+          "role": "narrator"
+        },
+        {
+          "text": "any",
+          "startMs": 193394,
+          "endMs": 193631,
+          "role": "narrator"
+        },
+        {
+          "text": "nip",
+          "startMs": 193644,
+          "endMs": 193907,
+          "role": "narrator"
+        },
+        {
+          "text": "before",
+          "startMs": 193920,
+          "endMs": 194474,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 195398,
+          "endMs": 195530,
+          "role": "narrator"
+        },
+        {
+          "text": "merchant",
+          "startMs": 195543,
+          "endMs": 196069,
+          "role": "narrator"
+        },
+        {
+          "text": "woke",
+          "startMs": 196083,
+          "endMs": 196477,
+          "role": "narrator"
+        },
+        {
+          "text": "searched",
+          "startMs": 196702,
+          "endMs": 197215,
+          "role": "narrator"
+        },
+        {
+          "text": "found",
+          "startMs": 197439,
+          "endMs": 197848,
+          "role": "narrator"
+        },
+        {
+          "text": "nothing",
+          "startMs": 197861,
+          "endMs": 198414,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 198703,
+          "endMs": 198861,
+          "role": "narrator"
+        },
+        {
+          "text": "lay",
+          "startMs": 198874,
+          "endMs": 199112,
+          "role": "narrator"
+        },
+        {
+          "text": "down",
+          "startMs": 199125,
+          "endMs": 199467,
+          "role": "narrator"
+        },
+        {
+          "text": "on",
+          "startMs": 199480,
+          "endMs": 199599,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 199612,
+          "endMs": 199783,
+          "role": "narrator"
+        },
+        {
+          "text": "other",
+          "startMs": 199796,
+          "endMs": 200007,
+          "role": "narrator"
+        },
+        {
+          "text": "side",
+          "startMs": 200020,
+          "endMs": 200560,
+          "role": "narrator"
+        },
+        {
+          "text": "Then",
+          "startMs": 201481,
+          "endMs": 201706,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 201719,
+          "endMs": 201824,
+          "role": "narrator"
+        },
+        {
+          "text": "Flea",
+          "startMs": 201838,
+          "endMs": 202167,
+          "role": "narrator"
+        },
+        {
+          "text": "nipped",
+          "startMs": 202180,
+          "endMs": 202443,
+          "role": "narrator"
+        },
+        {
+          "text": "him",
+          "startMs": 202456,
+          "endMs": 202588,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 202601,
+          "endMs": 202667,
+          "role": "narrator"
+        },
+        {
+          "text": "second",
+          "startMs": 202680,
+          "endMs": 203141,
+          "role": "narrator"
+        },
+        {
+          "text": "time",
+          "startMs": 203154,
+          "endMs": 203575,
+          "role": "narrator"
+        },
+        {
+          "text": "even",
+          "startMs": 203825,
+          "endMs": 204089,
+          "role": "narrator"
+        },
+        {
+          "text": "more",
+          "startMs": 204102,
+          "endMs": 204300,
+          "role": "narrator"
+        },
+        {
+          "text": "sharply",
+          "startMs": 204313,
+          "endMs": 204958,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 205867,
+          "endMs": 205998,
+          "role": "narrator"
+        },
+        {
+          "text": "merchant",
+          "startMs": 206012,
+          "endMs": 206630,
+          "role": "narrator"
+        },
+        {
+          "text": "lost",
+          "startMs": 206643,
+          "endMs": 207039,
+          "role": "narrator"
+        },
+        {
+          "text": "patience",
+          "startMs": 207052,
+          "endMs": 207789,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 208698,
+          "endMs": 208869,
+          "role": "narrator"
+        },
+        {
+          "text": "took",
+          "startMs": 208882,
+          "endMs": 209106,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 209119,
+          "endMs": 209185,
+          "role": "narrator"
+        },
+        {
+          "text": "blanket",
+          "startMs": 209198,
+          "endMs": 209844,
+          "role": "narrator"
+        },
+        {
+          "text": "went",
+          "startMs": 210067,
+          "endMs": 210330,
+          "role": "narrator"
+        },
+        {
+          "text": "outside",
+          "startMs": 210344,
+          "endMs": 210937,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 211174,
+          "endMs": 211318,
+          "role": "narrator"
+        },
+        {
+          "text": "lay",
+          "startMs": 211331,
+          "endMs": 211542,
+          "role": "narrator"
+        },
+        {
+          "text": "down",
+          "startMs": 211555,
+          "endMs": 211859,
+          "role": "narrator"
+        },
+        {
+          "text": "on",
+          "startMs": 211872,
+          "endMs": 211964,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 211977,
+          "endMs": 212096,
+          "role": "narrator"
+        },
+        {
+          "text": "bench",
+          "startMs": 212109,
+          "endMs": 212451,
+          "role": "narrator"
+        },
+        {
+          "text": "before",
+          "startMs": 212464,
+          "endMs": 212846,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 212859,
+          "endMs": 213082,
+          "role": "narrator"
+        },
+        {
+          "text": "door",
+          "startMs": 213096,
+          "endMs": 213531,
+          "role": "narrator"
+        },
+        {
+          "text": "Soon",
+          "startMs": 214440,
+          "endMs": 214782,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 214795,
+          "endMs": 214927,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 214940,
+          "endMs": 215098,
+          "role": "narrator"
+        },
+        {
+          "text": "asleep",
+          "startMs": 215111,
+          "endMs": 215598,
+          "role": "narrator"
+        },
+        {
+          "text": "under",
+          "startMs": 215611,
+          "endMs": 215888,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 215901,
+          "endMs": 216020,
+          "role": "narrator"
+        },
+        {
+          "text": "stars",
+          "startMs": 216033,
+          "endMs": 216638,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "While the bitten merchant slept outside, the Mouse came out of her hole. She took the bag of gold and carried it away, coin by coin and then the bag itself, until not one piece was left under the pillow. She stored the gold in her safe place, deep in the wall, and sat beside it with shining eyes.",
+      "startChar": 2820,
+      "endChar": 3117,
+      "startMs": 217666,
+      "endMs": 237387,
+      "words": [
+        {
+          "text": "While",
+          "startMs": 217666,
+          "endMs": 217929,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 217942,
+          "endMs": 218075,
+          "role": "narrator"
+        },
+        {
+          "text": "bitten",
+          "startMs": 218088,
+          "endMs": 218417,
+          "role": "narrator"
+        },
+        {
+          "text": "merchant",
+          "startMs": 218430,
+          "endMs": 218917,
+          "role": "narrator"
+        },
+        {
+          "text": "slept",
+          "startMs": 218930,
+          "endMs": 219339,
+          "role": "narrator"
+        },
+        {
+          "text": "outside",
+          "startMs": 219352,
+          "endMs": 219972,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 220169,
+          "endMs": 220274,
+          "role": "narrator"
+        },
+        {
+          "text": "Mouse",
+          "startMs": 220288,
+          "endMs": 220656,
+          "role": "narrator"
+        },
+        {
+          "text": "came",
+          "startMs": 220669,
+          "endMs": 220946,
+          "role": "narrator"
+        },
+        {
+          "text": "out",
+          "startMs": 220960,
+          "endMs": 221144,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 221157,
+          "endMs": 221249,
+          "role": "narrator"
+        },
+        {
+          "text": "her",
+          "startMs": 221262,
+          "endMs": 221420,
+          "role": "narrator"
+        },
+        {
+          "text": "hole",
+          "startMs": 221433,
+          "endMs": 221947,
+          "role": "narrator"
+        },
+        {
+          "text": "She",
+          "startMs": 222872,
+          "endMs": 223096,
+          "role": "narrator"
+        },
+        {
+          "text": "took",
+          "startMs": 223109,
+          "endMs": 223319,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 223333,
+          "endMs": 223451,
+          "role": "narrator"
+        },
+        {
+          "text": "bag",
+          "startMs": 223464,
+          "endMs": 223715,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 223728,
+          "endMs": 223860,
+          "role": "narrator"
+        },
+        {
+          "text": "gold",
+          "startMs": 223873,
+          "endMs": 224215,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 224228,
+          "endMs": 224334,
+          "role": "narrator"
+        },
+        {
+          "text": "carried",
+          "startMs": 224347,
+          "endMs": 224716,
+          "role": "narrator"
+        },
+        {
+          "text": "it",
+          "startMs": 224729,
+          "endMs": 224861,
+          "role": "narrator"
+        },
+        {
+          "text": "away",
+          "startMs": 224874,
+          "endMs": 225282,
+          "role": "narrator"
+        },
+        {
+          "text": "coin",
+          "startMs": 225572,
+          "endMs": 225849,
+          "role": "narrator"
+        },
+        {
+          "text": "by",
+          "startMs": 225862,
+          "endMs": 226007,
+          "role": "narrator"
+        },
+        {
+          "text": "coin",
+          "startMs": 226020,
+          "endMs": 226467,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 226480,
+          "endMs": 226613,
+          "role": "narrator"
+        },
+        {
+          "text": "then",
+          "startMs": 226626,
+          "endMs": 226784,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 226797,
+          "endMs": 226902,
+          "role": "narrator"
+        },
+        {
+          "text": "bag",
+          "startMs": 226916,
+          "endMs": 227166,
+          "role": "narrator"
+        },
+        {
+          "text": "itself",
+          "startMs": 227179,
+          "endMs": 227746,
+          "role": "narrator"
+        },
+        {
+          "text": "until",
+          "startMs": 228101,
+          "endMs": 228404,
+          "role": "narrator"
+        },
+        {
+          "text": "not",
+          "startMs": 228418,
+          "endMs": 228615,
+          "role": "narrator"
+        },
+        {
+          "text": "one",
+          "startMs": 228628,
+          "endMs": 228878,
+          "role": "narrator"
+        },
+        {
+          "text": "piece",
+          "startMs": 228891,
+          "endMs": 229194,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 229207,
+          "endMs": 229366,
+          "role": "narrator"
+        },
+        {
+          "text": "left",
+          "startMs": 229379,
+          "endMs": 229734,
+          "role": "narrator"
+        },
+        {
+          "text": "under",
+          "startMs": 229748,
+          "endMs": 229998,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 230011,
+          "endMs": 230116,
+          "role": "narrator"
+        },
+        {
+          "text": "pillow",
+          "startMs": 230129,
+          "endMs": 230630,
+          "role": "narrator"
+        },
+        {
+          "text": "She",
+          "startMs": 231552,
+          "endMs": 231776,
+          "role": "narrator"
+        },
+        {
+          "text": "stored",
+          "startMs": 231789,
+          "endMs": 232144,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 232157,
+          "endMs": 232264,
+          "role": "narrator"
+        },
+        {
+          "text": "gold",
+          "startMs": 232277,
+          "endMs": 232645,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 232658,
+          "endMs": 232764,
+          "role": "narrator"
+        },
+        {
+          "text": "her",
+          "startMs": 232777,
+          "endMs": 232922,
+          "role": "narrator"
+        },
+        {
+          "text": "safe",
+          "startMs": 232935,
+          "endMs": 233278,
+          "role": "narrator"
+        },
+        {
+          "text": "place",
+          "startMs": 233291,
+          "endMs": 233778,
+          "role": "narrator"
+        },
+        {
+          "text": "deep",
+          "startMs": 234015,
+          "endMs": 234305,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 234318,
+          "endMs": 234410,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 234424,
+          "endMs": 234489,
+          "role": "narrator"
+        },
+        {
+          "text": "wall",
+          "startMs": 234503,
+          "endMs": 234884,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 235175,
+          "endMs": 235333,
+          "role": "narrator"
+        },
+        {
+          "text": "sat",
+          "startMs": 235346,
+          "endMs": 235661,
+          "role": "narrator"
+        },
+        {
+          "text": "beside",
+          "startMs": 235675,
+          "endMs": 236110,
+          "role": "narrator"
+        },
+        {
+          "text": "it",
+          "startMs": 236123,
+          "endMs": 236215,
+          "role": "narrator"
+        },
+        {
+          "text": "with",
+          "startMs": 236228,
+          "endMs": 236360,
+          "role": "narrator"
+        },
+        {
+          "text": "shining",
+          "startMs": 236373,
+          "endMs": 236887,
+          "role": "narrator"
+        },
+        {
+          "text": "eyes",
+          "startMs": 236900,
+          "endMs": 237387,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "The Flea hopped back to her and bounced on a fold of cloth, pleased with himself. “I said I would repay you,” he whispered.",
+      "startChar": 3118,
+      "endChar": 3239,
+      "startMs": 238400,
+      "endMs": 247294,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 238400,
+          "endMs": 238533,
+          "role": "narrator"
+        },
+        {
+          "text": "Flea",
+          "startMs": 238546,
+          "endMs": 238850,
+          "role": "narrator"
+        },
+        {
+          "text": "hopped",
+          "startMs": 238863,
+          "endMs": 239166,
+          "role": "narrator"
+        },
+        {
+          "text": "back",
+          "startMs": 239179,
+          "endMs": 239430,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 239444,
+          "endMs": 239550,
+          "role": "narrator"
+        },
+        {
+          "text": "her",
+          "startMs": 239563,
+          "endMs": 239827,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 239840,
+          "endMs": 239972,
+          "role": "narrator"
+        },
+        {
+          "text": "bounced",
+          "startMs": 239985,
+          "endMs": 240461,
+          "role": "narrator"
+        },
+        {
+          "text": "on",
+          "startMs": 240474,
+          "endMs": 240593,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 240607,
+          "endMs": 240659,
+          "role": "narrator"
+        },
+        {
+          "text": "fold",
+          "startMs": 240672,
+          "endMs": 241056,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 241069,
+          "endMs": 241174,
+          "role": "narrator"
+        },
+        {
+          "text": "cloth",
+          "startMs": 241187,
+          "endMs": 241637,
+          "role": "narrator"
+        },
+        {
+          "text": "pleased",
+          "startMs": 241875,
+          "endMs": 242310,
+          "role": "narrator"
+        },
+        {
+          "text": "with",
+          "startMs": 242323,
+          "endMs": 242442,
+          "role": "narrator"
+        },
+        {
+          "text": "himself",
+          "startMs": 242456,
+          "endMs": 243143,
+          "role": "narrator"
+        },
+        {
+          "text": "I",
+          "startMs": 244159,
+          "endMs": 244279,
+          "role": "flea"
+        },
+        {
+          "text": "said",
+          "startMs": 244292,
+          "endMs": 244504,
+          "role": "flea"
+        },
+        {
+          "text": "I",
+          "startMs": 244517,
+          "endMs": 244584,
+          "role": "flea"
+        },
+        {
+          "text": "would",
+          "startMs": 244597,
+          "endMs": 244743,
+          "role": "flea"
+        },
+        {
+          "text": "repay",
+          "startMs": 244757,
+          "endMs": 245116,
+          "role": "flea"
+        },
+        {
+          "text": "you",
+          "startMs": 245129,
+          "endMs": 245487,
+          "role": "flea"
+        },
+        {
+          "text": "he",
+          "startMs": 246509,
+          "endMs": 246669,
+          "role": "narrator"
+        },
+        {
+          "text": "whispered",
+          "startMs": 246682,
+          "endMs": 247294,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "The Mouse nodded. “You did. The merchant is asleep outside, and the gold is here.”",
+      "startChar": 3240,
+      "endChar": 3320,
+      "startMs": 248403,
+      "endMs": 255391,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 248403,
+          "endMs": 248550,
+          "role": "narrator"
+        },
+        {
+          "text": "Mouse",
+          "startMs": 248563,
+          "endMs": 248935,
+          "role": "narrator"
+        },
+        {
+          "text": "nodded",
+          "startMs": 248949,
+          "endMs": 249467,
+          "role": "narrator"
+        },
+        {
+          "text": "You",
+          "startMs": 250488,
+          "endMs": 250673,
+          "role": "mouse"
+        },
+        {
+          "text": "did",
+          "startMs": 250687,
+          "endMs": 251083,
+          "role": "mouse"
+        },
+        {
+          "text": "The",
+          "startMs": 251997,
+          "endMs": 252128,
+          "role": "mouse"
+        },
+        {
+          "text": "merchant",
+          "startMs": 252143,
+          "endMs": 252697,
+          "role": "mouse"
+        },
+        {
+          "text": "is",
+          "startMs": 252710,
+          "endMs": 252829,
+          "role": "mouse"
+        },
+        {
+          "text": "asleep",
+          "startMs": 252842,
+          "endMs": 253265,
+          "role": "mouse"
+        },
+        {
+          "text": "outside",
+          "startMs": 253278,
+          "endMs": 253859,
+          "role": "mouse"
+        },
+        {
+          "text": "and",
+          "startMs": 254071,
+          "endMs": 254202,
+          "role": "mouse"
+        },
+        {
+          "text": "the",
+          "startMs": 254215,
+          "endMs": 254322,
+          "role": "mouse"
+        },
+        {
+          "text": "gold",
+          "startMs": 254335,
+          "endMs": 254730,
+          "role": "mouse"
+        },
+        {
+          "text": "is",
+          "startMs": 254744,
+          "endMs": 254889,
+          "role": "mouse"
+        },
+        {
+          "text": "here",
+          "startMs": 254903,
+          "endMs": 255391,
+          "role": "mouse"
+        }
+      ]
+    },
+    {
+      "text": "When morning came, the merchant woke on the bench, stretched, and went inside. He looked under his pillow and found no gold. He frowned, wondered, and searched the room, but the Mouse and the Flea stayed hidden and quiet. The house grew still again. The merchant went about his day, and in the wall the two small friends rested beside their glittering store, safe until night.",
+      "startChar": 3321,
+      "endChar": 3697,
+      "startMs": 256414,
+      "endMs": 282925,
+      "words": [
+        {
+          "text": "When",
+          "startMs": 256414,
+          "endMs": 256677,
+          "role": "narrator"
+        },
+        {
+          "text": "morning",
+          "startMs": 256690,
+          "endMs": 257073,
+          "role": "narrator"
+        },
+        {
+          "text": "came",
+          "startMs": 257086,
+          "endMs": 257520,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 257757,
+          "endMs": 257863,
+          "role": "narrator"
+        },
+        {
+          "text": "merchant",
+          "startMs": 257876,
+          "endMs": 258403,
+          "role": "narrator"
+        },
+        {
+          "text": "woke",
+          "startMs": 258416,
+          "endMs": 258719,
+          "role": "narrator"
+        },
+        {
+          "text": "on",
+          "startMs": 258732,
+          "endMs": 258837,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 258850,
+          "endMs": 258942,
+          "role": "narrator"
+        },
+        {
+          "text": "bench",
+          "startMs": 258956,
+          "endMs": 259429,
+          "role": "narrator"
+        },
+        {
+          "text": "stretched",
+          "startMs": 259641,
+          "endMs": 260220,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 260443,
+          "endMs": 260588,
+          "role": "narrator"
+        },
+        {
+          "text": "went",
+          "startMs": 260601,
+          "endMs": 260892,
+          "role": "narrator"
+        },
+        {
+          "text": "inside",
+          "startMs": 260905,
+          "endMs": 261550,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 262461,
+          "endMs": 262632,
+          "role": "narrator"
+        },
+        {
+          "text": "looked",
+          "startMs": 262645,
+          "endMs": 262935,
+          "role": "narrator"
+        },
+        {
+          "text": "under",
+          "startMs": 262948,
+          "endMs": 263198,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 263212,
+          "endMs": 263396,
+          "role": "narrator"
+        },
+        {
+          "text": "pillow",
+          "startMs": 263410,
+          "endMs": 263804,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 263818,
+          "endMs": 263949,
+          "role": "narrator"
+        },
+        {
+          "text": "found",
+          "startMs": 263962,
+          "endMs": 264396,
+          "role": "narrator"
+        },
+        {
+          "text": "no",
+          "startMs": 264410,
+          "endMs": 264647,
+          "role": "narrator"
+        },
+        {
+          "text": "gold",
+          "startMs": 264661,
+          "endMs": 265187,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 266096,
+          "endMs": 266267,
+          "role": "narrator"
+        },
+        {
+          "text": "frowned",
+          "startMs": 266280,
+          "endMs": 266806,
+          "role": "narrator"
+        },
+        {
+          "text": "wondered",
+          "startMs": 267018,
+          "endMs": 267544,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 267728,
+          "endMs": 267873,
+          "role": "narrator"
+        },
+        {
+          "text": "searched",
+          "startMs": 267886,
+          "endMs": 268308,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 268322,
+          "endMs": 268427,
+          "role": "narrator"
+        },
+        {
+          "text": "room",
+          "startMs": 268440,
+          "endMs": 268848,
+          "role": "narrator"
+        },
+        {
+          "text": "but",
+          "startMs": 269137,
+          "endMs": 269295,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 269308,
+          "endMs": 269414,
+          "role": "narrator"
+        },
+        {
+          "text": "Mouse",
+          "startMs": 269427,
+          "endMs": 269796,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 269809,
+          "endMs": 269915,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 269928,
+          "endMs": 270020,
+          "role": "narrator"
+        },
+        {
+          "text": "Flea",
+          "startMs": 270033,
+          "endMs": 270388,
+          "role": "narrator"
+        },
+        {
+          "text": "stayed",
+          "startMs": 270401,
+          "endMs": 270758,
+          "role": "narrator"
+        },
+        {
+          "text": "hidden",
+          "startMs": 270771,
+          "endMs": 271205,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 271218,
+          "endMs": 271350,
+          "role": "narrator"
+        },
+        {
+          "text": "quiet",
+          "startMs": 271363,
+          "endMs": 272048,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 272969,
+          "endMs": 273088,
+          "role": "narrator"
+        },
+        {
+          "text": "house",
+          "startMs": 273101,
+          "endMs": 273470,
+          "role": "narrator"
+        },
+        {
+          "text": "grew",
+          "startMs": 273483,
+          "endMs": 273733,
+          "role": "narrator"
+        },
+        {
+          "text": "still",
+          "startMs": 273747,
+          "endMs": 274062,
+          "role": "narrator"
+        },
+        {
+          "text": "again",
+          "startMs": 274076,
+          "endMs": 274577,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 275484,
+          "endMs": 275603,
+          "role": "narrator"
+        },
+        {
+          "text": "merchant",
+          "startMs": 275616,
+          "endMs": 276170,
+          "role": "narrator"
+        },
+        {
+          "text": "went",
+          "startMs": 276183,
+          "endMs": 276420,
+          "role": "narrator"
+        },
+        {
+          "text": "about",
+          "startMs": 276433,
+          "endMs": 276696,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 276709,
+          "endMs": 276893,
+          "role": "narrator"
+        },
+        {
+          "text": "day",
+          "startMs": 276906,
+          "endMs": 277263,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 277486,
+          "endMs": 277657,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 277671,
+          "endMs": 277789,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 277802,
+          "endMs": 277894,
+          "role": "narrator"
+        },
+        {
+          "text": "wall",
+          "startMs": 277907,
+          "endMs": 278210,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 278223,
+          "endMs": 278356,
+          "role": "narrator"
+        },
+        {
+          "text": "two",
+          "startMs": 278369,
+          "endMs": 278645,
+          "role": "narrator"
+        },
+        {
+          "text": "small",
+          "startMs": 278658,
+          "endMs": 279040,
+          "role": "narrator"
+        },
+        {
+          "text": "friends",
+          "startMs": 279053,
+          "endMs": 279435,
+          "role": "narrator"
+        },
+        {
+          "text": "rested",
+          "startMs": 279448,
+          "endMs": 279870,
+          "role": "narrator"
+        },
+        {
+          "text": "beside",
+          "startMs": 279883,
+          "endMs": 280331,
+          "role": "narrator"
+        },
+        {
+          "text": "their",
+          "startMs": 280344,
+          "endMs": 280462,
+          "role": "narrator"
+        },
+        {
+          "text": "glittering",
+          "startMs": 280475,
+          "endMs": 280989,
+          "role": "narrator"
+        },
+        {
+          "text": "store",
+          "startMs": 281003,
+          "endMs": 281384,
+          "role": "narrator"
+        },
+        {
+          "text": "safe",
+          "startMs": 281700,
+          "endMs": 282056,
+          "role": "narrator"
+        },
+        {
+          "text": "until",
+          "startMs": 282069,
+          "endMs": 282385,
+          "role": "narrator"
+        },
+        {
+          "text": "night",
+          "startMs": 282398,
+          "endMs": 282925,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "A small friend can repay a kindness in the night. By morning the gold is gone from the pillow, and the two of them rest beside it in the wall.",
+      "startChar": 3698,
+      "endChar": 3840,
+      "startMs": 283970,
+      "endMs": 293176,
+      "words": [
+        {
+          "text": "A",
+          "startMs": 283970,
+          "endMs": 284073,
+          "role": "moral"
+        },
+        {
+          "text": "small",
+          "startMs": 284088,
+          "endMs": 284545,
+          "role": "moral"
+        },
+        {
+          "text": "friend",
+          "startMs": 284560,
+          "endMs": 284899,
+          "role": "moral"
+        },
+        {
+          "text": "can",
+          "startMs": 284914,
+          "endMs": 285150,
+          "role": "moral"
+        },
+        {
+          "text": "repay",
+          "startMs": 285165,
+          "endMs": 285533,
+          "role": "moral"
+        },
+        {
+          "text": "a",
+          "startMs": 285548,
+          "endMs": 285621,
+          "role": "moral"
+        },
+        {
+          "text": "kindness",
+          "startMs": 285636,
+          "endMs": 286269,
+          "role": "moral"
+        },
+        {
+          "text": "in",
+          "startMs": 286284,
+          "endMs": 286387,
+          "role": "moral"
+        },
+        {
+          "text": "the",
+          "startMs": 286402,
+          "endMs": 286506,
+          "role": "moral"
+        },
+        {
+          "text": "night",
+          "startMs": 286520,
+          "endMs": 287036,
+          "role": "moral"
+        },
+        {
+          "text": "By",
+          "startMs": 288076,
+          "endMs": 288253,
+          "role": "moral"
+        },
+        {
+          "text": "morning",
+          "startMs": 288268,
+          "endMs": 288695,
+          "role": "moral"
+        },
+        {
+          "text": "the",
+          "startMs": 288710,
+          "endMs": 288799,
+          "role": "moral"
+        },
+        {
+          "text": "gold",
+          "startMs": 288814,
+          "endMs": 289196,
+          "role": "moral"
+        },
+        {
+          "text": "is",
+          "startMs": 289211,
+          "endMs": 289388,
+          "role": "moral"
+        },
+        {
+          "text": "gone",
+          "startMs": 289403,
+          "endMs": 289682,
+          "role": "moral"
+        },
+        {
+          "text": "from",
+          "startMs": 289697,
+          "endMs": 289874,
+          "role": "moral"
+        },
+        {
+          "text": "the",
+          "startMs": 289889,
+          "endMs": 289977,
+          "role": "moral"
+        },
+        {
+          "text": "pillow",
+          "startMs": 289992,
+          "endMs": 290390,
+          "role": "moral"
+        },
+        {
+          "text": "and",
+          "startMs": 290759,
+          "endMs": 290876,
+          "role": "moral"
+        },
+        {
+          "text": "the",
+          "startMs": 290891,
+          "endMs": 291009,
+          "role": "moral"
+        },
+        {
+          "text": "two",
+          "startMs": 291024,
+          "endMs": 291260,
+          "role": "moral"
+        },
+        {
+          "text": "of",
+          "startMs": 291275,
+          "endMs": 291377,
+          "role": "moral"
+        },
+        {
+          "text": "them",
+          "startMs": 291392,
+          "endMs": 291569,
+          "role": "moral"
+        },
+        {
+          "text": "rest",
+          "startMs": 291583,
+          "endMs": 291879,
+          "role": "moral"
+        },
+        {
+          "text": "beside",
+          "startMs": 291893,
+          "endMs": 292350,
+          "role": "moral"
+        },
+        {
+          "text": "it",
+          "startMs": 292365,
+          "endMs": 292482,
+          "role": "moral"
+        },
+        {
+          "text": "in",
+          "startMs": 292497,
+          "endMs": 292601,
+          "role": "moral"
+        },
+        {
+          "text": "the",
+          "startMs": 292616,
+          "endMs": 292704,
+          "role": "moral"
+        },
+        {
+          "text": "wall",
+          "startMs": 292719,
+          "endMs": 293176,
+          "role": "moral"
+        }
+      ]
+    }
+  ]
+}

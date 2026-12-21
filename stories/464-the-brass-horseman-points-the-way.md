@@ -51,3 +51,5 @@ They travelled on through the afternoon. The track held. The hills opened. Far a
 Night came quietly. Stars returned, clear at last. Abd al-Samad named a few of them for the younger men, then wrapped himself in his cloak. Musa lay awake a little while, thinking of the brass hand under his palm and the sudden, certain turn of the rider.
 
 In the morning they would follow the road the horseman had shown. For now the camp was still, the track was sure, and the brass horseman on the hill kept pointing the way, even in the dark.
+
+Moral: Rub the brass hand, and the horseman will point the true road. Follow the way he shows, even after dark.

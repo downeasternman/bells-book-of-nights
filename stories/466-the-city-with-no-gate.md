@@ -47,3 +47,5 @@ After supper Musa walked back to the wall with Abd al-Samad. The stone was dark 
 Musa agreed. He looked once more along the seamless wall, then returned to the camp. Men spoke in low voices. Camels knelt. The desert cooled. Above the dark walls, the twin towers of the City of Brass kept their faint shine under the first stars.
 
 No gate opened. No one called from within. The host of travellers rested outside, safe and wondering, and the empty city kept its secret until morning. Musa slept at last with the picture of the twin towers still bright behind his eyes. In the camp a watchman walked softly, and the seamless wall kept its silence, shining a little even in the dark.
+
+Moral: Some cities keep their secret. Rest outside the seamless wall, and wait for morning.

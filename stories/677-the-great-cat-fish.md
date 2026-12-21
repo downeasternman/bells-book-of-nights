@@ -61,3 +61,5 @@ Khalifah untied the cords. The three apes slipped down the bank and into the wat
 He stood a moment by the Tigris and looked at the water where the apes had gone. The morning that had begun with empty nets had ended with a talking ape, a basket of grass, and a cat-fish as big as a lamb. He did not yet know how the market visit would turn out. He knew only the next right step: carry the fish to Baghdad, speak to no one on the way, and find the shop at the upper end of the money-changers’ street.
 
 Khalifah set off. The basket rode on his shoulder. The grass smelled fresh. Behind him the river kept its secrets. Ahead of him the city waited, and the road was still quiet enough for a fisherman to walk it in peace, with a great cat-fish hidden under green leaves, and an ape’s clear instructions held carefully in his mind.
+
+Moral: A morning of empty nets can end with a talking ape and a fish as big as a lamb. Walk the quiet road, and keep the wonder hidden under leaves.

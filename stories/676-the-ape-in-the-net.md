@@ -61,3 +61,5 @@ Khalifah did not know what the next cast would bring. He only knew that the ape 
 The ape sat quietly under the tree. His one eye watched the net. His lame leg rested on the cool earth. He had come up from the water like a riddle, and the riddle was not finished, but the first answer had already been given in a clear voice: cast again.
 
 And Khalifah, who had thrown an empty net ten times, stood ready for the cast the ape had asked for, while the river shone and the day waited to see what would rise.
+
+Moral: An empty net can still bring a riddle. Listen before you strike, and cast once more when the ape asks.

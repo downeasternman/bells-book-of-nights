@@ -37,3 +37,5 @@ The company bowed. The hunchback stood in the middle of them, alive, while the K
 That night the tailor and his wife sat quietly at home. The hunchback sent them a message: he was well, and he hoped they would invite him again, if the fish was cut small. They sent back a loaf of bread and a promise to chew slowly. The King of China had the story written down, because a hunchback who stood up after everyone had given him up was a wonder worth remembering.
 
 And so the pardon held, and the hunchback stood alive among them, and the city slept more easily for knowing that a fright can end in a sneeze, a laugh, and a king’s kind word.
+
+Moral: A fright can end in a sneeze, a laugh, and a king’s kind word. The hunchback can stand up alive among them.

@@ -1,0 +1,7484 @@
+{
+  "image": 512,
+  "voice": "multi",
+  "rate": "-5%",
+  "durationMs": 493870,
+  "speakText": "After many journeys, Judar came home to Cairo with a gift from his friend Abd al-Samad. The gift was a seal-ring. It looked small and plain, the sort of ring a careful man might wear without anyone noticing. Abd al-Samad had told him the truth of it before they parted. This ring has a servant, he said. His name is Al-Ra’ad al-Kasif. Rub the ring, and he will come. Ask him for what you need, and he will do it. Keep the ring safe, and do not boast of it in the market. Judar thanked him and set out for home. When he wished to travel quickly, he rubbed the ring. Al-Ra’ad appeared, tall and calm, and carried him through the air. By midnight Judar stood in the courtyard of his mother’s house. His mother ran out when she heard his step. She held him and wept a little, because she had missed him. Then she told him the news of the house. His two brothers, Sálim and Salím, had fallen on hard times and were staying with her. The rooms were small. The roof leaked in one corner. There was food enough, but there was no room for a returned son and two grown brothers and a mother who liked a quiet corner for her sewing. Judar greeted his brothers kindly. They were ashamed of old quarrels, and he told them the quarrels could rest. We will begin again, he said. Tonight we eat together. Tomorrow we will see what the day brings. His mother cooked what she had. They sat on mats and shared the meal. After supper Judar took the ring from his finger and looked at it in the lamplight. He thought of the leaking roof, and of his mother carrying water, and of the narrow beds. I have a better plan than waiting for tomorrow, he said. He rubbed the ring. At once Al-Ra’ad stood in the room, so tall that he had to bend his head under the beam. Judar’s brothers jumped up. His mother put a hand to her heart. Al-Ra’ad bowed. Here I am, he said. Ask, and it shall be done. Judar spoke clearly, so there could be no mistake. I command you to build me a lofty palace this night. Overlay it with gold. Furnish it with fine furniture. Let the work be finished before dawn. Your bidding shall be obeyed, said Al-Ra’ad, and he sank into the earth as if the floor were water. Judar’s mother stared at the place where the jinni had stood. O my son, she said, what have you asked for? A house where you can live in comfort, said Judar. Eat a little more if you are hungry. Then sleep. In the morning we will look. They ate fruit that Judar had brought from the journey. They talked quietly. The brothers asked how a ring could call a jinni, and Judar told them only what was safe to tell: that a friend had given him the ring, and that the servant of the ring was bound to help. Then they lay down. The house was dark. Outside, Cairo settled into night. While they slept, Al-Ra’ad called his helpers. Some cut stone. Some set walls. Some laid floors and hung doors. Others painted, and polished, and carried furniture. Gold shone on the walls as if sunlight had been stored in the metal. Lamps were hung. Carpets were spread. A fountain was set in the courtyard, and water began to speak in it before the last star faded. Judar slept through all of this. He dreamed of his mother’s old kitchen, and then of a hall so bright that he had to shade his eyes. When he woke, the sky was pale. A voice spoke beside the mat. O my lord, said Al-Ra’ad, the palace is finished. If it please you, come and look. Judar rose and woke his mother and his brothers. They went out into the street. There, where empty ground had been the night before, stood a palace. It was high and golden. The doors were carved. The windows caught the first light. Even from the road it looked like a place from a story, and it had cost Judar nothing but a wish and a night’s sleep. They walked in together. The halls were cool. The rooms were ready. There were couches, and tables, and shelves, and soft rugs underfoot. In the courtyard the fountain played. Judar’s mother touched a golden pillar and drew her hand back, then touched it again, smiling. Will you live here? Judar asked her. I will, O my son, she said, and she blessed him. His brothers walked from room to room and spoke in whispers, as people do in a beautiful place. Judar rubbed the ring once more and asked Al-Ra’ad for clothes for his mother, and for himself, and for his brothers. The jinni brought them. They dressed, and the palace seemed even brighter because the people in it were clean and glad. Judar did not ask for servants that morning. He wanted the first day to belong to the family. They sat by the fountain and ate bread and fruit. Neighbours passed the gate and stared, then hurried on to tell what they had seen. By noon the story was all over the quarter: Judar the fisherman had gone away poor, and in one night a golden palace had risen beside his mother’s house. In the evening they climbed to the roof. Cairo lay below them, lamps coming on one by one. The gold of the palace held the last of the sun. Judar’s mother sat on a cushion and watched the river in the distance. Yesterday we had a leaking roof, she said. Today we have a palace. I will not grow proud. I will remember the days when a little fish was a feast. Remember them, said Judar. And remember that a gift is safest when it is used for kindness. His brothers nodded. The old quarrels felt far away. Al-Ra’ad did not appear again that night. The ring sat quietly on Judar’s finger. The fountain went on speaking in the courtyard. When the stars came out, they went down to the new rooms. Judar’s mother chose a chamber with a window over the garden. His brothers took rooms of their own. Judar stood a moment in the hall and listened to the quiet of a house that had not existed at dawn. Then he lay down in a bed that Al-Ra’ad’s helpers had made ready. The palace held the warmth of the day. Somewhere a door settled on its hinges. Judar thought of Abd al-Samad, and of the ring, and of the jinni who could raise a golden house between supper and dawn. He closed his eyes. The night was calm. The palace stood. Morning would come, and the gold would still be there, and his mother would wake in a room with a whole roof over her head. A gift is safest when it is used for kindness. Remember the leaking roof, and do not grow proud of a palace raised in one night.",
+  "roles": {
+    "friend": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-5%",
+      "pitch": "-4Hz"
+    },
+    "jinni": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-5%",
+      "pitch": "-14Hz"
+    },
+    "judar": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-5%",
+      "pitch": "+0Hz"
+    },
+    "moral": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-15%",
+      "pitch": "-30Hz"
+    },
+    "mother": {
+      "voice": "en-GB-SoniaNeural",
+      "rate": "-5%",
+      "pitch": "-2Hz"
+    },
+    "narrator": {
+      "voice": "en-GB-SoniaNeural",
+      "rate": "-5%",
+      "pitch": "+0Hz"
+    }
+  },
+  "paragraphs": [
+    {
+      "text": "After many journeys, Judar came home to Cairo with a gift from his friend Abd al-Samad. The gift was a seal-ring. It looked small and plain, the sort of ring a careful man might wear without anyone noticing. Abd al-Samad had told him the truth of it before they parted.",
+      "startChar": 0,
+      "endChar": 269,
+      "startMs": 102,
+      "endMs": 18652,
+      "words": [
+        {
+          "text": "After",
+          "startMs": 102,
+          "endMs": 472,
+          "role": "narrator"
+        },
+        {
+          "text": "many",
+          "startMs": 485,
+          "endMs": 761,
+          "role": "narrator"
+        },
+        {
+          "text": "journeys",
+          "startMs": 774,
+          "endMs": 1367,
+          "role": "narrator"
+        },
+        {
+          "text": "Judar",
+          "startMs": 1591,
+          "endMs": 1999,
+          "role": "narrator"
+        },
+        {
+          "text": "came",
+          "startMs": 2012,
+          "endMs": 2302,
+          "role": "narrator"
+        },
+        {
+          "text": "home",
+          "startMs": 2316,
+          "endMs": 2592,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 2605,
+          "endMs": 2737,
+          "role": "narrator"
+        },
+        {
+          "text": "Cairo",
+          "startMs": 2750,
+          "endMs": 3304,
+          "role": "narrator"
+        },
+        {
+          "text": "with",
+          "startMs": 3317,
+          "endMs": 3514,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 3527,
+          "endMs": 3606,
+          "role": "narrator"
+        },
+        {
+          "text": "gift",
+          "startMs": 3619,
+          "endMs": 3935,
+          "role": "narrator"
+        },
+        {
+          "text": "from",
+          "startMs": 3948,
+          "endMs": 4120,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 4133,
+          "endMs": 4304,
+          "role": "narrator"
+        },
+        {
+          "text": "friend",
+          "startMs": 4318,
+          "endMs": 4673,
+          "role": "narrator"
+        },
+        {
+          "text": "Abd",
+          "startMs": 4686,
+          "endMs": 4950,
+          "role": "narrator"
+        },
+        {
+          "text": "al-Samad",
+          "startMs": 4963,
+          "endMs": 5661,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 6572,
+          "endMs": 6731,
+          "role": "narrator"
+        },
+        {
+          "text": "gift",
+          "startMs": 6744,
+          "endMs": 7113,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 7126,
+          "endMs": 7271,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 7284,
+          "endMs": 7350,
+          "role": "narrator"
+        },
+        {
+          "text": "seal-ring",
+          "startMs": 7363,
+          "endMs": 8048,
+          "role": "narrator"
+        },
+        {
+          "text": "It",
+          "startMs": 8970,
+          "endMs": 9115,
+          "role": "narrator"
+        },
+        {
+          "text": "looked",
+          "startMs": 9128,
+          "endMs": 9405,
+          "role": "narrator"
+        },
+        {
+          "text": "small",
+          "startMs": 9418,
+          "endMs": 9800,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 9813,
+          "endMs": 9918,
+          "role": "narrator"
+        },
+        {
+          "text": "plain",
+          "startMs": 9932,
+          "endMs": 10380,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 10590,
+          "endMs": 10696,
+          "role": "narrator"
+        },
+        {
+          "text": "sort",
+          "startMs": 10709,
+          "endMs": 11025,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 11038,
+          "endMs": 11157,
+          "role": "narrator"
+        },
+        {
+          "text": "ring",
+          "startMs": 11170,
+          "endMs": 11355,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 11368,
+          "endMs": 11434,
+          "role": "narrator"
+        },
+        {
+          "text": "careful",
+          "startMs": 11447,
+          "endMs": 11934,
+          "role": "narrator"
+        },
+        {
+          "text": "man",
+          "startMs": 11947,
+          "endMs": 12224,
+          "role": "narrator"
+        },
+        {
+          "text": "might",
+          "startMs": 12237,
+          "endMs": 12487,
+          "role": "narrator"
+        },
+        {
+          "text": "wear",
+          "startMs": 12500,
+          "endMs": 12698,
+          "role": "narrator"
+        },
+        {
+          "text": "without",
+          "startMs": 12711,
+          "endMs": 13146,
+          "role": "narrator"
+        },
+        {
+          "text": "anyone",
+          "startMs": 13159,
+          "endMs": 13554,
+          "role": "narrator"
+        },
+        {
+          "text": "noticing",
+          "startMs": 13567,
+          "endMs": 14279,
+          "role": "narrator"
+        },
+        {
+          "text": "Abd",
+          "startMs": 15201,
+          "endMs": 15503,
+          "role": "narrator"
+        },
+        {
+          "text": "al-Samad",
+          "startMs": 15517,
+          "endMs": 16123,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 16136,
+          "endMs": 16307,
+          "role": "narrator"
+        },
+        {
+          "text": "told",
+          "startMs": 16320,
+          "endMs": 16611,
+          "role": "narrator"
+        },
+        {
+          "text": "him",
+          "startMs": 16624,
+          "endMs": 16769,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 16782,
+          "endMs": 16887,
+          "role": "narrator"
+        },
+        {
+          "text": "truth",
+          "startMs": 16900,
+          "endMs": 17229,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 17242,
+          "endMs": 17348,
+          "role": "narrator"
+        },
+        {
+          "text": "it",
+          "startMs": 17362,
+          "endMs": 17520,
+          "role": "narrator"
+        },
+        {
+          "text": "before",
+          "startMs": 17533,
+          "endMs": 17875,
+          "role": "narrator"
+        },
+        {
+          "text": "they",
+          "startMs": 17888,
+          "endMs": 18006,
+          "role": "narrator"
+        },
+        {
+          "text": "parted",
+          "startMs": 18020,
+          "endMs": 18652,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "“This ring has a servant,” he said. “His name is Al-Ra’ad al-Kasif. Rub the ring, and he will come. Ask him for what you need, and he will do it. Keep the ring safe, and do not boast of it in the market.”",
+      "startChar": 270,
+      "endChar": 470,
+      "startMs": 19661,
+      "endMs": 35909,
+      "words": [
+        {
+          "text": "This",
+          "startMs": 19661,
+          "endMs": 19874,
+          "role": "friend"
+        },
+        {
+          "text": "ring",
+          "startMs": 19887,
+          "endMs": 20126,
+          "role": "friend"
+        },
+        {
+          "text": "has",
+          "startMs": 20139,
+          "endMs": 20312,
+          "role": "friend"
+        },
+        {
+          "text": "a",
+          "startMs": 20325,
+          "endMs": 20392,
+          "role": "friend"
+        },
+        {
+          "text": "servant",
+          "startMs": 20405,
+          "endMs": 21015,
+          "role": "friend"
+        },
+        {
+          "text": "he",
+          "startMs": 22059,
+          "endMs": 22219,
+          "role": "narrator"
+        },
+        {
+          "text": "said",
+          "startMs": 22232,
+          "endMs": 22658,
+          "role": "narrator"
+        },
+        {
+          "text": "His",
+          "startMs": 23952,
+          "endMs": 24203,
+          "role": "friend"
+        },
+        {
+          "text": "name",
+          "startMs": 24216,
+          "endMs": 24532,
+          "role": "friend"
+        },
+        {
+          "text": "is",
+          "startMs": 24545,
+          "endMs": 24677,
+          "role": "friend"
+        },
+        {
+          "text": "Al-Ra’ad",
+          "startMs": 24690,
+          "endMs": 25217,
+          "role": "friend"
+        },
+        {
+          "text": "al-Kasif",
+          "startMs": 25230,
+          "endMs": 26048,
+          "role": "friend"
+        },
+        {
+          "text": "Rub",
+          "startMs": 26960,
+          "endMs": 27224,
+          "role": "friend"
+        },
+        {
+          "text": "the",
+          "startMs": 27237,
+          "endMs": 27342,
+          "role": "friend"
+        },
+        {
+          "text": "ring",
+          "startMs": 27356,
+          "endMs": 27671,
+          "role": "friend"
+        },
+        {
+          "text": "and",
+          "startMs": 27896,
+          "endMs": 27975,
+          "role": "friend"
+        },
+        {
+          "text": "he",
+          "startMs": 27988,
+          "endMs": 28120,
+          "role": "friend"
+        },
+        {
+          "text": "will",
+          "startMs": 28133,
+          "endMs": 28305,
+          "role": "friend"
+        },
+        {
+          "text": "come",
+          "startMs": 28318,
+          "endMs": 28713,
+          "role": "friend"
+        },
+        {
+          "text": "Ask",
+          "startMs": 29623,
+          "endMs": 29899,
+          "role": "friend"
+        },
+        {
+          "text": "him",
+          "startMs": 29912,
+          "endMs": 30044,
+          "role": "friend"
+        },
+        {
+          "text": "for",
+          "startMs": 30058,
+          "endMs": 30163,
+          "role": "friend"
+        },
+        {
+          "text": "what",
+          "startMs": 30176,
+          "endMs": 30374,
+          "role": "friend"
+        },
+        {
+          "text": "you",
+          "startMs": 30387,
+          "endMs": 30505,
+          "role": "friend"
+        },
+        {
+          "text": "need",
+          "startMs": 30518,
+          "endMs": 30835,
+          "role": "friend"
+        },
+        {
+          "text": "and",
+          "startMs": 31033,
+          "endMs": 31111,
+          "role": "friend"
+        },
+        {
+          "text": "he",
+          "startMs": 31125,
+          "endMs": 31270,
+          "role": "friend"
+        },
+        {
+          "text": "will",
+          "startMs": 31284,
+          "endMs": 31455,
+          "role": "friend"
+        },
+        {
+          "text": "do",
+          "startMs": 31468,
+          "endMs": 31652,
+          "role": "friend"
+        },
+        {
+          "text": "it",
+          "startMs": 31665,
+          "endMs": 31929,
+          "role": "friend"
+        },
+        {
+          "text": "Keep",
+          "startMs": 32838,
+          "endMs": 33089,
+          "role": "friend"
+        },
+        {
+          "text": "the",
+          "startMs": 33102,
+          "endMs": 33194,
+          "role": "friend"
+        },
+        {
+          "text": "ring",
+          "startMs": 33208,
+          "endMs": 33458,
+          "role": "friend"
+        },
+        {
+          "text": "safe",
+          "startMs": 33471,
+          "endMs": 33840,
+          "role": "friend"
+        },
+        {
+          "text": "and",
+          "startMs": 34064,
+          "endMs": 34156,
+          "role": "friend"
+        },
+        {
+          "text": "do",
+          "startMs": 34169,
+          "endMs": 34315,
+          "role": "friend"
+        },
+        {
+          "text": "not",
+          "startMs": 34328,
+          "endMs": 34552,
+          "role": "friend"
+        },
+        {
+          "text": "boast",
+          "startMs": 34565,
+          "endMs": 34882,
+          "role": "friend"
+        },
+        {
+          "text": "of",
+          "startMs": 34895,
+          "endMs": 34974,
+          "role": "friend"
+        },
+        {
+          "text": "it",
+          "startMs": 34987,
+          "endMs": 35118,
+          "role": "friend"
+        },
+        {
+          "text": "in",
+          "startMs": 35132,
+          "endMs": 35224,
+          "role": "friend"
+        },
+        {
+          "text": "the",
+          "startMs": 35237,
+          "endMs": 35329,
+          "role": "friend"
+        },
+        {
+          "text": "market",
+          "startMs": 35342,
+          "endMs": 35909,
+          "role": "friend"
+        }
+      ]
+    },
+    {
+      "text": "Judar thanked him and set out for home. When he wished to travel quickly, he rubbed the ring. Al-Ra’ad appeared, tall and calm, and carried him through the air. By midnight Judar stood in the courtyard of his mother’s house.",
+      "startChar": 471,
+      "endChar": 695,
+      "startMs": 36934,
+      "endMs": 52339,
+      "words": [
+        {
+          "text": "Judar",
+          "startMs": 36934,
+          "endMs": 37304,
+          "role": "narrator"
+        },
+        {
+          "text": "thanked",
+          "startMs": 37317,
+          "endMs": 37685,
+          "role": "narrator"
+        },
+        {
+          "text": "him",
+          "startMs": 37698,
+          "endMs": 37856,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 37869,
+          "endMs": 37989,
+          "role": "narrator"
+        },
+        {
+          "text": "set",
+          "startMs": 38002,
+          "endMs": 38278,
+          "role": "narrator"
+        },
+        {
+          "text": "out",
+          "startMs": 38291,
+          "endMs": 38476,
+          "role": "narrator"
+        },
+        {
+          "text": "for",
+          "startMs": 38489,
+          "endMs": 38594,
+          "role": "narrator"
+        },
+        {
+          "text": "home",
+          "startMs": 38607,
+          "endMs": 39082,
+          "role": "narrator"
+        },
+        {
+          "text": "When",
+          "startMs": 40007,
+          "endMs": 40231,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 40244,
+          "endMs": 40376,
+          "role": "narrator"
+        },
+        {
+          "text": "wished",
+          "startMs": 40389,
+          "endMs": 40665,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 40679,
+          "endMs": 40771,
+          "role": "narrator"
+        },
+        {
+          "text": "travel",
+          "startMs": 40784,
+          "endMs": 41193,
+          "role": "narrator"
+        },
+        {
+          "text": "quickly",
+          "startMs": 41206,
+          "endMs": 41733,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 42036,
+          "endMs": 42141,
+          "role": "narrator"
+        },
+        {
+          "text": "rubbed",
+          "startMs": 42154,
+          "endMs": 42497,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 42511,
+          "endMs": 42603,
+          "role": "narrator"
+        },
+        {
+          "text": "ring",
+          "startMs": 42616,
+          "endMs": 43011,
+          "role": "narrator"
+        },
+        {
+          "text": "Al-Ra’ad",
+          "startMs": 43919,
+          "endMs": 44513,
+          "role": "narrator"
+        },
+        {
+          "text": "appeared",
+          "startMs": 44526,
+          "endMs": 45014,
+          "role": "narrator"
+        },
+        {
+          "text": "tall",
+          "startMs": 45211,
+          "endMs": 45554,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 45567,
+          "endMs": 45672,
+          "role": "narrator"
+        },
+        {
+          "text": "calm",
+          "startMs": 45686,
+          "endMs": 46159,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 46410,
+          "endMs": 46529,
+          "role": "narrator"
+        },
+        {
+          "text": "carried",
+          "startMs": 46542,
+          "endMs": 46924,
+          "role": "narrator"
+        },
+        {
+          "text": "him",
+          "startMs": 46938,
+          "endMs": 47109,
+          "role": "narrator"
+        },
+        {
+          "text": "through",
+          "startMs": 47122,
+          "endMs": 47372,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 47385,
+          "endMs": 47543,
+          "role": "narrator"
+        },
+        {
+          "text": "air",
+          "startMs": 47556,
+          "endMs": 47886,
+          "role": "narrator"
+        },
+        {
+          "text": "By",
+          "startMs": 48808,
+          "endMs": 48953,
+          "role": "narrator"
+        },
+        {
+          "text": "midnight",
+          "startMs": 48966,
+          "endMs": 49506,
+          "role": "narrator"
+        },
+        {
+          "text": "Judar",
+          "startMs": 49520,
+          "endMs": 49955,
+          "role": "narrator"
+        },
+        {
+          "text": "stood",
+          "startMs": 49968,
+          "endMs": 50284,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 50297,
+          "endMs": 50389,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 50402,
+          "endMs": 50494,
+          "role": "narrator"
+        },
+        {
+          "text": "courtyard",
+          "startMs": 50507,
+          "endMs": 51074,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 51087,
+          "endMs": 51193,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 51206,
+          "endMs": 51377,
+          "role": "narrator"
+        },
+        {
+          "text": "mother’s",
+          "startMs": 51390,
+          "endMs": 51786,
+          "role": "narrator"
+        },
+        {
+          "text": "house",
+          "startMs": 51799,
+          "endMs": 52339,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "His mother ran out when she heard his step. She held him and wept a little, because she had missed him. Then she told him the news of the house. His two brothers, Sálim and Salím, had fallen on hard times and were staying with her. The rooms were small. The roof leaked in one corner. There was food enough, but there was no room for a returned son and two grown brothers and a mother who liked a quiet corner for her sewing.",
+      "startChar": 696,
+      "endChar": 1121,
+      "startMs": 53372,
+      "endMs": 82804,
+      "words": [
+        {
+          "text": "His",
+          "startMs": 53372,
+          "endMs": 53556,
+          "role": "narrator"
+        },
+        {
+          "text": "mother",
+          "startMs": 53570,
+          "endMs": 53885,
+          "role": "narrator"
+        },
+        {
+          "text": "ran",
+          "startMs": 53898,
+          "endMs": 54163,
+          "role": "narrator"
+        },
+        {
+          "text": "out",
+          "startMs": 54176,
+          "endMs": 54478,
+          "role": "narrator"
+        },
+        {
+          "text": "when",
+          "startMs": 54492,
+          "endMs": 54649,
+          "role": "narrator"
+        },
+        {
+          "text": "she",
+          "startMs": 54663,
+          "endMs": 54834,
+          "role": "narrator"
+        },
+        {
+          "text": "heard",
+          "startMs": 54847,
+          "endMs": 55123,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 55136,
+          "endMs": 55307,
+          "role": "narrator"
+        },
+        {
+          "text": "step",
+          "startMs": 55321,
+          "endMs": 55769,
+          "role": "narrator"
+        },
+        {
+          "text": "She",
+          "startMs": 56679,
+          "endMs": 56891,
+          "role": "narrator"
+        },
+        {
+          "text": "held",
+          "startMs": 56904,
+          "endMs": 57167,
+          "role": "narrator"
+        },
+        {
+          "text": "him",
+          "startMs": 57180,
+          "endMs": 57325,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 57338,
+          "endMs": 57444,
+          "role": "narrator"
+        },
+        {
+          "text": "wept",
+          "startMs": 57457,
+          "endMs": 57759,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 57773,
+          "endMs": 57825,
+          "role": "narrator"
+        },
+        {
+          "text": "little",
+          "startMs": 57838,
+          "endMs": 58313,
+          "role": "narrator"
+        },
+        {
+          "text": "because",
+          "startMs": 58576,
+          "endMs": 58892,
+          "role": "narrator"
+        },
+        {
+          "text": "she",
+          "startMs": 58905,
+          "endMs": 59050,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 59063,
+          "endMs": 59234,
+          "role": "narrator"
+        },
+        {
+          "text": "missed",
+          "startMs": 59247,
+          "endMs": 59511,
+          "role": "narrator"
+        },
+        {
+          "text": "him",
+          "startMs": 59525,
+          "endMs": 59840,
+          "role": "narrator"
+        },
+        {
+          "text": "Then",
+          "startMs": 60748,
+          "endMs": 60973,
+          "role": "narrator"
+        },
+        {
+          "text": "she",
+          "startMs": 60986,
+          "endMs": 61157,
+          "role": "narrator"
+        },
+        {
+          "text": "told",
+          "startMs": 61170,
+          "endMs": 61473,
+          "role": "narrator"
+        },
+        {
+          "text": "him",
+          "startMs": 61486,
+          "endMs": 61618,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 61631,
+          "endMs": 61749,
+          "role": "narrator"
+        },
+        {
+          "text": "news",
+          "startMs": 61762,
+          "endMs": 62091,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 62104,
+          "endMs": 62210,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 62223,
+          "endMs": 62290,
+          "role": "narrator"
+        },
+        {
+          "text": "house",
+          "startMs": 62303,
+          "endMs": 62882,
+          "role": "narrator"
+        },
+        {
+          "text": "His",
+          "startMs": 63804,
+          "endMs": 64014,
+          "role": "narrator"
+        },
+        {
+          "text": "two",
+          "startMs": 64028,
+          "endMs": 64278,
+          "role": "narrator"
+        },
+        {
+          "text": "brothers",
+          "startMs": 64291,
+          "endMs": 64817,
+          "role": "narrator"
+        },
+        {
+          "text": "Sálim",
+          "startMs": 64949,
+          "endMs": 65463,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 65581,
+          "endMs": 65700,
+          "role": "narrator"
+        },
+        {
+          "text": "Salím",
+          "startMs": 65713,
+          "endMs": 66252,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 66477,
+          "endMs": 66635,
+          "role": "narrator"
+        },
+        {
+          "text": "fallen",
+          "startMs": 66648,
+          "endMs": 67082,
+          "role": "narrator"
+        },
+        {
+          "text": "on",
+          "startMs": 67095,
+          "endMs": 67227,
+          "role": "narrator"
+        },
+        {
+          "text": "hard",
+          "startMs": 67240,
+          "endMs": 67556,
+          "role": "narrator"
+        },
+        {
+          "text": "times",
+          "startMs": 67569,
+          "endMs": 68030,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 68044,
+          "endMs": 68149,
+          "role": "narrator"
+        },
+        {
+          "text": "were",
+          "startMs": 68162,
+          "endMs": 68254,
+          "role": "narrator"
+        },
+        {
+          "text": "staying",
+          "startMs": 68267,
+          "endMs": 68702,
+          "role": "narrator"
+        },
+        {
+          "text": "with",
+          "startMs": 68715,
+          "endMs": 68833,
+          "role": "narrator"
+        },
+        {
+          "text": "her",
+          "startMs": 68846,
+          "endMs": 69216,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 70124,
+          "endMs": 70268,
+          "role": "narrator"
+        },
+        {
+          "text": "rooms",
+          "startMs": 70282,
+          "endMs": 70638,
+          "role": "narrator"
+        },
+        {
+          "text": "were",
+          "startMs": 70651,
+          "endMs": 70743,
+          "role": "narrator"
+        },
+        {
+          "text": "small",
+          "startMs": 70756,
+          "endMs": 71309,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 72218,
+          "endMs": 72376,
+          "role": "narrator"
+        },
+        {
+          "text": "roof",
+          "startMs": 72389,
+          "endMs": 72731,
+          "role": "narrator"
+        },
+        {
+          "text": "leaked",
+          "startMs": 72744,
+          "endMs": 73152,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 73165,
+          "endMs": 73336,
+          "role": "narrator"
+        },
+        {
+          "text": "one",
+          "startMs": 73350,
+          "endMs": 73600,
+          "role": "narrator"
+        },
+        {
+          "text": "corner",
+          "startMs": 73613,
+          "endMs": 74153,
+          "role": "narrator"
+        },
+        {
+          "text": "There",
+          "startMs": 75062,
+          "endMs": 75220,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 75233,
+          "endMs": 75430,
+          "role": "narrator"
+        },
+        {
+          "text": "food",
+          "startMs": 75443,
+          "endMs": 75707,
+          "role": "narrator"
+        },
+        {
+          "text": "enough",
+          "startMs": 75720,
+          "endMs": 76208,
+          "role": "narrator"
+        },
+        {
+          "text": "but",
+          "startMs": 76471,
+          "endMs": 76629,
+          "role": "narrator"
+        },
+        {
+          "text": "there",
+          "startMs": 76642,
+          "endMs": 76747,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 76760,
+          "endMs": 76971,
+          "role": "narrator"
+        },
+        {
+          "text": "no",
+          "startMs": 76984,
+          "endMs": 77234,
+          "role": "narrator"
+        },
+        {
+          "text": "room",
+          "startMs": 77247,
+          "endMs": 77551,
+          "role": "narrator"
+        },
+        {
+          "text": "for",
+          "startMs": 77564,
+          "endMs": 77695,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 77709,
+          "endMs": 77774,
+          "role": "narrator"
+        },
+        {
+          "text": "returned",
+          "startMs": 77788,
+          "endMs": 78248,
+          "role": "narrator"
+        },
+        {
+          "text": "son",
+          "startMs": 78261,
+          "endMs": 78603,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 78616,
+          "endMs": 78748,
+          "role": "narrator"
+        },
+        {
+          "text": "two",
+          "startMs": 78761,
+          "endMs": 78999,
+          "role": "narrator"
+        },
+        {
+          "text": "grown",
+          "startMs": 79012,
+          "endMs": 79341,
+          "role": "narrator"
+        },
+        {
+          "text": "brothers",
+          "startMs": 79354,
+          "endMs": 79867,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 79881,
+          "endMs": 80052,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 80065,
+          "endMs": 80131,
+          "role": "narrator"
+        },
+        {
+          "text": "mother",
+          "startMs": 80144,
+          "endMs": 80500,
+          "role": "narrator"
+        },
+        {
+          "text": "who",
+          "startMs": 80513,
+          "endMs": 80671,
+          "role": "narrator"
+        },
+        {
+          "text": "liked",
+          "startMs": 80684,
+          "endMs": 80974,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 80987,
+          "endMs": 81053,
+          "role": "narrator"
+        },
+        {
+          "text": "quiet",
+          "startMs": 81066,
+          "endMs": 81539,
+          "role": "narrator"
+        },
+        {
+          "text": "corner",
+          "startMs": 81553,
+          "endMs": 81975,
+          "role": "narrator"
+        },
+        {
+          "text": "for",
+          "startMs": 81988,
+          "endMs": 82093,
+          "role": "narrator"
+        },
+        {
+          "text": "her",
+          "startMs": 82106,
+          "endMs": 82251,
+          "role": "narrator"
+        },
+        {
+          "text": "sewing",
+          "startMs": 82264,
+          "endMs": 82804,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "Judar greeted his brothers kindly. They were ashamed of old quarrels, and he told them the quarrels could rest. “We will begin again,” he said. “Tonight we eat together. Tomorrow we will see what the day brings.”",
+      "startChar": 1122,
+      "endChar": 1330,
+      "startMs": 83826,
+      "endMs": 100425,
+      "words": [
+        {
+          "text": "Judar",
+          "startMs": 83826,
+          "endMs": 84182,
+          "role": "narrator"
+        },
+        {
+          "text": "greeted",
+          "startMs": 84196,
+          "endMs": 84631,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 84644,
+          "endMs": 84816,
+          "role": "narrator"
+        },
+        {
+          "text": "brothers",
+          "startMs": 84829,
+          "endMs": 85185,
+          "role": "narrator"
+        },
+        {
+          "text": "kindly",
+          "startMs": 85199,
+          "endMs": 85832,
+          "role": "narrator"
+        },
+        {
+          "text": "They",
+          "startMs": 86758,
+          "endMs": 86890,
+          "role": "narrator"
+        },
+        {
+          "text": "were",
+          "startMs": 86904,
+          "endMs": 87061,
+          "role": "narrator"
+        },
+        {
+          "text": "ashamed",
+          "startMs": 87075,
+          "endMs": 87549,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 87562,
+          "endMs": 87682,
+          "role": "narrator"
+        },
+        {
+          "text": "old",
+          "startMs": 87695,
+          "endMs": 87945,
+          "role": "narrator"
+        },
+        {
+          "text": "quarrels",
+          "startMs": 87958,
+          "endMs": 88592,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 88790,
+          "endMs": 88909,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 88922,
+          "endMs": 89040,
+          "role": "narrator"
+        },
+        {
+          "text": "told",
+          "startMs": 89053,
+          "endMs": 89383,
+          "role": "narrator"
+        },
+        {
+          "text": "them",
+          "startMs": 89396,
+          "endMs": 89542,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 89555,
+          "endMs": 89661,
+          "role": "narrator"
+        },
+        {
+          "text": "quarrels",
+          "startMs": 89674,
+          "endMs": 90202,
+          "role": "narrator"
+        },
+        {
+          "text": "could",
+          "startMs": 90215,
+          "endMs": 90386,
+          "role": "narrator"
+        },
+        {
+          "text": "rest",
+          "startMs": 90399,
+          "endMs": 90915,
+          "role": "narrator"
+        },
+        {
+          "text": "We",
+          "startMs": 91937,
+          "endMs": 92110,
+          "role": "judar"
+        },
+        {
+          "text": "will",
+          "startMs": 92123,
+          "endMs": 92323,
+          "role": "judar"
+        },
+        {
+          "text": "begin",
+          "startMs": 92336,
+          "endMs": 92628,
+          "role": "judar"
+        },
+        {
+          "text": "again",
+          "startMs": 92642,
+          "endMs": 93120,
+          "role": "judar"
+        },
+        {
+          "text": "he",
+          "startMs": 94143,
+          "endMs": 94303,
+          "role": "narrator"
+        },
+        {
+          "text": "said",
+          "startMs": 94316,
+          "endMs": 94742,
+          "role": "narrator"
+        },
+        {
+          "text": "Tonight",
+          "startMs": 96036,
+          "endMs": 96446,
+          "role": "judar"
+        },
+        {
+          "text": "we",
+          "startMs": 96459,
+          "endMs": 96605,
+          "role": "judar"
+        },
+        {
+          "text": "eat",
+          "startMs": 96618,
+          "endMs": 96803,
+          "role": "judar"
+        },
+        {
+          "text": "together",
+          "startMs": 96816,
+          "endMs": 97345,
+          "role": "judar"
+        },
+        {
+          "text": "Tomorrow",
+          "startMs": 98258,
+          "endMs": 98668,
+          "role": "judar"
+        },
+        {
+          "text": "we",
+          "startMs": 98681,
+          "endMs": 98840,
+          "role": "judar"
+        },
+        {
+          "text": "will",
+          "startMs": 98853,
+          "endMs": 99039,
+          "role": "judar"
+        },
+        {
+          "text": "see",
+          "startMs": 99052,
+          "endMs": 99290,
+          "role": "judar"
+        },
+        {
+          "text": "what",
+          "startMs": 99303,
+          "endMs": 99500,
+          "role": "judar"
+        },
+        {
+          "text": "the",
+          "startMs": 99514,
+          "endMs": 99620,
+          "role": "judar"
+        },
+        {
+          "text": "day",
+          "startMs": 99633,
+          "endMs": 99831,
+          "role": "judar"
+        },
+        {
+          "text": "brings",
+          "startMs": 99844,
+          "endMs": 100425,
+          "role": "judar"
+        }
+      ]
+    },
+    {
+      "text": "His mother cooked what she had. They sat on mats and shared the meal. After supper Judar took the ring from his finger and looked at it in the lamplight. He thought of the leaking roof, and of his mother carrying water, and of the narrow beds.",
+      "startChar": 1331,
+      "endChar": 1574,
+      "startMs": 101458,
+      "endMs": 117534,
+      "words": [
+        {
+          "text": "His",
+          "startMs": 101458,
+          "endMs": 101656,
+          "role": "narrator"
+        },
+        {
+          "text": "mother",
+          "startMs": 101669,
+          "endMs": 101972,
+          "role": "narrator"
+        },
+        {
+          "text": "cooked",
+          "startMs": 101985,
+          "endMs": 102341,
+          "role": "narrator"
+        },
+        {
+          "text": "what",
+          "startMs": 102354,
+          "endMs": 102539,
+          "role": "narrator"
+        },
+        {
+          "text": "she",
+          "startMs": 102552,
+          "endMs": 102736,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 102750,
+          "endMs": 103144,
+          "role": "narrator"
+        },
+        {
+          "text": "They",
+          "startMs": 104056,
+          "endMs": 104202,
+          "role": "narrator"
+        },
+        {
+          "text": "sat",
+          "startMs": 104215,
+          "endMs": 104517,
+          "role": "narrator"
+        },
+        {
+          "text": "on",
+          "startMs": 104531,
+          "endMs": 104662,
+          "role": "narrator"
+        },
+        {
+          "text": "mats",
+          "startMs": 104675,
+          "endMs": 105032,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 105045,
+          "endMs": 105163,
+          "role": "narrator"
+        },
+        {
+          "text": "shared",
+          "startMs": 105176,
+          "endMs": 105532,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 105545,
+          "endMs": 105651,
+          "role": "narrator"
+        },
+        {
+          "text": "meal",
+          "startMs": 105664,
+          "endMs": 106112,
+          "role": "narrator"
+        },
+        {
+          "text": "After",
+          "startMs": 107020,
+          "endMs": 107416,
+          "role": "narrator"
+        },
+        {
+          "text": "supper",
+          "startMs": 107429,
+          "endMs": 107798,
+          "role": "narrator"
+        },
+        {
+          "text": "Judar",
+          "startMs": 107811,
+          "endMs": 108193,
+          "role": "narrator"
+        },
+        {
+          "text": "took",
+          "startMs": 108207,
+          "endMs": 108443,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 108457,
+          "endMs": 108562,
+          "role": "narrator"
+        },
+        {
+          "text": "ring",
+          "startMs": 108575,
+          "endMs": 108852,
+          "role": "narrator"
+        },
+        {
+          "text": "from",
+          "startMs": 108866,
+          "endMs": 109037,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 109050,
+          "endMs": 109247,
+          "role": "narrator"
+        },
+        {
+          "text": "finger",
+          "startMs": 109260,
+          "endMs": 109682,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 109695,
+          "endMs": 109866,
+          "role": "narrator"
+        },
+        {
+          "text": "looked",
+          "startMs": 109880,
+          "endMs": 110195,
+          "role": "narrator"
+        },
+        {
+          "text": "at",
+          "startMs": 110209,
+          "endMs": 110315,
+          "role": "narrator"
+        },
+        {
+          "text": "it",
+          "startMs": 110328,
+          "endMs": 110460,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 110473,
+          "endMs": 110565,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 110578,
+          "endMs": 110670,
+          "role": "narrator"
+        },
+        {
+          "text": "lamplight",
+          "startMs": 110683,
+          "endMs": 111434,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 112343,
+          "endMs": 112501,
+          "role": "narrator"
+        },
+        {
+          "text": "thought",
+          "startMs": 112514,
+          "endMs": 112778,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 112792,
+          "endMs": 112897,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 112910,
+          "endMs": 113002,
+          "role": "narrator"
+        },
+        {
+          "text": "leaking",
+          "startMs": 113015,
+          "endMs": 113424,
+          "role": "narrator"
+        },
+        {
+          "text": "roof",
+          "startMs": 113437,
+          "endMs": 113858,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 114108,
+          "endMs": 114267,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 114280,
+          "endMs": 114386,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 114399,
+          "endMs": 114570,
+          "role": "narrator"
+        },
+        {
+          "text": "mother",
+          "startMs": 114583,
+          "endMs": 114886,
+          "role": "narrator"
+        },
+        {
+          "text": "carrying",
+          "startMs": 114899,
+          "endMs": 115439,
+          "role": "narrator"
+        },
+        {
+          "text": "water",
+          "startMs": 115452,
+          "endMs": 115874,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 116125,
+          "endMs": 116282,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 116296,
+          "endMs": 116414,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 116427,
+          "endMs": 116547,
+          "role": "narrator"
+        },
+        {
+          "text": "narrow",
+          "startMs": 116560,
+          "endMs": 116954,
+          "role": "narrator"
+        },
+        {
+          "text": "beds",
+          "startMs": 116968,
+          "endMs": 117534,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "“I have a better plan than waiting for tomorrow,” he said.",
+      "startChar": 1575,
+      "endChar": 1631,
+      "startMs": 118569,
+      "endMs": 122478,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 118569,
+          "endMs": 118688,
+          "role": "judar"
+        },
+        {
+          "text": "have",
+          "startMs": 118702,
+          "endMs": 118861,
+          "role": "judar"
+        },
+        {
+          "text": "a",
+          "startMs": 118874,
+          "endMs": 118940,
+          "role": "judar"
+        },
+        {
+          "text": "better",
+          "startMs": 118953,
+          "endMs": 119257,
+          "role": "judar"
+        },
+        {
+          "text": "plan",
+          "startMs": 119271,
+          "endMs": 119575,
+          "role": "judar"
+        },
+        {
+          "text": "than",
+          "startMs": 119588,
+          "endMs": 119734,
+          "role": "judar"
+        },
+        {
+          "text": "waiting",
+          "startMs": 119748,
+          "endMs": 120145,
+          "role": "judar"
+        },
+        {
+          "text": "for",
+          "startMs": 120158,
+          "endMs": 120251,
+          "role": "judar"
+        },
+        {
+          "text": "tomorrow",
+          "startMs": 120264,
+          "endMs": 120834,
+          "role": "judar"
+        },
+        {
+          "text": "he",
+          "startMs": 121879,
+          "endMs": 122039,
+          "role": "narrator"
+        },
+        {
+          "text": "said",
+          "startMs": 122052,
+          "endMs": 122478,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "He rubbed the ring. At once Al-Ra’ad stood in the room, so tall that he had to bend his head under the beam. Judar’s brothers jumped up. His mother put a hand to her heart. Al-Ra’ad bowed.",
+      "startChar": 1632,
+      "endChar": 1820,
+      "startMs": 123772,
+      "endMs": 138414,
+      "words": [
+        {
+          "text": "He",
+          "startMs": 123772,
+          "endMs": 123943,
+          "role": "narrator"
+        },
+        {
+          "text": "rubbed",
+          "startMs": 123956,
+          "endMs": 124313,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 124326,
+          "endMs": 124431,
+          "role": "narrator"
+        },
+        {
+          "text": "ring",
+          "startMs": 124444,
+          "endMs": 124853,
+          "role": "narrator"
+        },
+        {
+          "text": "At",
+          "startMs": 125765,
+          "endMs": 125962,
+          "role": "narrator"
+        },
+        {
+          "text": "once",
+          "startMs": 125975,
+          "endMs": 126331,
+          "role": "narrator"
+        },
+        {
+          "text": "Al-Ra’ad",
+          "startMs": 126345,
+          "endMs": 126938,
+          "role": "narrator"
+        },
+        {
+          "text": "stood",
+          "startMs": 126951,
+          "endMs": 127280,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 127293,
+          "endMs": 127411,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 127425,
+          "endMs": 127503,
+          "role": "narrator"
+        },
+        {
+          "text": "room",
+          "startMs": 127517,
+          "endMs": 127926,
+          "role": "narrator"
+        },
+        {
+          "text": "so",
+          "startMs": 128202,
+          "endMs": 128426,
+          "role": "narrator"
+        },
+        {
+          "text": "tall",
+          "startMs": 128440,
+          "endMs": 128755,
+          "role": "narrator"
+        },
+        {
+          "text": "that",
+          "startMs": 128769,
+          "endMs": 128953,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 128966,
+          "endMs": 129112,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 129125,
+          "endMs": 129296,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 129309,
+          "endMs": 129414,
+          "role": "narrator"
+        },
+        {
+          "text": "bend",
+          "startMs": 129428,
+          "endMs": 129731,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 129744,
+          "endMs": 129915,
+          "role": "narrator"
+        },
+        {
+          "text": "head",
+          "startMs": 129929,
+          "endMs": 130165,
+          "role": "narrator"
+        },
+        {
+          "text": "under",
+          "startMs": 130179,
+          "endMs": 130415,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 130429,
+          "endMs": 130535,
+          "role": "narrator"
+        },
+        {
+          "text": "beam",
+          "startMs": 130548,
+          "endMs": 131008,
+          "role": "narrator"
+        },
+        {
+          "text": "Judar’s",
+          "startMs": 131918,
+          "endMs": 132366,
+          "role": "narrator"
+        },
+        {
+          "text": "brothers",
+          "startMs": 132379,
+          "endMs": 132788,
+          "role": "narrator"
+        },
+        {
+          "text": "jumped",
+          "startMs": 132801,
+          "endMs": 133156,
+          "role": "narrator"
+        },
+        {
+          "text": "up",
+          "startMs": 133169,
+          "endMs": 133499,
+          "role": "narrator"
+        },
+        {
+          "text": "His",
+          "startMs": 134408,
+          "endMs": 134606,
+          "role": "narrator"
+        },
+        {
+          "text": "mother",
+          "startMs": 134619,
+          "endMs": 134922,
+          "role": "narrator"
+        },
+        {
+          "text": "put",
+          "startMs": 134936,
+          "endMs": 135159,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 135172,
+          "endMs": 135225,
+          "role": "narrator"
+        },
+        {
+          "text": "hand",
+          "startMs": 135238,
+          "endMs": 135581,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 135594,
+          "endMs": 135687,
+          "role": "narrator"
+        },
+        {
+          "text": "her",
+          "startMs": 135700,
+          "endMs": 135844,
+          "role": "narrator"
+        },
+        {
+          "text": "heart",
+          "startMs": 135858,
+          "endMs": 136372,
+          "role": "narrator"
+        },
+        {
+          "text": "Al-Ra’ad",
+          "startMs": 137281,
+          "endMs": 137913,
+          "role": "narrator"
+        },
+        {
+          "text": "bowed",
+          "startMs": 137926,
+          "endMs": 138414,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "“Here I am,” he said. “Ask, and it shall be done.”",
+      "startChar": 1821,
+      "endChar": 1867,
+      "startMs": 139443,
+      "endMs": 144784,
+      "words": [
+        {
+          "text": "Here",
+          "startMs": 139443,
+          "endMs": 139670,
+          "role": "jinni"
+        },
+        {
+          "text": "I",
+          "startMs": 139683,
+          "endMs": 139843,
+          "role": "jinni"
+        },
+        {
+          "text": "am",
+          "startMs": 139856,
+          "endMs": 140242,
+          "role": "jinni"
+        },
+        {
+          "text": "he",
+          "startMs": 141337,
+          "endMs": 141497,
+          "role": "narrator"
+        },
+        {
+          "text": "said",
+          "startMs": 141510,
+          "endMs": 141936,
+          "role": "narrator"
+        },
+        {
+          "text": "Ask",
+          "startMs": 143231,
+          "endMs": 143616,
+          "role": "jinni"
+        },
+        {
+          "text": "and",
+          "startMs": 143828,
+          "endMs": 143908,
+          "role": "jinni"
+        },
+        {
+          "text": "it",
+          "startMs": 143921,
+          "endMs": 144014,
+          "role": "jinni"
+        },
+        {
+          "text": "shall",
+          "startMs": 144028,
+          "endMs": 144239,
+          "role": "jinni"
+        },
+        {
+          "text": "be",
+          "startMs": 144253,
+          "endMs": 144359,
+          "role": "jinni"
+        },
+        {
+          "text": "done",
+          "startMs": 144373,
+          "endMs": 144784,
+          "role": "jinni"
+        }
+      ]
+    },
+    {
+      "text": "Judar spoke clearly, so there could be no mistake. “I command you to build me a lofty palace this night. Overlay it with gold. Furnish it with fine furniture. Let the work be finished before dawn.”",
+      "startChar": 1868,
+      "endChar": 2063,
+      "startMs": 145821,
+      "endMs": 160628,
+      "words": [
+        {
+          "text": "Judar",
+          "startMs": 145821,
+          "endMs": 146164,
+          "role": "narrator"
+        },
+        {
+          "text": "spoke",
+          "startMs": 146177,
+          "endMs": 146601,
+          "role": "narrator"
+        },
+        {
+          "text": "clearly",
+          "startMs": 146615,
+          "endMs": 147156,
+          "role": "narrator"
+        },
+        {
+          "text": "so",
+          "startMs": 147354,
+          "endMs": 147540,
+          "role": "narrator"
+        },
+        {
+          "text": "there",
+          "startMs": 147554,
+          "endMs": 147685,
+          "role": "narrator"
+        },
+        {
+          "text": "could",
+          "startMs": 147699,
+          "endMs": 147923,
+          "role": "narrator"
+        },
+        {
+          "text": "be",
+          "startMs": 147936,
+          "endMs": 148082,
+          "role": "narrator"
+        },
+        {
+          "text": "no",
+          "startMs": 148095,
+          "endMs": 148334,
+          "role": "narrator"
+        },
+        {
+          "text": "mistake",
+          "startMs": 148347,
+          "endMs": 149034,
+          "role": "narrator"
+        },
+        {
+          "text": "I",
+          "startMs": 150066,
+          "endMs": 150198,
+          "role": "judar"
+        },
+        {
+          "text": "command",
+          "startMs": 150211,
+          "endMs": 150607,
+          "role": "judar"
+        },
+        {
+          "text": "you",
+          "startMs": 150620,
+          "endMs": 150699,
+          "role": "judar"
+        },
+        {
+          "text": "to",
+          "startMs": 150712,
+          "endMs": 150805,
+          "role": "judar"
+        },
+        {
+          "text": "build",
+          "startMs": 150818,
+          "endMs": 151081,
+          "role": "judar"
+        },
+        {
+          "text": "me",
+          "startMs": 151094,
+          "endMs": 151226,
+          "role": "judar"
+        },
+        {
+          "text": "a",
+          "startMs": 151239,
+          "endMs": 151293,
+          "role": "judar"
+        },
+        {
+          "text": "lofty",
+          "startMs": 151306,
+          "endMs": 151661,
+          "role": "judar"
+        },
+        {
+          "text": "palace",
+          "startMs": 151674,
+          "endMs": 152044,
+          "role": "judar"
+        },
+        {
+          "text": "this",
+          "startMs": 152057,
+          "endMs": 152267,
+          "role": "judar"
+        },
+        {
+          "text": "night",
+          "startMs": 152281,
+          "endMs": 152729,
+          "role": "judar"
+        },
+        {
+          "text": "Overlay",
+          "startMs": 153655,
+          "endMs": 154064,
+          "role": "judar"
+        },
+        {
+          "text": "it",
+          "startMs": 154077,
+          "endMs": 154208,
+          "role": "judar"
+        },
+        {
+          "text": "with",
+          "startMs": 154222,
+          "endMs": 154353,
+          "role": "judar"
+        },
+        {
+          "text": "gold",
+          "startMs": 154366,
+          "endMs": 154894,
+          "role": "judar"
+        },
+        {
+          "text": "Furnish",
+          "startMs": 155803,
+          "endMs": 156278,
+          "role": "judar"
+        },
+        {
+          "text": "it",
+          "startMs": 156291,
+          "endMs": 156410,
+          "role": "judar"
+        },
+        {
+          "text": "with",
+          "startMs": 156423,
+          "endMs": 156569,
+          "role": "judar"
+        },
+        {
+          "text": "fine",
+          "startMs": 156582,
+          "endMs": 156950,
+          "role": "judar"
+        },
+        {
+          "text": "furniture",
+          "startMs": 156963,
+          "endMs": 157636,
+          "role": "judar"
+        },
+        {
+          "text": "Let",
+          "startMs": 158558,
+          "endMs": 158770,
+          "role": "judar"
+        },
+        {
+          "text": "the",
+          "startMs": 158783,
+          "endMs": 158862,
+          "role": "judar"
+        },
+        {
+          "text": "work",
+          "startMs": 158875,
+          "endMs": 159178,
+          "role": "judar"
+        },
+        {
+          "text": "be",
+          "startMs": 159192,
+          "endMs": 159297,
+          "role": "judar"
+        },
+        {
+          "text": "finished",
+          "startMs": 159310,
+          "endMs": 159746,
+          "role": "judar"
+        },
+        {
+          "text": "before",
+          "startMs": 159759,
+          "endMs": 160127,
+          "role": "judar"
+        },
+        {
+          "text": "dawn",
+          "startMs": 160140,
+          "endMs": 160628,
+          "role": "judar"
+        }
+      ]
+    },
+    {
+      "text": "“Your bidding shall be obeyed,” said Al-Ra’ad, and he sank into the earth as if the floor were water.",
+      "startChar": 2064,
+      "endChar": 2163,
+      "startMs": 161657,
+      "endMs": 168133,
+      "words": [
+        {
+          "text": "Your",
+          "startMs": 161657,
+          "endMs": 161816,
+          "role": "jinni"
+        },
+        {
+          "text": "bidding",
+          "startMs": 161829,
+          "endMs": 162135,
+          "role": "jinni"
+        },
+        {
+          "text": "shall",
+          "startMs": 162148,
+          "endMs": 162347,
+          "role": "jinni"
+        },
+        {
+          "text": "be",
+          "startMs": 162361,
+          "endMs": 162493,
+          "role": "jinni"
+        },
+        {
+          "text": "obeyed",
+          "startMs": 162507,
+          "endMs": 163078,
+          "role": "jinni"
+        },
+        {
+          "text": "said",
+          "startMs": 164102,
+          "endMs": 164433,
+          "role": "narrator"
+        },
+        {
+          "text": "Al-Ra’ad",
+          "startMs": 164446,
+          "endMs": 165133,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 165358,
+          "endMs": 165490,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 165504,
+          "endMs": 165622,
+          "role": "narrator"
+        },
+        {
+          "text": "sank",
+          "startMs": 165635,
+          "endMs": 165952,
+          "role": "narrator"
+        },
+        {
+          "text": "into",
+          "startMs": 165966,
+          "endMs": 166191,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 166204,
+          "endMs": 166349,
+          "role": "narrator"
+        },
+        {
+          "text": "earth",
+          "startMs": 166362,
+          "endMs": 166654,
+          "role": "narrator"
+        },
+        {
+          "text": "as",
+          "startMs": 166667,
+          "endMs": 166759,
+          "role": "narrator"
+        },
+        {
+          "text": "if",
+          "startMs": 166772,
+          "endMs": 166918,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 166931,
+          "endMs": 167023,
+          "role": "narrator"
+        },
+        {
+          "text": "floor",
+          "startMs": 167036,
+          "endMs": 167380,
+          "role": "narrator"
+        },
+        {
+          "text": "were",
+          "startMs": 167393,
+          "endMs": 167551,
+          "role": "narrator"
+        },
+        {
+          "text": "water",
+          "startMs": 167565,
+          "endMs": 168133,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "Judar’s mother stared at the place where the jinni had stood. “O my son,” she said, “what have you asked for?”",
+      "startChar": 2164,
+      "endChar": 2270,
+      "startMs": 169165,
+      "endMs": 178566,
+      "words": [
+        {
+          "text": "Judar’s",
+          "startMs": 169165,
+          "endMs": 169588,
+          "role": "narrator"
+        },
+        {
+          "text": "mother",
+          "startMs": 169601,
+          "endMs": 169892,
+          "role": "narrator"
+        },
+        {
+          "text": "stared",
+          "startMs": 169905,
+          "endMs": 170329,
+          "role": "narrator"
+        },
+        {
+          "text": "at",
+          "startMs": 170342,
+          "endMs": 170461,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 170474,
+          "endMs": 170580,
+          "role": "narrator"
+        },
+        {
+          "text": "place",
+          "startMs": 170593,
+          "endMs": 170964,
+          "role": "narrator"
+        },
+        {
+          "text": "where",
+          "startMs": 170977,
+          "endMs": 171149,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 171162,
+          "endMs": 171295,
+          "role": "narrator"
+        },
+        {
+          "text": "jinni",
+          "startMs": 171308,
+          "endMs": 171664,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 171678,
+          "endMs": 171863,
+          "role": "narrator"
+        },
+        {
+          "text": "stood",
+          "startMs": 171877,
+          "endMs": 172379,
+          "role": "narrator"
+        },
+        {
+          "text": "O",
+          "startMs": 173411,
+          "endMs": 173571,
+          "role": "mother"
+        },
+        {
+          "text": "my",
+          "startMs": 173584,
+          "endMs": 173757,
+          "role": "mother"
+        },
+        {
+          "text": "son",
+          "startMs": 173770,
+          "endMs": 174263,
+          "role": "mother"
+        },
+        {
+          "text": "she",
+          "startMs": 175305,
+          "endMs": 175506,
+          "role": "narrator"
+        },
+        {
+          "text": "said",
+          "startMs": 175519,
+          "endMs": 175904,
+          "role": "narrator"
+        },
+        {
+          "text": "what",
+          "startMs": 177199,
+          "endMs": 177438,
+          "role": "mother"
+        },
+        {
+          "text": "have",
+          "startMs": 177451,
+          "endMs": 177651,
+          "role": "mother"
+        },
+        {
+          "text": "you",
+          "startMs": 177664,
+          "endMs": 177783,
+          "role": "mother"
+        },
+        {
+          "text": "asked",
+          "startMs": 177796,
+          "endMs": 178156,
+          "role": "mother"
+        },
+        {
+          "text": "for",
+          "startMs": 178169,
+          "endMs": 178566,
+          "role": "mother"
+        }
+      ]
+    },
+    {
+      "text": "“A house where you can live in comfort,” said Judar. “Eat a little more if you are hungry. Then sleep. In the morning we will look.”",
+      "startChar": 2271,
+      "endChar": 2399,
+      "startMs": 179621,
+      "endMs": 190302,
+      "words": [
+        {
+          "text": "A",
+          "startMs": 179621,
+          "endMs": 179700,
+          "role": "judar"
+        },
+        {
+          "text": "house",
+          "startMs": 179713,
+          "endMs": 180019,
+          "role": "judar"
+        },
+        {
+          "text": "where",
+          "startMs": 180032,
+          "endMs": 180204,
+          "role": "judar"
+        },
+        {
+          "text": "you",
+          "startMs": 180217,
+          "endMs": 180363,
+          "role": "judar"
+        },
+        {
+          "text": "can",
+          "startMs": 180377,
+          "endMs": 180536,
+          "role": "judar"
+        },
+        {
+          "text": "live",
+          "startMs": 180549,
+          "endMs": 180762,
+          "role": "judar"
+        },
+        {
+          "text": "in",
+          "startMs": 180775,
+          "endMs": 180880,
+          "role": "judar"
+        },
+        {
+          "text": "comfort",
+          "startMs": 180894,
+          "endMs": 181464,
+          "role": "judar"
+        },
+        {
+          "text": "said",
+          "startMs": 182499,
+          "endMs": 182845,
+          "role": "narrator"
+        },
+        {
+          "text": "Judar",
+          "startMs": 182858,
+          "endMs": 183444,
+          "role": "narrator"
+        },
+        {
+          "text": "Eat",
+          "startMs": 184464,
+          "endMs": 184676,
+          "role": "judar"
+        },
+        {
+          "text": "a",
+          "startMs": 184689,
+          "endMs": 184741,
+          "role": "judar"
+        },
+        {
+          "text": "little",
+          "startMs": 184755,
+          "endMs": 185058,
+          "role": "judar"
+        },
+        {
+          "text": "more",
+          "startMs": 185071,
+          "endMs": 185362,
+          "role": "judar"
+        },
+        {
+          "text": "if",
+          "startMs": 185375,
+          "endMs": 185534,
+          "role": "judar"
+        },
+        {
+          "text": "you",
+          "startMs": 185547,
+          "endMs": 185705,
+          "role": "judar"
+        },
+        {
+          "text": "are",
+          "startMs": 185718,
+          "endMs": 185824,
+          "role": "judar"
+        },
+        {
+          "text": "hungry",
+          "startMs": 185838,
+          "endMs": 186339,
+          "role": "judar"
+        },
+        {
+          "text": "Then",
+          "startMs": 187265,
+          "endMs": 187477,
+          "role": "judar"
+        },
+        {
+          "text": "sleep",
+          "startMs": 187490,
+          "endMs": 187952,
+          "role": "judar"
+        },
+        {
+          "text": "In",
+          "startMs": 188862,
+          "endMs": 188995,
+          "role": "judar"
+        },
+        {
+          "text": "the",
+          "startMs": 189008,
+          "endMs": 189100,
+          "role": "judar"
+        },
+        {
+          "text": "morning",
+          "startMs": 189113,
+          "endMs": 189536,
+          "role": "judar"
+        },
+        {
+          "text": "we",
+          "startMs": 189550,
+          "endMs": 189681,
+          "role": "judar"
+        },
+        {
+          "text": "will",
+          "startMs": 189694,
+          "endMs": 189893,
+          "role": "judar"
+        },
+        {
+          "text": "look",
+          "startMs": 189906,
+          "endMs": 190302,
+          "role": "judar"
+        }
+      ]
+    },
+    {
+      "text": "They ate fruit that Judar had brought from the journey. They talked quietly. The brothers asked how a ring could call a jinni, and Judar told them only what was safe to tell: that a friend had given him the ring, and that the servant of the ring was bound to help. Then they lay down. The house was dark. Outside, Cairo settled into night.",
+      "startChar": 2400,
+      "endChar": 2739,
+      "startMs": 191326,
+      "endMs": 215429,
+      "words": [
+        {
+          "text": "They",
+          "startMs": 191326,
+          "endMs": 191524,
+          "role": "narrator"
+        },
+        {
+          "text": "ate",
+          "startMs": 191537,
+          "endMs": 191721,
+          "role": "narrator"
+        },
+        {
+          "text": "fruit",
+          "startMs": 191734,
+          "endMs": 192130,
+          "role": "narrator"
+        },
+        {
+          "text": "that",
+          "startMs": 192143,
+          "endMs": 192340,
+          "role": "narrator"
+        },
+        {
+          "text": "Judar",
+          "startMs": 192353,
+          "endMs": 192748,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 192761,
+          "endMs": 192960,
+          "role": "narrator"
+        },
+        {
+          "text": "brought",
+          "startMs": 192973,
+          "endMs": 193276,
+          "role": "narrator"
+        },
+        {
+          "text": "from",
+          "startMs": 193289,
+          "endMs": 193473,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 193486,
+          "endMs": 193591,
+          "role": "narrator"
+        },
+        {
+          "text": "journey",
+          "startMs": 193604,
+          "endMs": 194132,
+          "role": "narrator"
+        },
+        {
+          "text": "They",
+          "startMs": 195042,
+          "endMs": 195200,
+          "role": "narrator"
+        },
+        {
+          "text": "talked",
+          "startMs": 195213,
+          "endMs": 195622,
+          "role": "narrator"
+        },
+        {
+          "text": "quietly",
+          "startMs": 195635,
+          "endMs": 196346,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 197255,
+          "endMs": 197400,
+          "role": "narrator"
+        },
+        {
+          "text": "brothers",
+          "startMs": 197413,
+          "endMs": 197795,
+          "role": "narrator"
+        },
+        {
+          "text": "asked",
+          "startMs": 197808,
+          "endMs": 198216,
+          "role": "narrator"
+        },
+        {
+          "text": "how",
+          "startMs": 198230,
+          "endMs": 198401,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 198414,
+          "endMs": 198493,
+          "role": "narrator"
+        },
+        {
+          "text": "ring",
+          "startMs": 198506,
+          "endMs": 198783,
+          "role": "narrator"
+        },
+        {
+          "text": "could",
+          "startMs": 198796,
+          "endMs": 198994,
+          "role": "narrator"
+        },
+        {
+          "text": "call",
+          "startMs": 199007,
+          "endMs": 199270,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 199283,
+          "endMs": 199336,
+          "role": "narrator"
+        },
+        {
+          "text": "jinni",
+          "startMs": 199349,
+          "endMs": 199876,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 200166,
+          "endMs": 200350,
+          "role": "narrator"
+        },
+        {
+          "text": "Judar",
+          "startMs": 200363,
+          "endMs": 200731,
+          "role": "narrator"
+        },
+        {
+          "text": "told",
+          "startMs": 200745,
+          "endMs": 201035,
+          "role": "narrator"
+        },
+        {
+          "text": "them",
+          "startMs": 201048,
+          "endMs": 201193,
+          "role": "narrator"
+        },
+        {
+          "text": "only",
+          "startMs": 201206,
+          "endMs": 201496,
+          "role": "narrator"
+        },
+        {
+          "text": "what",
+          "startMs": 201509,
+          "endMs": 201719,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 201733,
+          "endMs": 201890,
+          "role": "narrator"
+        },
+        {
+          "text": "safe",
+          "startMs": 201904,
+          "endMs": 202220,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 202234,
+          "endMs": 202352,
+          "role": "narrator"
+        },
+        {
+          "text": "tell",
+          "startMs": 202365,
+          "endMs": 202773,
+          "role": "narrator"
+        },
+        {
+          "text": "that",
+          "startMs": 203062,
+          "endMs": 203234,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 203248,
+          "endMs": 203327,
+          "role": "narrator"
+        },
+        {
+          "text": "friend",
+          "startMs": 203340,
+          "endMs": 203708,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 203721,
+          "endMs": 203892,
+          "role": "narrator"
+        },
+        {
+          "text": "given",
+          "startMs": 203906,
+          "endMs": 204182,
+          "role": "narrator"
+        },
+        {
+          "text": "him",
+          "startMs": 204195,
+          "endMs": 204380,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 204393,
+          "endMs": 204486,
+          "role": "narrator"
+        },
+        {
+          "text": "ring",
+          "startMs": 204499,
+          "endMs": 204867,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 205157,
+          "endMs": 205275,
+          "role": "narrator"
+        },
+        {
+          "text": "that",
+          "startMs": 205288,
+          "endMs": 205420,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 205433,
+          "endMs": 205526,
+          "role": "narrator"
+        },
+        {
+          "text": "servant",
+          "startMs": 205539,
+          "endMs": 206039,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 206052,
+          "endMs": 206158,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 206171,
+          "endMs": 206263,
+          "role": "narrator"
+        },
+        {
+          "text": "ring",
+          "startMs": 206276,
+          "endMs": 206513,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 206526,
+          "endMs": 206711,
+          "role": "narrator"
+        },
+        {
+          "text": "bound",
+          "startMs": 206724,
+          "endMs": 207066,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 207080,
+          "endMs": 207185,
+          "role": "narrator"
+        },
+        {
+          "text": "help",
+          "startMs": 207198,
+          "endMs": 207672,
+          "role": "narrator"
+        },
+        {
+          "text": "Then",
+          "startMs": 208581,
+          "endMs": 208857,
+          "role": "narrator"
+        },
+        {
+          "text": "they",
+          "startMs": 208870,
+          "endMs": 209016,
+          "role": "narrator"
+        },
+        {
+          "text": "lay",
+          "startMs": 209029,
+          "endMs": 209266,
+          "role": "narrator"
+        },
+        {
+          "text": "down",
+          "startMs": 209279,
+          "endMs": 209779,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 210688,
+          "endMs": 210806,
+          "role": "narrator"
+        },
+        {
+          "text": "house",
+          "startMs": 210819,
+          "endMs": 211188,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 211201,
+          "endMs": 211386,
+          "role": "narrator"
+        },
+        {
+          "text": "dark",
+          "startMs": 211399,
+          "endMs": 211965,
+          "role": "narrator"
+        },
+        {
+          "text": "Outside",
+          "startMs": 212874,
+          "endMs": 213507,
+          "role": "narrator"
+        },
+        {
+          "text": "Cairo",
+          "startMs": 213744,
+          "endMs": 214178,
+          "role": "narrator"
+        },
+        {
+          "text": "settled",
+          "startMs": 214191,
+          "endMs": 214639,
+          "role": "narrator"
+        },
+        {
+          "text": "into",
+          "startMs": 214652,
+          "endMs": 214929,
+          "role": "narrator"
+        },
+        {
+          "text": "night",
+          "startMs": 214942,
+          "endMs": 215429,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "While they slept, Al-Ra’ad called his helpers. Some cut stone. Some set walls. Some laid floors and hung doors. Others painted, and polished, and carried furniture. Gold shone on the walls as if sunlight had been stored in the metal. Lamps were hung. Carpets were spread. A fountain was set in the courtyard, and water began to speak in it before the last star faded.",
+      "startChar": 2740,
+      "endChar": 3107,
+      "startMs": 216452,
+      "endMs": 246147,
+      "words": [
+        {
+          "text": "While",
+          "startMs": 216452,
+          "endMs": 216715,
+          "role": "narrator"
+        },
+        {
+          "text": "they",
+          "startMs": 216728,
+          "endMs": 216873,
+          "role": "narrator"
+        },
+        {
+          "text": "slept",
+          "startMs": 216886,
+          "endMs": 217440,
+          "role": "narrator"
+        },
+        {
+          "text": "Al-Ra’ad",
+          "startMs": 217664,
+          "endMs": 218295,
+          "role": "narrator"
+        },
+        {
+          "text": "called",
+          "startMs": 218308,
+          "endMs": 218586,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 218599,
+          "endMs": 218770,
+          "role": "narrator"
+        },
+        {
+          "text": "helpers",
+          "startMs": 218783,
+          "endMs": 219467,
+          "role": "narrator"
+        },
+        {
+          "text": "Some",
+          "startMs": 220379,
+          "endMs": 220747,
+          "role": "narrator"
+        },
+        {
+          "text": "cut",
+          "startMs": 220760,
+          "endMs": 221024,
+          "role": "narrator"
+        },
+        {
+          "text": "stone",
+          "startMs": 221037,
+          "endMs": 221564,
+          "role": "narrator"
+        },
+        {
+          "text": "Some",
+          "startMs": 222472,
+          "endMs": 222815,
+          "role": "narrator"
+        },
+        {
+          "text": "set",
+          "startMs": 222828,
+          "endMs": 223144,
+          "role": "narrator"
+        },
+        {
+          "text": "walls",
+          "startMs": 223157,
+          "endMs": 223736,
+          "role": "narrator"
+        },
+        {
+          "text": "Some",
+          "startMs": 224645,
+          "endMs": 224987,
+          "role": "narrator"
+        },
+        {
+          "text": "laid",
+          "startMs": 225000,
+          "endMs": 225316,
+          "role": "narrator"
+        },
+        {
+          "text": "floors",
+          "startMs": 225329,
+          "endMs": 225804,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 225817,
+          "endMs": 225935,
+          "role": "narrator"
+        },
+        {
+          "text": "hung",
+          "startMs": 225949,
+          "endMs": 226251,
+          "role": "narrator"
+        },
+        {
+          "text": "doors",
+          "startMs": 226264,
+          "endMs": 226817,
+          "role": "narrator"
+        },
+        {
+          "text": "Others",
+          "startMs": 227726,
+          "endMs": 228068,
+          "role": "narrator"
+        },
+        {
+          "text": "painted",
+          "startMs": 228081,
+          "endMs": 228635,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 228859,
+          "endMs": 229003,
+          "role": "narrator"
+        },
+        {
+          "text": "polished",
+          "startMs": 229016,
+          "endMs": 229582,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 229807,
+          "endMs": 229965,
+          "role": "narrator"
+        },
+        {
+          "text": "carried",
+          "startMs": 229978,
+          "endMs": 230373,
+          "role": "narrator"
+        },
+        {
+          "text": "furniture",
+          "startMs": 230386,
+          "endMs": 231071,
+          "role": "narrator"
+        },
+        {
+          "text": "Gold",
+          "startMs": 231992,
+          "endMs": 232334,
+          "role": "narrator"
+        },
+        {
+          "text": "shone",
+          "startMs": 232347,
+          "endMs": 232625,
+          "role": "narrator"
+        },
+        {
+          "text": "on",
+          "startMs": 232638,
+          "endMs": 232743,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 232756,
+          "endMs": 232835,
+          "role": "narrator"
+        },
+        {
+          "text": "walls",
+          "startMs": 232848,
+          "endMs": 233256,
+          "role": "narrator"
+        },
+        {
+          "text": "as",
+          "startMs": 233269,
+          "endMs": 233375,
+          "role": "narrator"
+        },
+        {
+          "text": "if",
+          "startMs": 233388,
+          "endMs": 233519,
+          "role": "narrator"
+        },
+        {
+          "text": "sunlight",
+          "startMs": 233533,
+          "endMs": 234086,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 234099,
+          "endMs": 234218,
+          "role": "narrator"
+        },
+        {
+          "text": "been",
+          "startMs": 234231,
+          "endMs": 234389,
+          "role": "narrator"
+        },
+        {
+          "text": "stored",
+          "startMs": 234402,
+          "endMs": 234810,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 234823,
+          "endMs": 234902,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 234915,
+          "endMs": 234994,
+          "role": "narrator"
+        },
+        {
+          "text": "metal",
+          "startMs": 235007,
+          "endMs": 235535,
+          "role": "narrator"
+        },
+        {
+          "text": "Lamps",
+          "startMs": 236442,
+          "endMs": 236878,
+          "role": "narrator"
+        },
+        {
+          "text": "were",
+          "startMs": 236891,
+          "endMs": 237009,
+          "role": "narrator"
+        },
+        {
+          "text": "hung",
+          "startMs": 237022,
+          "endMs": 237457,
+          "role": "narrator"
+        },
+        {
+          "text": "Carpets",
+          "startMs": 238366,
+          "endMs": 238892,
+          "role": "narrator"
+        },
+        {
+          "text": "were",
+          "startMs": 238905,
+          "endMs": 239023,
+          "role": "narrator"
+        },
+        {
+          "text": "spread",
+          "startMs": 239037,
+          "endMs": 239551,
+          "role": "narrator"
+        },
+        {
+          "text": "A",
+          "startMs": 240459,
+          "endMs": 240564,
+          "role": "narrator"
+        },
+        {
+          "text": "fountain",
+          "startMs": 240577,
+          "endMs": 241117,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 241131,
+          "endMs": 241289,
+          "role": "narrator"
+        },
+        {
+          "text": "set",
+          "startMs": 241302,
+          "endMs": 241565,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 241578,
+          "endMs": 241670,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 241683,
+          "endMs": 241762,
+          "role": "narrator"
+        },
+        {
+          "text": "courtyard",
+          "startMs": 241775,
+          "endMs": 242382,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 242605,
+          "endMs": 242750,
+          "role": "narrator"
+        },
+        {
+          "text": "water",
+          "startMs": 242763,
+          "endMs": 243197,
+          "role": "narrator"
+        },
+        {
+          "text": "began",
+          "startMs": 243211,
+          "endMs": 243566,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 243579,
+          "endMs": 243698,
+          "role": "narrator"
+        },
+        {
+          "text": "speak",
+          "startMs": 243712,
+          "endMs": 244041,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 244054,
+          "endMs": 244146,
+          "role": "narrator"
+        },
+        {
+          "text": "it",
+          "startMs": 244159,
+          "endMs": 244291,
+          "role": "narrator"
+        },
+        {
+          "text": "before",
+          "startMs": 244304,
+          "endMs": 244646,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 244659,
+          "endMs": 244791,
+          "role": "narrator"
+        },
+        {
+          "text": "last",
+          "startMs": 244804,
+          "endMs": 245239,
+          "role": "narrator"
+        },
+        {
+          "text": "star",
+          "startMs": 245252,
+          "endMs": 245542,
+          "role": "narrator"
+        },
+        {
+          "text": "faded",
+          "startMs": 245555,
+          "endMs": 246147,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "Judar slept through all of this. He dreamed of his mother’s old kitchen, and then of a hall so bright that he had to shade his eyes. When he woke, the sky was pale. A voice spoke beside the mat.",
+      "startChar": 3108,
+      "endChar": 3302,
+      "startMs": 247194,
+      "endMs": 261441,
+      "words": [
+        {
+          "text": "Judar",
+          "startMs": 247194,
+          "endMs": 247577,
+          "role": "narrator"
+        },
+        {
+          "text": "slept",
+          "startMs": 247590,
+          "endMs": 248024,
+          "role": "narrator"
+        },
+        {
+          "text": "through",
+          "startMs": 248037,
+          "endMs": 248315,
+          "role": "narrator"
+        },
+        {
+          "text": "all",
+          "startMs": 248328,
+          "endMs": 248591,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 248604,
+          "endMs": 248736,
+          "role": "narrator"
+        },
+        {
+          "text": "this",
+          "startMs": 248749,
+          "endMs": 249184,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 250096,
+          "endMs": 250254,
+          "role": "narrator"
+        },
+        {
+          "text": "dreamed",
+          "startMs": 250268,
+          "endMs": 250636,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 250649,
+          "endMs": 250754,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 250768,
+          "endMs": 250940,
+          "role": "narrator"
+        },
+        {
+          "text": "mother’s",
+          "startMs": 250953,
+          "endMs": 251334,
+          "role": "narrator"
+        },
+        {
+          "text": "old",
+          "startMs": 251348,
+          "endMs": 251558,
+          "role": "narrator"
+        },
+        {
+          "text": "kitchen",
+          "startMs": 251571,
+          "endMs": 252125,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 252402,
+          "endMs": 252521,
+          "role": "narrator"
+        },
+        {
+          "text": "then",
+          "startMs": 252534,
+          "endMs": 252705,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 252718,
+          "endMs": 252823,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 252836,
+          "endMs": 252889,
+          "role": "narrator"
+        },
+        {
+          "text": "hall",
+          "startMs": 252902,
+          "endMs": 253232,
+          "role": "narrator"
+        },
+        {
+          "text": "so",
+          "startMs": 253245,
+          "endMs": 253469,
+          "role": "narrator"
+        },
+        {
+          "text": "bright",
+          "startMs": 253482,
+          "endMs": 253917,
+          "role": "narrator"
+        },
+        {
+          "text": "that",
+          "startMs": 253930,
+          "endMs": 254115,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 254128,
+          "endMs": 254259,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 254273,
+          "endMs": 254458,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 254471,
+          "endMs": 254576,
+          "role": "narrator"
+        },
+        {
+          "text": "shade",
+          "startMs": 254589,
+          "endMs": 254905,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 254918,
+          "endMs": 255090,
+          "role": "narrator"
+        },
+        {
+          "text": "eyes",
+          "startMs": 255104,
+          "endMs": 255604,
+          "role": "narrator"
+        },
+        {
+          "text": "When",
+          "startMs": 256513,
+          "endMs": 256724,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 256737,
+          "endMs": 256869,
+          "role": "narrator"
+        },
+        {
+          "text": "woke",
+          "startMs": 256882,
+          "endMs": 257291,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 257488,
+          "endMs": 257606,
+          "role": "narrator"
+        },
+        {
+          "text": "sky",
+          "startMs": 257620,
+          "endMs": 257936,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 257950,
+          "endMs": 258134,
+          "role": "narrator"
+        },
+        {
+          "text": "pale",
+          "startMs": 258147,
+          "endMs": 258674,
+          "role": "narrator"
+        },
+        {
+          "text": "A",
+          "startMs": 259596,
+          "endMs": 259688,
+          "role": "narrator"
+        },
+        {
+          "text": "voice",
+          "startMs": 259702,
+          "endMs": 260032,
+          "role": "narrator"
+        },
+        {
+          "text": "spoke",
+          "startMs": 260045,
+          "endMs": 260400,
+          "role": "narrator"
+        },
+        {
+          "text": "beside",
+          "startMs": 260413,
+          "endMs": 260862,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 260875,
+          "endMs": 260967,
+          "role": "narrator"
+        },
+        {
+          "text": "mat",
+          "startMs": 260980,
+          "endMs": 261441,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "“O my lord,” said Al-Ra’ad, “the palace is finished. If it please you, come and look.”",
+      "startChar": 3303,
+      "endChar": 3385,
+      "startMs": 262481,
+      "endMs": 270518,
+      "words": [
+        {
+          "text": "O",
+          "startMs": 262481,
+          "endMs": 262615,
+          "role": "jinni"
+        },
+        {
+          "text": "my",
+          "startMs": 262628,
+          "endMs": 262827,
+          "role": "jinni"
+        },
+        {
+          "text": "lord",
+          "startMs": 262840,
+          "endMs": 263333,
+          "role": "jinni"
+        },
+        {
+          "text": "said",
+          "startMs": 264375,
+          "endMs": 264694,
+          "role": "narrator"
+        },
+        {
+          "text": "Al-Ra’ad",
+          "startMs": 264708,
+          "endMs": 265452,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 266484,
+          "endMs": 266604,
+          "role": "jinni"
+        },
+        {
+          "text": "palace",
+          "startMs": 266617,
+          "endMs": 266987,
+          "role": "jinni"
+        },
+        {
+          "text": "is",
+          "startMs": 267000,
+          "endMs": 267158,
+          "role": "jinni"
+        },
+        {
+          "text": "finished",
+          "startMs": 267171,
+          "endMs": 267753,
+          "role": "jinni"
+        },
+        {
+          "text": "If",
+          "startMs": 268668,
+          "endMs": 268814,
+          "role": "jinni"
+        },
+        {
+          "text": "it",
+          "startMs": 268827,
+          "endMs": 268945,
+          "role": "jinni"
+        },
+        {
+          "text": "please",
+          "startMs": 268958,
+          "endMs": 269276,
+          "role": "jinni"
+        },
+        {
+          "text": "you",
+          "startMs": 269289,
+          "endMs": 269540,
+          "role": "jinni"
+        },
+        {
+          "text": "come",
+          "startMs": 269739,
+          "endMs": 269976,
+          "role": "jinni"
+        },
+        {
+          "text": "and",
+          "startMs": 269990,
+          "endMs": 270095,
+          "role": "jinni"
+        },
+        {
+          "text": "look",
+          "startMs": 270108,
+          "endMs": 270518,
+          "role": "jinni"
+        }
+      ]
+    },
+    {
+      "text": "Judar rose and woke his mother and his brothers. They went out into the street. There, where empty ground had been the night before, stood a palace. It was high and golden. The doors were carved. The windows caught the first light. Even from the road it looked like a place from a story, and it had cost Judar nothing but a wish and a night’s sleep.",
+      "startChar": 3386,
+      "endChar": 3735,
+      "startMs": 271546,
+      "endMs": 296701,
+      "words": [
+        {
+          "text": "Judar",
+          "startMs": 271546,
+          "endMs": 271901,
+          "role": "narrator"
+        },
+        {
+          "text": "rose",
+          "startMs": 271915,
+          "endMs": 272258,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 272271,
+          "endMs": 272389,
+          "role": "narrator"
+        },
+        {
+          "text": "woke",
+          "startMs": 272402,
+          "endMs": 272705,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 272718,
+          "endMs": 272876,
+          "role": "narrator"
+        },
+        {
+          "text": "mother",
+          "startMs": 272889,
+          "endMs": 273285,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 273298,
+          "endMs": 273482,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 273496,
+          "endMs": 273680,
+          "role": "narrator"
+        },
+        {
+          "text": "brothers",
+          "startMs": 273693,
+          "endMs": 274311,
+          "role": "narrator"
+        },
+        {
+          "text": "They",
+          "startMs": 275223,
+          "endMs": 275381,
+          "role": "narrator"
+        },
+        {
+          "text": "went",
+          "startMs": 275394,
+          "endMs": 275684,
+          "role": "narrator"
+        },
+        {
+          "text": "out",
+          "startMs": 275698,
+          "endMs": 275908,
+          "role": "narrator"
+        },
+        {
+          "text": "into",
+          "startMs": 275921,
+          "endMs": 276197,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 276211,
+          "endMs": 276342,
+          "role": "narrator"
+        },
+        {
+          "text": "street",
+          "startMs": 276355,
+          "endMs": 276909,
+          "role": "narrator"
+        },
+        {
+          "text": "There",
+          "startMs": 277817,
+          "endMs": 278186,
+          "role": "narrator"
+        },
+        {
+          "text": "where",
+          "startMs": 278423,
+          "endMs": 278607,
+          "role": "narrator"
+        },
+        {
+          "text": "empty",
+          "startMs": 278621,
+          "endMs": 278989,
+          "role": "narrator"
+        },
+        {
+          "text": "ground",
+          "startMs": 279002,
+          "endMs": 279437,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 279451,
+          "endMs": 279608,
+          "role": "narrator"
+        },
+        {
+          "text": "been",
+          "startMs": 279622,
+          "endMs": 279779,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 279793,
+          "endMs": 279885,
+          "role": "narrator"
+        },
+        {
+          "text": "night",
+          "startMs": 279898,
+          "endMs": 280201,
+          "role": "narrator"
+        },
+        {
+          "text": "before",
+          "startMs": 280214,
+          "endMs": 280701,
+          "role": "narrator"
+        },
+        {
+          "text": "stood",
+          "startMs": 280991,
+          "endMs": 281320,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 281333,
+          "endMs": 281399,
+          "role": "narrator"
+        },
+        {
+          "text": "palace",
+          "startMs": 281412,
+          "endMs": 282045,
+          "role": "narrator"
+        },
+        {
+          "text": "It",
+          "startMs": 282967,
+          "endMs": 283151,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 283164,
+          "endMs": 283322,
+          "role": "narrator"
+        },
+        {
+          "text": "high",
+          "startMs": 283335,
+          "endMs": 283625,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 283638,
+          "endMs": 283743,
+          "role": "narrator"
+        },
+        {
+          "text": "golden",
+          "startMs": 283756,
+          "endMs": 284362,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 285271,
+          "endMs": 285416,
+          "role": "narrator"
+        },
+        {
+          "text": "doors",
+          "startMs": 285429,
+          "endMs": 285798,
+          "role": "narrator"
+        },
+        {
+          "text": "were",
+          "startMs": 285811,
+          "endMs": 285916,
+          "role": "narrator"
+        },
+        {
+          "text": "carved",
+          "startMs": 285929,
+          "endMs": 286575,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 287483,
+          "endMs": 287615,
+          "role": "narrator"
+        },
+        {
+          "text": "windows",
+          "startMs": 287629,
+          "endMs": 288181,
+          "role": "narrator"
+        },
+        {
+          "text": "caught",
+          "startMs": 288194,
+          "endMs": 288497,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 288510,
+          "endMs": 288615,
+          "role": "narrator"
+        },
+        {
+          "text": "first",
+          "startMs": 288629,
+          "endMs": 289090,
+          "role": "narrator"
+        },
+        {
+          "text": "light",
+          "startMs": 289103,
+          "endMs": 289590,
+          "role": "narrator"
+        },
+        {
+          "text": "Even",
+          "startMs": 290499,
+          "endMs": 290854,
+          "role": "narrator"
+        },
+        {
+          "text": "from",
+          "startMs": 290867,
+          "endMs": 291038,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 291052,
+          "endMs": 291158,
+          "role": "narrator"
+        },
+        {
+          "text": "road",
+          "startMs": 291171,
+          "endMs": 291460,
+          "role": "narrator"
+        },
+        {
+          "text": "it",
+          "startMs": 291474,
+          "endMs": 291579,
+          "role": "narrator"
+        },
+        {
+          "text": "looked",
+          "startMs": 291592,
+          "endMs": 291829,
+          "role": "narrator"
+        },
+        {
+          "text": "like",
+          "startMs": 291842,
+          "endMs": 292013,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 292026,
+          "endMs": 292092,
+          "role": "narrator"
+        },
+        {
+          "text": "place",
+          "startMs": 292105,
+          "endMs": 292462,
+          "role": "narrator"
+        },
+        {
+          "text": "from",
+          "startMs": 292475,
+          "endMs": 292633,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 292646,
+          "endMs": 292711,
+          "role": "narrator"
+        },
+        {
+          "text": "story",
+          "startMs": 292725,
+          "endMs": 293251,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 293581,
+          "endMs": 293673,
+          "role": "narrator"
+        },
+        {
+          "text": "it",
+          "startMs": 293686,
+          "endMs": 293778,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 293791,
+          "endMs": 293962,
+          "role": "narrator"
+        },
+        {
+          "text": "cost",
+          "startMs": 293976,
+          "endMs": 294305,
+          "role": "narrator"
+        },
+        {
+          "text": "Judar",
+          "startMs": 294318,
+          "endMs": 294661,
+          "role": "narrator"
+        },
+        {
+          "text": "nothing",
+          "startMs": 294674,
+          "endMs": 295121,
+          "role": "narrator"
+        },
+        {
+          "text": "but",
+          "startMs": 295135,
+          "endMs": 295332,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 295345,
+          "endMs": 295411,
+          "role": "narrator"
+        },
+        {
+          "text": "wish",
+          "startMs": 295424,
+          "endMs": 295713,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 295727,
+          "endMs": 295819,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 295832,
+          "endMs": 295899,
+          "role": "narrator"
+        },
+        {
+          "text": "night’s",
+          "startMs": 295912,
+          "endMs": 296254,
+          "role": "narrator"
+        },
+        {
+          "text": "sleep",
+          "startMs": 296267,
+          "endMs": 296701,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "They walked in together. The halls were cool. The rooms were ready. There were couches, and tables, and shelves, and soft rugs underfoot. In the courtyard the fountain played. Judar’s mother touched a golden pillar and drew her hand back, then touched it again, smiling.",
+      "startChar": 3736,
+      "endChar": 4006,
+      "startMs": 297728,
+      "endMs": 318541,
+      "words": [
+        {
+          "text": "They",
+          "startMs": 297728,
+          "endMs": 297873,
+          "role": "narrator"
+        },
+        {
+          "text": "walked",
+          "startMs": 297886,
+          "endMs": 298308,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 298321,
+          "endMs": 298440,
+          "role": "narrator"
+        },
+        {
+          "text": "together",
+          "startMs": 298453,
+          "endMs": 299045,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 299956,
+          "endMs": 300088,
+          "role": "narrator"
+        },
+        {
+          "text": "halls",
+          "startMs": 300101,
+          "endMs": 300523,
+          "role": "narrator"
+        },
+        {
+          "text": "were",
+          "startMs": 300536,
+          "endMs": 300642,
+          "role": "narrator"
+        },
+        {
+          "text": "cool",
+          "startMs": 300655,
+          "endMs": 301182,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 302090,
+          "endMs": 302236,
+          "role": "narrator"
+        },
+        {
+          "text": "rooms",
+          "startMs": 302249,
+          "endMs": 302604,
+          "role": "narrator"
+        },
+        {
+          "text": "were",
+          "startMs": 302617,
+          "endMs": 302736,
+          "role": "narrator"
+        },
+        {
+          "text": "ready",
+          "startMs": 302749,
+          "endMs": 303171,
+          "role": "narrator"
+        },
+        {
+          "text": "There",
+          "startMs": 304080,
+          "endMs": 304211,
+          "role": "narrator"
+        },
+        {
+          "text": "were",
+          "startMs": 304225,
+          "endMs": 304356,
+          "role": "narrator"
+        },
+        {
+          "text": "couches",
+          "startMs": 304369,
+          "endMs": 305054,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 305265,
+          "endMs": 305436,
+          "role": "narrator"
+        },
+        {
+          "text": "tables",
+          "startMs": 305449,
+          "endMs": 306108,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 306332,
+          "endMs": 306490,
+          "role": "narrator"
+        },
+        {
+          "text": "shelves",
+          "startMs": 306503,
+          "endMs": 307057,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 307293,
+          "endMs": 307451,
+          "role": "narrator"
+        },
+        {
+          "text": "soft",
+          "startMs": 307464,
+          "endMs": 307833,
+          "role": "narrator"
+        },
+        {
+          "text": "rugs",
+          "startMs": 307846,
+          "endMs": 308176,
+          "role": "narrator"
+        },
+        {
+          "text": "underfoot",
+          "startMs": 308189,
+          "endMs": 308860,
+          "role": "narrator"
+        },
+        {
+          "text": "In",
+          "startMs": 309769,
+          "endMs": 309927,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 309940,
+          "endMs": 310032,
+          "role": "narrator"
+        },
+        {
+          "text": "courtyard",
+          "startMs": 310046,
+          "endMs": 310586,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 310599,
+          "endMs": 310704,
+          "role": "narrator"
+        },
+        {
+          "text": "fountain",
+          "startMs": 310717,
+          "endMs": 311271,
+          "role": "narrator"
+        },
+        {
+          "text": "played",
+          "startMs": 311284,
+          "endMs": 311771,
+          "role": "narrator"
+        },
+        {
+          "text": "Judar’s",
+          "startMs": 312680,
+          "endMs": 313141,
+          "role": "narrator"
+        },
+        {
+          "text": "mother",
+          "startMs": 313155,
+          "endMs": 313457,
+          "role": "narrator"
+        },
+        {
+          "text": "touched",
+          "startMs": 313470,
+          "endMs": 313852,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 313865,
+          "endMs": 313931,
+          "role": "narrator"
+        },
+        {
+          "text": "golden",
+          "startMs": 313944,
+          "endMs": 314393,
+          "role": "narrator"
+        },
+        {
+          "text": "pillar",
+          "startMs": 314406,
+          "endMs": 314787,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 314800,
+          "endMs": 314958,
+          "role": "narrator"
+        },
+        {
+          "text": "drew",
+          "startMs": 314971,
+          "endMs": 315236,
+          "role": "narrator"
+        },
+        {
+          "text": "her",
+          "startMs": 315249,
+          "endMs": 315420,
+          "role": "narrator"
+        },
+        {
+          "text": "hand",
+          "startMs": 315433,
+          "endMs": 315762,
+          "role": "narrator"
+        },
+        {
+          "text": "back",
+          "startMs": 315775,
+          "endMs": 316158,
+          "role": "narrator"
+        },
+        {
+          "text": "then",
+          "startMs": 316434,
+          "endMs": 316631,
+          "role": "narrator"
+        },
+        {
+          "text": "touched",
+          "startMs": 316645,
+          "endMs": 317001,
+          "role": "narrator"
+        },
+        {
+          "text": "it",
+          "startMs": 317014,
+          "endMs": 317132,
+          "role": "narrator"
+        },
+        {
+          "text": "again",
+          "startMs": 317146,
+          "endMs": 317580,
+          "role": "narrator"
+        },
+        {
+          "text": "smiling",
+          "startMs": 317817,
+          "endMs": 318541,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "“Will you live here?” Judar asked her.",
+      "startChar": 4007,
+      "endChar": 4043,
+      "startMs": 319567,
+      "endMs": 322708,
+      "words": [
+        {
+          "text": "Will",
+          "startMs": 319567,
+          "endMs": 319727,
+          "role": "judar"
+        },
+        {
+          "text": "you",
+          "startMs": 319740,
+          "endMs": 319860,
+          "role": "judar"
+        },
+        {
+          "text": "live",
+          "startMs": 319873,
+          "endMs": 320073,
+          "role": "judar"
+        },
+        {
+          "text": "here",
+          "startMs": 320086,
+          "endMs": 320552,
+          "role": "judar"
+        },
+        {
+          "text": "Judar",
+          "startMs": 321605,
+          "endMs": 321991,
+          "role": "narrator"
+        },
+        {
+          "text": "asked",
+          "startMs": 322004,
+          "endMs": 322363,
+          "role": "narrator"
+        },
+        {
+          "text": "her",
+          "startMs": 322376,
+          "endMs": 322708,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "“I will, O my son,” she said, and she blessed him.",
+      "startChar": 4044,
+      "endChar": 4092,
+      "startMs": 323739,
+      "endMs": 328091,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 323739,
+          "endMs": 323898,
+          "role": "mother"
+        },
+        {
+          "text": "will",
+          "startMs": 323911,
+          "endMs": 324297,
+          "role": "mother"
+        },
+        {
+          "text": "O",
+          "startMs": 324482,
+          "endMs": 324615,
+          "role": "mother"
+        },
+        {
+          "text": "my",
+          "startMs": 324628,
+          "endMs": 324801,
+          "role": "mother"
+        },
+        {
+          "text": "son",
+          "startMs": 324814,
+          "endMs": 325331,
+          "role": "mother"
+        },
+        {
+          "text": "she",
+          "startMs": 326353,
+          "endMs": 326565,
+          "role": "narrator"
+        },
+        {
+          "text": "said",
+          "startMs": 326579,
+          "endMs": 326883,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 327069,
+          "endMs": 327202,
+          "role": "narrator"
+        },
+        {
+          "text": "she",
+          "startMs": 327215,
+          "endMs": 327374,
+          "role": "narrator"
+        },
+        {
+          "text": "blessed",
+          "startMs": 327387,
+          "endMs": 327746,
+          "role": "narrator"
+        },
+        {
+          "text": "him",
+          "startMs": 327759,
+          "endMs": 328091,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "His brothers walked from room to room and spoke in whispers, as people do in a beautiful place. Judar rubbed the ring once more and asked Al-Ra’ad for clothes for his mother, and for himself, and for his brothers. The jinni brought them. They dressed, and the palace seemed even brighter because the people in it were clean and glad.",
+      "startChar": 4093,
+      "endChar": 4426,
+      "startMs": 329134,
+      "endMs": 350631,
+      "words": [
+        {
+          "text": "His",
+          "startMs": 329134,
+          "endMs": 329345,
+          "role": "narrator"
+        },
+        {
+          "text": "brothers",
+          "startMs": 329358,
+          "endMs": 329754,
+          "role": "narrator"
+        },
+        {
+          "text": "walked",
+          "startMs": 329767,
+          "endMs": 330109,
+          "role": "narrator"
+        },
+        {
+          "text": "from",
+          "startMs": 330122,
+          "endMs": 330319,
+          "role": "narrator"
+        },
+        {
+          "text": "room",
+          "startMs": 330333,
+          "endMs": 330610,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 330623,
+          "endMs": 330768,
+          "role": "narrator"
+        },
+        {
+          "text": "room",
+          "startMs": 330781,
+          "endMs": 331070,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 331084,
+          "endMs": 331189,
+          "role": "narrator"
+        },
+        {
+          "text": "spoke",
+          "startMs": 331202,
+          "endMs": 331583,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 331598,
+          "endMs": 331716,
+          "role": "narrator"
+        },
+        {
+          "text": "whispers",
+          "startMs": 331729,
+          "endMs": 332335,
+          "role": "narrator"
+        },
+        {
+          "text": "as",
+          "startMs": 332571,
+          "endMs": 332757,
+          "role": "narrator"
+        },
+        {
+          "text": "people",
+          "startMs": 332770,
+          "endMs": 333164,
+          "role": "narrator"
+        },
+        {
+          "text": "do",
+          "startMs": 333178,
+          "endMs": 333401,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 333414,
+          "endMs": 333559,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 333572,
+          "endMs": 333639,
+          "role": "narrator"
+        },
+        {
+          "text": "beautiful",
+          "startMs": 333652,
+          "endMs": 334205,
+          "role": "narrator"
+        },
+        {
+          "text": "place",
+          "startMs": 334218,
+          "endMs": 334785,
+          "role": "narrator"
+        },
+        {
+          "text": "Judar",
+          "startMs": 335696,
+          "endMs": 336052,
+          "role": "narrator"
+        },
+        {
+          "text": "rubbed",
+          "startMs": 336065,
+          "endMs": 336341,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 336354,
+          "endMs": 336446,
+          "role": "narrator"
+        },
+        {
+          "text": "ring",
+          "startMs": 336460,
+          "endMs": 336763,
+          "role": "narrator"
+        },
+        {
+          "text": "once",
+          "startMs": 336776,
+          "endMs": 337092,
+          "role": "narrator"
+        },
+        {
+          "text": "more",
+          "startMs": 337105,
+          "endMs": 337342,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 337355,
+          "endMs": 337500,
+          "role": "narrator"
+        },
+        {
+          "text": "asked",
+          "startMs": 337513,
+          "endMs": 337922,
+          "role": "narrator"
+        },
+        {
+          "text": "Al-Ra’ad",
+          "startMs": 337935,
+          "endMs": 338541,
+          "role": "narrator"
+        },
+        {
+          "text": "for",
+          "startMs": 338554,
+          "endMs": 338685,
+          "role": "narrator"
+        },
+        {
+          "text": "clothes",
+          "startMs": 338698,
+          "endMs": 339199,
+          "role": "narrator"
+        },
+        {
+          "text": "for",
+          "startMs": 339213,
+          "endMs": 339291,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 339305,
+          "endMs": 339502,
+          "role": "narrator"
+        },
+        {
+          "text": "mother",
+          "startMs": 339515,
+          "endMs": 339924,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 340214,
+          "endMs": 340385,
+          "role": "narrator"
+        },
+        {
+          "text": "for",
+          "startMs": 340398,
+          "endMs": 340503,
+          "role": "narrator"
+        },
+        {
+          "text": "himself",
+          "startMs": 340516,
+          "endMs": 341149,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 341386,
+          "endMs": 341596,
+          "role": "narrator"
+        },
+        {
+          "text": "for",
+          "startMs": 341609,
+          "endMs": 341701,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 341715,
+          "endMs": 341913,
+          "role": "narrator"
+        },
+        {
+          "text": "brothers",
+          "startMs": 341926,
+          "endMs": 342531,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 343453,
+          "endMs": 343598,
+          "role": "narrator"
+        },
+        {
+          "text": "jinni",
+          "startMs": 343611,
+          "endMs": 343968,
+          "role": "narrator"
+        },
+        {
+          "text": "brought",
+          "startMs": 343981,
+          "endMs": 344310,
+          "role": "narrator"
+        },
+        {
+          "text": "them",
+          "startMs": 344323,
+          "endMs": 344665,
+          "role": "narrator"
+        },
+        {
+          "text": "They",
+          "startMs": 345587,
+          "endMs": 345745,
+          "role": "narrator"
+        },
+        {
+          "text": "dressed",
+          "startMs": 345758,
+          "endMs": 346272,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 346562,
+          "endMs": 346693,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 346706,
+          "endMs": 346825,
+          "role": "narrator"
+        },
+        {
+          "text": "palace",
+          "startMs": 346838,
+          "endMs": 347313,
+          "role": "narrator"
+        },
+        {
+          "text": "seemed",
+          "startMs": 347326,
+          "endMs": 347655,
+          "role": "narrator"
+        },
+        {
+          "text": "even",
+          "startMs": 347668,
+          "endMs": 347972,
+          "role": "narrator"
+        },
+        {
+          "text": "brighter",
+          "startMs": 347985,
+          "endMs": 348432,
+          "role": "narrator"
+        },
+        {
+          "text": "because",
+          "startMs": 348445,
+          "endMs": 348735,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 348748,
+          "endMs": 348853,
+          "role": "narrator"
+        },
+        {
+          "text": "people",
+          "startMs": 348866,
+          "endMs": 349275,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 349288,
+          "endMs": 349394,
+          "role": "narrator"
+        },
+        {
+          "text": "it",
+          "startMs": 349407,
+          "endMs": 349499,
+          "role": "narrator"
+        },
+        {
+          "text": "were",
+          "startMs": 349512,
+          "endMs": 349617,
+          "role": "narrator"
+        },
+        {
+          "text": "clean",
+          "startMs": 349630,
+          "endMs": 350013,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 350026,
+          "endMs": 350145,
+          "role": "narrator"
+        },
+        {
+          "text": "glad",
+          "startMs": 350158,
+          "endMs": 350631,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "Judar did not ask for servants that morning. He wanted the first day to belong to the family. They sat by the fountain and ate bread and fruit. Neighbours passed the gate and stared, then hurried on to tell what they had seen. By noon the story was all over the quarter: Judar the fisherman had gone away poor, and in one night a golden palace had risen beside his mother’s house.",
+      "startChar": 4427,
+      "endChar": 4807,
+      "startMs": 351644,
+      "endMs": 376931,
+      "words": [
+        {
+          "text": "Judar",
+          "startMs": 351644,
+          "endMs": 352026,
+          "role": "narrator"
+        },
+        {
+          "text": "did",
+          "startMs": 352039,
+          "endMs": 352224,
+          "role": "narrator"
+        },
+        {
+          "text": "not",
+          "startMs": 352237,
+          "endMs": 352474,
+          "role": "narrator"
+        },
+        {
+          "text": "ask",
+          "startMs": 352487,
+          "endMs": 352829,
+          "role": "narrator"
+        },
+        {
+          "text": "for",
+          "startMs": 352843,
+          "endMs": 352961,
+          "role": "narrator"
+        },
+        {
+          "text": "servants",
+          "startMs": 352974,
+          "endMs": 353515,
+          "role": "narrator"
+        },
+        {
+          "text": "that",
+          "startMs": 353528,
+          "endMs": 353712,
+          "role": "narrator"
+        },
+        {
+          "text": "morning",
+          "startMs": 353725,
+          "endMs": 354278,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 355202,
+          "endMs": 355347,
+          "role": "narrator"
+        },
+        {
+          "text": "wanted",
+          "startMs": 355360,
+          "endMs": 355689,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 355702,
+          "endMs": 355796,
+          "role": "narrator"
+        },
+        {
+          "text": "first",
+          "startMs": 355809,
+          "endMs": 356230,
+          "role": "narrator"
+        },
+        {
+          "text": "day",
+          "startMs": 356243,
+          "endMs": 356440,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 356453,
+          "endMs": 356585,
+          "role": "narrator"
+        },
+        {
+          "text": "belong",
+          "startMs": 356598,
+          "endMs": 356954,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 356968,
+          "endMs": 357086,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 357099,
+          "endMs": 357204,
+          "role": "narrator"
+        },
+        {
+          "text": "family",
+          "startMs": 357218,
+          "endMs": 357796,
+          "role": "narrator"
+        },
+        {
+          "text": "They",
+          "startMs": 358705,
+          "endMs": 358863,
+          "role": "narrator"
+        },
+        {
+          "text": "sat",
+          "startMs": 358876,
+          "endMs": 359192,
+          "role": "narrator"
+        },
+        {
+          "text": "by",
+          "startMs": 359205,
+          "endMs": 359338,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 359351,
+          "endMs": 359470,
+          "role": "narrator"
+        },
+        {
+          "text": "fountain",
+          "startMs": 359483,
+          "endMs": 360075,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 360088,
+          "endMs": 360246,
+          "role": "narrator"
+        },
+        {
+          "text": "ate",
+          "startMs": 360259,
+          "endMs": 360483,
+          "role": "narrator"
+        },
+        {
+          "text": "bread",
+          "startMs": 360496,
+          "endMs": 360786,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 360800,
+          "endMs": 360931,
+          "role": "narrator"
+        },
+        {
+          "text": "fruit",
+          "startMs": 360944,
+          "endMs": 361497,
+          "role": "narrator"
+        },
+        {
+          "text": "Neighbours",
+          "startMs": 362419,
+          "endMs": 362920,
+          "role": "narrator"
+        },
+        {
+          "text": "passed",
+          "startMs": 362933,
+          "endMs": 363354,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 363367,
+          "endMs": 363459,
+          "role": "narrator"
+        },
+        {
+          "text": "gate",
+          "startMs": 363473,
+          "endMs": 363775,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 363788,
+          "endMs": 363894,
+          "role": "narrator"
+        },
+        {
+          "text": "stared",
+          "startMs": 363907,
+          "endMs": 364434,
+          "role": "narrator"
+        },
+        {
+          "text": "then",
+          "startMs": 364671,
+          "endMs": 364855,
+          "role": "narrator"
+        },
+        {
+          "text": "hurried",
+          "startMs": 364868,
+          "endMs": 365263,
+          "role": "narrator"
+        },
+        {
+          "text": "on",
+          "startMs": 365276,
+          "endMs": 365422,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 365435,
+          "endMs": 365567,
+          "role": "narrator"
+        },
+        {
+          "text": "tell",
+          "startMs": 365580,
+          "endMs": 365856,
+          "role": "narrator"
+        },
+        {
+          "text": "what",
+          "startMs": 365869,
+          "endMs": 366027,
+          "role": "narrator"
+        },
+        {
+          "text": "they",
+          "startMs": 366040,
+          "endMs": 366146,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 366159,
+          "endMs": 366343,
+          "role": "narrator"
+        },
+        {
+          "text": "seen",
+          "startMs": 366356,
+          "endMs": 366870,
+          "role": "narrator"
+        },
+        {
+          "text": "By",
+          "startMs": 367792,
+          "endMs": 367950,
+          "role": "narrator"
+        },
+        {
+          "text": "noon",
+          "startMs": 367963,
+          "endMs": 368266,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 368279,
+          "endMs": 368398,
+          "role": "narrator"
+        },
+        {
+          "text": "story",
+          "startMs": 368411,
+          "endMs": 368871,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 368884,
+          "endMs": 369096,
+          "role": "narrator"
+        },
+        {
+          "text": "all",
+          "startMs": 369109,
+          "endMs": 369346,
+          "role": "narrator"
+        },
+        {
+          "text": "over",
+          "startMs": 369359,
+          "endMs": 369570,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 369583,
+          "endMs": 369675,
+          "role": "narrator"
+        },
+        {
+          "text": "quarter",
+          "startMs": 369688,
+          "endMs": 370189,
+          "role": "narrator"
+        },
+        {
+          "text": "Judar",
+          "startMs": 370492,
+          "endMs": 370834,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 370847,
+          "endMs": 370965,
+          "role": "narrator"
+        },
+        {
+          "text": "fisherman",
+          "startMs": 370979,
+          "endMs": 371506,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 371519,
+          "endMs": 371703,
+          "role": "narrator"
+        },
+        {
+          "text": "gone",
+          "startMs": 371716,
+          "endMs": 371914,
+          "role": "narrator"
+        },
+        {
+          "text": "away",
+          "startMs": 371927,
+          "endMs": 372216,
+          "role": "narrator"
+        },
+        {
+          "text": "poor",
+          "startMs": 372230,
+          "endMs": 372612,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 372941,
+          "endMs": 373112,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 373125,
+          "endMs": 373257,
+          "role": "narrator"
+        },
+        {
+          "text": "one",
+          "startMs": 373270,
+          "endMs": 373520,
+          "role": "narrator"
+        },
+        {
+          "text": "night",
+          "startMs": 373533,
+          "endMs": 373797,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 373811,
+          "endMs": 373876,
+          "role": "narrator"
+        },
+        {
+          "text": "golden",
+          "startMs": 373889,
+          "endMs": 374324,
+          "role": "narrator"
+        },
+        {
+          "text": "palace",
+          "startMs": 374337,
+          "endMs": 374771,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 374784,
+          "endMs": 374956,
+          "role": "narrator"
+        },
+        {
+          "text": "risen",
+          "startMs": 374969,
+          "endMs": 375325,
+          "role": "narrator"
+        },
+        {
+          "text": "beside",
+          "startMs": 375338,
+          "endMs": 375811,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 375825,
+          "endMs": 375983,
+          "role": "narrator"
+        },
+        {
+          "text": "mother’s",
+          "startMs": 375996,
+          "endMs": 376378,
+          "role": "narrator"
+        },
+        {
+          "text": "house",
+          "startMs": 376391,
+          "endMs": 376931,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "In the evening they climbed to the roof. Cairo lay below them, lamps coming on one by one. The gold of the palace held the last of the sun. Judar’s mother sat on a cushion and watched the river in the distance.",
+      "startChar": 4808,
+      "endChar": 5018,
+      "startMs": 377970,
+      "endMs": 392717,
+      "words": [
+        {
+          "text": "In",
+          "startMs": 377970,
+          "endMs": 378128,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 378141,
+          "endMs": 378261,
+          "role": "narrator"
+        },
+        {
+          "text": "evening",
+          "startMs": 378274,
+          "endMs": 378669,
+          "role": "narrator"
+        },
+        {
+          "text": "they",
+          "startMs": 378682,
+          "endMs": 378813,
+          "role": "narrator"
+        },
+        {
+          "text": "climbed",
+          "startMs": 378826,
+          "endMs": 379354,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 379367,
+          "endMs": 379472,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 379485,
+          "endMs": 379591,
+          "role": "narrator"
+        },
+        {
+          "text": "roof",
+          "startMs": 379604,
+          "endMs": 380105,
+          "role": "narrator"
+        },
+        {
+          "text": "Cairo",
+          "startMs": 381016,
+          "endMs": 381465,
+          "role": "narrator"
+        },
+        {
+          "text": "lay",
+          "startMs": 381478,
+          "endMs": 381701,
+          "role": "narrator"
+        },
+        {
+          "text": "below",
+          "startMs": 381715,
+          "endMs": 382084,
+          "role": "narrator"
+        },
+        {
+          "text": "them",
+          "startMs": 382097,
+          "endMs": 382387,
+          "role": "narrator"
+        },
+        {
+          "text": "lamps",
+          "startMs": 382598,
+          "endMs": 382967,
+          "role": "narrator"
+        },
+        {
+          "text": "coming",
+          "startMs": 382980,
+          "endMs": 383336,
+          "role": "narrator"
+        },
+        {
+          "text": "on",
+          "startMs": 383349,
+          "endMs": 383494,
+          "role": "narrator"
+        },
+        {
+          "text": "one",
+          "startMs": 383507,
+          "endMs": 383783,
+          "role": "narrator"
+        },
+        {
+          "text": "by",
+          "startMs": 383797,
+          "endMs": 383968,
+          "role": "narrator"
+        },
+        {
+          "text": "one",
+          "startMs": 383982,
+          "endMs": 384442,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 385351,
+          "endMs": 385497,
+          "role": "narrator"
+        },
+        {
+          "text": "gold",
+          "startMs": 385510,
+          "endMs": 385878,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 385892,
+          "endMs": 385997,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 386010,
+          "endMs": 386115,
+          "role": "narrator"
+        },
+        {
+          "text": "palace",
+          "startMs": 386130,
+          "endMs": 386577,
+          "role": "narrator"
+        },
+        {
+          "text": "held",
+          "startMs": 386590,
+          "endMs": 386867,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 386881,
+          "endMs": 386986,
+          "role": "narrator"
+        },
+        {
+          "text": "last",
+          "startMs": 386999,
+          "endMs": 387420,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 387433,
+          "endMs": 387525,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 387538,
+          "endMs": 387632,
+          "role": "narrator"
+        },
+        {
+          "text": "sun",
+          "startMs": 387645,
+          "endMs": 388092,
+          "role": "narrator"
+        },
+        {
+          "text": "Judar’s",
+          "startMs": 389002,
+          "endMs": 389410,
+          "role": "narrator"
+        },
+        {
+          "text": "mother",
+          "startMs": 389423,
+          "endMs": 389727,
+          "role": "narrator"
+        },
+        {
+          "text": "sat",
+          "startMs": 389740,
+          "endMs": 390029,
+          "role": "narrator"
+        },
+        {
+          "text": "on",
+          "startMs": 390042,
+          "endMs": 390161,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 390174,
+          "endMs": 390240,
+          "role": "narrator"
+        },
+        {
+          "text": "cushion",
+          "startMs": 390253,
+          "endMs": 390741,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 390754,
+          "endMs": 390885,
+          "role": "narrator"
+        },
+        {
+          "text": "watched",
+          "startMs": 390899,
+          "endMs": 391255,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 391268,
+          "endMs": 391373,
+          "role": "narrator"
+        },
+        {
+          "text": "river",
+          "startMs": 391387,
+          "endMs": 391729,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 391742,
+          "endMs": 391860,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 391874,
+          "endMs": 391980,
+          "role": "narrator"
+        },
+        {
+          "text": "distance",
+          "startMs": 391993,
+          "endMs": 392717,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "“Yesterday we had a leaking roof,” she said. “Today we have a palace. I will not grow proud. I will remember the days when a little fish was a feast.”",
+      "startChar": 5019,
+      "endChar": 5165,
+      "startMs": 393761,
+      "endMs": 406633,
+      "words": [
+        {
+          "text": "Yesterday",
+          "startMs": 393761,
+          "endMs": 394397,
+          "role": "mother"
+        },
+        {
+          "text": "we",
+          "startMs": 394410,
+          "endMs": 394542,
+          "role": "mother"
+        },
+        {
+          "text": "had",
+          "startMs": 394557,
+          "endMs": 394742,
+          "role": "mother"
+        },
+        {
+          "text": "a",
+          "startMs": 394755,
+          "endMs": 394821,
+          "role": "mother"
+        },
+        {
+          "text": "leaking",
+          "startMs": 394835,
+          "endMs": 395246,
+          "role": "mother"
+        },
+        {
+          "text": "roof",
+          "startMs": 395259,
+          "endMs": 395736,
+          "role": "mother"
+        },
+        {
+          "text": "she",
+          "startMs": 396783,
+          "endMs": 396984,
+          "role": "narrator"
+        },
+        {
+          "text": "said",
+          "startMs": 396997,
+          "endMs": 397382,
+          "role": "narrator"
+        },
+        {
+          "text": "Today",
+          "startMs": 398676,
+          "endMs": 399059,
+          "role": "mother"
+        },
+        {
+          "text": "we",
+          "startMs": 399072,
+          "endMs": 399204,
+          "role": "mother"
+        },
+        {
+          "text": "have",
+          "startMs": 399218,
+          "endMs": 399402,
+          "role": "mother"
+        },
+        {
+          "text": "a",
+          "startMs": 399415,
+          "endMs": 399481,
+          "role": "mother"
+        },
+        {
+          "text": "palace",
+          "startMs": 399494,
+          "endMs": 400101,
+          "role": "mother"
+        },
+        {
+          "text": "I",
+          "startMs": 401027,
+          "endMs": 401158,
+          "role": "mother"
+        },
+        {
+          "text": "will",
+          "startMs": 401172,
+          "endMs": 401357,
+          "role": "mother"
+        },
+        {
+          "text": "not",
+          "startMs": 401370,
+          "endMs": 401647,
+          "role": "mother"
+        },
+        {
+          "text": "grow",
+          "startMs": 401660,
+          "endMs": 401976,
+          "role": "mother"
+        },
+        {
+          "text": "proud",
+          "startMs": 401989,
+          "endMs": 402531,
+          "role": "mother"
+        },
+        {
+          "text": "I",
+          "startMs": 403454,
+          "endMs": 403599,
+          "role": "mother"
+        },
+        {
+          "text": "will",
+          "startMs": 403612,
+          "endMs": 403810,
+          "role": "mother"
+        },
+        {
+          "text": "remember",
+          "startMs": 403823,
+          "endMs": 404232,
+          "role": "mother"
+        },
+        {
+          "text": "the",
+          "startMs": 404245,
+          "endMs": 404364,
+          "role": "mother"
+        },
+        {
+          "text": "days",
+          "startMs": 404377,
+          "endMs": 404838,
+          "role": "mother"
+        },
+        {
+          "text": "when",
+          "startMs": 404852,
+          "endMs": 405024,
+          "role": "mother"
+        },
+        {
+          "text": "a",
+          "startMs": 405037,
+          "endMs": 405103,
+          "role": "mother"
+        },
+        {
+          "text": "little",
+          "startMs": 405116,
+          "endMs": 405498,
+          "role": "mother"
+        },
+        {
+          "text": "fish",
+          "startMs": 405512,
+          "endMs": 405815,
+          "role": "mother"
+        },
+        {
+          "text": "was",
+          "startMs": 405828,
+          "endMs": 405973,
+          "role": "mother"
+        },
+        {
+          "text": "a",
+          "startMs": 405986,
+          "endMs": 406052,
+          "role": "mother"
+        },
+        {
+          "text": "feast",
+          "startMs": 406065,
+          "endMs": 406633,
+          "role": "mother"
+        }
+      ]
+    },
+    {
+      "text": "“Remember them,” said Judar. “And remember that a gift is safest when it is used for kindness.”",
+      "startChar": 5166,
+      "endChar": 5257,
+      "startMs": 407675,
+      "endMs": 414959,
+      "words": [
+        {
+          "text": "Remember",
+          "startMs": 407675,
+          "endMs": 408114,
+          "role": "judar"
+        },
+        {
+          "text": "them",
+          "startMs": 408128,
+          "endMs": 408408,
+          "role": "judar"
+        },
+        {
+          "text": "said",
+          "startMs": 409569,
+          "endMs": 409915,
+          "role": "narrator"
+        },
+        {
+          "text": "Judar",
+          "startMs": 409928,
+          "endMs": 410514,
+          "role": "narrator"
+        },
+        {
+          "text": "And",
+          "startMs": 411535,
+          "endMs": 411680,
+          "role": "judar"
+        },
+        {
+          "text": "remember",
+          "startMs": 411693,
+          "endMs": 412050,
+          "role": "judar"
+        },
+        {
+          "text": "that",
+          "startMs": 412063,
+          "endMs": 412249,
+          "role": "judar"
+        },
+        {
+          "text": "a",
+          "startMs": 412262,
+          "endMs": 412328,
+          "role": "judar"
+        },
+        {
+          "text": "gift",
+          "startMs": 412341,
+          "endMs": 412645,
+          "role": "judar"
+        },
+        {
+          "text": "is",
+          "startMs": 412659,
+          "endMs": 412791,
+          "role": "judar"
+        },
+        {
+          "text": "safest",
+          "startMs": 412804,
+          "endMs": 413293,
+          "role": "judar"
+        },
+        {
+          "text": "when",
+          "startMs": 413306,
+          "endMs": 413452,
+          "role": "judar"
+        },
+        {
+          "text": "it",
+          "startMs": 413465,
+          "endMs": 413571,
+          "role": "judar"
+        },
+        {
+          "text": "is",
+          "startMs": 413585,
+          "endMs": 413703,
+          "role": "judar"
+        },
+        {
+          "text": "used",
+          "startMs": 413716,
+          "endMs": 414073,
+          "role": "judar"
+        },
+        {
+          "text": "for",
+          "startMs": 414087,
+          "endMs": 414193,
+          "role": "judar"
+        },
+        {
+          "text": "kindness",
+          "startMs": 414206,
+          "endMs": 414959,
+          "role": "judar"
+        }
+      ]
+    },
+    {
+      "text": "His brothers nodded. The old quarrels felt far away. Al-Ra’ad did not appear again that night. The ring sat quietly on Judar’s finger. The fountain went on speaking in the courtyard.",
+      "startChar": 5258,
+      "endChar": 5440,
+      "startMs": 415996,
+      "endMs": 430493,
+      "words": [
+        {
+          "text": "His",
+          "startMs": 415996,
+          "endMs": 416233,
+          "role": "narrator"
+        },
+        {
+          "text": "brothers",
+          "startMs": 416246,
+          "endMs": 416655,
+          "role": "narrator"
+        },
+        {
+          "text": "nodded",
+          "startMs": 416668,
+          "endMs": 417209,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 418120,
+          "endMs": 418265,
+          "role": "narrator"
+        },
+        {
+          "text": "old",
+          "startMs": 418278,
+          "endMs": 418542,
+          "role": "narrator"
+        },
+        {
+          "text": "quarrels",
+          "startMs": 418555,
+          "endMs": 419083,
+          "role": "narrator"
+        },
+        {
+          "text": "felt",
+          "startMs": 419096,
+          "endMs": 419399,
+          "role": "narrator"
+        },
+        {
+          "text": "far",
+          "startMs": 419412,
+          "endMs": 419675,
+          "role": "narrator"
+        },
+        {
+          "text": "away",
+          "startMs": 419688,
+          "endMs": 420242,
+          "role": "narrator"
+        },
+        {
+          "text": "Al-Ra’ad",
+          "startMs": 421151,
+          "endMs": 421796,
+          "role": "narrator"
+        },
+        {
+          "text": "did",
+          "startMs": 421809,
+          "endMs": 421981,
+          "role": "narrator"
+        },
+        {
+          "text": "not",
+          "startMs": 421995,
+          "endMs": 422245,
+          "role": "narrator"
+        },
+        {
+          "text": "appear",
+          "startMs": 422258,
+          "endMs": 422601,
+          "role": "narrator"
+        },
+        {
+          "text": "again",
+          "startMs": 422614,
+          "endMs": 422930,
+          "role": "narrator"
+        },
+        {
+          "text": "that",
+          "startMs": 422943,
+          "endMs": 423127,
+          "role": "narrator"
+        },
+        {
+          "text": "night",
+          "startMs": 423140,
+          "endMs": 423681,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 424603,
+          "endMs": 424735,
+          "role": "narrator"
+        },
+        {
+          "text": "ring",
+          "startMs": 424749,
+          "endMs": 424985,
+          "role": "narrator"
+        },
+        {
+          "text": "sat",
+          "startMs": 424999,
+          "endMs": 425301,
+          "role": "narrator"
+        },
+        {
+          "text": "quietly",
+          "startMs": 425314,
+          "endMs": 425868,
+          "role": "narrator"
+        },
+        {
+          "text": "on",
+          "startMs": 425881,
+          "endMs": 426052,
+          "role": "narrator"
+        },
+        {
+          "text": "Judar’s",
+          "startMs": 426065,
+          "endMs": 426514,
+          "role": "narrator"
+        },
+        {
+          "text": "finger",
+          "startMs": 426527,
+          "endMs": 427054,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 427976,
+          "endMs": 428121,
+          "role": "narrator"
+        },
+        {
+          "text": "fountain",
+          "startMs": 428134,
+          "endMs": 428701,
+          "role": "narrator"
+        },
+        {
+          "text": "went",
+          "startMs": 428714,
+          "endMs": 428965,
+          "role": "narrator"
+        },
+        {
+          "text": "on",
+          "startMs": 428978,
+          "endMs": 429123,
+          "role": "narrator"
+        },
+        {
+          "text": "speaking",
+          "startMs": 429136,
+          "endMs": 429623,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 429636,
+          "endMs": 429729,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 429742,
+          "endMs": 429821,
+          "role": "narrator"
+        },
+        {
+          "text": "courtyard",
+          "startMs": 429835,
+          "endMs": 430493,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "When the stars came out, they went down to the new rooms. Judar’s mother chose a chamber with a window over the garden. His brothers took rooms of their own. Judar stood a moment in the hall and listened to the quiet of a house that had not existed at dawn.",
+      "startChar": 5441,
+      "endChar": 5698,
+      "startMs": 431522,
+      "endMs": 448677,
+      "words": [
+        {
+          "text": "When",
+          "startMs": 431522,
+          "endMs": 431733,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 431746,
+          "endMs": 431865,
+          "role": "narrator"
+        },
+        {
+          "text": "stars",
+          "startMs": 431878,
+          "endMs": 432273,
+          "role": "narrator"
+        },
+        {
+          "text": "came",
+          "startMs": 432286,
+          "endMs": 432576,
+          "role": "narrator"
+        },
+        {
+          "text": "out",
+          "startMs": 432589,
+          "endMs": 432971,
+          "role": "narrator"
+        },
+        {
+          "text": "they",
+          "startMs": 433182,
+          "endMs": 433300,
+          "role": "narrator"
+        },
+        {
+          "text": "went",
+          "startMs": 433314,
+          "endMs": 433591,
+          "role": "narrator"
+        },
+        {
+          "text": "down",
+          "startMs": 433604,
+          "endMs": 433854,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 433867,
+          "endMs": 433986,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 433999,
+          "endMs": 434104,
+          "role": "narrator"
+        },
+        {
+          "text": "new",
+          "startMs": 434117,
+          "endMs": 434368,
+          "role": "narrator"
+        },
+        {
+          "text": "rooms",
+          "startMs": 434381,
+          "endMs": 434974,
+          "role": "narrator"
+        },
+        {
+          "text": "Judar’s",
+          "startMs": 435898,
+          "endMs": 436360,
+          "role": "narrator"
+        },
+        {
+          "text": "mother",
+          "startMs": 436373,
+          "endMs": 436676,
+          "role": "narrator"
+        },
+        {
+          "text": "chose",
+          "startMs": 436689,
+          "endMs": 437005,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 437019,
+          "endMs": 437084,
+          "role": "narrator"
+        },
+        {
+          "text": "chamber",
+          "startMs": 437098,
+          "endMs": 437558,
+          "role": "narrator"
+        },
+        {
+          "text": "with",
+          "startMs": 437571,
+          "endMs": 437717,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 437730,
+          "endMs": 437796,
+          "role": "narrator"
+        },
+        {
+          "text": "window",
+          "startMs": 437809,
+          "endMs": 438309,
+          "role": "narrator"
+        },
+        {
+          "text": "over",
+          "startMs": 438322,
+          "endMs": 438600,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 438613,
+          "endMs": 438718,
+          "role": "narrator"
+        },
+        {
+          "text": "garden",
+          "startMs": 438731,
+          "endMs": 439337,
+          "role": "narrator"
+        },
+        {
+          "text": "His",
+          "startMs": 440246,
+          "endMs": 440457,
+          "role": "narrator"
+        },
+        {
+          "text": "brothers",
+          "startMs": 440470,
+          "endMs": 440878,
+          "role": "narrator"
+        },
+        {
+          "text": "took",
+          "startMs": 440891,
+          "endMs": 441142,
+          "role": "narrator"
+        },
+        {
+          "text": "rooms",
+          "startMs": 441155,
+          "endMs": 441471,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 441484,
+          "endMs": 441589,
+          "role": "narrator"
+        },
+        {
+          "text": "their",
+          "startMs": 441603,
+          "endMs": 441775,
+          "role": "narrator"
+        },
+        {
+          "text": "own",
+          "startMs": 441788,
+          "endMs": 442222,
+          "role": "narrator"
+        },
+        {
+          "text": "Judar",
+          "startMs": 443131,
+          "endMs": 443527,
+          "role": "narrator"
+        },
+        {
+          "text": "stood",
+          "startMs": 443540,
+          "endMs": 443816,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 443829,
+          "endMs": 443895,
+          "role": "narrator"
+        },
+        {
+          "text": "moment",
+          "startMs": 443908,
+          "endMs": 444370,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 444383,
+          "endMs": 444501,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 444514,
+          "endMs": 444593,
+          "role": "narrator"
+        },
+        {
+          "text": "hall",
+          "startMs": 444607,
+          "endMs": 444975,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 444988,
+          "endMs": 445108,
+          "role": "narrator"
+        },
+        {
+          "text": "listened",
+          "startMs": 445121,
+          "endMs": 445529,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 445542,
+          "endMs": 445634,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 445647,
+          "endMs": 445752,
+          "role": "narrator"
+        },
+        {
+          "text": "quiet",
+          "startMs": 445765,
+          "endMs": 446214,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 446227,
+          "endMs": 446319,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 446332,
+          "endMs": 446385,
+          "role": "narrator"
+        },
+        {
+          "text": "house",
+          "startMs": 446398,
+          "endMs": 446860,
+          "role": "narrator"
+        },
+        {
+          "text": "that",
+          "startMs": 446873,
+          "endMs": 447017,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 447031,
+          "endMs": 447162,
+          "role": "narrator"
+        },
+        {
+          "text": "not",
+          "startMs": 447175,
+          "endMs": 447438,
+          "role": "narrator"
+        },
+        {
+          "text": "existed",
+          "startMs": 447452,
+          "endMs": 448058,
+          "role": "narrator"
+        },
+        {
+          "text": "at",
+          "startMs": 448071,
+          "endMs": 448176,
+          "role": "narrator"
+        },
+        {
+          "text": "dawn",
+          "startMs": 448190,
+          "endMs": 448677,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "Then he lay down in a bed that Al-Ra’ad’s helpers had made ready. The palace held the warmth of the day. Somewhere a door settled on its hinges. Judar thought of Abd al-Samad, and of the ring, and of the jinni who could raise a golden house between supper and dawn.",
+      "startChar": 5699,
+      "endChar": 5964,
+      "startMs": 449712,
+      "endMs": 467459,
+      "words": [
+        {
+          "text": "Then",
+          "startMs": 449712,
+          "endMs": 449910,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 449923,
+          "endMs": 450055,
+          "role": "narrator"
+        },
+        {
+          "text": "lay",
+          "startMs": 450068,
+          "endMs": 450266,
+          "role": "narrator"
+        },
+        {
+          "text": "down",
+          "startMs": 450279,
+          "endMs": 450582,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 450595,
+          "endMs": 450713,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 450726,
+          "endMs": 450792,
+          "role": "narrator"
+        },
+        {
+          "text": "bed",
+          "startMs": 450805,
+          "endMs": 451135,
+          "role": "narrator"
+        },
+        {
+          "text": "that",
+          "startMs": 451148,
+          "endMs": 451333,
+          "role": "narrator"
+        },
+        {
+          "text": "Al-Ra’ad’s",
+          "startMs": 451346,
+          "endMs": 451991,
+          "role": "narrator"
+        },
+        {
+          "text": "helpers",
+          "startMs": 452005,
+          "endMs": 452465,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 452478,
+          "endMs": 452650,
+          "role": "narrator"
+        },
+        {
+          "text": "made",
+          "startMs": 452664,
+          "endMs": 452900,
+          "role": "narrator"
+        },
+        {
+          "text": "ready",
+          "startMs": 452914,
+          "endMs": 453335,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 454246,
+          "endMs": 454405,
+          "role": "narrator"
+        },
+        {
+          "text": "palace",
+          "startMs": 454418,
+          "endMs": 454866,
+          "role": "narrator"
+        },
+        {
+          "text": "held",
+          "startMs": 454879,
+          "endMs": 455155,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 455169,
+          "endMs": 455274,
+          "role": "narrator"
+        },
+        {
+          "text": "warmth",
+          "startMs": 455288,
+          "endMs": 455761,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 455774,
+          "endMs": 455893,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 455906,
+          "endMs": 455998,
+          "role": "narrator"
+        },
+        {
+          "text": "day",
+          "startMs": 456011,
+          "endMs": 456460,
+          "role": "narrator"
+        },
+        {
+          "text": "Somewhere",
+          "startMs": 457369,
+          "endMs": 457856,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 457870,
+          "endMs": 457975,
+          "role": "narrator"
+        },
+        {
+          "text": "door",
+          "startMs": 457988,
+          "endMs": 458264,
+          "role": "narrator"
+        },
+        {
+          "text": "settled",
+          "startMs": 458277,
+          "endMs": 458752,
+          "role": "narrator"
+        },
+        {
+          "text": "on",
+          "startMs": 458765,
+          "endMs": 458884,
+          "role": "narrator"
+        },
+        {
+          "text": "its",
+          "startMs": 458897,
+          "endMs": 459028,
+          "role": "narrator"
+        },
+        {
+          "text": "hinges",
+          "startMs": 459042,
+          "endMs": 459700,
+          "role": "narrator"
+        },
+        {
+          "text": "Judar",
+          "startMs": 460623,
+          "endMs": 460991,
+          "role": "narrator"
+        },
+        {
+          "text": "thought",
+          "startMs": 461004,
+          "endMs": 461295,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 461308,
+          "endMs": 461439,
+          "role": "narrator"
+        },
+        {
+          "text": "Abd",
+          "startMs": 461452,
+          "endMs": 461729,
+          "role": "narrator"
+        },
+        {
+          "text": "al-Samad",
+          "startMs": 461742,
+          "endMs": 462401,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 462585,
+          "endMs": 462743,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 462756,
+          "endMs": 462875,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 462889,
+          "endMs": 462981,
+          "role": "narrator"
+        },
+        {
+          "text": "ring",
+          "startMs": 462994,
+          "endMs": 463336,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 463612,
+          "endMs": 463771,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 463784,
+          "endMs": 463903,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 463916,
+          "endMs": 464034,
+          "role": "narrator"
+        },
+        {
+          "text": "jinni",
+          "startMs": 464048,
+          "endMs": 464455,
+          "role": "narrator"
+        },
+        {
+          "text": "who",
+          "startMs": 464469,
+          "endMs": 464628,
+          "role": "narrator"
+        },
+        {
+          "text": "could",
+          "startMs": 464641,
+          "endMs": 464812,
+          "role": "narrator"
+        },
+        {
+          "text": "raise",
+          "startMs": 464825,
+          "endMs": 465141,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 465154,
+          "endMs": 465220,
+          "role": "narrator"
+        },
+        {
+          "text": "golden",
+          "startMs": 465233,
+          "endMs": 465642,
+          "role": "narrator"
+        },
+        {
+          "text": "house",
+          "startMs": 465655,
+          "endMs": 466010,
+          "role": "narrator"
+        },
+        {
+          "text": "between",
+          "startMs": 466023,
+          "endMs": 466366,
+          "role": "narrator"
+        },
+        {
+          "text": "supper",
+          "startMs": 466380,
+          "endMs": 466787,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 466801,
+          "endMs": 466932,
+          "role": "narrator"
+        },
+        {
+          "text": "dawn",
+          "startMs": 466945,
+          "endMs": 467459,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "He closed his eyes. The night was calm. The palace stood. Morning would come, and the gold would still be there, and his mother would wake in a room with a whole roof over her head.",
+      "startChar": 5965,
+      "endChar": 6146,
+      "startMs": 468502,
+      "endMs": 481315,
+      "words": [
+        {
+          "text": "He",
+          "startMs": 468502,
+          "endMs": 468673,
+          "role": "narrator"
+        },
+        {
+          "text": "closed",
+          "startMs": 468686,
+          "endMs": 469161,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 469174,
+          "endMs": 469332,
+          "role": "narrator"
+        },
+        {
+          "text": "eyes",
+          "startMs": 469346,
+          "endMs": 469833,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 470746,
+          "endMs": 470890,
+          "role": "narrator"
+        },
+        {
+          "text": "night",
+          "startMs": 470904,
+          "endMs": 471233,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 471247,
+          "endMs": 471391,
+          "role": "narrator"
+        },
+        {
+          "text": "calm",
+          "startMs": 471405,
+          "endMs": 471932,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 472854,
+          "endMs": 472999,
+          "role": "narrator"
+        },
+        {
+          "text": "palace",
+          "startMs": 473012,
+          "endMs": 473434,
+          "role": "narrator"
+        },
+        {
+          "text": "stood",
+          "startMs": 473447,
+          "endMs": 473882,
+          "role": "narrator"
+        },
+        {
+          "text": "Morning",
+          "startMs": 474791,
+          "endMs": 475253,
+          "role": "narrator"
+        },
+        {
+          "text": "would",
+          "startMs": 475266,
+          "endMs": 475424,
+          "role": "narrator"
+        },
+        {
+          "text": "come",
+          "startMs": 475437,
+          "endMs": 475819,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 476083,
+          "endMs": 476175,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 476188,
+          "endMs": 476294,
+          "role": "narrator"
+        },
+        {
+          "text": "gold",
+          "startMs": 476307,
+          "endMs": 476663,
+          "role": "narrator"
+        },
+        {
+          "text": "would",
+          "startMs": 476676,
+          "endMs": 476834,
+          "role": "narrator"
+        },
+        {
+          "text": "still",
+          "startMs": 476847,
+          "endMs": 477163,
+          "role": "narrator"
+        },
+        {
+          "text": "be",
+          "startMs": 477177,
+          "endMs": 477308,
+          "role": "narrator"
+        },
+        {
+          "text": "there",
+          "startMs": 477321,
+          "endMs": 477638,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 477967,
+          "endMs": 478099,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 478112,
+          "endMs": 478284,
+          "role": "narrator"
+        },
+        {
+          "text": "mother",
+          "startMs": 478297,
+          "endMs": 478587,
+          "role": "narrator"
+        },
+        {
+          "text": "would",
+          "startMs": 478600,
+          "endMs": 478784,
+          "role": "narrator"
+        },
+        {
+          "text": "wake",
+          "startMs": 478798,
+          "endMs": 479061,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 479074,
+          "endMs": 479167,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 479180,
+          "endMs": 479245,
+          "role": "narrator"
+        },
+        {
+          "text": "room",
+          "startMs": 479259,
+          "endMs": 479575,
+          "role": "narrator"
+        },
+        {
+          "text": "with",
+          "startMs": 479589,
+          "endMs": 479720,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 479733,
+          "endMs": 479786,
+          "role": "narrator"
+        },
+        {
+          "text": "whole",
+          "startMs": 479799,
+          "endMs": 480195,
+          "role": "narrator"
+        },
+        {
+          "text": "roof",
+          "startMs": 480208,
+          "endMs": 480511,
+          "role": "narrator"
+        },
+        {
+          "text": "over",
+          "startMs": 480524,
+          "endMs": 480748,
+          "role": "narrator"
+        },
+        {
+          "text": "her",
+          "startMs": 480762,
+          "endMs": 480880,
+          "role": "narrator"
+        },
+        {
+          "text": "head",
+          "startMs": 480893,
+          "endMs": 481315,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "A gift is safest when it is used for kindness. Remember the leaking roof, and do not grow proud of a palace raised in one night.",
+      "startChar": 6147,
+      "endChar": 6275,
+      "startMs": 482354,
+      "endMs": 491486,
+      "words": [
+        {
+          "text": "A",
+          "startMs": 482354,
+          "endMs": 482457,
+          "role": "moral"
+        },
+        {
+          "text": "gift",
+          "startMs": 482472,
+          "endMs": 482796,
+          "role": "moral"
+        },
+        {
+          "text": "is",
+          "startMs": 482811,
+          "endMs": 482959,
+          "role": "moral"
+        },
+        {
+          "text": "safest",
+          "startMs": 482974,
+          "endMs": 483519,
+          "role": "moral"
+        },
+        {
+          "text": "when",
+          "startMs": 483534,
+          "endMs": 483696,
+          "role": "moral"
+        },
+        {
+          "text": "it",
+          "startMs": 483710,
+          "endMs": 483813,
+          "role": "moral"
+        },
+        {
+          "text": "is",
+          "startMs": 483828,
+          "endMs": 483961,
+          "role": "moral"
+        },
+        {
+          "text": "used",
+          "startMs": 483976,
+          "endMs": 484359,
+          "role": "moral"
+        },
+        {
+          "text": "for",
+          "startMs": 484374,
+          "endMs": 484492,
+          "role": "moral"
+        },
+        {
+          "text": "kindness",
+          "startMs": 484506,
+          "endMs": 485347,
+          "role": "moral"
+        },
+        {
+          "text": "Remember",
+          "startMs": 486372,
+          "endMs": 486829,
+          "role": "moral"
+        },
+        {
+          "text": "the",
+          "startMs": 486844,
+          "endMs": 486947,
+          "role": "moral"
+        },
+        {
+          "text": "leaking",
+          "startMs": 486961,
+          "endMs": 487389,
+          "role": "moral"
+        },
+        {
+          "text": "roof",
+          "startMs": 487404,
+          "endMs": 487802,
+          "role": "moral"
+        },
+        {
+          "text": "and",
+          "startMs": 488066,
+          "endMs": 488185,
+          "role": "moral"
+        },
+        {
+          "text": "do",
+          "startMs": 488200,
+          "endMs": 488391,
+          "role": "moral"
+        },
+        {
+          "text": "not",
+          "startMs": 488406,
+          "endMs": 488701,
+          "role": "moral"
+        },
+        {
+          "text": "grow",
+          "startMs": 488715,
+          "endMs": 489011,
+          "role": "moral"
+        },
+        {
+          "text": "proud",
+          "startMs": 489025,
+          "endMs": 489408,
+          "role": "moral"
+        },
+        {
+          "text": "of",
+          "startMs": 489422,
+          "endMs": 489497,
+          "role": "moral"
+        },
+        {
+          "text": "a",
+          "startMs": 489512,
+          "endMs": 489585,
+          "role": "moral"
+        },
+        {
+          "text": "palace",
+          "startMs": 489600,
+          "endMs": 490013,
+          "role": "moral"
+        },
+        {
+          "text": "raised",
+          "startMs": 490027,
+          "endMs": 490469,
+          "role": "moral"
+        },
+        {
+          "text": "in",
+          "startMs": 490484,
+          "endMs": 490631,
+          "role": "moral"
+        },
+        {
+          "text": "one",
+          "startMs": 490646,
+          "endMs": 490985,
+          "role": "moral"
+        },
+        {
+          "text": "night",
+          "startMs": 491000,
+          "endMs": 491486,
+          "role": "moral"
+        }
+      ]
+    }
+  ]
+}

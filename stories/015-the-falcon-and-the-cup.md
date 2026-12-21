@@ -47,3 +47,5 @@ That night King Sindibad sat in his tent with the falcon near him. The golden cu
 “Next time,” he told the falcon, “I will look where you look, before I lift the cup.”
 
 The falcon settled her feathers. The king smiled. The story of that day stayed with him: a hunt, a thirsty hour, a tree that dripped, and a falcon who struck the cup from King Sindibad’s hand.
+
+Moral: Look where a faithful falcon looks before you lift the cup. A struck cup may have saved the king.

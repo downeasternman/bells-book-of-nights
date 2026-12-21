@@ -1,0 +1,6441 @@
+{
+  "image": 187,
+  "voice": "multi",
+  "rate": "-5%",
+  "durationMs": 434014,
+  "speakText": "Princess Budur and Prince Kamar al-Zaman had been parted by a stolen jewel and a long road. Budur woke in the travelling camp and found her husband gone. She did not tell the servants the truth, for she feared confusion on the road. She put on her husband’s clothes and a turban, because she and the prince looked so alike that the company believed she was Kamar al-Zaman. She led them on until they reached the City of Ebony, ruled by an old king named Armanus. King Armanus welcomed the young stranger. He was tired of ruling, and he had a daughter named Hayat al-Nufus. Thinking Budur was a prince, he offered her the throne. Budur was afraid to refuse and afraid to tell the truth too soon, so she accepted, hoping time would bring Kamar al-Zaman back to her. She ruled kindly. She kept her secret. Hayat al-Nufus became her friend and kept the secret too. Together they managed the palace, and the people of Ebony thought they had a young and gentle king. Meanwhile Kamar al-Zaman had followed the bird that stole the jewel. He found work in a garden, found the jewel again, and found jars of gold under a carob tree. He packed the gold under olives and meant to sail home. The ship left without him. Later, sailors carried those olive bottles to the City of Ebony. Budur bought them, found the gold, and found her jewel. She knew then that Kamar al-Zaman was alive. She sent for him, calling him a gardener who owed a debt. When Kamar al-Zaman arrived, dusty and puzzled, Budur knew him at once. He did not know her. She sat on the throne in royal clothes, with a king’s turban and a calm face. She ordered the servants to take him to the bath and dress him in clean robes. Then she gave him honours, a fine room, and work in the palace. Kamar al-Zaman was grateful, but uneasy. He did not understand why a strange king favoured him so much. He asked the servants, and they only smiled and said the king liked clever gardeners. Days passed. Budur watched him in the hall, at meals, and in the garden court. She longed to tell him the truth, but she also wanted to be sure he was the same loyal prince she remembered. Hayat al-Nufus whispered, How long will you keep him guessing? A little longer, said Budur. If I tell him too quickly, I may weep, and a king on a throne should not weep in front of the guards. Kamar al-Zaman asked leave to depart. You have been generous, he said, but I must search for my wife. Budur smiled. Stay. There is a reason for my favour. He stayed, because he was a guest and because the city might hold news of Budur. At night he walked the balcony and looked at the sea. By day he served the young king and wondered. Sometimes the king’s eyes seemed strangely familiar, but the turban and the royal coat hid the face he loved. At last Budur decided the game had gone far enough. She sent the attendants away. Only Hayat al-Nufus waited behind a curtain, ready to help if needed. Kamar al-Zaman stood before the throne, polite and tired of riddles. You still do not know me, said Budur, in the deeper voice she used as king. I know you are the ruler of this city, he said. I know you have been kind. I do not know why. Budur tried to keep a solemn face. She asked him riddles about gardens, birds, and red jewels. He answered honestly. She asked if he remembered a tent in a meadow, and a sash, and a stone like a pomegranate seed. His eyes widened. Still he did not look past the turban. Then Budur laughed. It was not a king’s laugh. It was her own laugh, bright and sudden, the laugh Kamar al-Zaman had heard in her father’s palace and on the road and in the quiet of evening. She laughed until she had to hold the arm of the throne. The royal frown broke. The disguise, which had fooled a city, could not fool that sound. Kamar al-Zaman stared. That laugh— Budur stood up. She was still dressed as a king: long coat, sash, boots, and turban. She did not change her clothes. She simply lifted her chin and spoke in her true voice. I am Budur, she said. I took your clothes when you vanished, so the camp would stay safe. I became king here because I had no other door. I found your jewel in the olives. I brought you to this palace. I have been waiting for you to look properly. Kamar al-Zaman’s face changed from confusion to joy. He stepped forward. Budur came down from the throne. They hugged, tightly, the way people hug when a long fear finally ends. The turban tipped. Hayat al-Nufus laughed behind the curtain and then came out to greet them. I told you he would know the laugh, she said. They sat together, the three of them, and told their stories: the bird, the garden, the gold, the throne, the waiting. Kamar al-Zaman apologised for taking the jewel without asking. Budur apologised for the long disguise. Hayat al-Nufus said both apologies were accepted, and that supper was waiting. They laughed again, more softly this time, and the throne room felt like an ordinary room at last. Later they would tell King Armanus the truth, and he would marvel and be glad. That night they did not hurry. Lamps burned in the quiet room. Budur, still in her king’s coat, sat beside Kamar al-Zaman, and he held her hand. The laugh that had given her away still seemed to hang in the air, warm and familiar. Hayat al-Nufus brought fruit and then left them to talk. Outside, the City of Ebony settled into sleep, and the two who had been lost to each other were together again. A true laugh can give away the one you thought was lost. Sit together, tell the long road, and hold the hand that found you.",
+  "roles": {
+    "budur": {
+      "voice": "en-GB-SoniaNeural",
+      "rate": "-5%",
+      "pitch": "+2Hz"
+    },
+    "hayat": {
+      "voice": "en-GB-SoniaNeural",
+      "rate": "-5%",
+      "pitch": "+4Hz"
+    },
+    "kamaralzaman": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-5%",
+      "pitch": "+2Hz"
+    },
+    "moral": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-15%",
+      "pitch": "-30Hz"
+    },
+    "narrator": {
+      "voice": "en-GB-SoniaNeural",
+      "rate": "-5%",
+      "pitch": "+0Hz"
+    }
+  },
+  "paragraphs": [
+    {
+      "text": "Princess Budur and Prince Kamar al-Zaman had been parted by a stolen jewel and a long road. Budur woke in the travelling camp and found her husband gone. She did not tell the servants the truth, for she feared confusion on the road. She put on her husband’s clothes and a turban, because she and the prince looked so alike that the company believed she was Kamar al-Zaman. She led them on until they reached the City of Ebony, ruled by an old king named Armanus.",
+      "startChar": 0,
+      "endChar": 462,
+      "startMs": 102,
+      "endMs": 30336,
+      "words": [
+        {
+          "text": "Princess",
+          "startMs": 102,
+          "endMs": 615,
+          "role": "narrator"
+        },
+        {
+          "text": "Budur",
+          "startMs": 628,
+          "endMs": 1129,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 1143,
+          "endMs": 1261,
+          "role": "narrator"
+        },
+        {
+          "text": "Prince",
+          "startMs": 1274,
+          "endMs": 1616,
+          "role": "narrator"
+        },
+        {
+          "text": "Kamar",
+          "startMs": 1629,
+          "endMs": 1985,
+          "role": "narrator"
+        },
+        {
+          "text": "al-Zaman",
+          "startMs": 1998,
+          "endMs": 2644,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 2657,
+          "endMs": 2815,
+          "role": "narrator"
+        },
+        {
+          "text": "been",
+          "startMs": 2828,
+          "endMs": 2986,
+          "role": "narrator"
+        },
+        {
+          "text": "parted",
+          "startMs": 2999,
+          "endMs": 3486,
+          "role": "narrator"
+        },
+        {
+          "text": "by",
+          "startMs": 3499,
+          "endMs": 3631,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 3645,
+          "endMs": 3710,
+          "role": "narrator"
+        },
+        {
+          "text": "stolen",
+          "startMs": 3724,
+          "endMs": 4224,
+          "role": "narrator"
+        },
+        {
+          "text": "jewel",
+          "startMs": 4237,
+          "endMs": 4658,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 4671,
+          "endMs": 4816,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 4829,
+          "endMs": 4895,
+          "role": "narrator"
+        },
+        {
+          "text": "long",
+          "startMs": 4908,
+          "endMs": 5198,
+          "role": "narrator"
+        },
+        {
+          "text": "road",
+          "startMs": 5211,
+          "endMs": 5646,
+          "role": "narrator"
+        },
+        {
+          "text": "Budur",
+          "startMs": 6570,
+          "endMs": 7018,
+          "role": "narrator"
+        },
+        {
+          "text": "woke",
+          "startMs": 7031,
+          "endMs": 7373,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 7386,
+          "endMs": 7491,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 7505,
+          "endMs": 7597,
+          "role": "narrator"
+        },
+        {
+          "text": "travelling",
+          "startMs": 7610,
+          "endMs": 8111,
+          "role": "narrator"
+        },
+        {
+          "text": "camp",
+          "startMs": 8124,
+          "endMs": 8505,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 8519,
+          "endMs": 8624,
+          "role": "narrator"
+        },
+        {
+          "text": "found",
+          "startMs": 8637,
+          "endMs": 9045,
+          "role": "narrator"
+        },
+        {
+          "text": "her",
+          "startMs": 9058,
+          "endMs": 9177,
+          "role": "narrator"
+        },
+        {
+          "text": "husband",
+          "startMs": 9190,
+          "endMs": 9730,
+          "role": "narrator"
+        },
+        {
+          "text": "gone",
+          "startMs": 9743,
+          "endMs": 10217,
+          "role": "narrator"
+        },
+        {
+          "text": "She",
+          "startMs": 11126,
+          "endMs": 11336,
+          "role": "narrator"
+        },
+        {
+          "text": "did",
+          "startMs": 11350,
+          "endMs": 11521,
+          "role": "narrator"
+        },
+        {
+          "text": "not",
+          "startMs": 11534,
+          "endMs": 11784,
+          "role": "narrator"
+        },
+        {
+          "text": "tell",
+          "startMs": 11797,
+          "endMs": 12034,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 12047,
+          "endMs": 12153,
+          "role": "narrator"
+        },
+        {
+          "text": "servants",
+          "startMs": 12166,
+          "endMs": 12627,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 12640,
+          "endMs": 12745,
+          "role": "narrator"
+        },
+        {
+          "text": "truth",
+          "startMs": 12759,
+          "endMs": 13232,
+          "role": "narrator"
+        },
+        {
+          "text": "for",
+          "startMs": 13456,
+          "endMs": 13575,
+          "role": "narrator"
+        },
+        {
+          "text": "she",
+          "startMs": 13588,
+          "endMs": 13759,
+          "role": "narrator"
+        },
+        {
+          "text": "feared",
+          "startMs": 13773,
+          "endMs": 14128,
+          "role": "narrator"
+        },
+        {
+          "text": "confusion",
+          "startMs": 14141,
+          "endMs": 14825,
+          "role": "narrator"
+        },
+        {
+          "text": "on",
+          "startMs": 14838,
+          "endMs": 14958,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 14971,
+          "endMs": 15063,
+          "role": "narrator"
+        },
+        {
+          "text": "road",
+          "startMs": 15076,
+          "endMs": 15524,
+          "role": "narrator"
+        },
+        {
+          "text": "She",
+          "startMs": 16446,
+          "endMs": 16669,
+          "role": "narrator"
+        },
+        {
+          "text": "put",
+          "startMs": 16683,
+          "endMs": 16893,
+          "role": "narrator"
+        },
+        {
+          "text": "on",
+          "startMs": 16906,
+          "endMs": 17051,
+          "role": "narrator"
+        },
+        {
+          "text": "her",
+          "startMs": 17064,
+          "endMs": 17196,
+          "role": "narrator"
+        },
+        {
+          "text": "husband’s",
+          "startMs": 17209,
+          "endMs": 17722,
+          "role": "narrator"
+        },
+        {
+          "text": "clothes",
+          "startMs": 17735,
+          "endMs": 18236,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 18249,
+          "endMs": 18368,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 18381,
+          "endMs": 18434,
+          "role": "narrator"
+        },
+        {
+          "text": "turban",
+          "startMs": 18447,
+          "endMs": 18999,
+          "role": "narrator"
+        },
+        {
+          "text": "because",
+          "startMs": 19264,
+          "endMs": 19592,
+          "role": "narrator"
+        },
+        {
+          "text": "she",
+          "startMs": 19606,
+          "endMs": 19948,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 19961,
+          "endMs": 20066,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 20079,
+          "endMs": 20185,
+          "role": "narrator"
+        },
+        {
+          "text": "prince",
+          "startMs": 20198,
+          "endMs": 20527,
+          "role": "narrator"
+        },
+        {
+          "text": "looked",
+          "startMs": 20540,
+          "endMs": 20817,
+          "role": "narrator"
+        },
+        {
+          "text": "so",
+          "startMs": 20830,
+          "endMs": 21067,
+          "role": "narrator"
+        },
+        {
+          "text": "alike",
+          "startMs": 21080,
+          "endMs": 21475,
+          "role": "narrator"
+        },
+        {
+          "text": "that",
+          "startMs": 21488,
+          "endMs": 21620,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 21633,
+          "endMs": 21738,
+          "role": "narrator"
+        },
+        {
+          "text": "company",
+          "startMs": 21751,
+          "endMs": 22252,
+          "role": "narrator"
+        },
+        {
+          "text": "believed",
+          "startMs": 22266,
+          "endMs": 22752,
+          "role": "narrator"
+        },
+        {
+          "text": "she",
+          "startMs": 22766,
+          "endMs": 22923,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 22937,
+          "endMs": 23094,
+          "role": "narrator"
+        },
+        {
+          "text": "Kamar",
+          "startMs": 23108,
+          "endMs": 23490,
+          "role": "narrator"
+        },
+        {
+          "text": "al-Zaman",
+          "startMs": 23503,
+          "endMs": 24227,
+          "role": "narrator"
+        },
+        {
+          "text": "She",
+          "startMs": 25136,
+          "endMs": 25360,
+          "role": "narrator"
+        },
+        {
+          "text": "led",
+          "startMs": 25373,
+          "endMs": 25610,
+          "role": "narrator"
+        },
+        {
+          "text": "them",
+          "startMs": 25623,
+          "endMs": 25781,
+          "role": "narrator"
+        },
+        {
+          "text": "on",
+          "startMs": 25794,
+          "endMs": 25978,
+          "role": "narrator"
+        },
+        {
+          "text": "until",
+          "startMs": 25991,
+          "endMs": 26321,
+          "role": "narrator"
+        },
+        {
+          "text": "they",
+          "startMs": 26334,
+          "endMs": 26453,
+          "role": "narrator"
+        },
+        {
+          "text": "reached",
+          "startMs": 26466,
+          "endMs": 26808,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 26821,
+          "endMs": 26913,
+          "role": "narrator"
+        },
+        {
+          "text": "City",
+          "startMs": 26926,
+          "endMs": 27242,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 27255,
+          "endMs": 27347,
+          "role": "narrator"
+        },
+        {
+          "text": "Ebony",
+          "startMs": 27361,
+          "endMs": 27783,
+          "role": "narrator"
+        },
+        {
+          "text": "ruled",
+          "startMs": 28059,
+          "endMs": 28375,
+          "role": "narrator"
+        },
+        {
+          "text": "by",
+          "startMs": 28388,
+          "endMs": 28546,
+          "role": "narrator"
+        },
+        {
+          "text": "an",
+          "startMs": 28559,
+          "endMs": 28704,
+          "role": "narrator"
+        },
+        {
+          "text": "old",
+          "startMs": 28717,
+          "endMs": 28993,
+          "role": "narrator"
+        },
+        {
+          "text": "king",
+          "startMs": 29006,
+          "endMs": 29270,
+          "role": "narrator"
+        },
+        {
+          "text": "named",
+          "startMs": 29284,
+          "endMs": 29599,
+          "role": "narrator"
+        },
+        {
+          "text": "Armanus",
+          "startMs": 29613,
+          "endMs": 30336,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "King Armanus welcomed the young stranger. He was tired of ruling, and he had a daughter named Hayat al-Nufus. Thinking Budur was a prince, he offered her the throne. Budur was afraid to refuse and afraid to tell the truth too soon, so she accepted, hoping time would bring Kamar al-Zaman back to her. She ruled kindly. She kept her secret. Hayat al-Nufus became her friend and kept the secret too. Together they managed the palace, and the people of Ebony thought they had a young and gentle king.",
+      "startChar": 463,
+      "endChar": 960,
+      "startMs": 31372,
+      "endMs": 67659,
+      "words": [
+        {
+          "text": "King",
+          "startMs": 31372,
+          "endMs": 31662,
+          "role": "narrator"
+        },
+        {
+          "text": "Armanus",
+          "startMs": 31675,
+          "endMs": 32176,
+          "role": "narrator"
+        },
+        {
+          "text": "welcomed",
+          "startMs": 32189,
+          "endMs": 32715,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 32728,
+          "endMs": 32821,
+          "role": "narrator"
+        },
+        {
+          "text": "young",
+          "startMs": 32834,
+          "endMs": 33149,
+          "role": "narrator"
+        },
+        {
+          "text": "stranger",
+          "startMs": 33163,
+          "endMs": 33848,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 34758,
+          "endMs": 34916,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 34929,
+          "endMs": 35100,
+          "role": "narrator"
+        },
+        {
+          "text": "tired",
+          "startMs": 35114,
+          "endMs": 35508,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 35523,
+          "endMs": 35641,
+          "role": "narrator"
+        },
+        {
+          "text": "ruling",
+          "startMs": 35654,
+          "endMs": 36154,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 36470,
+          "endMs": 36588,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 36601,
+          "endMs": 36746,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 36759,
+          "endMs": 36917,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 36930,
+          "endMs": 37009,
+          "role": "narrator"
+        },
+        {
+          "text": "daughter",
+          "startMs": 37023,
+          "endMs": 37418,
+          "role": "narrator"
+        },
+        {
+          "text": "named",
+          "startMs": 37431,
+          "endMs": 37787,
+          "role": "narrator"
+        },
+        {
+          "text": "Hayat",
+          "startMs": 37800,
+          "endMs": 38247,
+          "role": "narrator"
+        },
+        {
+          "text": "al-Nufus",
+          "startMs": 38260,
+          "endMs": 39130,
+          "role": "narrator"
+        },
+        {
+          "text": "Thinking",
+          "startMs": 40038,
+          "endMs": 40538,
+          "role": "narrator"
+        },
+        {
+          "text": "Budur",
+          "startMs": 40551,
+          "endMs": 41025,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 41039,
+          "endMs": 41170,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 41183,
+          "endMs": 41249,
+          "role": "narrator"
+        },
+        {
+          "text": "prince",
+          "startMs": 41262,
+          "endMs": 41802,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 42026,
+          "endMs": 42131,
+          "role": "narrator"
+        },
+        {
+          "text": "offered",
+          "startMs": 42144,
+          "endMs": 42474,
+          "role": "narrator"
+        },
+        {
+          "text": "her",
+          "startMs": 42487,
+          "endMs": 42619,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 42632,
+          "endMs": 42750,
+          "role": "narrator"
+        },
+        {
+          "text": "throne",
+          "startMs": 42763,
+          "endMs": 43276,
+          "role": "narrator"
+        },
+        {
+          "text": "Budur",
+          "startMs": 44199,
+          "endMs": 44659,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 44672,
+          "endMs": 44817,
+          "role": "narrator"
+        },
+        {
+          "text": "afraid",
+          "startMs": 44830,
+          "endMs": 45238,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 45251,
+          "endMs": 45370,
+          "role": "narrator"
+        },
+        {
+          "text": "refuse",
+          "startMs": 45383,
+          "endMs": 45923,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 45936,
+          "endMs": 46029,
+          "role": "narrator"
+        },
+        {
+          "text": "afraid",
+          "startMs": 46042,
+          "endMs": 46463,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 46476,
+          "endMs": 46594,
+          "role": "narrator"
+        },
+        {
+          "text": "tell",
+          "startMs": 46607,
+          "endMs": 46884,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 46897,
+          "endMs": 47015,
+          "role": "narrator"
+        },
+        {
+          "text": "truth",
+          "startMs": 47029,
+          "endMs": 47398,
+          "role": "narrator"
+        },
+        {
+          "text": "too",
+          "startMs": 47411,
+          "endMs": 47622,
+          "role": "narrator"
+        },
+        {
+          "text": "soon",
+          "startMs": 47635,
+          "endMs": 48056,
+          "role": "narrator"
+        },
+        {
+          "text": "so",
+          "startMs": 48319,
+          "endMs": 48529,
+          "role": "narrator"
+        },
+        {
+          "text": "she",
+          "startMs": 48543,
+          "endMs": 48753,
+          "role": "narrator"
+        },
+        {
+          "text": "accepted",
+          "startMs": 48766,
+          "endMs": 49386,
+          "role": "narrator"
+        },
+        {
+          "text": "hoping",
+          "startMs": 49688,
+          "endMs": 50044,
+          "role": "narrator"
+        },
+        {
+          "text": "time",
+          "startMs": 50057,
+          "endMs": 50320,
+          "role": "narrator"
+        },
+        {
+          "text": "would",
+          "startMs": 50333,
+          "endMs": 50478,
+          "role": "narrator"
+        },
+        {
+          "text": "bring",
+          "startMs": 50491,
+          "endMs": 50728,
+          "role": "narrator"
+        },
+        {
+          "text": "Kamar",
+          "startMs": 50741,
+          "endMs": 51110,
+          "role": "narrator"
+        },
+        {
+          "text": "al-Zaman",
+          "startMs": 51124,
+          "endMs": 51729,
+          "role": "narrator"
+        },
+        {
+          "text": "back",
+          "startMs": 51742,
+          "endMs": 52018,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 52032,
+          "endMs": 52124,
+          "role": "narrator"
+        },
+        {
+          "text": "her",
+          "startMs": 52137,
+          "endMs": 52533,
+          "role": "narrator"
+        },
+        {
+          "text": "She",
+          "startMs": 53454,
+          "endMs": 53690,
+          "role": "narrator"
+        },
+        {
+          "text": "ruled",
+          "startMs": 53704,
+          "endMs": 54059,
+          "role": "narrator"
+        },
+        {
+          "text": "kindly",
+          "startMs": 54072,
+          "endMs": 54718,
+          "role": "narrator"
+        },
+        {
+          "text": "She",
+          "startMs": 55639,
+          "endMs": 55862,
+          "role": "narrator"
+        },
+        {
+          "text": "kept",
+          "startMs": 55877,
+          "endMs": 56192,
+          "role": "narrator"
+        },
+        {
+          "text": "her",
+          "startMs": 56206,
+          "endMs": 56337,
+          "role": "narrator"
+        },
+        {
+          "text": "secret",
+          "startMs": 56350,
+          "endMs": 57034,
+          "role": "narrator"
+        },
+        {
+          "text": "Hayat",
+          "startMs": 57957,
+          "endMs": 58391,
+          "role": "narrator"
+        },
+        {
+          "text": "al-Nufus",
+          "startMs": 58404,
+          "endMs": 59035,
+          "role": "narrator"
+        },
+        {
+          "text": "became",
+          "startMs": 59049,
+          "endMs": 59405,
+          "role": "narrator"
+        },
+        {
+          "text": "her",
+          "startMs": 59418,
+          "endMs": 59576,
+          "role": "narrator"
+        },
+        {
+          "text": "friend",
+          "startMs": 59589,
+          "endMs": 60050,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 60063,
+          "endMs": 60208,
+          "role": "narrator"
+        },
+        {
+          "text": "kept",
+          "startMs": 60221,
+          "endMs": 60523,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 60537,
+          "endMs": 60642,
+          "role": "narrator"
+        },
+        {
+          "text": "secret",
+          "startMs": 60655,
+          "endMs": 61169,
+          "role": "narrator"
+        },
+        {
+          "text": "too",
+          "startMs": 61182,
+          "endMs": 61630,
+          "role": "narrator"
+        },
+        {
+          "text": "Together",
+          "startMs": 62538,
+          "endMs": 63039,
+          "role": "narrator"
+        },
+        {
+          "text": "they",
+          "startMs": 63052,
+          "endMs": 63183,
+          "role": "narrator"
+        },
+        {
+          "text": "managed",
+          "startMs": 63196,
+          "endMs": 63657,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 63670,
+          "endMs": 63762,
+          "role": "narrator"
+        },
+        {
+          "text": "palace",
+          "startMs": 63775,
+          "endMs": 64302,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 64500,
+          "endMs": 64605,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 64618,
+          "endMs": 64724,
+          "role": "narrator"
+        },
+        {
+          "text": "people",
+          "startMs": 64737,
+          "endMs": 65132,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 65145,
+          "endMs": 65237,
+          "role": "narrator"
+        },
+        {
+          "text": "Ebony",
+          "startMs": 65250,
+          "endMs": 65605,
+          "role": "narrator"
+        },
+        {
+          "text": "thought",
+          "startMs": 65618,
+          "endMs": 65934,
+          "role": "narrator"
+        },
+        {
+          "text": "they",
+          "startMs": 65947,
+          "endMs": 66054,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 66067,
+          "endMs": 66251,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 66264,
+          "endMs": 66317,
+          "role": "narrator"
+        },
+        {
+          "text": "young",
+          "startMs": 66330,
+          "endMs": 66672,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 66685,
+          "endMs": 66804,
+          "role": "narrator"
+        },
+        {
+          "text": "gentle",
+          "startMs": 66817,
+          "endMs": 67264,
+          "role": "narrator"
+        },
+        {
+          "text": "king",
+          "startMs": 67277,
+          "endMs": 67659,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "Meanwhile Kamar al-Zaman had followed the bird that stole the jewel. He found work in a garden, found the jewel again, and found jars of gold under a carob tree. He packed the gold under olives and meant to sail home. The ship left without him. Later, sailors carried those olive bottles to the City of Ebony. Budur bought them, found the gold, and found her jewel. She knew then that Kamar al-Zaman was alive. She sent for him, calling him a gardener who owed a debt.",
+      "startChar": 961,
+      "endChar": 1429,
+      "startMs": 68690,
+      "endMs": 103543,
+      "words": [
+        {
+          "text": "Meanwhile",
+          "startMs": 68690,
+          "endMs": 69256,
+          "role": "narrator"
+        },
+        {
+          "text": "Kamar",
+          "startMs": 69269,
+          "endMs": 69665,
+          "role": "narrator"
+        },
+        {
+          "text": "al-Zaman",
+          "startMs": 69678,
+          "endMs": 70310,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 70323,
+          "endMs": 70494,
+          "role": "narrator"
+        },
+        {
+          "text": "followed",
+          "startMs": 70507,
+          "endMs": 70875,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 70889,
+          "endMs": 70981,
+          "role": "narrator"
+        },
+        {
+          "text": "bird",
+          "startMs": 70994,
+          "endMs": 71350,
+          "role": "narrator"
+        },
+        {
+          "text": "that",
+          "startMs": 71363,
+          "endMs": 71534,
+          "role": "narrator"
+        },
+        {
+          "text": "stole",
+          "startMs": 71547,
+          "endMs": 71929,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 71942,
+          "endMs": 72047,
+          "role": "narrator"
+        },
+        {
+          "text": "jewel",
+          "startMs": 72061,
+          "endMs": 72613,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 73538,
+          "endMs": 73722,
+          "role": "narrator"
+        },
+        {
+          "text": "found",
+          "startMs": 73735,
+          "endMs": 74104,
+          "role": "narrator"
+        },
+        {
+          "text": "work",
+          "startMs": 74117,
+          "endMs": 74407,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 74420,
+          "endMs": 74513,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 74526,
+          "endMs": 74578,
+          "role": "narrator"
+        },
+        {
+          "text": "garden",
+          "startMs": 74592,
+          "endMs": 75118,
+          "role": "narrator"
+        },
+        {
+          "text": "found",
+          "startMs": 75342,
+          "endMs": 75670,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 75684,
+          "endMs": 75776,
+          "role": "narrator"
+        },
+        {
+          "text": "jewel",
+          "startMs": 75789,
+          "endMs": 76093,
+          "role": "narrator"
+        },
+        {
+          "text": "again",
+          "startMs": 76106,
+          "endMs": 76592,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 76843,
+          "endMs": 77014,
+          "role": "narrator"
+        },
+        {
+          "text": "found",
+          "startMs": 77027,
+          "endMs": 77448,
+          "role": "narrator"
+        },
+        {
+          "text": "jars",
+          "startMs": 77461,
+          "endMs": 77765,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 77778,
+          "endMs": 77909,
+          "role": "narrator"
+        },
+        {
+          "text": "gold",
+          "startMs": 77922,
+          "endMs": 78317,
+          "role": "narrator"
+        },
+        {
+          "text": "under",
+          "startMs": 78330,
+          "endMs": 78593,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 78607,
+          "endMs": 78672,
+          "role": "narrator"
+        },
+        {
+          "text": "carob",
+          "startMs": 78686,
+          "endMs": 79080,
+          "role": "narrator"
+        },
+        {
+          "text": "tree",
+          "startMs": 79094,
+          "endMs": 79555,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 80476,
+          "endMs": 80647,
+          "role": "narrator"
+        },
+        {
+          "text": "packed",
+          "startMs": 80660,
+          "endMs": 81003,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 81017,
+          "endMs": 81122,
+          "role": "narrator"
+        },
+        {
+          "text": "gold",
+          "startMs": 81135,
+          "endMs": 81530,
+          "role": "narrator"
+        },
+        {
+          "text": "under",
+          "startMs": 81543,
+          "endMs": 81859,
+          "role": "narrator"
+        },
+        {
+          "text": "olives",
+          "startMs": 81872,
+          "endMs": 82332,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 82346,
+          "endMs": 82465,
+          "role": "narrator"
+        },
+        {
+          "text": "meant",
+          "startMs": 82478,
+          "endMs": 82754,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 82768,
+          "endMs": 82873,
+          "role": "narrator"
+        },
+        {
+          "text": "sail",
+          "startMs": 82886,
+          "endMs": 83254,
+          "role": "narrator"
+        },
+        {
+          "text": "home",
+          "startMs": 83268,
+          "endMs": 83728,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 84650,
+          "endMs": 84782,
+          "role": "narrator"
+        },
+        {
+          "text": "ship",
+          "startMs": 84795,
+          "endMs": 85111,
+          "role": "narrator"
+        },
+        {
+          "text": "left",
+          "startMs": 85124,
+          "endMs": 85453,
+          "role": "narrator"
+        },
+        {
+          "text": "without",
+          "startMs": 85466,
+          "endMs": 85835,
+          "role": "narrator"
+        },
+        {
+          "text": "him",
+          "startMs": 85849,
+          "endMs": 86191,
+          "role": "narrator"
+        },
+        {
+          "text": "Later",
+          "startMs": 87099,
+          "endMs": 87652,
+          "role": "narrator"
+        },
+        {
+          "text": "sailors",
+          "startMs": 87942,
+          "endMs": 88428,
+          "role": "narrator"
+        },
+        {
+          "text": "carried",
+          "startMs": 88442,
+          "endMs": 88836,
+          "role": "narrator"
+        },
+        {
+          "text": "those",
+          "startMs": 88850,
+          "endMs": 89127,
+          "role": "narrator"
+        },
+        {
+          "text": "olive",
+          "startMs": 89140,
+          "endMs": 89456,
+          "role": "narrator"
+        },
+        {
+          "text": "bottles",
+          "startMs": 89469,
+          "endMs": 89929,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 89943,
+          "endMs": 90048,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 90061,
+          "endMs": 90166,
+          "role": "narrator"
+        },
+        {
+          "text": "City",
+          "startMs": 90179,
+          "endMs": 90508,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 90522,
+          "endMs": 90628,
+          "role": "narrator"
+        },
+        {
+          "text": "Ebony",
+          "startMs": 90641,
+          "endMs": 91101,
+          "role": "narrator"
+        },
+        {
+          "text": "Budur",
+          "startMs": 92009,
+          "endMs": 92445,
+          "role": "narrator"
+        },
+        {
+          "text": "bought",
+          "startMs": 92458,
+          "endMs": 92721,
+          "role": "narrator"
+        },
+        {
+          "text": "them",
+          "startMs": 92734,
+          "endMs": 93037,
+          "role": "narrator"
+        },
+        {
+          "text": "found",
+          "startMs": 93260,
+          "endMs": 93629,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 93642,
+          "endMs": 93721,
+          "role": "narrator"
+        },
+        {
+          "text": "gold",
+          "startMs": 93734,
+          "endMs": 94196,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 94393,
+          "endMs": 94577,
+          "role": "narrator"
+        },
+        {
+          "text": "found",
+          "startMs": 94590,
+          "endMs": 94972,
+          "role": "narrator"
+        },
+        {
+          "text": "her",
+          "startMs": 94985,
+          "endMs": 95103,
+          "role": "narrator"
+        },
+        {
+          "text": "jewel",
+          "startMs": 95117,
+          "endMs": 95604,
+          "role": "narrator"
+        },
+        {
+          "text": "She",
+          "startMs": 96512,
+          "endMs": 96749,
+          "role": "narrator"
+        },
+        {
+          "text": "knew",
+          "startMs": 96762,
+          "endMs": 97026,
+          "role": "narrator"
+        },
+        {
+          "text": "then",
+          "startMs": 97039,
+          "endMs": 97303,
+          "role": "narrator"
+        },
+        {
+          "text": "that",
+          "startMs": 97316,
+          "endMs": 97487,
+          "role": "narrator"
+        },
+        {
+          "text": "Kamar",
+          "startMs": 97500,
+          "endMs": 97869,
+          "role": "narrator"
+        },
+        {
+          "text": "al-Zaman",
+          "startMs": 97882,
+          "endMs": 98513,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 98527,
+          "endMs": 98671,
+          "role": "narrator"
+        },
+        {
+          "text": "alive",
+          "startMs": 98684,
+          "endMs": 99264,
+          "role": "narrator"
+        },
+        {
+          "text": "She",
+          "startMs": 100172,
+          "endMs": 100410,
+          "role": "narrator"
+        },
+        {
+          "text": "sent",
+          "startMs": 100423,
+          "endMs": 100700,
+          "role": "narrator"
+        },
+        {
+          "text": "for",
+          "startMs": 100713,
+          "endMs": 100805,
+          "role": "narrator"
+        },
+        {
+          "text": "him",
+          "startMs": 100818,
+          "endMs": 101160,
+          "role": "narrator"
+        },
+        {
+          "text": "calling",
+          "startMs": 101463,
+          "endMs": 101805,
+          "role": "narrator"
+        },
+        {
+          "text": "him",
+          "startMs": 101818,
+          "endMs": 101950,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 101963,
+          "endMs": 102030,
+          "role": "narrator"
+        },
+        {
+          "text": "gardener",
+          "startMs": 102043,
+          "endMs": 102569,
+          "role": "narrator"
+        },
+        {
+          "text": "who",
+          "startMs": 102582,
+          "endMs": 102753,
+          "role": "narrator"
+        },
+        {
+          "text": "owed",
+          "startMs": 102766,
+          "endMs": 102964,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 102977,
+          "endMs": 103043,
+          "role": "narrator"
+        },
+        {
+          "text": "debt",
+          "startMs": 103056,
+          "endMs": 103543,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "When Kamar al-Zaman arrived, dusty and puzzled, Budur knew him at once. He did not know her. She sat on the throne in royal clothes, with a king’s turban and a calm face. She ordered the servants to take him to the bath and dress him in clean robes. Then she gave him honours, a fine room, and work in the palace. Kamar al-Zaman was grateful, but uneasy. He did not understand why a strange king favoured him so much. He asked the servants, and they only smiled and said the king liked clever gardeners.",
+      "startChar": 1430,
+      "endChar": 1933,
+      "startMs": 104568,
+      "endMs": 141894,
+      "words": [
+        {
+          "text": "When",
+          "startMs": 104568,
+          "endMs": 104818,
+          "role": "narrator"
+        },
+        {
+          "text": "Kamar",
+          "startMs": 104831,
+          "endMs": 105226,
+          "role": "narrator"
+        },
+        {
+          "text": "al-Zaman",
+          "startMs": 105239,
+          "endMs": 105780,
+          "role": "narrator"
+        },
+        {
+          "text": "arrived",
+          "startMs": 105793,
+          "endMs": 106319,
+          "role": "narrator"
+        },
+        {
+          "text": "dusty",
+          "startMs": 106556,
+          "endMs": 107003,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 107017,
+          "endMs": 107149,
+          "role": "narrator"
+        },
+        {
+          "text": "puzzled",
+          "startMs": 107162,
+          "endMs": 107689,
+          "role": "narrator"
+        },
+        {
+          "text": "Budur",
+          "startMs": 107899,
+          "endMs": 108346,
+          "role": "narrator"
+        },
+        {
+          "text": "knew",
+          "startMs": 108360,
+          "endMs": 108583,
+          "role": "narrator"
+        },
+        {
+          "text": "him",
+          "startMs": 108596,
+          "endMs": 108794,
+          "role": "narrator"
+        },
+        {
+          "text": "at",
+          "startMs": 108807,
+          "endMs": 108887,
+          "role": "narrator"
+        },
+        {
+          "text": "once",
+          "startMs": 108900,
+          "endMs": 109426,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 110350,
+          "endMs": 110508,
+          "role": "narrator"
+        },
+        {
+          "text": "did",
+          "startMs": 110521,
+          "endMs": 110720,
+          "role": "narrator"
+        },
+        {
+          "text": "not",
+          "startMs": 110733,
+          "endMs": 111022,
+          "role": "narrator"
+        },
+        {
+          "text": "know",
+          "startMs": 111035,
+          "endMs": 111259,
+          "role": "narrator"
+        },
+        {
+          "text": "her",
+          "startMs": 111272,
+          "endMs": 111641,
+          "role": "narrator"
+        },
+        {
+          "text": "She",
+          "startMs": 112549,
+          "endMs": 112773,
+          "role": "narrator"
+        },
+        {
+          "text": "sat",
+          "startMs": 112786,
+          "endMs": 113036,
+          "role": "narrator"
+        },
+        {
+          "text": "on",
+          "startMs": 113049,
+          "endMs": 113142,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 113155,
+          "endMs": 113247,
+          "role": "narrator"
+        },
+        {
+          "text": "throne",
+          "startMs": 113260,
+          "endMs": 113642,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 113655,
+          "endMs": 113786,
+          "role": "narrator"
+        },
+        {
+          "text": "royal",
+          "startMs": 113799,
+          "endMs": 114156,
+          "role": "narrator"
+        },
+        {
+          "text": "clothes",
+          "startMs": 114169,
+          "endMs": 114735,
+          "role": "narrator"
+        },
+        {
+          "text": "with",
+          "startMs": 114932,
+          "endMs": 115077,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 115090,
+          "endMs": 115156,
+          "role": "narrator"
+        },
+        {
+          "text": "king’s",
+          "startMs": 115169,
+          "endMs": 115537,
+          "role": "narrator"
+        },
+        {
+          "text": "turban",
+          "startMs": 115550,
+          "endMs": 116078,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 116091,
+          "endMs": 116222,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 116236,
+          "endMs": 116301,
+          "role": "narrator"
+        },
+        {
+          "text": "calm",
+          "startMs": 116315,
+          "endMs": 116670,
+          "role": "narrator"
+        },
+        {
+          "text": "face",
+          "startMs": 116683,
+          "endMs": 117275,
+          "role": "narrator"
+        },
+        {
+          "text": "She",
+          "startMs": 118197,
+          "endMs": 118434,
+          "role": "narrator"
+        },
+        {
+          "text": "ordered",
+          "startMs": 118447,
+          "endMs": 118763,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 118776,
+          "endMs": 118868,
+          "role": "narrator"
+        },
+        {
+          "text": "servants",
+          "startMs": 118881,
+          "endMs": 119396,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 119409,
+          "endMs": 119527,
+          "role": "narrator"
+        },
+        {
+          "text": "take",
+          "startMs": 119540,
+          "endMs": 119803,
+          "role": "narrator"
+        },
+        {
+          "text": "him",
+          "startMs": 119817,
+          "endMs": 119948,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 119961,
+          "endMs": 120080,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 120093,
+          "endMs": 120224,
+          "role": "narrator"
+        },
+        {
+          "text": "bath",
+          "startMs": 120238,
+          "endMs": 120606,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 120619,
+          "endMs": 120725,
+          "role": "narrator"
+        },
+        {
+          "text": "dress",
+          "startMs": 120738,
+          "endMs": 121041,
+          "role": "narrator"
+        },
+        {
+          "text": "him",
+          "startMs": 121054,
+          "endMs": 121212,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 121226,
+          "endMs": 121383,
+          "role": "narrator"
+        },
+        {
+          "text": "clean",
+          "startMs": 121397,
+          "endMs": 121765,
+          "role": "narrator"
+        },
+        {
+          "text": "robes",
+          "startMs": 121778,
+          "endMs": 122397,
+          "role": "narrator"
+        },
+        {
+          "text": "Then",
+          "startMs": 123305,
+          "endMs": 123595,
+          "role": "narrator"
+        },
+        {
+          "text": "she",
+          "startMs": 123608,
+          "endMs": 123766,
+          "role": "narrator"
+        },
+        {
+          "text": "gave",
+          "startMs": 123779,
+          "endMs": 124029,
+          "role": "narrator"
+        },
+        {
+          "text": "him",
+          "startMs": 124042,
+          "endMs": 124187,
+          "role": "narrator"
+        },
+        {
+          "text": "honours",
+          "startMs": 124200,
+          "endMs": 124662,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 124833,
+          "endMs": 124885,
+          "role": "narrator"
+        },
+        {
+          "text": "fine",
+          "startMs": 124899,
+          "endMs": 125293,
+          "role": "narrator"
+        },
+        {
+          "text": "room",
+          "startMs": 125306,
+          "endMs": 125701,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 125912,
+          "endMs": 126017,
+          "role": "narrator"
+        },
+        {
+          "text": "work",
+          "startMs": 126030,
+          "endMs": 126347,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 126360,
+          "endMs": 126452,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 126465,
+          "endMs": 126544,
+          "role": "narrator"
+        },
+        {
+          "text": "palace",
+          "startMs": 126557,
+          "endMs": 127150,
+          "role": "narrator"
+        },
+        {
+          "text": "Kamar",
+          "startMs": 128072,
+          "endMs": 128480,
+          "role": "narrator"
+        },
+        {
+          "text": "al-Zaman",
+          "startMs": 128493,
+          "endMs": 129098,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 129111,
+          "endMs": 129282,
+          "role": "narrator"
+        },
+        {
+          "text": "grateful",
+          "startMs": 129295,
+          "endMs": 129954,
+          "role": "narrator"
+        },
+        {
+          "text": "but",
+          "startMs": 130204,
+          "endMs": 130428,
+          "role": "narrator"
+        },
+        {
+          "text": "uneasy",
+          "startMs": 130441,
+          "endMs": 131033,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 131942,
+          "endMs": 132100,
+          "role": "narrator"
+        },
+        {
+          "text": "did",
+          "startMs": 132113,
+          "endMs": 132297,
+          "role": "narrator"
+        },
+        {
+          "text": "not",
+          "startMs": 132310,
+          "endMs": 132560,
+          "role": "narrator"
+        },
+        {
+          "text": "understand",
+          "startMs": 132574,
+          "endMs": 133232,
+          "role": "narrator"
+        },
+        {
+          "text": "why",
+          "startMs": 133245,
+          "endMs": 133417,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 133430,
+          "endMs": 133496,
+          "role": "narrator"
+        },
+        {
+          "text": "strange",
+          "startMs": 133509,
+          "endMs": 134048,
+          "role": "narrator"
+        },
+        {
+          "text": "king",
+          "startMs": 134061,
+          "endMs": 134364,
+          "role": "narrator"
+        },
+        {
+          "text": "favoured",
+          "startMs": 134377,
+          "endMs": 134811,
+          "role": "narrator"
+        },
+        {
+          "text": "him",
+          "startMs": 134825,
+          "endMs": 134969,
+          "role": "narrator"
+        },
+        {
+          "text": "so",
+          "startMs": 134983,
+          "endMs": 135286,
+          "role": "narrator"
+        },
+        {
+          "text": "much",
+          "startMs": 135299,
+          "endMs": 135799,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 136707,
+          "endMs": 136906,
+          "role": "narrator"
+        },
+        {
+          "text": "asked",
+          "startMs": 136919,
+          "endMs": 137261,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 137274,
+          "endMs": 137366,
+          "role": "narrator"
+        },
+        {
+          "text": "servants",
+          "startMs": 137379,
+          "endMs": 138037,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 138248,
+          "endMs": 138379,
+          "role": "narrator"
+        },
+        {
+          "text": "they",
+          "startMs": 138392,
+          "endMs": 138525,
+          "role": "narrator"
+        },
+        {
+          "text": "only",
+          "startMs": 138538,
+          "endMs": 138880,
+          "role": "narrator"
+        },
+        {
+          "text": "smiled",
+          "startMs": 138893,
+          "endMs": 139472,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 139486,
+          "endMs": 139630,
+          "role": "narrator"
+        },
+        {
+          "text": "said",
+          "startMs": 139643,
+          "endMs": 139920,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 139933,
+          "endMs": 140051,
+          "role": "narrator"
+        },
+        {
+          "text": "king",
+          "startMs": 140064,
+          "endMs": 140355,
+          "role": "narrator"
+        },
+        {
+          "text": "liked",
+          "startMs": 140368,
+          "endMs": 140736,
+          "role": "narrator"
+        },
+        {
+          "text": "clever",
+          "startMs": 140750,
+          "endMs": 141105,
+          "role": "narrator"
+        },
+        {
+          "text": "gardeners",
+          "startMs": 141118,
+          "endMs": 141894,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "Days passed. Budur watched him in the hall, at meals, and in the garden court. She longed to tell him the truth, but she also wanted to be sure he was the same loyal prince she remembered. Hayat al-Nufus whispered, “How long will you keep him guessing?”",
+      "startChar": 1934,
+      "endChar": 2185,
+      "startMs": 142942,
+      "endMs": 161219,
+      "words": [
+        {
+          "text": "Days",
+          "startMs": 142942,
+          "endMs": 143259,
+          "role": "narrator"
+        },
+        {
+          "text": "passed",
+          "startMs": 143272,
+          "endMs": 143864,
+          "role": "narrator"
+        },
+        {
+          "text": "Budur",
+          "startMs": 144777,
+          "endMs": 145224,
+          "role": "narrator"
+        },
+        {
+          "text": "watched",
+          "startMs": 145237,
+          "endMs": 145554,
+          "role": "narrator"
+        },
+        {
+          "text": "him",
+          "startMs": 145567,
+          "endMs": 145686,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 145699,
+          "endMs": 145791,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 145804,
+          "endMs": 145883,
+          "role": "narrator"
+        },
+        {
+          "text": "hall",
+          "startMs": 145896,
+          "endMs": 146318,
+          "role": "narrator"
+        },
+        {
+          "text": "at",
+          "startMs": 146660,
+          "endMs": 146831,
+          "role": "narrator"
+        },
+        {
+          "text": "meals",
+          "startMs": 146845,
+          "endMs": 147372,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 147582,
+          "endMs": 147741,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 147754,
+          "endMs": 147873,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 147886,
+          "endMs": 147991,
+          "role": "narrator"
+        },
+        {
+          "text": "garden",
+          "startMs": 148004,
+          "endMs": 148439,
+          "role": "narrator"
+        },
+        {
+          "text": "court",
+          "startMs": 148452,
+          "endMs": 148979,
+          "role": "narrator"
+        },
+        {
+          "text": "She",
+          "startMs": 149888,
+          "endMs": 150126,
+          "role": "narrator"
+        },
+        {
+          "text": "longed",
+          "startMs": 150139,
+          "endMs": 150402,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 150415,
+          "endMs": 150534,
+          "role": "narrator"
+        },
+        {
+          "text": "tell",
+          "startMs": 150547,
+          "endMs": 150811,
+          "role": "narrator"
+        },
+        {
+          "text": "him",
+          "startMs": 150824,
+          "endMs": 150969,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 150982,
+          "endMs": 151074,
+          "role": "narrator"
+        },
+        {
+          "text": "truth",
+          "startMs": 151087,
+          "endMs": 151601,
+          "role": "narrator"
+        },
+        {
+          "text": "but",
+          "startMs": 151878,
+          "endMs": 152023,
+          "role": "narrator"
+        },
+        {
+          "text": "she",
+          "startMs": 152036,
+          "endMs": 152247,
+          "role": "narrator"
+        },
+        {
+          "text": "also",
+          "startMs": 152260,
+          "endMs": 152576,
+          "role": "narrator"
+        },
+        {
+          "text": "wanted",
+          "startMs": 152589,
+          "endMs": 152892,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 152905,
+          "endMs": 152998,
+          "role": "narrator"
+        },
+        {
+          "text": "be",
+          "startMs": 153011,
+          "endMs": 153156,
+          "role": "narrator"
+        },
+        {
+          "text": "sure",
+          "startMs": 153169,
+          "endMs": 153459,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 153472,
+          "endMs": 153603,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 153617,
+          "endMs": 153776,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 153789,
+          "endMs": 153907,
+          "role": "narrator"
+        },
+        {
+          "text": "same",
+          "startMs": 153920,
+          "endMs": 154276,
+          "role": "narrator"
+        },
+        {
+          "text": "loyal",
+          "startMs": 154289,
+          "endMs": 154698,
+          "role": "narrator"
+        },
+        {
+          "text": "prince",
+          "startMs": 154711,
+          "endMs": 155027,
+          "role": "narrator"
+        },
+        {
+          "text": "she",
+          "startMs": 155040,
+          "endMs": 155184,
+          "role": "narrator"
+        },
+        {
+          "text": "remembered",
+          "startMs": 155198,
+          "endMs": 155857,
+          "role": "narrator"
+        },
+        {
+          "text": "Hayat",
+          "startMs": 156766,
+          "endMs": 157187,
+          "role": "narrator"
+        },
+        {
+          "text": "al-Nufus",
+          "startMs": 157201,
+          "endMs": 157833,
+          "role": "narrator"
+        },
+        {
+          "text": "whispered",
+          "startMs": 157846,
+          "endMs": 158413,
+          "role": "narrator"
+        },
+        {
+          "text": "How",
+          "startMs": 159429,
+          "endMs": 159641,
+          "role": "hayat"
+        },
+        {
+          "text": "long",
+          "startMs": 159655,
+          "endMs": 159907,
+          "role": "hayat"
+        },
+        {
+          "text": "will",
+          "startMs": 159920,
+          "endMs": 160066,
+          "role": "hayat"
+        },
+        {
+          "text": "you",
+          "startMs": 160079,
+          "endMs": 160198,
+          "role": "hayat"
+        },
+        {
+          "text": "keep",
+          "startMs": 160211,
+          "endMs": 160450,
+          "role": "hayat"
+        },
+        {
+          "text": "him",
+          "startMs": 160463,
+          "endMs": 160622,
+          "role": "hayat"
+        },
+        {
+          "text": "guessing",
+          "startMs": 160636,
+          "endMs": 161219,
+          "role": "hayat"
+        }
+      ]
+    },
+    {
+      "text": "“A little longer,” said Budur. “If I tell him too quickly, I may weep, and a king on a throne should not weep in front of the guards.”",
+      "startChar": 2186,
+      "endChar": 2316,
+      "startMs": 162259,
+      "endMs": 172077,
+      "words": [
+        {
+          "text": "A",
+          "startMs": 162259,
+          "endMs": 162352,
+          "role": "budur"
+        },
+        {
+          "text": "little",
+          "startMs": 162365,
+          "endMs": 162738,
+          "role": "budur"
+        },
+        {
+          "text": "longer",
+          "startMs": 162751,
+          "endMs": 163296,
+          "role": "budur"
+        },
+        {
+          "text": "said",
+          "startMs": 164321,
+          "endMs": 164641,
+          "role": "narrator"
+        },
+        {
+          "text": "Budur",
+          "startMs": 164654,
+          "endMs": 165279,
+          "role": "narrator"
+        },
+        {
+          "text": "If",
+          "startMs": 166334,
+          "endMs": 166519,
+          "role": "budur"
+        },
+        {
+          "text": "I",
+          "startMs": 166533,
+          "endMs": 166611,
+          "role": "budur"
+        },
+        {
+          "text": "tell",
+          "startMs": 166625,
+          "endMs": 166902,
+          "role": "budur"
+        },
+        {
+          "text": "him",
+          "startMs": 166915,
+          "endMs": 167087,
+          "role": "budur"
+        },
+        {
+          "text": "too",
+          "startMs": 167100,
+          "endMs": 167338,
+          "role": "budur"
+        },
+        {
+          "text": "quickly",
+          "startMs": 167351,
+          "endMs": 167892,
+          "role": "budur"
+        },
+        {
+          "text": "I",
+          "startMs": 168156,
+          "endMs": 168209,
+          "role": "budur"
+        },
+        {
+          "text": "may",
+          "startMs": 168222,
+          "endMs": 168460,
+          "role": "budur"
+        },
+        {
+          "text": "weep",
+          "startMs": 168473,
+          "endMs": 168869,
+          "role": "budur"
+        },
+        {
+          "text": "and",
+          "startMs": 169041,
+          "endMs": 169173,
+          "role": "budur"
+        },
+        {
+          "text": "a",
+          "startMs": 169186,
+          "endMs": 169252,
+          "role": "budur"
+        },
+        {
+          "text": "king",
+          "startMs": 169265,
+          "endMs": 169529,
+          "role": "budur"
+        },
+        {
+          "text": "on",
+          "startMs": 169543,
+          "endMs": 169661,
+          "role": "budur"
+        },
+        {
+          "text": "a",
+          "startMs": 169674,
+          "endMs": 169740,
+          "role": "budur"
+        },
+        {
+          "text": "throne",
+          "startMs": 169753,
+          "endMs": 170137,
+          "role": "budur"
+        },
+        {
+          "text": "should",
+          "startMs": 170150,
+          "endMs": 170347,
+          "role": "budur"
+        },
+        {
+          "text": "not",
+          "startMs": 170360,
+          "endMs": 170572,
+          "role": "budur"
+        },
+        {
+          "text": "weep",
+          "startMs": 170585,
+          "endMs": 170862,
+          "role": "budur"
+        },
+        {
+          "text": "in",
+          "startMs": 170875,
+          "endMs": 170994,
+          "role": "budur"
+        },
+        {
+          "text": "front",
+          "startMs": 171008,
+          "endMs": 171271,
+          "role": "budur"
+        },
+        {
+          "text": "of",
+          "startMs": 171284,
+          "endMs": 171377,
+          "role": "budur"
+        },
+        {
+          "text": "the",
+          "startMs": 171391,
+          "endMs": 171483,
+          "role": "budur"
+        },
+        {
+          "text": "guards",
+          "startMs": 171496,
+          "endMs": 172077,
+          "role": "budur"
+        }
+      ]
+    },
+    {
+      "text": "Kamar al-Zaman asked leave to depart. “You have been generous,” he said, “but I must search for my wife.”",
+      "startChar": 2317,
+      "endChar": 2418,
+      "startMs": 173101,
+      "endMs": 182555,
+      "words": [
+        {
+          "text": "Kamar",
+          "startMs": 173101,
+          "endMs": 173498,
+          "role": "narrator"
+        },
+        {
+          "text": "al-Zaman",
+          "startMs": 173511,
+          "endMs": 174094,
+          "role": "narrator"
+        },
+        {
+          "text": "asked",
+          "startMs": 174107,
+          "endMs": 174530,
+          "role": "narrator"
+        },
+        {
+          "text": "leave",
+          "startMs": 174544,
+          "endMs": 174808,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 174822,
+          "endMs": 174941,
+          "role": "narrator"
+        },
+        {
+          "text": "depart",
+          "startMs": 174954,
+          "endMs": 175629,
+          "role": "narrator"
+        },
+        {
+          "text": "You",
+          "startMs": 176651,
+          "endMs": 176797,
+          "role": "kamaralzaman"
+        },
+        {
+          "text": "have",
+          "startMs": 176811,
+          "endMs": 176957,
+          "role": "kamaralzaman"
+        },
+        {
+          "text": "been",
+          "startMs": 176970,
+          "endMs": 177156,
+          "role": "kamaralzaman"
+        },
+        {
+          "text": "generous",
+          "startMs": 177169,
+          "endMs": 177821,
+          "role": "kamaralzaman"
+        },
+        {
+          "text": "he",
+          "startMs": 178857,
+          "endMs": 179017,
+          "role": "narrator"
+        },
+        {
+          "text": "said",
+          "startMs": 179030,
+          "endMs": 179456,
+          "role": "narrator"
+        },
+        {
+          "text": "but",
+          "startMs": 180751,
+          "endMs": 180910,
+          "role": "kamaralzaman"
+        },
+        {
+          "text": "I",
+          "startMs": 180923,
+          "endMs": 181029,
+          "role": "kamaralzaman"
+        },
+        {
+          "text": "must",
+          "startMs": 181043,
+          "endMs": 181334,
+          "role": "kamaralzaman"
+        },
+        {
+          "text": "search",
+          "startMs": 181347,
+          "endMs": 181706,
+          "role": "kamaralzaman"
+        },
+        {
+          "text": "for",
+          "startMs": 181719,
+          "endMs": 181812,
+          "role": "kamaralzaman"
+        },
+        {
+          "text": "my",
+          "startMs": 181825,
+          "endMs": 182024,
+          "role": "kamaralzaman"
+        },
+        {
+          "text": "wife",
+          "startMs": 182037,
+          "endMs": 182555,
+          "role": "kamaralzaman"
+        }
+      ]
+    },
+    {
+      "text": "Budur smiled. “Stay. There is a reason for my favour.”",
+      "startChar": 2419,
+      "endChar": 2471,
+      "startMs": 183605,
+      "endMs": 188971,
+      "words": [
+        {
+          "text": "Budur",
+          "startMs": 183605,
+          "endMs": 184058,
+          "role": "narrator"
+        },
+        {
+          "text": "smiled",
+          "startMs": 184071,
+          "endMs": 184695,
+          "role": "narrator"
+        },
+        {
+          "text": "Stay",
+          "startMs": 185715,
+          "endMs": 186257,
+          "role": "budur"
+        },
+        {
+          "text": "There",
+          "startMs": 187159,
+          "endMs": 187318,
+          "role": "budur"
+        },
+        {
+          "text": "is",
+          "startMs": 187331,
+          "endMs": 187516,
+          "role": "budur"
+        },
+        {
+          "text": "a",
+          "startMs": 187529,
+          "endMs": 187595,
+          "role": "budur"
+        },
+        {
+          "text": "reason",
+          "startMs": 187608,
+          "endMs": 188085,
+          "role": "budur"
+        },
+        {
+          "text": "for",
+          "startMs": 188098,
+          "endMs": 188203,
+          "role": "budur"
+        },
+        {
+          "text": "my",
+          "startMs": 188217,
+          "endMs": 188376,
+          "role": "budur"
+        },
+        {
+          "text": "favour",
+          "startMs": 188389,
+          "endMs": 188971,
+          "role": "budur"
+        }
+      ]
+    },
+    {
+      "text": "He stayed, because he was a guest and because the city might hold news of Budur. At night he walked the balcony and looked at the sea. By day he served the young king and wondered. Sometimes the king’s eyes seemed strangely familiar, but the turban and the royal coat hid the face he loved.",
+      "startChar": 2472,
+      "endChar": 2762,
+      "startMs": 189984,
+      "endMs": 209047,
+      "words": [
+        {
+          "text": "He",
+          "startMs": 189984,
+          "endMs": 190129,
+          "role": "narrator"
+        },
+        {
+          "text": "stayed",
+          "startMs": 190142,
+          "endMs": 190656,
+          "role": "narrator"
+        },
+        {
+          "text": "because",
+          "startMs": 190880,
+          "endMs": 191196,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 191209,
+          "endMs": 191302,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 191315,
+          "endMs": 191473,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 191486,
+          "endMs": 191565,
+          "role": "narrator"
+        },
+        {
+          "text": "guest",
+          "startMs": 191578,
+          "endMs": 192012,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 192026,
+          "endMs": 192105,
+          "role": "narrator"
+        },
+        {
+          "text": "because",
+          "startMs": 192118,
+          "endMs": 192421,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 192435,
+          "endMs": 192553,
+          "role": "narrator"
+        },
+        {
+          "text": "city",
+          "startMs": 192566,
+          "endMs": 192908,
+          "role": "narrator"
+        },
+        {
+          "text": "might",
+          "startMs": 192921,
+          "endMs": 193199,
+          "role": "narrator"
+        },
+        {
+          "text": "hold",
+          "startMs": 193212,
+          "endMs": 193567,
+          "role": "narrator"
+        },
+        {
+          "text": "news",
+          "startMs": 193580,
+          "endMs": 193883,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 193896,
+          "endMs": 194042,
+          "role": "narrator"
+        },
+        {
+          "text": "Budur",
+          "startMs": 194055,
+          "endMs": 194673,
+          "role": "narrator"
+        },
+        {
+          "text": "At",
+          "startMs": 195598,
+          "endMs": 195782,
+          "role": "narrator"
+        },
+        {
+          "text": "night",
+          "startMs": 195795,
+          "endMs": 196060,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 196073,
+          "endMs": 196191,
+          "role": "narrator"
+        },
+        {
+          "text": "walked",
+          "startMs": 196204,
+          "endMs": 196520,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 196533,
+          "endMs": 196639,
+          "role": "narrator"
+        },
+        {
+          "text": "balcony",
+          "startMs": 196652,
+          "endMs": 197218,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 197232,
+          "endMs": 197363,
+          "role": "narrator"
+        },
+        {
+          "text": "looked",
+          "startMs": 197376,
+          "endMs": 197680,
+          "role": "narrator"
+        },
+        {
+          "text": "at",
+          "startMs": 197693,
+          "endMs": 197772,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 197785,
+          "endMs": 197877,
+          "role": "narrator"
+        },
+        {
+          "text": "sea",
+          "startMs": 197891,
+          "endMs": 198430,
+          "role": "narrator"
+        },
+        {
+          "text": "By",
+          "startMs": 199339,
+          "endMs": 199511,
+          "role": "narrator"
+        },
+        {
+          "text": "day",
+          "startMs": 199524,
+          "endMs": 199814,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 199827,
+          "endMs": 199971,
+          "role": "narrator"
+        },
+        {
+          "text": "served",
+          "startMs": 199985,
+          "endMs": 200340,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 200353,
+          "endMs": 200433,
+          "role": "narrator"
+        },
+        {
+          "text": "young",
+          "startMs": 200446,
+          "endMs": 200749,
+          "role": "narrator"
+        },
+        {
+          "text": "king",
+          "startMs": 200762,
+          "endMs": 201091,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 201104,
+          "endMs": 201209,
+          "role": "narrator"
+        },
+        {
+          "text": "wondered",
+          "startMs": 201222,
+          "endMs": 201789,
+          "role": "narrator"
+        },
+        {
+          "text": "Sometimes",
+          "startMs": 202698,
+          "endMs": 203344,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 203357,
+          "endMs": 203462,
+          "role": "narrator"
+        },
+        {
+          "text": "king’s",
+          "startMs": 203475,
+          "endMs": 203844,
+          "role": "narrator"
+        },
+        {
+          "text": "eyes",
+          "startMs": 203857,
+          "endMs": 204082,
+          "role": "narrator"
+        },
+        {
+          "text": "seemed",
+          "startMs": 204095,
+          "endMs": 204424,
+          "role": "narrator"
+        },
+        {
+          "text": "strangely",
+          "startMs": 204437,
+          "endMs": 205043,
+          "role": "narrator"
+        },
+        {
+          "text": "familiar",
+          "startMs": 205056,
+          "endMs": 205649,
+          "role": "narrator"
+        },
+        {
+          "text": "but",
+          "startMs": 205939,
+          "endMs": 206071,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 206084,
+          "endMs": 206189,
+          "role": "narrator"
+        },
+        {
+          "text": "turban",
+          "startMs": 206202,
+          "endMs": 206755,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 206768,
+          "endMs": 206900,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 206914,
+          "endMs": 207006,
+          "role": "narrator"
+        },
+        {
+          "text": "royal",
+          "startMs": 207019,
+          "endMs": 207414,
+          "role": "narrator"
+        },
+        {
+          "text": "coat",
+          "startMs": 207427,
+          "endMs": 207744,
+          "role": "narrator"
+        },
+        {
+          "text": "hid",
+          "startMs": 207757,
+          "endMs": 207941,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 207954,
+          "endMs": 208033,
+          "role": "narrator"
+        },
+        {
+          "text": "face",
+          "startMs": 208046,
+          "endMs": 208428,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 208441,
+          "endMs": 208573,
+          "role": "narrator"
+        },
+        {
+          "text": "loved",
+          "startMs": 208586,
+          "endMs": 209047,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "At last Budur decided the game had gone far enough. She sent the attendants away. Only Hayat al-Nufus waited behind a curtain, ready to help if needed. Kamar al-Zaman stood before the throne, polite and tired of riddles.",
+      "startChar": 2763,
+      "endChar": 2983,
+      "startMs": 210070,
+      "endMs": 227028,
+      "words": [
+        {
+          "text": "At",
+          "startMs": 210070,
+          "endMs": 210254,
+          "role": "narrator"
+        },
+        {
+          "text": "last",
+          "startMs": 210268,
+          "endMs": 210703,
+          "role": "narrator"
+        },
+        {
+          "text": "Budur",
+          "startMs": 210716,
+          "endMs": 211163,
+          "role": "narrator"
+        },
+        {
+          "text": "decided",
+          "startMs": 211176,
+          "endMs": 211796,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 211809,
+          "endMs": 211901,
+          "role": "narrator"
+        },
+        {
+          "text": "game",
+          "startMs": 211914,
+          "endMs": 212244,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 212257,
+          "endMs": 212428,
+          "role": "narrator"
+        },
+        {
+          "text": "gone",
+          "startMs": 212442,
+          "endMs": 212692,
+          "role": "narrator"
+        },
+        {
+          "text": "far",
+          "startMs": 212705,
+          "endMs": 212956,
+          "role": "narrator"
+        },
+        {
+          "text": "enough",
+          "startMs": 212969,
+          "endMs": 213535,
+          "role": "narrator"
+        },
+        {
+          "text": "She",
+          "startMs": 214446,
+          "endMs": 214658,
+          "role": "narrator"
+        },
+        {
+          "text": "sent",
+          "startMs": 214671,
+          "endMs": 214947,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 214960,
+          "endMs": 215079,
+          "role": "narrator"
+        },
+        {
+          "text": "attendants",
+          "startMs": 215092,
+          "endMs": 215659,
+          "role": "narrator"
+        },
+        {
+          "text": "away",
+          "startMs": 215672,
+          "endMs": 216160,
+          "role": "narrator"
+        },
+        {
+          "text": "Only",
+          "startMs": 217082,
+          "endMs": 217437,
+          "role": "narrator"
+        },
+        {
+          "text": "Hayat",
+          "startMs": 217450,
+          "endMs": 217899,
+          "role": "narrator"
+        },
+        {
+          "text": "al-Nufus",
+          "startMs": 217912,
+          "endMs": 218556,
+          "role": "narrator"
+        },
+        {
+          "text": "waited",
+          "startMs": 218571,
+          "endMs": 219018,
+          "role": "narrator"
+        },
+        {
+          "text": "behind",
+          "startMs": 219031,
+          "endMs": 219387,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 219401,
+          "endMs": 219453,
+          "role": "narrator"
+        },
+        {
+          "text": "curtain",
+          "startMs": 219466,
+          "endMs": 220019,
+          "role": "narrator"
+        },
+        {
+          "text": "ready",
+          "startMs": 220296,
+          "endMs": 220586,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 220599,
+          "endMs": 220744,
+          "role": "narrator"
+        },
+        {
+          "text": "help",
+          "startMs": 220757,
+          "endMs": 221087,
+          "role": "narrator"
+        },
+        {
+          "text": "if",
+          "startMs": 221100,
+          "endMs": 221284,
+          "role": "narrator"
+        },
+        {
+          "text": "needed",
+          "startMs": 221297,
+          "endMs": 221797,
+          "role": "narrator"
+        },
+        {
+          "text": "Kamar",
+          "startMs": 222720,
+          "endMs": 223115,
+          "role": "narrator"
+        },
+        {
+          "text": "al-Zaman",
+          "startMs": 223128,
+          "endMs": 223761,
+          "role": "narrator"
+        },
+        {
+          "text": "stood",
+          "startMs": 223774,
+          "endMs": 224116,
+          "role": "narrator"
+        },
+        {
+          "text": "before",
+          "startMs": 224129,
+          "endMs": 224446,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 224459,
+          "endMs": 224578,
+          "role": "narrator"
+        },
+        {
+          "text": "throne",
+          "startMs": 224591,
+          "endMs": 225078,
+          "role": "narrator"
+        },
+        {
+          "text": "polite",
+          "startMs": 225315,
+          "endMs": 225789,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 225802,
+          "endMs": 225922,
+          "role": "narrator"
+        },
+        {
+          "text": "tired",
+          "startMs": 225935,
+          "endMs": 226303,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 226316,
+          "endMs": 226435,
+          "role": "narrator"
+        },
+        {
+          "text": "riddles",
+          "startMs": 226448,
+          "endMs": 227028,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "“You still do not know me,” said Budur, in the deeper voice she used as king.",
+      "startChar": 2984,
+      "endChar": 3059,
+      "startMs": 228069,
+      "endMs": 233833,
+      "words": [
+        {
+          "text": "You",
+          "startMs": 228069,
+          "endMs": 228228,
+          "role": "budur"
+        },
+        {
+          "text": "still",
+          "startMs": 228241,
+          "endMs": 228573,
+          "role": "budur"
+        },
+        {
+          "text": "do",
+          "startMs": 228586,
+          "endMs": 228812,
+          "role": "budur"
+        },
+        {
+          "text": "not",
+          "startMs": 228825,
+          "endMs": 229038,
+          "role": "budur"
+        },
+        {
+          "text": "know",
+          "startMs": 229051,
+          "endMs": 229290,
+          "role": "budur"
+        },
+        {
+          "text": "me",
+          "startMs": 229303,
+          "endMs": 229622,
+          "role": "budur"
+        },
+        {
+          "text": "said",
+          "startMs": 230659,
+          "endMs": 230976,
+          "role": "narrator"
+        },
+        {
+          "text": "Budur",
+          "startMs": 230989,
+          "endMs": 231545,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 231717,
+          "endMs": 231836,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 231849,
+          "endMs": 231968,
+          "role": "narrator"
+        },
+        {
+          "text": "deeper",
+          "startMs": 231981,
+          "endMs": 232338,
+          "role": "narrator"
+        },
+        {
+          "text": "voice",
+          "startMs": 232351,
+          "endMs": 232722,
+          "role": "narrator"
+        },
+        {
+          "text": "she",
+          "startMs": 232735,
+          "endMs": 232894,
+          "role": "narrator"
+        },
+        {
+          "text": "used",
+          "startMs": 232907,
+          "endMs": 233238,
+          "role": "narrator"
+        },
+        {
+          "text": "as",
+          "startMs": 233251,
+          "endMs": 233370,
+          "role": "narrator"
+        },
+        {
+          "text": "king",
+          "startMs": 233384,
+          "endMs": 233833,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "“I know you are the ruler of this city,” he said. “I know you have been kind. I do not know why.”",
+      "startChar": 3060,
+      "endChar": 3153,
+      "startMs": 234857,
+      "endMs": 243265,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 234857,
+          "endMs": 234977,
+          "role": "kamaralzaman"
+        },
+        {
+          "text": "know",
+          "startMs": 234990,
+          "endMs": 235175,
+          "role": "kamaralzaman"
+        },
+        {
+          "text": "you",
+          "startMs": 235188,
+          "endMs": 235387,
+          "role": "kamaralzaman"
+        },
+        {
+          "text": "are",
+          "startMs": 235401,
+          "endMs": 235507,
+          "role": "kamaralzaman"
+        },
+        {
+          "text": "the",
+          "startMs": 235520,
+          "endMs": 235639,
+          "role": "kamaralzaman"
+        },
+        {
+          "text": "ruler",
+          "startMs": 235653,
+          "endMs": 236024,
+          "role": "kamaralzaman"
+        },
+        {
+          "text": "of",
+          "startMs": 236037,
+          "endMs": 236129,
+          "role": "kamaralzaman"
+        },
+        {
+          "text": "this",
+          "startMs": 236143,
+          "endMs": 236342,
+          "role": "kamaralzaman"
+        },
+        {
+          "text": "city",
+          "startMs": 236355,
+          "endMs": 236726,
+          "role": "kamaralzaman"
+        },
+        {
+          "text": "he",
+          "startMs": 237759,
+          "endMs": 237919,
+          "role": "narrator"
+        },
+        {
+          "text": "said",
+          "startMs": 237932,
+          "endMs": 238358,
+          "role": "narrator"
+        },
+        {
+          "text": "I",
+          "startMs": 239652,
+          "endMs": 239772,
+          "role": "kamaralzaman"
+        },
+        {
+          "text": "know",
+          "startMs": 239785,
+          "endMs": 239983,
+          "role": "kamaralzaman"
+        },
+        {
+          "text": "you",
+          "startMs": 239996,
+          "endMs": 240155,
+          "role": "kamaralzaman"
+        },
+        {
+          "text": "have",
+          "startMs": 240168,
+          "endMs": 240301,
+          "role": "kamaralzaman"
+        },
+        {
+          "text": "been",
+          "startMs": 240314,
+          "endMs": 240498,
+          "role": "kamaralzaman"
+        },
+        {
+          "text": "kind",
+          "startMs": 240512,
+          "endMs": 241093,
+          "role": "kamaralzaman"
+        },
+        {
+          "text": "I",
+          "startMs": 242009,
+          "endMs": 242127,
+          "role": "kamaralzaman"
+        },
+        {
+          "text": "do",
+          "startMs": 242140,
+          "endMs": 242299,
+          "role": "kamaralzaman"
+        },
+        {
+          "text": "not",
+          "startMs": 242313,
+          "endMs": 242511,
+          "role": "kamaralzaman"
+        },
+        {
+          "text": "know",
+          "startMs": 242524,
+          "endMs": 242736,
+          "role": "kamaralzaman"
+        },
+        {
+          "text": "why",
+          "startMs": 242749,
+          "endMs": 243265,
+          "role": "kamaralzaman"
+        }
+      ]
+    },
+    {
+      "text": "Budur tried to keep a solemn face. She asked him riddles about gardens, birds, and red jewels. He answered honestly. She asked if he remembered a tent in a meadow, and a sash, and a stone like a pomegranate seed. His eyes widened. Still he did not look past the turban.",
+      "startChar": 3154,
+      "endChar": 3423,
+      "startMs": 244306,
+      "endMs": 265948,
+      "words": [
+        {
+          "text": "Budur",
+          "startMs": 244306,
+          "endMs": 244768,
+          "role": "narrator"
+        },
+        {
+          "text": "tried",
+          "startMs": 244781,
+          "endMs": 245097,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 245110,
+          "endMs": 245228,
+          "role": "narrator"
+        },
+        {
+          "text": "keep",
+          "startMs": 245241,
+          "endMs": 245491,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 245505,
+          "endMs": 245570,
+          "role": "narrator"
+        },
+        {
+          "text": "solemn",
+          "startMs": 245583,
+          "endMs": 246005,
+          "role": "narrator"
+        },
+        {
+          "text": "face",
+          "startMs": 246019,
+          "endMs": 246611,
+          "role": "narrator"
+        },
+        {
+          "text": "She",
+          "startMs": 247535,
+          "endMs": 247799,
+          "role": "narrator"
+        },
+        {
+          "text": "asked",
+          "startMs": 247813,
+          "endMs": 248155,
+          "role": "narrator"
+        },
+        {
+          "text": "him",
+          "startMs": 248168,
+          "endMs": 248326,
+          "role": "narrator"
+        },
+        {
+          "text": "riddles",
+          "startMs": 248339,
+          "endMs": 248681,
+          "role": "narrator"
+        },
+        {
+          "text": "about",
+          "startMs": 248694,
+          "endMs": 248972,
+          "role": "narrator"
+        },
+        {
+          "text": "gardens",
+          "startMs": 248985,
+          "endMs": 249616,
+          "role": "narrator"
+        },
+        {
+          "text": "birds",
+          "startMs": 249761,
+          "endMs": 250275,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 250486,
+          "endMs": 250631,
+          "role": "narrator"
+        },
+        {
+          "text": "red",
+          "startMs": 250644,
+          "endMs": 250894,
+          "role": "narrator"
+        },
+        {
+          "text": "jewels",
+          "startMs": 250908,
+          "endMs": 251474,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 252396,
+          "endMs": 252606,
+          "role": "narrator"
+        },
+        {
+          "text": "answered",
+          "startMs": 252619,
+          "endMs": 253068,
+          "role": "narrator"
+        },
+        {
+          "text": "honestly",
+          "startMs": 253081,
+          "endMs": 253712,
+          "role": "narrator"
+        },
+        {
+          "text": "She",
+          "startMs": 254621,
+          "endMs": 254871,
+          "role": "narrator"
+        },
+        {
+          "text": "asked",
+          "startMs": 254885,
+          "endMs": 255254,
+          "role": "narrator"
+        },
+        {
+          "text": "if",
+          "startMs": 255267,
+          "endMs": 255399,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 255412,
+          "endMs": 255517,
+          "role": "narrator"
+        },
+        {
+          "text": "remembered",
+          "startMs": 255530,
+          "endMs": 256030,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 256043,
+          "endMs": 256123,
+          "role": "narrator"
+        },
+        {
+          "text": "tent",
+          "startMs": 256137,
+          "endMs": 256479,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 256492,
+          "endMs": 256597,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 256610,
+          "endMs": 256663,
+          "role": "narrator"
+        },
+        {
+          "text": "meadow",
+          "startMs": 256676,
+          "endMs": 257138,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 257361,
+          "endMs": 257506,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 257519,
+          "endMs": 257585,
+          "role": "narrator"
+        },
+        {
+          "text": "sash",
+          "startMs": 257598,
+          "endMs": 258111,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 258375,
+          "endMs": 258507,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 258520,
+          "endMs": 258586,
+          "role": "narrator"
+        },
+        {
+          "text": "stone",
+          "startMs": 258599,
+          "endMs": 258994,
+          "role": "narrator"
+        },
+        {
+          "text": "like",
+          "startMs": 259007,
+          "endMs": 259218,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 259232,
+          "endMs": 259311,
+          "role": "narrator"
+        },
+        {
+          "text": "pomegranate",
+          "startMs": 259324,
+          "endMs": 260021,
+          "role": "narrator"
+        },
+        {
+          "text": "seed",
+          "startMs": 260034,
+          "endMs": 260469,
+          "role": "narrator"
+        },
+        {
+          "text": "His",
+          "startMs": 261392,
+          "endMs": 261642,
+          "role": "narrator"
+        },
+        {
+          "text": "eyes",
+          "startMs": 261655,
+          "endMs": 261918,
+          "role": "narrator"
+        },
+        {
+          "text": "widened",
+          "startMs": 261931,
+          "endMs": 262629,
+          "role": "narrator"
+        },
+        {
+          "text": "Still",
+          "startMs": 263538,
+          "endMs": 264012,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 264025,
+          "endMs": 264157,
+          "role": "narrator"
+        },
+        {
+          "text": "did",
+          "startMs": 264170,
+          "endMs": 264355,
+          "role": "narrator"
+        },
+        {
+          "text": "not",
+          "startMs": 264368,
+          "endMs": 264592,
+          "role": "narrator"
+        },
+        {
+          "text": "look",
+          "startMs": 264605,
+          "endMs": 264842,
+          "role": "narrator"
+        },
+        {
+          "text": "past",
+          "startMs": 264855,
+          "endMs": 265276,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 265289,
+          "endMs": 265382,
+          "role": "narrator"
+        },
+        {
+          "text": "turban",
+          "startMs": 265396,
+          "endMs": 265948,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "Then Budur laughed.",
+      "startChar": 3424,
+      "endChar": 3443,
+      "startMs": 266985,
+      "endMs": 268287,
+      "words": [
+        {
+          "text": "Then",
+          "startMs": 266985,
+          "endMs": 267237,
+          "role": "narrator"
+        },
+        {
+          "text": "Budur",
+          "startMs": 267250,
+          "endMs": 267703,
+          "role": "narrator"
+        },
+        {
+          "text": "laughed",
+          "startMs": 267716,
+          "endMs": 268287,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "It was not a king’s laugh. It was her own laugh, bright and sudden, the laugh Kamar al-Zaman had heard in her father’s palace and on the road and in the quiet of evening. She laughed until she had to hold the arm of the throne. The royal frown broke. The disguise, which had fooled a city, could not fool that sound.",
+      "startChar": 3444,
+      "endChar": 3760,
+      "startMs": 269310,
+      "endMs": 291071,
+      "words": [
+        {
+          "text": "It",
+          "startMs": 269310,
+          "endMs": 269481,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 269494,
+          "endMs": 269679,
+          "role": "narrator"
+        },
+        {
+          "text": "not",
+          "startMs": 269692,
+          "endMs": 269969,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 269982,
+          "endMs": 270048,
+          "role": "narrator"
+        },
+        {
+          "text": "king’s",
+          "startMs": 270061,
+          "endMs": 270416,
+          "role": "narrator"
+        },
+        {
+          "text": "laugh",
+          "startMs": 270430,
+          "endMs": 270944,
+          "role": "narrator"
+        },
+        {
+          "text": "It",
+          "startMs": 271855,
+          "endMs": 272026,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 272039,
+          "endMs": 272171,
+          "role": "narrator"
+        },
+        {
+          "text": "her",
+          "startMs": 272184,
+          "endMs": 272421,
+          "role": "narrator"
+        },
+        {
+          "text": "own",
+          "startMs": 272434,
+          "endMs": 272632,
+          "role": "narrator"
+        },
+        {
+          "text": "laugh",
+          "startMs": 272645,
+          "endMs": 273106,
+          "role": "narrator"
+        },
+        {
+          "text": "bright",
+          "startMs": 273356,
+          "endMs": 273685,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 273698,
+          "endMs": 273804,
+          "role": "narrator"
+        },
+        {
+          "text": "sudden",
+          "startMs": 273817,
+          "endMs": 274331,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 274594,
+          "endMs": 274712,
+          "role": "narrator"
+        },
+        {
+          "text": "laugh",
+          "startMs": 274726,
+          "endMs": 275042,
+          "role": "narrator"
+        },
+        {
+          "text": "Kamar",
+          "startMs": 275056,
+          "endMs": 275424,
+          "role": "narrator"
+        },
+        {
+          "text": "al-Zaman",
+          "startMs": 275437,
+          "endMs": 276043,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 276057,
+          "endMs": 276215,
+          "role": "narrator"
+        },
+        {
+          "text": "heard",
+          "startMs": 276228,
+          "endMs": 276517,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 276530,
+          "endMs": 276636,
+          "role": "narrator"
+        },
+        {
+          "text": "her",
+          "startMs": 276649,
+          "endMs": 276780,
+          "role": "narrator"
+        },
+        {
+          "text": "father’s",
+          "startMs": 276793,
+          "endMs": 277255,
+          "role": "narrator"
+        },
+        {
+          "text": "palace",
+          "startMs": 277268,
+          "endMs": 277729,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 277742,
+          "endMs": 277847,
+          "role": "narrator"
+        },
+        {
+          "text": "on",
+          "startMs": 277860,
+          "endMs": 277952,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 277966,
+          "endMs": 278059,
+          "role": "narrator"
+        },
+        {
+          "text": "road",
+          "startMs": 278072,
+          "endMs": 278467,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 278480,
+          "endMs": 278598,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 278611,
+          "endMs": 278703,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 278717,
+          "endMs": 278809,
+          "role": "narrator"
+        },
+        {
+          "text": "quiet",
+          "startMs": 278822,
+          "endMs": 279270,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 279283,
+          "endMs": 279389,
+          "role": "narrator"
+        },
+        {
+          "text": "evening",
+          "startMs": 279402,
+          "endMs": 279928,
+          "role": "narrator"
+        },
+        {
+          "text": "She",
+          "startMs": 280837,
+          "endMs": 281061,
+          "role": "narrator"
+        },
+        {
+          "text": "laughed",
+          "startMs": 281074,
+          "endMs": 281470,
+          "role": "narrator"
+        },
+        {
+          "text": "until",
+          "startMs": 281483,
+          "endMs": 281812,
+          "role": "narrator"
+        },
+        {
+          "text": "she",
+          "startMs": 281825,
+          "endMs": 281983,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 281996,
+          "endMs": 282168,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 282181,
+          "endMs": 282273,
+          "role": "narrator"
+        },
+        {
+          "text": "hold",
+          "startMs": 282286,
+          "endMs": 282615,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 282628,
+          "endMs": 282747,
+          "role": "narrator"
+        },
+        {
+          "text": "arm",
+          "startMs": 282760,
+          "endMs": 282970,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 282984,
+          "endMs": 283089,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 283102,
+          "endMs": 283195,
+          "role": "narrator"
+        },
+        {
+          "text": "throne",
+          "startMs": 283208,
+          "endMs": 283708,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 284630,
+          "endMs": 284775,
+          "role": "narrator"
+        },
+        {
+          "text": "royal",
+          "startMs": 284788,
+          "endMs": 285183,
+          "role": "narrator"
+        },
+        {
+          "text": "frown",
+          "startMs": 285196,
+          "endMs": 285552,
+          "role": "narrator"
+        },
+        {
+          "text": "broke",
+          "startMs": 285566,
+          "endMs": 286066,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 286975,
+          "endMs": 287106,
+          "role": "narrator"
+        },
+        {
+          "text": "disguise",
+          "startMs": 287119,
+          "endMs": 287857,
+          "role": "narrator"
+        },
+        {
+          "text": "which",
+          "startMs": 288002,
+          "endMs": 288186,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 288199,
+          "endMs": 288357,
+          "role": "narrator"
+        },
+        {
+          "text": "fooled",
+          "startMs": 288371,
+          "endMs": 288713,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 288727,
+          "endMs": 288792,
+          "role": "narrator"
+        },
+        {
+          "text": "city",
+          "startMs": 288805,
+          "endMs": 289226,
+          "role": "narrator"
+        },
+        {
+          "text": "could",
+          "startMs": 289478,
+          "endMs": 289688,
+          "role": "narrator"
+        },
+        {
+          "text": "not",
+          "startMs": 289701,
+          "endMs": 290004,
+          "role": "narrator"
+        },
+        {
+          "text": "fool",
+          "startMs": 290017,
+          "endMs": 290293,
+          "role": "narrator"
+        },
+        {
+          "text": "that",
+          "startMs": 290306,
+          "endMs": 290505,
+          "role": "narrator"
+        },
+        {
+          "text": "sound",
+          "startMs": 290518,
+          "endMs": 291071,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "Kamar al-Zaman stared. “That laugh—”",
+      "startChar": 3761,
+      "endChar": 3795,
+      "startMs": 292085,
+      "endMs": 295508,
+      "words": [
+        {
+          "text": "Kamar",
+          "startMs": 292085,
+          "endMs": 292496,
+          "role": "narrator"
+        },
+        {
+          "text": "al-Zaman",
+          "startMs": 292509,
+          "endMs": 293119,
+          "role": "narrator"
+        },
+        {
+          "text": "stared",
+          "startMs": 293134,
+          "endMs": 293703,
+          "role": "narrator"
+        },
+        {
+          "text": "That",
+          "startMs": 294723,
+          "endMs": 294963,
+          "role": "kamaralzaman"
+        },
+        {
+          "text": "laugh",
+          "startMs": 294976,
+          "endMs": 295508,
+          "role": "kamaralzaman"
+        }
+      ]
+    },
+    {
+      "text": "Budur stood up. She was still dressed as a king: long coat, sash, boots, and turban. She did not change her clothes. She simply lifted her chin and spoke in her true voice.",
+      "startChar": 3796,
+      "endChar": 3968,
+      "startMs": 296616,
+      "endMs": 310785,
+      "words": [
+        {
+          "text": "Budur",
+          "startMs": 296616,
+          "endMs": 297091,
+          "role": "narrator"
+        },
+        {
+          "text": "stood",
+          "startMs": 297104,
+          "endMs": 297420,
+          "role": "narrator"
+        },
+        {
+          "text": "up",
+          "startMs": 297433,
+          "endMs": 297776,
+          "role": "narrator"
+        },
+        {
+          "text": "She",
+          "startMs": 298688,
+          "endMs": 298898,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 298911,
+          "endMs": 299083,
+          "role": "narrator"
+        },
+        {
+          "text": "still",
+          "startMs": 299096,
+          "endMs": 299439,
+          "role": "narrator"
+        },
+        {
+          "text": "dressed",
+          "startMs": 299452,
+          "endMs": 299821,
+          "role": "narrator"
+        },
+        {
+          "text": "as",
+          "startMs": 299834,
+          "endMs": 299926,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 299940,
+          "endMs": 300005,
+          "role": "narrator"
+        },
+        {
+          "text": "king",
+          "startMs": 300019,
+          "endMs": 300427,
+          "role": "narrator"
+        },
+        {
+          "text": "long",
+          "startMs": 300730,
+          "endMs": 300993,
+          "role": "narrator"
+        },
+        {
+          "text": "coat",
+          "startMs": 301007,
+          "endMs": 301481,
+          "role": "narrator"
+        },
+        {
+          "text": "sash",
+          "startMs": 301732,
+          "endMs": 302206,
+          "role": "narrator"
+        },
+        {
+          "text": "boots",
+          "startMs": 302444,
+          "endMs": 302904,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 303049,
+          "endMs": 303208,
+          "role": "narrator"
+        },
+        {
+          "text": "turban",
+          "startMs": 303221,
+          "endMs": 303853,
+          "role": "narrator"
+        },
+        {
+          "text": "She",
+          "startMs": 304776,
+          "endMs": 304986,
+          "role": "narrator"
+        },
+        {
+          "text": "did",
+          "startMs": 304999,
+          "endMs": 305198,
+          "role": "narrator"
+        },
+        {
+          "text": "not",
+          "startMs": 305211,
+          "endMs": 305461,
+          "role": "narrator"
+        },
+        {
+          "text": "change",
+          "startMs": 305474,
+          "endMs": 305856,
+          "role": "narrator"
+        },
+        {
+          "text": "her",
+          "startMs": 305870,
+          "endMs": 305962,
+          "role": "narrator"
+        },
+        {
+          "text": "clothes",
+          "startMs": 305975,
+          "endMs": 306594,
+          "role": "narrator"
+        },
+        {
+          "text": "She",
+          "startMs": 307503,
+          "endMs": 307714,
+          "role": "narrator"
+        },
+        {
+          "text": "simply",
+          "startMs": 307727,
+          "endMs": 308162,
+          "role": "narrator"
+        },
+        {
+          "text": "lifted",
+          "startMs": 308175,
+          "endMs": 308557,
+          "role": "narrator"
+        },
+        {
+          "text": "her",
+          "startMs": 308570,
+          "endMs": 308729,
+          "role": "narrator"
+        },
+        {
+          "text": "chin",
+          "startMs": 308742,
+          "endMs": 309150,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 309163,
+          "endMs": 309281,
+          "role": "narrator"
+        },
+        {
+          "text": "spoke",
+          "startMs": 309296,
+          "endMs": 309664,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 309677,
+          "endMs": 309783,
+          "role": "narrator"
+        },
+        {
+          "text": "her",
+          "startMs": 309796,
+          "endMs": 309927,
+          "role": "narrator"
+        },
+        {
+          "text": "true",
+          "startMs": 309940,
+          "endMs": 310218,
+          "role": "narrator"
+        },
+        {
+          "text": "voice",
+          "startMs": 310231,
+          "endMs": 310785,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "“I am Budur,” she said. “I took your clothes when you vanished, so the camp would stay safe. I became king here because I had no other door. I found your jewel in the olives. I brought you to this palace. I have been waiting for you to look properly.”",
+      "startChar": 3969,
+      "endChar": 4216,
+      "startMs": 311807,
+      "endMs": 331420,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 311807,
+          "endMs": 311954,
+          "role": "budur"
+        },
+        {
+          "text": "am",
+          "startMs": 311967,
+          "endMs": 312140,
+          "role": "budur"
+        },
+        {
+          "text": "Budur",
+          "startMs": 312153,
+          "endMs": 312792,
+          "role": "budur"
+        },
+        {
+          "text": "she",
+          "startMs": 313845,
+          "endMs": 314046,
+          "role": "narrator"
+        },
+        {
+          "text": "said",
+          "startMs": 314059,
+          "endMs": 314444,
+          "role": "narrator"
+        },
+        {
+          "text": "I",
+          "startMs": 315738,
+          "endMs": 315857,
+          "role": "budur"
+        },
+        {
+          "text": "took",
+          "startMs": 315870,
+          "endMs": 316108,
+          "role": "budur"
+        },
+        {
+          "text": "your",
+          "startMs": 316121,
+          "endMs": 316252,
+          "role": "budur"
+        },
+        {
+          "text": "clothes",
+          "startMs": 316265,
+          "endMs": 316739,
+          "role": "budur"
+        },
+        {
+          "text": "when",
+          "startMs": 316752,
+          "endMs": 316898,
+          "role": "budur"
+        },
+        {
+          "text": "you",
+          "startMs": 316911,
+          "endMs": 317003,
+          "role": "budur"
+        },
+        {
+          "text": "vanished",
+          "startMs": 317016,
+          "endMs": 317530,
+          "role": "budur"
+        },
+        {
+          "text": "so",
+          "startMs": 317781,
+          "endMs": 317952,
+          "role": "budur"
+        },
+        {
+          "text": "the",
+          "startMs": 317965,
+          "endMs": 318083,
+          "role": "budur"
+        },
+        {
+          "text": "camp",
+          "startMs": 318096,
+          "endMs": 318440,
+          "role": "budur"
+        },
+        {
+          "text": "would",
+          "startMs": 318453,
+          "endMs": 318637,
+          "role": "budur"
+        },
+        {
+          "text": "stay",
+          "startMs": 318650,
+          "endMs": 318939,
+          "role": "budur"
+        },
+        {
+          "text": "safe",
+          "startMs": 318953,
+          "endMs": 319533,
+          "role": "budur"
+        },
+        {
+          "text": "I",
+          "startMs": 320444,
+          "endMs": 320563,
+          "role": "budur"
+        },
+        {
+          "text": "became",
+          "startMs": 320577,
+          "endMs": 320932,
+          "role": "budur"
+        },
+        {
+          "text": "king",
+          "startMs": 320945,
+          "endMs": 321195,
+          "role": "budur"
+        },
+        {
+          "text": "here",
+          "startMs": 321208,
+          "endMs": 321512,
+          "role": "budur"
+        },
+        {
+          "text": "because",
+          "startMs": 321525,
+          "endMs": 321788,
+          "role": "budur"
+        },
+        {
+          "text": "I",
+          "startMs": 321801,
+          "endMs": 321880,
+          "role": "budur"
+        },
+        {
+          "text": "had",
+          "startMs": 321894,
+          "endMs": 322131,
+          "role": "budur"
+        },
+        {
+          "text": "no",
+          "startMs": 322145,
+          "endMs": 322408,
+          "role": "budur"
+        },
+        {
+          "text": "other",
+          "startMs": 322421,
+          "endMs": 322644,
+          "role": "budur"
+        },
+        {
+          "text": "door",
+          "startMs": 322658,
+          "endMs": 323027,
+          "role": "budur"
+        },
+        {
+          "text": "I",
+          "startMs": 323949,
+          "endMs": 324068,
+          "role": "budur"
+        },
+        {
+          "text": "found",
+          "startMs": 324081,
+          "endMs": 324463,
+          "role": "budur"
+        },
+        {
+          "text": "your",
+          "startMs": 324476,
+          "endMs": 324608,
+          "role": "budur"
+        },
+        {
+          "text": "jewel",
+          "startMs": 324621,
+          "endMs": 325042,
+          "role": "budur"
+        },
+        {
+          "text": "in",
+          "startMs": 325055,
+          "endMs": 325188,
+          "role": "budur"
+        },
+        {
+          "text": "the",
+          "startMs": 325201,
+          "endMs": 325333,
+          "role": "budur"
+        },
+        {
+          "text": "olives",
+          "startMs": 325346,
+          "endMs": 325859,
+          "role": "budur"
+        },
+        {
+          "text": "I",
+          "startMs": 326769,
+          "endMs": 326914,
+          "role": "budur"
+        },
+        {
+          "text": "brought",
+          "startMs": 326927,
+          "endMs": 327295,
+          "role": "budur"
+        },
+        {
+          "text": "you",
+          "startMs": 327308,
+          "endMs": 327428,
+          "role": "budur"
+        },
+        {
+          "text": "to",
+          "startMs": 327441,
+          "endMs": 327559,
+          "role": "budur"
+        },
+        {
+          "text": "this",
+          "startMs": 327573,
+          "endMs": 327770,
+          "role": "budur"
+        },
+        {
+          "text": "palace",
+          "startMs": 327783,
+          "endMs": 328402,
+          "role": "budur"
+        },
+        {
+          "text": "I",
+          "startMs": 329311,
+          "endMs": 329443,
+          "role": "budur"
+        },
+        {
+          "text": "have",
+          "startMs": 329456,
+          "endMs": 329601,
+          "role": "budur"
+        },
+        {
+          "text": "been",
+          "startMs": 329614,
+          "endMs": 329773,
+          "role": "budur"
+        },
+        {
+          "text": "waiting",
+          "startMs": 329786,
+          "endMs": 330194,
+          "role": "budur"
+        },
+        {
+          "text": "for",
+          "startMs": 330207,
+          "endMs": 330286,
+          "role": "budur"
+        },
+        {
+          "text": "you",
+          "startMs": 330299,
+          "endMs": 330511,
+          "role": "budur"
+        },
+        {
+          "text": "to",
+          "startMs": 330524,
+          "endMs": 330642,
+          "role": "budur"
+        },
+        {
+          "text": "look",
+          "startMs": 330656,
+          "endMs": 330879,
+          "role": "budur"
+        },
+        {
+          "text": "properly",
+          "startMs": 330892,
+          "endMs": 331420,
+          "role": "budur"
+        }
+      ]
+    },
+    {
+      "text": "Kamar al-Zaman’s face changed from confusion to joy. He stepped forward. Budur came down from the throne. They hugged, tightly, the way people hug when a long fear finally ends. The turban tipped. Hayat al-Nufus laughed behind the curtain and then came out to greet them.",
+      "startChar": 4217,
+      "endChar": 4488,
+      "startMs": 332440,
+      "endMs": 353530,
+      "words": [
+        {
+          "text": "Kamar",
+          "startMs": 332440,
+          "endMs": 332835,
+          "role": "narrator"
+        },
+        {
+          "text": "al-Zaman’s",
+          "startMs": 332849,
+          "endMs": 333533,
+          "role": "narrator"
+        },
+        {
+          "text": "face",
+          "startMs": 333546,
+          "endMs": 333863,
+          "role": "narrator"
+        },
+        {
+          "text": "changed",
+          "startMs": 333876,
+          "endMs": 334403,
+          "role": "narrator"
+        },
+        {
+          "text": "from",
+          "startMs": 334416,
+          "endMs": 334600,
+          "role": "narrator"
+        },
+        {
+          "text": "confusion",
+          "startMs": 334613,
+          "endMs": 335298,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 335312,
+          "endMs": 335469,
+          "role": "narrator"
+        },
+        {
+          "text": "joy",
+          "startMs": 335483,
+          "endMs": 335944,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 336855,
+          "endMs": 337014,
+          "role": "narrator"
+        },
+        {
+          "text": "stepped",
+          "startMs": 337027,
+          "endMs": 337448,
+          "role": "narrator"
+        },
+        {
+          "text": "forward",
+          "startMs": 337461,
+          "endMs": 338001,
+          "role": "narrator"
+        },
+        {
+          "text": "Budur",
+          "startMs": 338910,
+          "endMs": 339410,
+          "role": "narrator"
+        },
+        {
+          "text": "came",
+          "startMs": 339423,
+          "endMs": 339713,
+          "role": "narrator"
+        },
+        {
+          "text": "down",
+          "startMs": 339726,
+          "endMs": 340069,
+          "role": "narrator"
+        },
+        {
+          "text": "from",
+          "startMs": 340082,
+          "endMs": 340253,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 340267,
+          "endMs": 340359,
+          "role": "narrator"
+        },
+        {
+          "text": "throne",
+          "startMs": 340372,
+          "endMs": 340912,
+          "role": "narrator"
+        },
+        {
+          "text": "They",
+          "startMs": 341833,
+          "endMs": 341979,
+          "role": "narrator"
+        },
+        {
+          "text": "hugged",
+          "startMs": 341992,
+          "endMs": 342400,
+          "role": "narrator"
+        },
+        {
+          "text": "tightly",
+          "startMs": 342637,
+          "endMs": 343151,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 343335,
+          "endMs": 343427,
+          "role": "narrator"
+        },
+        {
+          "text": "way",
+          "startMs": 343441,
+          "endMs": 343651,
+          "role": "narrator"
+        },
+        {
+          "text": "people",
+          "startMs": 343664,
+          "endMs": 344073,
+          "role": "narrator"
+        },
+        {
+          "text": "hug",
+          "startMs": 344086,
+          "endMs": 344402,
+          "role": "narrator"
+        },
+        {
+          "text": "when",
+          "startMs": 344415,
+          "endMs": 344586,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 344600,
+          "endMs": 344665,
+          "role": "narrator"
+        },
+        {
+          "text": "long",
+          "startMs": 344678,
+          "endMs": 344982,
+          "role": "narrator"
+        },
+        {
+          "text": "fear",
+          "startMs": 344995,
+          "endMs": 345285,
+          "role": "narrator"
+        },
+        {
+          "text": "finally",
+          "startMs": 345298,
+          "endMs": 345864,
+          "role": "narrator"
+        },
+        {
+          "text": "ends",
+          "startMs": 345877,
+          "endMs": 346391,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 347300,
+          "endMs": 347445,
+          "role": "narrator"
+        },
+        {
+          "text": "turban",
+          "startMs": 347458,
+          "endMs": 347892,
+          "role": "narrator"
+        },
+        {
+          "text": "tipped",
+          "startMs": 347905,
+          "endMs": 348419,
+          "role": "narrator"
+        },
+        {
+          "text": "Hayat",
+          "startMs": 349328,
+          "endMs": 349762,
+          "role": "narrator"
+        },
+        {
+          "text": "al-Nufus",
+          "startMs": 349776,
+          "endMs": 350395,
+          "role": "narrator"
+        },
+        {
+          "text": "laughed",
+          "startMs": 350408,
+          "endMs": 350842,
+          "role": "narrator"
+        },
+        {
+          "text": "behind",
+          "startMs": 350856,
+          "endMs": 351212,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 351225,
+          "endMs": 351317,
+          "role": "narrator"
+        },
+        {
+          "text": "curtain",
+          "startMs": 351330,
+          "endMs": 351870,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 351883,
+          "endMs": 352029,
+          "role": "narrator"
+        },
+        {
+          "text": "then",
+          "startMs": 352042,
+          "endMs": 352239,
+          "role": "narrator"
+        },
+        {
+          "text": "came",
+          "startMs": 352252,
+          "endMs": 352542,
+          "role": "narrator"
+        },
+        {
+          "text": "out",
+          "startMs": 352555,
+          "endMs": 352765,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 352779,
+          "endMs": 352884,
+          "role": "narrator"
+        },
+        {
+          "text": "greet",
+          "startMs": 352897,
+          "endMs": 353201,
+          "role": "narrator"
+        },
+        {
+          "text": "them",
+          "startMs": 353214,
+          "endMs": 353530,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "“I told you he would know the laugh,” she said.",
+      "startChar": 4489,
+      "endChar": 4534,
+      "startMs": 354567,
+      "endMs": 357972,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 354567,
+          "endMs": 354673,
+          "role": "hayat"
+        },
+        {
+          "text": "told",
+          "startMs": 354687,
+          "endMs": 355004,
+          "role": "hayat"
+        },
+        {
+          "text": "you",
+          "startMs": 355018,
+          "endMs": 355124,
+          "role": "hayat"
+        },
+        {
+          "text": "he",
+          "startMs": 355137,
+          "endMs": 355269,
+          "role": "hayat"
+        },
+        {
+          "text": "would",
+          "startMs": 355283,
+          "endMs": 355456,
+          "role": "hayat"
+        },
+        {
+          "text": "know",
+          "startMs": 355469,
+          "endMs": 355654,
+          "role": "hayat"
+        },
+        {
+          "text": "the",
+          "startMs": 355667,
+          "endMs": 355787,
+          "role": "hayat"
+        },
+        {
+          "text": "laugh",
+          "startMs": 355800,
+          "endMs": 356344,
+          "role": "hayat"
+        },
+        {
+          "text": "she",
+          "startMs": 357373,
+          "endMs": 357574,
+          "role": "narrator"
+        },
+        {
+          "text": "said",
+          "startMs": 357587,
+          "endMs": 357972,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "They sat together, the three of them, and told their stories: the bird, the garden, the gold, the throne, the waiting. Kamar al-Zaman apologised for taking the jewel without asking. Budur apologised for the long disguise. Hayat al-Nufus said both apologies were accepted, and that supper was waiting. They laughed again, more softly this time, and the throne room felt like an ordinary room at last.",
+      "startChar": 4535,
+      "endChar": 4934,
+      "startMs": 359266,
+      "endMs": 388369,
+      "words": [
+        {
+          "text": "They",
+          "startMs": 359266,
+          "endMs": 359411,
+          "role": "narrator"
+        },
+        {
+          "text": "sat",
+          "startMs": 359424,
+          "endMs": 359740,
+          "role": "narrator"
+        },
+        {
+          "text": "together",
+          "startMs": 359753,
+          "endMs": 360280,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 360504,
+          "endMs": 360622,
+          "role": "narrator"
+        },
+        {
+          "text": "three",
+          "startMs": 360636,
+          "endMs": 360925,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 360938,
+          "endMs": 361070,
+          "role": "narrator"
+        },
+        {
+          "text": "them",
+          "startMs": 361083,
+          "endMs": 361347,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 361531,
+          "endMs": 361663,
+          "role": "narrator"
+        },
+        {
+          "text": "told",
+          "startMs": 361676,
+          "endMs": 361979,
+          "role": "narrator"
+        },
+        {
+          "text": "their",
+          "startMs": 361992,
+          "endMs": 362123,
+          "role": "narrator"
+        },
+        {
+          "text": "stories",
+          "startMs": 362137,
+          "endMs": 362756,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 363019,
+          "endMs": 363151,
+          "role": "narrator"
+        },
+        {
+          "text": "bird",
+          "startMs": 363164,
+          "endMs": 363624,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 363888,
+          "endMs": 364007,
+          "role": "narrator"
+        },
+        {
+          "text": "garden",
+          "startMs": 364020,
+          "endMs": 364546,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 364810,
+          "endMs": 364928,
+          "role": "narrator"
+        },
+        {
+          "text": "gold",
+          "startMs": 364941,
+          "endMs": 365416,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 365666,
+          "endMs": 365784,
+          "role": "narrator"
+        },
+        {
+          "text": "throne",
+          "startMs": 365797,
+          "endMs": 366337,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 366587,
+          "endMs": 366706,
+          "role": "narrator"
+        },
+        {
+          "text": "waiting",
+          "startMs": 366720,
+          "endMs": 367364,
+          "role": "narrator"
+        },
+        {
+          "text": "Kamar",
+          "startMs": 368276,
+          "endMs": 368657,
+          "role": "narrator"
+        },
+        {
+          "text": "al-Zaman",
+          "startMs": 368671,
+          "endMs": 369236,
+          "role": "narrator"
+        },
+        {
+          "text": "apologised",
+          "startMs": 369249,
+          "endMs": 370027,
+          "role": "narrator"
+        },
+        {
+          "text": "for",
+          "startMs": 370040,
+          "endMs": 370145,
+          "role": "narrator"
+        },
+        {
+          "text": "taking",
+          "startMs": 370158,
+          "endMs": 370579,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 370593,
+          "endMs": 370698,
+          "role": "narrator"
+        },
+        {
+          "text": "jewel",
+          "startMs": 370711,
+          "endMs": 371107,
+          "role": "narrator"
+        },
+        {
+          "text": "without",
+          "startMs": 371120,
+          "endMs": 371515,
+          "role": "narrator"
+        },
+        {
+          "text": "asking",
+          "startMs": 371528,
+          "endMs": 372146,
+          "role": "narrator"
+        },
+        {
+          "text": "Budur",
+          "startMs": 373068,
+          "endMs": 373529,
+          "role": "narrator"
+        },
+        {
+          "text": "apologised",
+          "startMs": 373543,
+          "endMs": 374319,
+          "role": "narrator"
+        },
+        {
+          "text": "for",
+          "startMs": 374332,
+          "endMs": 374451,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 374464,
+          "endMs": 374582,
+          "role": "narrator"
+        },
+        {
+          "text": "long",
+          "startMs": 374596,
+          "endMs": 374872,
+          "role": "narrator"
+        },
+        {
+          "text": "disguise",
+          "startMs": 374885,
+          "endMs": 375636,
+          "role": "narrator"
+        },
+        {
+          "text": "Hayat",
+          "startMs": 376545,
+          "endMs": 376966,
+          "role": "narrator"
+        },
+        {
+          "text": "al-Nufus",
+          "startMs": 376979,
+          "endMs": 377637,
+          "role": "narrator"
+        },
+        {
+          "text": "said",
+          "startMs": 377651,
+          "endMs": 377941,
+          "role": "narrator"
+        },
+        {
+          "text": "both",
+          "startMs": 377954,
+          "endMs": 378230,
+          "role": "narrator"
+        },
+        {
+          "text": "apologies",
+          "startMs": 378243,
+          "endMs": 378849,
+          "role": "narrator"
+        },
+        {
+          "text": "were",
+          "startMs": 378862,
+          "endMs": 378993,
+          "role": "narrator"
+        },
+        {
+          "text": "accepted",
+          "startMs": 379006,
+          "endMs": 379692,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 379981,
+          "endMs": 380126,
+          "role": "narrator"
+        },
+        {
+          "text": "that",
+          "startMs": 380139,
+          "endMs": 380336,
+          "role": "narrator"
+        },
+        {
+          "text": "supper",
+          "startMs": 380350,
+          "endMs": 380693,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 380706,
+          "endMs": 380890,
+          "role": "narrator"
+        },
+        {
+          "text": "waiting",
+          "startMs": 380903,
+          "endMs": 381508,
+          "role": "narrator"
+        },
+        {
+          "text": "They",
+          "startMs": 382431,
+          "endMs": 382562,
+          "role": "narrator"
+        },
+        {
+          "text": "laughed",
+          "startMs": 382575,
+          "endMs": 382957,
+          "role": "narrator"
+        },
+        {
+          "text": "again",
+          "startMs": 382970,
+          "endMs": 383379,
+          "role": "narrator"
+        },
+        {
+          "text": "more",
+          "startMs": 383642,
+          "endMs": 383826,
+          "role": "narrator"
+        },
+        {
+          "text": "softly",
+          "startMs": 383839,
+          "endMs": 384313,
+          "role": "narrator"
+        },
+        {
+          "text": "this",
+          "startMs": 384326,
+          "endMs": 384551,
+          "role": "narrator"
+        },
+        {
+          "text": "time",
+          "startMs": 384564,
+          "endMs": 384972,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 385261,
+          "endMs": 385380,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 385393,
+          "endMs": 385498,
+          "role": "narrator"
+        },
+        {
+          "text": "throne",
+          "startMs": 385511,
+          "endMs": 385907,
+          "role": "narrator"
+        },
+        {
+          "text": "room",
+          "startMs": 385920,
+          "endMs": 386210,
+          "role": "narrator"
+        },
+        {
+          "text": "felt",
+          "startMs": 386223,
+          "endMs": 386565,
+          "role": "narrator"
+        },
+        {
+          "text": "like",
+          "startMs": 386578,
+          "endMs": 386789,
+          "role": "narrator"
+        },
+        {
+          "text": "an",
+          "startMs": 386802,
+          "endMs": 386933,
+          "role": "narrator"
+        },
+        {
+          "text": "ordinary",
+          "startMs": 386947,
+          "endMs": 387421,
+          "role": "narrator"
+        },
+        {
+          "text": "room",
+          "startMs": 387435,
+          "endMs": 387737,
+          "role": "narrator"
+        },
+        {
+          "text": "at",
+          "startMs": 387750,
+          "endMs": 387842,
+          "role": "narrator"
+        },
+        {
+          "text": "last",
+          "startMs": 387856,
+          "endMs": 388369,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "Later they would tell King Armanus the truth, and he would marvel and be glad. That night they did not hurry. Lamps burned in the quiet room. Budur, still in her king’s coat, sat beside Kamar al-Zaman, and he held her hand. The laugh that had given her away still seemed to hang in the air, warm and familiar. Hayat al-Nufus brought fruit and then left them to talk. Outside, the City of Ebony settled into sleep, and the two who had been lost to each other were together again.",
+      "startChar": 4935,
+      "endChar": 5413,
+      "startMs": 389384,
+      "endMs": 422855,
+      "words": [
+        {
+          "text": "Later",
+          "startMs": 389384,
+          "endMs": 389858,
+          "role": "narrator"
+        },
+        {
+          "text": "they",
+          "startMs": 389871,
+          "endMs": 390003,
+          "role": "narrator"
+        },
+        {
+          "text": "would",
+          "startMs": 390016,
+          "endMs": 390201,
+          "role": "narrator"
+        },
+        {
+          "text": "tell",
+          "startMs": 390214,
+          "endMs": 390504,
+          "role": "narrator"
+        },
+        {
+          "text": "King",
+          "startMs": 390517,
+          "endMs": 390767,
+          "role": "narrator"
+        },
+        {
+          "text": "Armanus",
+          "startMs": 390780,
+          "endMs": 391240,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 391254,
+          "endMs": 391359,
+          "role": "narrator"
+        },
+        {
+          "text": "truth",
+          "startMs": 391372,
+          "endMs": 391847,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 392110,
+          "endMs": 392228,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 392241,
+          "endMs": 392386,
+          "role": "narrator"
+        },
+        {
+          "text": "would",
+          "startMs": 392399,
+          "endMs": 392597,
+          "role": "narrator"
+        },
+        {
+          "text": "marvel",
+          "startMs": 392610,
+          "endMs": 393083,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 393097,
+          "endMs": 393229,
+          "role": "narrator"
+        },
+        {
+          "text": "be",
+          "startMs": 393242,
+          "endMs": 393361,
+          "role": "narrator"
+        },
+        {
+          "text": "glad",
+          "startMs": 393374,
+          "endMs": 393887,
+          "role": "narrator"
+        },
+        {
+          "text": "That",
+          "startMs": 394799,
+          "endMs": 395035,
+          "role": "narrator"
+        },
+        {
+          "text": "night",
+          "startMs": 395049,
+          "endMs": 395378,
+          "role": "narrator"
+        },
+        {
+          "text": "they",
+          "startMs": 395391,
+          "endMs": 395509,
+          "role": "narrator"
+        },
+        {
+          "text": "did",
+          "startMs": 395522,
+          "endMs": 395720,
+          "role": "narrator"
+        },
+        {
+          "text": "not",
+          "startMs": 395733,
+          "endMs": 395970,
+          "role": "narrator"
+        },
+        {
+          "text": "hurry",
+          "startMs": 395983,
+          "endMs": 396418,
+          "role": "narrator"
+        },
+        {
+          "text": "Lamps",
+          "startMs": 397326,
+          "endMs": 397773,
+          "role": "narrator"
+        },
+        {
+          "text": "burned",
+          "startMs": 397787,
+          "endMs": 398169,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 398182,
+          "endMs": 398314,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 398327,
+          "endMs": 398406,
+          "role": "narrator"
+        },
+        {
+          "text": "quiet",
+          "startMs": 398419,
+          "endMs": 398906,
+          "role": "narrator"
+        },
+        {
+          "text": "room",
+          "startMs": 398919,
+          "endMs": 399353,
+          "role": "narrator"
+        },
+        {
+          "text": "Budur",
+          "startMs": 400262,
+          "endMs": 400802,
+          "role": "narrator"
+        },
+        {
+          "text": "still",
+          "startMs": 400946,
+          "endMs": 401329,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 401342,
+          "endMs": 401461,
+          "role": "narrator"
+        },
+        {
+          "text": "her",
+          "startMs": 401474,
+          "endMs": 401618,
+          "role": "narrator"
+        },
+        {
+          "text": "king’s",
+          "startMs": 401632,
+          "endMs": 401961,
+          "role": "narrator"
+        },
+        {
+          "text": "coat",
+          "startMs": 401974,
+          "endMs": 402395,
+          "role": "narrator"
+        },
+        {
+          "text": "sat",
+          "startMs": 402619,
+          "endMs": 402909,
+          "role": "narrator"
+        },
+        {
+          "text": "beside",
+          "startMs": 402922,
+          "endMs": 403356,
+          "role": "narrator"
+        },
+        {
+          "text": "Kamar",
+          "startMs": 403369,
+          "endMs": 403725,
+          "role": "narrator"
+        },
+        {
+          "text": "al-Zaman",
+          "startMs": 403738,
+          "endMs": 404423,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 404594,
+          "endMs": 404726,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 404739,
+          "endMs": 404857,
+          "role": "narrator"
+        },
+        {
+          "text": "held",
+          "startMs": 404870,
+          "endMs": 405147,
+          "role": "narrator"
+        },
+        {
+          "text": "her",
+          "startMs": 405160,
+          "endMs": 405291,
+          "role": "narrator"
+        },
+        {
+          "text": "hand",
+          "startMs": 405305,
+          "endMs": 405832,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 406740,
+          "endMs": 406871,
+          "role": "narrator"
+        },
+        {
+          "text": "laugh",
+          "startMs": 406885,
+          "endMs": 407214,
+          "role": "narrator"
+        },
+        {
+          "text": "that",
+          "startMs": 407227,
+          "endMs": 407372,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 407386,
+          "endMs": 407530,
+          "role": "narrator"
+        },
+        {
+          "text": "given",
+          "startMs": 407544,
+          "endMs": 407833,
+          "role": "narrator"
+        },
+        {
+          "text": "her",
+          "startMs": 407846,
+          "endMs": 407991,
+          "role": "narrator"
+        },
+        {
+          "text": "away",
+          "startMs": 408004,
+          "endMs": 408293,
+          "role": "narrator"
+        },
+        {
+          "text": "still",
+          "startMs": 408307,
+          "endMs": 408728,
+          "role": "narrator"
+        },
+        {
+          "text": "seemed",
+          "startMs": 408741,
+          "endMs": 409045,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 409058,
+          "endMs": 409137,
+          "role": "narrator"
+        },
+        {
+          "text": "hang",
+          "startMs": 409150,
+          "endMs": 409413,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 409426,
+          "endMs": 409505,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 409518,
+          "endMs": 409663,
+          "role": "narrator"
+        },
+        {
+          "text": "air",
+          "startMs": 409676,
+          "endMs": 409926,
+          "role": "narrator"
+        },
+        {
+          "text": "warm",
+          "startMs": 410137,
+          "endMs": 410480,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 410493,
+          "endMs": 410638,
+          "role": "narrator"
+        },
+        {
+          "text": "familiar",
+          "startMs": 410651,
+          "endMs": 411309,
+          "role": "narrator"
+        },
+        {
+          "text": "Hayat",
+          "startMs": 412218,
+          "endMs": 412652,
+          "role": "narrator"
+        },
+        {
+          "text": "al-Nufus",
+          "startMs": 412665,
+          "endMs": 413270,
+          "role": "narrator"
+        },
+        {
+          "text": "brought",
+          "startMs": 413283,
+          "endMs": 413600,
+          "role": "narrator"
+        },
+        {
+          "text": "fruit",
+          "startMs": 413613,
+          "endMs": 413995,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 414008,
+          "endMs": 414113,
+          "role": "narrator"
+        },
+        {
+          "text": "then",
+          "startMs": 414126,
+          "endMs": 414311,
+          "role": "narrator"
+        },
+        {
+          "text": "left",
+          "startMs": 414324,
+          "endMs": 414600,
+          "role": "narrator"
+        },
+        {
+          "text": "them",
+          "startMs": 414613,
+          "endMs": 414758,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 414771,
+          "endMs": 414903,
+          "role": "narrator"
+        },
+        {
+          "text": "talk",
+          "startMs": 414916,
+          "endMs": 415456,
+          "role": "narrator"
+        },
+        {
+          "text": "Outside",
+          "startMs": 416364,
+          "endMs": 416984,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 417194,
+          "endMs": 417300,
+          "role": "narrator"
+        },
+        {
+          "text": "City",
+          "startMs": 417313,
+          "endMs": 417668,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 417681,
+          "endMs": 417799,
+          "role": "narrator"
+        },
+        {
+          "text": "Ebony",
+          "startMs": 417813,
+          "endMs": 418168,
+          "role": "narrator"
+        },
+        {
+          "text": "settled",
+          "startMs": 418181,
+          "endMs": 418616,
+          "role": "narrator"
+        },
+        {
+          "text": "into",
+          "startMs": 418629,
+          "endMs": 418919,
+          "role": "narrator"
+        },
+        {
+          "text": "sleep",
+          "startMs": 418932,
+          "endMs": 419393,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 419682,
+          "endMs": 419800,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 419814,
+          "endMs": 419946,
+          "role": "narrator"
+        },
+        {
+          "text": "two",
+          "startMs": 419959,
+          "endMs": 420275,
+          "role": "narrator"
+        },
+        {
+          "text": "who",
+          "startMs": 420288,
+          "endMs": 420420,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 420433,
+          "endMs": 420565,
+          "role": "narrator"
+        },
+        {
+          "text": "been",
+          "startMs": 420578,
+          "endMs": 420749,
+          "role": "narrator"
+        },
+        {
+          "text": "lost",
+          "startMs": 420762,
+          "endMs": 421091,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 421104,
+          "endMs": 421196,
+          "role": "narrator"
+        },
+        {
+          "text": "each",
+          "startMs": 421209,
+          "endMs": 421447,
+          "role": "narrator"
+        },
+        {
+          "text": "other",
+          "startMs": 421460,
+          "endMs": 421697,
+          "role": "narrator"
+        },
+        {
+          "text": "were",
+          "startMs": 421710,
+          "endMs": 421881,
+          "role": "narrator"
+        },
+        {
+          "text": "together",
+          "startMs": 421895,
+          "endMs": 422342,
+          "role": "narrator"
+        },
+        {
+          "text": "again",
+          "startMs": 422355,
+          "endMs": 422855,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "A true laugh can give away the one you thought was lost. Sit together, tell the long road, and hold the hand that found you.",
+      "startChar": 5414,
+      "endChar": 5538,
+      "startMs": 423876,
+      "endMs": 432052,
+      "words": [
+        {
+          "text": "A",
+          "startMs": 423876,
+          "endMs": 423995,
+          "role": "moral"
+        },
+        {
+          "text": "true",
+          "startMs": 424010,
+          "endMs": 424289,
+          "role": "moral"
+        },
+        {
+          "text": "laugh",
+          "startMs": 424304,
+          "endMs": 424643,
+          "role": "moral"
+        },
+        {
+          "text": "can",
+          "startMs": 424658,
+          "endMs": 424805,
+          "role": "moral"
+        },
+        {
+          "text": "give",
+          "startMs": 424820,
+          "endMs": 425012,
+          "role": "moral"
+        },
+        {
+          "text": "away",
+          "startMs": 425026,
+          "endMs": 425322,
+          "role": "moral"
+        },
+        {
+          "text": "the",
+          "startMs": 425336,
+          "endMs": 425454,
+          "role": "moral"
+        },
+        {
+          "text": "one",
+          "startMs": 425469,
+          "endMs": 425720,
+          "role": "moral"
+        },
+        {
+          "text": "you",
+          "startMs": 425734,
+          "endMs": 425881,
+          "role": "moral"
+        },
+        {
+          "text": "thought",
+          "startMs": 425896,
+          "endMs": 426235,
+          "role": "moral"
+        },
+        {
+          "text": "was",
+          "startMs": 426250,
+          "endMs": 426426,
+          "role": "moral"
+        },
+        {
+          "text": "lost",
+          "startMs": 426441,
+          "endMs": 426973,
+          "role": "moral"
+        },
+        {
+          "text": "Sit",
+          "startMs": 428013,
+          "endMs": 428293,
+          "role": "moral"
+        },
+        {
+          "text": "together",
+          "startMs": 428308,
+          "endMs": 428779,
+          "role": "moral"
+        },
+        {
+          "text": "tell",
+          "startMs": 428985,
+          "endMs": 429207,
+          "role": "moral"
+        },
+        {
+          "text": "the",
+          "startMs": 429222,
+          "endMs": 429325,
+          "role": "moral"
+        },
+        {
+          "text": "long",
+          "startMs": 429339,
+          "endMs": 429649,
+          "role": "moral"
+        },
+        {
+          "text": "road",
+          "startMs": 429664,
+          "endMs": 430018,
+          "role": "moral"
+        },
+        {
+          "text": "and",
+          "startMs": 430268,
+          "endMs": 430357,
+          "role": "moral"
+        },
+        {
+          "text": "hold",
+          "startMs": 430372,
+          "endMs": 430651,
+          "role": "moral"
+        },
+        {
+          "text": "the",
+          "startMs": 430666,
+          "endMs": 430739,
+          "role": "moral"
+        },
+        {
+          "text": "hand",
+          "startMs": 430755,
+          "endMs": 431108,
+          "role": "moral"
+        },
+        {
+          "text": "that",
+          "startMs": 431123,
+          "endMs": 431286,
+          "role": "moral"
+        },
+        {
+          "text": "found",
+          "startMs": 431300,
+          "endMs": 431698,
+          "role": "moral"
+        },
+        {
+          "text": "you",
+          "startMs": 431713,
+          "endMs": 432052,
+          "role": "moral"
+        }
+      ]
+    }
+  ]
+}

@@ -57,3 +57,5 @@ He picked up the net and began to mend the largest hole. A wave came in and smoo
 He looked once more at the path where the donkey had gone. Somewhere, he hoped, a stable door would open, and a surprised owner would find a damp donkey with seaweed on one ear.
 
 The fisherman smiled and turned back to the bright water, basket still empty, first strange catch already walking home.
+
+Moral: A strange catch can empty the basket and still leave a smile. Mend the net, and try the bright water again.

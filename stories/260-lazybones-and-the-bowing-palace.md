@@ -41,3 +41,5 @@ The servant looked up at the battlements. “They bowed to you.”
 Night settled over Baghdad. In the palace, Harun al-Rashid thought of golden trees, a jewelled tent, and a roof that had inclined like a guest. In the guest rooms, Abu Mohammed Lazybones slept without hurry, rich, calm, and ready, if morning asked it, to tell the longer tale. For this night, the wonder was enough: a man called Lazybones had beckoned, and the palace had bowed.
 
 Outside, the guards changed watch under battlements that stood straight again. One of them looked up and smiled, remembering the bow. Baghdad slept. The Caliph slept. And the man from Bassorah slept too, no longer the boy who would not leave the sun, but still, and always, Abu Mohammed Lazybones.
+
+Moral: Even a lazy youth can grow into a guest a palace will honour. The roof can bow, and the idle boy can sleep as a man.

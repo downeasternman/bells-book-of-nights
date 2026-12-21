@@ -55,3 +55,5 @@ Husn Maryam put the jewel away. “Rest now,” she said. “Tomorrow is for wal
 They sat by a small fire, shared the last of the fruit, and watched the moon. Far above them the stars kept their places. On the ground, three people who had needed a way out had found one, not by force, but by a jewel, a kind word, and a couch that rose when it was asked.
 
 Ala al-Din lay back and looked at the sky they had just crossed. “Tomorrow we walk,” he said. “Tonight I am glad we flew.” Zubaydah tuned one string of the lute and let it hum, a small sound, almost like the couch’s curtains in the wind. Husn Maryam wrapped the jewel in cloth and set it safely by her side. The fire burned low. The sea kept its slow breathing. And the three travellers, who had risen into the air on a couch, slept on ordinary ground, safe enough to dream.
+
+Moral: A jewel, a flying couch, and friends can find a way out without force. Tonight they flew; tomorrow they can walk.

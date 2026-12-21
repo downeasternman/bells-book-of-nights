@@ -47,3 +47,5 @@ Food came at sunset: bread, fruit, and water. The prince ate a little. He washed
 He did not know that far away, in another kingdom, a princess named Budur was also refusing to marry, and that strange journeys still lay ahead. On this night his world was only the old tower: the ruined well, the single couch, the lantern, and the quiet beyond the door.
 
 King Shahriman sat late with his wazir, troubled, because he loved the boy. The wazir advised leaving the prince in the tower for a while, so the lesson might settle. In the tower Kamar al-Zaman pulled the rug over his knees. The candle burned steady. The well stayed dry and silent. The prince closed his eyes, not happy, but safe, and the old stones held the night around him until morning.
+
+Moral: A locked tower can hold a lesson for a while. The prince may refuse, and still the well stays dry until the wider road begins.

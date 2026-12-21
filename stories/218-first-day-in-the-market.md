@@ -43,3 +43,5 @@ At supper he told his mother everything: the baker, the silk, the brass scale, t
 Shams al-Din raised his cup of water. “Tomorrow we will go again,” he said. “A first day is only a first day. The trade is learned by many mornings.”
 
 Ala al-Din went to bed with the smell of spices still in his sleeves. Outside, the city settled. Inside, a boy who had once lived behind a closed door slept well, ready for his second morning in the market of Cairo.
+
+Moral: A first day is only a first day. The trade is learned by many mornings.

@@ -1,0 +1,4468 @@
+{
+  "image": 151,
+  "voice": "multi",
+  "rate": "-5%",
+  "durationMs": 281806,
+  "speakText": "Once a Hedgehog came to live beside a tall date-palm. High in the tree a wood-pigeon and his wife had built their nest. They lived at ease. When they were hungry, they ate the sweet dates that grew around them, and when they were tired, they rested among the leaves. The palm gave them shade, fruit, and a safe place above the ground. The Hedgehog looked up at the fruit and wished he could reach it. He could not climb. He could not fly. The dates hung far above his prickly back, shining in the sun. Sometimes a ripe date fell, and he ate it gladly, but most of the fruit stayed high in the tree, out of his reach. He sat in the shade and watched the pigeons eat, and he wished for a way to share that plenty. So he dug a hole at the foot of the palm and made a den there for himself and his wife. Then he sat very still beside the trunk, as if he were thinking holy thoughts, and he spoke in a soft, serious voice. The male wood-pigeon saw him and felt sorry for him. He flew down to a lower branch and asked, How long have you lived like this? A long time, said the Hedgehog. I eat only what falls from the palm. My coat is made of prickles, and I stay here so that I may give good advice. And why did you choose this place? asked the pigeon. I chose it, said the Hedgehog, so that I might help anyone who wished to live more simply. The pigeon’s heart grew warm. I thought you were only a Hedgehog, he said. Now I wish I could live as simply as you do. What should I do? The Hedgehog nodded. Then prepare a store of food, he said. Shake down enough dates for a year. Bring them to a nest near the trunk. Keep a little, and learn to want less. When the fruit is stored, you and your wife can rest and think quiet thoughts. The wood-pigeon thanked him. You have reminded me to be careful, he said. My wife and I will do as you say. The two pigeons set to work at once, side by side. They hopped along the stems and shook the branches. Dates began to fall. First one date dropped, then another, then a little rain of dates, brown and sweet, tapping on the ground around the palm. The pigeons shook and shook, pleased with the work, until the bunches grew thin and the ground was covered. They flapped from cluster to cluster, knocking the fruit loose, and the dates bounced and rolled in the dust. The Hedgehog watched from his den. As soon as the dates lay thick on the earth, he came out and began to gather them. He rolled them with his nose. He carried them in his paws. One by one, and then in little piles, he took the dates into his den. His wife helped him. Soon the den was full of fruit, stored neatly against the days when dates would be scarce. The pigeons looked down from the tree and flapped their wings, pleased with the mess they had made. Dates still lay here and there, and the Hedgehog was busy gathering the last of them into his den. The pigeons thought the fruit was being stored for everyone, just as the Hedgehog had advised. They cooed to each other and shook one last small bunch, and two more dates dropped into the Hedgehog’s waiting paws. When the work was done, the palm stood lighter, and the ground was clear. The Hedgehog sat at the mouth of his den, round and satisfied, with dates piled behind him. The pigeons settled in their nest. The evening wind moved the long leaves. No one hurried. The day of shaking and gathering was over. The Hedgehog’s wife tasted one date and smiled. The pigeons cooed softly to each other. The Hedgehog looked up at the tree, then back at his store, and closed his eyes. Night came over the palm, quiet and warm, and all of them rested until morning. Soft holy talk can hide a hungry plan. The dates that fall may fill another creature’s den.",
+  "roles": {
+    "hedgehog": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-5%",
+      "pitch": "-6Hz"
+    },
+    "moral": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-15%",
+      "pitch": "-30Hz"
+    },
+    "narrator": {
+      "voice": "en-GB-SoniaNeural",
+      "rate": "-5%",
+      "pitch": "+0Hz"
+    },
+    "pigeon": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-5%",
+      "pitch": "+6Hz"
+    }
+  },
+  "paragraphs": [
+    {
+      "text": "Once a Hedgehog came to live beside a tall date-palm. High in the tree a wood-pigeon and his wife had built their nest. They lived at ease. When they were hungry, they ate the sweet dates that grew around them, and when they were tired, they rested among the leaves. The palm gave them shade, fruit, and a safe place above the ground.",
+      "startChar": 0,
+      "endChar": 334,
+      "startMs": 102,
+      "endMs": 22744,
+      "words": [
+        {
+          "text": "Once",
+          "startMs": 102,
+          "endMs": 418,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 431,
+          "endMs": 484,
+          "role": "narrator"
+        },
+        {
+          "text": "Hedgehog",
+          "startMs": 497,
+          "endMs": 1037,
+          "role": "narrator"
+        },
+        {
+          "text": "came",
+          "startMs": 1051,
+          "endMs": 1314,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 1327,
+          "endMs": 1445,
+          "role": "narrator"
+        },
+        {
+          "text": "live",
+          "startMs": 1458,
+          "endMs": 1670,
+          "role": "narrator"
+        },
+        {
+          "text": "beside",
+          "startMs": 1683,
+          "endMs": 2117,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 2130,
+          "endMs": 2196,
+          "role": "narrator"
+        },
+        {
+          "text": "tall",
+          "startMs": 2209,
+          "endMs": 2525,
+          "role": "narrator"
+        },
+        {
+          "text": "date-palm",
+          "startMs": 2538,
+          "endMs": 3250,
+          "role": "narrator"
+        },
+        {
+          "text": "High",
+          "startMs": 4175,
+          "endMs": 4411,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 4425,
+          "endMs": 4556,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 4569,
+          "endMs": 4675,
+          "role": "narrator"
+        },
+        {
+          "text": "tree",
+          "startMs": 4688,
+          "endMs": 4978,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 4991,
+          "endMs": 5044,
+          "role": "narrator"
+        },
+        {
+          "text": "wood-pigeon",
+          "startMs": 5057,
+          "endMs": 5715,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 5728,
+          "endMs": 5847,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 5860,
+          "endMs": 6019,
+          "role": "narrator"
+        },
+        {
+          "text": "wife",
+          "startMs": 6032,
+          "endMs": 6348,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 6361,
+          "endMs": 6532,
+          "role": "narrator"
+        },
+        {
+          "text": "built",
+          "startMs": 6545,
+          "endMs": 6808,
+          "role": "narrator"
+        },
+        {
+          "text": "their",
+          "startMs": 6821,
+          "endMs": 6966,
+          "role": "narrator"
+        },
+        {
+          "text": "nest",
+          "startMs": 6979,
+          "endMs": 7506,
+          "role": "narrator"
+        },
+        {
+          "text": "They",
+          "startMs": 8429,
+          "endMs": 8600,
+          "role": "narrator"
+        },
+        {
+          "text": "lived",
+          "startMs": 8613,
+          "endMs": 8955,
+          "role": "narrator"
+        },
+        {
+          "text": "at",
+          "startMs": 8968,
+          "endMs": 9113,
+          "role": "narrator"
+        },
+        {
+          "text": "ease",
+          "startMs": 9126,
+          "endMs": 9561,
+          "role": "narrator"
+        },
+        {
+          "text": "When",
+          "startMs": 10470,
+          "endMs": 10707,
+          "role": "narrator"
+        },
+        {
+          "text": "they",
+          "startMs": 10720,
+          "endMs": 10825,
+          "role": "narrator"
+        },
+        {
+          "text": "were",
+          "startMs": 10838,
+          "endMs": 10931,
+          "role": "narrator"
+        },
+        {
+          "text": "hungry",
+          "startMs": 10944,
+          "endMs": 11524,
+          "role": "narrator"
+        },
+        {
+          "text": "they",
+          "startMs": 11787,
+          "endMs": 11958,
+          "role": "narrator"
+        },
+        {
+          "text": "ate",
+          "startMs": 11971,
+          "endMs": 12182,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 12195,
+          "endMs": 12300,
+          "role": "narrator"
+        },
+        {
+          "text": "sweet",
+          "startMs": 12313,
+          "endMs": 12709,
+          "role": "narrator"
+        },
+        {
+          "text": "dates",
+          "startMs": 12722,
+          "endMs": 13025,
+          "role": "narrator"
+        },
+        {
+          "text": "that",
+          "startMs": 13038,
+          "endMs": 13209,
+          "role": "narrator"
+        },
+        {
+          "text": "grew",
+          "startMs": 13222,
+          "endMs": 13447,
+          "role": "narrator"
+        },
+        {
+          "text": "around",
+          "startMs": 13460,
+          "endMs": 13828,
+          "role": "narrator"
+        },
+        {
+          "text": "them",
+          "startMs": 13841,
+          "endMs": 14091,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 14394,
+          "endMs": 14527,
+          "role": "narrator"
+        },
+        {
+          "text": "when",
+          "startMs": 14540,
+          "endMs": 14698,
+          "role": "narrator"
+        },
+        {
+          "text": "they",
+          "startMs": 14711,
+          "endMs": 14803,
+          "role": "narrator"
+        },
+        {
+          "text": "were",
+          "startMs": 14816,
+          "endMs": 14948,
+          "role": "narrator"
+        },
+        {
+          "text": "tired",
+          "startMs": 14961,
+          "endMs": 15500,
+          "role": "narrator"
+        },
+        {
+          "text": "they",
+          "startMs": 15778,
+          "endMs": 15909,
+          "role": "narrator"
+        },
+        {
+          "text": "rested",
+          "startMs": 15922,
+          "endMs": 16409,
+          "role": "narrator"
+        },
+        {
+          "text": "among",
+          "startMs": 16422,
+          "endMs": 16726,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 16739,
+          "endMs": 16831,
+          "role": "narrator"
+        },
+        {
+          "text": "leaves",
+          "startMs": 16844,
+          "endMs": 17437,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 18359,
+          "endMs": 18490,
+          "role": "narrator"
+        },
+        {
+          "text": "palm",
+          "startMs": 18503,
+          "endMs": 18846,
+          "role": "narrator"
+        },
+        {
+          "text": "gave",
+          "startMs": 18860,
+          "endMs": 19136,
+          "role": "narrator"
+        },
+        {
+          "text": "them",
+          "startMs": 19149,
+          "endMs": 19307,
+          "role": "narrator"
+        },
+        {
+          "text": "shade",
+          "startMs": 19320,
+          "endMs": 19807,
+          "role": "narrator"
+        },
+        {
+          "text": "fruit",
+          "startMs": 20019,
+          "endMs": 20545,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 20834,
+          "endMs": 20966,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 20980,
+          "endMs": 21046,
+          "role": "narrator"
+        },
+        {
+          "text": "safe",
+          "startMs": 21059,
+          "endMs": 21414,
+          "role": "narrator"
+        },
+        {
+          "text": "place",
+          "startMs": 21427,
+          "endMs": 21770,
+          "role": "narrator"
+        },
+        {
+          "text": "above",
+          "startMs": 21783,
+          "endMs": 22113,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 22126,
+          "endMs": 22192,
+          "role": "narrator"
+        },
+        {
+          "text": "ground",
+          "startMs": 22205,
+          "endMs": 22744,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "The Hedgehog looked up at the fruit and wished he could reach it. He could not climb. He could not fly. The dates hung far above his prickly back, shining in the sun. Sometimes a ripe date fell, and he ate it gladly, but most of the fruit stayed high in the tree, out of his reach. He sat in the shade and watched the pigeons eat, and he wished for a way to share that plenty. So he dug a hole at the foot of the palm and made a den there for himself and his wife. Then he sat very still beside the trunk, as if he were thinking holy thoughts, and he spoke in a soft, serious voice.",
+      "startChar": 335,
+      "endChar": 917,
+      "startMs": 23764,
+      "endMs": 63459,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 23764,
+          "endMs": 23869,
+          "role": "narrator"
+        },
+        {
+          "text": "Hedgehog",
+          "startMs": 23883,
+          "endMs": 24396,
+          "role": "narrator"
+        },
+        {
+          "text": "looked",
+          "startMs": 24409,
+          "endMs": 24673,
+          "role": "narrator"
+        },
+        {
+          "text": "up",
+          "startMs": 24686,
+          "endMs": 24857,
+          "role": "narrator"
+        },
+        {
+          "text": "at",
+          "startMs": 24870,
+          "endMs": 24963,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 24976,
+          "endMs": 25081,
+          "role": "narrator"
+        },
+        {
+          "text": "fruit",
+          "startMs": 25094,
+          "endMs": 25476,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 25489,
+          "endMs": 25620,
+          "role": "narrator"
+        },
+        {
+          "text": "wished",
+          "startMs": 25634,
+          "endMs": 25949,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 25963,
+          "endMs": 26081,
+          "role": "narrator"
+        },
+        {
+          "text": "could",
+          "startMs": 26094,
+          "endMs": 26265,
+          "role": "narrator"
+        },
+        {
+          "text": "reach",
+          "startMs": 26278,
+          "endMs": 26595,
+          "role": "narrator"
+        },
+        {
+          "text": "it",
+          "startMs": 26608,
+          "endMs": 26898,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 27808,
+          "endMs": 27979,
+          "role": "narrator"
+        },
+        {
+          "text": "could",
+          "startMs": 27992,
+          "endMs": 28216,
+          "role": "narrator"
+        },
+        {
+          "text": "not",
+          "startMs": 28229,
+          "endMs": 28507,
+          "role": "narrator"
+        },
+        {
+          "text": "climb",
+          "startMs": 28520,
+          "endMs": 29059,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 29967,
+          "endMs": 30138,
+          "role": "narrator"
+        },
+        {
+          "text": "could",
+          "startMs": 30152,
+          "endMs": 30389,
+          "role": "narrator"
+        },
+        {
+          "text": "not",
+          "startMs": 30402,
+          "endMs": 30652,
+          "role": "narrator"
+        },
+        {
+          "text": "fly",
+          "startMs": 30666,
+          "endMs": 31166,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 32074,
+          "endMs": 32232,
+          "role": "narrator"
+        },
+        {
+          "text": "dates",
+          "startMs": 32245,
+          "endMs": 32588,
+          "role": "narrator"
+        },
+        {
+          "text": "hung",
+          "startMs": 32601,
+          "endMs": 32903,
+          "role": "narrator"
+        },
+        {
+          "text": "far",
+          "startMs": 32917,
+          "endMs": 33167,
+          "role": "narrator"
+        },
+        {
+          "text": "above",
+          "startMs": 33180,
+          "endMs": 33509,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 33522,
+          "endMs": 33693,
+          "role": "narrator"
+        },
+        {
+          "text": "prickly",
+          "startMs": 33706,
+          "endMs": 34115,
+          "role": "narrator"
+        },
+        {
+          "text": "back",
+          "startMs": 34128,
+          "endMs": 34523,
+          "role": "narrator"
+        },
+        {
+          "text": "shining",
+          "startMs": 34773,
+          "endMs": 35260,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 35273,
+          "endMs": 35365,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 35378,
+          "endMs": 35483,
+          "role": "narrator"
+        },
+        {
+          "text": "sun",
+          "startMs": 35496,
+          "endMs": 35984,
+          "role": "narrator"
+        },
+        {
+          "text": "Sometimes",
+          "startMs": 36892,
+          "endMs": 37524,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 37537,
+          "endMs": 37604,
+          "role": "narrator"
+        },
+        {
+          "text": "ripe",
+          "startMs": 37617,
+          "endMs": 37933,
+          "role": "narrator"
+        },
+        {
+          "text": "date",
+          "startMs": 37946,
+          "endMs": 38196,
+          "role": "narrator"
+        },
+        {
+          "text": "fell",
+          "startMs": 38209,
+          "endMs": 38617,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 38841,
+          "endMs": 38946,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 38959,
+          "endMs": 39117,
+          "role": "narrator"
+        },
+        {
+          "text": "ate",
+          "startMs": 39130,
+          "endMs": 39301,
+          "role": "narrator"
+        },
+        {
+          "text": "it",
+          "startMs": 39314,
+          "endMs": 39434,
+          "role": "narrator"
+        },
+        {
+          "text": "gladly",
+          "startMs": 39447,
+          "endMs": 39986,
+          "role": "narrator"
+        },
+        {
+          "text": "but",
+          "startMs": 40276,
+          "endMs": 40447,
+          "role": "narrator"
+        },
+        {
+          "text": "most",
+          "startMs": 40460,
+          "endMs": 40763,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 40776,
+          "endMs": 40868,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 40881,
+          "endMs": 40986,
+          "role": "narrator"
+        },
+        {
+          "text": "fruit",
+          "startMs": 40999,
+          "endMs": 41329,
+          "role": "narrator"
+        },
+        {
+          "text": "stayed",
+          "startMs": 41343,
+          "endMs": 41685,
+          "role": "narrator"
+        },
+        {
+          "text": "high",
+          "startMs": 41698,
+          "endMs": 41961,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 41974,
+          "endMs": 42119,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 42132,
+          "endMs": 42237,
+          "role": "narrator"
+        },
+        {
+          "text": "tree",
+          "startMs": 42250,
+          "endMs": 42658,
+          "role": "narrator"
+        },
+        {
+          "text": "out",
+          "startMs": 42803,
+          "endMs": 43014,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 43027,
+          "endMs": 43133,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 43146,
+          "endMs": 43317,
+          "role": "narrator"
+        },
+        {
+          "text": "reach",
+          "startMs": 43330,
+          "endMs": 43804,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 44712,
+          "endMs": 44857,
+          "role": "narrator"
+        },
+        {
+          "text": "sat",
+          "startMs": 44870,
+          "endMs": 45147,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 45160,
+          "endMs": 45252,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 45266,
+          "endMs": 45345,
+          "role": "narrator"
+        },
+        {
+          "text": "shade",
+          "startMs": 45358,
+          "endMs": 45752,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 45766,
+          "endMs": 45871,
+          "role": "narrator"
+        },
+        {
+          "text": "watched",
+          "startMs": 45884,
+          "endMs": 46213,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 46226,
+          "endMs": 46305,
+          "role": "narrator"
+        },
+        {
+          "text": "pigeons",
+          "startMs": 46318,
+          "endMs": 46713,
+          "role": "narrator"
+        },
+        {
+          "text": "eat",
+          "startMs": 46726,
+          "endMs": 47056,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 47346,
+          "endMs": 47451,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 47464,
+          "endMs": 47569,
+          "role": "narrator"
+        },
+        {
+          "text": "wished",
+          "startMs": 47582,
+          "endMs": 47938,
+          "role": "narrator"
+        },
+        {
+          "text": "for",
+          "startMs": 47951,
+          "endMs": 48082,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 48096,
+          "endMs": 48161,
+          "role": "narrator"
+        },
+        {
+          "text": "way",
+          "startMs": 48175,
+          "endMs": 48411,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 48425,
+          "endMs": 48556,
+          "role": "narrator"
+        },
+        {
+          "text": "share",
+          "startMs": 48569,
+          "endMs": 48833,
+          "role": "narrator"
+        },
+        {
+          "text": "that",
+          "startMs": 48847,
+          "endMs": 49057,
+          "role": "narrator"
+        },
+        {
+          "text": "plenty",
+          "startMs": 49070,
+          "endMs": 49649,
+          "role": "narrator"
+        },
+        {
+          "text": "So",
+          "startMs": 50558,
+          "endMs": 50834,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 50848,
+          "endMs": 50979,
+          "role": "narrator"
+        },
+        {
+          "text": "dug",
+          "startMs": 50992,
+          "endMs": 51216,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 51229,
+          "endMs": 51282,
+          "role": "narrator"
+        },
+        {
+          "text": "hole",
+          "startMs": 51295,
+          "endMs": 51637,
+          "role": "narrator"
+        },
+        {
+          "text": "at",
+          "startMs": 51650,
+          "endMs": 51742,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 51755,
+          "endMs": 51848,
+          "role": "narrator"
+        },
+        {
+          "text": "foot",
+          "startMs": 51861,
+          "endMs": 52111,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 52124,
+          "endMs": 52216,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 52229,
+          "endMs": 52321,
+          "role": "narrator"
+        },
+        {
+          "text": "palm",
+          "startMs": 52334,
+          "endMs": 52756,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 52770,
+          "endMs": 52849,
+          "role": "narrator"
+        },
+        {
+          "text": "made",
+          "startMs": 52862,
+          "endMs": 53072,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 53085,
+          "endMs": 53164,
+          "role": "narrator"
+        },
+        {
+          "text": "den",
+          "startMs": 53178,
+          "endMs": 53441,
+          "role": "narrator"
+        },
+        {
+          "text": "there",
+          "startMs": 53454,
+          "endMs": 53585,
+          "role": "narrator"
+        },
+        {
+          "text": "for",
+          "startMs": 53599,
+          "endMs": 53717,
+          "role": "narrator"
+        },
+        {
+          "text": "himself",
+          "startMs": 53730,
+          "endMs": 54284,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 54297,
+          "endMs": 54389,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 54402,
+          "endMs": 54573,
+          "role": "narrator"
+        },
+        {
+          "text": "wife",
+          "startMs": 54586,
+          "endMs": 55139,
+          "role": "narrator"
+        },
+        {
+          "text": "Then",
+          "startMs": 56047,
+          "endMs": 56258,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 56272,
+          "endMs": 56403,
+          "role": "narrator"
+        },
+        {
+          "text": "sat",
+          "startMs": 56416,
+          "endMs": 56732,
+          "role": "narrator"
+        },
+        {
+          "text": "very",
+          "startMs": 56745,
+          "endMs": 57087,
+          "role": "narrator"
+        },
+        {
+          "text": "still",
+          "startMs": 57101,
+          "endMs": 57429,
+          "role": "narrator"
+        },
+        {
+          "text": "beside",
+          "startMs": 57443,
+          "endMs": 57890,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 57903,
+          "endMs": 57996,
+          "role": "narrator"
+        },
+        {
+          "text": "trunk",
+          "startMs": 58009,
+          "endMs": 58470,
+          "role": "narrator"
+        },
+        {
+          "text": "as",
+          "startMs": 58759,
+          "endMs": 58891,
+          "role": "narrator"
+        },
+        {
+          "text": "if",
+          "startMs": 58904,
+          "endMs": 59049,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 59062,
+          "endMs": 59167,
+          "role": "narrator"
+        },
+        {
+          "text": "were",
+          "startMs": 59181,
+          "endMs": 59299,
+          "role": "narrator"
+        },
+        {
+          "text": "thinking",
+          "startMs": 59312,
+          "endMs": 59774,
+          "role": "narrator"
+        },
+        {
+          "text": "holy",
+          "startMs": 59787,
+          "endMs": 60142,
+          "role": "narrator"
+        },
+        {
+          "text": "thoughts",
+          "startMs": 60155,
+          "endMs": 60668,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 60892,
+          "endMs": 61010,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 61024,
+          "endMs": 61142,
+          "role": "narrator"
+        },
+        {
+          "text": "spoke",
+          "startMs": 61155,
+          "endMs": 61524,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 61537,
+          "endMs": 61643,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 61656,
+          "endMs": 61722,
+          "role": "narrator"
+        },
+        {
+          "text": "soft",
+          "startMs": 61735,
+          "endMs": 62222,
+          "role": "narrator"
+        },
+        {
+          "text": "serious",
+          "startMs": 62340,
+          "endMs": 62906,
+          "role": "narrator"
+        },
+        {
+          "text": "voice",
+          "startMs": 62919,
+          "endMs": 63459,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "The male wood-pigeon saw him and felt sorry for him. He flew down to a lower branch and asked, “How long have you lived like this?”",
+      "startChar": 918,
+      "endChar": 1047,
+      "startMs": 64490,
+      "endMs": 73615,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 64490,
+          "endMs": 64636,
+          "role": "narrator"
+        },
+        {
+          "text": "male",
+          "startMs": 64649,
+          "endMs": 64992,
+          "role": "narrator"
+        },
+        {
+          "text": "wood-pigeon",
+          "startMs": 65005,
+          "endMs": 65599,
+          "role": "narrator"
+        },
+        {
+          "text": "saw",
+          "startMs": 65613,
+          "endMs": 65849,
+          "role": "narrator"
+        },
+        {
+          "text": "him",
+          "startMs": 65863,
+          "endMs": 66114,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 66127,
+          "endMs": 66246,
+          "role": "narrator"
+        },
+        {
+          "text": "felt",
+          "startMs": 66259,
+          "endMs": 66562,
+          "role": "narrator"
+        },
+        {
+          "text": "sorry",
+          "startMs": 66575,
+          "endMs": 66972,
+          "role": "narrator"
+        },
+        {
+          "text": "for",
+          "startMs": 66985,
+          "endMs": 67090,
+          "role": "narrator"
+        },
+        {
+          "text": "him",
+          "startMs": 67103,
+          "endMs": 67473,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 68386,
+          "endMs": 68544,
+          "role": "narrator"
+        },
+        {
+          "text": "flew",
+          "startMs": 68557,
+          "endMs": 68861,
+          "role": "narrator"
+        },
+        {
+          "text": "down",
+          "startMs": 68874,
+          "endMs": 69151,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 69165,
+          "endMs": 69310,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 69324,
+          "endMs": 69389,
+          "role": "narrator"
+        },
+        {
+          "text": "lower",
+          "startMs": 69403,
+          "endMs": 69746,
+          "role": "narrator"
+        },
+        {
+          "text": "branch",
+          "startMs": 69759,
+          "endMs": 70181,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 70194,
+          "endMs": 70287,
+          "role": "narrator"
+        },
+        {
+          "text": "asked",
+          "startMs": 70300,
+          "endMs": 70893,
+          "role": "narrator"
+        },
+        {
+          "text": "How",
+          "startMs": 71905,
+          "endMs": 72104,
+          "role": "pigeon"
+        },
+        {
+          "text": "long",
+          "startMs": 72118,
+          "endMs": 72383,
+          "role": "pigeon"
+        },
+        {
+          "text": "have",
+          "startMs": 72396,
+          "endMs": 72529,
+          "role": "pigeon"
+        },
+        {
+          "text": "you",
+          "startMs": 72542,
+          "endMs": 72648,
+          "role": "pigeon"
+        },
+        {
+          "text": "lived",
+          "startMs": 72661,
+          "endMs": 72939,
+          "role": "pigeon"
+        },
+        {
+          "text": "like",
+          "startMs": 72953,
+          "endMs": 73178,
+          "role": "pigeon"
+        },
+        {
+          "text": "this",
+          "startMs": 73191,
+          "endMs": 73615,
+          "role": "pigeon"
+        }
+      ]
+    },
+    {
+      "text": "“A long time,” said the Hedgehog. “I eat only what falls from the palm. My coat is made of prickles, and I stay here so that I may give good advice.”",
+      "startChar": 1048,
+      "endChar": 1193,
+      "startMs": 74663,
+      "endMs": 86142,
+      "words": [
+        {
+          "text": "A",
+          "startMs": 74663,
+          "endMs": 74743,
+          "role": "hedgehog"
+        },
+        {
+          "text": "long",
+          "startMs": 74756,
+          "endMs": 75009,
+          "role": "hedgehog"
+        },
+        {
+          "text": "time",
+          "startMs": 75022,
+          "endMs": 75542,
+          "role": "hedgehog"
+        },
+        {
+          "text": "said",
+          "startMs": 76581,
+          "endMs": 76900,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 76913,
+          "endMs": 77006,
+          "role": "narrator"
+        },
+        {
+          "text": "Hedgehog",
+          "startMs": 77020,
+          "endMs": 77697,
+          "role": "narrator"
+        },
+        {
+          "text": "I",
+          "startMs": 78738,
+          "endMs": 78884,
+          "role": "hedgehog"
+        },
+        {
+          "text": "eat",
+          "startMs": 78897,
+          "endMs": 79121,
+          "role": "hedgehog"
+        },
+        {
+          "text": "only",
+          "startMs": 79134,
+          "endMs": 79372,
+          "role": "hedgehog"
+        },
+        {
+          "text": "what",
+          "startMs": 79385,
+          "endMs": 79623,
+          "role": "hedgehog"
+        },
+        {
+          "text": "falls",
+          "startMs": 79636,
+          "endMs": 80018,
+          "role": "hedgehog"
+        },
+        {
+          "text": "from",
+          "startMs": 80032,
+          "endMs": 80190,
+          "role": "hedgehog"
+        },
+        {
+          "text": "the",
+          "startMs": 80203,
+          "endMs": 80308,
+          "role": "hedgehog"
+        },
+        {
+          "text": "palm",
+          "startMs": 80321,
+          "endMs": 80836,
+          "role": "hedgehog"
+        },
+        {
+          "text": "My",
+          "startMs": 81762,
+          "endMs": 81987,
+          "role": "hedgehog"
+        },
+        {
+          "text": "coat",
+          "startMs": 82000,
+          "endMs": 82290,
+          "role": "hedgehog"
+        },
+        {
+          "text": "is",
+          "startMs": 82303,
+          "endMs": 82422,
+          "role": "hedgehog"
+        },
+        {
+          "text": "made",
+          "startMs": 82435,
+          "endMs": 82645,
+          "role": "hedgehog"
+        },
+        {
+          "text": "of",
+          "startMs": 82659,
+          "endMs": 82752,
+          "role": "hedgehog"
+        },
+        {
+          "text": "prickles",
+          "startMs": 82765,
+          "endMs": 83319,
+          "role": "hedgehog"
+        },
+        {
+          "text": "and",
+          "startMs": 83530,
+          "endMs": 83622,
+          "role": "hedgehog"
+        },
+        {
+          "text": "I",
+          "startMs": 83635,
+          "endMs": 83741,
+          "role": "hedgehog"
+        },
+        {
+          "text": "stay",
+          "startMs": 83754,
+          "endMs": 84084,
+          "role": "hedgehog"
+        },
+        {
+          "text": "here",
+          "startMs": 84097,
+          "endMs": 84387,
+          "role": "hedgehog"
+        },
+        {
+          "text": "so",
+          "startMs": 84401,
+          "endMs": 84558,
+          "role": "hedgehog"
+        },
+        {
+          "text": "that",
+          "startMs": 84572,
+          "endMs": 84744,
+          "role": "hedgehog"
+        },
+        {
+          "text": "I",
+          "startMs": 84757,
+          "endMs": 84849,
+          "role": "hedgehog"
+        },
+        {
+          "text": "may",
+          "startMs": 84862,
+          "endMs": 85060,
+          "role": "hedgehog"
+        },
+        {
+          "text": "give",
+          "startMs": 85074,
+          "endMs": 85271,
+          "role": "hedgehog"
+        },
+        {
+          "text": "good",
+          "startMs": 85284,
+          "endMs": 85482,
+          "role": "hedgehog"
+        },
+        {
+          "text": "advice",
+          "startMs": 85496,
+          "endMs": 86142,
+          "role": "hedgehog"
+        }
+      ]
+    },
+    {
+      "text": "“And why did you choose this place?” asked the pigeon.",
+      "startChar": 1194,
+      "endChar": 1246,
+      "startMs": 87185,
+      "endMs": 90980,
+      "words": [
+        {
+          "text": "And",
+          "startMs": 87185,
+          "endMs": 87344,
+          "role": "pigeon"
+        },
+        {
+          "text": "why",
+          "startMs": 87357,
+          "endMs": 87557,
+          "role": "pigeon"
+        },
+        {
+          "text": "did",
+          "startMs": 87570,
+          "endMs": 87729,
+          "role": "pigeon"
+        },
+        {
+          "text": "you",
+          "startMs": 87742,
+          "endMs": 87861,
+          "role": "pigeon"
+        },
+        {
+          "text": "choose",
+          "startMs": 87874,
+          "endMs": 88193,
+          "role": "pigeon"
+        },
+        {
+          "text": "this",
+          "startMs": 88206,
+          "endMs": 88391,
+          "role": "pigeon"
+        },
+        {
+          "text": "place",
+          "startMs": 88406,
+          "endMs": 88895,
+          "role": "pigeon"
+        },
+        {
+          "text": "asked",
+          "startMs": 89943,
+          "endMs": 90329,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 90342,
+          "endMs": 90448,
+          "role": "narrator"
+        },
+        {
+          "text": "pigeon",
+          "startMs": 90462,
+          "endMs": 90980,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "“I chose it,” said the Hedgehog, “so that I might help anyone who wished to live more simply.”",
+      "startChar": 1247,
+      "endChar": 1337,
+      "startMs": 92005,
+      "endMs": 98876,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 92005,
+          "endMs": 92126,
+          "role": "hedgehog"
+        },
+        {
+          "text": "chose",
+          "startMs": 92139,
+          "endMs": 92485,
+          "role": "hedgehog"
+        },
+        {
+          "text": "it",
+          "startMs": 92498,
+          "endMs": 92751,
+          "role": "hedgehog"
+        },
+        {
+          "text": "said",
+          "startMs": 93899,
+          "endMs": 94218,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 94231,
+          "endMs": 94324,
+          "role": "narrator"
+        },
+        {
+          "text": "Hedgehog",
+          "startMs": 94338,
+          "endMs": 95015,
+          "role": "narrator"
+        },
+        {
+          "text": "so",
+          "startMs": 96057,
+          "endMs": 96229,
+          "role": "hedgehog"
+        },
+        {
+          "text": "that",
+          "startMs": 96242,
+          "endMs": 96401,
+          "role": "hedgehog"
+        },
+        {
+          "text": "I",
+          "startMs": 96414,
+          "endMs": 96507,
+          "role": "hedgehog"
+        },
+        {
+          "text": "might",
+          "startMs": 96520,
+          "endMs": 96772,
+          "role": "hedgehog"
+        },
+        {
+          "text": "help",
+          "startMs": 96785,
+          "endMs": 97036,
+          "role": "hedgehog"
+        },
+        {
+          "text": "anyone",
+          "startMs": 97049,
+          "endMs": 97419,
+          "role": "hedgehog"
+        },
+        {
+          "text": "who",
+          "startMs": 97433,
+          "endMs": 97565,
+          "role": "hedgehog"
+        },
+        {
+          "text": "wished",
+          "startMs": 97578,
+          "endMs": 97830,
+          "role": "hedgehog"
+        },
+        {
+          "text": "to",
+          "startMs": 97843,
+          "endMs": 97936,
+          "role": "hedgehog"
+        },
+        {
+          "text": "live",
+          "startMs": 97949,
+          "endMs": 98147,
+          "role": "hedgehog"
+        },
+        {
+          "text": "more",
+          "startMs": 98161,
+          "endMs": 98373,
+          "role": "hedgehog"
+        },
+        {
+          "text": "simply",
+          "startMs": 98386,
+          "endMs": 98876,
+          "role": "hedgehog"
+        }
+      ]
+    },
+    {
+      "text": "The pigeon’s heart grew warm. “I thought you were only a Hedgehog,” he said. “Now I wish I could live as simply as you do. What should I do?”",
+      "startChar": 1338,
+      "endChar": 1475,
+      "startMs": 99919,
+      "endMs": 111555,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 99919,
+          "endMs": 100052,
+          "role": "narrator"
+        },
+        {
+          "text": "pigeon’s",
+          "startMs": 100065,
+          "endMs": 100489,
+          "role": "narrator"
+        },
+        {
+          "text": "heart",
+          "startMs": 100503,
+          "endMs": 100860,
+          "role": "narrator"
+        },
+        {
+          "text": "grew",
+          "startMs": 100875,
+          "endMs": 101127,
+          "role": "narrator"
+        },
+        {
+          "text": "warm",
+          "startMs": 101140,
+          "endMs": 101616,
+          "role": "narrator"
+        },
+        {
+          "text": "I",
+          "startMs": 102653,
+          "endMs": 102786,
+          "role": "pigeon"
+        },
+        {
+          "text": "thought",
+          "startMs": 102799,
+          "endMs": 103038,
+          "role": "pigeon"
+        },
+        {
+          "text": "you",
+          "startMs": 103051,
+          "endMs": 103157,
+          "role": "pigeon"
+        },
+        {
+          "text": "were",
+          "startMs": 103170,
+          "endMs": 103316,
+          "role": "pigeon"
+        },
+        {
+          "text": "only",
+          "startMs": 103329,
+          "endMs": 103595,
+          "role": "pigeon"
+        },
+        {
+          "text": "a",
+          "startMs": 103609,
+          "endMs": 103648,
+          "role": "pigeon"
+        },
+        {
+          "text": "Hedgehog",
+          "startMs": 103661,
+          "endMs": 104311,
+          "role": "pigeon"
+        },
+        {
+          "text": "he",
+          "startMs": 105339,
+          "endMs": 105499,
+          "role": "narrator"
+        },
+        {
+          "text": "said",
+          "startMs": 105512,
+          "endMs": 105938,
+          "role": "narrator"
+        },
+        {
+          "text": "Now",
+          "startMs": 107232,
+          "endMs": 107537,
+          "role": "hedgehog"
+        },
+        {
+          "text": "I",
+          "startMs": 107550,
+          "endMs": 107655,
+          "role": "hedgehog"
+        },
+        {
+          "text": "wish",
+          "startMs": 107668,
+          "endMs": 107906,
+          "role": "hedgehog"
+        },
+        {
+          "text": "I",
+          "startMs": 107919,
+          "endMs": 107999,
+          "role": "hedgehog"
+        },
+        {
+          "text": "could",
+          "startMs": 108012,
+          "endMs": 108197,
+          "role": "hedgehog"
+        },
+        {
+          "text": "live",
+          "startMs": 108210,
+          "endMs": 108421,
+          "role": "hedgehog"
+        },
+        {
+          "text": "as",
+          "startMs": 108435,
+          "endMs": 108541,
+          "role": "hedgehog"
+        },
+        {
+          "text": "simply",
+          "startMs": 108554,
+          "endMs": 108950,
+          "role": "hedgehog"
+        },
+        {
+          "text": "as",
+          "startMs": 108964,
+          "endMs": 109069,
+          "role": "hedgehog"
+        },
+        {
+          "text": "you",
+          "startMs": 109082,
+          "endMs": 109267,
+          "role": "hedgehog"
+        },
+        {
+          "text": "do",
+          "startMs": 109281,
+          "endMs": 109650,
+          "role": "hedgehog"
+        },
+        {
+          "text": "What",
+          "startMs": 110565,
+          "endMs": 110789,
+          "role": "hedgehog"
+        },
+        {
+          "text": "should",
+          "startMs": 110802,
+          "endMs": 110974,
+          "role": "hedgehog"
+        },
+        {
+          "text": "I",
+          "startMs": 110988,
+          "endMs": 111093,
+          "role": "hedgehog"
+        },
+        {
+          "text": "do",
+          "startMs": 111106,
+          "endMs": 111555,
+          "role": "hedgehog"
+        }
+      ]
+    },
+    {
+      "text": "The Hedgehog nodded. “Then prepare a store of food,” he said. “Shake down enough dates for a year. Bring them to a nest near the trunk. Keep a little, and learn to want less. When the fruit is stored, you and your wife can rest and think quiet thoughts.”",
+      "startChar": 1476,
+      "endChar": 1726,
+      "startMs": 112583,
+      "endMs": 132660,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 112583,
+          "endMs": 112703,
+          "role": "narrator"
+        },
+        {
+          "text": "Hedgehog",
+          "startMs": 112716,
+          "endMs": 113287,
+          "role": "narrator"
+        },
+        {
+          "text": "nodded",
+          "startMs": 113301,
+          "endMs": 113806,
+          "role": "narrator"
+        },
+        {
+          "text": "Then",
+          "startMs": 114837,
+          "endMs": 115036,
+          "role": "hedgehog"
+        },
+        {
+          "text": "prepare",
+          "startMs": 115049,
+          "endMs": 115407,
+          "role": "hedgehog"
+        },
+        {
+          "text": "a",
+          "startMs": 115420,
+          "endMs": 115526,
+          "role": "hedgehog"
+        },
+        {
+          "text": "store",
+          "startMs": 115540,
+          "endMs": 115911,
+          "role": "hedgehog"
+        },
+        {
+          "text": "of",
+          "startMs": 115924,
+          "endMs": 116043,
+          "role": "hedgehog"
+        },
+        {
+          "text": "food",
+          "startMs": 116057,
+          "endMs": 116641,
+          "role": "hedgehog"
+        },
+        {
+          "text": "he",
+          "startMs": 117691,
+          "endMs": 117851,
+          "role": "narrator"
+        },
+        {
+          "text": "said",
+          "startMs": 117864,
+          "endMs": 118290,
+          "role": "narrator"
+        },
+        {
+          "text": "Shake",
+          "startMs": 119584,
+          "endMs": 119927,
+          "role": "hedgehog"
+        },
+        {
+          "text": "down",
+          "startMs": 119940,
+          "endMs": 120217,
+          "role": "hedgehog"
+        },
+        {
+          "text": "enough",
+          "startMs": 120230,
+          "endMs": 120547,
+          "role": "hedgehog"
+        },
+        {
+          "text": "dates",
+          "startMs": 120560,
+          "endMs": 120876,
+          "role": "hedgehog"
+        },
+        {
+          "text": "for",
+          "startMs": 120889,
+          "endMs": 121034,
+          "role": "hedgehog"
+        },
+        {
+          "text": "a",
+          "startMs": 121047,
+          "endMs": 121100,
+          "role": "hedgehog"
+        },
+        {
+          "text": "year",
+          "startMs": 121113,
+          "endMs": 121613,
+          "role": "hedgehog"
+        },
+        {
+          "text": "Bring",
+          "startMs": 122526,
+          "endMs": 122736,
+          "role": "hedgehog"
+        },
+        {
+          "text": "them",
+          "startMs": 122750,
+          "endMs": 122908,
+          "role": "hedgehog"
+        },
+        {
+          "text": "to",
+          "startMs": 122921,
+          "endMs": 123053,
+          "role": "hedgehog"
+        },
+        {
+          "text": "a",
+          "startMs": 123066,
+          "endMs": 123132,
+          "role": "hedgehog"
+        },
+        {
+          "text": "nest",
+          "startMs": 123145,
+          "endMs": 123501,
+          "role": "hedgehog"
+        },
+        {
+          "text": "near",
+          "startMs": 123514,
+          "endMs": 123699,
+          "role": "hedgehog"
+        },
+        {
+          "text": "the",
+          "startMs": 123712,
+          "endMs": 123817,
+          "role": "hedgehog"
+        },
+        {
+          "text": "trunk",
+          "startMs": 123831,
+          "endMs": 124318,
+          "role": "hedgehog"
+        },
+        {
+          "text": "Keep",
+          "startMs": 125241,
+          "endMs": 125464,
+          "role": "hedgehog"
+        },
+        {
+          "text": "a",
+          "startMs": 125477,
+          "endMs": 125517,
+          "role": "hedgehog"
+        },
+        {
+          "text": "little",
+          "startMs": 125530,
+          "endMs": 125913,
+          "role": "hedgehog"
+        },
+        {
+          "text": "and",
+          "startMs": 126070,
+          "endMs": 126189,
+          "role": "hedgehog"
+        },
+        {
+          "text": "learn",
+          "startMs": 126202,
+          "endMs": 126506,
+          "role": "hedgehog"
+        },
+        {
+          "text": "to",
+          "startMs": 126519,
+          "endMs": 126624,
+          "role": "hedgehog"
+        },
+        {
+          "text": "want",
+          "startMs": 126637,
+          "endMs": 126967,
+          "role": "hedgehog"
+        },
+        {
+          "text": "less",
+          "startMs": 126980,
+          "endMs": 127441,
+          "role": "hedgehog"
+        },
+        {
+          "text": "When",
+          "startMs": 128351,
+          "endMs": 128574,
+          "role": "hedgehog"
+        },
+        {
+          "text": "the",
+          "startMs": 128588,
+          "endMs": 128680,
+          "role": "hedgehog"
+        },
+        {
+          "text": "fruit",
+          "startMs": 128693,
+          "endMs": 129023,
+          "role": "hedgehog"
+        },
+        {
+          "text": "is",
+          "startMs": 129036,
+          "endMs": 129168,
+          "role": "hedgehog"
+        },
+        {
+          "text": "stored",
+          "startMs": 129181,
+          "endMs": 129616,
+          "role": "hedgehog"
+        },
+        {
+          "text": "you",
+          "startMs": 129879,
+          "endMs": 130050,
+          "role": "hedgehog"
+        },
+        {
+          "text": "and",
+          "startMs": 130063,
+          "endMs": 130209,
+          "role": "hedgehog"
+        },
+        {
+          "text": "your",
+          "startMs": 130222,
+          "endMs": 130406,
+          "role": "hedgehog"
+        },
+        {
+          "text": "wife",
+          "startMs": 130420,
+          "endMs": 130736,
+          "role": "hedgehog"
+        },
+        {
+          "text": "can",
+          "startMs": 130750,
+          "endMs": 130934,
+          "role": "hedgehog"
+        },
+        {
+          "text": "rest",
+          "startMs": 130947,
+          "endMs": 131263,
+          "role": "hedgehog"
+        },
+        {
+          "text": "and",
+          "startMs": 131276,
+          "endMs": 131395,
+          "role": "hedgehog"
+        },
+        {
+          "text": "think",
+          "startMs": 131408,
+          "endMs": 131658,
+          "role": "hedgehog"
+        },
+        {
+          "text": "quiet",
+          "startMs": 131672,
+          "endMs": 132080,
+          "role": "hedgehog"
+        },
+        {
+          "text": "thoughts",
+          "startMs": 132094,
+          "endMs": 132660,
+          "role": "hedgehog"
+        }
+      ]
+    },
+    {
+      "text": "The wood-pigeon thanked him. “You have reminded me to be careful,” he said. “My wife and I will do as you say.”",
+      "startChar": 1727,
+      "endChar": 1834,
+      "startMs": 133695,
+      "endMs": 142940,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 133695,
+          "endMs": 133828,
+          "role": "narrator"
+        },
+        {
+          "text": "wood-pigeon",
+          "startMs": 133841,
+          "endMs": 134464,
+          "role": "narrator"
+        },
+        {
+          "text": "thanked",
+          "startMs": 134478,
+          "endMs": 134863,
+          "role": "narrator"
+        },
+        {
+          "text": "him",
+          "startMs": 134876,
+          "endMs": 135234,
+          "role": "narrator"
+        },
+        {
+          "text": "You",
+          "startMs": 136285,
+          "endMs": 136431,
+          "role": "pigeon"
+        },
+        {
+          "text": "have",
+          "startMs": 136444,
+          "endMs": 136577,
+          "role": "pigeon"
+        },
+        {
+          "text": "reminded",
+          "startMs": 136590,
+          "endMs": 137028,
+          "role": "pigeon"
+        },
+        {
+          "text": "me",
+          "startMs": 137041,
+          "endMs": 137161,
+          "role": "pigeon"
+        },
+        {
+          "text": "to",
+          "startMs": 137174,
+          "endMs": 137254,
+          "role": "pigeon"
+        },
+        {
+          "text": "be",
+          "startMs": 137267,
+          "endMs": 137386,
+          "role": "pigeon"
+        },
+        {
+          "text": "careful",
+          "startMs": 137399,
+          "endMs": 137969,
+          "role": "pigeon"
+        },
+        {
+          "text": "he",
+          "startMs": 139019,
+          "endMs": 139179,
+          "role": "narrator"
+        },
+        {
+          "text": "said",
+          "startMs": 139192,
+          "endMs": 139618,
+          "role": "narrator"
+        },
+        {
+          "text": "My",
+          "startMs": 140913,
+          "endMs": 141125,
+          "role": "pigeon"
+        },
+        {
+          "text": "wife",
+          "startMs": 141138,
+          "endMs": 141496,
+          "role": "pigeon"
+        },
+        {
+          "text": "and",
+          "startMs": 141509,
+          "endMs": 141589,
+          "role": "pigeon"
+        },
+        {
+          "text": "I",
+          "startMs": 141602,
+          "endMs": 141708,
+          "role": "pigeon"
+        },
+        {
+          "text": "will",
+          "startMs": 141722,
+          "endMs": 141920,
+          "role": "pigeon"
+        },
+        {
+          "text": "do",
+          "startMs": 141933,
+          "endMs": 142172,
+          "role": "pigeon"
+        },
+        {
+          "text": "as",
+          "startMs": 142185,
+          "endMs": 142278,
+          "role": "pigeon"
+        },
+        {
+          "text": "you",
+          "startMs": 142292,
+          "endMs": 142424,
+          "role": "pigeon"
+        },
+        {
+          "text": "say",
+          "startMs": 142437,
+          "endMs": 142940,
+          "role": "pigeon"
+        }
+      ]
+    },
+    {
+      "text": "The two pigeons set to work at once, side by side. They hopped along the stems and shook the branches. Dates began to fall. First one date dropped, then another, then a little rain of dates, brown and sweet, tapping on the ground around the palm. The pigeons shook and shook, pleased with the work, until the bunches grew thin and the ground was covered. They flapped from cluster to cluster, knocking the fruit loose, and the dates bounced and rolled in the dust.",
+      "startChar": 1835,
+      "endChar": 2299,
+      "startMs": 143982,
+      "endMs": 175940,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 143982,
+          "endMs": 144127,
+          "role": "narrator"
+        },
+        {
+          "text": "two",
+          "startMs": 144140,
+          "endMs": 144390,
+          "role": "narrator"
+        },
+        {
+          "text": "pigeons",
+          "startMs": 144403,
+          "endMs": 144838,
+          "role": "narrator"
+        },
+        {
+          "text": "set",
+          "startMs": 144852,
+          "endMs": 145102,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 145115,
+          "endMs": 145220,
+          "role": "narrator"
+        },
+        {
+          "text": "work",
+          "startMs": 145233,
+          "endMs": 145588,
+          "role": "narrator"
+        },
+        {
+          "text": "at",
+          "startMs": 145602,
+          "endMs": 145694,
+          "role": "narrator"
+        },
+        {
+          "text": "once",
+          "startMs": 145707,
+          "endMs": 146181,
+          "role": "narrator"
+        },
+        {
+          "text": "side",
+          "startMs": 146366,
+          "endMs": 146695,
+          "role": "narrator"
+        },
+        {
+          "text": "by",
+          "startMs": 146708,
+          "endMs": 146866,
+          "role": "narrator"
+        },
+        {
+          "text": "side",
+          "startMs": 146879,
+          "endMs": 147366,
+          "role": "narrator"
+        },
+        {
+          "text": "They",
+          "startMs": 148277,
+          "endMs": 148422,
+          "role": "narrator"
+        },
+        {
+          "text": "hopped",
+          "startMs": 148435,
+          "endMs": 148790,
+          "role": "narrator"
+        },
+        {
+          "text": "along",
+          "startMs": 148804,
+          "endMs": 149067,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 149080,
+          "endMs": 149186,
+          "role": "narrator"
+        },
+        {
+          "text": "stems",
+          "startMs": 149199,
+          "endMs": 149699,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 149712,
+          "endMs": 149844,
+          "role": "narrator"
+        },
+        {
+          "text": "shook",
+          "startMs": 149857,
+          "endMs": 150212,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 150226,
+          "endMs": 150331,
+          "role": "narrator"
+        },
+        {
+          "text": "branches",
+          "startMs": 150344,
+          "endMs": 151082,
+          "role": "narrator"
+        },
+        {
+          "text": "Dates",
+          "startMs": 151990,
+          "endMs": 152346,
+          "role": "narrator"
+        },
+        {
+          "text": "began",
+          "startMs": 152359,
+          "endMs": 152701,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 152714,
+          "endMs": 152846,
+          "role": "narrator"
+        },
+        {
+          "text": "fall",
+          "startMs": 152859,
+          "endMs": 153412,
+          "role": "narrator"
+        },
+        {
+          "text": "First",
+          "startMs": 154321,
+          "endMs": 154755,
+          "role": "narrator"
+        },
+        {
+          "text": "one",
+          "startMs": 154768,
+          "endMs": 155031,
+          "role": "narrator"
+        },
+        {
+          "text": "date",
+          "startMs": 155044,
+          "endMs": 155295,
+          "role": "narrator"
+        },
+        {
+          "text": "dropped",
+          "startMs": 155309,
+          "endMs": 155795,
+          "role": "narrator"
+        },
+        {
+          "text": "then",
+          "startMs": 156032,
+          "endMs": 156216,
+          "role": "narrator"
+        },
+        {
+          "text": "another",
+          "startMs": 156230,
+          "endMs": 156691,
+          "role": "narrator"
+        },
+        {
+          "text": "then",
+          "startMs": 156967,
+          "endMs": 157152,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 157165,
+          "endMs": 157231,
+          "role": "narrator"
+        },
+        {
+          "text": "little",
+          "startMs": 157244,
+          "endMs": 157639,
+          "role": "narrator"
+        },
+        {
+          "text": "rain",
+          "startMs": 157652,
+          "endMs": 157902,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 157915,
+          "endMs": 158033,
+          "role": "narrator"
+        },
+        {
+          "text": "dates",
+          "startMs": 158046,
+          "endMs": 158534,
+          "role": "narrator"
+        },
+        {
+          "text": "brown",
+          "startMs": 158824,
+          "endMs": 159232,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 159245,
+          "endMs": 159376,
+          "role": "narrator"
+        },
+        {
+          "text": "sweet",
+          "startMs": 159390,
+          "endMs": 159851,
+          "role": "narrator"
+        },
+        {
+          "text": "tapping",
+          "startMs": 160127,
+          "endMs": 160535,
+          "role": "narrator"
+        },
+        {
+          "text": "on",
+          "startMs": 160548,
+          "endMs": 160667,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 160680,
+          "endMs": 160746,
+          "role": "narrator"
+        },
+        {
+          "text": "ground",
+          "startMs": 160759,
+          "endMs": 161127,
+          "role": "narrator"
+        },
+        {
+          "text": "around",
+          "startMs": 161142,
+          "endMs": 161444,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 161457,
+          "endMs": 161536,
+          "role": "narrator"
+        },
+        {
+          "text": "palm",
+          "startMs": 161549,
+          "endMs": 162036,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 162945,
+          "endMs": 163077,
+          "role": "narrator"
+        },
+        {
+          "text": "pigeons",
+          "startMs": 163090,
+          "endMs": 163524,
+          "role": "narrator"
+        },
+        {
+          "text": "shook",
+          "startMs": 163537,
+          "endMs": 163787,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 163800,
+          "endMs": 163919,
+          "role": "narrator"
+        },
+        {
+          "text": "shook",
+          "startMs": 163932,
+          "endMs": 164354,
+          "role": "narrator"
+        },
+        {
+          "text": "pleased",
+          "startMs": 164604,
+          "endMs": 165012,
+          "role": "narrator"
+        },
+        {
+          "text": "with",
+          "startMs": 165025,
+          "endMs": 165143,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 165157,
+          "endMs": 165236,
+          "role": "narrator"
+        },
+        {
+          "text": "work",
+          "startMs": 165249,
+          "endMs": 165737,
+          "role": "narrator"
+        },
+        {
+          "text": "until",
+          "startMs": 165960,
+          "endMs": 166250,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 166263,
+          "endMs": 166368,
+          "role": "narrator"
+        },
+        {
+          "text": "bunches",
+          "startMs": 166381,
+          "endMs": 166842,
+          "role": "narrator"
+        },
+        {
+          "text": "grew",
+          "startMs": 166855,
+          "endMs": 167118,
+          "role": "narrator"
+        },
+        {
+          "text": "thin",
+          "startMs": 167132,
+          "endMs": 167501,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 167514,
+          "endMs": 167619,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 167632,
+          "endMs": 167711,
+          "role": "narrator"
+        },
+        {
+          "text": "ground",
+          "startMs": 167724,
+          "endMs": 168145,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 168159,
+          "endMs": 168303,
+          "role": "narrator"
+        },
+        {
+          "text": "covered",
+          "startMs": 168317,
+          "endMs": 168818,
+          "role": "narrator"
+        },
+        {
+          "text": "They",
+          "startMs": 169725,
+          "endMs": 169883,
+          "role": "narrator"
+        },
+        {
+          "text": "flapped",
+          "startMs": 169897,
+          "endMs": 170279,
+          "role": "narrator"
+        },
+        {
+          "text": "from",
+          "startMs": 170292,
+          "endMs": 170490,
+          "role": "narrator"
+        },
+        {
+          "text": "cluster",
+          "startMs": 170503,
+          "endMs": 170990,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 171003,
+          "endMs": 171121,
+          "role": "narrator"
+        },
+        {
+          "text": "cluster",
+          "startMs": 171134,
+          "endMs": 171701,
+          "role": "narrator"
+        },
+        {
+          "text": "knocking",
+          "startMs": 171964,
+          "endMs": 172306,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 172320,
+          "endMs": 172412,
+          "role": "narrator"
+        },
+        {
+          "text": "fruit",
+          "startMs": 172425,
+          "endMs": 172754,
+          "role": "narrator"
+        },
+        {
+          "text": "loose",
+          "startMs": 172767,
+          "endMs": 173189,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 173452,
+          "endMs": 173584,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 173597,
+          "endMs": 173702,
+          "role": "narrator"
+        },
+        {
+          "text": "dates",
+          "startMs": 173715,
+          "endMs": 174071,
+          "role": "narrator"
+        },
+        {
+          "text": "bounced",
+          "startMs": 174084,
+          "endMs": 174544,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 174557,
+          "endMs": 174690,
+          "role": "narrator"
+        },
+        {
+          "text": "rolled",
+          "startMs": 174703,
+          "endMs": 175098,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 175111,
+          "endMs": 175256,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 175269,
+          "endMs": 175374,
+          "role": "narrator"
+        },
+        {
+          "text": "dust",
+          "startMs": 175387,
+          "endMs": 175940,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "The Hedgehog watched from his den. As soon as the dates lay thick on the earth, he came out and began to gather them. He rolled them with his nose. He carried them in his paws. One by one, and then in little piles, he took the dates into his den. His wife helped him. Soon the den was full of fruit, stored neatly against the days when dates would be scarce.",
+      "startChar": 2300,
+      "endChar": 2658,
+      "startMs": 176980,
+      "endMs": 203464,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 176980,
+          "endMs": 177099,
+          "role": "narrator"
+        },
+        {
+          "text": "Hedgehog",
+          "startMs": 177112,
+          "endMs": 177665,
+          "role": "narrator"
+        },
+        {
+          "text": "watched",
+          "startMs": 177679,
+          "endMs": 178034,
+          "role": "narrator"
+        },
+        {
+          "text": "from",
+          "startMs": 178047,
+          "endMs": 178231,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 178244,
+          "endMs": 178428,
+          "role": "narrator"
+        },
+        {
+          "text": "den",
+          "startMs": 178442,
+          "endMs": 178929,
+          "role": "narrator"
+        },
+        {
+          "text": "As",
+          "startMs": 179840,
+          "endMs": 179998,
+          "role": "narrator"
+        },
+        {
+          "text": "soon",
+          "startMs": 180012,
+          "endMs": 180328,
+          "role": "narrator"
+        },
+        {
+          "text": "as",
+          "startMs": 180341,
+          "endMs": 180473,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 180486,
+          "endMs": 180604,
+          "role": "narrator"
+        },
+        {
+          "text": "dates",
+          "startMs": 180617,
+          "endMs": 180999,
+          "role": "narrator"
+        },
+        {
+          "text": "lay",
+          "startMs": 181012,
+          "endMs": 181223,
+          "role": "narrator"
+        },
+        {
+          "text": "thick",
+          "startMs": 181236,
+          "endMs": 181553,
+          "role": "narrator"
+        },
+        {
+          "text": "on",
+          "startMs": 181566,
+          "endMs": 181671,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 181684,
+          "endMs": 181816,
+          "role": "narrator"
+        },
+        {
+          "text": "earth",
+          "startMs": 181829,
+          "endMs": 182210,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 182500,
+          "endMs": 182619,
+          "role": "narrator"
+        },
+        {
+          "text": "came",
+          "startMs": 182633,
+          "endMs": 182909,
+          "role": "narrator"
+        },
+        {
+          "text": "out",
+          "startMs": 182922,
+          "endMs": 183185,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 183198,
+          "endMs": 183277,
+          "role": "narrator"
+        },
+        {
+          "text": "began",
+          "startMs": 183290,
+          "endMs": 183646,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 183659,
+          "endMs": 183791,
+          "role": "narrator"
+        },
+        {
+          "text": "gather",
+          "startMs": 183805,
+          "endMs": 184133,
+          "role": "narrator"
+        },
+        {
+          "text": "them",
+          "startMs": 184147,
+          "endMs": 184489,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 185411,
+          "endMs": 185608,
+          "role": "narrator"
+        },
+        {
+          "text": "rolled",
+          "startMs": 185621,
+          "endMs": 185950,
+          "role": "narrator"
+        },
+        {
+          "text": "them",
+          "startMs": 185963,
+          "endMs": 186121,
+          "role": "narrator"
+        },
+        {
+          "text": "with",
+          "startMs": 186135,
+          "endMs": 186280,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 186293,
+          "endMs": 186451,
+          "role": "narrator"
+        },
+        {
+          "text": "nose",
+          "startMs": 186464,
+          "endMs": 187004,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 187913,
+          "endMs": 188097,
+          "role": "narrator"
+        },
+        {
+          "text": "carried",
+          "startMs": 188110,
+          "endMs": 188531,
+          "role": "narrator"
+        },
+        {
+          "text": "them",
+          "startMs": 188544,
+          "endMs": 188702,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 188715,
+          "endMs": 188822,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 188835,
+          "endMs": 189019,
+          "role": "narrator"
+        },
+        {
+          "text": "paws",
+          "startMs": 189032,
+          "endMs": 189638,
+          "role": "narrator"
+        },
+        {
+          "text": "One",
+          "startMs": 190546,
+          "endMs": 190875,
+          "role": "narrator"
+        },
+        {
+          "text": "by",
+          "startMs": 190889,
+          "endMs": 191046,
+          "role": "narrator"
+        },
+        {
+          "text": "one",
+          "startMs": 191060,
+          "endMs": 191482,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 191653,
+          "endMs": 191797,
+          "role": "narrator"
+        },
+        {
+          "text": "then",
+          "startMs": 191811,
+          "endMs": 192021,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 192034,
+          "endMs": 192153,
+          "role": "narrator"
+        },
+        {
+          "text": "little",
+          "startMs": 192166,
+          "endMs": 192495,
+          "role": "narrator"
+        },
+        {
+          "text": "piles",
+          "startMs": 192508,
+          "endMs": 193062,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 193272,
+          "endMs": 193377,
+          "role": "narrator"
+        },
+        {
+          "text": "took",
+          "startMs": 193391,
+          "endMs": 193614,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 193627,
+          "endMs": 193746,
+          "role": "narrator"
+        },
+        {
+          "text": "dates",
+          "startMs": 193759,
+          "endMs": 194102,
+          "role": "narrator"
+        },
+        {
+          "text": "into",
+          "startMs": 194115,
+          "endMs": 194418,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 194431,
+          "endMs": 194615,
+          "role": "narrator"
+        },
+        {
+          "text": "den",
+          "startMs": 194628,
+          "endMs": 195064,
+          "role": "narrator"
+        },
+        {
+          "text": "His",
+          "startMs": 195971,
+          "endMs": 196195,
+          "role": "narrator"
+        },
+        {
+          "text": "wife",
+          "startMs": 196208,
+          "endMs": 196538,
+          "role": "narrator"
+        },
+        {
+          "text": "helped",
+          "startMs": 196551,
+          "endMs": 196854,
+          "role": "narrator"
+        },
+        {
+          "text": "him",
+          "startMs": 196867,
+          "endMs": 197249,
+          "role": "narrator"
+        },
+        {
+          "text": "Soon",
+          "startMs": 198158,
+          "endMs": 198500,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 198513,
+          "endMs": 198631,
+          "role": "narrator"
+        },
+        {
+          "text": "den",
+          "startMs": 198645,
+          "endMs": 198935,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 198948,
+          "endMs": 199106,
+          "role": "narrator"
+        },
+        {
+          "text": "full",
+          "startMs": 199119,
+          "endMs": 199343,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 199356,
+          "endMs": 199474,
+          "role": "narrator"
+        },
+        {
+          "text": "fruit",
+          "startMs": 199488,
+          "endMs": 199909,
+          "role": "narrator"
+        },
+        {
+          "text": "stored",
+          "startMs": 200107,
+          "endMs": 200541,
+          "role": "narrator"
+        },
+        {
+          "text": "neatly",
+          "startMs": 200554,
+          "endMs": 200936,
+          "role": "narrator"
+        },
+        {
+          "text": "against",
+          "startMs": 200949,
+          "endMs": 201345,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 201358,
+          "endMs": 201450,
+          "role": "narrator"
+        },
+        {
+          "text": "days",
+          "startMs": 201463,
+          "endMs": 201897,
+          "role": "narrator"
+        },
+        {
+          "text": "when",
+          "startMs": 201911,
+          "endMs": 202121,
+          "role": "narrator"
+        },
+        {
+          "text": "dates",
+          "startMs": 202134,
+          "endMs": 202530,
+          "role": "narrator"
+        },
+        {
+          "text": "would",
+          "startMs": 202543,
+          "endMs": 202675,
+          "role": "narrator"
+        },
+        {
+          "text": "be",
+          "startMs": 202688,
+          "endMs": 202806,
+          "role": "narrator"
+        },
+        {
+          "text": "scarce",
+          "startMs": 202820,
+          "endMs": 203464,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "The pigeons looked down from the tree and flapped their wings, pleased with the mess they had made. Dates still lay here and there, and the Hedgehog was busy gathering the last of them into his den. The pigeons thought the fruit was being stored for everyone, just as the Hedgehog had advised. They cooed to each other and shook one last small bunch, and two more dates dropped into the Hedgehog’s waiting paws.",
+      "startChar": 2659,
+      "endChar": 3070,
+      "startMs": 204506,
+      "endMs": 229819,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 204506,
+          "endMs": 204638,
+          "role": "narrator"
+        },
+        {
+          "text": "pigeons",
+          "startMs": 204651,
+          "endMs": 205099,
+          "role": "narrator"
+        },
+        {
+          "text": "looked",
+          "startMs": 205112,
+          "endMs": 205389,
+          "role": "narrator"
+        },
+        {
+          "text": "down",
+          "startMs": 205402,
+          "endMs": 205691,
+          "role": "narrator"
+        },
+        {
+          "text": "from",
+          "startMs": 205705,
+          "endMs": 205862,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 205876,
+          "endMs": 205968,
+          "role": "narrator"
+        },
+        {
+          "text": "tree",
+          "startMs": 205981,
+          "endMs": 206298,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 206311,
+          "endMs": 206416,
+          "role": "narrator"
+        },
+        {
+          "text": "flapped",
+          "startMs": 206429,
+          "endMs": 206824,
+          "role": "narrator"
+        },
+        {
+          "text": "their",
+          "startMs": 206837,
+          "endMs": 206955,
+          "role": "narrator"
+        },
+        {
+          "text": "wings",
+          "startMs": 206969,
+          "endMs": 207483,
+          "role": "narrator"
+        },
+        {
+          "text": "pleased",
+          "startMs": 207667,
+          "endMs": 208101,
+          "role": "narrator"
+        },
+        {
+          "text": "with",
+          "startMs": 208114,
+          "endMs": 208233,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 208246,
+          "endMs": 208338,
+          "role": "narrator"
+        },
+        {
+          "text": "mess",
+          "startMs": 208351,
+          "endMs": 208642,
+          "role": "narrator"
+        },
+        {
+          "text": "they",
+          "startMs": 208655,
+          "endMs": 208800,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 208813,
+          "endMs": 208997,
+          "role": "narrator"
+        },
+        {
+          "text": "made",
+          "startMs": 209010,
+          "endMs": 209458,
+          "role": "narrator"
+        },
+        {
+          "text": "Dates",
+          "startMs": 210369,
+          "endMs": 210685,
+          "role": "narrator"
+        },
+        {
+          "text": "still",
+          "startMs": 210698,
+          "endMs": 211015,
+          "role": "narrator"
+        },
+        {
+          "text": "lay",
+          "startMs": 211028,
+          "endMs": 211238,
+          "role": "narrator"
+        },
+        {
+          "text": "here",
+          "startMs": 211252,
+          "endMs": 211541,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 211554,
+          "endMs": 211660,
+          "role": "narrator"
+        },
+        {
+          "text": "there",
+          "startMs": 211673,
+          "endMs": 211962,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 212279,
+          "endMs": 212424,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 212437,
+          "endMs": 212503,
+          "role": "narrator"
+        },
+        {
+          "text": "Hedgehog",
+          "startMs": 212516,
+          "endMs": 213108,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 213121,
+          "endMs": 213318,
+          "role": "narrator"
+        },
+        {
+          "text": "busy",
+          "startMs": 213332,
+          "endMs": 213661,
+          "role": "narrator"
+        },
+        {
+          "text": "gathering",
+          "startMs": 213675,
+          "endMs": 214109,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 214122,
+          "endMs": 214227,
+          "role": "narrator"
+        },
+        {
+          "text": "last",
+          "startMs": 214240,
+          "endMs": 214649,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 214663,
+          "endMs": 214755,
+          "role": "narrator"
+        },
+        {
+          "text": "them",
+          "startMs": 214768,
+          "endMs": 214926,
+          "role": "narrator"
+        },
+        {
+          "text": "into",
+          "startMs": 214939,
+          "endMs": 215241,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 215255,
+          "endMs": 215439,
+          "role": "narrator"
+        },
+        {
+          "text": "den",
+          "startMs": 215452,
+          "endMs": 215927,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 216835,
+          "endMs": 216966,
+          "role": "narrator"
+        },
+        {
+          "text": "pigeons",
+          "startMs": 216980,
+          "endMs": 217428,
+          "role": "narrator"
+        },
+        {
+          "text": "thought",
+          "startMs": 217441,
+          "endMs": 217717,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 217730,
+          "endMs": 217822,
+          "role": "narrator"
+        },
+        {
+          "text": "fruit",
+          "startMs": 217836,
+          "endMs": 218192,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 218205,
+          "endMs": 218350,
+          "role": "narrator"
+        },
+        {
+          "text": "being",
+          "startMs": 218363,
+          "endMs": 218600,
+          "role": "narrator"
+        },
+        {
+          "text": "stored",
+          "startMs": 218613,
+          "endMs": 219034,
+          "role": "narrator"
+        },
+        {
+          "text": "for",
+          "startMs": 219047,
+          "endMs": 219152,
+          "role": "narrator"
+        },
+        {
+          "text": "everyone",
+          "startMs": 219166,
+          "endMs": 219759,
+          "role": "narrator"
+        },
+        {
+          "text": "just",
+          "startMs": 220035,
+          "endMs": 220390,
+          "role": "narrator"
+        },
+        {
+          "text": "as",
+          "startMs": 220403,
+          "endMs": 220509,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 220522,
+          "endMs": 220602,
+          "role": "narrator"
+        },
+        {
+          "text": "Hedgehog",
+          "startMs": 220615,
+          "endMs": 221154,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 221168,
+          "endMs": 221325,
+          "role": "narrator"
+        },
+        {
+          "text": "advised",
+          "startMs": 221339,
+          "endMs": 222024,
+          "role": "narrator"
+        },
+        {
+          "text": "They",
+          "startMs": 222932,
+          "endMs": 223077,
+          "role": "narrator"
+        },
+        {
+          "text": "cooed",
+          "startMs": 223091,
+          "endMs": 223393,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 223406,
+          "endMs": 223512,
+          "role": "narrator"
+        },
+        {
+          "text": "each",
+          "startMs": 223525,
+          "endMs": 223762,
+          "role": "narrator"
+        },
+        {
+          "text": "other",
+          "startMs": 223775,
+          "endMs": 224051,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 224064,
+          "endMs": 224236,
+          "role": "narrator"
+        },
+        {
+          "text": "shook",
+          "startMs": 224249,
+          "endMs": 224578,
+          "role": "narrator"
+        },
+        {
+          "text": "one",
+          "startMs": 224592,
+          "endMs": 224868,
+          "role": "narrator"
+        },
+        {
+          "text": "last",
+          "startMs": 224881,
+          "endMs": 225302,
+          "role": "narrator"
+        },
+        {
+          "text": "small",
+          "startMs": 225315,
+          "endMs": 225658,
+          "role": "narrator"
+        },
+        {
+          "text": "bunch",
+          "startMs": 225672,
+          "endMs": 226093,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 226303,
+          "endMs": 226461,
+          "role": "narrator"
+        },
+        {
+          "text": "two",
+          "startMs": 226474,
+          "endMs": 226725,
+          "role": "narrator"
+        },
+        {
+          "text": "more",
+          "startMs": 226738,
+          "endMs": 226949,
+          "role": "narrator"
+        },
+        {
+          "text": "dates",
+          "startMs": 226962,
+          "endMs": 227409,
+          "role": "narrator"
+        },
+        {
+          "text": "dropped",
+          "startMs": 227423,
+          "endMs": 227752,
+          "role": "narrator"
+        },
+        {
+          "text": "into",
+          "startMs": 227766,
+          "endMs": 228068,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 228081,
+          "endMs": 228187,
+          "role": "narrator"
+        },
+        {
+          "text": "Hedgehog’s",
+          "startMs": 228200,
+          "endMs": 228805,
+          "role": "narrator"
+        },
+        {
+          "text": "waiting",
+          "startMs": 228818,
+          "endMs": 229240,
+          "role": "narrator"
+        },
+        {
+          "text": "paws",
+          "startMs": 229253,
+          "endMs": 229819,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "When the work was done, the palm stood lighter, and the ground was clear. The Hedgehog sat at the mouth of his den, round and satisfied, with dates piled behind him. The pigeons settled in their nest. The evening wind moved the long leaves. No one hurried. The day of shaking and gathering was over.",
+      "startChar": 3071,
+      "endChar": 3370,
+      "startMs": 230832,
+      "endMs": 253579,
+      "words": [
+        {
+          "text": "When",
+          "startMs": 230832,
+          "endMs": 231082,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 231095,
+          "endMs": 231174,
+          "role": "narrator"
+        },
+        {
+          "text": "work",
+          "startMs": 231187,
+          "endMs": 231544,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 231557,
+          "endMs": 231741,
+          "role": "narrator"
+        },
+        {
+          "text": "done",
+          "startMs": 231754,
+          "endMs": 232149,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 232333,
+          "endMs": 232453,
+          "role": "narrator"
+        },
+        {
+          "text": "palm",
+          "startMs": 232466,
+          "endMs": 232847,
+          "role": "narrator"
+        },
+        {
+          "text": "stood",
+          "startMs": 232860,
+          "endMs": 233163,
+          "role": "narrator"
+        },
+        {
+          "text": "lighter",
+          "startMs": 233176,
+          "endMs": 233651,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 233967,
+          "endMs": 234098,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 234111,
+          "endMs": 234190,
+          "role": "narrator"
+        },
+        {
+          "text": "ground",
+          "startMs": 234204,
+          "endMs": 234626,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 234639,
+          "endMs": 234810,
+          "role": "narrator"
+        },
+        {
+          "text": "clear",
+          "startMs": 234823,
+          "endMs": 235349,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 236261,
+          "endMs": 236366,
+          "role": "narrator"
+        },
+        {
+          "text": "Hedgehog",
+          "startMs": 236379,
+          "endMs": 236933,
+          "role": "narrator"
+        },
+        {
+          "text": "sat",
+          "startMs": 236946,
+          "endMs": 237262,
+          "role": "narrator"
+        },
+        {
+          "text": "at",
+          "startMs": 237275,
+          "endMs": 237367,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 237380,
+          "endMs": 237486,
+          "role": "narrator"
+        },
+        {
+          "text": "mouth",
+          "startMs": 237499,
+          "endMs": 237829,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 237842,
+          "endMs": 237947,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 237960,
+          "endMs": 238131,
+          "role": "narrator"
+        },
+        {
+          "text": "den",
+          "startMs": 238144,
+          "endMs": 238539,
+          "role": "narrator"
+        },
+        {
+          "text": "round",
+          "startMs": 238789,
+          "endMs": 239211,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 239316,
+          "endMs": 239461,
+          "role": "narrator"
+        },
+        {
+          "text": "satisfied",
+          "startMs": 239474,
+          "endMs": 240252,
+          "role": "narrator"
+        },
+        {
+          "text": "with",
+          "startMs": 240489,
+          "endMs": 240699,
+          "role": "narrator"
+        },
+        {
+          "text": "dates",
+          "startMs": 240712,
+          "endMs": 241068,
+          "role": "narrator"
+        },
+        {
+          "text": "piled",
+          "startMs": 241082,
+          "endMs": 241463,
+          "role": "narrator"
+        },
+        {
+          "text": "behind",
+          "startMs": 241476,
+          "endMs": 241884,
+          "role": "narrator"
+        },
+        {
+          "text": "him",
+          "startMs": 241897,
+          "endMs": 242214,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 243109,
+          "endMs": 243241,
+          "role": "narrator"
+        },
+        {
+          "text": "pigeons",
+          "startMs": 243255,
+          "endMs": 243676,
+          "role": "narrator"
+        },
+        {
+          "text": "settled",
+          "startMs": 243689,
+          "endMs": 244136,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 244149,
+          "endMs": 244282,
+          "role": "narrator"
+        },
+        {
+          "text": "their",
+          "startMs": 244295,
+          "endMs": 244427,
+          "role": "narrator"
+        },
+        {
+          "text": "nest",
+          "startMs": 244440,
+          "endMs": 244979,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 245888,
+          "endMs": 246033,
+          "role": "narrator"
+        },
+        {
+          "text": "evening",
+          "startMs": 246046,
+          "endMs": 246495,
+          "role": "narrator"
+        },
+        {
+          "text": "wind",
+          "startMs": 246508,
+          "endMs": 246863,
+          "role": "narrator"
+        },
+        {
+          "text": "moved",
+          "startMs": 246876,
+          "endMs": 247205,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 247218,
+          "endMs": 247323,
+          "role": "narrator"
+        },
+        {
+          "text": "long",
+          "startMs": 247337,
+          "endMs": 247640,
+          "role": "narrator"
+        },
+        {
+          "text": "leaves",
+          "startMs": 247653,
+          "endMs": 248285,
+          "role": "narrator"
+        },
+        {
+          "text": "No",
+          "startMs": 249194,
+          "endMs": 249457,
+          "role": "narrator"
+        },
+        {
+          "text": "one",
+          "startMs": 249470,
+          "endMs": 249734,
+          "role": "narrator"
+        },
+        {
+          "text": "hurried",
+          "startMs": 249748,
+          "endMs": 250287,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 251196,
+          "endMs": 251341,
+          "role": "narrator"
+        },
+        {
+          "text": "day",
+          "startMs": 251354,
+          "endMs": 251591,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 251604,
+          "endMs": 251722,
+          "role": "narrator"
+        },
+        {
+          "text": "shaking",
+          "startMs": 251735,
+          "endMs": 252236,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 252250,
+          "endMs": 252368,
+          "role": "narrator"
+        },
+        {
+          "text": "gathering",
+          "startMs": 252381,
+          "endMs": 252908,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 252922,
+          "endMs": 253079,
+          "role": "narrator"
+        },
+        {
+          "text": "over",
+          "startMs": 253093,
+          "endMs": 253579,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "The Hedgehog’s wife tasted one date and smiled. The pigeons cooed softly to each other. The Hedgehog looked up at the tree, then back at his store, and closed his eyes. Night came over the palm, quiet and warm, and all of them rested until morning.",
+      "startChar": 3371,
+      "endChar": 3619,
+      "startMs": 254590,
+      "endMs": 272298,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 254590,
+          "endMs": 254695,
+          "role": "narrator"
+        },
+        {
+          "text": "Hedgehog’s",
+          "startMs": 254709,
+          "endMs": 255315,
+          "role": "narrator"
+        },
+        {
+          "text": "wife",
+          "startMs": 255328,
+          "endMs": 255657,
+          "role": "narrator"
+        },
+        {
+          "text": "tasted",
+          "startMs": 255670,
+          "endMs": 256197,
+          "role": "narrator"
+        },
+        {
+          "text": "one",
+          "startMs": 256211,
+          "endMs": 256513,
+          "role": "narrator"
+        },
+        {
+          "text": "date",
+          "startMs": 256526,
+          "endMs": 256856,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 256869,
+          "endMs": 256975,
+          "role": "narrator"
+        },
+        {
+          "text": "smiled",
+          "startMs": 256988,
+          "endMs": 257607,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 258519,
+          "endMs": 258650,
+          "role": "narrator"
+        },
+        {
+          "text": "pigeons",
+          "startMs": 258664,
+          "endMs": 259150,
+          "role": "narrator"
+        },
+        {
+          "text": "cooed",
+          "startMs": 259164,
+          "endMs": 259480,
+          "role": "narrator"
+        },
+        {
+          "text": "softly",
+          "startMs": 259494,
+          "endMs": 259994,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 260007,
+          "endMs": 260139,
+          "role": "narrator"
+        },
+        {
+          "text": "each",
+          "startMs": 260152,
+          "endMs": 260402,
+          "role": "narrator"
+        },
+        {
+          "text": "other",
+          "startMs": 260416,
+          "endMs": 260810,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 261719,
+          "endMs": 261825,
+          "role": "narrator"
+        },
+        {
+          "text": "Hedgehog",
+          "startMs": 261839,
+          "endMs": 262339,
+          "role": "narrator"
+        },
+        {
+          "text": "looked",
+          "startMs": 262352,
+          "endMs": 262616,
+          "role": "narrator"
+        },
+        {
+          "text": "up",
+          "startMs": 262629,
+          "endMs": 262787,
+          "role": "narrator"
+        },
+        {
+          "text": "at",
+          "startMs": 262800,
+          "endMs": 262892,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 262905,
+          "endMs": 262984,
+          "role": "narrator"
+        },
+        {
+          "text": "tree",
+          "startMs": 262998,
+          "endMs": 263379,
+          "role": "narrator"
+        },
+        {
+          "text": "then",
+          "startMs": 263656,
+          "endMs": 263867,
+          "role": "narrator"
+        },
+        {
+          "text": "back",
+          "startMs": 263880,
+          "endMs": 264209,
+          "role": "narrator"
+        },
+        {
+          "text": "at",
+          "startMs": 264222,
+          "endMs": 264315,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 264328,
+          "endMs": 264499,
+          "role": "narrator"
+        },
+        {
+          "text": "store",
+          "startMs": 264513,
+          "endMs": 264934,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 265131,
+          "endMs": 265303,
+          "role": "narrator"
+        },
+        {
+          "text": "closed",
+          "startMs": 265316,
+          "endMs": 265737,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 265751,
+          "endMs": 265908,
+          "role": "narrator"
+        },
+        {
+          "text": "eyes",
+          "startMs": 265922,
+          "endMs": 266423,
+          "role": "narrator"
+        },
+        {
+          "text": "Night",
+          "startMs": 267331,
+          "endMs": 267674,
+          "role": "narrator"
+        },
+        {
+          "text": "came",
+          "startMs": 267687,
+          "endMs": 267964,
+          "role": "narrator"
+        },
+        {
+          "text": "over",
+          "startMs": 267977,
+          "endMs": 268188,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 268201,
+          "endMs": 268293,
+          "role": "narrator"
+        },
+        {
+          "text": "palm",
+          "startMs": 268306,
+          "endMs": 268781,
+          "role": "narrator"
+        },
+        {
+          "text": "quiet",
+          "startMs": 268991,
+          "endMs": 269440,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 269453,
+          "endMs": 269558,
+          "role": "narrator"
+        },
+        {
+          "text": "warm",
+          "startMs": 269571,
+          "endMs": 269966,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 270257,
+          "endMs": 270428,
+          "role": "narrator"
+        },
+        {
+          "text": "all",
+          "startMs": 270441,
+          "endMs": 270678,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 270691,
+          "endMs": 270796,
+          "role": "narrator"
+        },
+        {
+          "text": "them",
+          "startMs": 270809,
+          "endMs": 270967,
+          "role": "narrator"
+        },
+        {
+          "text": "rested",
+          "startMs": 270980,
+          "endMs": 271376,
+          "role": "narrator"
+        },
+        {
+          "text": "until",
+          "startMs": 271389,
+          "endMs": 271731,
+          "role": "narrator"
+        },
+        {
+          "text": "morning",
+          "startMs": 271744,
+          "endMs": 272298,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "Soft holy talk can hide a hungry plan. The dates that fall may fill another creature’s den.",
+      "startChar": 3620,
+      "endChar": 3711,
+      "startMs": 273338,
+      "endMs": 280043,
+      "words": [
+        {
+          "text": "Soft",
+          "startMs": 273338,
+          "endMs": 273736,
+          "role": "moral"
+        },
+        {
+          "text": "holy",
+          "startMs": 273751,
+          "endMs": 274076,
+          "role": "moral"
+        },
+        {
+          "text": "talk",
+          "startMs": 274090,
+          "endMs": 274444,
+          "role": "moral"
+        },
+        {
+          "text": "can",
+          "startMs": 274459,
+          "endMs": 274636,
+          "role": "moral"
+        },
+        {
+          "text": "hide",
+          "startMs": 274651,
+          "endMs": 274961,
+          "role": "moral"
+        },
+        {
+          "text": "a",
+          "startMs": 274976,
+          "endMs": 275020,
+          "role": "moral"
+        },
+        {
+          "text": "hungry",
+          "startMs": 275035,
+          "endMs": 275491,
+          "role": "moral"
+        },
+        {
+          "text": "plan",
+          "startMs": 275506,
+          "endMs": 276037,
+          "role": "moral"
+        },
+        {
+          "text": "The",
+          "startMs": 277079,
+          "endMs": 277241,
+          "role": "moral"
+        },
+        {
+          "text": "dates",
+          "startMs": 277255,
+          "endMs": 277609,
+          "role": "moral"
+        },
+        {
+          "text": "that",
+          "startMs": 277624,
+          "endMs": 277801,
+          "role": "moral"
+        },
+        {
+          "text": "fall",
+          "startMs": 277816,
+          "endMs": 278126,
+          "role": "moral"
+        },
+        {
+          "text": "may",
+          "startMs": 278141,
+          "endMs": 278346,
+          "role": "moral"
+        },
+        {
+          "text": "fill",
+          "startMs": 278361,
+          "endMs": 278686,
+          "role": "moral"
+        },
+        {
+          "text": "another",
+          "startMs": 278700,
+          "endMs": 279054,
+          "role": "moral"
+        },
+        {
+          "text": "creature’s",
+          "startMs": 279069,
+          "endMs": 279586,
+          "role": "moral"
+        },
+        {
+          "text": "den",
+          "startMs": 279600,
+          "endMs": 280043,
+          "role": "moral"
+        }
+      ]
+    }
+  ]
+}

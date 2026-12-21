@@ -47,3 +47,5 @@ So the porter repeated them, more softly than before. The merchant listened, and
 “Sit at ease, Sindbad the Hammal,” he said. “Eat, rest, and hear a little of how a merchant and a porter can share one name. I did not come to this house by a smooth road. I have travelled far, and I have a story. For now, though, you are welcome inside, and the heat of the street can wait.”
 
 Sindbad the Porter sat among the flowers and the quiet music. His load rested with the doorkeeper. His namesake, Sindbad the Seaman, poured him a cup of cool water. Outside, Baghdad went on with its noise and sun. Inside, two men named Sindbad sat together, and the evening began in peace.
+
+Moral: Two men can share one name. A porter can rest, eat, and hear how a merchant came by a harder road.

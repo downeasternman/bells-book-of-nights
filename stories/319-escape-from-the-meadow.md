@@ -41,3 +41,5 @@ The Prince flew on towards his father’s capital, glad and calm. Shams al-Nahar
 Servants brought supper. Lamps were lit. The Prince told the story of the meadow, the disguise, and the rising horse. King Sabur listened, shook his head at the danger, and then smiled, because his son and the Princess were home. The palace settled into evening, and the escape from the meadow became a tale they could tell without fear.
 
 Shams al-Nahar ate slowly, still remembering the grass of the meadow and the sudden lift of the horse. She thanked the Prince for coming to find her. He said he would have searched every city until he did. Outside, the night wind moved the garden leaves. Inside, the family sat together, and the ebony horse, which had carried them away from watching soldiers, rested at last. The King asked that the horse be kept in a quiet place. The Prince agreed. For this night, flying could wait. Sleep was enough.
+
+Moral: Search until you find the one left behind. Then bring her home, and sit together after the danger.

@@ -138,6 +138,10 @@ def whitespace_tokens(text: str) -> list[str]:
 
 async def build_story(story_id: str) -> None:
     story = load_json(DOCS / "stories" / f"{story_id}.json")
+    paragraphs = list(story["paragraphs"])
+    moral = (story.get("moral") or "").strip()
+    if moral:
+        paragraphs.append(moral)
     seg_path = TTS / "segments" / f"{story_id}.json"
     payload = load_json(seg_path)
     if not payload.get("reviewed") and payload.get("flags"):
@@ -147,7 +151,7 @@ async def build_story(story_id: str) -> None:
     out_dir.mkdir(parents=True, exist_ok=True)
 
     speak_parts = []
-    para_words: dict[int, list[dict]] = {i: [] for i in range(len(story["paragraphs"]))}
+    para_words: dict[int, list[dict]] = {i: [] for i in range(len(paragraphs))}
     encoded_parts = []
     cursor_ms = 0
     tts_word_count = 0
@@ -202,9 +206,9 @@ async def build_story(story_id: str) -> None:
     concat_mp3(encoded_parts, audio_path)
     duration_ms = probe_ms(audio_path)
 
-    paragraphs = []
+    timed_paragraphs = []
     search_from = 0
-    for para_index, paragraph in enumerate(story["paragraphs"]):
+    for para_index, paragraph in enumerate(paragraphs):
         words = para_words[para_index]
         start_char = speak_text.find(paragraph[:24].replace("“", "").replace("”", "").strip()[:12], search_from)
         # Character bounds follow concatenated spoken segments for this paragraph.
@@ -218,7 +222,7 @@ async def build_story(story_id: str) -> None:
             start_char = search_from
         end_char = start_char + len(para_speak)
         search_from = end_char
-        paragraphs.append(
+        timed_paragraphs.append(
             {
                 "text": spoken_wording(paragraph),
                 "startChar": start_char,
@@ -236,7 +240,7 @@ async def build_story(story_id: str) -> None:
         "durationMs": duration_ms,
         "speakText": speak_text,
         "roles": payload["roles"],
-        "paragraphs": paragraphs,
+        "paragraphs": timed_paragraphs,
     }
     timings_path = DOCS / "timings" / f"{story_id}.json"
     timings_path.write_text(json.dumps(timings, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")

@@ -710,6 +710,10 @@ No grammar changes.
 
 No grammar changes.
 
+## 387 Checkmate
+
+No grammar changes.
+
 ## 6+
 
 ## 313 Away Over the Army
@@ -743,10 +747,6 @@ No grammar changes.
 No grammar changes.
 
 ## 385 Tawaddud Meets the Caliph
-
-No grammar changes.
-
-## 387 Checkmate
 
 No grammar changes.
 

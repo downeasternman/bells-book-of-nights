@@ -45,3 +45,5 @@ The cracked trencher was gone. The smelly fish was gone. The pearl had become br
 Before sleep, the youngest child asked to hear the market part again: the fish that nobody wanted, the swap, the smell, and the sudden shine. The father told it softly, and the child laughed at the smell and grew quiet at the pearl. “Tomorrow,” the child said, “if I see something ugly, I will look twice.” “Look twice,” said the father, “and be kind the first time. That is the better half of the story.” Then the lamp was turned low, and the house rested.
 
 In the morning the windows were opened wide, and the last of the fish smell went out into the street. The pearl was gone to the jeweller, but the wonder stayed. The family spun their cotton, ate their bread, and kept the story like a small lamp: useful, bright, and easy to share.
+
+Moral: An unwanted fish can hide a pearl. Keep the wonder like a small lamp, useful, bright, and easy to share.

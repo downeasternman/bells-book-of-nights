@@ -1,0 +1,6304 @@
+{
+  "image": 745,
+  "voice": "multi",
+  "rate": "-5%",
+  "durationMs": 378790,
+  "speakText": "Once a Fakir lived as a guest in the house of a rich man in a certain town. A Fakir is a poor holy man who lives simply. Each day the rich man gave him three scones, a little clear butter, and a little honey. Butter was dear in that town. The Fakir did not eat all of his share at once. He saved the butter in a jar, day after day, until the jar was full. He hung the jar above his bed, high up, where mice could not reach it and where he could see it and feel glad. At night the jar shone faintly in the lamplight, round and safe and full of plans. One evening the Fakir sat on his bed with his staff in his hand. The house was quiet. The jar hung over his head. He looked up at it and began to dream while he was still awake. This butter is worth a good price, he said to himself. I will sell every bit of it. With the money I will buy a ewe. I will go shares with a farmer who has a ram. In the first year the ewe will have lambs. In the second year there will be more lambs. Soon there will be a whole flock, and I will sell some and keep some, and my little store will grow. He smiled at the hanging jar. Then I will buy cows, he went on. The cows will have calves. I will buy a piece of land. I will plant a garden. I will build a fine house with a cool courtyard. I will have good clothes. I will hold a wedding feast the like of which the town has never seen. There will be sweet dishes and music and lamps. I will invite rich and poor, and anyone who asks for food will be given food. The staff rested across his knees. His eyes were half closed. In his mind the small room had already become a hall. After the feast I will live at ease, he dreamed. In time I will have a son. I will rejoice in him. I will teach him letters and numbers and good manners, so that people will speak well of his name. I will tell him to be kind. I will tell him to tell the truth. If he listens, I will praise him. If he does not listen, I will scold him with a comic frown and a wag of this staff, so he remembers to sit up straight and finish his lessons. The dream grew so real that the Fakir could almost see the boy standing by the bed, scuffing one shoe and pretending not to hear. Now then, said the Fakir, in the voice of a father in a story, did you feed the lambs, or did you chase butterflies until noon? The imaginary boy looked at the floor. And did you wash the ink from your fingers, said the Fakir, or did you paint a moustache on the garden wall? The imaginary boy tried not to smile. The Fakir wagged the staff in the air, not hard, only as a pretend scolding, the way a player waves a stick in a market show. Stand up straight, he said. A boy who will be spoken of in the assemblies of the learned must not slouch like a sack of onions. He lifted his hand higher to make the comic point. The staff swung up. It struck the jar of butter that hung over his head. The jar cracked. The lid jumped. Butter spilled in a thick golden stream. It ran down over the Fakir’s hair, and over his beard, and over his old clothes, and onto the bed. Bits of the broken jar tapped on the floor. The rich smell of butter filled the little room. The Fakir sat very still. Butter dripped from his nose. Butter slid down his sleeve. The imaginary son vanished. The flock of sheep vanished. The fine house and the wedding feast and the garden wall with the painted moustache all vanished too. There was only a sticky Fakir, a broken jar, and a staff that had aimed at a dream and hit the supper he had saved for months. He wiped his eyes with the back of his hand and got butter on his eyebrow. Well, he said. That is what comes of scolding a son who has not been born, in a house that has not been built, with money from butter that is now in my beard. He began to laugh, because the mess was too complete for tears. He laughed until his shoulders shook, and each shake sent another drop of butter onto the blanket. A servant looked in at the door, saw the shining Fakir, and clapped a hand over his mouth so as not to be rude. Then he fetched a basin of water and a cloth. The Fakir washed as well as he could. Butter is loyal. Some of it stayed in his beard until morning. He gathered the broken pieces of the jar and set them in a corner. He laid the staff down, quietly, as if it too had learned a lesson. That night he ate one of his scones with a little honey and did not make any more plans about flocks and palaces. The hook above the bed was empty. The dream had been large. The jar had been real. When the two met, the jar had lost. In the morning the rich man heard the tale and smiled. Keep your gifts for today, he said kindly. Tomorrow’s flock can wait until tomorrow’s butter is truly sold. The Fakir nodded. He touched his still-sticky beard and laughed again. Then he sat in the sun with his staff across his knees, and he did not swing it at the air. Grand plans built on unsold butter can smash the real jar. Keep today’s gift for today.",
+  "roles": {
+    "fakir": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-5%",
+      "pitch": "-2Hz"
+    },
+    "moral": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-15%",
+      "pitch": "-30Hz"
+    },
+    "narrator": {
+      "voice": "en-GB-SoniaNeural",
+      "rate": "-5%",
+      "pitch": "+0Hz"
+    },
+    "richman": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-5%",
+      "pitch": "-6Hz"
+    }
+  },
+  "paragraphs": [
+    {
+      "text": "Once a Fakir lived as a guest in the house of a rich man in a certain town. A Fakir is a poor holy man who lives simply. Each day the rich man gave him three scones, a little clear butter, and a little honey. Butter was dear in that town. The Fakir did not eat all of his share at once. He saved the butter in a jar, day after day, until the jar was full.",
+      "startChar": 0,
+      "endChar": 355,
+      "startMs": 102,
+      "endMs": 26639,
+      "words": [
+        {
+          "text": "Once",
+          "startMs": 102,
+          "endMs": 418,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 431,
+          "endMs": 497,
+          "role": "narrator"
+        },
+        {
+          "text": "Fakir",
+          "startMs": 510,
+          "endMs": 919,
+          "role": "narrator"
+        },
+        {
+          "text": "lived",
+          "startMs": 932,
+          "endMs": 1222,
+          "role": "narrator"
+        },
+        {
+          "text": "as",
+          "startMs": 1235,
+          "endMs": 1366,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 1379,
+          "endMs": 1458,
+          "role": "narrator"
+        },
+        {
+          "text": "guest",
+          "startMs": 1472,
+          "endMs": 1907,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 1920,
+          "endMs": 2025,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 2038,
+          "endMs": 2104,
+          "role": "narrator"
+        },
+        {
+          "text": "house",
+          "startMs": 2117,
+          "endMs": 2459,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 2473,
+          "endMs": 2578,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 2591,
+          "endMs": 2657,
+          "role": "narrator"
+        },
+        {
+          "text": "rich",
+          "startMs": 2670,
+          "endMs": 2999,
+          "role": "narrator"
+        },
+        {
+          "text": "man",
+          "startMs": 3012,
+          "endMs": 3316,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 3329,
+          "endMs": 3447,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 3460,
+          "endMs": 3526,
+          "role": "narrator"
+        },
+        {
+          "text": "certain",
+          "startMs": 3539,
+          "endMs": 4000,
+          "role": "narrator"
+        },
+        {
+          "text": "town",
+          "startMs": 4013,
+          "endMs": 4527,
+          "role": "narrator"
+        },
+        {
+          "text": "A",
+          "startMs": 5438,
+          "endMs": 5543,
+          "role": "narrator"
+        },
+        {
+          "text": "Fakir",
+          "startMs": 5556,
+          "endMs": 6044,
+          "role": "narrator"
+        },
+        {
+          "text": "is",
+          "startMs": 6057,
+          "endMs": 6215,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 6228,
+          "endMs": 6307,
+          "role": "narrator"
+        },
+        {
+          "text": "poor",
+          "startMs": 6320,
+          "endMs": 6610,
+          "role": "narrator"
+        },
+        {
+          "text": "holy",
+          "startMs": 6623,
+          "endMs": 7058,
+          "role": "narrator"
+        },
+        {
+          "text": "man",
+          "startMs": 7071,
+          "endMs": 7387,
+          "role": "narrator"
+        },
+        {
+          "text": "who",
+          "startMs": 7400,
+          "endMs": 7558,
+          "role": "narrator"
+        },
+        {
+          "text": "lives",
+          "startMs": 7571,
+          "endMs": 7834,
+          "role": "narrator"
+        },
+        {
+          "text": "simply",
+          "startMs": 7848,
+          "endMs": 8428,
+          "role": "narrator"
+        },
+        {
+          "text": "Each",
+          "startMs": 9335,
+          "endMs": 9626,
+          "role": "narrator"
+        },
+        {
+          "text": "day",
+          "startMs": 9639,
+          "endMs": 9850,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 9863,
+          "endMs": 9994,
+          "role": "narrator"
+        },
+        {
+          "text": "rich",
+          "startMs": 10008,
+          "endMs": 10284,
+          "role": "narrator"
+        },
+        {
+          "text": "man",
+          "startMs": 10297,
+          "endMs": 10613,
+          "role": "narrator"
+        },
+        {
+          "text": "gave",
+          "startMs": 10626,
+          "endMs": 10890,
+          "role": "narrator"
+        },
+        {
+          "text": "him",
+          "startMs": 10903,
+          "endMs": 11048,
+          "role": "narrator"
+        },
+        {
+          "text": "three",
+          "startMs": 11061,
+          "endMs": 11403,
+          "role": "narrator"
+        },
+        {
+          "text": "scones",
+          "startMs": 11416,
+          "endMs": 12010,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 12273,
+          "endMs": 12338,
+          "role": "narrator"
+        },
+        {
+          "text": "little",
+          "startMs": 12352,
+          "endMs": 12720,
+          "role": "narrator"
+        },
+        {
+          "text": "clear",
+          "startMs": 12733,
+          "endMs": 13036,
+          "role": "narrator"
+        },
+        {
+          "text": "butter",
+          "startMs": 13049,
+          "endMs": 13458,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 13721,
+          "endMs": 13866,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 13879,
+          "endMs": 13945,
+          "role": "narrator"
+        },
+        {
+          "text": "little",
+          "startMs": 13958,
+          "endMs": 14339,
+          "role": "narrator"
+        },
+        {
+          "text": "honey",
+          "startMs": 14353,
+          "endMs": 14801,
+          "role": "narrator"
+        },
+        {
+          "text": "Butter",
+          "startMs": 15723,
+          "endMs": 16026,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 16039,
+          "endMs": 16236,
+          "role": "narrator"
+        },
+        {
+          "text": "dear",
+          "startMs": 16249,
+          "endMs": 16526,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 16539,
+          "endMs": 16670,
+          "role": "narrator"
+        },
+        {
+          "text": "that",
+          "startMs": 16684,
+          "endMs": 16894,
+          "role": "narrator"
+        },
+        {
+          "text": "town",
+          "startMs": 16908,
+          "endMs": 17408,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 18317,
+          "endMs": 18462,
+          "role": "narrator"
+        },
+        {
+          "text": "Fakir",
+          "startMs": 18475,
+          "endMs": 18909,
+          "role": "narrator"
+        },
+        {
+          "text": "did",
+          "startMs": 18922,
+          "endMs": 19093,
+          "role": "narrator"
+        },
+        {
+          "text": "not",
+          "startMs": 19107,
+          "endMs": 19343,
+          "role": "narrator"
+        },
+        {
+          "text": "eat",
+          "startMs": 19357,
+          "endMs": 19542,
+          "role": "narrator"
+        },
+        {
+          "text": "all",
+          "startMs": 19555,
+          "endMs": 19779,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 19792,
+          "endMs": 19897,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 19910,
+          "endMs": 20094,
+          "role": "narrator"
+        },
+        {
+          "text": "share",
+          "startMs": 20108,
+          "endMs": 20423,
+          "role": "narrator"
+        },
+        {
+          "text": "at",
+          "startMs": 20437,
+          "endMs": 20608,
+          "role": "narrator"
+        },
+        {
+          "text": "once",
+          "startMs": 20621,
+          "endMs": 21188,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 22110,
+          "endMs": 22268,
+          "role": "narrator"
+        },
+        {
+          "text": "saved",
+          "startMs": 22281,
+          "endMs": 22596,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 22610,
+          "endMs": 22702,
+          "role": "narrator"
+        },
+        {
+          "text": "butter",
+          "startMs": 22715,
+          "endMs": 23044,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 23057,
+          "endMs": 23162,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 23176,
+          "endMs": 23242,
+          "role": "narrator"
+        },
+        {
+          "text": "jar",
+          "startMs": 23255,
+          "endMs": 23637,
+          "role": "narrator"
+        },
+        {
+          "text": "day",
+          "startMs": 23900,
+          "endMs": 24137,
+          "role": "narrator"
+        },
+        {
+          "text": "after",
+          "startMs": 24150,
+          "endMs": 24506,
+          "role": "narrator"
+        },
+        {
+          "text": "day",
+          "startMs": 24520,
+          "endMs": 24875,
+          "role": "narrator"
+        },
+        {
+          "text": "until",
+          "startMs": 25177,
+          "endMs": 25533,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 25546,
+          "endMs": 25678,
+          "role": "narrator"
+        },
+        {
+          "text": "jar",
+          "startMs": 25692,
+          "endMs": 25955,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 25968,
+          "endMs": 26178,
+          "role": "narrator"
+        },
+        {
+          "text": "full",
+          "startMs": 26192,
+          "endMs": 26639,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "He hung the jar above his bed, high up, where mice could not reach it and where he could see it and feel glad. At night the jar shone faintly in the lamplight, round and safe and full of plans.",
+      "startChar": 356,
+      "endChar": 549,
+      "startMs": 27652,
+      "endMs": 39951,
+      "words": [
+        {
+          "text": "He",
+          "startMs": 27652,
+          "endMs": 27823,
+          "role": "narrator"
+        },
+        {
+          "text": "hung",
+          "startMs": 27836,
+          "endMs": 28061,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 28074,
+          "endMs": 28179,
+          "role": "narrator"
+        },
+        {
+          "text": "jar",
+          "startMs": 28193,
+          "endMs": 28443,
+          "role": "narrator"
+        },
+        {
+          "text": "above",
+          "startMs": 28456,
+          "endMs": 28759,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 28773,
+          "endMs": 28957,
+          "role": "narrator"
+        },
+        {
+          "text": "bed",
+          "startMs": 28970,
+          "endMs": 29313,
+          "role": "narrator"
+        },
+        {
+          "text": "high",
+          "startMs": 29589,
+          "endMs": 29761,
+          "role": "narrator"
+        },
+        {
+          "text": "up",
+          "startMs": 29775,
+          "endMs": 30064,
+          "role": "narrator"
+        },
+        {
+          "text": "where",
+          "startMs": 30248,
+          "endMs": 30407,
+          "role": "narrator"
+        },
+        {
+          "text": "mice",
+          "startMs": 30420,
+          "endMs": 30762,
+          "role": "narrator"
+        },
+        {
+          "text": "could",
+          "startMs": 30776,
+          "endMs": 30961,
+          "role": "narrator"
+        },
+        {
+          "text": "not",
+          "startMs": 30974,
+          "endMs": 31237,
+          "role": "narrator"
+        },
+        {
+          "text": "reach",
+          "startMs": 31250,
+          "endMs": 31554,
+          "role": "narrator"
+        },
+        {
+          "text": "it",
+          "startMs": 31567,
+          "endMs": 31804,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 31817,
+          "endMs": 31922,
+          "role": "narrator"
+        },
+        {
+          "text": "where",
+          "startMs": 31935,
+          "endMs": 32067,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 32080,
+          "endMs": 32252,
+          "role": "narrator"
+        },
+        {
+          "text": "could",
+          "startMs": 32265,
+          "endMs": 32463,
+          "role": "narrator"
+        },
+        {
+          "text": "see",
+          "startMs": 32476,
+          "endMs": 32727,
+          "role": "narrator"
+        },
+        {
+          "text": "it",
+          "startMs": 32740,
+          "endMs": 32911,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 32924,
+          "endMs": 33043,
+          "role": "narrator"
+        },
+        {
+          "text": "feel",
+          "startMs": 33056,
+          "endMs": 33373,
+          "role": "narrator"
+        },
+        {
+          "text": "glad",
+          "startMs": 33386,
+          "endMs": 33886,
+          "role": "narrator"
+        },
+        {
+          "text": "At",
+          "startMs": 34798,
+          "endMs": 34996,
+          "role": "narrator"
+        },
+        {
+          "text": "night",
+          "startMs": 35009,
+          "endMs": 35326,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 35339,
+          "endMs": 35457,
+          "role": "narrator"
+        },
+        {
+          "text": "jar",
+          "startMs": 35470,
+          "endMs": 35761,
+          "role": "narrator"
+        },
+        {
+          "text": "shone",
+          "startMs": 35774,
+          "endMs": 36116,
+          "role": "narrator"
+        },
+        {
+          "text": "faintly",
+          "startMs": 36129,
+          "endMs": 36591,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 36604,
+          "endMs": 36696,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 36709,
+          "endMs": 36801,
+          "role": "narrator"
+        },
+        {
+          "text": "lamplight",
+          "startMs": 36815,
+          "endMs": 37487,
+          "role": "narrator"
+        },
+        {
+          "text": "round",
+          "startMs": 37711,
+          "endMs": 38106,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 38212,
+          "endMs": 38344,
+          "role": "narrator"
+        },
+        {
+          "text": "safe",
+          "startMs": 38357,
+          "endMs": 38779,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 38792,
+          "endMs": 38911,
+          "role": "narrator"
+        },
+        {
+          "text": "full",
+          "startMs": 38924,
+          "endMs": 39174,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 39187,
+          "endMs": 39305,
+          "role": "narrator"
+        },
+        {
+          "text": "plans",
+          "startMs": 39319,
+          "endMs": 39951,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "One evening the Fakir sat on his bed with his staff in his hand. The house was quiet. The jar hung over his head. He looked up at it and began to dream while he was still awake.",
+      "startChar": 550,
+      "endChar": 727,
+      "startMs": 40970,
+      "endMs": 53691,
+      "words": [
+        {
+          "text": "One",
+          "startMs": 40970,
+          "endMs": 41247,
+          "role": "narrator"
+        },
+        {
+          "text": "evening",
+          "startMs": 41261,
+          "endMs": 41629,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 41642,
+          "endMs": 41747,
+          "role": "narrator"
+        },
+        {
+          "text": "Fakir",
+          "startMs": 41761,
+          "endMs": 42209,
+          "role": "narrator"
+        },
+        {
+          "text": "sat",
+          "startMs": 42222,
+          "endMs": 42526,
+          "role": "narrator"
+        },
+        {
+          "text": "on",
+          "startMs": 42539,
+          "endMs": 42631,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 42644,
+          "endMs": 42815,
+          "role": "narrator"
+        },
+        {
+          "text": "bed",
+          "startMs": 42828,
+          "endMs": 43079,
+          "role": "narrator"
+        },
+        {
+          "text": "with",
+          "startMs": 43093,
+          "endMs": 43211,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 43224,
+          "endMs": 43382,
+          "role": "narrator"
+        },
+        {
+          "text": "staff",
+          "startMs": 43395,
+          "endMs": 43778,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 43791,
+          "endMs": 43883,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 43896,
+          "endMs": 44054,
+          "role": "narrator"
+        },
+        {
+          "text": "hand",
+          "startMs": 44067,
+          "endMs": 44555,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 45467,
+          "endMs": 45586,
+          "role": "narrator"
+        },
+        {
+          "text": "house",
+          "startMs": 45599,
+          "endMs": 45954,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 45968,
+          "endMs": 46139,
+          "role": "narrator"
+        },
+        {
+          "text": "quiet",
+          "startMs": 46152,
+          "endMs": 46864,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 47773,
+          "endMs": 47918,
+          "role": "narrator"
+        },
+        {
+          "text": "jar",
+          "startMs": 47931,
+          "endMs": 48208,
+          "role": "narrator"
+        },
+        {
+          "text": "hung",
+          "startMs": 48222,
+          "endMs": 48551,
+          "role": "narrator"
+        },
+        {
+          "text": "over",
+          "startMs": 48564,
+          "endMs": 48802,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 48815,
+          "endMs": 48986,
+          "role": "narrator"
+        },
+        {
+          "text": "head",
+          "startMs": 48999,
+          "endMs": 49447,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 50356,
+          "endMs": 50527,
+          "role": "narrator"
+        },
+        {
+          "text": "looked",
+          "startMs": 50540,
+          "endMs": 50818,
+          "role": "narrator"
+        },
+        {
+          "text": "up",
+          "startMs": 50831,
+          "endMs": 50989,
+          "role": "narrator"
+        },
+        {
+          "text": "at",
+          "startMs": 51002,
+          "endMs": 51120,
+          "role": "narrator"
+        },
+        {
+          "text": "it",
+          "startMs": 51134,
+          "endMs": 51266,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 51279,
+          "endMs": 51358,
+          "role": "narrator"
+        },
+        {
+          "text": "began",
+          "startMs": 51371,
+          "endMs": 51700,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 51713,
+          "endMs": 51833,
+          "role": "narrator"
+        },
+        {
+          "text": "dream",
+          "startMs": 51846,
+          "endMs": 52241,
+          "role": "narrator"
+        },
+        {
+          "text": "while",
+          "startMs": 52254,
+          "endMs": 52452,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 52465,
+          "endMs": 52571,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 52584,
+          "endMs": 52742,
+          "role": "narrator"
+        },
+        {
+          "text": "still",
+          "startMs": 52755,
+          "endMs": 53072,
+          "role": "narrator"
+        },
+        {
+          "text": "awake",
+          "startMs": 53085,
+          "endMs": 53691,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "“This butter is worth a good price,” he said to himself. “I will sell every bit of it. With the money I will buy a ewe. I will go shares with a farmer who has a ram. In the first year the ewe will have lambs. In the second year there will be more lambs. Soon there will be a whole flock, and I will sell some and keep some, and my little store will grow.”",
+      "startChar": 728,
+      "endChar": 1079,
+      "startMs": 54721,
+      "endMs": 80212,
+      "words": [
+        {
+          "text": "This",
+          "startMs": 54721,
+          "endMs": 54973,
+          "role": "fakir"
+        },
+        {
+          "text": "butter",
+          "startMs": 54986,
+          "endMs": 55291,
+          "role": "fakir"
+        },
+        {
+          "text": "is",
+          "startMs": 55304,
+          "endMs": 55502,
+          "role": "fakir"
+        },
+        {
+          "text": "worth",
+          "startMs": 55517,
+          "endMs": 55795,
+          "role": "fakir"
+        },
+        {
+          "text": "a",
+          "startMs": 55808,
+          "endMs": 55861,
+          "role": "fakir"
+        },
+        {
+          "text": "good",
+          "startMs": 55874,
+          "endMs": 56113,
+          "role": "fakir"
+        },
+        {
+          "text": "price",
+          "startMs": 56126,
+          "endMs": 56696,
+          "role": "fakir"
+        },
+        {
+          "text": "he",
+          "startMs": 57743,
+          "endMs": 57889,
+          "role": "narrator"
+        },
+        {
+          "text": "said",
+          "startMs": 57903,
+          "endMs": 58168,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 58181,
+          "endMs": 58288,
+          "role": "narrator"
+        },
+        {
+          "text": "himself",
+          "startMs": 58301,
+          "endMs": 59018,
+          "role": "narrator"
+        },
+        {
+          "text": "I",
+          "startMs": 60044,
+          "endMs": 60163,
+          "role": "fakir"
+        },
+        {
+          "text": "will",
+          "startMs": 60176,
+          "endMs": 60360,
+          "role": "fakir"
+        },
+        {
+          "text": "sell",
+          "startMs": 60373,
+          "endMs": 60677,
+          "role": "fakir"
+        },
+        {
+          "text": "every",
+          "startMs": 60690,
+          "endMs": 60940,
+          "role": "fakir"
+        },
+        {
+          "text": "bit",
+          "startMs": 60953,
+          "endMs": 61150,
+          "role": "fakir"
+        },
+        {
+          "text": "of",
+          "startMs": 61164,
+          "endMs": 61256,
+          "role": "fakir"
+        },
+        {
+          "text": "it",
+          "startMs": 61269,
+          "endMs": 61546,
+          "role": "fakir"
+        },
+        {
+          "text": "With",
+          "startMs": 62471,
+          "endMs": 62629,
+          "role": "fakir"
+        },
+        {
+          "text": "the",
+          "startMs": 62642,
+          "endMs": 62721,
+          "role": "fakir"
+        },
+        {
+          "text": "money",
+          "startMs": 62734,
+          "endMs": 63023,
+          "role": "fakir"
+        },
+        {
+          "text": "I",
+          "startMs": 63037,
+          "endMs": 63155,
+          "role": "fakir"
+        },
+        {
+          "text": "will",
+          "startMs": 63168,
+          "endMs": 63353,
+          "role": "fakir"
+        },
+        {
+          "text": "buy",
+          "startMs": 63367,
+          "endMs": 63590,
+          "role": "fakir"
+        },
+        {
+          "text": "a",
+          "startMs": 63603,
+          "endMs": 63709,
+          "role": "fakir"
+        },
+        {
+          "text": "ewe",
+          "startMs": 63722,
+          "endMs": 64182,
+          "role": "fakir"
+        },
+        {
+          "text": "I",
+          "startMs": 65104,
+          "endMs": 65236,
+          "role": "fakir"
+        },
+        {
+          "text": "will",
+          "startMs": 65250,
+          "endMs": 65408,
+          "role": "fakir"
+        },
+        {
+          "text": "go",
+          "startMs": 65421,
+          "endMs": 65632,
+          "role": "fakir"
+        },
+        {
+          "text": "shares",
+          "startMs": 65645,
+          "endMs": 66119,
+          "role": "fakir"
+        },
+        {
+          "text": "with",
+          "startMs": 66132,
+          "endMs": 66264,
+          "role": "fakir"
+        },
+        {
+          "text": "a",
+          "startMs": 66277,
+          "endMs": 66330,
+          "role": "fakir"
+        },
+        {
+          "text": "farmer",
+          "startMs": 66343,
+          "endMs": 66764,
+          "role": "fakir"
+        },
+        {
+          "text": "who",
+          "startMs": 66777,
+          "endMs": 66948,
+          "role": "fakir"
+        },
+        {
+          "text": "has",
+          "startMs": 66962,
+          "endMs": 67146,
+          "role": "fakir"
+        },
+        {
+          "text": "a",
+          "startMs": 67159,
+          "endMs": 67213,
+          "role": "fakir"
+        },
+        {
+          "text": "ram",
+          "startMs": 67226,
+          "endMs": 67739,
+          "role": "fakir"
+        },
+        {
+          "text": "In",
+          "startMs": 68661,
+          "endMs": 68819,
+          "role": "fakir"
+        },
+        {
+          "text": "the",
+          "startMs": 68832,
+          "endMs": 68924,
+          "role": "fakir"
+        },
+        {
+          "text": "first",
+          "startMs": 68937,
+          "endMs": 69346,
+          "role": "fakir"
+        },
+        {
+          "text": "year",
+          "startMs": 69359,
+          "endMs": 69596,
+          "role": "fakir"
+        },
+        {
+          "text": "the",
+          "startMs": 69609,
+          "endMs": 69702,
+          "role": "fakir"
+        },
+        {
+          "text": "ewe",
+          "startMs": 69715,
+          "endMs": 69951,
+          "role": "fakir"
+        },
+        {
+          "text": "will",
+          "startMs": 69965,
+          "endMs": 70150,
+          "role": "fakir"
+        },
+        {
+          "text": "have",
+          "startMs": 70163,
+          "endMs": 70334,
+          "role": "fakir"
+        },
+        {
+          "text": "lambs",
+          "startMs": 70347,
+          "endMs": 70939,
+          "role": "fakir"
+        },
+        {
+          "text": "In",
+          "startMs": 71848,
+          "endMs": 71980,
+          "role": "fakir"
+        },
+        {
+          "text": "the",
+          "startMs": 71993,
+          "endMs": 72112,
+          "role": "fakir"
+        },
+        {
+          "text": "second",
+          "startMs": 72126,
+          "endMs": 72520,
+          "role": "fakir"
+        },
+        {
+          "text": "year",
+          "startMs": 72533,
+          "endMs": 72770,
+          "role": "fakir"
+        },
+        {
+          "text": "there",
+          "startMs": 72783,
+          "endMs": 72902,
+          "role": "fakir"
+        },
+        {
+          "text": "will",
+          "startMs": 72915,
+          "endMs": 73087,
+          "role": "fakir"
+        },
+        {
+          "text": "be",
+          "startMs": 73100,
+          "endMs": 73232,
+          "role": "fakir"
+        },
+        {
+          "text": "more",
+          "startMs": 73245,
+          "endMs": 73495,
+          "role": "fakir"
+        },
+        {
+          "text": "lambs",
+          "startMs": 73508,
+          "endMs": 74141,
+          "role": "fakir"
+        },
+        {
+          "text": "Soon",
+          "startMs": 75050,
+          "endMs": 75379,
+          "role": "fakir"
+        },
+        {
+          "text": "there",
+          "startMs": 75392,
+          "endMs": 75497,
+          "role": "fakir"
+        },
+        {
+          "text": "will",
+          "startMs": 75510,
+          "endMs": 75668,
+          "role": "fakir"
+        },
+        {
+          "text": "be",
+          "startMs": 75681,
+          "endMs": 75813,
+          "role": "fakir"
+        },
+        {
+          "text": "a",
+          "startMs": 75826,
+          "endMs": 75853,
+          "role": "fakir"
+        },
+        {
+          "text": "whole",
+          "startMs": 75866,
+          "endMs": 76195,
+          "role": "fakir"
+        },
+        {
+          "text": "flock",
+          "startMs": 76209,
+          "endMs": 76577,
+          "role": "fakir"
+        },
+        {
+          "text": "and",
+          "startMs": 76735,
+          "endMs": 76814,
+          "role": "fakir"
+        },
+        {
+          "text": "I",
+          "startMs": 76828,
+          "endMs": 76933,
+          "role": "fakir"
+        },
+        {
+          "text": "will",
+          "startMs": 76946,
+          "endMs": 77104,
+          "role": "fakir"
+        },
+        {
+          "text": "sell",
+          "startMs": 77117,
+          "endMs": 77407,
+          "role": "fakir"
+        },
+        {
+          "text": "some",
+          "startMs": 77420,
+          "endMs": 77709,
+          "role": "fakir"
+        },
+        {
+          "text": "and",
+          "startMs": 77723,
+          "endMs": 77829,
+          "role": "fakir"
+        },
+        {
+          "text": "keep",
+          "startMs": 77842,
+          "endMs": 78132,
+          "role": "fakir"
+        },
+        {
+          "text": "some",
+          "startMs": 78145,
+          "endMs": 78421,
+          "role": "fakir"
+        },
+        {
+          "text": "and",
+          "startMs": 78671,
+          "endMs": 78764,
+          "role": "fakir"
+        },
+        {
+          "text": "my",
+          "startMs": 78777,
+          "endMs": 78935,
+          "role": "fakir"
+        },
+        {
+          "text": "little",
+          "startMs": 78948,
+          "endMs": 79304,
+          "role": "fakir"
+        },
+        {
+          "text": "store",
+          "startMs": 79317,
+          "endMs": 79567,
+          "role": "fakir"
+        },
+        {
+          "text": "will",
+          "startMs": 79580,
+          "endMs": 79778,
+          "role": "fakir"
+        },
+        {
+          "text": "grow",
+          "startMs": 79791,
+          "endMs": 80212,
+          "role": "fakir"
+        }
+      ]
+    },
+    {
+      "text": "He smiled at the hanging jar.",
+      "startChar": 1080,
+      "endChar": 1109,
+      "startMs": 81259,
+      "endMs": 83063,
+      "words": [
+        {
+          "text": "He",
+          "startMs": 81259,
+          "endMs": 81431,
+          "role": "narrator"
+        },
+        {
+          "text": "smiled",
+          "startMs": 81444,
+          "endMs": 81961,
+          "role": "narrator"
+        },
+        {
+          "text": "at",
+          "startMs": 81975,
+          "endMs": 82081,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 82094,
+          "endMs": 82174,
+          "role": "narrator"
+        },
+        {
+          "text": "hanging",
+          "startMs": 82187,
+          "endMs": 82611,
+          "role": "narrator"
+        },
+        {
+          "text": "jar",
+          "startMs": 82624,
+          "endMs": 83063,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "“Then I will buy cows,” he went on. “The cows will have calves. I will buy a piece of land. I will plant a garden. I will build a fine house with a cool courtyard. I will have good clothes. I will hold a wedding feast the like of which the town has never seen. There will be sweet dishes and music and lamps. I will invite rich and poor, and anyone who asks for food will be given food.”",
+      "startChar": 1110,
+      "endChar": 1493,
+      "startMs": 84089,
+      "endMs": 113174,
+      "words": [
+        {
+          "text": "Then",
+          "startMs": 84089,
+          "endMs": 84275,
+          "role": "fakir"
+        },
+        {
+          "text": "I",
+          "startMs": 84289,
+          "endMs": 84382,
+          "role": "fakir"
+        },
+        {
+          "text": "will",
+          "startMs": 84395,
+          "endMs": 84554,
+          "role": "fakir"
+        },
+        {
+          "text": "buy",
+          "startMs": 84568,
+          "endMs": 84740,
+          "role": "fakir"
+        },
+        {
+          "text": "cows",
+          "startMs": 84753,
+          "endMs": 85377,
+          "role": "fakir"
+        },
+        {
+          "text": "he",
+          "startMs": 86415,
+          "endMs": 86588,
+          "role": "narrator"
+        },
+        {
+          "text": "went",
+          "startMs": 86601,
+          "endMs": 86921,
+          "role": "narrator"
+        },
+        {
+          "text": "on",
+          "startMs": 86934,
+          "endMs": 87280,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 88308,
+          "endMs": 88427,
+          "role": "fakir"
+        },
+        {
+          "text": "cows",
+          "startMs": 88440,
+          "endMs": 88782,
+          "role": "fakir"
+        },
+        {
+          "text": "will",
+          "startMs": 88796,
+          "endMs": 88954,
+          "role": "fakir"
+        },
+        {
+          "text": "have",
+          "startMs": 88967,
+          "endMs": 89138,
+          "role": "fakir"
+        },
+        {
+          "text": "calves",
+          "startMs": 89151,
+          "endMs": 89796,
+          "role": "fakir"
+        },
+        {
+          "text": "I",
+          "startMs": 90708,
+          "endMs": 90839,
+          "role": "fakir"
+        },
+        {
+          "text": "will",
+          "startMs": 90852,
+          "endMs": 91036,
+          "role": "fakir"
+        },
+        {
+          "text": "buy",
+          "startMs": 91050,
+          "endMs": 91222,
+          "role": "fakir"
+        },
+        {
+          "text": "a",
+          "startMs": 91235,
+          "endMs": 91314,
+          "role": "fakir"
+        },
+        {
+          "text": "piece",
+          "startMs": 91327,
+          "endMs": 91616,
+          "role": "fakir"
+        },
+        {
+          "text": "of",
+          "startMs": 91630,
+          "endMs": 91735,
+          "role": "fakir"
+        },
+        {
+          "text": "land",
+          "startMs": 91748,
+          "endMs": 92301,
+          "role": "fakir"
+        },
+        {
+          "text": "I",
+          "startMs": 93210,
+          "endMs": 93341,
+          "role": "fakir"
+        },
+        {
+          "text": "will",
+          "startMs": 93354,
+          "endMs": 93526,
+          "role": "fakir"
+        },
+        {
+          "text": "plant",
+          "startMs": 93539,
+          "endMs": 93895,
+          "role": "fakir"
+        },
+        {
+          "text": "a",
+          "startMs": 93908,
+          "endMs": 93974,
+          "role": "fakir"
+        },
+        {
+          "text": "garden",
+          "startMs": 93987,
+          "endMs": 94500,
+          "role": "fakir"
+        },
+        {
+          "text": "I",
+          "startMs": 95422,
+          "endMs": 95554,
+          "role": "fakir"
+        },
+        {
+          "text": "will",
+          "startMs": 95567,
+          "endMs": 95725,
+          "role": "fakir"
+        },
+        {
+          "text": "build",
+          "startMs": 95738,
+          "endMs": 95936,
+          "role": "fakir"
+        },
+        {
+          "text": "a",
+          "startMs": 95949,
+          "endMs": 96002,
+          "role": "fakir"
+        },
+        {
+          "text": "fine",
+          "startMs": 96015,
+          "endMs": 96344,
+          "role": "fakir"
+        },
+        {
+          "text": "house",
+          "startMs": 96357,
+          "endMs": 96673,
+          "role": "fakir"
+        },
+        {
+          "text": "with",
+          "startMs": 96686,
+          "endMs": 96818,
+          "role": "fakir"
+        },
+        {
+          "text": "a",
+          "startMs": 96831,
+          "endMs": 96897,
+          "role": "fakir"
+        },
+        {
+          "text": "cool",
+          "startMs": 96910,
+          "endMs": 97187,
+          "role": "fakir"
+        },
+        {
+          "text": "courtyard",
+          "startMs": 97200,
+          "endMs": 97963,
+          "role": "fakir"
+        },
+        {
+          "text": "I",
+          "startMs": 98872,
+          "endMs": 98991,
+          "role": "fakir"
+        },
+        {
+          "text": "will",
+          "startMs": 99004,
+          "endMs": 99175,
+          "role": "fakir"
+        },
+        {
+          "text": "have",
+          "startMs": 99188,
+          "endMs": 99346,
+          "role": "fakir"
+        },
+        {
+          "text": "good",
+          "startMs": 99359,
+          "endMs": 99571,
+          "role": "fakir"
+        },
+        {
+          "text": "clothes",
+          "startMs": 99584,
+          "endMs": 100229,
+          "role": "fakir"
+        },
+        {
+          "text": "I",
+          "startMs": 101138,
+          "endMs": 101256,
+          "role": "fakir"
+        },
+        {
+          "text": "will",
+          "startMs": 101269,
+          "endMs": 101427,
+          "role": "fakir"
+        },
+        {
+          "text": "hold",
+          "startMs": 101440,
+          "endMs": 101690,
+          "role": "fakir"
+        },
+        {
+          "text": "a",
+          "startMs": 101703,
+          "endMs": 101744,
+          "role": "fakir"
+        },
+        {
+          "text": "wedding",
+          "startMs": 101757,
+          "endMs": 102086,
+          "role": "fakir"
+        },
+        {
+          "text": "feast",
+          "startMs": 102099,
+          "endMs": 102415,
+          "role": "fakir"
+        },
+        {
+          "text": "the",
+          "startMs": 102428,
+          "endMs": 102507,
+          "role": "fakir"
+        },
+        {
+          "text": "like",
+          "startMs": 102520,
+          "endMs": 102783,
+          "role": "fakir"
+        },
+        {
+          "text": "of",
+          "startMs": 102796,
+          "endMs": 102889,
+          "role": "fakir"
+        },
+        {
+          "text": "which",
+          "startMs": 102902,
+          "endMs": 103126,
+          "role": "fakir"
+        },
+        {
+          "text": "the",
+          "startMs": 103140,
+          "endMs": 103232,
+          "role": "fakir"
+        },
+        {
+          "text": "town",
+          "startMs": 103245,
+          "endMs": 103561,
+          "role": "fakir"
+        },
+        {
+          "text": "has",
+          "startMs": 103574,
+          "endMs": 103732,
+          "role": "fakir"
+        },
+        {
+          "text": "never",
+          "startMs": 103745,
+          "endMs": 104034,
+          "role": "fakir"
+        },
+        {
+          "text": "seen",
+          "startMs": 104047,
+          "endMs": 104509,
+          "role": "fakir"
+        },
+        {
+          "text": "There",
+          "startMs": 105418,
+          "endMs": 105563,
+          "role": "fakir"
+        },
+        {
+          "text": "will",
+          "startMs": 105576,
+          "endMs": 105747,
+          "role": "fakir"
+        },
+        {
+          "text": "be",
+          "startMs": 105760,
+          "endMs": 105878,
+          "role": "fakir"
+        },
+        {
+          "text": "sweet",
+          "startMs": 105892,
+          "endMs": 106247,
+          "role": "fakir"
+        },
+        {
+          "text": "dishes",
+          "startMs": 106260,
+          "endMs": 106669,
+          "role": "fakir"
+        },
+        {
+          "text": "and",
+          "startMs": 106682,
+          "endMs": 106800,
+          "role": "fakir"
+        },
+        {
+          "text": "music",
+          "startMs": 106814,
+          "endMs": 107208,
+          "role": "fakir"
+        },
+        {
+          "text": "and",
+          "startMs": 107222,
+          "endMs": 107327,
+          "role": "fakir"
+        },
+        {
+          "text": "lamps",
+          "startMs": 107340,
+          "endMs": 107907,
+          "role": "fakir"
+        },
+        {
+          "text": "I",
+          "startMs": 108816,
+          "endMs": 108934,
+          "role": "fakir"
+        },
+        {
+          "text": "will",
+          "startMs": 108947,
+          "endMs": 109092,
+          "role": "fakir"
+        },
+        {
+          "text": "invite",
+          "startMs": 109105,
+          "endMs": 109500,
+          "role": "fakir"
+        },
+        {
+          "text": "rich",
+          "startMs": 109513,
+          "endMs": 109723,
+          "role": "fakir"
+        },
+        {
+          "text": "and",
+          "startMs": 109737,
+          "endMs": 109868,
+          "role": "fakir"
+        },
+        {
+          "text": "poor",
+          "startMs": 109881,
+          "endMs": 110225,
+          "role": "fakir"
+        },
+        {
+          "text": "and",
+          "startMs": 110396,
+          "endMs": 110514,
+          "role": "fakir"
+        },
+        {
+          "text": "anyone",
+          "startMs": 110527,
+          "endMs": 110896,
+          "role": "fakir"
+        },
+        {
+          "text": "who",
+          "startMs": 110909,
+          "endMs": 111093,
+          "role": "fakir"
+        },
+        {
+          "text": "asks",
+          "startMs": 111106,
+          "endMs": 111502,
+          "role": "fakir"
+        },
+        {
+          "text": "for",
+          "startMs": 111515,
+          "endMs": 111620,
+          "role": "fakir"
+        },
+        {
+          "text": "food",
+          "startMs": 111633,
+          "endMs": 112002,
+          "role": "fakir"
+        },
+        {
+          "text": "will",
+          "startMs": 112015,
+          "endMs": 112160,
+          "role": "fakir"
+        },
+        {
+          "text": "be",
+          "startMs": 112173,
+          "endMs": 112278,
+          "role": "fakir"
+        },
+        {
+          "text": "given",
+          "startMs": 112291,
+          "endMs": 112608,
+          "role": "fakir"
+        },
+        {
+          "text": "food",
+          "startMs": 112621,
+          "endMs": 113174,
+          "role": "fakir"
+        }
+      ]
+    },
+    {
+      "text": "The staff rested across his knees. His eyes were half closed. In his mind the small room had already become a hall.",
+      "startChar": 1494,
+      "endChar": 1609,
+      "startMs": 114202,
+      "endMs": 122935,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 114202,
+          "endMs": 114335,
+          "role": "narrator"
+        },
+        {
+          "text": "staff",
+          "startMs": 114348,
+          "endMs": 114770,
+          "role": "narrator"
+        },
+        {
+          "text": "rested",
+          "startMs": 114783,
+          "endMs": 115231,
+          "role": "narrator"
+        },
+        {
+          "text": "across",
+          "startMs": 115245,
+          "endMs": 115600,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 115613,
+          "endMs": 115798,
+          "role": "narrator"
+        },
+        {
+          "text": "knees",
+          "startMs": 115811,
+          "endMs": 116339,
+          "role": "narrator"
+        },
+        {
+          "text": "His",
+          "startMs": 117264,
+          "endMs": 117489,
+          "role": "narrator"
+        },
+        {
+          "text": "eyes",
+          "startMs": 117502,
+          "endMs": 117765,
+          "role": "narrator"
+        },
+        {
+          "text": "were",
+          "startMs": 117779,
+          "endMs": 117885,
+          "role": "narrator"
+        },
+        {
+          "text": "half",
+          "startMs": 117898,
+          "endMs": 118266,
+          "role": "narrator"
+        },
+        {
+          "text": "closed",
+          "startMs": 118280,
+          "endMs": 118913,
+          "role": "narrator"
+        },
+        {
+          "text": "In",
+          "startMs": 119823,
+          "endMs": 119994,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 120007,
+          "endMs": 120192,
+          "role": "narrator"
+        },
+        {
+          "text": "mind",
+          "startMs": 120206,
+          "endMs": 120495,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 120508,
+          "endMs": 120615,
+          "role": "narrator"
+        },
+        {
+          "text": "small",
+          "startMs": 120628,
+          "endMs": 121063,
+          "role": "narrator"
+        },
+        {
+          "text": "room",
+          "startMs": 121076,
+          "endMs": 121339,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 121352,
+          "endMs": 121551,
+          "role": "narrator"
+        },
+        {
+          "text": "already",
+          "startMs": 121564,
+          "endMs": 122012,
+          "role": "narrator"
+        },
+        {
+          "text": "become",
+          "startMs": 122025,
+          "endMs": 122355,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 122369,
+          "endMs": 122421,
+          "role": "narrator"
+        },
+        {
+          "text": "hall",
+          "startMs": 122434,
+          "endMs": 122935,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "“After the feast I will live at ease,” he dreamed. “In time I will have a son. I will rejoice in him. I will teach him letters and numbers and good manners, so that people will speak well of his name. I will tell him to be kind. I will tell him to tell the truth. If he listens, I will praise him. If he does not listen, I will scold him with a comic frown and a wag of this staff, so he remembers to sit up straight and finish his lessons.”",
+      "startChar": 1610,
+      "endChar": 2047,
+      "startMs": 123969,
+      "endMs": 154974,
+      "words": [
+        {
+          "text": "After",
+          "startMs": 123969,
+          "endMs": 124247,
+          "role": "fakir"
+        },
+        {
+          "text": "the",
+          "startMs": 124261,
+          "endMs": 124380,
+          "role": "fakir"
+        },
+        {
+          "text": "feast",
+          "startMs": 124393,
+          "endMs": 124750,
+          "role": "fakir"
+        },
+        {
+          "text": "I",
+          "startMs": 124765,
+          "endMs": 124857,
+          "role": "fakir"
+        },
+        {
+          "text": "will",
+          "startMs": 124870,
+          "endMs": 125056,
+          "role": "fakir"
+        },
+        {
+          "text": "live",
+          "startMs": 125069,
+          "endMs": 125307,
+          "role": "fakir"
+        },
+        {
+          "text": "at",
+          "startMs": 125321,
+          "endMs": 125480,
+          "role": "fakir"
+        },
+        {
+          "text": "ease",
+          "startMs": 125493,
+          "endMs": 125970,
+          "role": "fakir"
+        },
+        {
+          "text": "he",
+          "startMs": 126991,
+          "endMs": 127164,
+          "role": "narrator"
+        },
+        {
+          "text": "dreamed",
+          "startMs": 127177,
+          "endMs": 127750,
+          "role": "narrator"
+        },
+        {
+          "text": "In",
+          "startMs": 128884,
+          "endMs": 129068,
+          "role": "fakir"
+        },
+        {
+          "text": "time",
+          "startMs": 129082,
+          "endMs": 129425,
+          "role": "fakir"
+        },
+        {
+          "text": "I",
+          "startMs": 129438,
+          "endMs": 129530,
+          "role": "fakir"
+        },
+        {
+          "text": "will",
+          "startMs": 129543,
+          "endMs": 129701,
+          "role": "fakir"
+        },
+        {
+          "text": "have",
+          "startMs": 129714,
+          "endMs": 129872,
+          "role": "fakir"
+        },
+        {
+          "text": "a",
+          "startMs": 129885,
+          "endMs": 129951,
+          "role": "fakir"
+        },
+        {
+          "text": "son",
+          "startMs": 129964,
+          "endMs": 130425,
+          "role": "fakir"
+        },
+        {
+          "text": "I",
+          "startMs": 131336,
+          "endMs": 131455,
+          "role": "fakir"
+        },
+        {
+          "text": "will",
+          "startMs": 131468,
+          "endMs": 131652,
+          "role": "fakir"
+        },
+        {
+          "text": "rejoice",
+          "startMs": 131665,
+          "endMs": 132127,
+          "role": "fakir"
+        },
+        {
+          "text": "in",
+          "startMs": 132140,
+          "endMs": 132271,
+          "role": "fakir"
+        },
+        {
+          "text": "him",
+          "startMs": 132285,
+          "endMs": 132613,
+          "role": "fakir"
+        },
+        {
+          "text": "I",
+          "startMs": 133522,
+          "endMs": 133641,
+          "role": "fakir"
+        },
+        {
+          "text": "will",
+          "startMs": 133654,
+          "endMs": 133825,
+          "role": "fakir"
+        },
+        {
+          "text": "teach",
+          "startMs": 133838,
+          "endMs": 134101,
+          "role": "fakir"
+        },
+        {
+          "text": "him",
+          "startMs": 134114,
+          "endMs": 134246,
+          "role": "fakir"
+        },
+        {
+          "text": "letters",
+          "startMs": 134259,
+          "endMs": 134642,
+          "role": "fakir"
+        },
+        {
+          "text": "and",
+          "startMs": 134655,
+          "endMs": 134760,
+          "role": "fakir"
+        },
+        {
+          "text": "numbers",
+          "startMs": 134773,
+          "endMs": 135194,
+          "role": "fakir"
+        },
+        {
+          "text": "and",
+          "startMs": 135208,
+          "endMs": 135326,
+          "role": "fakir"
+        },
+        {
+          "text": "good",
+          "startMs": 135339,
+          "endMs": 135550,
+          "role": "fakir"
+        },
+        {
+          "text": "manners",
+          "startMs": 135564,
+          "endMs": 135972,
+          "role": "fakir"
+        },
+        {
+          "text": "so",
+          "startMs": 136274,
+          "endMs": 136393,
+          "role": "fakir"
+        },
+        {
+          "text": "that",
+          "startMs": 136406,
+          "endMs": 136616,
+          "role": "fakir"
+        },
+        {
+          "text": "people",
+          "startMs": 136630,
+          "endMs": 136973,
+          "role": "fakir"
+        },
+        {
+          "text": "will",
+          "startMs": 136986,
+          "endMs": 137131,
+          "role": "fakir"
+        },
+        {
+          "text": "speak",
+          "startMs": 137144,
+          "endMs": 137460,
+          "role": "fakir"
+        },
+        {
+          "text": "well",
+          "startMs": 137473,
+          "endMs": 137657,
+          "role": "fakir"
+        },
+        {
+          "text": "of",
+          "startMs": 137670,
+          "endMs": 137749,
+          "role": "fakir"
+        },
+        {
+          "text": "his",
+          "startMs": 137762,
+          "endMs": 137946,
+          "role": "fakir"
+        },
+        {
+          "text": "name",
+          "startMs": 137960,
+          "endMs": 138421,
+          "role": "fakir"
+        },
+        {
+          "text": "I",
+          "startMs": 139343,
+          "endMs": 139462,
+          "role": "fakir"
+        },
+        {
+          "text": "will",
+          "startMs": 139475,
+          "endMs": 139685,
+          "role": "fakir"
+        },
+        {
+          "text": "tell",
+          "startMs": 139698,
+          "endMs": 139948,
+          "role": "fakir"
+        },
+        {
+          "text": "him",
+          "startMs": 139962,
+          "endMs": 140133,
+          "role": "fakir"
+        },
+        {
+          "text": "to",
+          "startMs": 140146,
+          "endMs": 140225,
+          "role": "fakir"
+        },
+        {
+          "text": "be",
+          "startMs": 140238,
+          "endMs": 140369,
+          "role": "fakir"
+        },
+        {
+          "text": "kind",
+          "startMs": 140383,
+          "endMs": 140949,
+          "role": "fakir"
+        },
+        {
+          "text": "I",
+          "startMs": 141858,
+          "endMs": 141977,
+          "role": "fakir"
+        },
+        {
+          "text": "will",
+          "startMs": 141990,
+          "endMs": 142174,
+          "role": "fakir"
+        },
+        {
+          "text": "tell",
+          "startMs": 142187,
+          "endMs": 142424,
+          "role": "fakir"
+        },
+        {
+          "text": "him",
+          "startMs": 142437,
+          "endMs": 142595,
+          "role": "fakir"
+        },
+        {
+          "text": "to",
+          "startMs": 142608,
+          "endMs": 142714,
+          "role": "fakir"
+        },
+        {
+          "text": "tell",
+          "startMs": 142727,
+          "endMs": 142991,
+          "role": "fakir"
+        },
+        {
+          "text": "the",
+          "startMs": 143004,
+          "endMs": 143109,
+          "role": "fakir"
+        },
+        {
+          "text": "truth",
+          "startMs": 143122,
+          "endMs": 143662,
+          "role": "fakir"
+        },
+        {
+          "text": "If",
+          "startMs": 144571,
+          "endMs": 144742,
+          "role": "fakir"
+        },
+        {
+          "text": "he",
+          "startMs": 144755,
+          "endMs": 144887,
+          "role": "fakir"
+        },
+        {
+          "text": "listens",
+          "startMs": 144900,
+          "endMs": 145413,
+          "role": "fakir"
+        },
+        {
+          "text": "I",
+          "startMs": 145598,
+          "endMs": 145677,
+          "role": "fakir"
+        },
+        {
+          "text": "will",
+          "startMs": 145690,
+          "endMs": 145874,
+          "role": "fakir"
+        },
+        {
+          "text": "praise",
+          "startMs": 145888,
+          "endMs": 146243,
+          "role": "fakir"
+        },
+        {
+          "text": "him",
+          "startMs": 146256,
+          "endMs": 146585,
+          "role": "fakir"
+        },
+        {
+          "text": "If",
+          "startMs": 147494,
+          "endMs": 147652,
+          "role": "fakir"
+        },
+        {
+          "text": "he",
+          "startMs": 147665,
+          "endMs": 147796,
+          "role": "fakir"
+        },
+        {
+          "text": "does",
+          "startMs": 147810,
+          "endMs": 147982,
+          "role": "fakir"
+        },
+        {
+          "text": "not",
+          "startMs": 147995,
+          "endMs": 148219,
+          "role": "fakir"
+        },
+        {
+          "text": "listen",
+          "startMs": 148232,
+          "endMs": 148600,
+          "role": "fakir"
+        },
+        {
+          "text": "I",
+          "startMs": 148771,
+          "endMs": 148837,
+          "role": "fakir"
+        },
+        {
+          "text": "will",
+          "startMs": 148850,
+          "endMs": 149021,
+          "role": "fakir"
+        },
+        {
+          "text": "scold",
+          "startMs": 149034,
+          "endMs": 149391,
+          "role": "fakir"
+        },
+        {
+          "text": "him",
+          "startMs": 149404,
+          "endMs": 149535,
+          "role": "fakir"
+        },
+        {
+          "text": "with",
+          "startMs": 149549,
+          "endMs": 149693,
+          "role": "fakir"
+        },
+        {
+          "text": "a",
+          "startMs": 149706,
+          "endMs": 149759,
+          "role": "fakir"
+        },
+        {
+          "text": "comic",
+          "startMs": 149772,
+          "endMs": 150101,
+          "role": "fakir"
+        },
+        {
+          "text": "frown",
+          "startMs": 150114,
+          "endMs": 150484,
+          "role": "fakir"
+        },
+        {
+          "text": "and",
+          "startMs": 150497,
+          "endMs": 150602,
+          "role": "fakir"
+        },
+        {
+          "text": "a",
+          "startMs": 150615,
+          "endMs": 150668,
+          "role": "fakir"
+        },
+        {
+          "text": "wag",
+          "startMs": 150681,
+          "endMs": 150931,
+          "role": "fakir"
+        },
+        {
+          "text": "of",
+          "startMs": 150944,
+          "endMs": 151036,
+          "role": "fakir"
+        },
+        {
+          "text": "this",
+          "startMs": 151050,
+          "endMs": 151247,
+          "role": "fakir"
+        },
+        {
+          "text": "staff",
+          "startMs": 151260,
+          "endMs": 151722,
+          "role": "fakir"
+        },
+        {
+          "text": "so",
+          "startMs": 151972,
+          "endMs": 152090,
+          "role": "fakir"
+        },
+        {
+          "text": "he",
+          "startMs": 152103,
+          "endMs": 152248,
+          "role": "fakir"
+        },
+        {
+          "text": "remembers",
+          "startMs": 152261,
+          "endMs": 152761,
+          "role": "fakir"
+        },
+        {
+          "text": "to",
+          "startMs": 152774,
+          "endMs": 152880,
+          "role": "fakir"
+        },
+        {
+          "text": "sit",
+          "startMs": 152894,
+          "endMs": 153117,
+          "role": "fakir"
+        },
+        {
+          "text": "up",
+          "startMs": 153130,
+          "endMs": 153288,
+          "role": "fakir"
+        },
+        {
+          "text": "straight",
+          "startMs": 153302,
+          "endMs": 153709,
+          "role": "fakir"
+        },
+        {
+          "text": "and",
+          "startMs": 153723,
+          "endMs": 153828,
+          "role": "fakir"
+        },
+        {
+          "text": "finish",
+          "startMs": 153841,
+          "endMs": 154197,
+          "role": "fakir"
+        },
+        {
+          "text": "his",
+          "startMs": 154210,
+          "endMs": 154368,
+          "role": "fakir"
+        },
+        {
+          "text": "lessons",
+          "startMs": 154381,
+          "endMs": 154974,
+          "role": "fakir"
+        }
+      ]
+    },
+    {
+      "text": "The dream grew so real that the Fakir could almost see the boy standing by the bed, scuffing one shoe and pretending not to hear.",
+      "startChar": 2048,
+      "endChar": 2177,
+      "startMs": 156002,
+      "endMs": 164048,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 156002,
+          "endMs": 156148,
+          "role": "narrator"
+        },
+        {
+          "text": "dream",
+          "startMs": 156161,
+          "endMs": 156530,
+          "role": "narrator"
+        },
+        {
+          "text": "grew",
+          "startMs": 156544,
+          "endMs": 156833,
+          "role": "narrator"
+        },
+        {
+          "text": "so",
+          "startMs": 156846,
+          "endMs": 157176,
+          "role": "narrator"
+        },
+        {
+          "text": "real",
+          "startMs": 157189,
+          "endMs": 157611,
+          "role": "narrator"
+        },
+        {
+          "text": "that",
+          "startMs": 157625,
+          "endMs": 157770,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 157783,
+          "endMs": 157889,
+          "role": "narrator"
+        },
+        {
+          "text": "Fakir",
+          "startMs": 157902,
+          "endMs": 158377,
+          "role": "narrator"
+        },
+        {
+          "text": "could",
+          "startMs": 158390,
+          "endMs": 158574,
+          "role": "narrator"
+        },
+        {
+          "text": "almost",
+          "startMs": 158588,
+          "endMs": 159129,
+          "role": "narrator"
+        },
+        {
+          "text": "see",
+          "startMs": 159142,
+          "endMs": 159339,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 159352,
+          "endMs": 159472,
+          "role": "narrator"
+        },
+        {
+          "text": "boy",
+          "startMs": 159485,
+          "endMs": 159735,
+          "role": "narrator"
+        },
+        {
+          "text": "standing",
+          "startMs": 159748,
+          "endMs": 160276,
+          "role": "narrator"
+        },
+        {
+          "text": "by",
+          "startMs": 160289,
+          "endMs": 160421,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 160434,
+          "endMs": 160566,
+          "role": "narrator"
+        },
+        {
+          "text": "bed",
+          "startMs": 160579,
+          "endMs": 160922,
+          "role": "narrator"
+        },
+        {
+          "text": "scuffing",
+          "startMs": 161199,
+          "endMs": 161766,
+          "role": "narrator"
+        },
+        {
+          "text": "one",
+          "startMs": 161779,
+          "endMs": 162017,
+          "role": "narrator"
+        },
+        {
+          "text": "shoe",
+          "startMs": 162030,
+          "endMs": 162373,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 162387,
+          "endMs": 162518,
+          "role": "narrator"
+        },
+        {
+          "text": "pretending",
+          "startMs": 162531,
+          "endMs": 163178,
+          "role": "narrator"
+        },
+        {
+          "text": "not",
+          "startMs": 163191,
+          "endMs": 163428,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 163441,
+          "endMs": 163533,
+          "role": "narrator"
+        },
+        {
+          "text": "hear",
+          "startMs": 163546,
+          "endMs": 164048,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "“Now then,” said the Fakir, in the voice of a father in a story, “did you feed the lambs, or did you chase butterflies until noon?”",
+      "startChar": 2178,
+      "endChar": 2305,
+      "startMs": 165097,
+      "endMs": 174541,
+      "words": [
+        {
+          "text": "Now",
+          "startMs": 165097,
+          "endMs": 165350,
+          "role": "fakir"
+        },
+        {
+          "text": "then",
+          "startMs": 165363,
+          "endMs": 165737,
+          "role": "fakir"
+        },
+        {
+          "text": "said",
+          "startMs": 166991,
+          "endMs": 167268,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 167282,
+          "endMs": 167388,
+          "role": "narrator"
+        },
+        {
+          "text": "Fakir",
+          "startMs": 167401,
+          "endMs": 167916,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 168101,
+          "endMs": 168221,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 168234,
+          "endMs": 168327,
+          "role": "narrator"
+        },
+        {
+          "text": "voice",
+          "startMs": 168340,
+          "endMs": 168684,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 168698,
+          "endMs": 168776,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 168790,
+          "endMs": 168855,
+          "role": "narrator"
+        },
+        {
+          "text": "father",
+          "startMs": 168870,
+          "endMs": 169319,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 169332,
+          "endMs": 169465,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 169478,
+          "endMs": 169544,
+          "role": "narrator"
+        },
+        {
+          "text": "story",
+          "startMs": 169557,
+          "endMs": 170086,
+          "role": "narrator"
+        },
+        {
+          "text": "did",
+          "startMs": 171117,
+          "endMs": 171275,
+          "role": "fakir"
+        },
+        {
+          "text": "you",
+          "startMs": 171288,
+          "endMs": 171394,
+          "role": "fakir"
+        },
+        {
+          "text": "feed",
+          "startMs": 171408,
+          "endMs": 171645,
+          "role": "fakir"
+        },
+        {
+          "text": "the",
+          "startMs": 171659,
+          "endMs": 171752,
+          "role": "fakir"
+        },
+        {
+          "text": "lambs",
+          "startMs": 171765,
+          "endMs": 172227,
+          "role": "fakir"
+        },
+        {
+          "text": "or",
+          "startMs": 172399,
+          "endMs": 172478,
+          "role": "fakir"
+        },
+        {
+          "text": "did",
+          "startMs": 172492,
+          "endMs": 172650,
+          "role": "fakir"
+        },
+        {
+          "text": "you",
+          "startMs": 172664,
+          "endMs": 172783,
+          "role": "fakir"
+        },
+        {
+          "text": "chase",
+          "startMs": 172796,
+          "endMs": 173100,
+          "role": "fakir"
+        },
+        {
+          "text": "butterflies",
+          "startMs": 173113,
+          "endMs": 173708,
+          "role": "fakir"
+        },
+        {
+          "text": "until",
+          "startMs": 173721,
+          "endMs": 174039,
+          "role": "fakir"
+        },
+        {
+          "text": "noon",
+          "startMs": 174052,
+          "endMs": 174541,
+          "role": "fakir"
+        }
+      ]
+    },
+    {
+      "text": "The imaginary boy looked at the floor.",
+      "startChar": 2306,
+      "endChar": 2344,
+      "startMs": 175579,
+      "endMs": 177633,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 175579,
+          "endMs": 175684,
+          "role": "narrator"
+        },
+        {
+          "text": "imaginary",
+          "startMs": 175699,
+          "endMs": 176387,
+          "role": "narrator"
+        },
+        {
+          "text": "boy",
+          "startMs": 176401,
+          "endMs": 176599,
+          "role": "narrator"
+        },
+        {
+          "text": "looked",
+          "startMs": 176612,
+          "endMs": 176943,
+          "role": "narrator"
+        },
+        {
+          "text": "at",
+          "startMs": 176958,
+          "endMs": 177036,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 177050,
+          "endMs": 177130,
+          "role": "narrator"
+        },
+        {
+          "text": "floor",
+          "startMs": 177143,
+          "endMs": 177633,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "“And did you wash the ink from your fingers,” said the Fakir, “or did you paint a moustache on the garden wall?”",
+      "startChar": 2345,
+      "endChar": 2453,
+      "startMs": 178673,
+      "endMs": 186127,
+      "words": [
+        {
+          "text": "And",
+          "startMs": 178673,
+          "endMs": 178819,
+          "role": "fakir"
+        },
+        {
+          "text": "did",
+          "startMs": 178832,
+          "endMs": 178978,
+          "role": "fakir"
+        },
+        {
+          "text": "you",
+          "startMs": 178991,
+          "endMs": 179084,
+          "role": "fakir"
+        },
+        {
+          "text": "wash",
+          "startMs": 179097,
+          "endMs": 179362,
+          "role": "fakir"
+        },
+        {
+          "text": "the",
+          "startMs": 179376,
+          "endMs": 179508,
+          "role": "fakir"
+        },
+        {
+          "text": "ink",
+          "startMs": 179521,
+          "endMs": 179706,
+          "role": "fakir"
+        },
+        {
+          "text": "from",
+          "startMs": 179720,
+          "endMs": 179892,
+          "role": "fakir"
+        },
+        {
+          "text": "your",
+          "startMs": 179906,
+          "endMs": 180078,
+          "role": "fakir"
+        },
+        {
+          "text": "fingers",
+          "startMs": 180091,
+          "endMs": 180713,
+          "role": "fakir"
+        },
+        {
+          "text": "said",
+          "startMs": 181743,
+          "endMs": 182022,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 182036,
+          "endMs": 182129,
+          "role": "narrator"
+        },
+        {
+          "text": "Fakir",
+          "startMs": 182142,
+          "endMs": 182715,
+          "role": "narrator"
+        },
+        {
+          "text": "or",
+          "startMs": 183757,
+          "endMs": 183903,
+          "role": "fakir"
+        },
+        {
+          "text": "did",
+          "startMs": 183916,
+          "endMs": 184088,
+          "role": "fakir"
+        },
+        {
+          "text": "you",
+          "startMs": 184101,
+          "endMs": 184180,
+          "role": "fakir"
+        },
+        {
+          "text": "paint",
+          "startMs": 184193,
+          "endMs": 184458,
+          "role": "fakir"
+        },
+        {
+          "text": "a",
+          "startMs": 184472,
+          "endMs": 184512,
+          "role": "fakir"
+        },
+        {
+          "text": "moustache",
+          "startMs": 184525,
+          "endMs": 185041,
+          "role": "fakir"
+        },
+        {
+          "text": "on",
+          "startMs": 185055,
+          "endMs": 185161,
+          "role": "fakir"
+        },
+        {
+          "text": "the",
+          "startMs": 185174,
+          "endMs": 185266,
+          "role": "fakir"
+        },
+        {
+          "text": "garden",
+          "startMs": 185279,
+          "endMs": 185690,
+          "role": "fakir"
+        },
+        {
+          "text": "wall",
+          "startMs": 185703,
+          "endMs": 186127,
+          "role": "fakir"
+        }
+      ]
+    },
+    {
+      "text": "The imaginary boy tried not to smile.",
+      "startChar": 2454,
+      "endChar": 2491,
+      "startMs": 187163,
+      "endMs": 189586,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 187163,
+          "endMs": 187268,
+          "role": "narrator"
+        },
+        {
+          "text": "imaginary",
+          "startMs": 187282,
+          "endMs": 187944,
+          "role": "narrator"
+        },
+        {
+          "text": "boy",
+          "startMs": 187958,
+          "endMs": 188209,
+          "role": "narrator"
+        },
+        {
+          "text": "tried",
+          "startMs": 188222,
+          "endMs": 188593,
+          "role": "narrator"
+        },
+        {
+          "text": "not",
+          "startMs": 188606,
+          "endMs": 188857,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 188872,
+          "endMs": 188990,
+          "role": "narrator"
+        },
+        {
+          "text": "smile",
+          "startMs": 189003,
+          "endMs": 189586,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "The Fakir wagged the staff in the air, not hard, only as a pretend scolding, the way a player waves a stick in a market show. “Stand up straight,” he said. “A boy who will be spoken of in the assemblies of the learned must not slouch like a sack of onions.”",
+      "startChar": 2492,
+      "endChar": 2745,
+      "startMs": 190616,
+      "endMs": 208039,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 190616,
+          "endMs": 190762,
+          "role": "narrator"
+        },
+        {
+          "text": "Fakir",
+          "startMs": 190775,
+          "endMs": 191184,
+          "role": "narrator"
+        },
+        {
+          "text": "wagged",
+          "startMs": 191197,
+          "endMs": 191488,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 191501,
+          "endMs": 191606,
+          "role": "narrator"
+        },
+        {
+          "text": "staff",
+          "startMs": 191619,
+          "endMs": 192002,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 192015,
+          "endMs": 192107,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 192120,
+          "endMs": 192253,
+          "role": "narrator"
+        },
+        {
+          "text": "air",
+          "startMs": 192266,
+          "endMs": 192503,
+          "role": "narrator"
+        },
+        {
+          "text": "not",
+          "startMs": 192767,
+          "endMs": 192977,
+          "role": "narrator"
+        },
+        {
+          "text": "hard",
+          "startMs": 192991,
+          "endMs": 193414,
+          "role": "narrator"
+        },
+        {
+          "text": "only",
+          "startMs": 193650,
+          "endMs": 193928,
+          "role": "narrator"
+        },
+        {
+          "text": "as",
+          "startMs": 193941,
+          "endMs": 194059,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 194073,
+          "endMs": 194125,
+          "role": "narrator"
+        },
+        {
+          "text": "pretend",
+          "startMs": 194138,
+          "endMs": 194588,
+          "role": "narrator"
+        },
+        {
+          "text": "scolding",
+          "startMs": 194601,
+          "endMs": 195220,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 195498,
+          "endMs": 195590,
+          "role": "narrator"
+        },
+        {
+          "text": "way",
+          "startMs": 195603,
+          "endMs": 195814,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 195828,
+          "endMs": 195906,
+          "role": "narrator"
+        },
+        {
+          "text": "player",
+          "startMs": 195920,
+          "endMs": 196236,
+          "role": "narrator"
+        },
+        {
+          "text": "waves",
+          "startMs": 196250,
+          "endMs": 196606,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 196619,
+          "endMs": 196698,
+          "role": "narrator"
+        },
+        {
+          "text": "stick",
+          "startMs": 196711,
+          "endMs": 197028,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 197041,
+          "endMs": 197120,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 197133,
+          "endMs": 197173,
+          "role": "narrator"
+        },
+        {
+          "text": "market",
+          "startMs": 197186,
+          "endMs": 197608,
+          "role": "narrator"
+        },
+        {
+          "text": "show",
+          "startMs": 197621,
+          "endMs": 198097,
+          "role": "narrator"
+        },
+        {
+          "text": "Stand",
+          "startMs": 199111,
+          "endMs": 199484,
+          "role": "fakir"
+        },
+        {
+          "text": "up",
+          "startMs": 199497,
+          "endMs": 199643,
+          "role": "fakir"
+        },
+        {
+          "text": "straight",
+          "startMs": 199657,
+          "endMs": 200201,
+          "role": "fakir"
+        },
+        {
+          "text": "he",
+          "startMs": 201245,
+          "endMs": 201405,
+          "role": "narrator"
+        },
+        {
+          "text": "said",
+          "startMs": 201418,
+          "endMs": 201844,
+          "role": "narrator"
+        },
+        {
+          "text": "A",
+          "startMs": 203138,
+          "endMs": 203231,
+          "role": "fakir"
+        },
+        {
+          "text": "boy",
+          "startMs": 203244,
+          "endMs": 203469,
+          "role": "fakir"
+        },
+        {
+          "text": "who",
+          "startMs": 203482,
+          "endMs": 203666,
+          "role": "fakir"
+        },
+        {
+          "text": "will",
+          "startMs": 203680,
+          "endMs": 203839,
+          "role": "fakir"
+        },
+        {
+          "text": "be",
+          "startMs": 203852,
+          "endMs": 203957,
+          "role": "fakir"
+        },
+        {
+          "text": "spoken",
+          "startMs": 203970,
+          "endMs": 204393,
+          "role": "fakir"
+        },
+        {
+          "text": "of",
+          "startMs": 204406,
+          "endMs": 204485,
+          "role": "fakir"
+        },
+        {
+          "text": "in",
+          "startMs": 204498,
+          "endMs": 204592,
+          "role": "fakir"
+        },
+        {
+          "text": "the",
+          "startMs": 204605,
+          "endMs": 204710,
+          "role": "fakir"
+        },
+        {
+          "text": "assemblies",
+          "startMs": 204723,
+          "endMs": 205238,
+          "role": "fakir"
+        },
+        {
+          "text": "of",
+          "startMs": 205251,
+          "endMs": 205345,
+          "role": "fakir"
+        },
+        {
+          "text": "the",
+          "startMs": 205358,
+          "endMs": 205450,
+          "role": "fakir"
+        },
+        {
+          "text": "learned",
+          "startMs": 205463,
+          "endMs": 205873,
+          "role": "fakir"
+        },
+        {
+          "text": "must",
+          "startMs": 205886,
+          "endMs": 206137,
+          "role": "fakir"
+        },
+        {
+          "text": "not",
+          "startMs": 206150,
+          "endMs": 206361,
+          "role": "fakir"
+        },
+        {
+          "text": "slouch",
+          "startMs": 206374,
+          "endMs": 206757,
+          "role": "fakir"
+        },
+        {
+          "text": "like",
+          "startMs": 206771,
+          "endMs": 206982,
+          "role": "fakir"
+        },
+        {
+          "text": "a",
+          "startMs": 206995,
+          "endMs": 207061,
+          "role": "fakir"
+        },
+        {
+          "text": "sack",
+          "startMs": 207074,
+          "endMs": 207338,
+          "role": "fakir"
+        },
+        {
+          "text": "of",
+          "startMs": 207352,
+          "endMs": 207457,
+          "role": "fakir"
+        },
+        {
+          "text": "onions",
+          "startMs": 207470,
+          "endMs": 208039,
+          "role": "fakir"
+        }
+      ]
+    },
+    {
+      "text": "He lifted his hand higher to make the comic point.",
+      "startChar": 2746,
+      "endChar": 2796,
+      "startMs": 209065,
+      "endMs": 211989,
+      "words": [
+        {
+          "text": "He",
+          "startMs": 209065,
+          "endMs": 209223,
+          "role": "narrator"
+        },
+        {
+          "text": "lifted",
+          "startMs": 209237,
+          "endMs": 209634,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 209647,
+          "endMs": 209793,
+          "role": "narrator"
+        },
+        {
+          "text": "hand",
+          "startMs": 209806,
+          "endMs": 210096,
+          "role": "narrator"
+        },
+        {
+          "text": "higher",
+          "startMs": 210110,
+          "endMs": 210521,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 210534,
+          "endMs": 210665,
+          "role": "narrator"
+        },
+        {
+          "text": "make",
+          "startMs": 210679,
+          "endMs": 210930,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 210944,
+          "endMs": 211037,
+          "role": "narrator"
+        },
+        {
+          "text": "comic",
+          "startMs": 211050,
+          "endMs": 211447,
+          "role": "narrator"
+        },
+        {
+          "text": "point",
+          "startMs": 211460,
+          "endMs": 211989,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "The staff swung up.",
+      "startChar": 2797,
+      "endChar": 2816,
+      "startMs": 213023,
+      "endMs": 214364,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 213023,
+          "endMs": 213169,
+          "role": "narrator"
+        },
+        {
+          "text": "staff",
+          "startMs": 213182,
+          "endMs": 213607,
+          "role": "narrator"
+        },
+        {
+          "text": "swung",
+          "startMs": 213620,
+          "endMs": 214006,
+          "role": "narrator"
+        },
+        {
+          "text": "up",
+          "startMs": 214019,
+          "endMs": 214364,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "It struck the jar of butter that hung over his head.",
+      "startChar": 2817,
+      "endChar": 2869,
+      "startMs": 215397,
+      "endMs": 218255,
+      "words": [
+        {
+          "text": "It",
+          "startMs": 215397,
+          "endMs": 215582,
+          "role": "narrator"
+        },
+        {
+          "text": "struck",
+          "startMs": 215596,
+          "endMs": 215966,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 215979,
+          "endMs": 216084,
+          "role": "narrator"
+        },
+        {
+          "text": "jar",
+          "startMs": 216099,
+          "endMs": 216376,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 216389,
+          "endMs": 216535,
+          "role": "narrator"
+        },
+        {
+          "text": "butter",
+          "startMs": 216548,
+          "endMs": 216892,
+          "role": "narrator"
+        },
+        {
+          "text": "that",
+          "startMs": 216905,
+          "endMs": 217090,
+          "role": "narrator"
+        },
+        {
+          "text": "hung",
+          "startMs": 217104,
+          "endMs": 217434,
+          "role": "narrator"
+        },
+        {
+          "text": "over",
+          "startMs": 217448,
+          "endMs": 217659,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 217672,
+          "endMs": 217831,
+          "role": "narrator"
+        },
+        {
+          "text": "head",
+          "startMs": 217844,
+          "endMs": 218255,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "The jar cracked. The lid jumped. Butter spilled in a thick golden stream. It ran down over the Fakir’s hair, and over his beard, and over his old clothes, and onto the bed. Bits of the broken jar tapped on the floor. The rich smell of butter filled the little room.",
+      "startChar": 2870,
+      "endChar": 3135,
+      "startMs": 219282,
+      "endMs": 239543,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 219282,
+          "endMs": 219427,
+          "role": "narrator"
+        },
+        {
+          "text": "jar",
+          "startMs": 219440,
+          "endMs": 219691,
+          "role": "narrator"
+        },
+        {
+          "text": "cracked",
+          "startMs": 219704,
+          "endMs": 220323,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 221234,
+          "endMs": 221379,
+          "role": "narrator"
+        },
+        {
+          "text": "lid",
+          "startMs": 221392,
+          "endMs": 221669,
+          "role": "narrator"
+        },
+        {
+          "text": "jumped",
+          "startMs": 221683,
+          "endMs": 222275,
+          "role": "narrator"
+        },
+        {
+          "text": "Butter",
+          "startMs": 223184,
+          "endMs": 223512,
+          "role": "narrator"
+        },
+        {
+          "text": "spilled",
+          "startMs": 223526,
+          "endMs": 223987,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 224000,
+          "endMs": 224145,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 224158,
+          "endMs": 224237,
+          "role": "narrator"
+        },
+        {
+          "text": "thick",
+          "startMs": 224250,
+          "endMs": 224580,
+          "role": "narrator"
+        },
+        {
+          "text": "golden",
+          "startMs": 224593,
+          "endMs": 225041,
+          "role": "narrator"
+        },
+        {
+          "text": "stream",
+          "startMs": 225054,
+          "endMs": 225608,
+          "role": "narrator"
+        },
+        {
+          "text": "It",
+          "startMs": 226516,
+          "endMs": 226714,
+          "role": "narrator"
+        },
+        {
+          "text": "ran",
+          "startMs": 226727,
+          "endMs": 227016,
+          "role": "narrator"
+        },
+        {
+          "text": "down",
+          "startMs": 227030,
+          "endMs": 227345,
+          "role": "narrator"
+        },
+        {
+          "text": "over",
+          "startMs": 227359,
+          "endMs": 227544,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 227557,
+          "endMs": 227649,
+          "role": "narrator"
+        },
+        {
+          "text": "Fakir’s",
+          "startMs": 227662,
+          "endMs": 228123,
+          "role": "narrator"
+        },
+        {
+          "text": "hair",
+          "startMs": 228136,
+          "endMs": 228492,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 228795,
+          "endMs": 228953,
+          "role": "narrator"
+        },
+        {
+          "text": "over",
+          "startMs": 228966,
+          "endMs": 229163,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 229176,
+          "endMs": 229362,
+          "role": "narrator"
+        },
+        {
+          "text": "beard",
+          "startMs": 229375,
+          "endMs": 229769,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 230019,
+          "endMs": 230177,
+          "role": "narrator"
+        },
+        {
+          "text": "over",
+          "startMs": 230191,
+          "endMs": 230402,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 230415,
+          "endMs": 230573,
+          "role": "narrator"
+        },
+        {
+          "text": "old",
+          "startMs": 230586,
+          "endMs": 230863,
+          "role": "narrator"
+        },
+        {
+          "text": "clothes",
+          "startMs": 230876,
+          "endMs": 231482,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 231693,
+          "endMs": 231837,
+          "role": "narrator"
+        },
+        {
+          "text": "onto",
+          "startMs": 231850,
+          "endMs": 232114,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 232127,
+          "endMs": 232246,
+          "role": "narrator"
+        },
+        {
+          "text": "bed",
+          "startMs": 232259,
+          "endMs": 232693,
+          "role": "narrator"
+        },
+        {
+          "text": "Bits",
+          "startMs": 233602,
+          "endMs": 233852,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 233866,
+          "endMs": 233971,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 233984,
+          "endMs": 234089,
+          "role": "narrator"
+        },
+        {
+          "text": "broken",
+          "startMs": 234102,
+          "endMs": 234590,
+          "role": "narrator"
+        },
+        {
+          "text": "jar",
+          "startMs": 234603,
+          "endMs": 234853,
+          "role": "narrator"
+        },
+        {
+          "text": "tapped",
+          "startMs": 234867,
+          "endMs": 235289,
+          "role": "narrator"
+        },
+        {
+          "text": "on",
+          "startMs": 235302,
+          "endMs": 235433,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 235447,
+          "endMs": 235525,
+          "role": "narrator"
+        },
+        {
+          "text": "floor",
+          "startMs": 235539,
+          "endMs": 236012,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 236921,
+          "endMs": 237053,
+          "role": "narrator"
+        },
+        {
+          "text": "rich",
+          "startMs": 237066,
+          "endMs": 237383,
+          "role": "narrator"
+        },
+        {
+          "text": "smell",
+          "startMs": 237396,
+          "endMs": 237777,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 237791,
+          "endMs": 237922,
+          "role": "narrator"
+        },
+        {
+          "text": "butter",
+          "startMs": 237935,
+          "endMs": 238252,
+          "role": "narrator"
+        },
+        {
+          "text": "filled",
+          "startMs": 238265,
+          "endMs": 238594,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 238607,
+          "endMs": 238713,
+          "role": "narrator"
+        },
+        {
+          "text": "little",
+          "startMs": 238726,
+          "endMs": 239108,
+          "role": "narrator"
+        },
+        {
+          "text": "room",
+          "startMs": 239122,
+          "endMs": 239543,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "The Fakir sat very still.",
+      "startChar": 3136,
+      "endChar": 3161,
+      "startMs": 240569,
+      "endMs": 242346,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 240569,
+          "endMs": 240715,
+          "role": "narrator"
+        },
+        {
+          "text": "Fakir",
+          "startMs": 240728,
+          "endMs": 241179,
+          "role": "narrator"
+        },
+        {
+          "text": "sat",
+          "startMs": 241193,
+          "endMs": 241510,
+          "role": "narrator"
+        },
+        {
+          "text": "very",
+          "startMs": 241524,
+          "endMs": 241855,
+          "role": "narrator"
+        },
+        {
+          "text": "still",
+          "startMs": 241869,
+          "endMs": 242346,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "Butter dripped from his nose. Butter slid down his sleeve. The imaginary son vanished. The flock of sheep vanished. The fine house and the wedding feast and the garden wall with the painted moustache all vanished too. There was only a sticky Fakir, a broken jar, and a staff that had aimed at a dream and hit the supper he had saved for months.",
+      "startChar": 3162,
+      "endChar": 3506,
+      "startMs": 243374,
+      "endMs": 267661,
+      "words": [
+        {
+          "text": "Butter",
+          "startMs": 243374,
+          "endMs": 243703,
+          "role": "narrator"
+        },
+        {
+          "text": "dripped",
+          "startMs": 243716,
+          "endMs": 244059,
+          "role": "narrator"
+        },
+        {
+          "text": "from",
+          "startMs": 244073,
+          "endMs": 244257,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 244270,
+          "endMs": 244441,
+          "role": "narrator"
+        },
+        {
+          "text": "nose",
+          "startMs": 244454,
+          "endMs": 244994,
+          "role": "narrator"
+        },
+        {
+          "text": "Butter",
+          "startMs": 245905,
+          "endMs": 246222,
+          "role": "narrator"
+        },
+        {
+          "text": "slid",
+          "startMs": 246235,
+          "endMs": 246603,
+          "role": "narrator"
+        },
+        {
+          "text": "down",
+          "startMs": 246617,
+          "endMs": 246906,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 246919,
+          "endMs": 247090,
+          "role": "narrator"
+        },
+        {
+          "text": "sleeve",
+          "startMs": 247103,
+          "endMs": 247657,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 248566,
+          "endMs": 248671,
+          "role": "narrator"
+        },
+        {
+          "text": "imaginary",
+          "startMs": 248684,
+          "endMs": 249355,
+          "role": "narrator"
+        },
+        {
+          "text": "son",
+          "startMs": 249369,
+          "endMs": 249725,
+          "role": "narrator"
+        },
+        {
+          "text": "vanished",
+          "startMs": 249738,
+          "endMs": 250383,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 251292,
+          "endMs": 251436,
+          "role": "narrator"
+        },
+        {
+          "text": "flock",
+          "startMs": 251450,
+          "endMs": 251792,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 251805,
+          "endMs": 251937,
+          "role": "narrator"
+        },
+        {
+          "text": "sheep",
+          "startMs": 251951,
+          "endMs": 252293,
+          "role": "narrator"
+        },
+        {
+          "text": "vanished",
+          "startMs": 252306,
+          "endMs": 252885,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 253794,
+          "endMs": 253938,
+          "role": "narrator"
+        },
+        {
+          "text": "fine",
+          "startMs": 253952,
+          "endMs": 254295,
+          "role": "narrator"
+        },
+        {
+          "text": "house",
+          "startMs": 254308,
+          "endMs": 254689,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 254703,
+          "endMs": 254808,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 254821,
+          "endMs": 254900,
+          "role": "narrator"
+        },
+        {
+          "text": "wedding",
+          "startMs": 254913,
+          "endMs": 255295,
+          "role": "narrator"
+        },
+        {
+          "text": "feast",
+          "startMs": 255308,
+          "endMs": 255782,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 255796,
+          "endMs": 255888,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 255901,
+          "endMs": 255993,
+          "role": "narrator"
+        },
+        {
+          "text": "garden",
+          "startMs": 256006,
+          "endMs": 256467,
+          "role": "narrator"
+        },
+        {
+          "text": "wall",
+          "startMs": 256480,
+          "endMs": 256797,
+          "role": "narrator"
+        },
+        {
+          "text": "with",
+          "startMs": 256810,
+          "endMs": 256941,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 256955,
+          "endMs": 257060,
+          "role": "narrator"
+        },
+        {
+          "text": "painted",
+          "startMs": 257073,
+          "endMs": 257547,
+          "role": "narrator"
+        },
+        {
+          "text": "moustache",
+          "startMs": 257560,
+          "endMs": 258113,
+          "role": "narrator"
+        },
+        {
+          "text": "all",
+          "startMs": 258127,
+          "endMs": 258324,
+          "role": "narrator"
+        },
+        {
+          "text": "vanished",
+          "startMs": 258337,
+          "endMs": 258825,
+          "role": "narrator"
+        },
+        {
+          "text": "too",
+          "startMs": 258838,
+          "endMs": 259299,
+          "role": "narrator"
+        },
+        {
+          "text": "There",
+          "startMs": 260208,
+          "endMs": 260365,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 260379,
+          "endMs": 260589,
+          "role": "narrator"
+        },
+        {
+          "text": "only",
+          "startMs": 260602,
+          "endMs": 260918,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 260931,
+          "endMs": 260997,
+          "role": "narrator"
+        },
+        {
+          "text": "sticky",
+          "startMs": 261010,
+          "endMs": 261406,
+          "role": "narrator"
+        },
+        {
+          "text": "Fakir",
+          "startMs": 261419,
+          "endMs": 261893,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 262156,
+          "endMs": 262222,
+          "role": "narrator"
+        },
+        {
+          "text": "broken",
+          "startMs": 262235,
+          "endMs": 262683,
+          "role": "narrator"
+        },
+        {
+          "text": "jar",
+          "startMs": 262696,
+          "endMs": 263078,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 263341,
+          "endMs": 263487,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 263500,
+          "endMs": 263566,
+          "role": "narrator"
+        },
+        {
+          "text": "staff",
+          "startMs": 263579,
+          "endMs": 264026,
+          "role": "narrator"
+        },
+        {
+          "text": "that",
+          "startMs": 264040,
+          "endMs": 264184,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 264197,
+          "endMs": 264342,
+          "role": "narrator"
+        },
+        {
+          "text": "aimed",
+          "startMs": 264355,
+          "endMs": 264606,
+          "role": "narrator"
+        },
+        {
+          "text": "at",
+          "startMs": 264619,
+          "endMs": 264738,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 264751,
+          "endMs": 264843,
+          "role": "narrator"
+        },
+        {
+          "text": "dream",
+          "startMs": 264856,
+          "endMs": 265225,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 265238,
+          "endMs": 265330,
+          "role": "narrator"
+        },
+        {
+          "text": "hit",
+          "startMs": 265343,
+          "endMs": 265541,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 265554,
+          "endMs": 265672,
+          "role": "narrator"
+        },
+        {
+          "text": "supper",
+          "startMs": 265685,
+          "endMs": 266055,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 266068,
+          "endMs": 266239,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 266252,
+          "endMs": 266423,
+          "role": "narrator"
+        },
+        {
+          "text": "saved",
+          "startMs": 266436,
+          "endMs": 266911,
+          "role": "narrator"
+        },
+        {
+          "text": "for",
+          "startMs": 266924,
+          "endMs": 267042,
+          "role": "narrator"
+        },
+        {
+          "text": "months",
+          "startMs": 267056,
+          "endMs": 267661,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "He wiped his eyes with the back of his hand and got butter on his eyebrow.",
+      "startChar": 3507,
+      "endChar": 3581,
+      "startMs": 268692,
+      "endMs": 272421,
+      "words": [
+        {
+          "text": "He",
+          "startMs": 268692,
+          "endMs": 268838,
+          "role": "narrator"
+        },
+        {
+          "text": "wiped",
+          "startMs": 268851,
+          "endMs": 269156,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 269169,
+          "endMs": 269327,
+          "role": "narrator"
+        },
+        {
+          "text": "eyes",
+          "startMs": 269340,
+          "endMs": 269631,
+          "role": "narrator"
+        },
+        {
+          "text": "with",
+          "startMs": 269645,
+          "endMs": 269763,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 269776,
+          "endMs": 269882,
+          "role": "narrator"
+        },
+        {
+          "text": "back",
+          "startMs": 269896,
+          "endMs": 270160,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 270173,
+          "endMs": 270279,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 270292,
+          "endMs": 270438,
+          "role": "narrator"
+        },
+        {
+          "text": "hand",
+          "startMs": 270451,
+          "endMs": 270860,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 270874,
+          "endMs": 270966,
+          "role": "narrator"
+        },
+        {
+          "text": "got",
+          "startMs": 270979,
+          "endMs": 271217,
+          "role": "narrator"
+        },
+        {
+          "text": "butter",
+          "startMs": 271230,
+          "endMs": 271535,
+          "role": "narrator"
+        },
+        {
+          "text": "on",
+          "startMs": 271548,
+          "endMs": 271667,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 271680,
+          "endMs": 271839,
+          "role": "narrator"
+        },
+        {
+          "text": "eyebrow",
+          "startMs": 271852,
+          "endMs": 272421,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "“Well,” he said. “That is what comes of scolding a son who has not been born, in a house that has not been built, with money from butter that is now in my beard.”",
+      "startChar": 3582,
+      "endChar": 3740,
+      "startMs": 273467,
+      "endMs": 284616,
+      "words": [
+        {
+          "text": "Well",
+          "startMs": 273467,
+          "endMs": 273906,
+          "role": "fakir"
+        },
+        {
+          "text": "he",
+          "startMs": 275361,
+          "endMs": 275521,
+          "role": "narrator"
+        },
+        {
+          "text": "said",
+          "startMs": 275534,
+          "endMs": 275960,
+          "role": "narrator"
+        },
+        {
+          "text": "That",
+          "startMs": 277254,
+          "endMs": 277479,
+          "role": "fakir"
+        },
+        {
+          "text": "is",
+          "startMs": 277492,
+          "endMs": 277584,
+          "role": "fakir"
+        },
+        {
+          "text": "what",
+          "startMs": 277597,
+          "endMs": 277796,
+          "role": "fakir"
+        },
+        {
+          "text": "comes",
+          "startMs": 277809,
+          "endMs": 278072,
+          "role": "fakir"
+        },
+        {
+          "text": "of",
+          "startMs": 278085,
+          "endMs": 278178,
+          "role": "fakir"
+        },
+        {
+          "text": "scolding",
+          "startMs": 278191,
+          "endMs": 278666,
+          "role": "fakir"
+        },
+        {
+          "text": "a",
+          "startMs": 278679,
+          "endMs": 278732,
+          "role": "fakir"
+        },
+        {
+          "text": "son",
+          "startMs": 278745,
+          "endMs": 279009,
+          "role": "fakir"
+        },
+        {
+          "text": "who",
+          "startMs": 279022,
+          "endMs": 279193,
+          "role": "fakir"
+        },
+        {
+          "text": "has",
+          "startMs": 279207,
+          "endMs": 279365,
+          "role": "fakir"
+        },
+        {
+          "text": "not",
+          "startMs": 279379,
+          "endMs": 279589,
+          "role": "fakir"
+        },
+        {
+          "text": "been",
+          "startMs": 279602,
+          "endMs": 279814,
+          "role": "fakir"
+        },
+        {
+          "text": "born",
+          "startMs": 279827,
+          "endMs": 280196,
+          "role": "fakir"
+        },
+        {
+          "text": "in",
+          "startMs": 280395,
+          "endMs": 280500,
+          "role": "fakir"
+        },
+        {
+          "text": "a",
+          "startMs": 280513,
+          "endMs": 280553,
+          "role": "fakir"
+        },
+        {
+          "text": "house",
+          "startMs": 280566,
+          "endMs": 280896,
+          "role": "fakir"
+        },
+        {
+          "text": "that",
+          "startMs": 280909,
+          "endMs": 281054,
+          "role": "fakir"
+        },
+        {
+          "text": "has",
+          "startMs": 281067,
+          "endMs": 281239,
+          "role": "fakir"
+        },
+        {
+          "text": "not",
+          "startMs": 281252,
+          "endMs": 281462,
+          "role": "fakir"
+        },
+        {
+          "text": "been",
+          "startMs": 281476,
+          "endMs": 281635,
+          "role": "fakir"
+        },
+        {
+          "text": "built",
+          "startMs": 281648,
+          "endMs": 281991,
+          "role": "fakir"
+        },
+        {
+          "text": "with",
+          "startMs": 282096,
+          "endMs": 282254,
+          "role": "fakir"
+        },
+        {
+          "text": "money",
+          "startMs": 282267,
+          "endMs": 282518,
+          "role": "fakir"
+        },
+        {
+          "text": "from",
+          "startMs": 282531,
+          "endMs": 282756,
+          "role": "fakir"
+        },
+        {
+          "text": "butter",
+          "startMs": 282769,
+          "endMs": 283060,
+          "role": "fakir"
+        },
+        {
+          "text": "that",
+          "startMs": 283073,
+          "endMs": 283310,
+          "role": "fakir"
+        },
+        {
+          "text": "is",
+          "startMs": 283323,
+          "endMs": 283455,
+          "role": "fakir"
+        },
+        {
+          "text": "now",
+          "startMs": 283469,
+          "endMs": 283732,
+          "role": "fakir"
+        },
+        {
+          "text": "in",
+          "startMs": 283745,
+          "endMs": 283891,
+          "role": "fakir"
+        },
+        {
+          "text": "my",
+          "startMs": 283904,
+          "endMs": 284088,
+          "role": "fakir"
+        },
+        {
+          "text": "beard",
+          "startMs": 284101,
+          "endMs": 284616,
+          "role": "fakir"
+        }
+      ]
+    },
+    {
+      "text": "He began to laugh, because the mess was too complete for tears. He laughed until his shoulders shook, and each shake sent another drop of butter onto the blanket.",
+      "startChar": 3741,
+      "endChar": 3903,
+      "startMs": 285628,
+      "endMs": 295993,
+      "words": [
+        {
+          "text": "He",
+          "startMs": 285628,
+          "endMs": 285787,
+          "role": "narrator"
+        },
+        {
+          "text": "began",
+          "startMs": 285800,
+          "endMs": 286142,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 286155,
+          "endMs": 286274,
+          "role": "narrator"
+        },
+        {
+          "text": "laugh",
+          "startMs": 286287,
+          "endMs": 286788,
+          "role": "narrator"
+        },
+        {
+          "text": "because",
+          "startMs": 287000,
+          "endMs": 287315,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 287329,
+          "endMs": 287435,
+          "role": "narrator"
+        },
+        {
+          "text": "mess",
+          "startMs": 287448,
+          "endMs": 287724,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 287737,
+          "endMs": 287923,
+          "role": "narrator"
+        },
+        {
+          "text": "too",
+          "startMs": 287936,
+          "endMs": 288186,
+          "role": "narrator"
+        },
+        {
+          "text": "complete",
+          "startMs": 288199,
+          "endMs": 288792,
+          "role": "narrator"
+        },
+        {
+          "text": "for",
+          "startMs": 288805,
+          "endMs": 288925,
+          "role": "narrator"
+        },
+        {
+          "text": "tears",
+          "startMs": 288938,
+          "endMs": 289531,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 290457,
+          "endMs": 290588,
+          "role": "narrator"
+        },
+        {
+          "text": "laughed",
+          "startMs": 290601,
+          "endMs": 290984,
+          "role": "narrator"
+        },
+        {
+          "text": "until",
+          "startMs": 290997,
+          "endMs": 291300,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 291313,
+          "endMs": 291458,
+          "role": "narrator"
+        },
+        {
+          "text": "shoulders",
+          "startMs": 291471,
+          "endMs": 291932,
+          "role": "narrator"
+        },
+        {
+          "text": "shook",
+          "startMs": 291945,
+          "endMs": 292367,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 292658,
+          "endMs": 292789,
+          "role": "narrator"
+        },
+        {
+          "text": "each",
+          "startMs": 292803,
+          "endMs": 293080,
+          "role": "narrator"
+        },
+        {
+          "text": "shake",
+          "startMs": 293093,
+          "endMs": 293435,
+          "role": "narrator"
+        },
+        {
+          "text": "sent",
+          "startMs": 293448,
+          "endMs": 293726,
+          "role": "narrator"
+        },
+        {
+          "text": "another",
+          "startMs": 293739,
+          "endMs": 294148,
+          "role": "narrator"
+        },
+        {
+          "text": "drop",
+          "startMs": 294161,
+          "endMs": 294424,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 294437,
+          "endMs": 294582,
+          "role": "narrator"
+        },
+        {
+          "text": "butter",
+          "startMs": 294596,
+          "endMs": 294912,
+          "role": "narrator"
+        },
+        {
+          "text": "onto",
+          "startMs": 294925,
+          "endMs": 295189,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 295202,
+          "endMs": 295308,
+          "role": "narrator"
+        },
+        {
+          "text": "blanket",
+          "startMs": 295321,
+          "endMs": 295993,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "A servant looked in at the door, saw the shining Fakir, and clapped a hand over his mouth so as not to be rude. Then he fetched a basin of water and a cloth.",
+      "startChar": 3904,
+      "endChar": 4061,
+      "startMs": 297026,
+      "endMs": 307259,
+      "words": [
+        {
+          "text": "A",
+          "startMs": 297026,
+          "endMs": 297118,
+          "role": "narrator"
+        },
+        {
+          "text": "servant",
+          "startMs": 297131,
+          "endMs": 297593,
+          "role": "narrator"
+        },
+        {
+          "text": "looked",
+          "startMs": 297606,
+          "endMs": 297883,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 297897,
+          "endMs": 298015,
+          "role": "narrator"
+        },
+        {
+          "text": "at",
+          "startMs": 298028,
+          "endMs": 298120,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 298133,
+          "endMs": 298227,
+          "role": "narrator"
+        },
+        {
+          "text": "door",
+          "startMs": 298240,
+          "endMs": 298608,
+          "role": "narrator"
+        },
+        {
+          "text": "saw",
+          "startMs": 298885,
+          "endMs": 299109,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 299122,
+          "endMs": 299242,
+          "role": "narrator"
+        },
+        {
+          "text": "shining",
+          "startMs": 299255,
+          "endMs": 299728,
+          "role": "narrator"
+        },
+        {
+          "text": "Fakir",
+          "startMs": 299742,
+          "endMs": 300243,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 300533,
+          "endMs": 300704,
+          "role": "narrator"
+        },
+        {
+          "text": "clapped",
+          "startMs": 300717,
+          "endMs": 301060,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 301074,
+          "endMs": 301139,
+          "role": "narrator"
+        },
+        {
+          "text": "hand",
+          "startMs": 301153,
+          "endMs": 301509,
+          "role": "narrator"
+        },
+        {
+          "text": "over",
+          "startMs": 301522,
+          "endMs": 301719,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 301733,
+          "endMs": 301891,
+          "role": "narrator"
+        },
+        {
+          "text": "mouth",
+          "startMs": 301905,
+          "endMs": 302260,
+          "role": "narrator"
+        },
+        {
+          "text": "so",
+          "startMs": 302273,
+          "endMs": 302563,
+          "role": "narrator"
+        },
+        {
+          "text": "as",
+          "startMs": 302577,
+          "endMs": 302735,
+          "role": "narrator"
+        },
+        {
+          "text": "not",
+          "startMs": 302748,
+          "endMs": 303012,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 303025,
+          "endMs": 303117,
+          "role": "narrator"
+        },
+        {
+          "text": "be",
+          "startMs": 303130,
+          "endMs": 303262,
+          "role": "narrator"
+        },
+        {
+          "text": "rude",
+          "startMs": 303275,
+          "endMs": 303723,
+          "role": "narrator"
+        },
+        {
+          "text": "Then",
+          "startMs": 304636,
+          "endMs": 304820,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 304833,
+          "endMs": 304966,
+          "role": "narrator"
+        },
+        {
+          "text": "fetched",
+          "startMs": 304979,
+          "endMs": 305321,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 305334,
+          "endMs": 305414,
+          "role": "narrator"
+        },
+        {
+          "text": "basin",
+          "startMs": 305427,
+          "endMs": 305888,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 305902,
+          "endMs": 306034,
+          "role": "narrator"
+        },
+        {
+          "text": "water",
+          "startMs": 306047,
+          "endMs": 306469,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 306482,
+          "endMs": 306627,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 306640,
+          "endMs": 306693,
+          "role": "narrator"
+        },
+        {
+          "text": "cloth",
+          "startMs": 306706,
+          "endMs": 307259,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "The Fakir washed as well as he could. Butter is loyal. Some of it stayed in his beard until morning. He gathered the broken pieces of the jar and set them in a corner. He laid the staff down, quietly, as if it too had learned a lesson.",
+      "startChar": 4062,
+      "endChar": 4297,
+      "startMs": 308304,
+      "endMs": 325486,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 308304,
+          "endMs": 308449,
+          "role": "narrator"
+        },
+        {
+          "text": "Fakir",
+          "startMs": 308462,
+          "endMs": 308845,
+          "role": "narrator"
+        },
+        {
+          "text": "washed",
+          "startMs": 308858,
+          "endMs": 309213,
+          "role": "narrator"
+        },
+        {
+          "text": "as",
+          "startMs": 309226,
+          "endMs": 309345,
+          "role": "narrator"
+        },
+        {
+          "text": "well",
+          "startMs": 309358,
+          "endMs": 309582,
+          "role": "narrator"
+        },
+        {
+          "text": "as",
+          "startMs": 309596,
+          "endMs": 309714,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 309727,
+          "endMs": 309846,
+          "role": "narrator"
+        },
+        {
+          "text": "could",
+          "startMs": 309859,
+          "endMs": 310267,
+          "role": "narrator"
+        },
+        {
+          "text": "Butter",
+          "startMs": 311179,
+          "endMs": 311534,
+          "role": "narrator"
+        },
+        {
+          "text": "is",
+          "startMs": 311548,
+          "endMs": 311719,
+          "role": "narrator"
+        },
+        {
+          "text": "loyal",
+          "startMs": 311732,
+          "endMs": 312285,
+          "role": "narrator"
+        },
+        {
+          "text": "Some",
+          "startMs": 313194,
+          "endMs": 313484,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 313497,
+          "endMs": 313616,
+          "role": "narrator"
+        },
+        {
+          "text": "it",
+          "startMs": 313630,
+          "endMs": 313761,
+          "role": "narrator"
+        },
+        {
+          "text": "stayed",
+          "startMs": 313774,
+          "endMs": 314143,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 314156,
+          "endMs": 314261,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 314274,
+          "endMs": 314459,
+          "role": "narrator"
+        },
+        {
+          "text": "beard",
+          "startMs": 314473,
+          "endMs": 314815,
+          "role": "narrator"
+        },
+        {
+          "text": "until",
+          "startMs": 314828,
+          "endMs": 315196,
+          "role": "narrator"
+        },
+        {
+          "text": "morning",
+          "startMs": 315210,
+          "endMs": 315763,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 316672,
+          "endMs": 316843,
+          "role": "narrator"
+        },
+        {
+          "text": "gathered",
+          "startMs": 316856,
+          "endMs": 317226,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 317239,
+          "endMs": 317344,
+          "role": "narrator"
+        },
+        {
+          "text": "broken",
+          "startMs": 317357,
+          "endMs": 317792,
+          "role": "narrator"
+        },
+        {
+          "text": "pieces",
+          "startMs": 317806,
+          "endMs": 318187,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 318200,
+          "endMs": 318319,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 318332,
+          "endMs": 318437,
+          "role": "narrator"
+        },
+        {
+          "text": "jar",
+          "startMs": 318450,
+          "endMs": 318793,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 318807,
+          "endMs": 318951,
+          "role": "narrator"
+        },
+        {
+          "text": "set",
+          "startMs": 318965,
+          "endMs": 319267,
+          "role": "narrator"
+        },
+        {
+          "text": "them",
+          "startMs": 319280,
+          "endMs": 319413,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 319426,
+          "endMs": 319544,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 319558,
+          "endMs": 319610,
+          "role": "narrator"
+        },
+        {
+          "text": "corner",
+          "startMs": 319623,
+          "endMs": 320176,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 321099,
+          "endMs": 321257,
+          "role": "narrator"
+        },
+        {
+          "text": "laid",
+          "startMs": 321270,
+          "endMs": 321520,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 321533,
+          "endMs": 321639,
+          "role": "narrator"
+        },
+        {
+          "text": "staff",
+          "startMs": 321652,
+          "endMs": 322034,
+          "role": "narrator"
+        },
+        {
+          "text": "down",
+          "startMs": 322047,
+          "endMs": 322482,
+          "role": "narrator"
+        },
+        {
+          "text": "quietly",
+          "startMs": 322640,
+          "endMs": 323298,
+          "role": "narrator"
+        },
+        {
+          "text": "as",
+          "startMs": 323549,
+          "endMs": 323720,
+          "role": "narrator"
+        },
+        {
+          "text": "if",
+          "startMs": 323734,
+          "endMs": 323878,
+          "role": "narrator"
+        },
+        {
+          "text": "it",
+          "startMs": 323892,
+          "endMs": 324036,
+          "role": "narrator"
+        },
+        {
+          "text": "too",
+          "startMs": 324049,
+          "endMs": 324299,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 324313,
+          "endMs": 324472,
+          "role": "narrator"
+        },
+        {
+          "text": "learned",
+          "startMs": 324485,
+          "endMs": 324866,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 324879,
+          "endMs": 324932,
+          "role": "narrator"
+        },
+        {
+          "text": "lesson",
+          "startMs": 324945,
+          "endMs": 325486,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "That night he ate one of his scones with a little honey and did not make any more plans about flocks and palaces. The hook above the bed was empty. The dream had been large. The jar had been real. When the two met, the jar had lost.",
+      "startChar": 4298,
+      "endChar": 4530,
+      "startMs": 326518,
+      "endMs": 343660,
+      "words": [
+        {
+          "text": "That",
+          "startMs": 326518,
+          "endMs": 326755,
+          "role": "narrator"
+        },
+        {
+          "text": "night",
+          "startMs": 326768,
+          "endMs": 327032,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 327045,
+          "endMs": 327216,
+          "role": "narrator"
+        },
+        {
+          "text": "ate",
+          "startMs": 327230,
+          "endMs": 327466,
+          "role": "narrator"
+        },
+        {
+          "text": "one",
+          "startMs": 327480,
+          "endMs": 327638,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 327651,
+          "endMs": 327757,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 327770,
+          "endMs": 327941,
+          "role": "narrator"
+        },
+        {
+          "text": "scones",
+          "startMs": 327954,
+          "endMs": 328441,
+          "role": "narrator"
+        },
+        {
+          "text": "with",
+          "startMs": 328454,
+          "endMs": 328613,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 328626,
+          "endMs": 328679,
+          "role": "narrator"
+        },
+        {
+          "text": "little",
+          "startMs": 328692,
+          "endMs": 329061,
+          "role": "narrator"
+        },
+        {
+          "text": "honey",
+          "startMs": 329074,
+          "endMs": 329443,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 329456,
+          "endMs": 329588,
+          "role": "narrator"
+        },
+        {
+          "text": "did",
+          "startMs": 329601,
+          "endMs": 329772,
+          "role": "narrator"
+        },
+        {
+          "text": "not",
+          "startMs": 329785,
+          "endMs": 330009,
+          "role": "narrator"
+        },
+        {
+          "text": "make",
+          "startMs": 330022,
+          "endMs": 330273,
+          "role": "narrator"
+        },
+        {
+          "text": "any",
+          "startMs": 330286,
+          "endMs": 330510,
+          "role": "narrator"
+        },
+        {
+          "text": "more",
+          "startMs": 330523,
+          "endMs": 330760,
+          "role": "narrator"
+        },
+        {
+          "text": "plans",
+          "startMs": 330773,
+          "endMs": 331208,
+          "role": "narrator"
+        },
+        {
+          "text": "about",
+          "startMs": 331222,
+          "endMs": 331524,
+          "role": "narrator"
+        },
+        {
+          "text": "flocks",
+          "startMs": 331537,
+          "endMs": 331999,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 332012,
+          "endMs": 332130,
+          "role": "narrator"
+        },
+        {
+          "text": "palaces",
+          "startMs": 332144,
+          "endMs": 332934,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 333846,
+          "endMs": 333964,
+          "role": "narrator"
+        },
+        {
+          "text": "hook",
+          "startMs": 333977,
+          "endMs": 334240,
+          "role": "narrator"
+        },
+        {
+          "text": "above",
+          "startMs": 334253,
+          "endMs": 334597,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 334610,
+          "endMs": 334728,
+          "role": "narrator"
+        },
+        {
+          "text": "bed",
+          "startMs": 334741,
+          "endMs": 335004,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 335018,
+          "endMs": 335190,
+          "role": "narrator"
+        },
+        {
+          "text": "empty",
+          "startMs": 335203,
+          "endMs": 335729,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 336638,
+          "endMs": 336784,
+          "role": "narrator"
+        },
+        {
+          "text": "dream",
+          "startMs": 336797,
+          "endMs": 337178,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 337192,
+          "endMs": 337350,
+          "role": "narrator"
+        },
+        {
+          "text": "been",
+          "startMs": 337363,
+          "endMs": 337521,
+          "role": "narrator"
+        },
+        {
+          "text": "large",
+          "startMs": 337534,
+          "endMs": 338087,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 338996,
+          "endMs": 339154,
+          "role": "narrator"
+        },
+        {
+          "text": "jar",
+          "startMs": 339167,
+          "endMs": 339445,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 339458,
+          "endMs": 339629,
+          "role": "narrator"
+        },
+        {
+          "text": "been",
+          "startMs": 339642,
+          "endMs": 339813,
+          "role": "narrator"
+        },
+        {
+          "text": "real",
+          "startMs": 339826,
+          "endMs": 340314,
+          "role": "narrator"
+        },
+        {
+          "text": "When",
+          "startMs": 341223,
+          "endMs": 341460,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 341473,
+          "endMs": 341591,
+          "role": "narrator"
+        },
+        {
+          "text": "two",
+          "startMs": 341605,
+          "endMs": 341869,
+          "role": "narrator"
+        },
+        {
+          "text": "met",
+          "startMs": 341882,
+          "endMs": 342250,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 342461,
+          "endMs": 342593,
+          "role": "narrator"
+        },
+        {
+          "text": "jar",
+          "startMs": 342607,
+          "endMs": 342870,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 342883,
+          "endMs": 343080,
+          "role": "narrator"
+        },
+        {
+          "text": "lost",
+          "startMs": 343093,
+          "endMs": 343660,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "In the morning the rich man heard the tale and smiled. “Keep your gifts for today,” he said kindly. “Tomorrow’s flock can wait until tomorrow’s butter is truly sold.”",
+      "startChar": 4531,
+      "endChar": 4693,
+      "startMs": 344685,
+      "endMs": 356963,
+      "words": [
+        {
+          "text": "In",
+          "startMs": 344685,
+          "endMs": 344856,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 344870,
+          "endMs": 344962,
+          "role": "narrator"
+        },
+        {
+          "text": "morning",
+          "startMs": 344976,
+          "endMs": 345359,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 345372,
+          "endMs": 345479,
+          "role": "narrator"
+        },
+        {
+          "text": "rich",
+          "startMs": 345492,
+          "endMs": 345783,
+          "role": "narrator"
+        },
+        {
+          "text": "man",
+          "startMs": 345796,
+          "endMs": 346074,
+          "role": "narrator"
+        },
+        {
+          "text": "heard",
+          "startMs": 346087,
+          "endMs": 346405,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 346418,
+          "endMs": 346524,
+          "role": "narrator"
+        },
+        {
+          "text": "tale",
+          "startMs": 346537,
+          "endMs": 346934,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 346947,
+          "endMs": 347052,
+          "role": "narrator"
+        },
+        {
+          "text": "smiled",
+          "startMs": 347066,
+          "endMs": 347701,
+          "role": "narrator"
+        },
+        {
+          "text": "Keep",
+          "startMs": 348739,
+          "endMs": 348965,
+          "role": "richman"
+        },
+        {
+          "text": "your",
+          "startMs": 348978,
+          "endMs": 349097,
+          "role": "richman"
+        },
+        {
+          "text": "gifts",
+          "startMs": 349111,
+          "endMs": 349456,
+          "role": "richman"
+        },
+        {
+          "text": "for",
+          "startMs": 349469,
+          "endMs": 349575,
+          "role": "richman"
+        },
+        {
+          "text": "today",
+          "startMs": 349589,
+          "endMs": 350147,
+          "role": "richman"
+        },
+        {
+          "text": "he",
+          "startMs": 351185,
+          "endMs": 351358,
+          "role": "narrator"
+        },
+        {
+          "text": "said",
+          "startMs": 351371,
+          "endMs": 351651,
+          "role": "narrator"
+        },
+        {
+          "text": "kindly",
+          "startMs": 351664,
+          "endMs": 352329,
+          "role": "narrator"
+        },
+        {
+          "text": "Tomorrow’s",
+          "startMs": 353366,
+          "endMs": 353882,
+          "role": "richman"
+        },
+        {
+          "text": "flock",
+          "startMs": 353895,
+          "endMs": 354173,
+          "role": "richman"
+        },
+        {
+          "text": "can",
+          "startMs": 354186,
+          "endMs": 354332,
+          "role": "richman"
+        },
+        {
+          "text": "wait",
+          "startMs": 354345,
+          "endMs": 354622,
+          "role": "richman"
+        },
+        {
+          "text": "until",
+          "startMs": 354636,
+          "endMs": 354940,
+          "role": "richman"
+        },
+        {
+          "text": "tomorrow’s",
+          "startMs": 354953,
+          "endMs": 355455,
+          "role": "richman"
+        },
+        {
+          "text": "butter",
+          "startMs": 355468,
+          "endMs": 355786,
+          "role": "richman"
+        },
+        {
+          "text": "is",
+          "startMs": 355799,
+          "endMs": 355971,
+          "role": "richman"
+        },
+        {
+          "text": "truly",
+          "startMs": 355984,
+          "endMs": 356368,
+          "role": "richman"
+        },
+        {
+          "text": "sold",
+          "startMs": 356381,
+          "endMs": 356963,
+          "role": "richman"
+        }
+      ]
+    },
+    {
+      "text": "The Fakir nodded. He touched his still-sticky beard and laughed again. Then he sat in the sun with his staff across his knees, and he did not swing it at the air.",
+      "startChar": 4694,
+      "endChar": 4856,
+      "startMs": 357996,
+      "endMs": 368637,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 357996,
+          "endMs": 358141,
+          "role": "narrator"
+        },
+        {
+          "text": "Fakir",
+          "startMs": 358154,
+          "endMs": 358576,
+          "role": "narrator"
+        },
+        {
+          "text": "nodded",
+          "startMs": 358589,
+          "endMs": 359077,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 359990,
+          "endMs": 360161,
+          "role": "narrator"
+        },
+        {
+          "text": "touched",
+          "startMs": 360174,
+          "endMs": 360543,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 360556,
+          "endMs": 360688,
+          "role": "narrator"
+        },
+        {
+          "text": "still-sticky",
+          "startMs": 360701,
+          "endMs": 361374,
+          "role": "narrator"
+        },
+        {
+          "text": "beard",
+          "startMs": 361387,
+          "endMs": 361756,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 361769,
+          "endMs": 361888,
+          "role": "narrator"
+        },
+        {
+          "text": "laughed",
+          "startMs": 361902,
+          "endMs": 362283,
+          "role": "narrator"
+        },
+        {
+          "text": "again",
+          "startMs": 362296,
+          "endMs": 362797,
+          "role": "narrator"
+        },
+        {
+          "text": "Then",
+          "startMs": 363707,
+          "endMs": 363905,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 363918,
+          "endMs": 364050,
+          "role": "narrator"
+        },
+        {
+          "text": "sat",
+          "startMs": 364063,
+          "endMs": 364340,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 364353,
+          "endMs": 364458,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 364471,
+          "endMs": 364578,
+          "role": "narrator"
+        },
+        {
+          "text": "sun",
+          "startMs": 364591,
+          "endMs": 364867,
+          "role": "narrator"
+        },
+        {
+          "text": "with",
+          "startMs": 364880,
+          "endMs": 364999,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 365012,
+          "endMs": 365158,
+          "role": "narrator"
+        },
+        {
+          "text": "staff",
+          "startMs": 365171,
+          "endMs": 365513,
+          "role": "narrator"
+        },
+        {
+          "text": "across",
+          "startMs": 365526,
+          "endMs": 365856,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 365869,
+          "endMs": 366053,
+          "role": "narrator"
+        },
+        {
+          "text": "knees",
+          "startMs": 366066,
+          "endMs": 366515,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 366832,
+          "endMs": 366950,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 366963,
+          "endMs": 367082,
+          "role": "narrator"
+        },
+        {
+          "text": "did",
+          "startMs": 367095,
+          "endMs": 367267,
+          "role": "narrator"
+        },
+        {
+          "text": "not",
+          "startMs": 367280,
+          "endMs": 367543,
+          "role": "narrator"
+        },
+        {
+          "text": "swing",
+          "startMs": 367556,
+          "endMs": 367860,
+          "role": "narrator"
+        },
+        {
+          "text": "it",
+          "startMs": 367873,
+          "endMs": 368018,
+          "role": "narrator"
+        },
+        {
+          "text": "at",
+          "startMs": 368031,
+          "endMs": 368123,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 368136,
+          "endMs": 368282,
+          "role": "narrator"
+        },
+        {
+          "text": "air",
+          "startMs": 368295,
+          "endMs": 368637,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "Grand plans built on unsold butter can smash the real jar. Keep today’s gift for today.",
+      "startChar": 4857,
+      "endChar": 4944,
+      "startMs": 369688,
+      "endMs": 376554,
+      "words": [
+        {
+          "text": "Grand",
+          "startMs": 369688,
+          "endMs": 370072,
+          "role": "moral"
+        },
+        {
+          "text": "plans",
+          "startMs": 370086,
+          "endMs": 370470,
+          "role": "moral"
+        },
+        {
+          "text": "built",
+          "startMs": 370484,
+          "endMs": 370809,
+          "role": "moral"
+        },
+        {
+          "text": "on",
+          "startMs": 370824,
+          "endMs": 370986,
+          "role": "moral"
+        },
+        {
+          "text": "unsold",
+          "startMs": 371001,
+          "endMs": 371576,
+          "role": "moral"
+        },
+        {
+          "text": "butter",
+          "startMs": 371591,
+          "endMs": 371856,
+          "role": "moral"
+        },
+        {
+          "text": "can",
+          "startMs": 371871,
+          "endMs": 372107,
+          "role": "moral"
+        },
+        {
+          "text": "smash",
+          "startMs": 372122,
+          "endMs": 372549,
+          "role": "moral"
+        },
+        {
+          "text": "the",
+          "startMs": 372564,
+          "endMs": 372683,
+          "role": "moral"
+        },
+        {
+          "text": "real",
+          "startMs": 372697,
+          "endMs": 373051,
+          "role": "moral"
+        },
+        {
+          "text": "jar",
+          "startMs": 373066,
+          "endMs": 373567,
+          "role": "moral"
+        },
+        {
+          "text": "Keep",
+          "startMs": 374594,
+          "endMs": 374858,
+          "role": "moral"
+        },
+        {
+          "text": "today’s",
+          "startMs": 374874,
+          "endMs": 375375,
+          "role": "moral"
+        },
+        {
+          "text": "gift",
+          "startMs": 375390,
+          "endMs": 375758,
+          "role": "moral"
+        },
+        {
+          "text": "for",
+          "startMs": 375773,
+          "endMs": 375905,
+          "role": "moral"
+        },
+        {
+          "text": "today",
+          "startMs": 375920,
+          "endMs": 376554,
+          "role": "moral"
+        }
+      ]
+    }
+  ]
+}

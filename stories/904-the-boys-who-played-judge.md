@@ -55,3 +55,5 @@ The boy-judge nodded. The boy who played the merchant looked uncomfortable. The 
 The Caliph watched the small court: the jar, the olives, the tasting, the earnest faces. He saw that a child at play had asked the question the grown court had not asked. He did not step out yet. He only marked the boy who had played judge, so that the true case might be heard again in the morning, with real olive-sellers and the real jar.
 
 For now the game went on under the moon. The boys tasted the olives. The jar stood open. And the night kept the secret of a Caliph in the shadows, listening while children found the truth by flavour.
+
+Moral: A child at play may ask the question the grown court never asked. Taste the olives, and the fresh fruit can tell the truth.

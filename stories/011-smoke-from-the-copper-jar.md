@@ -47,3 +47,5 @@ For a moment neither of them spoke. The waves came in and went out. The donkey, 
 Then the ifrit lifted his arms, and the last of the smoke left the jar and joined him. The copper lay open and quiet on the sand. The leaden cap lay beside it, the seal of Sulayman still stamped on the metal. The fisherman looked up, and up, and the giant looked down, and the whole bright noon seemed to hold its breath.
 
 That was how the fourth cast ended: not with fish, and not with gold, but with smoke from a copper jar, rising until it became a giant who startled the fisherman on the shore.
+
+Moral: The fourth cast may bring a sealed jar, not fish. Smoke from copper can rise until it becomes a giant.

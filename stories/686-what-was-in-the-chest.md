@@ -75,3 +75,5 @@ Khalifah gave the girl the mat and lay down near the door, with the broken chest
 Khalifah stayed awake a little while, listening to the quiet. The chest that had stirred in the dark was only wood now. The mystery had become a simple kindness: a girl had been asleep, the lock had broken, and she had woken safe.
 
 He closed his eyes. Outside, Baghdad slept. Inside, the lamp burned low, and the two of them rested until morning.
+
+Moral: A stirring chest may hide a sleeping guest, not a monster. A broken lock can still end in a simple kindness.

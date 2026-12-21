@@ -39,3 +39,5 @@ He slept under the branches. The sea made a soft sound, like a hand smoothing cl
 In the morning he climbed a low hill and looked in every direction. Water shone all around. Then, far off, he saw a speck that might be a ship. His heart lifted. He did not know yet who sailed it, or where it would take him. He only knew that the eagle had brought him to this island, and that the island had given him rest, water, and a new horizon.
 
 He went down to the shore, gathered dry wood for a signal fire if the ship came nearer, and waited in the shade. He ate a little fruit and drank from the spring. The great bird’s visit already felt like a strange dream, except that the sand still held the print of his own feet where he had landed. The young man sat quietly, safe on the island in the sea, and let the morning warm his shoulders. Whatever road came next, this hour was calm. The water shone, the leaves moved, and the eagle’s island held him gently until the next sail came near.
+
+Moral: Wait in the shade with a signal fire. A strange flight can still end in hope of a ship.

@@ -1,0 +1,6486 @@
+{
+  "image": 45,
+  "voice": "multi",
+  "rate": "-5%",
+  "durationMs": 443374,
+  "speakText": "In Baghdad there lived a young man who had promised to visit a friend on Friday, before the hour of prayer. He had been ill, and now he was well, and he wanted the visit to go smoothly. He wanted to look tidy. He had already washed, but an old woman who helped in the house said, Have your head shaved, so you will look fresh after your illness. The young man agreed. Friday mornings in Baghdad were busy, and he did not wish to arrive late. Very well, said the young man. He sent his page to the market. Bring me a barber, he said, a quiet fellow, who does not meddle, and who will not split my ears with talk. The page came back with an old barber, brown-faced and bright-eyed, carrying a bundle under his arm. The barber bowed. I see you have been unwell, he said. May your troubles fly far away. Thank you, said the young man. Now shave my head, please, and quickly. I have an appointment. The barber did not take out a razor. He took out a cloth, unfolded it, and showed an astrolabe, a round instrument of brass with seven plates. He went into the courtyard, lifted it towards the sun, and stared for a long time. Know, he said when he came back, that this Friday is a fine day for cutting hair. The stars are in a helpful mood. I can also see that you wish to meet someone, and I advise you to be careful. I sent for a shave, said the young man, not for a lecture on the sky. Ah, said the barber, but I am no ordinary barber. I know astrology, and grammar, and arithmetic, and the art of pleasant speech. I am called the Silent Man, because I talk so little. Your father loved me for my quiet ways. The young man put his hands over his ears. Shave me, or go. The barber talked on. He told how he had once served the young man’s father, and how he had waited for a lucky hour, and how he had been paid with gold and a robe. He listed his six brothers, who were all, he said, much noisier than himself. He explained that haste was a poor habit. The young man tried to send him away with a small coin. The barber refused. I will not take pay until I have served you, he said. And I will not leave a head half done. At last he lathered the young man’s head. You are vexed, he said, but I forgive you. You are young. I used to carry you to school on my shoulder. Then finish the work, said the young man. The barber sharpened the razor for so long that the young man thought the morning would end. Then he shaved one side of the head, and stopped. Haste is a poor guide, said the barber, holding the razor in the air. Patience is better. This hand has rested on the heads of kings and judges. A barber is the pearl of all crafts, because the heads of kings come under his hand. Please stop talking, said the young man. I think you are in a hurry, said the barber. Why? Yes, I am in a hurry, said the young man. That is all you need to know. The barber put down the razor, took up the astrolabe again, and went out into the sun. He stood there until the young man’s half-shaved head grew cool. Then he came back and counted on his fingers. Three hours remain until prayer, he said. Exactly three. I do not guess. Hold your tongue, said the young man, and finish. The barber shaved a little more, and stopped again. Tell me why you hurry. Your father never did anything without my advice. The young man saw that the day was slipping. I am going to a party at a friend’s house, he said. If you finish quickly, you may have the food in my kitchen for your own guests. The barber’s eyes lit up. A blessed day! I had forgotten to cook for my friends. What food have you? The young man named dishes, and chickens, and a roast. The barber asked to see them. Servants brought the food. The barber looked it over, and asked for drinks, and then said, There are still the perfumes. A box was brought, full of nadd and aloes-wood and ambergris and musk. The barber laid down the astrolabe. He left the young man’s head half shaved, one side neat and one side still waiting. He sat on the floor and opened the box. He lifted each bottle. He sniffed. He held a lump of aloes to the light. He turned the musk over as if it were a jewel. This is fine, he said. This is finer. This I must smell twice. A barber should know perfumes, because a well-shaved head deserves a pleasant scent. The young man sat with soap on one side of his head and hair on the other, watching the barber examine every bottle. A fly buzzed at the window. The page stood in the doorway, trying not to laugh. The morning moved. The friend waited. The barber talked, and sniffed, and talked again, and the razor lay forgotten on the cloth. Each cork made a small pop. Each scent filled the room: sharp, sweet, smoky, and strange. Finish my head, said the young man. He touched the shaved side, then the unshaved side, and sighed. In a moment, said the barber, opening another bottle. First I must be sure these perfumes are worthy of you. A guest should arrive tidy, and a tidy head should smell of something better than soap. So the young man waited, half shaved, while the barber who would not stop talking sat among the open bottles and enjoyed every scent, as if a Friday visit could wait forever on a cork and a story. A Friday visit can wait forever if the talk never stops. A tidy head is no use if the guest never leaves the bottles.",
+  "roles": {
+    "moral": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-15%",
+      "pitch": "-30Hz"
+    },
+    "narrator": {
+      "voice": "en-GB-SoniaNeural",
+      "rate": "-5%",
+      "pitch": "+0Hz"
+    },
+    "oldwoman045": {
+      "voice": "en-GB-SoniaNeural",
+      "rate": "-5%",
+      "pitch": "-2Hz"
+    },
+    "silentman": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-5%",
+      "pitch": "-4Hz"
+    },
+    "youngman045": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-5%",
+      "pitch": "+2Hz"
+    }
+  },
+  "paragraphs": [
+    {
+      "text": "In Baghdad there lived a young man who had promised to visit a friend on Friday, before the hour of prayer. He had been ill, and now he was well, and he wanted the visit to go smoothly. He wanted to look tidy. He had already washed, but an old woman who helped in the house said, “Have your head shaved, so you will look fresh after your illness.” The young man agreed. Friday mornings in Baghdad were busy, and he did not wish to arrive late.",
+      "startChar": 0,
+      "endChar": 441,
+      "startMs": 102,
+      "endMs": 31496,
+      "words": [
+        {
+          "text": "In",
+          "startMs": 102,
+          "endMs": 300,
+          "role": "narrator"
+        },
+        {
+          "text": "Baghdad",
+          "startMs": 313,
+          "endMs": 800,
+          "role": "narrator"
+        },
+        {
+          "text": "there",
+          "startMs": 814,
+          "endMs": 932,
+          "role": "narrator"
+        },
+        {
+          "text": "lived",
+          "startMs": 945,
+          "endMs": 1208,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 1222,
+          "endMs": 1274,
+          "role": "narrator"
+        },
+        {
+          "text": "young",
+          "startMs": 1287,
+          "endMs": 1591,
+          "role": "narrator"
+        },
+        {
+          "text": "man",
+          "startMs": 1604,
+          "endMs": 1894,
+          "role": "narrator"
+        },
+        {
+          "text": "who",
+          "startMs": 1907,
+          "endMs": 2038,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 2052,
+          "endMs": 2223,
+          "role": "narrator"
+        },
+        {
+          "text": "promised",
+          "startMs": 2236,
+          "endMs": 2684,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 2697,
+          "endMs": 2816,
+          "role": "narrator"
+        },
+        {
+          "text": "visit",
+          "startMs": 2829,
+          "endMs": 3145,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 3158,
+          "endMs": 3225,
+          "role": "narrator"
+        },
+        {
+          "text": "friend",
+          "startMs": 3238,
+          "endMs": 3606,
+          "role": "narrator"
+        },
+        {
+          "text": "on",
+          "startMs": 3619,
+          "endMs": 3764,
+          "role": "narrator"
+        },
+        {
+          "text": "Friday",
+          "startMs": 3777,
+          "endMs": 4410,
+          "role": "narrator"
+        },
+        {
+          "text": "before",
+          "startMs": 4686,
+          "endMs": 5042,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 5056,
+          "endMs": 5213,
+          "role": "narrator"
+        },
+        {
+          "text": "hour",
+          "startMs": 5227,
+          "endMs": 5437,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 5450,
+          "endMs": 5556,
+          "role": "narrator"
+        },
+        {
+          "text": "prayer",
+          "startMs": 5569,
+          "endMs": 6135,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 7060,
+          "endMs": 7231,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 7244,
+          "endMs": 7389,
+          "role": "narrator"
+        },
+        {
+          "text": "been",
+          "startMs": 7402,
+          "endMs": 7560,
+          "role": "narrator"
+        },
+        {
+          "text": "ill",
+          "startMs": 7573,
+          "endMs": 7877,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 8140,
+          "endMs": 8285,
+          "role": "narrator"
+        },
+        {
+          "text": "now",
+          "startMs": 8298,
+          "endMs": 8535,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 8548,
+          "endMs": 8694,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 8707,
+          "endMs": 8878,
+          "role": "narrator"
+        },
+        {
+          "text": "well",
+          "startMs": 8891,
+          "endMs": 9259,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 9524,
+          "endMs": 9642,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 9655,
+          "endMs": 9774,
+          "role": "narrator"
+        },
+        {
+          "text": "wanted",
+          "startMs": 9787,
+          "endMs": 10168,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 10182,
+          "endMs": 10287,
+          "role": "narrator"
+        },
+        {
+          "text": "visit",
+          "startMs": 10300,
+          "endMs": 10683,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 10696,
+          "endMs": 10801,
+          "role": "narrator"
+        },
+        {
+          "text": "go",
+          "startMs": 10814,
+          "endMs": 11025,
+          "role": "narrator"
+        },
+        {
+          "text": "smoothly",
+          "startMs": 11038,
+          "endMs": 11697,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 12606,
+          "endMs": 12764,
+          "role": "narrator"
+        },
+        {
+          "text": "wanted",
+          "startMs": 12777,
+          "endMs": 13132,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 13146,
+          "endMs": 13251,
+          "role": "narrator"
+        },
+        {
+          "text": "look",
+          "startMs": 13265,
+          "endMs": 13501,
+          "role": "narrator"
+        },
+        {
+          "text": "tidy",
+          "startMs": 13515,
+          "endMs": 14068,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 14977,
+          "endMs": 15148,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 15161,
+          "endMs": 15332,
+          "role": "narrator"
+        },
+        {
+          "text": "already",
+          "startMs": 15345,
+          "endMs": 15766,
+          "role": "narrator"
+        },
+        {
+          "text": "washed",
+          "startMs": 15780,
+          "endMs": 16307,
+          "role": "narrator"
+        },
+        {
+          "text": "but",
+          "startMs": 16610,
+          "endMs": 16782,
+          "role": "narrator"
+        },
+        {
+          "text": "an",
+          "startMs": 16795,
+          "endMs": 16926,
+          "role": "narrator"
+        },
+        {
+          "text": "old",
+          "startMs": 16940,
+          "endMs": 17203,
+          "role": "narrator"
+        },
+        {
+          "text": "woman",
+          "startMs": 17216,
+          "endMs": 17584,
+          "role": "narrator"
+        },
+        {
+          "text": "who",
+          "startMs": 17597,
+          "endMs": 17743,
+          "role": "narrator"
+        },
+        {
+          "text": "helped",
+          "startMs": 17756,
+          "endMs": 18072,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 18085,
+          "endMs": 18177,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 18191,
+          "endMs": 18256,
+          "role": "narrator"
+        },
+        {
+          "text": "house",
+          "startMs": 18270,
+          "endMs": 18613,
+          "role": "narrator"
+        },
+        {
+          "text": "said",
+          "startMs": 18626,
+          "endMs": 19021,
+          "role": "narrator"
+        },
+        {
+          "text": "Have",
+          "startMs": 20044,
+          "endMs": 20229,
+          "role": "oldwoman045"
+        },
+        {
+          "text": "your",
+          "startMs": 20243,
+          "endMs": 20375,
+          "role": "oldwoman045"
+        },
+        {
+          "text": "head",
+          "startMs": 20388,
+          "endMs": 20652,
+          "role": "oldwoman045"
+        },
+        {
+          "text": "shaved",
+          "startMs": 20666,
+          "endMs": 21182,
+          "role": "oldwoman045"
+        },
+        {
+          "text": "so",
+          "startMs": 21393,
+          "endMs": 21592,
+          "role": "oldwoman045"
+        },
+        {
+          "text": "you",
+          "startMs": 21605,
+          "endMs": 21736,
+          "role": "oldwoman045"
+        },
+        {
+          "text": "will",
+          "startMs": 21751,
+          "endMs": 21869,
+          "role": "oldwoman045"
+        },
+        {
+          "text": "look",
+          "startMs": 21882,
+          "endMs": 22107,
+          "role": "oldwoman045"
+        },
+        {
+          "text": "fresh",
+          "startMs": 22120,
+          "endMs": 22490,
+          "role": "oldwoman045"
+        },
+        {
+          "text": "after",
+          "startMs": 22504,
+          "endMs": 22834,
+          "role": "oldwoman045"
+        },
+        {
+          "text": "your",
+          "startMs": 22848,
+          "endMs": 23006,
+          "role": "oldwoman045"
+        },
+        {
+          "text": "illness",
+          "startMs": 23020,
+          "endMs": 23667,
+          "role": "oldwoman045"
+        },
+        {
+          "text": "The",
+          "startMs": 24698,
+          "endMs": 24831,
+          "role": "narrator"
+        },
+        {
+          "text": "young",
+          "startMs": 24844,
+          "endMs": 25161,
+          "role": "narrator"
+        },
+        {
+          "text": "man",
+          "startMs": 25174,
+          "endMs": 25424,
+          "role": "narrator"
+        },
+        {
+          "text": "agreed",
+          "startMs": 25437,
+          "endMs": 25992,
+          "role": "narrator"
+        },
+        {
+          "text": "Friday",
+          "startMs": 26904,
+          "endMs": 27406,
+          "role": "narrator"
+        },
+        {
+          "text": "mornings",
+          "startMs": 27419,
+          "endMs": 27907,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 27920,
+          "endMs": 28066,
+          "role": "narrator"
+        },
+        {
+          "text": "Baghdad",
+          "startMs": 28079,
+          "endMs": 28620,
+          "role": "narrator"
+        },
+        {
+          "text": "were",
+          "startMs": 28633,
+          "endMs": 28739,
+          "role": "narrator"
+        },
+        {
+          "text": "busy",
+          "startMs": 28752,
+          "endMs": 29214,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 29504,
+          "endMs": 29623,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 29636,
+          "endMs": 29755,
+          "role": "narrator"
+        },
+        {
+          "text": "did",
+          "startMs": 29768,
+          "endMs": 29939,
+          "role": "narrator"
+        },
+        {
+          "text": "not",
+          "startMs": 29953,
+          "endMs": 30217,
+          "role": "narrator"
+        },
+        {
+          "text": "wish",
+          "startMs": 30230,
+          "endMs": 30481,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 30494,
+          "endMs": 30612,
+          "role": "narrator"
+        },
+        {
+          "text": "arrive",
+          "startMs": 30626,
+          "endMs": 31008,
+          "role": "narrator"
+        },
+        {
+          "text": "late",
+          "startMs": 31021,
+          "endMs": 31496,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "“Very well,” said the young man. He sent his page to the market. “Bring me a barber,” he said, “a quiet fellow, who does not meddle, and who will not split my ears with talk.”",
+      "startChar": 442,
+      "endChar": 611,
+      "startMs": 32521,
+      "endMs": 48007,
+      "words": [
+        {
+          "text": "Very",
+          "startMs": 32521,
+          "endMs": 32854,
+          "role": "youngman045"
+        },
+        {
+          "text": "well",
+          "startMs": 32867,
+          "endMs": 33280,
+          "role": "youngman045"
+        },
+        {
+          "text": "said",
+          "startMs": 34414,
+          "endMs": 34745,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 34758,
+          "endMs": 34850,
+          "role": "narrator"
+        },
+        {
+          "text": "young",
+          "startMs": 34864,
+          "endMs": 35181,
+          "role": "narrator"
+        },
+        {
+          "text": "man",
+          "startMs": 35194,
+          "endMs": 35644,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 36558,
+          "endMs": 36703,
+          "role": "narrator"
+        },
+        {
+          "text": "sent",
+          "startMs": 36716,
+          "endMs": 37034,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 37047,
+          "endMs": 37219,
+          "role": "narrator"
+        },
+        {
+          "text": "page",
+          "startMs": 37232,
+          "endMs": 37576,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 37589,
+          "endMs": 37695,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 37708,
+          "endMs": 37800,
+          "role": "narrator"
+        },
+        {
+          "text": "market",
+          "startMs": 37813,
+          "endMs": 38448,
+          "role": "narrator"
+        },
+        {
+          "text": "Bring",
+          "startMs": 39477,
+          "endMs": 39704,
+          "role": "youngman045"
+        },
+        {
+          "text": "me",
+          "startMs": 39717,
+          "endMs": 39850,
+          "role": "youngman045"
+        },
+        {
+          "text": "a",
+          "startMs": 39863,
+          "endMs": 39929,
+          "role": "youngman045"
+        },
+        {
+          "text": "barber",
+          "startMs": 39943,
+          "endMs": 40462,
+          "role": "youngman045"
+        },
+        {
+          "text": "he",
+          "startMs": 41491,
+          "endMs": 41651,
+          "role": "narrator"
+        },
+        {
+          "text": "said",
+          "startMs": 41664,
+          "endMs": 42090,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 43384,
+          "endMs": 43464,
+          "role": "youngman045"
+        },
+        {
+          "text": "quiet",
+          "startMs": 43477,
+          "endMs": 43860,
+          "role": "youngman045"
+        },
+        {
+          "text": "fellow",
+          "startMs": 43873,
+          "endMs": 44270,
+          "role": "youngman045"
+        },
+        {
+          "text": "who",
+          "startMs": 44587,
+          "endMs": 44692,
+          "role": "youngman045"
+        },
+        {
+          "text": "does",
+          "startMs": 44706,
+          "endMs": 44903,
+          "role": "youngman045"
+        },
+        {
+          "text": "not",
+          "startMs": 44916,
+          "endMs": 45167,
+          "role": "youngman045"
+        },
+        {
+          "text": "meddle",
+          "startMs": 45181,
+          "endMs": 45538,
+          "role": "youngman045"
+        },
+        {
+          "text": "and",
+          "startMs": 45722,
+          "endMs": 45802,
+          "role": "youngman045"
+        },
+        {
+          "text": "who",
+          "startMs": 45815,
+          "endMs": 45973,
+          "role": "youngman045"
+        },
+        {
+          "text": "will",
+          "startMs": 45987,
+          "endMs": 46185,
+          "role": "youngman045"
+        },
+        {
+          "text": "not",
+          "startMs": 46198,
+          "endMs": 46409,
+          "role": "youngman045"
+        },
+        {
+          "text": "split",
+          "startMs": 46422,
+          "endMs": 46752,
+          "role": "youngman045"
+        },
+        {
+          "text": "my",
+          "startMs": 46767,
+          "endMs": 46951,
+          "role": "youngman045"
+        },
+        {
+          "text": "ears",
+          "startMs": 46964,
+          "endMs": 47321,
+          "role": "youngman045"
+        },
+        {
+          "text": "with",
+          "startMs": 47334,
+          "endMs": 47505,
+          "role": "youngman045"
+        },
+        {
+          "text": "talk",
+          "startMs": 47519,
+          "endMs": 48007,
+          "role": "youngman045"
+        }
+      ]
+    },
+    {
+      "text": "The page came back with an old barber, brown-faced and bright-eyed, carrying a bundle under his arm. The barber bowed. “I see you have been unwell,” he said. “May your troubles fly far away.”",
+      "startChar": 612,
+      "endChar": 799,
+      "startMs": 49046,
+      "endMs": 64855,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 49046,
+          "endMs": 49179,
+          "role": "narrator"
+        },
+        {
+          "text": "page",
+          "startMs": 49192,
+          "endMs": 49534,
+          "role": "narrator"
+        },
+        {
+          "text": "came",
+          "startMs": 49547,
+          "endMs": 49785,
+          "role": "narrator"
+        },
+        {
+          "text": "back",
+          "startMs": 49798,
+          "endMs": 50102,
+          "role": "narrator"
+        },
+        {
+          "text": "with",
+          "startMs": 50115,
+          "endMs": 50246,
+          "role": "narrator"
+        },
+        {
+          "text": "an",
+          "startMs": 50260,
+          "endMs": 50391,
+          "role": "narrator"
+        },
+        {
+          "text": "old",
+          "startMs": 50404,
+          "endMs": 50655,
+          "role": "narrator"
+        },
+        {
+          "text": "barber",
+          "startMs": 50669,
+          "endMs": 51117,
+          "role": "narrator"
+        },
+        {
+          "text": "brown-faced",
+          "startMs": 51434,
+          "endMs": 52251,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 52330,
+          "endMs": 52462,
+          "role": "narrator"
+        },
+        {
+          "text": "bright-eyed",
+          "startMs": 52475,
+          "endMs": 53148,
+          "role": "narrator"
+        },
+        {
+          "text": "carrying",
+          "startMs": 53399,
+          "endMs": 53913,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 53927,
+          "endMs": 54005,
+          "role": "narrator"
+        },
+        {
+          "text": "bundle",
+          "startMs": 54019,
+          "endMs": 54493,
+          "role": "narrator"
+        },
+        {
+          "text": "under",
+          "startMs": 54507,
+          "endMs": 54744,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 54758,
+          "endMs": 54955,
+          "role": "narrator"
+        },
+        {
+          "text": "arm",
+          "startMs": 54968,
+          "endMs": 55390,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 56303,
+          "endMs": 56462,
+          "role": "narrator"
+        },
+        {
+          "text": "barber",
+          "startMs": 56475,
+          "endMs": 56844,
+          "role": "narrator"
+        },
+        {
+          "text": "bowed",
+          "startMs": 56857,
+          "endMs": 57345,
+          "role": "narrator"
+        },
+        {
+          "text": "I",
+          "startMs": 58357,
+          "endMs": 58490,
+          "role": "silentman"
+        },
+        {
+          "text": "see",
+          "startMs": 58503,
+          "endMs": 58742,
+          "role": "silentman"
+        },
+        {
+          "text": "you",
+          "startMs": 58755,
+          "endMs": 58902,
+          "role": "silentman"
+        },
+        {
+          "text": "have",
+          "startMs": 58915,
+          "endMs": 59061,
+          "role": "silentman"
+        },
+        {
+          "text": "been",
+          "startMs": 59074,
+          "endMs": 59234,
+          "role": "silentman"
+        },
+        {
+          "text": "unwell",
+          "startMs": 59247,
+          "endMs": 59804,
+          "role": "silentman"
+        },
+        {
+          "text": "he",
+          "startMs": 60827,
+          "endMs": 60987,
+          "role": "narrator"
+        },
+        {
+          "text": "said",
+          "startMs": 61000,
+          "endMs": 61426,
+          "role": "narrator"
+        },
+        {
+          "text": "May",
+          "startMs": 62721,
+          "endMs": 62959,
+          "role": "silentman"
+        },
+        {
+          "text": "your",
+          "startMs": 62972,
+          "endMs": 63185,
+          "role": "silentman"
+        },
+        {
+          "text": "troubles",
+          "startMs": 63198,
+          "endMs": 63661,
+          "role": "silentman"
+        },
+        {
+          "text": "fly",
+          "startMs": 63675,
+          "endMs": 64020,
+          "role": "silentman"
+        },
+        {
+          "text": "far",
+          "startMs": 64033,
+          "endMs": 64337,
+          "role": "silentman"
+        },
+        {
+          "text": "away",
+          "startMs": 64351,
+          "endMs": 64855,
+          "role": "silentman"
+        }
+      ]
+    },
+    {
+      "text": "“Thank you,” said the young man. “Now shave my head, please, and quickly. I have an appointment.”",
+      "startChar": 800,
+      "endChar": 893,
+      "startMs": 65887,
+      "endMs": 74776,
+      "words": [
+        {
+          "text": "Thank",
+          "startMs": 65887,
+          "endMs": 66153,
+          "role": "youngman045"
+        },
+        {
+          "text": "you",
+          "startMs": 66166,
+          "endMs": 66460,
+          "role": "youngman045"
+        },
+        {
+          "text": "said",
+          "startMs": 67781,
+          "endMs": 68113,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 68126,
+          "endMs": 68219,
+          "role": "narrator"
+        },
+        {
+          "text": "young",
+          "startMs": 68233,
+          "endMs": 68551,
+          "role": "narrator"
+        },
+        {
+          "text": "man",
+          "startMs": 68565,
+          "endMs": 69017,
+          "role": "narrator"
+        },
+        {
+          "text": "Now",
+          "startMs": 70058,
+          "endMs": 70322,
+          "role": "youngman045"
+        },
+        {
+          "text": "shave",
+          "startMs": 70335,
+          "endMs": 70719,
+          "role": "youngman045"
+        },
+        {
+          "text": "my",
+          "startMs": 70732,
+          "endMs": 70931,
+          "role": "youngman045"
+        },
+        {
+          "text": "head",
+          "startMs": 70944,
+          "endMs": 71274,
+          "role": "youngman045"
+        },
+        {
+          "text": "please",
+          "startMs": 71485,
+          "endMs": 71894,
+          "role": "youngman045"
+        },
+        {
+          "text": "and",
+          "startMs": 72106,
+          "endMs": 72225,
+          "role": "youngman045"
+        },
+        {
+          "text": "quickly",
+          "startMs": 72238,
+          "endMs": 72727,
+          "role": "youngman045"
+        },
+        {
+          "text": "I",
+          "startMs": 73654,
+          "endMs": 73760,
+          "role": "youngman045"
+        },
+        {
+          "text": "have",
+          "startMs": 73773,
+          "endMs": 73957,
+          "role": "youngman045"
+        },
+        {
+          "text": "an",
+          "startMs": 73971,
+          "endMs": 74050,
+          "role": "youngman045"
+        },
+        {
+          "text": "appointment",
+          "startMs": 74064,
+          "endMs": 74776,
+          "role": "youngman045"
+        }
+      ]
+    },
+    {
+      "text": "The barber did not take out a razor. He took out a cloth, unfolded it, and showed an astrolabe, a round instrument of brass with seven plates. He went into the courtyard, lifted it towards the sun, and stared for a long time.",
+      "startChar": 894,
+      "endChar": 1119,
+      "startMs": 75816,
+      "endMs": 91879,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 75816,
+          "endMs": 75961,
+          "role": "narrator"
+        },
+        {
+          "text": "barber",
+          "startMs": 75974,
+          "endMs": 76409,
+          "role": "narrator"
+        },
+        {
+          "text": "did",
+          "startMs": 76422,
+          "endMs": 76607,
+          "role": "narrator"
+        },
+        {
+          "text": "not",
+          "startMs": 76620,
+          "endMs": 76884,
+          "role": "narrator"
+        },
+        {
+          "text": "take",
+          "startMs": 76897,
+          "endMs": 77187,
+          "role": "narrator"
+        },
+        {
+          "text": "out",
+          "startMs": 77200,
+          "endMs": 77384,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 77397,
+          "endMs": 77463,
+          "role": "narrator"
+        },
+        {
+          "text": "razor",
+          "startMs": 77476,
+          "endMs": 78043,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 78968,
+          "endMs": 79139,
+          "role": "narrator"
+        },
+        {
+          "text": "took",
+          "startMs": 79152,
+          "endMs": 79376,
+          "role": "narrator"
+        },
+        {
+          "text": "out",
+          "startMs": 79390,
+          "endMs": 79587,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 79600,
+          "endMs": 79666,
+          "role": "narrator"
+        },
+        {
+          "text": "cloth",
+          "startMs": 79679,
+          "endMs": 80167,
+          "role": "narrator"
+        },
+        {
+          "text": "unfolded",
+          "startMs": 80312,
+          "endMs": 80944,
+          "role": "narrator"
+        },
+        {
+          "text": "it",
+          "startMs": 80957,
+          "endMs": 81234,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 81484,
+          "endMs": 81629,
+          "role": "narrator"
+        },
+        {
+          "text": "showed",
+          "startMs": 81643,
+          "endMs": 81971,
+          "role": "narrator"
+        },
+        {
+          "text": "an",
+          "startMs": 81985,
+          "endMs": 82090,
+          "role": "narrator"
+        },
+        {
+          "text": "astrolabe",
+          "startMs": 82103,
+          "endMs": 82762,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 83038,
+          "endMs": 83091,
+          "role": "narrator"
+        },
+        {
+          "text": "round",
+          "startMs": 83105,
+          "endMs": 83473,
+          "role": "narrator"
+        },
+        {
+          "text": "instrument",
+          "startMs": 83487,
+          "endMs": 84027,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 84040,
+          "endMs": 84172,
+          "role": "narrator"
+        },
+        {
+          "text": "brass",
+          "startMs": 84185,
+          "endMs": 84606,
+          "role": "narrator"
+        },
+        {
+          "text": "with",
+          "startMs": 84619,
+          "endMs": 84818,
+          "role": "narrator"
+        },
+        {
+          "text": "seven",
+          "startMs": 84831,
+          "endMs": 85239,
+          "role": "narrator"
+        },
+        {
+          "text": "plates",
+          "startMs": 85252,
+          "endMs": 85858,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 86767,
+          "endMs": 86899,
+          "role": "narrator"
+        },
+        {
+          "text": "went",
+          "startMs": 86912,
+          "endMs": 87189,
+          "role": "narrator"
+        },
+        {
+          "text": "into",
+          "startMs": 87202,
+          "endMs": 87452,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 87465,
+          "endMs": 87557,
+          "role": "narrator"
+        },
+        {
+          "text": "courtyard",
+          "startMs": 87571,
+          "endMs": 88203,
+          "role": "narrator"
+        },
+        {
+          "text": "lifted",
+          "startMs": 88427,
+          "endMs": 88823,
+          "role": "narrator"
+        },
+        {
+          "text": "it",
+          "startMs": 88836,
+          "endMs": 88967,
+          "role": "narrator"
+        },
+        {
+          "text": "towards",
+          "startMs": 88981,
+          "endMs": 89429,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 89442,
+          "endMs": 89560,
+          "role": "narrator"
+        },
+        {
+          "text": "sun",
+          "startMs": 89574,
+          "endMs": 89995,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 90233,
+          "endMs": 90364,
+          "role": "narrator"
+        },
+        {
+          "text": "stared",
+          "startMs": 90377,
+          "endMs": 90851,
+          "role": "narrator"
+        },
+        {
+          "text": "for",
+          "startMs": 90865,
+          "endMs": 91010,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 91023,
+          "endMs": 91089,
+          "role": "narrator"
+        },
+        {
+          "text": "long",
+          "startMs": 91102,
+          "endMs": 91378,
+          "role": "narrator"
+        },
+        {
+          "text": "time",
+          "startMs": 91391,
+          "endMs": 91879,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "“Know,” he said when he came back, “that this Friday is a fine day for cutting hair. The stars are in a helpful mood. I can also see that you wish to meet someone, and I advise you to be careful.”",
+      "startChar": 1120,
+      "endChar": 1312,
+      "startMs": 92903,
+      "endMs": 107720,
+      "words": [
+        {
+          "text": "Know",
+          "startMs": 92903,
+          "endMs": 93262,
+          "role": "silentman"
+        },
+        {
+          "text": "he",
+          "startMs": 94797,
+          "endMs": 94969,
+          "role": "narrator"
+        },
+        {
+          "text": "said",
+          "startMs": 94982,
+          "endMs": 95275,
+          "role": "narrator"
+        },
+        {
+          "text": "when",
+          "startMs": 95288,
+          "endMs": 95447,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 95460,
+          "endMs": 95594,
+          "role": "narrator"
+        },
+        {
+          "text": "came",
+          "startMs": 95607,
+          "endMs": 95898,
+          "role": "narrator"
+        },
+        {
+          "text": "back",
+          "startMs": 95911,
+          "endMs": 96389,
+          "role": "narrator"
+        },
+        {
+          "text": "that",
+          "startMs": 97434,
+          "endMs": 97633,
+          "role": "silentman"
+        },
+        {
+          "text": "this",
+          "startMs": 97646,
+          "endMs": 97843,
+          "role": "silentman"
+        },
+        {
+          "text": "Friday",
+          "startMs": 97856,
+          "endMs": 98370,
+          "role": "silentman"
+        },
+        {
+          "text": "is",
+          "startMs": 98384,
+          "endMs": 98541,
+          "role": "silentman"
+        },
+        {
+          "text": "a",
+          "startMs": 98555,
+          "endMs": 98621,
+          "role": "silentman"
+        },
+        {
+          "text": "fine",
+          "startMs": 98635,
+          "endMs": 98990,
+          "role": "silentman"
+        },
+        {
+          "text": "day",
+          "startMs": 99003,
+          "endMs": 99228,
+          "role": "silentman"
+        },
+        {
+          "text": "for",
+          "startMs": 99241,
+          "endMs": 99372,
+          "role": "silentman"
+        },
+        {
+          "text": "cutting",
+          "startMs": 99386,
+          "endMs": 99768,
+          "role": "silentman"
+        },
+        {
+          "text": "hair",
+          "startMs": 99781,
+          "endMs": 100137,
+          "role": "silentman"
+        },
+        {
+          "text": "The",
+          "startMs": 101049,
+          "endMs": 101195,
+          "role": "silentman"
+        },
+        {
+          "text": "stars",
+          "startMs": 101208,
+          "endMs": 101668,
+          "role": "silentman"
+        },
+        {
+          "text": "are",
+          "startMs": 101682,
+          "endMs": 101827,
+          "role": "silentman"
+        },
+        {
+          "text": "in",
+          "startMs": 101841,
+          "endMs": 101972,
+          "role": "silentman"
+        },
+        {
+          "text": "a",
+          "startMs": 101985,
+          "endMs": 102012,
+          "role": "silentman"
+        },
+        {
+          "text": "helpful",
+          "startMs": 102025,
+          "endMs": 102565,
+          "role": "silentman"
+        },
+        {
+          "text": "mood",
+          "startMs": 102578,
+          "endMs": 103053,
+          "role": "silentman"
+        },
+        {
+          "text": "I",
+          "startMs": 103963,
+          "endMs": 104055,
+          "role": "silentman"
+        },
+        {
+          "text": "can",
+          "startMs": 104068,
+          "endMs": 104239,
+          "role": "silentman"
+        },
+        {
+          "text": "also",
+          "startMs": 104252,
+          "endMs": 104569,
+          "role": "silentman"
+        },
+        {
+          "text": "see",
+          "startMs": 104582,
+          "endMs": 104807,
+          "role": "silentman"
+        },
+        {
+          "text": "that",
+          "startMs": 104820,
+          "endMs": 104952,
+          "role": "silentman"
+        },
+        {
+          "text": "you",
+          "startMs": 104965,
+          "endMs": 105057,
+          "role": "silentman"
+        },
+        {
+          "text": "wish",
+          "startMs": 105070,
+          "endMs": 105281,
+          "role": "silentman"
+        },
+        {
+          "text": "to",
+          "startMs": 105294,
+          "endMs": 105387,
+          "role": "silentman"
+        },
+        {
+          "text": "meet",
+          "startMs": 105400,
+          "endMs": 105624,
+          "role": "silentman"
+        },
+        {
+          "text": "someone",
+          "startMs": 105637,
+          "endMs": 106046,
+          "role": "silentman"
+        },
+        {
+          "text": "and",
+          "startMs": 106256,
+          "endMs": 106335,
+          "role": "silentman"
+        },
+        {
+          "text": "I",
+          "startMs": 106350,
+          "endMs": 106455,
+          "role": "silentman"
+        },
+        {
+          "text": "advise",
+          "startMs": 106468,
+          "endMs": 106849,
+          "role": "silentman"
+        },
+        {
+          "text": "you",
+          "startMs": 106864,
+          "endMs": 106943,
+          "role": "silentman"
+        },
+        {
+          "text": "to",
+          "startMs": 106956,
+          "endMs": 107035,
+          "role": "silentman"
+        },
+        {
+          "text": "be",
+          "startMs": 107048,
+          "endMs": 107166,
+          "role": "silentman"
+        },
+        {
+          "text": "careful",
+          "startMs": 107179,
+          "endMs": 107720,
+          "role": "silentman"
+        }
+      ]
+    },
+    {
+      "text": "“I sent for a shave,” said the young man, “not for a lecture on the sky.”",
+      "startChar": 1313,
+      "endChar": 1382,
+      "startMs": 108761,
+      "endMs": 115059,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 108761,
+          "endMs": 108881,
+          "role": "youngman045"
+        },
+        {
+          "text": "sent",
+          "startMs": 108894,
+          "endMs": 109173,
+          "role": "youngman045"
+        },
+        {
+          "text": "for",
+          "startMs": 109186,
+          "endMs": 109333,
+          "role": "youngman045"
+        },
+        {
+          "text": "a",
+          "startMs": 109346,
+          "endMs": 109399,
+          "role": "youngman045"
+        },
+        {
+          "text": "shave",
+          "startMs": 109412,
+          "endMs": 109997,
+          "role": "youngman045"
+        },
+        {
+          "text": "said",
+          "startMs": 111039,
+          "endMs": 111358,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 111371,
+          "endMs": 111464,
+          "role": "narrator"
+        },
+        {
+          "text": "young",
+          "startMs": 111477,
+          "endMs": 111783,
+          "role": "narrator"
+        },
+        {
+          "text": "man",
+          "startMs": 111796,
+          "endMs": 112235,
+          "role": "narrator"
+        },
+        {
+          "text": "not",
+          "startMs": 113269,
+          "endMs": 113547,
+          "role": "youngman045"
+        },
+        {
+          "text": "for",
+          "startMs": 113561,
+          "endMs": 113706,
+          "role": "youngman045"
+        },
+        {
+          "text": "a",
+          "startMs": 113720,
+          "endMs": 113773,
+          "role": "youngman045"
+        },
+        {
+          "text": "lecture",
+          "startMs": 113786,
+          "endMs": 114197,
+          "role": "youngman045"
+        },
+        {
+          "text": "on",
+          "startMs": 114210,
+          "endMs": 114356,
+          "role": "youngman045"
+        },
+        {
+          "text": "the",
+          "startMs": 114369,
+          "endMs": 114462,
+          "role": "youngman045"
+        },
+        {
+          "text": "sky",
+          "startMs": 114476,
+          "endMs": 115059,
+          "role": "youngman045"
+        }
+      ]
+    },
+    {
+      "text": "“Ah,” said the barber, “but I am no ordinary barber. I know astrology, and grammar, and arithmetic, and the art of pleasant speech. I am called the Silent Man, because I talk so little. Your father loved me for my quiet ways.”",
+      "startChar": 1383,
+      "endChar": 1605,
+      "startMs": 116099,
+      "endMs": 134324,
+      "words": [
+        {
+          "text": "Ah",
+          "startMs": 116099,
+          "endMs": 116445,
+          "role": "silentman"
+        },
+        {
+          "text": "said",
+          "startMs": 117993,
+          "endMs": 118272,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 118286,
+          "endMs": 118393,
+          "role": "narrator"
+        },
+        {
+          "text": "barber",
+          "startMs": 118406,
+          "endMs": 118925,
+          "role": "narrator"
+        },
+        {
+          "text": "but",
+          "startMs": 119958,
+          "endMs": 120090,
+          "role": "silentman"
+        },
+        {
+          "text": "I",
+          "startMs": 120103,
+          "endMs": 120249,
+          "role": "silentman"
+        },
+        {
+          "text": "am",
+          "startMs": 120262,
+          "endMs": 120433,
+          "role": "silentman"
+        },
+        {
+          "text": "no",
+          "startMs": 120446,
+          "endMs": 120683,
+          "role": "silentman"
+        },
+        {
+          "text": "ordinary",
+          "startMs": 120696,
+          "endMs": 121236,
+          "role": "silentman"
+        },
+        {
+          "text": "barber",
+          "startMs": 121250,
+          "endMs": 121790,
+          "role": "silentman"
+        },
+        {
+          "text": "I",
+          "startMs": 122715,
+          "endMs": 122833,
+          "role": "silentman"
+        },
+        {
+          "text": "know",
+          "startMs": 122846,
+          "endMs": 123045,
+          "role": "silentman"
+        },
+        {
+          "text": "astrology",
+          "startMs": 123058,
+          "endMs": 123704,
+          "role": "silentman"
+        },
+        {
+          "text": "and",
+          "startMs": 123875,
+          "endMs": 123980,
+          "role": "silentman"
+        },
+        {
+          "text": "grammar",
+          "startMs": 123993,
+          "endMs": 124428,
+          "role": "silentman"
+        },
+        {
+          "text": "and",
+          "startMs": 124599,
+          "endMs": 124718,
+          "role": "silentman"
+        },
+        {
+          "text": "arithmetic",
+          "startMs": 124731,
+          "endMs": 125390,
+          "role": "silentman"
+        },
+        {
+          "text": "and",
+          "startMs": 125614,
+          "endMs": 125692,
+          "role": "silentman"
+        },
+        {
+          "text": "the",
+          "startMs": 125706,
+          "endMs": 125838,
+          "role": "silentman"
+        },
+        {
+          "text": "art",
+          "startMs": 125851,
+          "endMs": 126049,
+          "role": "silentman"
+        },
+        {
+          "text": "of",
+          "startMs": 126062,
+          "endMs": 126167,
+          "role": "silentman"
+        },
+        {
+          "text": "pleasant",
+          "startMs": 126180,
+          "endMs": 126537,
+          "role": "silentman"
+        },
+        {
+          "text": "speech",
+          "startMs": 126550,
+          "endMs": 127050,
+          "role": "silentman"
+        },
+        {
+          "text": "I",
+          "startMs": 127973,
+          "endMs": 128104,
+          "role": "silentman"
+        },
+        {
+          "text": "am",
+          "startMs": 128118,
+          "endMs": 128223,
+          "role": "silentman"
+        },
+        {
+          "text": "called",
+          "startMs": 128236,
+          "endMs": 128499,
+          "role": "silentman"
+        },
+        {
+          "text": "the",
+          "startMs": 128512,
+          "endMs": 128605,
+          "role": "silentman"
+        },
+        {
+          "text": "Silent",
+          "startMs": 128619,
+          "endMs": 129040,
+          "role": "silentman"
+        },
+        {
+          "text": "Man",
+          "startMs": 129053,
+          "endMs": 129383,
+          "role": "silentman"
+        },
+        {
+          "text": "because",
+          "startMs": 129514,
+          "endMs": 129777,
+          "role": "silentman"
+        },
+        {
+          "text": "I",
+          "startMs": 129791,
+          "endMs": 129909,
+          "role": "silentman"
+        },
+        {
+          "text": "talk",
+          "startMs": 129922,
+          "endMs": 130252,
+          "role": "silentman"
+        },
+        {
+          "text": "so",
+          "startMs": 130265,
+          "endMs": 130449,
+          "role": "silentman"
+        },
+        {
+          "text": "little",
+          "startMs": 130463,
+          "endMs": 130911,
+          "role": "silentman"
+        },
+        {
+          "text": "Your",
+          "startMs": 131820,
+          "endMs": 132017,
+          "role": "silentman"
+        },
+        {
+          "text": "father",
+          "startMs": 132030,
+          "endMs": 132413,
+          "role": "silentman"
+        },
+        {
+          "text": "loved",
+          "startMs": 132426,
+          "endMs": 132729,
+          "role": "silentman"
+        },
+        {
+          "text": "me",
+          "startMs": 132742,
+          "endMs": 132888,
+          "role": "silentman"
+        },
+        {
+          "text": "for",
+          "startMs": 132901,
+          "endMs": 133032,
+          "role": "silentman"
+        },
+        {
+          "text": "my",
+          "startMs": 133046,
+          "endMs": 133256,
+          "role": "silentman"
+        },
+        {
+          "text": "quiet",
+          "startMs": 133269,
+          "endMs": 133718,
+          "role": "silentman"
+        },
+        {
+          "text": "ways",
+          "startMs": 133731,
+          "endMs": 134324,
+          "role": "silentman"
+        }
+      ]
+    },
+    {
+      "text": "The young man put his hands over his ears. “Shave me, or go.”",
+      "startChar": 1606,
+      "endChar": 1665,
+      "startMs": 135341,
+      "endMs": 140088,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 135341,
+          "endMs": 135460,
+          "role": "narrator"
+        },
+        {
+          "text": "young",
+          "startMs": 135474,
+          "endMs": 135777,
+          "role": "narrator"
+        },
+        {
+          "text": "man",
+          "startMs": 135792,
+          "endMs": 136056,
+          "role": "narrator"
+        },
+        {
+          "text": "put",
+          "startMs": 136069,
+          "endMs": 136281,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 136295,
+          "endMs": 136427,
+          "role": "narrator"
+        },
+        {
+          "text": "hands",
+          "startMs": 136440,
+          "endMs": 136798,
+          "role": "narrator"
+        },
+        {
+          "text": "over",
+          "startMs": 136811,
+          "endMs": 137036,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 137050,
+          "endMs": 137222,
+          "role": "narrator"
+        },
+        {
+          "text": "ears",
+          "startMs": 137235,
+          "endMs": 137725,
+          "role": "narrator"
+        },
+        {
+          "text": "Shave",
+          "startMs": 138747,
+          "endMs": 139119,
+          "role": "youngman045"
+        },
+        {
+          "text": "me",
+          "startMs": 139133,
+          "endMs": 139331,
+          "role": "youngman045"
+        },
+        {
+          "text": "or",
+          "startMs": 139517,
+          "endMs": 139677,
+          "role": "youngman045"
+        },
+        {
+          "text": "go",
+          "startMs": 139690,
+          "endMs": 140088,
+          "role": "youngman045"
+        }
+      ]
+    },
+    {
+      "text": "The barber talked on. He told how he had once served the young man’s father, and how he had waited for a lucky hour, and how he had been paid with gold and a robe. He listed his six brothers, who were all, he said, much noisier than himself. He explained that haste was a poor habit. The young man tried to send him away with a small coin. The barber refused. “I will not take pay until I have served you,” he said. “And I will not leave a head half done.”",
+      "startChar": 1666,
+      "endChar": 2118,
+      "startMs": 141120,
+      "endMs": 175625,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 141120,
+          "endMs": 141278,
+          "role": "narrator"
+        },
+        {
+          "text": "barber",
+          "startMs": 141291,
+          "endMs": 141700,
+          "role": "narrator"
+        },
+        {
+          "text": "talked",
+          "startMs": 141713,
+          "endMs": 142134,
+          "role": "narrator"
+        },
+        {
+          "text": "on",
+          "startMs": 142147,
+          "endMs": 142490,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 143401,
+          "endMs": 143585,
+          "role": "narrator"
+        },
+        {
+          "text": "told",
+          "startMs": 143598,
+          "endMs": 143927,
+          "role": "narrator"
+        },
+        {
+          "text": "how",
+          "startMs": 143941,
+          "endMs": 144112,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 144126,
+          "endMs": 144271,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 144284,
+          "endMs": 144428,
+          "role": "narrator"
+        },
+        {
+          "text": "once",
+          "startMs": 144442,
+          "endMs": 144770,
+          "role": "narrator"
+        },
+        {
+          "text": "served",
+          "startMs": 144784,
+          "endMs": 145152,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 145165,
+          "endMs": 145244,
+          "role": "narrator"
+        },
+        {
+          "text": "young",
+          "startMs": 145257,
+          "endMs": 145561,
+          "role": "narrator"
+        },
+        {
+          "text": "man’s",
+          "startMs": 145574,
+          "endMs": 145903,
+          "role": "narrator"
+        },
+        {
+          "text": "father",
+          "startMs": 145916,
+          "endMs": 146390,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 146680,
+          "endMs": 146812,
+          "role": "narrator"
+        },
+        {
+          "text": "how",
+          "startMs": 146825,
+          "endMs": 147023,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 147036,
+          "endMs": 147180,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 147194,
+          "endMs": 147351,
+          "role": "narrator"
+        },
+        {
+          "text": "waited",
+          "startMs": 147365,
+          "endMs": 147812,
+          "role": "narrator"
+        },
+        {
+          "text": "for",
+          "startMs": 147825,
+          "endMs": 147971,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 147984,
+          "endMs": 148050,
+          "role": "narrator"
+        },
+        {
+          "text": "lucky",
+          "startMs": 148063,
+          "endMs": 148458,
+          "role": "narrator"
+        },
+        {
+          "text": "hour",
+          "startMs": 148471,
+          "endMs": 148866,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 149143,
+          "endMs": 149274,
+          "role": "narrator"
+        },
+        {
+          "text": "how",
+          "startMs": 149288,
+          "endMs": 149511,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 149525,
+          "endMs": 149669,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 149682,
+          "endMs": 149814,
+          "role": "narrator"
+        },
+        {
+          "text": "been",
+          "startMs": 149827,
+          "endMs": 149985,
+          "role": "narrator"
+        },
+        {
+          "text": "paid",
+          "startMs": 149998,
+          "endMs": 150301,
+          "role": "narrator"
+        },
+        {
+          "text": "with",
+          "startMs": 150314,
+          "endMs": 150473,
+          "role": "narrator"
+        },
+        {
+          "text": "gold",
+          "startMs": 150486,
+          "endMs": 150881,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 150894,
+          "endMs": 150999,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 151012,
+          "endMs": 151065,
+          "role": "narrator"
+        },
+        {
+          "text": "robe",
+          "startMs": 151078,
+          "endMs": 151539,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 152461,
+          "endMs": 152619,
+          "role": "narrator"
+        },
+        {
+          "text": "listed",
+          "startMs": 152632,
+          "endMs": 153041,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 153054,
+          "endMs": 153238,
+          "role": "narrator"
+        },
+        {
+          "text": "six",
+          "startMs": 153251,
+          "endMs": 153606,
+          "role": "narrator"
+        },
+        {
+          "text": "brothers",
+          "startMs": 153620,
+          "endMs": 154121,
+          "role": "narrator"
+        },
+        {
+          "text": "who",
+          "startMs": 154305,
+          "endMs": 154410,
+          "role": "narrator"
+        },
+        {
+          "text": "were",
+          "startMs": 154423,
+          "endMs": 154594,
+          "role": "narrator"
+        },
+        {
+          "text": "all",
+          "startMs": 154607,
+          "endMs": 154923,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 155186,
+          "endMs": 155319,
+          "role": "narrator"
+        },
+        {
+          "text": "said",
+          "startMs": 155332,
+          "endMs": 155661,
+          "role": "narrator"
+        },
+        {
+          "text": "much",
+          "startMs": 155872,
+          "endMs": 156187,
+          "role": "narrator"
+        },
+        {
+          "text": "noisier",
+          "startMs": 156201,
+          "endMs": 156715,
+          "role": "narrator"
+        },
+        {
+          "text": "than",
+          "startMs": 156728,
+          "endMs": 156886,
+          "role": "narrator"
+        },
+        {
+          "text": "himself",
+          "startMs": 156899,
+          "endMs": 157623,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 158532,
+          "endMs": 158716,
+          "role": "narrator"
+        },
+        {
+          "text": "explained",
+          "startMs": 158729,
+          "endMs": 159269,
+          "role": "narrator"
+        },
+        {
+          "text": "that",
+          "startMs": 159283,
+          "endMs": 159427,
+          "role": "narrator"
+        },
+        {
+          "text": "haste",
+          "startMs": 159440,
+          "endMs": 159914,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 159927,
+          "endMs": 160072,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 160085,
+          "endMs": 160164,
+          "role": "narrator"
+        },
+        {
+          "text": "poor",
+          "startMs": 160177,
+          "endMs": 160481,
+          "role": "narrator"
+        },
+        {
+          "text": "habit",
+          "startMs": 160494,
+          "endMs": 161099,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 162021,
+          "endMs": 162140,
+          "role": "narrator"
+        },
+        {
+          "text": "young",
+          "startMs": 162153,
+          "endMs": 162442,
+          "role": "narrator"
+        },
+        {
+          "text": "man",
+          "startMs": 162456,
+          "endMs": 162746,
+          "role": "narrator"
+        },
+        {
+          "text": "tried",
+          "startMs": 162759,
+          "endMs": 163049,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 163062,
+          "endMs": 163167,
+          "role": "narrator"
+        },
+        {
+          "text": "send",
+          "startMs": 163180,
+          "endMs": 163470,
+          "role": "narrator"
+        },
+        {
+          "text": "him",
+          "startMs": 163483,
+          "endMs": 163614,
+          "role": "narrator"
+        },
+        {
+          "text": "away",
+          "startMs": 163628,
+          "endMs": 163971,
+          "role": "narrator"
+        },
+        {
+          "text": "with",
+          "startMs": 163984,
+          "endMs": 164129,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 164142,
+          "endMs": 164208,
+          "role": "narrator"
+        },
+        {
+          "text": "small",
+          "startMs": 164221,
+          "endMs": 164615,
+          "role": "narrator"
+        },
+        {
+          "text": "coin",
+          "startMs": 164629,
+          "endMs": 165129,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 166038,
+          "endMs": 166182,
+          "role": "narrator"
+        },
+        {
+          "text": "barber",
+          "startMs": 166195,
+          "endMs": 166604,
+          "role": "narrator"
+        },
+        {
+          "text": "refused",
+          "startMs": 166617,
+          "endMs": 167381,
+          "role": "narrator"
+        },
+        {
+          "text": "I",
+          "startMs": 168407,
+          "endMs": 168526,
+          "role": "silentman"
+        },
+        {
+          "text": "will",
+          "startMs": 168540,
+          "endMs": 168699,
+          "role": "silentman"
+        },
+        {
+          "text": "not",
+          "startMs": 168712,
+          "endMs": 168897,
+          "role": "silentman"
+        },
+        {
+          "text": "take",
+          "startMs": 168910,
+          "endMs": 169136,
+          "role": "silentman"
+        },
+        {
+          "text": "pay",
+          "startMs": 169149,
+          "endMs": 169347,
+          "role": "silentman"
+        },
+        {
+          "text": "until",
+          "startMs": 169361,
+          "endMs": 169678,
+          "role": "silentman"
+        },
+        {
+          "text": "I",
+          "startMs": 169691,
+          "endMs": 169785,
+          "role": "silentman"
+        },
+        {
+          "text": "have",
+          "startMs": 169798,
+          "endMs": 169983,
+          "role": "silentman"
+        },
+        {
+          "text": "served",
+          "startMs": 169996,
+          "endMs": 170381,
+          "role": "silentman"
+        },
+        {
+          "text": "you",
+          "startMs": 170394,
+          "endMs": 170698,
+          "role": "silentman"
+        },
+        {
+          "text": "he",
+          "startMs": 171717,
+          "endMs": 171877,
+          "role": "narrator"
+        },
+        {
+          "text": "said",
+          "startMs": 171890,
+          "endMs": 172316,
+          "role": "narrator"
+        },
+        {
+          "text": "And",
+          "startMs": 173611,
+          "endMs": 173744,
+          "role": "silentman"
+        },
+        {
+          "text": "I",
+          "startMs": 173757,
+          "endMs": 173863,
+          "role": "silentman"
+        },
+        {
+          "text": "will",
+          "startMs": 173876,
+          "endMs": 174035,
+          "role": "silentman"
+        },
+        {
+          "text": "not",
+          "startMs": 174048,
+          "endMs": 174260,
+          "role": "silentman"
+        },
+        {
+          "text": "leave",
+          "startMs": 174274,
+          "endMs": 174499,
+          "role": "silentman"
+        },
+        {
+          "text": "a",
+          "startMs": 174512,
+          "endMs": 174566,
+          "role": "silentman"
+        },
+        {
+          "text": "head",
+          "startMs": 174579,
+          "endMs": 174844,
+          "role": "silentman"
+        },
+        {
+          "text": "half",
+          "startMs": 174857,
+          "endMs": 175214,
+          "role": "silentman"
+        },
+        {
+          "text": "done",
+          "startMs": 175227,
+          "endMs": 175625,
+          "role": "silentman"
+        }
+      ]
+    },
+    {
+      "text": "At last he lathered the young man’s head. “You are vexed,” he said, “but I forgive you. You are young. I used to carry you to school on my shoulder.”",
+      "startChar": 2119,
+      "endChar": 2264,
+      "startMs": 176657,
+      "endMs": 189963,
+      "words": [
+        {
+          "text": "At",
+          "startMs": 176657,
+          "endMs": 176842,
+          "role": "narrator"
+        },
+        {
+          "text": "last",
+          "startMs": 176856,
+          "endMs": 177252,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 177266,
+          "endMs": 177398,
+          "role": "narrator"
+        },
+        {
+          "text": "lathered",
+          "startMs": 177411,
+          "endMs": 177875,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 177888,
+          "endMs": 177994,
+          "role": "narrator"
+        },
+        {
+          "text": "young",
+          "startMs": 178007,
+          "endMs": 178325,
+          "role": "narrator"
+        },
+        {
+          "text": "man’s",
+          "startMs": 178338,
+          "endMs": 178656,
+          "role": "narrator"
+        },
+        {
+          "text": "head",
+          "startMs": 178669,
+          "endMs": 179080,
+          "role": "narrator"
+        },
+        {
+          "text": "You",
+          "startMs": 180111,
+          "endMs": 180311,
+          "role": "silentman"
+        },
+        {
+          "text": "are",
+          "startMs": 180324,
+          "endMs": 180470,
+          "role": "silentman"
+        },
+        {
+          "text": "vexed",
+          "startMs": 180484,
+          "endMs": 181056,
+          "role": "silentman"
+        },
+        {
+          "text": "he",
+          "startMs": 182101,
+          "endMs": 182261,
+          "role": "narrator"
+        },
+        {
+          "text": "said",
+          "startMs": 182274,
+          "endMs": 182700,
+          "role": "narrator"
+        },
+        {
+          "text": "but",
+          "startMs": 183994,
+          "endMs": 184127,
+          "role": "silentman"
+        },
+        {
+          "text": "I",
+          "startMs": 184140,
+          "endMs": 184245,
+          "role": "silentman"
+        },
+        {
+          "text": "forgive",
+          "startMs": 184258,
+          "endMs": 184615,
+          "role": "silentman"
+        },
+        {
+          "text": "you",
+          "startMs": 184628,
+          "endMs": 184984,
+          "role": "silentman"
+        },
+        {
+          "text": "You",
+          "startMs": 185898,
+          "endMs": 186109,
+          "role": "silentman"
+        },
+        {
+          "text": "are",
+          "startMs": 186122,
+          "endMs": 186227,
+          "role": "silentman"
+        },
+        {
+          "text": "young",
+          "startMs": 186241,
+          "endMs": 186677,
+          "role": "silentman"
+        },
+        {
+          "text": "I",
+          "startMs": 187588,
+          "endMs": 187706,
+          "role": "silentman"
+        },
+        {
+          "text": "used",
+          "startMs": 187719,
+          "endMs": 187970,
+          "role": "silentman"
+        },
+        {
+          "text": "to",
+          "startMs": 187983,
+          "endMs": 188062,
+          "role": "silentman"
+        },
+        {
+          "text": "carry",
+          "startMs": 188076,
+          "endMs": 188366,
+          "role": "silentman"
+        },
+        {
+          "text": "you",
+          "startMs": 188379,
+          "endMs": 188512,
+          "role": "silentman"
+        },
+        {
+          "text": "to",
+          "startMs": 188525,
+          "endMs": 188643,
+          "role": "silentman"
+        },
+        {
+          "text": "school",
+          "startMs": 188657,
+          "endMs": 189052,
+          "role": "silentman"
+        },
+        {
+          "text": "on",
+          "startMs": 189065,
+          "endMs": 189198,
+          "role": "silentman"
+        },
+        {
+          "text": "my",
+          "startMs": 189211,
+          "endMs": 189395,
+          "role": "silentman"
+        },
+        {
+          "text": "shoulder",
+          "startMs": 189409,
+          "endMs": 189963,
+          "role": "silentman"
+        }
+      ]
+    },
+    {
+      "text": "“Then finish the work,” said the young man.",
+      "startChar": 2265,
+      "endChar": 2306,
+      "startMs": 190977,
+      "endMs": 194491,
+      "words": [
+        {
+          "text": "Then",
+          "startMs": 190977,
+          "endMs": 191216,
+          "role": "youngman045"
+        },
+        {
+          "text": "finish",
+          "startMs": 191229,
+          "endMs": 191575,
+          "role": "youngman045"
+        },
+        {
+          "text": "the",
+          "startMs": 191588,
+          "endMs": 191682,
+          "role": "youngman045"
+        },
+        {
+          "text": "work",
+          "startMs": 191695,
+          "endMs": 192200,
+          "role": "youngman045"
+        },
+        {
+          "text": "said",
+          "startMs": 193255,
+          "endMs": 193587,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 193600,
+          "endMs": 193693,
+          "role": "narrator"
+        },
+        {
+          "text": "young",
+          "startMs": 193707,
+          "endMs": 194025,
+          "role": "narrator"
+        },
+        {
+          "text": "man",
+          "startMs": 194039,
+          "endMs": 194491,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "The barber sharpened the razor for so long that the young man thought the morning would end. Then he shaved one side of the head, and stopped.",
+      "startChar": 2307,
+      "endChar": 2449,
+      "startMs": 195532,
+      "endMs": 204121,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 195532,
+          "endMs": 195678,
+          "role": "narrator"
+        },
+        {
+          "text": "barber",
+          "startMs": 195691,
+          "endMs": 196046,
+          "role": "narrator"
+        },
+        {
+          "text": "sharpened",
+          "startMs": 196059,
+          "endMs": 196548,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 196561,
+          "endMs": 196667,
+          "role": "narrator"
+        },
+        {
+          "text": "razor",
+          "startMs": 196680,
+          "endMs": 197115,
+          "role": "narrator"
+        },
+        {
+          "text": "for",
+          "startMs": 197128,
+          "endMs": 197260,
+          "role": "narrator"
+        },
+        {
+          "text": "so",
+          "startMs": 197273,
+          "endMs": 197563,
+          "role": "narrator"
+        },
+        {
+          "text": "long",
+          "startMs": 197577,
+          "endMs": 197841,
+          "role": "narrator"
+        },
+        {
+          "text": "that",
+          "startMs": 197854,
+          "endMs": 198012,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 198025,
+          "endMs": 198117,
+          "role": "narrator"
+        },
+        {
+          "text": "young",
+          "startMs": 198130,
+          "endMs": 198434,
+          "role": "narrator"
+        },
+        {
+          "text": "man",
+          "startMs": 198447,
+          "endMs": 198737,
+          "role": "narrator"
+        },
+        {
+          "text": "thought",
+          "startMs": 198751,
+          "endMs": 199093,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 199106,
+          "endMs": 199212,
+          "role": "narrator"
+        },
+        {
+          "text": "morning",
+          "startMs": 199225,
+          "endMs": 199674,
+          "role": "narrator"
+        },
+        {
+          "text": "would",
+          "startMs": 199687,
+          "endMs": 199858,
+          "role": "narrator"
+        },
+        {
+          "text": "end",
+          "startMs": 199871,
+          "endMs": 200293,
+          "role": "narrator"
+        },
+        {
+          "text": "Then",
+          "startMs": 201206,
+          "endMs": 201417,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 201430,
+          "endMs": 201562,
+          "role": "narrator"
+        },
+        {
+          "text": "shaved",
+          "startMs": 201575,
+          "endMs": 201958,
+          "role": "narrator"
+        },
+        {
+          "text": "one",
+          "startMs": 201971,
+          "endMs": 202235,
+          "role": "narrator"
+        },
+        {
+          "text": "side",
+          "startMs": 202248,
+          "endMs": 202564,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 202577,
+          "endMs": 202683,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 202697,
+          "endMs": 202762,
+          "role": "narrator"
+        },
+        {
+          "text": "head",
+          "startMs": 202775,
+          "endMs": 203145,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 203342,
+          "endMs": 203487,
+          "role": "narrator"
+        },
+        {
+          "text": "stopped",
+          "startMs": 203500,
+          "endMs": 204121,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "“Haste is a poor guide,” said the barber, holding the razor in the air. “Patience is better. This hand has rested on the heads of kings and judges. A barber is the pearl of all crafts, because the heads of kings come under his hand.”",
+      "startChar": 2450,
+      "endChar": 2679,
+      "startMs": 205155,
+      "endMs": 221503,
+      "words": [
+        {
+          "text": "Haste",
+          "startMs": 205155,
+          "endMs": 205527,
+          "role": "silentman"
+        },
+        {
+          "text": "is",
+          "startMs": 205541,
+          "endMs": 205660,
+          "role": "silentman"
+        },
+        {
+          "text": "a",
+          "startMs": 205673,
+          "endMs": 205739,
+          "role": "silentman"
+        },
+        {
+          "text": "poor",
+          "startMs": 205752,
+          "endMs": 206005,
+          "role": "silentman"
+        },
+        {
+          "text": "guide",
+          "startMs": 206018,
+          "endMs": 206510,
+          "role": "silentman"
+        },
+        {
+          "text": "said",
+          "startMs": 207529,
+          "endMs": 207833,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 207846,
+          "endMs": 207952,
+          "role": "narrator"
+        },
+        {
+          "text": "barber",
+          "startMs": 207965,
+          "endMs": 208429,
+          "role": "narrator"
+        },
+        {
+          "text": "holding",
+          "startMs": 208693,
+          "endMs": 209078,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 209091,
+          "endMs": 209183,
+          "role": "narrator"
+        },
+        {
+          "text": "razor",
+          "startMs": 209196,
+          "endMs": 209607,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 209620,
+          "endMs": 209726,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 209740,
+          "endMs": 209884,
+          "role": "narrator"
+        },
+        {
+          "text": "air",
+          "startMs": 209898,
+          "endMs": 210243,
+          "role": "narrator"
+        },
+        {
+          "text": "Patience",
+          "startMs": 211270,
+          "endMs": 211745,
+          "role": "silentman"
+        },
+        {
+          "text": "is",
+          "startMs": 211758,
+          "endMs": 211890,
+          "role": "silentman"
+        },
+        {
+          "text": "better",
+          "startMs": 211903,
+          "endMs": 212325,
+          "role": "silentman"
+        },
+        {
+          "text": "This",
+          "startMs": 213237,
+          "endMs": 213461,
+          "role": "silentman"
+        },
+        {
+          "text": "hand",
+          "startMs": 213474,
+          "endMs": 213738,
+          "role": "silentman"
+        },
+        {
+          "text": "has",
+          "startMs": 213751,
+          "endMs": 213922,
+          "role": "silentman"
+        },
+        {
+          "text": "rested",
+          "startMs": 213936,
+          "endMs": 214345,
+          "role": "silentman"
+        },
+        {
+          "text": "on",
+          "startMs": 214358,
+          "endMs": 214476,
+          "role": "silentman"
+        },
+        {
+          "text": "the",
+          "startMs": 214489,
+          "endMs": 214569,
+          "role": "silentman"
+        },
+        {
+          "text": "heads",
+          "startMs": 214582,
+          "endMs": 214911,
+          "role": "silentman"
+        },
+        {
+          "text": "of",
+          "startMs": 214925,
+          "endMs": 215031,
+          "role": "silentman"
+        },
+        {
+          "text": "kings",
+          "startMs": 215044,
+          "endMs": 215452,
+          "role": "silentman"
+        },
+        {
+          "text": "and",
+          "startMs": 215465,
+          "endMs": 215598,
+          "role": "silentman"
+        },
+        {
+          "text": "judges",
+          "startMs": 215611,
+          "endMs": 216164,
+          "role": "silentman"
+        },
+        {
+          "text": "A",
+          "startMs": 217074,
+          "endMs": 217193,
+          "role": "silentman"
+        },
+        {
+          "text": "barber",
+          "startMs": 217206,
+          "endMs": 217588,
+          "role": "silentman"
+        },
+        {
+          "text": "is",
+          "startMs": 217602,
+          "endMs": 217733,
+          "role": "silentman"
+        },
+        {
+          "text": "the",
+          "startMs": 217746,
+          "endMs": 217852,
+          "role": "silentman"
+        },
+        {
+          "text": "pearl",
+          "startMs": 217865,
+          "endMs": 218155,
+          "role": "silentman"
+        },
+        {
+          "text": "of",
+          "startMs": 218168,
+          "endMs": 218247,
+          "role": "silentman"
+        },
+        {
+          "text": "all",
+          "startMs": 218260,
+          "endMs": 218445,
+          "role": "silentman"
+        },
+        {
+          "text": "crafts",
+          "startMs": 218458,
+          "endMs": 219038,
+          "role": "silentman"
+        },
+        {
+          "text": "because",
+          "startMs": 219223,
+          "endMs": 219499,
+          "role": "silentman"
+        },
+        {
+          "text": "the",
+          "startMs": 219512,
+          "endMs": 219591,
+          "role": "silentman"
+        },
+        {
+          "text": "heads",
+          "startMs": 219605,
+          "endMs": 219895,
+          "role": "silentman"
+        },
+        {
+          "text": "of",
+          "startMs": 219908,
+          "endMs": 220000,
+          "role": "silentman"
+        },
+        {
+          "text": "kings",
+          "startMs": 220013,
+          "endMs": 220330,
+          "role": "silentman"
+        },
+        {
+          "text": "come",
+          "startMs": 220343,
+          "endMs": 220554,
+          "role": "silentman"
+        },
+        {
+          "text": "under",
+          "startMs": 220567,
+          "endMs": 220779,
+          "role": "silentman"
+        },
+        {
+          "text": "his",
+          "startMs": 220792,
+          "endMs": 220963,
+          "role": "silentman"
+        },
+        {
+          "text": "hand",
+          "startMs": 220976,
+          "endMs": 221503,
+          "role": "silentman"
+        }
+      ]
+    },
+    {
+      "text": "“Please stop talking,” said the young man.",
+      "startChar": 2680,
+      "endChar": 2720,
+      "startMs": 222549,
+      "endMs": 225991,
+      "words": [
+        {
+          "text": "Please",
+          "startMs": 222549,
+          "endMs": 222842,
+          "role": "youngman045"
+        },
+        {
+          "text": "stop",
+          "startMs": 222855,
+          "endMs": 223160,
+          "role": "youngman045"
+        },
+        {
+          "text": "talking",
+          "startMs": 223174,
+          "endMs": 223719,
+          "role": "youngman045"
+        },
+        {
+          "text": "said",
+          "startMs": 224755,
+          "endMs": 225087,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 225100,
+          "endMs": 225193,
+          "role": "narrator"
+        },
+        {
+          "text": "young",
+          "startMs": 225207,
+          "endMs": 225525,
+          "role": "narrator"
+        },
+        {
+          "text": "man",
+          "startMs": 225539,
+          "endMs": 225991,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "“I think you are in a hurry,” said the barber. “Why?”",
+      "startChar": 2721,
+      "endChar": 2770,
+      "startMs": 227033,
+      "endMs": 231970,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 227033,
+          "endMs": 227153,
+          "role": "silentman"
+        },
+        {
+          "text": "think",
+          "startMs": 227166,
+          "endMs": 227419,
+          "role": "silentman"
+        },
+        {
+          "text": "you",
+          "startMs": 227432,
+          "endMs": 227591,
+          "role": "silentman"
+        },
+        {
+          "text": "are",
+          "startMs": 227604,
+          "endMs": 227710,
+          "role": "silentman"
+        },
+        {
+          "text": "in",
+          "startMs": 227723,
+          "endMs": 227844,
+          "role": "silentman"
+        },
+        {
+          "text": "a",
+          "startMs": 227857,
+          "endMs": 227896,
+          "role": "silentman"
+        },
+        {
+          "text": "hurry",
+          "startMs": 227910,
+          "endMs": 228335,
+          "role": "silentman"
+        },
+        {
+          "text": "said",
+          "startMs": 229383,
+          "endMs": 229676,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 229689,
+          "endMs": 229809,
+          "role": "narrator"
+        },
+        {
+          "text": "barber",
+          "startMs": 229822,
+          "endMs": 230355,
+          "role": "narrator"
+        },
+        {
+          "text": "Why",
+          "startMs": 231397,
+          "endMs": 231970,
+          "role": "silentman"
+        }
+      ]
+    },
+    {
+      "text": "“Yes, I am in a hurry,” said the young man. “That is all you need to know.”",
+      "startChar": 2771,
+      "endChar": 2842,
+      "startMs": 233291,
+      "endMs": 239436,
+      "words": [
+        {
+          "text": "Yes",
+          "startMs": 233291,
+          "endMs": 233703,
+          "role": "youngman045"
+        },
+        {
+          "text": "I",
+          "startMs": 233862,
+          "endMs": 233981,
+          "role": "youngman045"
+        },
+        {
+          "text": "am",
+          "startMs": 233995,
+          "endMs": 234114,
+          "role": "youngman045"
+        },
+        {
+          "text": "in",
+          "startMs": 234127,
+          "endMs": 234220,
+          "role": "youngman045"
+        },
+        {
+          "text": "a",
+          "startMs": 234233,
+          "endMs": 234274,
+          "role": "youngman045"
+        },
+        {
+          "text": "hurry",
+          "startMs": 234287,
+          "endMs": 234685,
+          "role": "youngman045"
+        },
+        {
+          "text": "said",
+          "startMs": 235737,
+          "endMs": 236069,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 236082,
+          "endMs": 236175,
+          "role": "narrator"
+        },
+        {
+          "text": "young",
+          "startMs": 236189,
+          "endMs": 236507,
+          "role": "narrator"
+        },
+        {
+          "text": "man",
+          "startMs": 236521,
+          "endMs": 236973,
+          "role": "narrator"
+        },
+        {
+          "text": "That",
+          "startMs": 238015,
+          "endMs": 238241,
+          "role": "youngman045"
+        },
+        {
+          "text": "is",
+          "startMs": 238254,
+          "endMs": 238373,
+          "role": "youngman045"
+        },
+        {
+          "text": "all",
+          "startMs": 238387,
+          "endMs": 238533,
+          "role": "youngman045"
+        },
+        {
+          "text": "you",
+          "startMs": 238546,
+          "endMs": 238666,
+          "role": "youngman045"
+        },
+        {
+          "text": "need",
+          "startMs": 238679,
+          "endMs": 238905,
+          "role": "youngman045"
+        },
+        {
+          "text": "to",
+          "startMs": 238918,
+          "endMs": 239024,
+          "role": "youngman045"
+        },
+        {
+          "text": "know",
+          "startMs": 239037,
+          "endMs": 239436,
+          "role": "youngman045"
+        }
+      ]
+    },
+    {
+      "text": "The barber put down the razor, took up the astrolabe again, and went out into the sun. He stood there until the young man’s half-shaved head grew cool. Then he came back and counted on his fingers. “Three hours remain until prayer,” he said. “Exactly three. I do not guess.”",
+      "startChar": 2843,
+      "endChar": 3113,
+      "startMs": 240460,
+      "endMs": 262394,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 240460,
+          "endMs": 240618,
+          "role": "narrator"
+        },
+        {
+          "text": "barber",
+          "startMs": 240631,
+          "endMs": 241027,
+          "role": "narrator"
+        },
+        {
+          "text": "put",
+          "startMs": 241040,
+          "endMs": 241264,
+          "role": "narrator"
+        },
+        {
+          "text": "down",
+          "startMs": 241277,
+          "endMs": 241515,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 241528,
+          "endMs": 241607,
+          "role": "narrator"
+        },
+        {
+          "text": "razor",
+          "startMs": 241620,
+          "endMs": 242095,
+          "role": "narrator"
+        },
+        {
+          "text": "took",
+          "startMs": 242332,
+          "endMs": 242555,
+          "role": "narrator"
+        },
+        {
+          "text": "up",
+          "startMs": 242568,
+          "endMs": 242727,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 242740,
+          "endMs": 242859,
+          "role": "narrator"
+        },
+        {
+          "text": "astrolabe",
+          "startMs": 242872,
+          "endMs": 243465,
+          "role": "narrator"
+        },
+        {
+          "text": "again",
+          "startMs": 243478,
+          "endMs": 243913,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 244150,
+          "endMs": 244295,
+          "role": "narrator"
+        },
+        {
+          "text": "went",
+          "startMs": 244308,
+          "endMs": 244586,
+          "role": "narrator"
+        },
+        {
+          "text": "out",
+          "startMs": 244599,
+          "endMs": 244809,
+          "role": "narrator"
+        },
+        {
+          "text": "into",
+          "startMs": 244822,
+          "endMs": 245072,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 245086,
+          "endMs": 245192,
+          "role": "narrator"
+        },
+        {
+          "text": "sun",
+          "startMs": 245205,
+          "endMs": 245665,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 246591,
+          "endMs": 246736,
+          "role": "narrator"
+        },
+        {
+          "text": "stood",
+          "startMs": 246749,
+          "endMs": 247039,
+          "role": "narrator"
+        },
+        {
+          "text": "there",
+          "startMs": 247052,
+          "endMs": 247211,
+          "role": "narrator"
+        },
+        {
+          "text": "until",
+          "startMs": 247224,
+          "endMs": 247632,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 247645,
+          "endMs": 247738,
+          "role": "narrator"
+        },
+        {
+          "text": "young",
+          "startMs": 247751,
+          "endMs": 248067,
+          "role": "narrator"
+        },
+        {
+          "text": "man’s",
+          "startMs": 248080,
+          "endMs": 248384,
+          "role": "narrator"
+        },
+        {
+          "text": "half-shaved",
+          "startMs": 248397,
+          "endMs": 249069,
+          "role": "narrator"
+        },
+        {
+          "text": "head",
+          "startMs": 249082,
+          "endMs": 249279,
+          "role": "narrator"
+        },
+        {
+          "text": "grew",
+          "startMs": 249293,
+          "endMs": 249569,
+          "role": "narrator"
+        },
+        {
+          "text": "cool",
+          "startMs": 249582,
+          "endMs": 250083,
+          "role": "narrator"
+        },
+        {
+          "text": "Then",
+          "startMs": 250993,
+          "endMs": 251177,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 251190,
+          "endMs": 251322,
+          "role": "narrator"
+        },
+        {
+          "text": "came",
+          "startMs": 251335,
+          "endMs": 251599,
+          "role": "narrator"
+        },
+        {
+          "text": "back",
+          "startMs": 251612,
+          "endMs": 251875,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 251889,
+          "endMs": 251994,
+          "role": "narrator"
+        },
+        {
+          "text": "counted",
+          "startMs": 252007,
+          "endMs": 252521,
+          "role": "narrator"
+        },
+        {
+          "text": "on",
+          "startMs": 252534,
+          "endMs": 252653,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 252666,
+          "endMs": 252864,
+          "role": "narrator"
+        },
+        {
+          "text": "fingers",
+          "startMs": 252878,
+          "endMs": 253536,
+          "role": "narrator"
+        },
+        {
+          "text": "Three",
+          "startMs": 254547,
+          "endMs": 254865,
+          "role": "silentman"
+        },
+        {
+          "text": "hours",
+          "startMs": 254878,
+          "endMs": 255210,
+          "role": "silentman"
+        },
+        {
+          "text": "remain",
+          "startMs": 255223,
+          "endMs": 255634,
+          "role": "silentman"
+        },
+        {
+          "text": "until",
+          "startMs": 255647,
+          "endMs": 255952,
+          "role": "silentman"
+        },
+        {
+          "text": "prayer",
+          "startMs": 255965,
+          "endMs": 256495,
+          "role": "silentman"
+        },
+        {
+          "text": "he",
+          "startMs": 257521,
+          "endMs": 257681,
+          "role": "narrator"
+        },
+        {
+          "text": "said",
+          "startMs": 257694,
+          "endMs": 258120,
+          "role": "narrator"
+        },
+        {
+          "text": "Exactly",
+          "startMs": 259415,
+          "endMs": 259958,
+          "role": "silentman"
+        },
+        {
+          "text": "three",
+          "startMs": 259971,
+          "endMs": 260460,
+          "role": "silentman"
+        },
+        {
+          "text": "I",
+          "startMs": 261388,
+          "endMs": 261508,
+          "role": "silentman"
+        },
+        {
+          "text": "do",
+          "startMs": 261521,
+          "endMs": 261680,
+          "role": "silentman"
+        },
+        {
+          "text": "not",
+          "startMs": 261693,
+          "endMs": 261918,
+          "role": "silentman"
+        },
+        {
+          "text": "guess",
+          "startMs": 261931,
+          "endMs": 262394,
+          "role": "silentman"
+        }
+      ]
+    },
+    {
+      "text": "“Hold your tongue,” said the young man, “and finish.”",
+      "startChar": 3114,
+      "endChar": 3163,
+      "startMs": 263421,
+      "endMs": 268298,
+      "words": [
+        {
+          "text": "Hold",
+          "startMs": 263421,
+          "endMs": 263754,
+          "role": "youngman045"
+        },
+        {
+          "text": "your",
+          "startMs": 263767,
+          "endMs": 263914,
+          "role": "youngman045"
+        },
+        {
+          "text": "tongue",
+          "startMs": 263927,
+          "endMs": 264340,
+          "role": "youngman045"
+        },
+        {
+          "text": "said",
+          "startMs": 265363,
+          "endMs": 265682,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 265695,
+          "endMs": 265788,
+          "role": "narrator"
+        },
+        {
+          "text": "young",
+          "startMs": 265801,
+          "endMs": 266107,
+          "role": "narrator"
+        },
+        {
+          "text": "man",
+          "startMs": 266120,
+          "endMs": 266559,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 267593,
+          "endMs": 267740,
+          "role": "youngman045"
+        },
+        {
+          "text": "finish",
+          "startMs": 267753,
+          "endMs": 268298,
+          "role": "youngman045"
+        }
+      ]
+    },
+    {
+      "text": "The barber shaved a little more, and stopped again. “Tell me why you hurry. Your father never did anything without my advice.”",
+      "startChar": 3164,
+      "endChar": 3288,
+      "startMs": 269487,
+      "endMs": 278433,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 269487,
+          "endMs": 269645,
+          "role": "narrator"
+        },
+        {
+          "text": "barber",
+          "startMs": 269658,
+          "endMs": 270069,
+          "role": "narrator"
+        },
+        {
+          "text": "shaved",
+          "startMs": 270082,
+          "endMs": 270466,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 270479,
+          "endMs": 270532,
+          "role": "narrator"
+        },
+        {
+          "text": "little",
+          "startMs": 270545,
+          "endMs": 270915,
+          "role": "narrator"
+        },
+        {
+          "text": "more",
+          "startMs": 270928,
+          "endMs": 271312,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 271523,
+          "endMs": 271669,
+          "role": "narrator"
+        },
+        {
+          "text": "stopped",
+          "startMs": 271682,
+          "endMs": 272092,
+          "role": "narrator"
+        },
+        {
+          "text": "again",
+          "startMs": 272105,
+          "endMs": 272608,
+          "role": "narrator"
+        },
+        {
+          "text": "Tell",
+          "startMs": 273636,
+          "endMs": 273848,
+          "role": "silentman"
+        },
+        {
+          "text": "me",
+          "startMs": 273861,
+          "endMs": 273980,
+          "role": "silentman"
+        },
+        {
+          "text": "why",
+          "startMs": 273993,
+          "endMs": 274218,
+          "role": "silentman"
+        },
+        {
+          "text": "you",
+          "startMs": 274231,
+          "endMs": 274415,
+          "role": "silentman"
+        },
+        {
+          "text": "hurry",
+          "startMs": 274429,
+          "endMs": 274799,
+          "role": "silentman"
+        },
+        {
+          "text": "Your",
+          "startMs": 275713,
+          "endMs": 275898,
+          "role": "silentman"
+        },
+        {
+          "text": "father",
+          "startMs": 275911,
+          "endMs": 276307,
+          "role": "silentman"
+        },
+        {
+          "text": "never",
+          "startMs": 276321,
+          "endMs": 276624,
+          "role": "silentman"
+        },
+        {
+          "text": "did",
+          "startMs": 276638,
+          "endMs": 276809,
+          "role": "silentman"
+        },
+        {
+          "text": "anything",
+          "startMs": 276822,
+          "endMs": 277205,
+          "role": "silentman"
+        },
+        {
+          "text": "without",
+          "startMs": 277219,
+          "endMs": 277548,
+          "role": "silentman"
+        },
+        {
+          "text": "my",
+          "startMs": 277562,
+          "endMs": 277734,
+          "role": "silentman"
+        },
+        {
+          "text": "advice",
+          "startMs": 277747,
+          "endMs": 278433,
+          "role": "silentman"
+        }
+      ]
+    },
+    {
+      "text": "The young man saw that the day was slipping. “I am going to a party at a friend’s house,” he said. “If you finish quickly, you may have the food in my kitchen for your own guests.”",
+      "startChar": 3289,
+      "endChar": 3465,
+      "startMs": 279467,
+      "endMs": 292536,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 279467,
+          "endMs": 279599,
+          "role": "narrator"
+        },
+        {
+          "text": "young",
+          "startMs": 279613,
+          "endMs": 279903,
+          "role": "narrator"
+        },
+        {
+          "text": "man",
+          "startMs": 279917,
+          "endMs": 280221,
+          "role": "narrator"
+        },
+        {
+          "text": "saw",
+          "startMs": 280234,
+          "endMs": 280513,
+          "role": "narrator"
+        },
+        {
+          "text": "that",
+          "startMs": 280526,
+          "endMs": 280698,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 280711,
+          "endMs": 280844,
+          "role": "narrator"
+        },
+        {
+          "text": "day",
+          "startMs": 280857,
+          "endMs": 281109,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 281122,
+          "endMs": 281294,
+          "role": "narrator"
+        },
+        {
+          "text": "slipping",
+          "startMs": 281307,
+          "endMs": 281929,
+          "role": "narrator"
+        },
+        {
+          "text": "I",
+          "startMs": 282969,
+          "endMs": 283115,
+          "role": "youngman045"
+        },
+        {
+          "text": "am",
+          "startMs": 283128,
+          "endMs": 283246,
+          "role": "youngman045"
+        },
+        {
+          "text": "going",
+          "startMs": 283261,
+          "endMs": 283485,
+          "role": "youngman045"
+        },
+        {
+          "text": "to",
+          "startMs": 283498,
+          "endMs": 283618,
+          "role": "youngman045"
+        },
+        {
+          "text": "a",
+          "startMs": 283631,
+          "endMs": 283697,
+          "role": "youngman045"
+        },
+        {
+          "text": "party",
+          "startMs": 283710,
+          "endMs": 284160,
+          "role": "youngman045"
+        },
+        {
+          "text": "at",
+          "startMs": 284174,
+          "endMs": 284306,
+          "role": "youngman045"
+        },
+        {
+          "text": "a",
+          "startMs": 284319,
+          "endMs": 284386,
+          "role": "youngman045"
+        },
+        {
+          "text": "friend’s",
+          "startMs": 284399,
+          "endMs": 284783,
+          "role": "youngman045"
+        },
+        {
+          "text": "house",
+          "startMs": 284796,
+          "endMs": 285339,
+          "role": "youngman045"
+        },
+        {
+          "text": "he",
+          "startMs": 286375,
+          "endMs": 286535,
+          "role": "narrator"
+        },
+        {
+          "text": "said",
+          "startMs": 286548,
+          "endMs": 286974,
+          "role": "narrator"
+        },
+        {
+          "text": "If",
+          "startMs": 288268,
+          "endMs": 288414,
+          "role": "youngman045"
+        },
+        {
+          "text": "you",
+          "startMs": 288427,
+          "endMs": 288533,
+          "role": "youngman045"
+        },
+        {
+          "text": "finish",
+          "startMs": 288546,
+          "endMs": 288876,
+          "role": "youngman045"
+        },
+        {
+          "text": "quickly",
+          "startMs": 288890,
+          "endMs": 289299,
+          "role": "youngman045"
+        },
+        {
+          "text": "you",
+          "startMs": 289603,
+          "endMs": 289682,
+          "role": "youngman045"
+        },
+        {
+          "text": "may",
+          "startMs": 289695,
+          "endMs": 289867,
+          "role": "youngman045"
+        },
+        {
+          "text": "have",
+          "startMs": 289880,
+          "endMs": 290066,
+          "role": "youngman045"
+        },
+        {
+          "text": "the",
+          "startMs": 290079,
+          "endMs": 290197,
+          "role": "youngman045"
+        },
+        {
+          "text": "food",
+          "startMs": 290210,
+          "endMs": 290554,
+          "role": "youngman045"
+        },
+        {
+          "text": "in",
+          "startMs": 290568,
+          "endMs": 290686,
+          "role": "youngman045"
+        },
+        {
+          "text": "my",
+          "startMs": 290700,
+          "endMs": 290858,
+          "role": "youngman045"
+        },
+        {
+          "text": "kitchen",
+          "startMs": 290871,
+          "endMs": 291268,
+          "role": "youngman045"
+        },
+        {
+          "text": "for",
+          "startMs": 291281,
+          "endMs": 291386,
+          "role": "youngman045"
+        },
+        {
+          "text": "your",
+          "startMs": 291400,
+          "endMs": 291678,
+          "role": "youngman045"
+        },
+        {
+          "text": "own",
+          "startMs": 291691,
+          "endMs": 291929,
+          "role": "youngman045"
+        },
+        {
+          "text": "guests",
+          "startMs": 291942,
+          "endMs": 292536,
+          "role": "youngman045"
+        }
+      ]
+    },
+    {
+      "text": "The barber’s eyes lit up. “A blessed day! I had forgotten to cook for my friends. What food have you?”",
+      "startChar": 3466,
+      "endChar": 3566,
+      "startMs": 293571,
+      "endMs": 301996,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 293571,
+          "endMs": 293717,
+          "role": "narrator"
+        },
+        {
+          "text": "barber’s",
+          "startMs": 293730,
+          "endMs": 294195,
+          "role": "narrator"
+        },
+        {
+          "text": "eyes",
+          "startMs": 294209,
+          "endMs": 294434,
+          "role": "narrator"
+        },
+        {
+          "text": "lit",
+          "startMs": 294448,
+          "endMs": 294673,
+          "role": "narrator"
+        },
+        {
+          "text": "up",
+          "startMs": 294686,
+          "endMs": 295018,
+          "role": "narrator"
+        },
+        {
+          "text": "A",
+          "startMs": 296040,
+          "endMs": 296160,
+          "role": "silentman"
+        },
+        {
+          "text": "blessed",
+          "startMs": 296173,
+          "endMs": 296529,
+          "role": "silentman"
+        },
+        {
+          "text": "day",
+          "startMs": 296542,
+          "endMs": 297017,
+          "role": "silentman"
+        },
+        {
+          "text": "I",
+          "startMs": 297944,
+          "endMs": 298063,
+          "role": "silentman"
+        },
+        {
+          "text": "had",
+          "startMs": 298076,
+          "endMs": 298327,
+          "role": "silentman"
+        },
+        {
+          "text": "forgotten",
+          "startMs": 298340,
+          "endMs": 298749,
+          "role": "silentman"
+        },
+        {
+          "text": "to",
+          "startMs": 298762,
+          "endMs": 298854,
+          "role": "silentman"
+        },
+        {
+          "text": "cook",
+          "startMs": 298868,
+          "endMs": 299092,
+          "role": "silentman"
+        },
+        {
+          "text": "for",
+          "startMs": 299105,
+          "endMs": 299211,
+          "role": "silentman"
+        },
+        {
+          "text": "my",
+          "startMs": 299224,
+          "endMs": 299448,
+          "role": "silentman"
+        },
+        {
+          "text": "friends",
+          "startMs": 299462,
+          "endMs": 300056,
+          "role": "silentman"
+        },
+        {
+          "text": "What",
+          "startMs": 300967,
+          "endMs": 301204,
+          "role": "silentman"
+        },
+        {
+          "text": "food",
+          "startMs": 301218,
+          "endMs": 301508,
+          "role": "silentman"
+        },
+        {
+          "text": "have",
+          "startMs": 301521,
+          "endMs": 301679,
+          "role": "silentman"
+        },
+        {
+          "text": "you",
+          "startMs": 301692,
+          "endMs": 301996,
+          "role": "silentman"
+        }
+      ]
+    },
+    {
+      "text": "The young man named dishes, and chickens, and a roast. The barber asked to see them. Servants brought the food. The barber looked it over, and asked for drinks, and then said, “There are still the perfumes.”",
+      "startChar": 3567,
+      "endChar": 3772,
+      "startMs": 303022,
+      "endMs": 319445,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 303022,
+          "endMs": 303154,
+          "role": "narrator"
+        },
+        {
+          "text": "young",
+          "startMs": 303167,
+          "endMs": 303484,
+          "role": "narrator"
+        },
+        {
+          "text": "man",
+          "startMs": 303497,
+          "endMs": 303786,
+          "role": "narrator"
+        },
+        {
+          "text": "named",
+          "startMs": 303799,
+          "endMs": 304129,
+          "role": "narrator"
+        },
+        {
+          "text": "dishes",
+          "startMs": 304143,
+          "endMs": 304722,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 304933,
+          "endMs": 305091,
+          "role": "narrator"
+        },
+        {
+          "text": "chickens",
+          "startMs": 305104,
+          "endMs": 305737,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 306014,
+          "endMs": 306172,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 306185,
+          "endMs": 306238,
+          "role": "narrator"
+        },
+        {
+          "text": "roast",
+          "startMs": 306251,
+          "endMs": 306831,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 307755,
+          "endMs": 307913,
+          "role": "narrator"
+        },
+        {
+          "text": "barber",
+          "startMs": 307927,
+          "endMs": 308322,
+          "role": "narrator"
+        },
+        {
+          "text": "asked",
+          "startMs": 308335,
+          "endMs": 308718,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 308731,
+          "endMs": 308836,
+          "role": "narrator"
+        },
+        {
+          "text": "see",
+          "startMs": 308850,
+          "endMs": 309086,
+          "role": "narrator"
+        },
+        {
+          "text": "them",
+          "startMs": 309100,
+          "endMs": 309429,
+          "role": "narrator"
+        },
+        {
+          "text": "Servants",
+          "startMs": 310352,
+          "endMs": 310971,
+          "role": "narrator"
+        },
+        {
+          "text": "brought",
+          "startMs": 310984,
+          "endMs": 311339,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 311354,
+          "endMs": 311446,
+          "role": "narrator"
+        },
+        {
+          "text": "food",
+          "startMs": 311459,
+          "endMs": 311959,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 312869,
+          "endMs": 313027,
+          "role": "narrator"
+        },
+        {
+          "text": "barber",
+          "startMs": 313040,
+          "endMs": 313422,
+          "role": "narrator"
+        },
+        {
+          "text": "looked",
+          "startMs": 313436,
+          "endMs": 313699,
+          "role": "narrator"
+        },
+        {
+          "text": "it",
+          "startMs": 313712,
+          "endMs": 313843,
+          "role": "narrator"
+        },
+        {
+          "text": "over",
+          "startMs": 313857,
+          "endMs": 314265,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 314581,
+          "endMs": 314740,
+          "role": "narrator"
+        },
+        {
+          "text": "asked",
+          "startMs": 314753,
+          "endMs": 315174,
+          "role": "narrator"
+        },
+        {
+          "text": "for",
+          "startMs": 315188,
+          "endMs": 315293,
+          "role": "narrator"
+        },
+        {
+          "text": "drinks",
+          "startMs": 315306,
+          "endMs": 315820,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 316004,
+          "endMs": 316150,
+          "role": "narrator"
+        },
+        {
+          "text": "then",
+          "startMs": 316163,
+          "endMs": 316400,
+          "role": "narrator"
+        },
+        {
+          "text": "said",
+          "startMs": 316413,
+          "endMs": 316822,
+          "role": "narrator"
+        },
+        {
+          "text": "There",
+          "startMs": 317853,
+          "endMs": 318038,
+          "role": "silentman"
+        },
+        {
+          "text": "are",
+          "startMs": 318053,
+          "endMs": 318198,
+          "role": "silentman"
+        },
+        {
+          "text": "still",
+          "startMs": 318211,
+          "endMs": 318516,
+          "role": "silentman"
+        },
+        {
+          "text": "the",
+          "startMs": 318530,
+          "endMs": 318635,
+          "role": "silentman"
+        },
+        {
+          "text": "perfumes",
+          "startMs": 318650,
+          "endMs": 319445,
+          "role": "silentman"
+        }
+      ]
+    },
+    {
+      "text": "A box was brought, full of nadd and aloes-wood and ambergris and musk. The barber laid down the astrolabe. He left the young man’s head half shaved, one side neat and one side still waiting. He sat on the floor and opened the box. He lifted each bottle. He sniffed. He held a lump of aloes to the light. He turned the musk over as if it were a jewel.",
+      "startChar": 3773,
+      "endChar": 4123,
+      "startMs": 320466,
+      "endMs": 347477,
+      "words": [
+        {
+          "text": "A",
+          "startMs": 320466,
+          "endMs": 320585,
+          "role": "narrator"
+        },
+        {
+          "text": "box",
+          "startMs": 320598,
+          "endMs": 320940,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 320953,
+          "endMs": 321112,
+          "role": "narrator"
+        },
+        {
+          "text": "brought",
+          "startMs": 321125,
+          "endMs": 321572,
+          "role": "narrator"
+        },
+        {
+          "text": "full",
+          "startMs": 321743,
+          "endMs": 322020,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 322033,
+          "endMs": 322164,
+          "role": "narrator"
+        },
+        {
+          "text": "nadd",
+          "startMs": 322178,
+          "endMs": 322455,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 322468,
+          "endMs": 322587,
+          "role": "narrator"
+        },
+        {
+          "text": "aloes-wood",
+          "startMs": 322600,
+          "endMs": 323218,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 323231,
+          "endMs": 323350,
+          "role": "narrator"
+        },
+        {
+          "text": "ambergris",
+          "startMs": 323363,
+          "endMs": 323969,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 323982,
+          "endMs": 324114,
+          "role": "narrator"
+        },
+        {
+          "text": "musk",
+          "startMs": 324127,
+          "endMs": 324680,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 325604,
+          "endMs": 325762,
+          "role": "narrator"
+        },
+        {
+          "text": "barber",
+          "startMs": 325775,
+          "endMs": 326197,
+          "role": "narrator"
+        },
+        {
+          "text": "laid",
+          "startMs": 326211,
+          "endMs": 326540,
+          "role": "narrator"
+        },
+        {
+          "text": "down",
+          "startMs": 326553,
+          "endMs": 326842,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 326855,
+          "endMs": 326987,
+          "role": "narrator"
+        },
+        {
+          "text": "astrolabe",
+          "startMs": 327000,
+          "endMs": 327791,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 328699,
+          "endMs": 328844,
+          "role": "narrator"
+        },
+        {
+          "text": "left",
+          "startMs": 328857,
+          "endMs": 329147,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 329160,
+          "endMs": 329252,
+          "role": "narrator"
+        },
+        {
+          "text": "young",
+          "startMs": 329265,
+          "endMs": 329555,
+          "role": "narrator"
+        },
+        {
+          "text": "man’s",
+          "startMs": 329568,
+          "endMs": 329897,
+          "role": "narrator"
+        },
+        {
+          "text": "head",
+          "startMs": 329910,
+          "endMs": 330121,
+          "role": "narrator"
+        },
+        {
+          "text": "half",
+          "startMs": 330135,
+          "endMs": 330424,
+          "role": "narrator"
+        },
+        {
+          "text": "shaved",
+          "startMs": 330437,
+          "endMs": 330924,
+          "role": "narrator"
+        },
+        {
+          "text": "one",
+          "startMs": 331174,
+          "endMs": 331425,
+          "role": "narrator"
+        },
+        {
+          "text": "side",
+          "startMs": 331438,
+          "endMs": 331767,
+          "role": "narrator"
+        },
+        {
+          "text": "neat",
+          "startMs": 331780,
+          "endMs": 332083,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 332096,
+          "endMs": 332215,
+          "role": "narrator"
+        },
+        {
+          "text": "one",
+          "startMs": 332228,
+          "endMs": 332465,
+          "role": "narrator"
+        },
+        {
+          "text": "side",
+          "startMs": 332479,
+          "endMs": 332874,
+          "role": "narrator"
+        },
+        {
+          "text": "still",
+          "startMs": 332887,
+          "endMs": 333255,
+          "role": "narrator"
+        },
+        {
+          "text": "waiting",
+          "startMs": 333268,
+          "endMs": 333875,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 334796,
+          "endMs": 334940,
+          "role": "narrator"
+        },
+        {
+          "text": "sat",
+          "startMs": 334953,
+          "endMs": 335244,
+          "role": "narrator"
+        },
+        {
+          "text": "on",
+          "startMs": 335257,
+          "endMs": 335349,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 335362,
+          "endMs": 335454,
+          "role": "narrator"
+        },
+        {
+          "text": "floor",
+          "startMs": 335468,
+          "endMs": 335810,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 335823,
+          "endMs": 335968,
+          "role": "narrator"
+        },
+        {
+          "text": "opened",
+          "startMs": 335981,
+          "endMs": 336324,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 336337,
+          "endMs": 336416,
+          "role": "narrator"
+        },
+        {
+          "text": "box",
+          "startMs": 336429,
+          "endMs": 336995,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 337904,
+          "endMs": 338049,
+          "role": "narrator"
+        },
+        {
+          "text": "lifted",
+          "startMs": 338062,
+          "endMs": 338470,
+          "role": "narrator"
+        },
+        {
+          "text": "each",
+          "startMs": 338483,
+          "endMs": 338733,
+          "role": "narrator"
+        },
+        {
+          "text": "bottle",
+          "startMs": 338746,
+          "endMs": 339273,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 340182,
+          "endMs": 340353,
+          "role": "narrator"
+        },
+        {
+          "text": "sniffed",
+          "startMs": 340366,
+          "endMs": 340945,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 341854,
+          "endMs": 342012,
+          "role": "narrator"
+        },
+        {
+          "text": "held",
+          "startMs": 342025,
+          "endMs": 342315,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 342328,
+          "endMs": 342394,
+          "role": "narrator"
+        },
+        {
+          "text": "lump",
+          "startMs": 342407,
+          "endMs": 342710,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 342724,
+          "endMs": 342855,
+          "role": "narrator"
+        },
+        {
+          "text": "aloes",
+          "startMs": 342868,
+          "endMs": 343263,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 343276,
+          "endMs": 343395,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 343408,
+          "endMs": 343526,
+          "role": "narrator"
+        },
+        {
+          "text": "light",
+          "startMs": 343539,
+          "endMs": 344054,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 344961,
+          "endMs": 345119,
+          "role": "narrator"
+        },
+        {
+          "text": "turned",
+          "startMs": 345133,
+          "endMs": 345449,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 345462,
+          "endMs": 345555,
+          "role": "narrator"
+        },
+        {
+          "text": "musk",
+          "startMs": 345568,
+          "endMs": 345897,
+          "role": "narrator"
+        },
+        {
+          "text": "over",
+          "startMs": 345910,
+          "endMs": 346252,
+          "role": "narrator"
+        },
+        {
+          "text": "as",
+          "startMs": 346265,
+          "endMs": 346423,
+          "role": "narrator"
+        },
+        {
+          "text": "if",
+          "startMs": 346436,
+          "endMs": 346582,
+          "role": "narrator"
+        },
+        {
+          "text": "it",
+          "startMs": 346595,
+          "endMs": 346700,
+          "role": "narrator"
+        },
+        {
+          "text": "were",
+          "startMs": 346713,
+          "endMs": 346858,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 346871,
+          "endMs": 346950,
+          "role": "narrator"
+        },
+        {
+          "text": "jewel",
+          "startMs": 346963,
+          "endMs": 347477,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "“This is fine,” he said. “This is finer. This I must smell twice. A barber should know perfumes, because a well-shaved head deserves a pleasant scent.”",
+      "startChar": 4124,
+      "endChar": 4271,
+      "startMs": 348497,
+      "endMs": 360910,
+      "words": [
+        {
+          "text": "This",
+          "startMs": 348497,
+          "endMs": 348670,
+          "role": "silentman"
+        },
+        {
+          "text": "is",
+          "startMs": 348683,
+          "endMs": 348817,
+          "role": "silentman"
+        },
+        {
+          "text": "fine",
+          "startMs": 348830,
+          "endMs": 349376,
+          "role": "silentman"
+        },
+        {
+          "text": "he",
+          "startMs": 350415,
+          "endMs": 350575,
+          "role": "narrator"
+        },
+        {
+          "text": "said",
+          "startMs": 350588,
+          "endMs": 351014,
+          "role": "narrator"
+        },
+        {
+          "text": "This",
+          "startMs": 352308,
+          "endMs": 352493,
+          "role": "silentman"
+        },
+        {
+          "text": "is",
+          "startMs": 352507,
+          "endMs": 352638,
+          "role": "silentman"
+        },
+        {
+          "text": "finer",
+          "startMs": 352651,
+          "endMs": 353218,
+          "role": "silentman"
+        },
+        {
+          "text": "This",
+          "startMs": 354131,
+          "endMs": 354355,
+          "role": "silentman"
+        },
+        {
+          "text": "I",
+          "startMs": 354368,
+          "endMs": 354461,
+          "role": "silentman"
+        },
+        {
+          "text": "must",
+          "startMs": 354474,
+          "endMs": 354738,
+          "role": "silentman"
+        },
+        {
+          "text": "smell",
+          "startMs": 354751,
+          "endMs": 355081,
+          "role": "silentman"
+        },
+        {
+          "text": "twice",
+          "startMs": 355094,
+          "endMs": 355674,
+          "role": "silentman"
+        },
+        {
+          "text": "A",
+          "startMs": 356597,
+          "endMs": 356715,
+          "role": "silentman"
+        },
+        {
+          "text": "barber",
+          "startMs": 356729,
+          "endMs": 357098,
+          "role": "silentman"
+        },
+        {
+          "text": "should",
+          "startMs": 357111,
+          "endMs": 357323,
+          "role": "silentman"
+        },
+        {
+          "text": "know",
+          "startMs": 357336,
+          "endMs": 357520,
+          "role": "silentman"
+        },
+        {
+          "text": "perfumes",
+          "startMs": 357533,
+          "endMs": 358233,
+          "role": "silentman"
+        },
+        {
+          "text": "because",
+          "startMs": 358377,
+          "endMs": 358642,
+          "role": "silentman"
+        },
+        {
+          "text": "a",
+          "startMs": 358655,
+          "endMs": 358720,
+          "role": "silentman"
+        },
+        {
+          "text": "well-shaved",
+          "startMs": 358734,
+          "endMs": 359327,
+          "role": "silentman"
+        },
+        {
+          "text": "head",
+          "startMs": 359340,
+          "endMs": 359538,
+          "role": "silentman"
+        },
+        {
+          "text": "deserves",
+          "startMs": 359551,
+          "endMs": 360000,
+          "role": "silentman"
+        },
+        {
+          "text": "a",
+          "startMs": 360013,
+          "endMs": 360079,
+          "role": "silentman"
+        },
+        {
+          "text": "pleasant",
+          "startMs": 360092,
+          "endMs": 360461,
+          "role": "silentman"
+        },
+        {
+          "text": "scent",
+          "startMs": 360475,
+          "endMs": 360910,
+          "role": "silentman"
+        }
+      ]
+    },
+    {
+      "text": "The young man sat with soap on one side of his head and hair on the other, watching the barber examine every bottle. A fly buzzed at the window. The page stood in the doorway, trying not to laugh. The morning moved. The friend waited. The barber talked, and sniffed, and talked again, and the razor lay forgotten on the cloth. Each cork made a small pop. Each scent filled the room: sharp, sweet, smoky, and strange.",
+      "startChar": 4272,
+      "endChar": 4688,
+      "startMs": 361954,
+      "endMs": 394504,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 361954,
+          "endMs": 362086,
+          "role": "narrator"
+        },
+        {
+          "text": "young",
+          "startMs": 362099,
+          "endMs": 362388,
+          "role": "narrator"
+        },
+        {
+          "text": "man",
+          "startMs": 362402,
+          "endMs": 362666,
+          "role": "narrator"
+        },
+        {
+          "text": "sat",
+          "startMs": 362679,
+          "endMs": 363034,
+          "role": "narrator"
+        },
+        {
+          "text": "with",
+          "startMs": 363047,
+          "endMs": 363218,
+          "role": "narrator"
+        },
+        {
+          "text": "soap",
+          "startMs": 363231,
+          "endMs": 363587,
+          "role": "narrator"
+        },
+        {
+          "text": "on",
+          "startMs": 363600,
+          "endMs": 363771,
+          "role": "narrator"
+        },
+        {
+          "text": "one",
+          "startMs": 363784,
+          "endMs": 364047,
+          "role": "narrator"
+        },
+        {
+          "text": "side",
+          "startMs": 364060,
+          "endMs": 364390,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 364404,
+          "endMs": 364496,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 364509,
+          "endMs": 364654,
+          "role": "narrator"
+        },
+        {
+          "text": "head",
+          "startMs": 364667,
+          "endMs": 364930,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 364943,
+          "endMs": 365048,
+          "role": "narrator"
+        },
+        {
+          "text": "hair",
+          "startMs": 365061,
+          "endMs": 365272,
+          "role": "narrator"
+        },
+        {
+          "text": "on",
+          "startMs": 365285,
+          "endMs": 365430,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 365443,
+          "endMs": 365548,
+          "role": "narrator"
+        },
+        {
+          "text": "other",
+          "startMs": 365561,
+          "endMs": 365839,
+          "role": "narrator"
+        },
+        {
+          "text": "watching",
+          "startMs": 366168,
+          "endMs": 366562,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 366576,
+          "endMs": 366694,
+          "role": "narrator"
+        },
+        {
+          "text": "barber",
+          "startMs": 366707,
+          "endMs": 367089,
+          "role": "narrator"
+        },
+        {
+          "text": "examine",
+          "startMs": 367102,
+          "endMs": 367669,
+          "role": "narrator"
+        },
+        {
+          "text": "every",
+          "startMs": 367682,
+          "endMs": 367971,
+          "role": "narrator"
+        },
+        {
+          "text": "bottle",
+          "startMs": 367984,
+          "endMs": 368550,
+          "role": "narrator"
+        },
+        {
+          "text": "A",
+          "startMs": 369462,
+          "endMs": 369554,
+          "role": "narrator"
+        },
+        {
+          "text": "fly",
+          "startMs": 369567,
+          "endMs": 369909,
+          "role": "narrator"
+        },
+        {
+          "text": "buzzed",
+          "startMs": 369922,
+          "endMs": 370357,
+          "role": "narrator"
+        },
+        {
+          "text": "at",
+          "startMs": 370371,
+          "endMs": 370463,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 370476,
+          "endMs": 370568,
+          "role": "narrator"
+        },
+        {
+          "text": "window",
+          "startMs": 370581,
+          "endMs": 371173,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 372082,
+          "endMs": 372227,
+          "role": "narrator"
+        },
+        {
+          "text": "page",
+          "startMs": 372240,
+          "endMs": 372635,
+          "role": "narrator"
+        },
+        {
+          "text": "stood",
+          "startMs": 372648,
+          "endMs": 372898,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 372911,
+          "endMs": 373003,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 373016,
+          "endMs": 373095,
+          "role": "narrator"
+        },
+        {
+          "text": "doorway",
+          "startMs": 373109,
+          "endMs": 373649,
+          "role": "narrator"
+        },
+        {
+          "text": "trying",
+          "startMs": 373912,
+          "endMs": 374294,
+          "role": "narrator"
+        },
+        {
+          "text": "not",
+          "startMs": 374307,
+          "endMs": 374557,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 374570,
+          "endMs": 374688,
+          "role": "narrator"
+        },
+        {
+          "text": "laugh",
+          "startMs": 374702,
+          "endMs": 375242,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 376150,
+          "endMs": 376295,
+          "role": "narrator"
+        },
+        {
+          "text": "morning",
+          "startMs": 376308,
+          "endMs": 376783,
+          "role": "narrator"
+        },
+        {
+          "text": "moved",
+          "startMs": 376796,
+          "endMs": 377361,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 378270,
+          "endMs": 378415,
+          "role": "narrator"
+        },
+        {
+          "text": "friend",
+          "startMs": 378428,
+          "endMs": 378823,
+          "role": "narrator"
+        },
+        {
+          "text": "waited",
+          "startMs": 378836,
+          "endMs": 379429,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 380337,
+          "endMs": 380495,
+          "role": "narrator"
+        },
+        {
+          "text": "barber",
+          "startMs": 380508,
+          "endMs": 380877,
+          "role": "narrator"
+        },
+        {
+          "text": "talked",
+          "startMs": 380890,
+          "endMs": 381391,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 381601,
+          "endMs": 381759,
+          "role": "narrator"
+        },
+        {
+          "text": "sniffed",
+          "startMs": 381772,
+          "endMs": 382286,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 382443,
+          "endMs": 382563,
+          "role": "narrator"
+        },
+        {
+          "text": "talked",
+          "startMs": 382576,
+          "endMs": 382931,
+          "role": "narrator"
+        },
+        {
+          "text": "again",
+          "startMs": 382944,
+          "endMs": 383379,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 383655,
+          "endMs": 383773,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 383787,
+          "endMs": 383892,
+          "role": "narrator"
+        },
+        {
+          "text": "razor",
+          "startMs": 383905,
+          "endMs": 384314,
+          "role": "narrator"
+        },
+        {
+          "text": "lay",
+          "startMs": 384327,
+          "endMs": 384551,
+          "role": "narrator"
+        },
+        {
+          "text": "forgotten",
+          "startMs": 384564,
+          "endMs": 385130,
+          "role": "narrator"
+        },
+        {
+          "text": "on",
+          "startMs": 385143,
+          "endMs": 385261,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 385274,
+          "endMs": 385367,
+          "role": "narrator"
+        },
+        {
+          "text": "cloth",
+          "startMs": 385380,
+          "endMs": 385907,
+          "role": "narrator"
+        },
+        {
+          "text": "Each",
+          "startMs": 386815,
+          "endMs": 387132,
+          "role": "narrator"
+        },
+        {
+          "text": "cork",
+          "startMs": 387145,
+          "endMs": 387487,
+          "role": "narrator"
+        },
+        {
+          "text": "made",
+          "startMs": 387500,
+          "endMs": 387750,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 387763,
+          "endMs": 387829,
+          "role": "narrator"
+        },
+        {
+          "text": "small",
+          "startMs": 387842,
+          "endMs": 388224,
+          "role": "narrator"
+        },
+        {
+          "text": "pop",
+          "startMs": 388237,
+          "endMs": 388659,
+          "role": "narrator"
+        },
+        {
+          "text": "Each",
+          "startMs": 389567,
+          "endMs": 389870,
+          "role": "narrator"
+        },
+        {
+          "text": "scent",
+          "startMs": 389883,
+          "endMs": 390199,
+          "role": "narrator"
+        },
+        {
+          "text": "filled",
+          "startMs": 390213,
+          "endMs": 390528,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 390542,
+          "endMs": 390647,
+          "role": "narrator"
+        },
+        {
+          "text": "room",
+          "startMs": 390660,
+          "endMs": 391055,
+          "role": "narrator"
+        },
+        {
+          "text": "sharp",
+          "startMs": 391331,
+          "endMs": 391806,
+          "role": "narrator"
+        },
+        {
+          "text": "sweet",
+          "startMs": 391977,
+          "endMs": 392424,
+          "role": "narrator"
+        },
+        {
+          "text": "smoky",
+          "startMs": 392648,
+          "endMs": 393320,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 393623,
+          "endMs": 393794,
+          "role": "narrator"
+        },
+        {
+          "text": "strange",
+          "startMs": 393807,
+          "endMs": 394504,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "“Finish my head,” said the young man. He touched the shaved side, then the unshaved side, and sighed.",
+      "startChar": 4689,
+      "endChar": 4788,
+      "startMs": 395529,
+      "endMs": 403796,
+      "words": [
+        {
+          "text": "Finish",
+          "startMs": 395529,
+          "endMs": 395915,
+          "role": "youngman045"
+        },
+        {
+          "text": "my",
+          "startMs": 395928,
+          "endMs": 396114,
+          "role": "youngman045"
+        },
+        {
+          "text": "head",
+          "startMs": 396127,
+          "endMs": 396553,
+          "role": "youngman045"
+        },
+        {
+          "text": "said",
+          "startMs": 397590,
+          "endMs": 397920,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 397933,
+          "endMs": 398026,
+          "role": "narrator"
+        },
+        {
+          "text": "young",
+          "startMs": 398040,
+          "endMs": 398356,
+          "role": "narrator"
+        },
+        {
+          "text": "man",
+          "startMs": 398369,
+          "endMs": 398818,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 399731,
+          "endMs": 399889,
+          "role": "narrator"
+        },
+        {
+          "text": "touched",
+          "startMs": 399902,
+          "endMs": 400259,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 400272,
+          "endMs": 400352,
+          "role": "narrator"
+        },
+        {
+          "text": "shaved",
+          "startMs": 400365,
+          "endMs": 400761,
+          "role": "narrator"
+        },
+        {
+          "text": "side",
+          "startMs": 400774,
+          "endMs": 401196,
+          "role": "narrator"
+        },
+        {
+          "text": "then",
+          "startMs": 401434,
+          "endMs": 401619,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 401632,
+          "endMs": 401750,
+          "role": "narrator"
+        },
+        {
+          "text": "unshaved",
+          "startMs": 401764,
+          "endMs": 402397,
+          "role": "narrator"
+        },
+        {
+          "text": "side",
+          "startMs": 402410,
+          "endMs": 402846,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 403057,
+          "endMs": 403215,
+          "role": "narrator"
+        },
+        {
+          "text": "sighed",
+          "startMs": 403228,
+          "endMs": 403796,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "“In a moment,” said the barber, opening another bottle. “First I must be sure these perfumes are worthy of you. A guest should arrive tidy, and a tidy head should smell of something better than soap.”",
+      "startChar": 4789,
+      "endChar": 4985,
+      "startMs": 404813,
+      "endMs": 418397,
+      "words": [
+        {
+          "text": "In",
+          "startMs": 404813,
+          "endMs": 404947,
+          "role": "silentman"
+        },
+        {
+          "text": "a",
+          "startMs": 404960,
+          "endMs": 404999,
+          "role": "silentman"
+        },
+        {
+          "text": "moment",
+          "startMs": 405014,
+          "endMs": 405546,
+          "role": "silentman"
+        },
+        {
+          "text": "said",
+          "startMs": 406707,
+          "endMs": 406984,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 406998,
+          "endMs": 407104,
+          "role": "narrator"
+        },
+        {
+          "text": "barber",
+          "startMs": 407117,
+          "endMs": 407594,
+          "role": "narrator"
+        },
+        {
+          "text": "opening",
+          "startMs": 407819,
+          "endMs": 408295,
+          "role": "narrator"
+        },
+        {
+          "text": "another",
+          "startMs": 408309,
+          "endMs": 408693,
+          "role": "narrator"
+        },
+        {
+          "text": "bottle",
+          "startMs": 408706,
+          "endMs": 409222,
+          "role": "narrator"
+        },
+        {
+          "text": "First",
+          "startMs": 410256,
+          "endMs": 410639,
+          "role": "silentman"
+        },
+        {
+          "text": "I",
+          "startMs": 410652,
+          "endMs": 410731,
+          "role": "silentman"
+        },
+        {
+          "text": "must",
+          "startMs": 410744,
+          "endMs": 410982,
+          "role": "silentman"
+        },
+        {
+          "text": "be",
+          "startMs": 410995,
+          "endMs": 411087,
+          "role": "silentman"
+        },
+        {
+          "text": "sure",
+          "startMs": 411100,
+          "endMs": 411338,
+          "role": "silentman"
+        },
+        {
+          "text": "these",
+          "startMs": 411351,
+          "endMs": 411615,
+          "role": "silentman"
+        },
+        {
+          "text": "perfumes",
+          "startMs": 411629,
+          "endMs": 412130,
+          "role": "silentman"
+        },
+        {
+          "text": "are",
+          "startMs": 412143,
+          "endMs": 412195,
+          "role": "silentman"
+        },
+        {
+          "text": "worthy",
+          "startMs": 412209,
+          "endMs": 412591,
+          "role": "silentman"
+        },
+        {
+          "text": "of",
+          "startMs": 412604,
+          "endMs": 412710,
+          "role": "silentman"
+        },
+        {
+          "text": "you",
+          "startMs": 412723,
+          "endMs": 413092,
+          "role": "silentman"
+        },
+        {
+          "text": "A",
+          "startMs": 414018,
+          "endMs": 414110,
+          "role": "silentman"
+        },
+        {
+          "text": "guest",
+          "startMs": 414124,
+          "endMs": 414427,
+          "role": "silentman"
+        },
+        {
+          "text": "should",
+          "startMs": 414440,
+          "endMs": 414612,
+          "role": "silentman"
+        },
+        {
+          "text": "arrive",
+          "startMs": 414625,
+          "endMs": 414981,
+          "role": "silentman"
+        },
+        {
+          "text": "tidy",
+          "startMs": 414994,
+          "endMs": 415403,
+          "role": "silentman"
+        },
+        {
+          "text": "and",
+          "startMs": 415667,
+          "endMs": 415745,
+          "role": "silentman"
+        },
+        {
+          "text": "a",
+          "startMs": 415759,
+          "endMs": 415825,
+          "role": "silentman"
+        },
+        {
+          "text": "tidy",
+          "startMs": 415839,
+          "endMs": 416208,
+          "role": "silentman"
+        },
+        {
+          "text": "head",
+          "startMs": 416221,
+          "endMs": 416458,
+          "role": "silentman"
+        },
+        {
+          "text": "should",
+          "startMs": 416471,
+          "endMs": 416670,
+          "role": "silentman"
+        },
+        {
+          "text": "smell",
+          "startMs": 416683,
+          "endMs": 416985,
+          "role": "silentman"
+        },
+        {
+          "text": "of",
+          "startMs": 416998,
+          "endMs": 417078,
+          "role": "silentman"
+        },
+        {
+          "text": "something",
+          "startMs": 417092,
+          "endMs": 417540,
+          "role": "silentman"
+        },
+        {
+          "text": "better",
+          "startMs": 417553,
+          "endMs": 417790,
+          "role": "silentman"
+        },
+        {
+          "text": "than",
+          "startMs": 417803,
+          "endMs": 417975,
+          "role": "silentman"
+        },
+        {
+          "text": "soap",
+          "startMs": 417988,
+          "endMs": 418397,
+          "role": "silentman"
+        }
+      ]
+    },
+    {
+      "text": "So the young man waited, half shaved, while the barber who would not stop talking sat among the open bottles and enjoyed every scent, as if a Friday visit could wait forever on a cork and a story.",
+      "startChar": 4986,
+      "endChar": 5182,
+      "startMs": 419422,
+      "endMs": 430797,
+      "words": [
+        {
+          "text": "So",
+          "startMs": 419422,
+          "endMs": 419726,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 419739,
+          "endMs": 419844,
+          "role": "narrator"
+        },
+        {
+          "text": "young",
+          "startMs": 419857,
+          "endMs": 420134,
+          "role": "narrator"
+        },
+        {
+          "text": "man",
+          "startMs": 420147,
+          "endMs": 420385,
+          "role": "narrator"
+        },
+        {
+          "text": "waited",
+          "startMs": 420398,
+          "endMs": 420925,
+          "role": "narrator"
+        },
+        {
+          "text": "half",
+          "startMs": 421162,
+          "endMs": 421452,
+          "role": "narrator"
+        },
+        {
+          "text": "shaved",
+          "startMs": 421466,
+          "endMs": 421980,
+          "role": "narrator"
+        },
+        {
+          "text": "while",
+          "startMs": 422243,
+          "endMs": 422428,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 422441,
+          "endMs": 422560,
+          "role": "narrator"
+        },
+        {
+          "text": "barber",
+          "startMs": 422573,
+          "endMs": 422968,
+          "role": "narrator"
+        },
+        {
+          "text": "who",
+          "startMs": 422981,
+          "endMs": 423127,
+          "role": "narrator"
+        },
+        {
+          "text": "would",
+          "startMs": 423140,
+          "endMs": 423284,
+          "role": "narrator"
+        },
+        {
+          "text": "not",
+          "startMs": 423298,
+          "endMs": 423508,
+          "role": "narrator"
+        },
+        {
+          "text": "stop",
+          "startMs": 423521,
+          "endMs": 423838,
+          "role": "narrator"
+        },
+        {
+          "text": "talking",
+          "startMs": 423851,
+          "endMs": 424286,
+          "role": "narrator"
+        },
+        {
+          "text": "sat",
+          "startMs": 424300,
+          "endMs": 424536,
+          "role": "narrator"
+        },
+        {
+          "text": "among",
+          "startMs": 424550,
+          "endMs": 424840,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 424853,
+          "endMs": 424945,
+          "role": "narrator"
+        },
+        {
+          "text": "open",
+          "startMs": 424958,
+          "endMs": 425275,
+          "role": "narrator"
+        },
+        {
+          "text": "bottles",
+          "startMs": 425288,
+          "endMs": 425736,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 425749,
+          "endMs": 425855,
+          "role": "narrator"
+        },
+        {
+          "text": "enjoyed",
+          "startMs": 425868,
+          "endMs": 426316,
+          "role": "narrator"
+        },
+        {
+          "text": "every",
+          "startMs": 426329,
+          "endMs": 426593,
+          "role": "narrator"
+        },
+        {
+          "text": "scent",
+          "startMs": 426606,
+          "endMs": 427015,
+          "role": "narrator"
+        },
+        {
+          "text": "as",
+          "startMs": 427226,
+          "endMs": 427384,
+          "role": "narrator"
+        },
+        {
+          "text": "if",
+          "startMs": 427397,
+          "endMs": 427529,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 427542,
+          "endMs": 427608,
+          "role": "narrator"
+        },
+        {
+          "text": "Friday",
+          "startMs": 427621,
+          "endMs": 428056,
+          "role": "narrator"
+        },
+        {
+          "text": "visit",
+          "startMs": 428070,
+          "endMs": 428425,
+          "role": "narrator"
+        },
+        {
+          "text": "could",
+          "startMs": 428438,
+          "endMs": 428609,
+          "role": "narrator"
+        },
+        {
+          "text": "wait",
+          "startMs": 428622,
+          "endMs": 428900,
+          "role": "narrator"
+        },
+        {
+          "text": "forever",
+          "startMs": 428913,
+          "endMs": 429414,
+          "role": "narrator"
+        },
+        {
+          "text": "on",
+          "startMs": 429427,
+          "endMs": 429585,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 429598,
+          "endMs": 429664,
+          "role": "narrator"
+        },
+        {
+          "text": "cork",
+          "startMs": 429677,
+          "endMs": 430046,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 430060,
+          "endMs": 430165,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 430178,
+          "endMs": 430244,
+          "role": "narrator"
+        },
+        {
+          "text": "story",
+          "startMs": 430257,
+          "endMs": 430797,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "A Friday visit can wait forever if the talk never stops. A tidy head is no use if the guest never leaves the bottles.",
+      "startChar": 5183,
+      "endChar": 5300,
+      "startMs": 431834,
+      "endMs": 440348,
+      "words": [
+        {
+          "text": "A",
+          "startMs": 431834,
+          "endMs": 431923,
+          "role": "moral"
+        },
+        {
+          "text": "Friday",
+          "startMs": 431937,
+          "endMs": 432425,
+          "role": "moral"
+        },
+        {
+          "text": "visit",
+          "startMs": 432439,
+          "endMs": 432778,
+          "role": "moral"
+        },
+        {
+          "text": "can",
+          "startMs": 432792,
+          "endMs": 432984,
+          "role": "moral"
+        },
+        {
+          "text": "wait",
+          "startMs": 432999,
+          "endMs": 433294,
+          "role": "moral"
+        },
+        {
+          "text": "forever",
+          "startMs": 433309,
+          "endMs": 433795,
+          "role": "moral"
+        },
+        {
+          "text": "if",
+          "startMs": 433810,
+          "endMs": 433972,
+          "role": "moral"
+        },
+        {
+          "text": "the",
+          "startMs": 433986,
+          "endMs": 434089,
+          "role": "moral"
+        },
+        {
+          "text": "talk",
+          "startMs": 434104,
+          "endMs": 434473,
+          "role": "moral"
+        },
+        {
+          "text": "never",
+          "startMs": 434487,
+          "endMs": 434783,
+          "role": "moral"
+        },
+        {
+          "text": "stops",
+          "startMs": 434797,
+          "endMs": 435445,
+          "role": "moral"
+        },
+        {
+          "text": "A",
+          "startMs": 436487,
+          "endMs": 436589,
+          "role": "moral"
+        },
+        {
+          "text": "tidy",
+          "startMs": 436604,
+          "endMs": 436987,
+          "role": "moral"
+        },
+        {
+          "text": "head",
+          "startMs": 437002,
+          "endMs": 437327,
+          "role": "moral"
+        },
+        {
+          "text": "is",
+          "startMs": 437341,
+          "endMs": 437503,
+          "role": "moral"
+        },
+        {
+          "text": "no",
+          "startMs": 437518,
+          "endMs": 437784,
+          "role": "moral"
+        },
+        {
+          "text": "use",
+          "startMs": 437798,
+          "endMs": 438196,
+          "role": "moral"
+        },
+        {
+          "text": "if",
+          "startMs": 438211,
+          "endMs": 438343,
+          "role": "moral"
+        },
+        {
+          "text": "the",
+          "startMs": 438358,
+          "endMs": 438476,
+          "role": "moral"
+        },
+        {
+          "text": "guest",
+          "startMs": 438491,
+          "endMs": 438830,
+          "role": "moral"
+        },
+        {
+          "text": "never",
+          "startMs": 438844,
+          "endMs": 439110,
+          "role": "moral"
+        },
+        {
+          "text": "leaves",
+          "startMs": 439125,
+          "endMs": 439508,
+          "role": "moral"
+        },
+        {
+          "text": "the",
+          "startMs": 439523,
+          "endMs": 439641,
+          "role": "moral"
+        },
+        {
+          "text": "bottles",
+          "startMs": 439655,
+          "endMs": 440348,
+          "role": "moral"
+        }
+      ]
+    }
+  ]
+}

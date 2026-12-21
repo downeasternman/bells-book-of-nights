@@ -43,3 +43,5 @@ The man smiled. “Perhaps I would not have believed a dream about my own courty
 That night he slept in his own house. The fountain ticked softly, as fountains do when they are glad to work again. Under it the hole was filled, and the garden was level. The man dreamed no more of distant cities. He dreamed of water, and of morning, and of a spade leaning by the wall, its work done.
 
 In the morning he filled a jar from the fountain and drank. The water tasted like home. He thought of sending a letter to Cairo, to thank the chief of police for a dream told at the right time. Then he thought a letter might sound too strange. Instead he planted a small tree by the fountain, so that the garden would have shade again. The tree would grow slowly. The man, who had once hurried across the world, was content to wait.
+
+Moral: A dream told at the right time can send a man home. Dig under your own fountain, and drink the water that tastes like home.

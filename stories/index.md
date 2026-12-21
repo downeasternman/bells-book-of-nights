@@ -49,6 +49,7 @@ Body word counts exclude the title, the label lines, and any note.
 | 306 | 5+ | Three Gifts for the King | `306-three-gifts-for-the-king.md` | 1040 | Edited for content. |
 | 307 | 5+ | The Horse That Flew | `307-the-horse-that-flew.md` | 1018 | Edited for content. |
 | 308 | 5+ | The Prince Turns the Pin | `308-the-prince-turns-the-pin.md` | 1041 | Edited for content. |
+| 387 | 5+ | Checkmate | `387-checkmate.md` | 1061 | Edited for content. / Loosely based on Burton’s tale. |
 | 313 | 6+ | Away Over the Army | `313-away-over-the-army.md` | 1245 | Edited for content. |
 | 315 | 6+ | Two Riders on the Ebony Horse | `315-two-riders-on-the-ebony-horse.md` | 1132 | Edited for content. |
 | 319 | 6+ | Escape from the Meadow | `319-escape-from-the-meadow.md` | 1145 | Edited for content. |
@@ -59,7 +60,6 @@ Body word counts exclude the title, the label lines, and any note.
 | 364 | 6+ | The Rukh and the Falling Rock | `364-the-rukh-and-the-falling-rock.md` | 1103 | Edited for content. |
 | 381 | 6+ | Gold from the Ceiling | `381-gold-from-the-ceiling.md` | 1105 | Edited for content. |
 | 385 | 6+ | Tawaddud Meets the Caliph | `385-tawaddud-meets-the-caliph.md` | 1141 | Edited for content. |
-| 387 | 6+ | Checkmate | `387-checkmate.md` | 1119 | Edited for content. / Loosely based on Burton’s tale. |
 | 411 | 6+ | Left in the Honey Cistern | `411-left-in-the-honey-cistern.md` | 1114 | Edited for content. |
 | 412 | 6+ | The Queen of the Serpents | `412-the-queen-of-the-serpents.md` | 1109 | Edited for content. |
 | 421 | 6+ | After the Gazelle | `421-after-the-gazelle.md` | 1106 | Edited for content. |

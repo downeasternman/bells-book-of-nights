@@ -46,3 +46,5 @@ Kamar al-Zaman’s face changed from confusion to joy. He stepped forward. Budur
 They sat together, the three of them, and told their stories: the bird, the garden, the gold, the throne, the waiting. Kamar al-Zaman apologised for taking the jewel without asking. Budur apologised for the long disguise. Hayat al-Nufus said both apologies were accepted, and that supper was waiting. They laughed again, more softly this time, and the throne room felt like an ordinary room at last.
 
 Later they would tell King Armanus the truth, and he would marvel and be glad. That night they did not hurry. Lamps burned in the quiet room. Budur, still in her king’s coat, sat beside Kamar al-Zaman, and he held her hand. The laugh that had given her away still seemed to hang in the air, warm and familiar. Hayat al-Nufus brought fruit and then left them to talk. Outside, the City of Ebony settled into sleep, and the two who had been lost to each other were together again.
+
+Moral: A true laugh can give away the one you thought was lost. Sit together, tell the long road, and hold the hand that found you.

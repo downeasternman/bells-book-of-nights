@@ -1,0 +1,6370 @@
+{
+  "image": 28,
+  "voice": "multi",
+  "rate": "-5%",
+  "durationMs": 407974,
+  "speakText": "Ajib, son of Khazib, was a king and the son of a king. His city stood on the shore, and the sea lay wide in front of it. He loved ships. He had merchant ships, and pleasure boats, and a proud fleet that knew the islands near his coast. One season he wished to visit those islands. He took ten ships, a month of food, and a company of sailors, and he set out on a voyage of twenty days. For a while the weather was fair. The sails filled. The islands came and went, green and small. Then, one night, a head wind struck them. The sea rose. The waves beat the hulls. Darkness closed over the water, and the ships tossed until morning. Ajib stood with the captain and held the rail, and the sailors called to one another through the noise. When dawn came, the wind fell. The sea lay smooth. They found an island, landed, cooked food, and rested for two days. The sailors mended a torn rope and dried their clothes on the rocks. Ajib walked the beach and was glad of firm ground. Then they sailed on. The land shrank behind them. The water grew strange. Birds they did not know flew over the ships. The captain lost his reckoning. He looked at the sun, and at the stars, and shook his head. He sent the look-out up the mast. O Rais, cried the look-out, to starboard I see something dark, like a fish on the sea. To larboard there is a shape that is now black and now bright. The captain heard those words and sat down hard on the deck. We are far off our course, he said. The storm, and then the calm, and then eleven days of wandering, have brought us into waters I hoped never to see. Tomorrow we shall come to a mountain of black stone, called the Magnet Mountain. The currents carry ships there whether they wish it or not. Ajib asked him to explain. When a ship comes under that mountain, said the captain, the nails fly out of the planks. Every piece of iron leaps to the rock, because the mountain is loadstone, and loadstone loves iron. On the top there is a dome of yellow brass on ten columns, and on the dome a horseman of brass with a lance. Many ships have been lost there since old days. The bright spot on the summit is that dome. The sailors were afraid. They did not sleep. In the morning the Magnet Mountain stood nearer, black against the sky, and the current pulled them towards it. When the ships came under the lee of the mountain, the wonder began. The planks opened. Nails flew out like a swarm of bees and stuck to the black rock. Iron fittings, rings, and tools leaped from the decks and clung to the mountain in a dark net. The ships, with nothing left to hold them together, came apart on the water. The sea was rough around the rocks. Planks floated. Barrels bobbed. Sailors called to one another and swam. Ajib saw men catch hold of spars and drift towards a farther shore. He saw others climb onto floating decks and paddle with boards. The mountain had torn the ships apart, but the people of the fleet were not swallowed. They scattered on the bright water, wet and shaken, and most of them found something that would float. Ajib himself caught a plank from one of the broken ships. The wind and the waves pushed it towards the foot of the Magnet Mountain. He held on. Spray flew over him. The black rock rose higher and higher, until the plank bumped the shore at the mountain’s feet. He crawled onto the stone. His clothes streamed. His ship was gone, and the nails of it glittered on the cliff like a thousand dark stars. Above him he saw a path, cut in steps out of the rock, leading towards the summit. On the summit the brass dome shone, and the brass horseman stood against the sky. Ajib stood on the shore of the Magnet Mountain and looked up. The sea still moved behind him. Far off, some of his sailors were small shapes on floating wood, heading for other land. He called out, and a few answered, but the mountain stood between them. For now he was alone at the foot of the black rock, with the torn ships behind him and the stepped path in front. He wrung the water from his sleeves. He found a little food still tied at his belt, ate a mouthful, and thanked the morning for the solid stone under his feet. He put his hand on the stone. It was cold, and it hummed faintly, as if the iron in the world were listening. He began to climb. The steps were steep. The wind pulled at his coat. He went slowly, one notch, then another, keeping his eyes on the path and not on the drop to the sea. At last he reached the top. The dome stood there, yellow and quiet. The brass horseman sat his brass horse and held his lance. Ajib did not touch him. He walked once around the dome and saw the sea on every side, and the glitter of nails on the black slopes, and the small broken shapes of wood far below. He only stood on the Magnet Mountain, breathing hard, alive, with the torn sea below and the wide sky above. The voyage had gone wrong. The ships were gone. The mountain had called every nail out of the wood. Yet Ajib had reached the summit, and for that hour the climb was enough. He sat in the lee of the dome, looked out over the water, and waited for what the morning would bring. The brass horseman kept his silent watch. The sea shone. Ajib rested his back against the yellow dome and let the wind dry the last of the spray from his hair. Some shores pull every nail from the wood. Climb on, rest by the dome, and wait for what morning brings.",
+  "roles": {
+    "captain": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-5%",
+      "pitch": "-6Hz"
+    },
+    "lookout": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-5%",
+      "pitch": "+4Hz"
+    },
+    "moral": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-15%",
+      "pitch": "-30Hz"
+    },
+    "narrator": {
+      "voice": "en-GB-SoniaNeural",
+      "rate": "-5%",
+      "pitch": "+0Hz"
+    }
+  },
+  "paragraphs": [
+    {
+      "text": "Ajib, son of Khazib, was a king and the son of a king. His city stood on the shore, and the sea lay wide in front of it. He loved ships. He had merchant ships, and pleasure boats, and a proud fleet that knew the islands near his coast.",
+      "startChar": 0,
+      "endChar": 235,
+      "startMs": 102,
+      "endMs": 17349,
+      "words": [
+        {
+          "text": "Ajib",
+          "startMs": 102,
+          "endMs": 590,
+          "role": "narrator"
+        },
+        {
+          "text": "son",
+          "startMs": 774,
+          "endMs": 1037,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 1051,
+          "endMs": 1169,
+          "role": "narrator"
+        },
+        {
+          "text": "Khazib",
+          "startMs": 1182,
+          "endMs": 1630,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 1828,
+          "endMs": 1973,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 1986,
+          "endMs": 2065,
+          "role": "narrator"
+        },
+        {
+          "text": "king",
+          "startMs": 2079,
+          "endMs": 2408,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 2421,
+          "endMs": 2500,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 2513,
+          "endMs": 2618,
+          "role": "narrator"
+        },
+        {
+          "text": "son",
+          "startMs": 2631,
+          "endMs": 2909,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 2922,
+          "endMs": 3027,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 3040,
+          "endMs": 3106,
+          "role": "narrator"
+        },
+        {
+          "text": "king",
+          "startMs": 3119,
+          "endMs": 3593,
+          "role": "narrator"
+        },
+        {
+          "text": "His",
+          "startMs": 4518,
+          "endMs": 4716,
+          "role": "narrator"
+        },
+        {
+          "text": "city",
+          "startMs": 4729,
+          "endMs": 5111,
+          "role": "narrator"
+        },
+        {
+          "text": "stood",
+          "startMs": 5124,
+          "endMs": 5401,
+          "role": "narrator"
+        },
+        {
+          "text": "on",
+          "startMs": 5414,
+          "endMs": 5546,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 5559,
+          "endMs": 5638,
+          "role": "narrator"
+        },
+        {
+          "text": "shore",
+          "startMs": 5651,
+          "endMs": 6151,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 6481,
+          "endMs": 6613,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 6626,
+          "endMs": 6731,
+          "role": "narrator"
+        },
+        {
+          "text": "sea",
+          "startMs": 6744,
+          "endMs": 7007,
+          "role": "narrator"
+        },
+        {
+          "text": "lay",
+          "startMs": 7021,
+          "endMs": 7258,
+          "role": "narrator"
+        },
+        {
+          "text": "wide",
+          "startMs": 7272,
+          "endMs": 7614,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 7627,
+          "endMs": 7745,
+          "role": "narrator"
+        },
+        {
+          "text": "front",
+          "startMs": 7759,
+          "endMs": 8023,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 8036,
+          "endMs": 8128,
+          "role": "narrator"
+        },
+        {
+          "text": "it",
+          "startMs": 8141,
+          "endMs": 8470,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 9379,
+          "endMs": 9537,
+          "role": "narrator"
+        },
+        {
+          "text": "loved",
+          "startMs": 9551,
+          "endMs": 9880,
+          "role": "narrator"
+        },
+        {
+          "text": "ships",
+          "startMs": 9893,
+          "endMs": 10473,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 11382,
+          "endMs": 11553,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 11566,
+          "endMs": 11750,
+          "role": "narrator"
+        },
+        {
+          "text": "merchant",
+          "startMs": 11764,
+          "endMs": 12265,
+          "role": "narrator"
+        },
+        {
+          "text": "ships",
+          "startMs": 12278,
+          "endMs": 12804,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 13029,
+          "endMs": 13187,
+          "role": "narrator"
+        },
+        {
+          "text": "pleasure",
+          "startMs": 13200,
+          "endMs": 13568,
+          "role": "narrator"
+        },
+        {
+          "text": "boats",
+          "startMs": 13581,
+          "endMs": 14056,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 14214,
+          "endMs": 14345,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 14359,
+          "endMs": 14424,
+          "role": "narrator"
+        },
+        {
+          "text": "proud",
+          "startMs": 14438,
+          "endMs": 14820,
+          "role": "narrator"
+        },
+        {
+          "text": "fleet",
+          "startMs": 14833,
+          "endMs": 15307,
+          "role": "narrator"
+        },
+        {
+          "text": "that",
+          "startMs": 15320,
+          "endMs": 15505,
+          "role": "narrator"
+        },
+        {
+          "text": "knew",
+          "startMs": 15519,
+          "endMs": 15742,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 15755,
+          "endMs": 15900,
+          "role": "narrator"
+        },
+        {
+          "text": "islands",
+          "startMs": 15913,
+          "endMs": 16335,
+          "role": "narrator"
+        },
+        {
+          "text": "near",
+          "startMs": 16348,
+          "endMs": 16572,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 16585,
+          "endMs": 16756,
+          "role": "narrator"
+        },
+        {
+          "text": "coast",
+          "startMs": 16770,
+          "endMs": 17349,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "One season he wished to visit those islands. He took ten ships, a month of food, and a company of sailors, and he set out on a voyage of twenty days. For a while the weather was fair. The sails filled. The islands came and went, green and small. Then, one night, a head wind struck them. The sea rose. The waves beat the hulls. Darkness closed over the water, and the ships tossed until morning. Ajib stood with the captain and held the rail, and the sailors called to one another through the noise.",
+      "startChar": 236,
+      "endChar": 735,
+      "startMs": 18364,
+      "endMs": 57111,
+      "words": [
+        {
+          "text": "One",
+          "startMs": 18364,
+          "endMs": 18654,
+          "role": "narrator"
+        },
+        {
+          "text": "season",
+          "startMs": 18667,
+          "endMs": 19127,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 19140,
+          "endMs": 19286,
+          "role": "narrator"
+        },
+        {
+          "text": "wished",
+          "startMs": 19299,
+          "endMs": 19628,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 19641,
+          "endMs": 19773,
+          "role": "narrator"
+        },
+        {
+          "text": "visit",
+          "startMs": 19786,
+          "endMs": 20155,
+          "role": "narrator"
+        },
+        {
+          "text": "those",
+          "startMs": 20168,
+          "endMs": 20418,
+          "role": "narrator"
+        },
+        {
+          "text": "islands",
+          "startMs": 20431,
+          "endMs": 21063,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 21974,
+          "endMs": 22145,
+          "role": "narrator"
+        },
+        {
+          "text": "took",
+          "startMs": 22158,
+          "endMs": 22448,
+          "role": "narrator"
+        },
+        {
+          "text": "ten",
+          "startMs": 22461,
+          "endMs": 22737,
+          "role": "narrator"
+        },
+        {
+          "text": "ships",
+          "startMs": 22750,
+          "endMs": 23238,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 23383,
+          "endMs": 23422,
+          "role": "narrator"
+        },
+        {
+          "text": "month",
+          "startMs": 23436,
+          "endMs": 23725,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 23738,
+          "endMs": 23857,
+          "role": "narrator"
+        },
+        {
+          "text": "food",
+          "startMs": 23870,
+          "endMs": 24278,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 24501,
+          "endMs": 24647,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 24660,
+          "endMs": 24726,
+          "role": "narrator"
+        },
+        {
+          "text": "company",
+          "startMs": 24739,
+          "endMs": 25213,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 25226,
+          "endMs": 25331,
+          "role": "narrator"
+        },
+        {
+          "text": "sailors",
+          "startMs": 25344,
+          "endMs": 25950,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 26213,
+          "endMs": 26331,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 26344,
+          "endMs": 26464,
+          "role": "narrator"
+        },
+        {
+          "text": "set",
+          "startMs": 26477,
+          "endMs": 26766,
+          "role": "narrator"
+        },
+        {
+          "text": "out",
+          "startMs": 26780,
+          "endMs": 27003,
+          "role": "narrator"
+        },
+        {
+          "text": "on",
+          "startMs": 27017,
+          "endMs": 27148,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 27161,
+          "endMs": 27227,
+          "role": "narrator"
+        },
+        {
+          "text": "voyage",
+          "startMs": 27240,
+          "endMs": 27674,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 27688,
+          "endMs": 27806,
+          "role": "narrator"
+        },
+        {
+          "text": "twenty",
+          "startMs": 27819,
+          "endMs": 28254,
+          "role": "narrator"
+        },
+        {
+          "text": "days",
+          "startMs": 28268,
+          "endMs": 28807,
+          "role": "narrator"
+        },
+        {
+          "text": "For",
+          "startMs": 29728,
+          "endMs": 29925,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 29939,
+          "endMs": 30018,
+          "role": "narrator"
+        },
+        {
+          "text": "while",
+          "startMs": 30032,
+          "endMs": 30387,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 30400,
+          "endMs": 30505,
+          "role": "narrator"
+        },
+        {
+          "text": "weather",
+          "startMs": 30519,
+          "endMs": 30821,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 30834,
+          "endMs": 31032,
+          "role": "narrator"
+        },
+        {
+          "text": "fair",
+          "startMs": 31045,
+          "endMs": 31505,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 32414,
+          "endMs": 32559,
+          "role": "narrator"
+        },
+        {
+          "text": "sails",
+          "startMs": 32572,
+          "endMs": 33059,
+          "role": "narrator"
+        },
+        {
+          "text": "filled",
+          "startMs": 33072,
+          "endMs": 33559,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 34481,
+          "endMs": 34626,
+          "role": "narrator"
+        },
+        {
+          "text": "islands",
+          "startMs": 34639,
+          "endMs": 35073,
+          "role": "narrator"
+        },
+        {
+          "text": "came",
+          "startMs": 35086,
+          "endMs": 35415,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 35428,
+          "endMs": 35535,
+          "role": "narrator"
+        },
+        {
+          "text": "went",
+          "startMs": 35548,
+          "endMs": 35969,
+          "role": "narrator"
+        },
+        {
+          "text": "green",
+          "startMs": 36324,
+          "endMs": 36640,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 36653,
+          "endMs": 36771,
+          "role": "narrator"
+        },
+        {
+          "text": "small",
+          "startMs": 36785,
+          "endMs": 37338,
+          "role": "narrator"
+        },
+        {
+          "text": "Then",
+          "startMs": 38246,
+          "endMs": 38628,
+          "role": "narrator"
+        },
+        {
+          "text": "one",
+          "startMs": 38878,
+          "endMs": 39155,
+          "role": "narrator"
+        },
+        {
+          "text": "night",
+          "startMs": 39168,
+          "endMs": 39576,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 39826,
+          "endMs": 39866,
+          "role": "narrator"
+        },
+        {
+          "text": "head",
+          "startMs": 39879,
+          "endMs": 40142,
+          "role": "narrator"
+        },
+        {
+          "text": "wind",
+          "startMs": 40155,
+          "endMs": 40445,
+          "role": "narrator"
+        },
+        {
+          "text": "struck",
+          "startMs": 40458,
+          "endMs": 40826,
+          "role": "narrator"
+        },
+        {
+          "text": "them",
+          "startMs": 40839,
+          "endMs": 41143,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 42064,
+          "endMs": 42209,
+          "role": "narrator"
+        },
+        {
+          "text": "sea",
+          "startMs": 42222,
+          "endMs": 42485,
+          "role": "narrator"
+        },
+        {
+          "text": "rose",
+          "startMs": 42498,
+          "endMs": 42999,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 43920,
+          "endMs": 44052,
+          "role": "narrator"
+        },
+        {
+          "text": "waves",
+          "startMs": 44065,
+          "endMs": 44513,
+          "role": "narrator"
+        },
+        {
+          "text": "beat",
+          "startMs": 44527,
+          "endMs": 44790,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 44803,
+          "endMs": 44895,
+          "role": "narrator"
+        },
+        {
+          "text": "hulls",
+          "startMs": 44908,
+          "endMs": 45487,
+          "role": "narrator"
+        },
+        {
+          "text": "Darkness",
+          "startMs": 46396,
+          "endMs": 46922,
+          "role": "narrator"
+        },
+        {
+          "text": "closed",
+          "startMs": 46935,
+          "endMs": 47422,
+          "role": "narrator"
+        },
+        {
+          "text": "over",
+          "startMs": 47435,
+          "endMs": 47646,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 47659,
+          "endMs": 47751,
+          "role": "narrator"
+        },
+        {
+          "text": "water",
+          "startMs": 47764,
+          "endMs": 48239,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 48555,
+          "endMs": 48673,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 48686,
+          "endMs": 48779,
+          "role": "narrator"
+        },
+        {
+          "text": "ships",
+          "startMs": 48792,
+          "endMs": 49186,
+          "role": "narrator"
+        },
+        {
+          "text": "tossed",
+          "startMs": 49200,
+          "endMs": 49555,
+          "role": "narrator"
+        },
+        {
+          "text": "until",
+          "startMs": 49568,
+          "endMs": 49911,
+          "role": "narrator"
+        },
+        {
+          "text": "morning",
+          "startMs": 49924,
+          "endMs": 50490,
+          "role": "narrator"
+        },
+        {
+          "text": "Ajib",
+          "startMs": 51411,
+          "endMs": 51833,
+          "role": "narrator"
+        },
+        {
+          "text": "stood",
+          "startMs": 51846,
+          "endMs": 52188,
+          "role": "narrator"
+        },
+        {
+          "text": "with",
+          "startMs": 52202,
+          "endMs": 52320,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 52333,
+          "endMs": 52425,
+          "role": "narrator"
+        },
+        {
+          "text": "captain",
+          "startMs": 52438,
+          "endMs": 52965,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 52978,
+          "endMs": 53083,
+          "role": "narrator"
+        },
+        {
+          "text": "held",
+          "startMs": 53096,
+          "endMs": 53386,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 53399,
+          "endMs": 53504,
+          "role": "narrator"
+        },
+        {
+          "text": "rail",
+          "startMs": 53518,
+          "endMs": 53939,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 54255,
+          "endMs": 54374,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 54387,
+          "endMs": 54492,
+          "role": "narrator"
+        },
+        {
+          "text": "sailors",
+          "startMs": 54505,
+          "endMs": 55005,
+          "role": "narrator"
+        },
+        {
+          "text": "called",
+          "startMs": 55018,
+          "endMs": 55335,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 55348,
+          "endMs": 55480,
+          "role": "narrator"
+        },
+        {
+          "text": "one",
+          "startMs": 55493,
+          "endMs": 55730,
+          "role": "narrator"
+        },
+        {
+          "text": "another",
+          "startMs": 55743,
+          "endMs": 56125,
+          "role": "narrator"
+        },
+        {
+          "text": "through",
+          "startMs": 56138,
+          "endMs": 56375,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 56388,
+          "endMs": 56493,
+          "role": "narrator"
+        },
+        {
+          "text": "noise",
+          "startMs": 56506,
+          "endMs": 57111,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "When dawn came, the wind fell. The sea lay smooth. They found an island, landed, cooked food, and rested for two days. The sailors mended a torn rope and dried their clothes on the rocks. Ajib walked the beach and was glad of firm ground. Then they sailed on. The land shrank behind them. The water grew strange. Birds they did not know flew over the ships. The captain lost his reckoning. He looked at the sun, and at the stars, and shook his head. He sent the look-out up the mast.",
+      "startChar": 736,
+      "endChar": 1219,
+      "startMs": 58130,
+      "endMs": 97785,
+      "words": [
+        {
+          "text": "When",
+          "startMs": 58130,
+          "endMs": 58380,
+          "role": "narrator"
+        },
+        {
+          "text": "dawn",
+          "startMs": 58393,
+          "endMs": 58696,
+          "role": "narrator"
+        },
+        {
+          "text": "came",
+          "startMs": 58709,
+          "endMs": 59118,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 59381,
+          "endMs": 59500,
+          "role": "narrator"
+        },
+        {
+          "text": "wind",
+          "startMs": 59513,
+          "endMs": 59855,
+          "role": "narrator"
+        },
+        {
+          "text": "fell",
+          "startMs": 59868,
+          "endMs": 60368,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 61280,
+          "endMs": 61437,
+          "role": "narrator"
+        },
+        {
+          "text": "sea",
+          "startMs": 61451,
+          "endMs": 61727,
+          "role": "narrator"
+        },
+        {
+          "text": "lay",
+          "startMs": 61740,
+          "endMs": 61964,
+          "role": "narrator"
+        },
+        {
+          "text": "smooth",
+          "startMs": 61977,
+          "endMs": 62530,
+          "role": "narrator"
+        },
+        {
+          "text": "They",
+          "startMs": 63438,
+          "endMs": 63596,
+          "role": "narrator"
+        },
+        {
+          "text": "found",
+          "startMs": 63609,
+          "endMs": 64004,
+          "role": "narrator"
+        },
+        {
+          "text": "an",
+          "startMs": 64017,
+          "endMs": 64136,
+          "role": "narrator"
+        },
+        {
+          "text": "island",
+          "startMs": 64149,
+          "endMs": 64650,
+          "role": "narrator"
+        },
+        {
+          "text": "landed",
+          "startMs": 64808,
+          "endMs": 65400,
+          "role": "narrator"
+        },
+        {
+          "text": "cooked",
+          "startMs": 65663,
+          "endMs": 65966,
+          "role": "narrator"
+        },
+        {
+          "text": "food",
+          "startMs": 65979,
+          "endMs": 66401,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 66651,
+          "endMs": 66796,
+          "role": "narrator"
+        },
+        {
+          "text": "rested",
+          "startMs": 66809,
+          "endMs": 67309,
+          "role": "narrator"
+        },
+        {
+          "text": "for",
+          "startMs": 67322,
+          "endMs": 67454,
+          "role": "narrator"
+        },
+        {
+          "text": "two",
+          "startMs": 67467,
+          "endMs": 67756,
+          "role": "narrator"
+        },
+        {
+          "text": "days",
+          "startMs": 67769,
+          "endMs": 68297,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 69218,
+          "endMs": 69349,
+          "role": "narrator"
+        },
+        {
+          "text": "sailors",
+          "startMs": 69362,
+          "endMs": 69862,
+          "role": "narrator"
+        },
+        {
+          "text": "mended",
+          "startMs": 69876,
+          "endMs": 70285,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 70298,
+          "endMs": 70377,
+          "role": "narrator"
+        },
+        {
+          "text": "torn",
+          "startMs": 70390,
+          "endMs": 70732,
+          "role": "narrator"
+        },
+        {
+          "text": "rope",
+          "startMs": 70745,
+          "endMs": 71087,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 71100,
+          "endMs": 71206,
+          "role": "narrator"
+        },
+        {
+          "text": "dried",
+          "startMs": 71219,
+          "endMs": 71587,
+          "role": "narrator"
+        },
+        {
+          "text": "their",
+          "startMs": 71600,
+          "endMs": 71732,
+          "role": "narrator"
+        },
+        {
+          "text": "clothes",
+          "startMs": 71745,
+          "endMs": 72272,
+          "role": "narrator"
+        },
+        {
+          "text": "on",
+          "startMs": 72286,
+          "endMs": 72430,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 72443,
+          "endMs": 72536,
+          "role": "narrator"
+        },
+        {
+          "text": "rocks",
+          "startMs": 72549,
+          "endMs": 73154,
+          "role": "narrator"
+        },
+        {
+          "text": "Ajib",
+          "startMs": 74063,
+          "endMs": 74484,
+          "role": "narrator"
+        },
+        {
+          "text": "walked",
+          "startMs": 74497,
+          "endMs": 74813,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 74826,
+          "endMs": 74931,
+          "role": "narrator"
+        },
+        {
+          "text": "beach",
+          "startMs": 74944,
+          "endMs": 75352,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 75365,
+          "endMs": 75497,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 75510,
+          "endMs": 75682,
+          "role": "narrator"
+        },
+        {
+          "text": "glad",
+          "startMs": 75695,
+          "endMs": 76038,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 76051,
+          "endMs": 76169,
+          "role": "narrator"
+        },
+        {
+          "text": "firm",
+          "startMs": 76182,
+          "endMs": 76564,
+          "role": "narrator"
+        },
+        {
+          "text": "ground",
+          "startMs": 76577,
+          "endMs": 77116,
+          "role": "narrator"
+        },
+        {
+          "text": "Then",
+          "startMs": 78025,
+          "endMs": 78288,
+          "role": "narrator"
+        },
+        {
+          "text": "they",
+          "startMs": 78302,
+          "endMs": 78460,
+          "role": "narrator"
+        },
+        {
+          "text": "sailed",
+          "startMs": 78473,
+          "endMs": 78867,
+          "role": "narrator"
+        },
+        {
+          "text": "on",
+          "startMs": 78881,
+          "endMs": 79236,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 80145,
+          "endMs": 80290,
+          "role": "narrator"
+        },
+        {
+          "text": "land",
+          "startMs": 80303,
+          "endMs": 80645,
+          "role": "narrator"
+        },
+        {
+          "text": "shrank",
+          "startMs": 80658,
+          "endMs": 81039,
+          "role": "narrator"
+        },
+        {
+          "text": "behind",
+          "startMs": 81053,
+          "endMs": 81501,
+          "role": "narrator"
+        },
+        {
+          "text": "them",
+          "startMs": 81514,
+          "endMs": 81830,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 82751,
+          "endMs": 82883,
+          "role": "narrator"
+        },
+        {
+          "text": "water",
+          "startMs": 82896,
+          "endMs": 83292,
+          "role": "narrator"
+        },
+        {
+          "text": "grew",
+          "startMs": 83305,
+          "endMs": 83541,
+          "role": "narrator"
+        },
+        {
+          "text": "strange",
+          "startMs": 83555,
+          "endMs": 84239,
+          "role": "narrator"
+        },
+        {
+          "text": "Birds",
+          "startMs": 85148,
+          "endMs": 85516,
+          "role": "narrator"
+        },
+        {
+          "text": "they",
+          "startMs": 85529,
+          "endMs": 85687,
+          "role": "narrator"
+        },
+        {
+          "text": "did",
+          "startMs": 85700,
+          "endMs": 85898,
+          "role": "narrator"
+        },
+        {
+          "text": "not",
+          "startMs": 85911,
+          "endMs": 86200,
+          "role": "narrator"
+        },
+        {
+          "text": "know",
+          "startMs": 86214,
+          "endMs": 86477,
+          "role": "narrator"
+        },
+        {
+          "text": "flew",
+          "startMs": 86490,
+          "endMs": 86846,
+          "role": "narrator"
+        },
+        {
+          "text": "over",
+          "startMs": 86859,
+          "endMs": 87109,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 87122,
+          "endMs": 87215,
+          "role": "narrator"
+        },
+        {
+          "text": "ships",
+          "startMs": 87228,
+          "endMs": 87820,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 88729,
+          "endMs": 88873,
+          "role": "narrator"
+        },
+        {
+          "text": "captain",
+          "startMs": 88887,
+          "endMs": 89347,
+          "role": "narrator"
+        },
+        {
+          "text": "lost",
+          "startMs": 89360,
+          "endMs": 89676,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 89689,
+          "endMs": 89834,
+          "role": "narrator"
+        },
+        {
+          "text": "reckoning",
+          "startMs": 89847,
+          "endMs": 90453,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 91361,
+          "endMs": 91506,
+          "role": "narrator"
+        },
+        {
+          "text": "looked",
+          "startMs": 91519,
+          "endMs": 91795,
+          "role": "narrator"
+        },
+        {
+          "text": "at",
+          "startMs": 91809,
+          "endMs": 91901,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 91914,
+          "endMs": 92006,
+          "role": "narrator"
+        },
+        {
+          "text": "sun",
+          "startMs": 92019,
+          "endMs": 92468,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 92678,
+          "endMs": 92849,
+          "role": "narrator"
+        },
+        {
+          "text": "at",
+          "startMs": 92862,
+          "endMs": 93020,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 93033,
+          "endMs": 93125,
+          "role": "narrator"
+        },
+        {
+          "text": "stars",
+          "startMs": 93139,
+          "endMs": 93691,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 93941,
+          "endMs": 94086,
+          "role": "narrator"
+        },
+        {
+          "text": "shook",
+          "startMs": 94099,
+          "endMs": 94429,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 94442,
+          "endMs": 94587,
+          "role": "narrator"
+        },
+        {
+          "text": "head",
+          "startMs": 94600,
+          "endMs": 94982,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 95890,
+          "endMs": 96035,
+          "role": "narrator"
+        },
+        {
+          "text": "sent",
+          "startMs": 96049,
+          "endMs": 96312,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 96325,
+          "endMs": 96430,
+          "role": "narrator"
+        },
+        {
+          "text": "look-out",
+          "startMs": 96443,
+          "endMs": 96877,
+          "role": "narrator"
+        },
+        {
+          "text": "up",
+          "startMs": 96891,
+          "endMs": 97049,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 97062,
+          "endMs": 97167,
+          "role": "narrator"
+        },
+        {
+          "text": "mast",
+          "startMs": 97180,
+          "endMs": 97785,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "“O Rais,” cried the look-out, “to starboard I see something dark, like a fish on the sea. To larboard there is a shape that is now black and now bright.”",
+      "startChar": 1220,
+      "endChar": 1369,
+      "startMs": 98833,
+      "endMs": 110072,
+      "words": [
+        {
+          "text": "O",
+          "startMs": 98833,
+          "endMs": 98993,
+          "role": "lookout"
+        },
+        {
+          "text": "Rais",
+          "startMs": 99006,
+          "endMs": 99473,
+          "role": "lookout"
+        },
+        {
+          "text": "cried",
+          "startMs": 100727,
+          "endMs": 101139,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 101152,
+          "endMs": 101245,
+          "role": "narrator"
+        },
+        {
+          "text": "look-out",
+          "startMs": 101258,
+          "endMs": 101897,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 102932,
+          "endMs": 103065,
+          "role": "lookout"
+        },
+        {
+          "text": "starboard",
+          "startMs": 103078,
+          "endMs": 103513,
+          "role": "lookout"
+        },
+        {
+          "text": "I",
+          "startMs": 103526,
+          "endMs": 103645,
+          "role": "lookout"
+        },
+        {
+          "text": "see",
+          "startMs": 103658,
+          "endMs": 103909,
+          "role": "lookout"
+        },
+        {
+          "text": "something",
+          "startMs": 103922,
+          "endMs": 104357,
+          "role": "lookout"
+        },
+        {
+          "text": "dark",
+          "startMs": 104370,
+          "endMs": 104740,
+          "role": "lookout"
+        },
+        {
+          "text": "like",
+          "startMs": 104912,
+          "endMs": 105083,
+          "role": "lookout"
+        },
+        {
+          "text": "a",
+          "startMs": 105096,
+          "endMs": 105162,
+          "role": "lookout"
+        },
+        {
+          "text": "fish",
+          "startMs": 105175,
+          "endMs": 105465,
+          "role": "lookout"
+        },
+        {
+          "text": "on",
+          "startMs": 105479,
+          "endMs": 105597,
+          "role": "lookout"
+        },
+        {
+          "text": "the",
+          "startMs": 105610,
+          "endMs": 105690,
+          "role": "lookout"
+        },
+        {
+          "text": "sea",
+          "startMs": 105703,
+          "endMs": 106125,
+          "role": "lookout"
+        },
+        {
+          "text": "To",
+          "startMs": 107038,
+          "endMs": 107157,
+          "role": "lookout"
+        },
+        {
+          "text": "larboard",
+          "startMs": 107170,
+          "endMs": 107592,
+          "role": "lookout"
+        },
+        {
+          "text": "there",
+          "startMs": 107606,
+          "endMs": 107737,
+          "role": "lookout"
+        },
+        {
+          "text": "is",
+          "startMs": 107750,
+          "endMs": 107883,
+          "role": "lookout"
+        },
+        {
+          "text": "a",
+          "startMs": 107896,
+          "endMs": 107962,
+          "role": "lookout"
+        },
+        {
+          "text": "shape",
+          "startMs": 107975,
+          "endMs": 108305,
+          "role": "lookout"
+        },
+        {
+          "text": "that",
+          "startMs": 108318,
+          "endMs": 108463,
+          "role": "lookout"
+        },
+        {
+          "text": "is",
+          "startMs": 108476,
+          "endMs": 108622,
+          "role": "lookout"
+        },
+        {
+          "text": "now",
+          "startMs": 108635,
+          "endMs": 108872,
+          "role": "lookout"
+        },
+        {
+          "text": "black",
+          "startMs": 108885,
+          "endMs": 109202,
+          "role": "lookout"
+        },
+        {
+          "text": "and",
+          "startMs": 109215,
+          "endMs": 109307,
+          "role": "lookout"
+        },
+        {
+          "text": "now",
+          "startMs": 109320,
+          "endMs": 109558,
+          "role": "lookout"
+        },
+        {
+          "text": "bright",
+          "startMs": 109571,
+          "endMs": 110072,
+          "role": "lookout"
+        }
+      ]
+    },
+    {
+      "text": "The captain heard those words and sat down hard on the deck. “We are far off our course,” he said. “The storm, and then the calm, and then eleven days of wandering, have brought us into waters I hoped never to see. Tomorrow we shall come to a mountain of black stone, called the Magnet Mountain. The currents carry ships there whether they wish it or not.”",
+      "startChar": 1370,
+      "endChar": 1722,
+      "startMs": 111114,
+      "endMs": 134657,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 111114,
+          "endMs": 111260,
+          "role": "narrator"
+        },
+        {
+          "text": "captain",
+          "startMs": 111273,
+          "endMs": 111722,
+          "role": "narrator"
+        },
+        {
+          "text": "heard",
+          "startMs": 111736,
+          "endMs": 112027,
+          "role": "narrator"
+        },
+        {
+          "text": "those",
+          "startMs": 112040,
+          "endMs": 112317,
+          "role": "narrator"
+        },
+        {
+          "text": "words",
+          "startMs": 112331,
+          "endMs": 112781,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 112794,
+          "endMs": 112926,
+          "role": "narrator"
+        },
+        {
+          "text": "sat",
+          "startMs": 112939,
+          "endMs": 113283,
+          "role": "narrator"
+        },
+        {
+          "text": "down",
+          "startMs": 113296,
+          "endMs": 113560,
+          "role": "narrator"
+        },
+        {
+          "text": "hard",
+          "startMs": 113574,
+          "endMs": 113904,
+          "role": "narrator"
+        },
+        {
+          "text": "on",
+          "startMs": 113918,
+          "endMs": 114024,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 114037,
+          "endMs": 114129,
+          "role": "narrator"
+        },
+        {
+          "text": "deck",
+          "startMs": 114142,
+          "endMs": 114645,
+          "role": "narrator"
+        },
+        {
+          "text": "We",
+          "startMs": 115673,
+          "endMs": 115899,
+          "role": "captain"
+        },
+        {
+          "text": "are",
+          "startMs": 115912,
+          "endMs": 116031,
+          "role": "captain"
+        },
+        {
+          "text": "far",
+          "startMs": 116045,
+          "endMs": 116349,
+          "role": "captain"
+        },
+        {
+          "text": "off",
+          "startMs": 116362,
+          "endMs": 116562,
+          "role": "captain"
+        },
+        {
+          "text": "our",
+          "startMs": 116575,
+          "endMs": 116774,
+          "role": "captain"
+        },
+        {
+          "text": "course",
+          "startMs": 116787,
+          "endMs": 117331,
+          "role": "captain"
+        },
+        {
+          "text": "he",
+          "startMs": 118359,
+          "endMs": 118519,
+          "role": "narrator"
+        },
+        {
+          "text": "said",
+          "startMs": 118532,
+          "endMs": 118958,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 120252,
+          "endMs": 120384,
+          "role": "captain"
+        },
+        {
+          "text": "storm",
+          "startMs": 120397,
+          "endMs": 120819,
+          "role": "captain"
+        },
+        {
+          "text": "and",
+          "startMs": 121003,
+          "endMs": 121095,
+          "role": "captain"
+        },
+        {
+          "text": "then",
+          "startMs": 121108,
+          "endMs": 121280,
+          "role": "captain"
+        },
+        {
+          "text": "the",
+          "startMs": 121294,
+          "endMs": 121386,
+          "role": "captain"
+        },
+        {
+          "text": "calm",
+          "startMs": 121399,
+          "endMs": 121754,
+          "role": "captain"
+        },
+        {
+          "text": "and",
+          "startMs": 121926,
+          "endMs": 122005,
+          "role": "captain"
+        },
+        {
+          "text": "then",
+          "startMs": 122018,
+          "endMs": 122216,
+          "role": "captain"
+        },
+        {
+          "text": "eleven",
+          "startMs": 122229,
+          "endMs": 122597,
+          "role": "captain"
+        },
+        {
+          "text": "days",
+          "startMs": 122611,
+          "endMs": 122927,
+          "role": "captain"
+        },
+        {
+          "text": "of",
+          "startMs": 122940,
+          "endMs": 123032,
+          "role": "captain"
+        },
+        {
+          "text": "wandering",
+          "startMs": 123046,
+          "endMs": 123573,
+          "role": "captain"
+        },
+        {
+          "text": "have",
+          "startMs": 123836,
+          "endMs": 123954,
+          "role": "captain"
+        },
+        {
+          "text": "brought",
+          "startMs": 123968,
+          "endMs": 124219,
+          "role": "captain"
+        },
+        {
+          "text": "us",
+          "startMs": 124232,
+          "endMs": 124363,
+          "role": "captain"
+        },
+        {
+          "text": "into",
+          "startMs": 124377,
+          "endMs": 124627,
+          "role": "captain"
+        },
+        {
+          "text": "waters",
+          "startMs": 124640,
+          "endMs": 125035,
+          "role": "captain"
+        },
+        {
+          "text": "I",
+          "startMs": 125049,
+          "endMs": 125154,
+          "role": "captain"
+        },
+        {
+          "text": "hoped",
+          "startMs": 125167,
+          "endMs": 125471,
+          "role": "captain"
+        },
+        {
+          "text": "never",
+          "startMs": 125484,
+          "endMs": 125734,
+          "role": "captain"
+        },
+        {
+          "text": "to",
+          "startMs": 125747,
+          "endMs": 125852,
+          "role": "captain"
+        },
+        {
+          "text": "see",
+          "startMs": 125865,
+          "endMs": 126261,
+          "role": "captain"
+        },
+        {
+          "text": "Tomorrow",
+          "startMs": 127186,
+          "endMs": 127595,
+          "role": "captain"
+        },
+        {
+          "text": "we",
+          "startMs": 127608,
+          "endMs": 127726,
+          "role": "captain"
+        },
+        {
+          "text": "shall",
+          "startMs": 127739,
+          "endMs": 127910,
+          "role": "captain"
+        },
+        {
+          "text": "come",
+          "startMs": 127924,
+          "endMs": 128121,
+          "role": "captain"
+        },
+        {
+          "text": "to",
+          "startMs": 128134,
+          "endMs": 128267,
+          "role": "captain"
+        },
+        {
+          "text": "a",
+          "startMs": 128280,
+          "endMs": 128319,
+          "role": "captain"
+        },
+        {
+          "text": "mountain",
+          "startMs": 128333,
+          "endMs": 128767,
+          "role": "captain"
+        },
+        {
+          "text": "of",
+          "startMs": 128780,
+          "endMs": 128872,
+          "role": "captain"
+        },
+        {
+          "text": "black",
+          "startMs": 128885,
+          "endMs": 129149,
+          "role": "captain"
+        },
+        {
+          "text": "stone",
+          "startMs": 129163,
+          "endMs": 129570,
+          "role": "captain"
+        },
+        {
+          "text": "called",
+          "startMs": 129782,
+          "endMs": 130019,
+          "role": "captain"
+        },
+        {
+          "text": "the",
+          "startMs": 130032,
+          "endMs": 130111,
+          "role": "captain"
+        },
+        {
+          "text": "Magnet",
+          "startMs": 130124,
+          "endMs": 130520,
+          "role": "captain"
+        },
+        {
+          "text": "Mountain",
+          "startMs": 130533,
+          "endMs": 131087,
+          "role": "captain"
+        },
+        {
+          "text": "The",
+          "startMs": 131995,
+          "endMs": 132114,
+          "role": "captain"
+        },
+        {
+          "text": "currents",
+          "startMs": 132127,
+          "endMs": 132483,
+          "role": "captain"
+        },
+        {
+          "text": "carry",
+          "startMs": 132496,
+          "endMs": 132786,
+          "role": "captain"
+        },
+        {
+          "text": "ships",
+          "startMs": 132799,
+          "endMs": 133141,
+          "role": "captain"
+        },
+        {
+          "text": "there",
+          "startMs": 133155,
+          "endMs": 133274,
+          "role": "captain"
+        },
+        {
+          "text": "whether",
+          "startMs": 133287,
+          "endMs": 133563,
+          "role": "captain"
+        },
+        {
+          "text": "they",
+          "startMs": 133576,
+          "endMs": 133708,
+          "role": "captain"
+        },
+        {
+          "text": "wish",
+          "startMs": 133721,
+          "endMs": 133959,
+          "role": "captain"
+        },
+        {
+          "text": "it",
+          "startMs": 133972,
+          "endMs": 134091,
+          "role": "captain"
+        },
+        {
+          "text": "or",
+          "startMs": 134104,
+          "endMs": 134222,
+          "role": "captain"
+        },
+        {
+          "text": "not",
+          "startMs": 134235,
+          "endMs": 134657,
+          "role": "captain"
+        }
+      ]
+    },
+    {
+      "text": "Ajib asked him to explain.",
+      "startChar": 1723,
+      "endChar": 1749,
+      "startMs": 135707,
+      "endMs": 137484,
+      "words": [
+        {
+          "text": "Ajib",
+          "startMs": 135707,
+          "endMs": 136144,
+          "role": "narrator"
+        },
+        {
+          "text": "asked",
+          "startMs": 136158,
+          "endMs": 136516,
+          "role": "narrator"
+        },
+        {
+          "text": "him",
+          "startMs": 136529,
+          "endMs": 136661,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 136675,
+          "endMs": 136807,
+          "role": "narrator"
+        },
+        {
+          "text": "explain",
+          "startMs": 136821,
+          "endMs": 137484,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "“When a ship comes under that mountain,” said the captain, “the nails fly out of the planks. Every piece of iron leaps to the rock, because the mountain is loadstone, and loadstone loves iron. On the top there is a dome of yellow brass on ten columns, and on the dome a horseman of brass with a lance. Many ships have been lost there since old days. The bright spot on the summit is that dome.”",
+      "startChar": 1750,
+      "endChar": 2140,
+      "startMs": 138513,
+      "endMs": 164916,
+      "words": [
+        {
+          "text": "When",
+          "startMs": 138513,
+          "endMs": 138765,
+          "role": "captain"
+        },
+        {
+          "text": "a",
+          "startMs": 138778,
+          "endMs": 138831,
+          "role": "captain"
+        },
+        {
+          "text": "ship",
+          "startMs": 138844,
+          "endMs": 139136,
+          "role": "captain"
+        },
+        {
+          "text": "comes",
+          "startMs": 139149,
+          "endMs": 139454,
+          "role": "captain"
+        },
+        {
+          "text": "under",
+          "startMs": 139468,
+          "endMs": 139653,
+          "role": "captain"
+        },
+        {
+          "text": "that",
+          "startMs": 139666,
+          "endMs": 139905,
+          "role": "captain"
+        },
+        {
+          "text": "mountain",
+          "startMs": 139918,
+          "endMs": 140461,
+          "role": "captain"
+        },
+        {
+          "text": "said",
+          "startMs": 141487,
+          "endMs": 141766,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 141780,
+          "endMs": 141873,
+          "role": "narrator"
+        },
+        {
+          "text": "captain",
+          "startMs": 141886,
+          "endMs": 142498,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 143524,
+          "endMs": 143669,
+          "role": "captain"
+        },
+        {
+          "text": "nails",
+          "startMs": 143682,
+          "endMs": 144091,
+          "role": "captain"
+        },
+        {
+          "text": "fly",
+          "startMs": 144104,
+          "endMs": 144407,
+          "role": "captain"
+        },
+        {
+          "text": "out",
+          "startMs": 144420,
+          "endMs": 144644,
+          "role": "captain"
+        },
+        {
+          "text": "of",
+          "startMs": 144657,
+          "endMs": 144749,
+          "role": "captain"
+        },
+        {
+          "text": "the",
+          "startMs": 144762,
+          "endMs": 144867,
+          "role": "captain"
+        },
+        {
+          "text": "planks",
+          "startMs": 144880,
+          "endMs": 145500,
+          "role": "captain"
+        },
+        {
+          "text": "Every",
+          "startMs": 146411,
+          "endMs": 146701,
+          "role": "captain"
+        },
+        {
+          "text": "piece",
+          "startMs": 146714,
+          "endMs": 146977,
+          "role": "captain"
+        },
+        {
+          "text": "of",
+          "startMs": 146990,
+          "endMs": 147097,
+          "role": "captain"
+        },
+        {
+          "text": "iron",
+          "startMs": 147110,
+          "endMs": 147412,
+          "role": "captain"
+        },
+        {
+          "text": "leaps",
+          "startMs": 147426,
+          "endMs": 147728,
+          "role": "captain"
+        },
+        {
+          "text": "to",
+          "startMs": 147741,
+          "endMs": 147833,
+          "role": "captain"
+        },
+        {
+          "text": "the",
+          "startMs": 147847,
+          "endMs": 147965,
+          "role": "captain"
+        },
+        {
+          "text": "rock",
+          "startMs": 147978,
+          "endMs": 148334,
+          "role": "captain"
+        },
+        {
+          "text": "because",
+          "startMs": 148440,
+          "endMs": 148703,
+          "role": "captain"
+        },
+        {
+          "text": "the",
+          "startMs": 148716,
+          "endMs": 148795,
+          "role": "captain"
+        },
+        {
+          "text": "mountain",
+          "startMs": 148808,
+          "endMs": 149270,
+          "role": "captain"
+        },
+        {
+          "text": "is",
+          "startMs": 149283,
+          "endMs": 149428,
+          "role": "captain"
+        },
+        {
+          "text": "loadstone",
+          "startMs": 149441,
+          "endMs": 150073,
+          "role": "captain"
+        },
+        {
+          "text": "and",
+          "startMs": 150244,
+          "endMs": 150376,
+          "role": "captain"
+        },
+        {
+          "text": "loadstone",
+          "startMs": 150389,
+          "endMs": 150968,
+          "role": "captain"
+        },
+        {
+          "text": "loves",
+          "startMs": 150981,
+          "endMs": 151272,
+          "role": "captain"
+        },
+        {
+          "text": "iron",
+          "startMs": 151285,
+          "endMs": 151745,
+          "role": "captain"
+        },
+        {
+          "text": "On",
+          "startMs": 152667,
+          "endMs": 152878,
+          "role": "captain"
+        },
+        {
+          "text": "the",
+          "startMs": 152891,
+          "endMs": 152983,
+          "role": "captain"
+        },
+        {
+          "text": "top",
+          "startMs": 152996,
+          "endMs": 153260,
+          "role": "captain"
+        },
+        {
+          "text": "there",
+          "startMs": 153274,
+          "endMs": 153392,
+          "role": "captain"
+        },
+        {
+          "text": "is",
+          "startMs": 153405,
+          "endMs": 153537,
+          "role": "captain"
+        },
+        {
+          "text": "a",
+          "startMs": 153550,
+          "endMs": 153616,
+          "role": "captain"
+        },
+        {
+          "text": "dome",
+          "startMs": 153629,
+          "endMs": 153905,
+          "role": "captain"
+        },
+        {
+          "text": "of",
+          "startMs": 153918,
+          "endMs": 154010,
+          "role": "captain"
+        },
+        {
+          "text": "yellow",
+          "startMs": 154024,
+          "endMs": 154340,
+          "role": "captain"
+        },
+        {
+          "text": "brass",
+          "startMs": 154354,
+          "endMs": 154709,
+          "role": "captain"
+        },
+        {
+          "text": "on",
+          "startMs": 154722,
+          "endMs": 154867,
+          "role": "captain"
+        },
+        {
+          "text": "ten",
+          "startMs": 154880,
+          "endMs": 155143,
+          "role": "captain"
+        },
+        {
+          "text": "columns",
+          "startMs": 155157,
+          "endMs": 155657,
+          "role": "captain"
+        },
+        {
+          "text": "and",
+          "startMs": 155868,
+          "endMs": 155999,
+          "role": "captain"
+        },
+        {
+          "text": "on",
+          "startMs": 156012,
+          "endMs": 156118,
+          "role": "captain"
+        },
+        {
+          "text": "the",
+          "startMs": 156131,
+          "endMs": 156224,
+          "role": "captain"
+        },
+        {
+          "text": "dome",
+          "startMs": 156237,
+          "endMs": 156487,
+          "role": "captain"
+        },
+        {
+          "text": "a",
+          "startMs": 156500,
+          "endMs": 156540,
+          "role": "captain"
+        },
+        {
+          "text": "horseman",
+          "startMs": 156553,
+          "endMs": 157013,
+          "role": "captain"
+        },
+        {
+          "text": "of",
+          "startMs": 157027,
+          "endMs": 157132,
+          "role": "captain"
+        },
+        {
+          "text": "brass",
+          "startMs": 157145,
+          "endMs": 157501,
+          "role": "captain"
+        },
+        {
+          "text": "with",
+          "startMs": 157514,
+          "endMs": 157672,
+          "role": "captain"
+        },
+        {
+          "text": "a",
+          "startMs": 157686,
+          "endMs": 157738,
+          "role": "captain"
+        },
+        {
+          "text": "lance",
+          "startMs": 157751,
+          "endMs": 158305,
+          "role": "captain"
+        },
+        {
+          "text": "Many",
+          "startMs": 159213,
+          "endMs": 159503,
+          "role": "captain"
+        },
+        {
+          "text": "ships",
+          "startMs": 159516,
+          "endMs": 159845,
+          "role": "captain"
+        },
+        {
+          "text": "have",
+          "startMs": 159859,
+          "endMs": 159964,
+          "role": "captain"
+        },
+        {
+          "text": "been",
+          "startMs": 159977,
+          "endMs": 160109,
+          "role": "captain"
+        },
+        {
+          "text": "lost",
+          "startMs": 160122,
+          "endMs": 160438,
+          "role": "captain"
+        },
+        {
+          "text": "there",
+          "startMs": 160452,
+          "endMs": 160596,
+          "role": "captain"
+        },
+        {
+          "text": "since",
+          "startMs": 160610,
+          "endMs": 160912,
+          "role": "captain"
+        },
+        {
+          "text": "old",
+          "startMs": 160925,
+          "endMs": 161188,
+          "role": "captain"
+        },
+        {
+          "text": "days",
+          "startMs": 161202,
+          "endMs": 161768,
+          "role": "captain"
+        },
+        {
+          "text": "The",
+          "startMs": 162677,
+          "endMs": 162822,
+          "role": "captain"
+        },
+        {
+          "text": "bright",
+          "startMs": 162835,
+          "endMs": 163138,
+          "role": "captain"
+        },
+        {
+          "text": "spot",
+          "startMs": 163151,
+          "endMs": 163455,
+          "role": "captain"
+        },
+        {
+          "text": "on",
+          "startMs": 163468,
+          "endMs": 163573,
+          "role": "captain"
+        },
+        {
+          "text": "the",
+          "startMs": 163586,
+          "endMs": 163665,
+          "role": "captain"
+        },
+        {
+          "text": "summit",
+          "startMs": 163678,
+          "endMs": 164073,
+          "role": "captain"
+        },
+        {
+          "text": "is",
+          "startMs": 164086,
+          "endMs": 164218,
+          "role": "captain"
+        },
+        {
+          "text": "that",
+          "startMs": 164231,
+          "endMs": 164442,
+          "role": "captain"
+        },
+        {
+          "text": "dome",
+          "startMs": 164456,
+          "endMs": 164916,
+          "role": "captain"
+        }
+      ]
+    },
+    {
+      "text": "The sailors were afraid. They did not sleep. In the morning the Magnet Mountain stood nearer, black against the sky, and the current pulled them towards it.",
+      "startChar": 2141,
+      "endChar": 2297,
+      "startMs": 165962,
+      "endMs": 176748,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 165962,
+          "endMs": 166094,
+          "role": "narrator"
+        },
+        {
+          "text": "sailors",
+          "startMs": 166107,
+          "endMs": 166595,
+          "role": "narrator"
+        },
+        {
+          "text": "were",
+          "startMs": 166608,
+          "endMs": 166767,
+          "role": "narrator"
+        },
+        {
+          "text": "afraid",
+          "startMs": 166780,
+          "endMs": 167347,
+          "role": "narrator"
+        },
+        {
+          "text": "They",
+          "startMs": 168271,
+          "endMs": 168430,
+          "role": "narrator"
+        },
+        {
+          "text": "did",
+          "startMs": 168443,
+          "endMs": 168654,
+          "role": "narrator"
+        },
+        {
+          "text": "not",
+          "startMs": 168667,
+          "endMs": 168905,
+          "role": "narrator"
+        },
+        {
+          "text": "sleep",
+          "startMs": 168918,
+          "endMs": 169406,
+          "role": "narrator"
+        },
+        {
+          "text": "In",
+          "startMs": 170315,
+          "endMs": 170487,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 170500,
+          "endMs": 170592,
+          "role": "narrator"
+        },
+        {
+          "text": "morning",
+          "startMs": 170605,
+          "endMs": 170988,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 171001,
+          "endMs": 171106,
+          "role": "narrator"
+        },
+        {
+          "text": "Magnet",
+          "startMs": 171120,
+          "endMs": 171607,
+          "role": "narrator"
+        },
+        {
+          "text": "Mountain",
+          "startMs": 171621,
+          "endMs": 172122,
+          "role": "narrator"
+        },
+        {
+          "text": "stood",
+          "startMs": 172135,
+          "endMs": 172424,
+          "role": "narrator"
+        },
+        {
+          "text": "nearer",
+          "startMs": 172437,
+          "endMs": 172859,
+          "role": "narrator"
+        },
+        {
+          "text": "black",
+          "startMs": 173163,
+          "endMs": 173452,
+          "role": "narrator"
+        },
+        {
+          "text": "against",
+          "startMs": 173466,
+          "endMs": 173875,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 173888,
+          "endMs": 173980,
+          "role": "narrator"
+        },
+        {
+          "text": "sky",
+          "startMs": 173993,
+          "endMs": 174441,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 174771,
+          "endMs": 174903,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 174916,
+          "endMs": 175034,
+          "role": "narrator"
+        },
+        {
+          "text": "current",
+          "startMs": 175048,
+          "endMs": 175443,
+          "role": "narrator"
+        },
+        {
+          "text": "pulled",
+          "startMs": 175456,
+          "endMs": 175733,
+          "role": "narrator"
+        },
+        {
+          "text": "them",
+          "startMs": 175746,
+          "endMs": 175931,
+          "role": "narrator"
+        },
+        {
+          "text": "towards",
+          "startMs": 175944,
+          "endMs": 176393,
+          "role": "narrator"
+        },
+        {
+          "text": "it",
+          "startMs": 176406,
+          "endMs": 176748,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "When the ships came under the lee of the mountain, the wonder began. The planks opened. Nails flew out like a swarm of bees and stuck to the black rock. Iron fittings, rings, and tools leaped from the decks and clung to the mountain in a dark net. The ships, with nothing left to hold them together, came apart on the water.",
+      "startChar": 2298,
+      "endChar": 2622,
+      "startMs": 177792,
+      "endMs": 200447,
+      "words": [
+        {
+          "text": "When",
+          "startMs": 177792,
+          "endMs": 177990,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 178003,
+          "endMs": 178095,
+          "role": "narrator"
+        },
+        {
+          "text": "ships",
+          "startMs": 178108,
+          "endMs": 178490,
+          "role": "narrator"
+        },
+        {
+          "text": "came",
+          "startMs": 178504,
+          "endMs": 178806,
+          "role": "narrator"
+        },
+        {
+          "text": "under",
+          "startMs": 178819,
+          "endMs": 179083,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 179096,
+          "endMs": 179214,
+          "role": "narrator"
+        },
+        {
+          "text": "lee",
+          "startMs": 179227,
+          "endMs": 179439,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 179452,
+          "endMs": 179557,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 179570,
+          "endMs": 179663,
+          "role": "narrator"
+        },
+        {
+          "text": "mountain",
+          "startMs": 179676,
+          "endMs": 180268,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 180519,
+          "endMs": 180624,
+          "role": "narrator"
+        },
+        {
+          "text": "wonder",
+          "startMs": 180637,
+          "endMs": 181058,
+          "role": "narrator"
+        },
+        {
+          "text": "began",
+          "startMs": 181071,
+          "endMs": 181638,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 182563,
+          "endMs": 182694,
+          "role": "narrator"
+        },
+        {
+          "text": "planks",
+          "startMs": 182708,
+          "endMs": 183142,
+          "role": "narrator"
+        },
+        {
+          "text": "opened",
+          "startMs": 183155,
+          "endMs": 183722,
+          "role": "narrator"
+        },
+        {
+          "text": "Nails",
+          "startMs": 184630,
+          "endMs": 185118,
+          "role": "narrator"
+        },
+        {
+          "text": "flew",
+          "startMs": 185131,
+          "endMs": 185381,
+          "role": "narrator"
+        },
+        {
+          "text": "out",
+          "startMs": 185394,
+          "endMs": 185604,
+          "role": "narrator"
+        },
+        {
+          "text": "like",
+          "startMs": 185618,
+          "endMs": 185816,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 185829,
+          "endMs": 185895,
+          "role": "narrator"
+        },
+        {
+          "text": "swarm",
+          "startMs": 185908,
+          "endMs": 186290,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 186303,
+          "endMs": 186448,
+          "role": "narrator"
+        },
+        {
+          "text": "bees",
+          "startMs": 186461,
+          "endMs": 186856,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 186870,
+          "endMs": 186988,
+          "role": "narrator"
+        },
+        {
+          "text": "stuck",
+          "startMs": 187001,
+          "endMs": 187383,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 187396,
+          "endMs": 187501,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 187514,
+          "endMs": 187633,
+          "role": "narrator"
+        },
+        {
+          "text": "black",
+          "startMs": 187646,
+          "endMs": 187936,
+          "role": "narrator"
+        },
+        {
+          "text": "rock",
+          "startMs": 187950,
+          "endMs": 188371,
+          "role": "narrator"
+        },
+        {
+          "text": "Iron",
+          "startMs": 189293,
+          "endMs": 189635,
+          "role": "narrator"
+        },
+        {
+          "text": "fittings",
+          "startMs": 189648,
+          "endMs": 190241,
+          "role": "narrator"
+        },
+        {
+          "text": "rings",
+          "startMs": 190373,
+          "endMs": 190846,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 191070,
+          "endMs": 191229,
+          "role": "narrator"
+        },
+        {
+          "text": "tools",
+          "startMs": 191242,
+          "endMs": 191610,
+          "role": "narrator"
+        },
+        {
+          "text": "leaped",
+          "startMs": 191624,
+          "endMs": 191913,
+          "role": "narrator"
+        },
+        {
+          "text": "from",
+          "startMs": 191926,
+          "endMs": 192097,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 192110,
+          "endMs": 192216,
+          "role": "narrator"
+        },
+        {
+          "text": "decks",
+          "startMs": 192230,
+          "endMs": 192664,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 192677,
+          "endMs": 192809,
+          "role": "narrator"
+        },
+        {
+          "text": "clung",
+          "startMs": 192822,
+          "endMs": 193138,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 193151,
+          "endMs": 193256,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 193269,
+          "endMs": 193376,
+          "role": "narrator"
+        },
+        {
+          "text": "mountain",
+          "startMs": 193389,
+          "endMs": 193981,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 193994,
+          "endMs": 194139,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 194152,
+          "endMs": 194231,
+          "role": "narrator"
+        },
+        {
+          "text": "dark",
+          "startMs": 194244,
+          "endMs": 194587,
+          "role": "narrator"
+        },
+        {
+          "text": "net",
+          "startMs": 194600,
+          "endMs": 195074,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 195983,
+          "endMs": 196101,
+          "role": "narrator"
+        },
+        {
+          "text": "ships",
+          "startMs": 196114,
+          "endMs": 196642,
+          "role": "narrator"
+        },
+        {
+          "text": "with",
+          "startMs": 196813,
+          "endMs": 196997,
+          "role": "narrator"
+        },
+        {
+          "text": "nothing",
+          "startMs": 197010,
+          "endMs": 197471,
+          "role": "narrator"
+        },
+        {
+          "text": "left",
+          "startMs": 197484,
+          "endMs": 197748,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 197761,
+          "endMs": 197866,
+          "role": "narrator"
+        },
+        {
+          "text": "hold",
+          "startMs": 197880,
+          "endMs": 198143,
+          "role": "narrator"
+        },
+        {
+          "text": "them",
+          "startMs": 198156,
+          "endMs": 198301,
+          "role": "narrator"
+        },
+        {
+          "text": "together",
+          "startMs": 198314,
+          "endMs": 198788,
+          "role": "narrator"
+        },
+        {
+          "text": "came",
+          "startMs": 199038,
+          "endMs": 199302,
+          "role": "narrator"
+        },
+        {
+          "text": "apart",
+          "startMs": 199315,
+          "endMs": 199710,
+          "role": "narrator"
+        },
+        {
+          "text": "on",
+          "startMs": 199723,
+          "endMs": 199829,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 199842,
+          "endMs": 199921,
+          "role": "narrator"
+        },
+        {
+          "text": "water",
+          "startMs": 199934,
+          "endMs": 200447,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "The sea was rough around the rocks. Planks floated. Barrels bobbed. Sailors called to one another and swam. Ajib saw men catch hold of spars and drift towards a farther shore. He saw others climb onto floating decks and paddle with boards. The mountain had torn the ships apart, but the people of the fleet were not swallowed. They scattered on the bright water, wet and shaken, and most of them found something that would float.",
+      "startChar": 2623,
+      "endChar": 3052,
+      "startMs": 201478,
+      "endMs": 232436,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 201478,
+          "endMs": 201636,
+          "role": "narrator"
+        },
+        {
+          "text": "sea",
+          "startMs": 201649,
+          "endMs": 201925,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 201939,
+          "endMs": 202111,
+          "role": "narrator"
+        },
+        {
+          "text": "rough",
+          "startMs": 202124,
+          "endMs": 202387,
+          "role": "narrator"
+        },
+        {
+          "text": "around",
+          "startMs": 202400,
+          "endMs": 202782,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 202795,
+          "endMs": 202887,
+          "role": "narrator"
+        },
+        {
+          "text": "rocks",
+          "startMs": 202900,
+          "endMs": 203545,
+          "role": "narrator"
+        },
+        {
+          "text": "Planks",
+          "startMs": 204456,
+          "endMs": 204891,
+          "role": "narrator"
+        },
+        {
+          "text": "floated",
+          "startMs": 204904,
+          "endMs": 205510,
+          "role": "narrator"
+        },
+        {
+          "text": "Barrels",
+          "startMs": 206418,
+          "endMs": 206906,
+          "role": "narrator"
+        },
+        {
+          "text": "bobbed",
+          "startMs": 206919,
+          "endMs": 207393,
+          "role": "narrator"
+        },
+        {
+          "text": "Sailors",
+          "startMs": 208302,
+          "endMs": 208854,
+          "role": "narrator"
+        },
+        {
+          "text": "called",
+          "startMs": 208867,
+          "endMs": 209157,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 209170,
+          "endMs": 209275,
+          "role": "narrator"
+        },
+        {
+          "text": "one",
+          "startMs": 209288,
+          "endMs": 209539,
+          "role": "narrator"
+        },
+        {
+          "text": "another",
+          "startMs": 209553,
+          "endMs": 209934,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 209947,
+          "endMs": 210118,
+          "role": "narrator"
+        },
+        {
+          "text": "swam",
+          "startMs": 210132,
+          "endMs": 210684,
+          "role": "narrator"
+        },
+        {
+          "text": "Ajib",
+          "startMs": 211606,
+          "endMs": 212014,
+          "role": "narrator"
+        },
+        {
+          "text": "saw",
+          "startMs": 212027,
+          "endMs": 212238,
+          "role": "narrator"
+        },
+        {
+          "text": "men",
+          "startMs": 212251,
+          "endMs": 212541,
+          "role": "narrator"
+        },
+        {
+          "text": "catch",
+          "startMs": 212555,
+          "endMs": 212923,
+          "role": "narrator"
+        },
+        {
+          "text": "hold",
+          "startMs": 212936,
+          "endMs": 213199,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 213212,
+          "endMs": 213305,
+          "role": "narrator"
+        },
+        {
+          "text": "spars",
+          "startMs": 213318,
+          "endMs": 213832,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 213845,
+          "endMs": 213963,
+          "role": "narrator"
+        },
+        {
+          "text": "drift",
+          "startMs": 213977,
+          "endMs": 214345,
+          "role": "narrator"
+        },
+        {
+          "text": "towards",
+          "startMs": 214358,
+          "endMs": 214766,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 214779,
+          "endMs": 214845,
+          "role": "narrator"
+        },
+        {
+          "text": "farther",
+          "startMs": 214858,
+          "endMs": 215241,
+          "role": "narrator"
+        },
+        {
+          "text": "shore",
+          "startMs": 215254,
+          "endMs": 215714,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 216636,
+          "endMs": 216794,
+          "role": "narrator"
+        },
+        {
+          "text": "saw",
+          "startMs": 216808,
+          "endMs": 217044,
+          "role": "narrator"
+        },
+        {
+          "text": "others",
+          "startMs": 217058,
+          "endMs": 217386,
+          "role": "narrator"
+        },
+        {
+          "text": "climb",
+          "startMs": 217400,
+          "endMs": 217742,
+          "role": "narrator"
+        },
+        {
+          "text": "onto",
+          "startMs": 217755,
+          "endMs": 218018,
+          "role": "narrator"
+        },
+        {
+          "text": "floating",
+          "startMs": 218031,
+          "endMs": 218519,
+          "role": "narrator"
+        },
+        {
+          "text": "decks",
+          "startMs": 218532,
+          "endMs": 218927,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 218940,
+          "endMs": 219059,
+          "role": "narrator"
+        },
+        {
+          "text": "paddle",
+          "startMs": 219072,
+          "endMs": 219506,
+          "role": "narrator"
+        },
+        {
+          "text": "with",
+          "startMs": 219519,
+          "endMs": 219691,
+          "role": "narrator"
+        },
+        {
+          "text": "boards",
+          "startMs": 219704,
+          "endMs": 220283,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 221192,
+          "endMs": 221311,
+          "role": "narrator"
+        },
+        {
+          "text": "mountain",
+          "startMs": 221324,
+          "endMs": 221863,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 221876,
+          "endMs": 222061,
+          "role": "narrator"
+        },
+        {
+          "text": "torn",
+          "startMs": 222074,
+          "endMs": 222337,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 222350,
+          "endMs": 222442,
+          "role": "narrator"
+        },
+        {
+          "text": "ships",
+          "startMs": 222455,
+          "endMs": 222812,
+          "role": "narrator"
+        },
+        {
+          "text": "apart",
+          "startMs": 222825,
+          "endMs": 223338,
+          "role": "narrator"
+        },
+        {
+          "text": "but",
+          "startMs": 223614,
+          "endMs": 223759,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 223772,
+          "endMs": 223877,
+          "role": "narrator"
+        },
+        {
+          "text": "people",
+          "startMs": 223891,
+          "endMs": 224286,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 224299,
+          "endMs": 224392,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 224405,
+          "endMs": 224510,
+          "role": "narrator"
+        },
+        {
+          "text": "fleet",
+          "startMs": 224523,
+          "endMs": 224931,
+          "role": "narrator"
+        },
+        {
+          "text": "were",
+          "startMs": 224944,
+          "endMs": 225049,
+          "role": "narrator"
+        },
+        {
+          "text": "not",
+          "startMs": 225063,
+          "endMs": 225365,
+          "role": "narrator"
+        },
+        {
+          "text": "swallowed",
+          "startMs": 225379,
+          "endMs": 225998,
+          "role": "narrator"
+        },
+        {
+          "text": "They",
+          "startMs": 226907,
+          "endMs": 227051,
+          "role": "narrator"
+        },
+        {
+          "text": "scattered",
+          "startMs": 227065,
+          "endMs": 227604,
+          "role": "narrator"
+        },
+        {
+          "text": "on",
+          "startMs": 227617,
+          "endMs": 227722,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 227736,
+          "endMs": 227841,
+          "role": "narrator"
+        },
+        {
+          "text": "bright",
+          "startMs": 227854,
+          "endMs": 228157,
+          "role": "narrator"
+        },
+        {
+          "text": "water",
+          "startMs": 228170,
+          "endMs": 228579,
+          "role": "narrator"
+        },
+        {
+          "text": "wet",
+          "startMs": 228829,
+          "endMs": 229039,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 229052,
+          "endMs": 229145,
+          "role": "narrator"
+        },
+        {
+          "text": "shaken",
+          "startMs": 229158,
+          "endMs": 229777,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 230027,
+          "endMs": 230159,
+          "role": "narrator"
+        },
+        {
+          "text": "most",
+          "startMs": 230172,
+          "endMs": 230501,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 230514,
+          "endMs": 230606,
+          "role": "narrator"
+        },
+        {
+          "text": "them",
+          "startMs": 230619,
+          "endMs": 230790,
+          "role": "narrator"
+        },
+        {
+          "text": "found",
+          "startMs": 230803,
+          "endMs": 231199,
+          "role": "narrator"
+        },
+        {
+          "text": "something",
+          "startMs": 231212,
+          "endMs": 231620,
+          "role": "narrator"
+        },
+        {
+          "text": "that",
+          "startMs": 231633,
+          "endMs": 231778,
+          "role": "narrator"
+        },
+        {
+          "text": "would",
+          "startMs": 231791,
+          "endMs": 231910,
+          "role": "narrator"
+        },
+        {
+          "text": "float",
+          "startMs": 231923,
+          "endMs": 232436,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "Ajib himself caught a plank from one of the broken ships. The wind and the waves pushed it towards the foot of the Magnet Mountain. He held on. Spray flew over him. The black rock rose higher and higher, until the plank bumped the shore at the mountain’s feet.",
+      "startChar": 3053,
+      "endChar": 3313,
+      "startMs": 233468,
+      "endMs": 252005,
+      "words": [
+        {
+          "text": "Ajib",
+          "startMs": 233468,
+          "endMs": 233877,
+          "role": "narrator"
+        },
+        {
+          "text": "himself",
+          "startMs": 233890,
+          "endMs": 234390,
+          "role": "narrator"
+        },
+        {
+          "text": "caught",
+          "startMs": 234403,
+          "endMs": 234693,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 234707,
+          "endMs": 234786,
+          "role": "narrator"
+        },
+        {
+          "text": "plank",
+          "startMs": 234799,
+          "endMs": 235167,
+          "role": "narrator"
+        },
+        {
+          "text": "from",
+          "startMs": 235181,
+          "endMs": 235365,
+          "role": "narrator"
+        },
+        {
+          "text": "one",
+          "startMs": 235378,
+          "endMs": 235536,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 235549,
+          "endMs": 235655,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 235669,
+          "endMs": 235761,
+          "role": "narrator"
+        },
+        {
+          "text": "broken",
+          "startMs": 235774,
+          "endMs": 236195,
+          "role": "narrator"
+        },
+        {
+          "text": "ships",
+          "startMs": 236208,
+          "endMs": 236788,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 237699,
+          "endMs": 237831,
+          "role": "narrator"
+        },
+        {
+          "text": "wind",
+          "startMs": 237844,
+          "endMs": 238186,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 238199,
+          "endMs": 238293,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 238306,
+          "endMs": 238385,
+          "role": "narrator"
+        },
+        {
+          "text": "waves",
+          "startMs": 238398,
+          "endMs": 238832,
+          "role": "narrator"
+        },
+        {
+          "text": "pushed",
+          "startMs": 238845,
+          "endMs": 239175,
+          "role": "narrator"
+        },
+        {
+          "text": "it",
+          "startMs": 239188,
+          "endMs": 239359,
+          "role": "narrator"
+        },
+        {
+          "text": "towards",
+          "startMs": 239373,
+          "endMs": 239820,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 239833,
+          "endMs": 239951,
+          "role": "narrator"
+        },
+        {
+          "text": "foot",
+          "startMs": 239965,
+          "endMs": 240268,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 240281,
+          "endMs": 240374,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 240387,
+          "endMs": 240479,
+          "role": "narrator"
+        },
+        {
+          "text": "Magnet",
+          "startMs": 240492,
+          "endMs": 240980,
+          "role": "narrator"
+        },
+        {
+          "text": "Mountain",
+          "startMs": 240993,
+          "endMs": 241651,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 242573,
+          "endMs": 242745,
+          "role": "narrator"
+        },
+        {
+          "text": "held",
+          "startMs": 242758,
+          "endMs": 243074,
+          "role": "narrator"
+        },
+        {
+          "text": "on",
+          "startMs": 243087,
+          "endMs": 243455,
+          "role": "narrator"
+        },
+        {
+          "text": "Spray",
+          "startMs": 244364,
+          "endMs": 244839,
+          "role": "narrator"
+        },
+        {
+          "text": "flew",
+          "startMs": 244852,
+          "endMs": 245207,
+          "role": "narrator"
+        },
+        {
+          "text": "over",
+          "startMs": 245221,
+          "endMs": 245485,
+          "role": "narrator"
+        },
+        {
+          "text": "him",
+          "startMs": 245498,
+          "endMs": 245866,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 246775,
+          "endMs": 246920,
+          "role": "narrator"
+        },
+        {
+          "text": "black",
+          "startMs": 246933,
+          "endMs": 247250,
+          "role": "narrator"
+        },
+        {
+          "text": "rock",
+          "startMs": 247263,
+          "endMs": 247513,
+          "role": "narrator"
+        },
+        {
+          "text": "rose",
+          "startMs": 247526,
+          "endMs": 247816,
+          "role": "narrator"
+        },
+        {
+          "text": "higher",
+          "startMs": 247829,
+          "endMs": 248198,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 248211,
+          "endMs": 248304,
+          "role": "narrator"
+        },
+        {
+          "text": "higher",
+          "startMs": 248317,
+          "endMs": 248790,
+          "role": "narrator"
+        },
+        {
+          "text": "until",
+          "startMs": 249055,
+          "endMs": 249383,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 249397,
+          "endMs": 249502,
+          "role": "narrator"
+        },
+        {
+          "text": "plank",
+          "startMs": 249515,
+          "endMs": 249858,
+          "role": "narrator"
+        },
+        {
+          "text": "bumped",
+          "startMs": 249871,
+          "endMs": 250161,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 250174,
+          "endMs": 250253,
+          "role": "narrator"
+        },
+        {
+          "text": "shore",
+          "startMs": 250266,
+          "endMs": 250674,
+          "role": "narrator"
+        },
+        {
+          "text": "at",
+          "startMs": 250687,
+          "endMs": 250859,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 250872,
+          "endMs": 250964,
+          "role": "narrator"
+        },
+        {
+          "text": "mountain’s",
+          "startMs": 250978,
+          "endMs": 251557,
+          "role": "narrator"
+        },
+        {
+          "text": "feet",
+          "startMs": 251570,
+          "endMs": 252005,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "He crawled onto the stone. His clothes streamed. His ship was gone, and the nails of it glittered on the cliff like a thousand dark stars. Above him he saw a path, cut in steps out of the rock, leading towards the summit. On the summit the brass dome shone, and the brass horseman stood against the sky.",
+      "startChar": 3314,
+      "endChar": 3617,
+      "startMs": 253026,
+      "endMs": 275089,
+      "words": [
+        {
+          "text": "He",
+          "startMs": 253026,
+          "endMs": 253197,
+          "role": "narrator"
+        },
+        {
+          "text": "crawled",
+          "startMs": 253210,
+          "endMs": 253646,
+          "role": "narrator"
+        },
+        {
+          "text": "onto",
+          "startMs": 253659,
+          "endMs": 253974,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 253988,
+          "endMs": 254106,
+          "role": "narrator"
+        },
+        {
+          "text": "stone",
+          "startMs": 254119,
+          "endMs": 254647,
+          "role": "narrator"
+        },
+        {
+          "text": "His",
+          "startMs": 255558,
+          "endMs": 255755,
+          "role": "narrator"
+        },
+        {
+          "text": "clothes",
+          "startMs": 255769,
+          "endMs": 256216,
+          "role": "narrator"
+        },
+        {
+          "text": "streamed",
+          "startMs": 256229,
+          "endMs": 256862,
+          "role": "narrator"
+        },
+        {
+          "text": "His",
+          "startMs": 257771,
+          "endMs": 257981,
+          "role": "narrator"
+        },
+        {
+          "text": "ship",
+          "startMs": 257994,
+          "endMs": 258336,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 258350,
+          "endMs": 258521,
+          "role": "narrator"
+        },
+        {
+          "text": "gone",
+          "startMs": 258534,
+          "endMs": 258969,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 259258,
+          "endMs": 259390,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 259403,
+          "endMs": 259508,
+          "role": "narrator"
+        },
+        {
+          "text": "nails",
+          "startMs": 259522,
+          "endMs": 259917,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 259931,
+          "endMs": 260036,
+          "role": "narrator"
+        },
+        {
+          "text": "it",
+          "startMs": 260049,
+          "endMs": 260167,
+          "role": "narrator"
+        },
+        {
+          "text": "glittered",
+          "startMs": 260181,
+          "endMs": 260628,
+          "role": "narrator"
+        },
+        {
+          "text": "on",
+          "startMs": 260641,
+          "endMs": 260773,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 260786,
+          "endMs": 260892,
+          "role": "narrator"
+        },
+        {
+          "text": "cliff",
+          "startMs": 260905,
+          "endMs": 261300,
+          "role": "narrator"
+        },
+        {
+          "text": "like",
+          "startMs": 261313,
+          "endMs": 261510,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 261524,
+          "endMs": 261603,
+          "role": "narrator"
+        },
+        {
+          "text": "thousand",
+          "startMs": 261616,
+          "endMs": 262090,
+          "role": "narrator"
+        },
+        {
+          "text": "dark",
+          "startMs": 262104,
+          "endMs": 262406,
+          "role": "narrator"
+        },
+        {
+          "text": "stars",
+          "startMs": 262419,
+          "endMs": 263039,
+          "role": "narrator"
+        },
+        {
+          "text": "Above",
+          "startMs": 263948,
+          "endMs": 264342,
+          "role": "narrator"
+        },
+        {
+          "text": "him",
+          "startMs": 264356,
+          "endMs": 264527,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 264540,
+          "endMs": 264685,
+          "role": "narrator"
+        },
+        {
+          "text": "saw",
+          "startMs": 264698,
+          "endMs": 264908,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 264921,
+          "endMs": 264987,
+          "role": "narrator"
+        },
+        {
+          "text": "path",
+          "startMs": 265001,
+          "endMs": 265528,
+          "role": "narrator"
+        },
+        {
+          "text": "cut",
+          "startMs": 265764,
+          "endMs": 266001,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 266014,
+          "endMs": 266134,
+          "role": "narrator"
+        },
+        {
+          "text": "steps",
+          "startMs": 266147,
+          "endMs": 266555,
+          "role": "narrator"
+        },
+        {
+          "text": "out",
+          "startMs": 266568,
+          "endMs": 266765,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 266779,
+          "endMs": 266884,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 266897,
+          "endMs": 266989,
+          "role": "narrator"
+        },
+        {
+          "text": "rock",
+          "startMs": 267002,
+          "endMs": 267411,
+          "role": "narrator"
+        },
+        {
+          "text": "leading",
+          "startMs": 267648,
+          "endMs": 268069,
+          "role": "narrator"
+        },
+        {
+          "text": "towards",
+          "startMs": 268082,
+          "endMs": 268557,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 268570,
+          "endMs": 268688,
+          "role": "narrator"
+        },
+        {
+          "text": "summit",
+          "startMs": 268702,
+          "endMs": 269308,
+          "role": "narrator"
+        },
+        {
+          "text": "On",
+          "startMs": 270229,
+          "endMs": 270414,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 270427,
+          "endMs": 270533,
+          "role": "narrator"
+        },
+        {
+          "text": "summit",
+          "startMs": 270546,
+          "endMs": 270954,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 270967,
+          "endMs": 271059,
+          "role": "narrator"
+        },
+        {
+          "text": "brass",
+          "startMs": 271072,
+          "endMs": 271428,
+          "role": "narrator"
+        },
+        {
+          "text": "dome",
+          "startMs": 271442,
+          "endMs": 271731,
+          "role": "narrator"
+        },
+        {
+          "text": "shone",
+          "startMs": 271744,
+          "endMs": 272192,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 272495,
+          "endMs": 272627,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 272640,
+          "endMs": 272745,
+          "role": "narrator"
+        },
+        {
+          "text": "brass",
+          "startMs": 272758,
+          "endMs": 273114,
+          "role": "narrator"
+        },
+        {
+          "text": "horseman",
+          "startMs": 273127,
+          "endMs": 273654,
+          "role": "narrator"
+        },
+        {
+          "text": "stood",
+          "startMs": 273667,
+          "endMs": 273983,
+          "role": "narrator"
+        },
+        {
+          "text": "against",
+          "startMs": 273996,
+          "endMs": 274430,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 274445,
+          "endMs": 274550,
+          "role": "narrator"
+        },
+        {
+          "text": "sky",
+          "startMs": 274563,
+          "endMs": 275089,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "Ajib stood on the shore of the Magnet Mountain and looked up. The sea still moved behind him. Far off, some of his sailors were small shapes on floating wood, heading for other land. He called out, and a few answered, but the mountain stood between them. For now he was alone at the foot of the black rock, with the torn ships behind him and the stepped path in front. He wrung the water from his sleeves. He found a little food still tied at his belt, ate a mouthful, and thanked the morning for the solid stone under his feet.",
+      "startChar": 3618,
+      "endChar": 4146,
+      "startMs": 276112,
+      "endMs": 312307,
+      "words": [
+        {
+          "text": "Ajib",
+          "startMs": 276112,
+          "endMs": 276533,
+          "role": "narrator"
+        },
+        {
+          "text": "stood",
+          "startMs": 276546,
+          "endMs": 276849,
+          "role": "narrator"
+        },
+        {
+          "text": "on",
+          "startMs": 276863,
+          "endMs": 276968,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 276982,
+          "endMs": 277060,
+          "role": "narrator"
+        },
+        {
+          "text": "shore",
+          "startMs": 277074,
+          "endMs": 277389,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 277403,
+          "endMs": 277508,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 277521,
+          "endMs": 277613,
+          "role": "narrator"
+        },
+        {
+          "text": "Magnet",
+          "startMs": 277626,
+          "endMs": 278126,
+          "role": "narrator"
+        },
+        {
+          "text": "Mountain",
+          "startMs": 278139,
+          "endMs": 278733,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 278746,
+          "endMs": 278890,
+          "role": "narrator"
+        },
+        {
+          "text": "looked",
+          "startMs": 278904,
+          "endMs": 279206,
+          "role": "narrator"
+        },
+        {
+          "text": "up",
+          "startMs": 279219,
+          "endMs": 279535,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 280447,
+          "endMs": 280591,
+          "role": "narrator"
+        },
+        {
+          "text": "sea",
+          "startMs": 280605,
+          "endMs": 280868,
+          "role": "narrator"
+        },
+        {
+          "text": "still",
+          "startMs": 280881,
+          "endMs": 281236,
+          "role": "narrator"
+        },
+        {
+          "text": "moved",
+          "startMs": 281249,
+          "endMs": 281605,
+          "role": "narrator"
+        },
+        {
+          "text": "behind",
+          "startMs": 281618,
+          "endMs": 282027,
+          "role": "narrator"
+        },
+        {
+          "text": "him",
+          "startMs": 282040,
+          "endMs": 282369,
+          "role": "narrator"
+        },
+        {
+          "text": "Far",
+          "startMs": 283277,
+          "endMs": 283592,
+          "role": "narrator"
+        },
+        {
+          "text": "off",
+          "startMs": 283606,
+          "endMs": 283975,
+          "role": "narrator"
+        },
+        {
+          "text": "some",
+          "startMs": 284199,
+          "endMs": 284436,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 284449,
+          "endMs": 284567,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 284580,
+          "endMs": 284738,
+          "role": "narrator"
+        },
+        {
+          "text": "sailors",
+          "startMs": 284751,
+          "endMs": 285212,
+          "role": "narrator"
+        },
+        {
+          "text": "were",
+          "startMs": 285225,
+          "endMs": 285331,
+          "role": "narrator"
+        },
+        {
+          "text": "small",
+          "startMs": 285344,
+          "endMs": 285739,
+          "role": "narrator"
+        },
+        {
+          "text": "shapes",
+          "startMs": 285752,
+          "endMs": 286147,
+          "role": "narrator"
+        },
+        {
+          "text": "on",
+          "startMs": 286160,
+          "endMs": 286305,
+          "role": "narrator"
+        },
+        {
+          "text": "floating",
+          "startMs": 286318,
+          "endMs": 286818,
+          "role": "narrator"
+        },
+        {
+          "text": "wood",
+          "startMs": 286831,
+          "endMs": 287174,
+          "role": "narrator"
+        },
+        {
+          "text": "heading",
+          "startMs": 287451,
+          "endMs": 287780,
+          "role": "narrator"
+        },
+        {
+          "text": "for",
+          "startMs": 287793,
+          "endMs": 287951,
+          "role": "narrator"
+        },
+        {
+          "text": "other",
+          "startMs": 287964,
+          "endMs": 288214,
+          "role": "narrator"
+        },
+        {
+          "text": "land",
+          "startMs": 288227,
+          "endMs": 288715,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 289623,
+          "endMs": 289807,
+          "role": "narrator"
+        },
+        {
+          "text": "called",
+          "startMs": 289820,
+          "endMs": 290110,
+          "role": "narrator"
+        },
+        {
+          "text": "out",
+          "startMs": 290123,
+          "endMs": 290505,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 290769,
+          "endMs": 290913,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 290926,
+          "endMs": 290979,
+          "role": "narrator"
+        },
+        {
+          "text": "few",
+          "startMs": 290992,
+          "endMs": 291321,
+          "role": "narrator"
+        },
+        {
+          "text": "answered",
+          "startMs": 291334,
+          "endMs": 291874,
+          "role": "narrator"
+        },
+        {
+          "text": "but",
+          "startMs": 292098,
+          "endMs": 292243,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 292256,
+          "endMs": 292362,
+          "role": "narrator"
+        },
+        {
+          "text": "mountain",
+          "startMs": 292375,
+          "endMs": 292941,
+          "role": "narrator"
+        },
+        {
+          "text": "stood",
+          "startMs": 292954,
+          "endMs": 293322,
+          "role": "narrator"
+        },
+        {
+          "text": "between",
+          "startMs": 293335,
+          "endMs": 293797,
+          "role": "narrator"
+        },
+        {
+          "text": "them",
+          "startMs": 293810,
+          "endMs": 294126,
+          "role": "narrator"
+        },
+        {
+          "text": "For",
+          "startMs": 295047,
+          "endMs": 295270,
+          "role": "narrator"
+        },
+        {
+          "text": "now",
+          "startMs": 295284,
+          "endMs": 295600,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 295614,
+          "endMs": 295745,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 295758,
+          "endMs": 295903,
+          "role": "narrator"
+        },
+        {
+          "text": "alone",
+          "startMs": 295916,
+          "endMs": 296311,
+          "role": "narrator"
+        },
+        {
+          "text": "at",
+          "startMs": 296324,
+          "endMs": 296429,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 296443,
+          "endMs": 296535,
+          "role": "narrator"
+        },
+        {
+          "text": "foot",
+          "startMs": 296548,
+          "endMs": 296798,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 296811,
+          "endMs": 296916,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 296929,
+          "endMs": 297035,
+          "role": "narrator"
+        },
+        {
+          "text": "black",
+          "startMs": 297048,
+          "endMs": 297351,
+          "role": "narrator"
+        },
+        {
+          "text": "rock",
+          "startMs": 297365,
+          "endMs": 297733,
+          "role": "narrator"
+        },
+        {
+          "text": "with",
+          "startMs": 297944,
+          "endMs": 298075,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 298088,
+          "endMs": 298194,
+          "role": "narrator"
+        },
+        {
+          "text": "torn",
+          "startMs": 298207,
+          "endMs": 298536,
+          "role": "narrator"
+        },
+        {
+          "text": "ships",
+          "startMs": 298549,
+          "endMs": 298918,
+          "role": "narrator"
+        },
+        {
+          "text": "behind",
+          "startMs": 298931,
+          "endMs": 299326,
+          "role": "narrator"
+        },
+        {
+          "text": "him",
+          "startMs": 299339,
+          "endMs": 299510,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 299524,
+          "endMs": 299642,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 299655,
+          "endMs": 299747,
+          "role": "narrator"
+        },
+        {
+          "text": "stepped",
+          "startMs": 299760,
+          "endMs": 300195,
+          "role": "narrator"
+        },
+        {
+          "text": "path",
+          "startMs": 300208,
+          "endMs": 300537,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 300551,
+          "endMs": 300669,
+          "role": "narrator"
+        },
+        {
+          "text": "front",
+          "startMs": 300682,
+          "endMs": 301222,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 302130,
+          "endMs": 302289,
+          "role": "narrator"
+        },
+        {
+          "text": "wrung",
+          "startMs": 302302,
+          "endMs": 302565,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 302578,
+          "endMs": 302683,
+          "role": "narrator"
+        },
+        {
+          "text": "water",
+          "startMs": 302697,
+          "endMs": 303118,
+          "role": "narrator"
+        },
+        {
+          "text": "from",
+          "startMs": 303131,
+          "endMs": 303315,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 303328,
+          "endMs": 303526,
+          "role": "narrator"
+        },
+        {
+          "text": "sleeves",
+          "startMs": 303539,
+          "endMs": 304119,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 305027,
+          "endMs": 305198,
+          "role": "narrator"
+        },
+        {
+          "text": "found",
+          "startMs": 305211,
+          "endMs": 305540,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 305553,
+          "endMs": 305620,
+          "role": "narrator"
+        },
+        {
+          "text": "little",
+          "startMs": 305633,
+          "endMs": 305988,
+          "role": "narrator"
+        },
+        {
+          "text": "food",
+          "startMs": 306001,
+          "endMs": 306317,
+          "role": "narrator"
+        },
+        {
+          "text": "still",
+          "startMs": 306330,
+          "endMs": 306672,
+          "role": "narrator"
+        },
+        {
+          "text": "tied",
+          "startMs": 306685,
+          "endMs": 307014,
+          "role": "narrator"
+        },
+        {
+          "text": "at",
+          "startMs": 307028,
+          "endMs": 307106,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 307120,
+          "endMs": 307278,
+          "role": "narrator"
+        },
+        {
+          "text": "belt",
+          "startMs": 307291,
+          "endMs": 307686,
+          "role": "narrator"
+        },
+        {
+          "text": "ate",
+          "startMs": 307884,
+          "endMs": 308094,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 308107,
+          "endMs": 308173,
+          "role": "narrator"
+        },
+        {
+          "text": "mouthful",
+          "startMs": 308186,
+          "endMs": 308779,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 309082,
+          "endMs": 309266,
+          "role": "narrator"
+        },
+        {
+          "text": "thanked",
+          "startMs": 309280,
+          "endMs": 309635,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 309648,
+          "endMs": 309740,
+          "role": "narrator"
+        },
+        {
+          "text": "morning",
+          "startMs": 309753,
+          "endMs": 310201,
+          "role": "narrator"
+        },
+        {
+          "text": "for",
+          "startMs": 310214,
+          "endMs": 310319,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 310332,
+          "endMs": 310464,
+          "role": "narrator"
+        },
+        {
+          "text": "solid",
+          "startMs": 310477,
+          "endMs": 310899,
+          "role": "narrator"
+        },
+        {
+          "text": "stone",
+          "startMs": 310912,
+          "endMs": 311333,
+          "role": "narrator"
+        },
+        {
+          "text": "under",
+          "startMs": 311346,
+          "endMs": 311583,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 311596,
+          "endMs": 311807,
+          "role": "narrator"
+        },
+        {
+          "text": "feet",
+          "startMs": 311820,
+          "endMs": 312307,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "He put his hand on the stone. It was cold, and it hummed faintly, as if the iron in the world were listening. He began to climb. The steps were steep. The wind pulled at his coat. He went slowly, one notch, then another, keeping his eyes on the path and not on the drop to the sea.",
+      "startChar": 4147,
+      "endChar": 4428,
+      "startMs": 313334,
+      "endMs": 334713,
+      "words": [
+        {
+          "text": "He",
+          "startMs": 313334,
+          "endMs": 313492,
+          "role": "narrator"
+        },
+        {
+          "text": "put",
+          "startMs": 313505,
+          "endMs": 313703,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 313716,
+          "endMs": 313861,
+          "role": "narrator"
+        },
+        {
+          "text": "hand",
+          "startMs": 313875,
+          "endMs": 314190,
+          "role": "narrator"
+        },
+        {
+          "text": "on",
+          "startMs": 314204,
+          "endMs": 314322,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 314335,
+          "endMs": 314440,
+          "role": "narrator"
+        },
+        {
+          "text": "stone",
+          "startMs": 314454,
+          "endMs": 314968,
+          "role": "narrator"
+        },
+        {
+          "text": "It",
+          "startMs": 315879,
+          "endMs": 316050,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 316063,
+          "endMs": 316221,
+          "role": "narrator"
+        },
+        {
+          "text": "cold",
+          "startMs": 316235,
+          "endMs": 316708,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 316907,
+          "endMs": 317078,
+          "role": "narrator"
+        },
+        {
+          "text": "it",
+          "startMs": 317091,
+          "endMs": 317196,
+          "role": "narrator"
+        },
+        {
+          "text": "hummed",
+          "startMs": 317209,
+          "endMs": 317499,
+          "role": "narrator"
+        },
+        {
+          "text": "faintly",
+          "startMs": 317512,
+          "endMs": 318118,
+          "role": "narrator"
+        },
+        {
+          "text": "as",
+          "startMs": 318342,
+          "endMs": 318513,
+          "role": "narrator"
+        },
+        {
+          "text": "if",
+          "startMs": 318526,
+          "endMs": 318671,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 318684,
+          "endMs": 318815,
+          "role": "narrator"
+        },
+        {
+          "text": "iron",
+          "startMs": 318829,
+          "endMs": 319198,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 319211,
+          "endMs": 319330,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 319343,
+          "endMs": 319422,
+          "role": "narrator"
+        },
+        {
+          "text": "world",
+          "startMs": 319435,
+          "endMs": 319870,
+          "role": "narrator"
+        },
+        {
+          "text": "were",
+          "startMs": 319883,
+          "endMs": 319975,
+          "role": "narrator"
+        },
+        {
+          "text": "listening",
+          "startMs": 319989,
+          "endMs": 320607,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 321516,
+          "endMs": 321674,
+          "role": "narrator"
+        },
+        {
+          "text": "began",
+          "startMs": 321687,
+          "endMs": 322069,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 322083,
+          "endMs": 322201,
+          "role": "narrator"
+        },
+        {
+          "text": "climb",
+          "startMs": 322214,
+          "endMs": 322767,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 323676,
+          "endMs": 323807,
+          "role": "narrator"
+        },
+        {
+          "text": "steps",
+          "startMs": 323820,
+          "endMs": 324203,
+          "role": "narrator"
+        },
+        {
+          "text": "were",
+          "startMs": 324216,
+          "endMs": 324321,
+          "role": "narrator"
+        },
+        {
+          "text": "steep",
+          "startMs": 324335,
+          "endMs": 324848,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 325757,
+          "endMs": 325888,
+          "role": "narrator"
+        },
+        {
+          "text": "wind",
+          "startMs": 325901,
+          "endMs": 326245,
+          "role": "narrator"
+        },
+        {
+          "text": "pulled",
+          "startMs": 326258,
+          "endMs": 326600,
+          "role": "narrator"
+        },
+        {
+          "text": "at",
+          "startMs": 326613,
+          "endMs": 326718,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 326731,
+          "endMs": 326876,
+          "role": "narrator"
+        },
+        {
+          "text": "coat",
+          "startMs": 326889,
+          "endMs": 327417,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 328325,
+          "endMs": 328483,
+          "role": "narrator"
+        },
+        {
+          "text": "went",
+          "startMs": 328497,
+          "endMs": 328760,
+          "role": "narrator"
+        },
+        {
+          "text": "slowly",
+          "startMs": 328773,
+          "endMs": 329326,
+          "role": "narrator"
+        },
+        {
+          "text": "one",
+          "startMs": 329616,
+          "endMs": 329905,
+          "role": "narrator"
+        },
+        {
+          "text": "notch",
+          "startMs": 329919,
+          "endMs": 330341,
+          "role": "narrator"
+        },
+        {
+          "text": "then",
+          "startMs": 330551,
+          "endMs": 330735,
+          "role": "narrator"
+        },
+        {
+          "text": "another",
+          "startMs": 330749,
+          "endMs": 331210,
+          "role": "narrator"
+        },
+        {
+          "text": "keeping",
+          "startMs": 331473,
+          "endMs": 331868,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 331881,
+          "endMs": 332039,
+          "role": "narrator"
+        },
+        {
+          "text": "eyes",
+          "startMs": 332052,
+          "endMs": 332303,
+          "role": "narrator"
+        },
+        {
+          "text": "on",
+          "startMs": 332316,
+          "endMs": 332408,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 332422,
+          "endMs": 332514,
+          "role": "narrator"
+        },
+        {
+          "text": "path",
+          "startMs": 332527,
+          "endMs": 332961,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 332974,
+          "endMs": 333120,
+          "role": "narrator"
+        },
+        {
+          "text": "not",
+          "startMs": 333133,
+          "endMs": 333383,
+          "role": "narrator"
+        },
+        {
+          "text": "on",
+          "startMs": 333396,
+          "endMs": 333488,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 333502,
+          "endMs": 333594,
+          "role": "narrator"
+        },
+        {
+          "text": "drop",
+          "startMs": 333607,
+          "endMs": 333949,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 333962,
+          "endMs": 334080,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 334094,
+          "endMs": 334213,
+          "role": "narrator"
+        },
+        {
+          "text": "sea",
+          "startMs": 334226,
+          "endMs": 334713,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "At last he reached the top. The dome stood there, yellow and quiet. The brass horseman sat his brass horse and held his lance. Ajib did not touch him. He walked once around the dome and saw the sea on every side, and the glitter of nails on the black slopes, and the small broken shapes of wood far below. He only stood on the Magnet Mountain, breathing hard, alive, with the torn sea below and the wide sky above.",
+      "startChar": 4429,
+      "endChar": 4843,
+      "startMs": 335748,
+      "endMs": 365917,
+      "words": [
+        {
+          "text": "At",
+          "startMs": 335748,
+          "endMs": 335932,
+          "role": "narrator"
+        },
+        {
+          "text": "last",
+          "startMs": 335946,
+          "endMs": 336327,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 336340,
+          "endMs": 336460,
+          "role": "narrator"
+        },
+        {
+          "text": "reached",
+          "startMs": 336473,
+          "endMs": 336828,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 336841,
+          "endMs": 336933,
+          "role": "narrator"
+        },
+        {
+          "text": "top",
+          "startMs": 336947,
+          "endMs": 337394,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 338305,
+          "endMs": 338437,
+          "role": "narrator"
+        },
+        {
+          "text": "dome",
+          "startMs": 338450,
+          "endMs": 338753,
+          "role": "narrator"
+        },
+        {
+          "text": "stood",
+          "startMs": 338766,
+          "endMs": 339069,
+          "role": "narrator"
+        },
+        {
+          "text": "there",
+          "startMs": 339082,
+          "endMs": 339333,
+          "role": "narrator"
+        },
+        {
+          "text": "yellow",
+          "startMs": 339596,
+          "endMs": 339964,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 339977,
+          "endMs": 340109,
+          "role": "narrator"
+        },
+        {
+          "text": "quiet",
+          "startMs": 340122,
+          "endMs": 340807,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 341728,
+          "endMs": 341873,
+          "role": "narrator"
+        },
+        {
+          "text": "brass",
+          "startMs": 341886,
+          "endMs": 342256,
+          "role": "narrator"
+        },
+        {
+          "text": "horseman",
+          "startMs": 342269,
+          "endMs": 342822,
+          "role": "narrator"
+        },
+        {
+          "text": "sat",
+          "startMs": 342835,
+          "endMs": 343150,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 343164,
+          "endMs": 343322,
+          "role": "narrator"
+        },
+        {
+          "text": "brass",
+          "startMs": 343335,
+          "endMs": 343691,
+          "role": "narrator"
+        },
+        {
+          "text": "horse",
+          "startMs": 343704,
+          "endMs": 344112,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 344125,
+          "endMs": 344257,
+          "role": "narrator"
+        },
+        {
+          "text": "held",
+          "startMs": 344270,
+          "endMs": 344573,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 344586,
+          "endMs": 344757,
+          "role": "narrator"
+        },
+        {
+          "text": "lance",
+          "startMs": 344770,
+          "endMs": 345350,
+          "role": "narrator"
+        },
+        {
+          "text": "Ajib",
+          "startMs": 346258,
+          "endMs": 346680,
+          "role": "narrator"
+        },
+        {
+          "text": "did",
+          "startMs": 346693,
+          "endMs": 346903,
+          "role": "narrator"
+        },
+        {
+          "text": "not",
+          "startMs": 346917,
+          "endMs": 347193,
+          "role": "narrator"
+        },
+        {
+          "text": "touch",
+          "startMs": 347206,
+          "endMs": 347522,
+          "role": "narrator"
+        },
+        {
+          "text": "him",
+          "startMs": 347535,
+          "endMs": 347904,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 348812,
+          "endMs": 348983,
+          "role": "narrator"
+        },
+        {
+          "text": "walked",
+          "startMs": 348997,
+          "endMs": 349340,
+          "role": "narrator"
+        },
+        {
+          "text": "once",
+          "startMs": 349353,
+          "endMs": 349656,
+          "role": "narrator"
+        },
+        {
+          "text": "around",
+          "startMs": 349669,
+          "endMs": 349984,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 349998,
+          "endMs": 350077,
+          "role": "narrator"
+        },
+        {
+          "text": "dome",
+          "startMs": 350090,
+          "endMs": 350445,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 350458,
+          "endMs": 350564,
+          "role": "narrator"
+        },
+        {
+          "text": "saw",
+          "startMs": 350578,
+          "endMs": 350854,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 350867,
+          "endMs": 350999,
+          "role": "narrator"
+        },
+        {
+          "text": "sea",
+          "startMs": 351012,
+          "endMs": 351288,
+          "role": "narrator"
+        },
+        {
+          "text": "on",
+          "startMs": 351301,
+          "endMs": 351433,
+          "role": "narrator"
+        },
+        {
+          "text": "every",
+          "startMs": 351446,
+          "endMs": 351722,
+          "role": "narrator"
+        },
+        {
+          "text": "side",
+          "startMs": 351735,
+          "endMs": 352171,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 352473,
+          "endMs": 352592,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 352605,
+          "endMs": 352710,
+          "role": "narrator"
+        },
+        {
+          "text": "glitter",
+          "startMs": 352723,
+          "endMs": 353105,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 353118,
+          "endMs": 353250,
+          "role": "narrator"
+        },
+        {
+          "text": "nails",
+          "startMs": 353263,
+          "endMs": 353685,
+          "role": "narrator"
+        },
+        {
+          "text": "on",
+          "startMs": 353698,
+          "endMs": 353790,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 353803,
+          "endMs": 353895,
+          "role": "narrator"
+        },
+        {
+          "text": "black",
+          "startMs": 353909,
+          "endMs": 354211,
+          "role": "narrator"
+        },
+        {
+          "text": "slopes",
+          "startMs": 354224,
+          "endMs": 354764,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 355028,
+          "endMs": 355146,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 355160,
+          "endMs": 355265,
+          "role": "narrator"
+        },
+        {
+          "text": "small",
+          "startMs": 355278,
+          "endMs": 355659,
+          "role": "narrator"
+        },
+        {
+          "text": "broken",
+          "startMs": 355673,
+          "endMs": 356067,
+          "role": "narrator"
+        },
+        {
+          "text": "shapes",
+          "startMs": 356081,
+          "endMs": 356476,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 356489,
+          "endMs": 356621,
+          "role": "narrator"
+        },
+        {
+          "text": "wood",
+          "startMs": 356634,
+          "endMs": 356832,
+          "role": "narrator"
+        },
+        {
+          "text": "far",
+          "startMs": 356845,
+          "endMs": 357121,
+          "role": "narrator"
+        },
+        {
+          "text": "below",
+          "startMs": 357134,
+          "endMs": 357714,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 358622,
+          "endMs": 358833,
+          "role": "narrator"
+        },
+        {
+          "text": "only",
+          "startMs": 358846,
+          "endMs": 359202,
+          "role": "narrator"
+        },
+        {
+          "text": "stood",
+          "startMs": 359215,
+          "endMs": 359531,
+          "role": "narrator"
+        },
+        {
+          "text": "on",
+          "startMs": 359544,
+          "endMs": 359662,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 359676,
+          "endMs": 359768,
+          "role": "narrator"
+        },
+        {
+          "text": "Magnet",
+          "startMs": 359781,
+          "endMs": 360268,
+          "role": "narrator"
+        },
+        {
+          "text": "Mountain",
+          "startMs": 360281,
+          "endMs": 360861,
+          "role": "narrator"
+        },
+        {
+          "text": "breathing",
+          "startMs": 361164,
+          "endMs": 361558,
+          "role": "narrator"
+        },
+        {
+          "text": "hard",
+          "startMs": 361571,
+          "endMs": 361980,
+          "role": "narrator"
+        },
+        {
+          "text": "alive",
+          "startMs": 362151,
+          "endMs": 362704,
+          "role": "narrator"
+        },
+        {
+          "text": "with",
+          "startMs": 363046,
+          "endMs": 363178,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 363191,
+          "endMs": 363296,
+          "role": "narrator"
+        },
+        {
+          "text": "torn",
+          "startMs": 363310,
+          "endMs": 363666,
+          "role": "narrator"
+        },
+        {
+          "text": "sea",
+          "startMs": 363679,
+          "endMs": 363929,
+          "role": "narrator"
+        },
+        {
+          "text": "below",
+          "startMs": 363942,
+          "endMs": 364402,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 364416,
+          "endMs": 364560,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 364573,
+          "endMs": 364666,
+          "role": "narrator"
+        },
+        {
+          "text": "wide",
+          "startMs": 364679,
+          "endMs": 365101,
+          "role": "narrator"
+        },
+        {
+          "text": "sky",
+          "startMs": 365114,
+          "endMs": 365403,
+          "role": "narrator"
+        },
+        {
+          "text": "above",
+          "startMs": 365417,
+          "endMs": 365917,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "The voyage had gone wrong. The ships were gone. The mountain had called every nail out of the wood. Yet Ajib had reached the summit, and for that hour the climb was enough. He sat in the lee of the dome, looked out over the water, and waited for what the morning would bring. The brass horseman kept his silent watch. The sea shone. Ajib rested his back against the yellow dome and let the wind dry the last of the spray from his hair.",
+      "startChar": 4844,
+      "endChar": 5279,
+      "startMs": 366946,
+      "endMs": 397536,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 366946,
+          "endMs": 367091,
+          "role": "narrator"
+        },
+        {
+          "text": "voyage",
+          "startMs": 367104,
+          "endMs": 367538,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 367551,
+          "endMs": 367710,
+          "role": "narrator"
+        },
+        {
+          "text": "gone",
+          "startMs": 367723,
+          "endMs": 367921,
+          "role": "narrator"
+        },
+        {
+          "text": "wrong",
+          "startMs": 367934,
+          "endMs": 368394,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 369306,
+          "endMs": 369424,
+          "role": "narrator"
+        },
+        {
+          "text": "ships",
+          "startMs": 369438,
+          "endMs": 369832,
+          "role": "narrator"
+        },
+        {
+          "text": "were",
+          "startMs": 369846,
+          "endMs": 369977,
+          "role": "narrator"
+        },
+        {
+          "text": "gone",
+          "startMs": 369990,
+          "endMs": 370452,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 371360,
+          "endMs": 371491,
+          "role": "narrator"
+        },
+        {
+          "text": "mountain",
+          "startMs": 371504,
+          "endMs": 372058,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 372071,
+          "endMs": 372242,
+          "role": "narrator"
+        },
+        {
+          "text": "called",
+          "startMs": 372255,
+          "endMs": 372571,
+          "role": "narrator"
+        },
+        {
+          "text": "every",
+          "startMs": 372584,
+          "endMs": 372900,
+          "role": "narrator"
+        },
+        {
+          "text": "nail",
+          "startMs": 372913,
+          "endMs": 373216,
+          "role": "narrator"
+        },
+        {
+          "text": "out",
+          "startMs": 373229,
+          "endMs": 373441,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 373454,
+          "endMs": 373546,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 373559,
+          "endMs": 373651,
+          "role": "narrator"
+        },
+        {
+          "text": "wood",
+          "startMs": 373664,
+          "endMs": 374112,
+          "role": "narrator"
+        },
+        {
+          "text": "Yet",
+          "startMs": 375034,
+          "endMs": 375297,
+          "role": "narrator"
+        },
+        {
+          "text": "Ajib",
+          "startMs": 375310,
+          "endMs": 375718,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 375731,
+          "endMs": 375902,
+          "role": "narrator"
+        },
+        {
+          "text": "reached",
+          "startMs": 375915,
+          "endMs": 376245,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 376258,
+          "endMs": 376337,
+          "role": "narrator"
+        },
+        {
+          "text": "summit",
+          "startMs": 376351,
+          "endMs": 376851,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 377153,
+          "endMs": 377337,
+          "role": "narrator"
+        },
+        {
+          "text": "for",
+          "startMs": 377351,
+          "endMs": 377443,
+          "role": "narrator"
+        },
+        {
+          "text": "that",
+          "startMs": 377456,
+          "endMs": 377680,
+          "role": "narrator"
+        },
+        {
+          "text": "hour",
+          "startMs": 377694,
+          "endMs": 377812,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 377825,
+          "endMs": 377917,
+          "role": "narrator"
+        },
+        {
+          "text": "climb",
+          "startMs": 377930,
+          "endMs": 378286,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 378299,
+          "endMs": 378444,
+          "role": "narrator"
+        },
+        {
+          "text": "enough",
+          "startMs": 378457,
+          "endMs": 378996,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 379905,
+          "endMs": 380050,
+          "role": "narrator"
+        },
+        {
+          "text": "sat",
+          "startMs": 380063,
+          "endMs": 380352,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 380366,
+          "endMs": 380471,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 380484,
+          "endMs": 380577,
+          "role": "narrator"
+        },
+        {
+          "text": "lee",
+          "startMs": 380590,
+          "endMs": 380788,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 380801,
+          "endMs": 380919,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 380932,
+          "endMs": 381025,
+          "role": "narrator"
+        },
+        {
+          "text": "dome",
+          "startMs": 381038,
+          "endMs": 381446,
+          "role": "narrator"
+        },
+        {
+          "text": "looked",
+          "startMs": 381735,
+          "endMs": 382026,
+          "role": "narrator"
+        },
+        {
+          "text": "out",
+          "startMs": 382039,
+          "endMs": 382289,
+          "role": "narrator"
+        },
+        {
+          "text": "over",
+          "startMs": 382302,
+          "endMs": 382512,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 382526,
+          "endMs": 382631,
+          "role": "narrator"
+        },
+        {
+          "text": "water",
+          "startMs": 382644,
+          "endMs": 383091,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 383395,
+          "endMs": 383553,
+          "role": "narrator"
+        },
+        {
+          "text": "waited",
+          "startMs": 383566,
+          "endMs": 384053,
+          "role": "narrator"
+        },
+        {
+          "text": "for",
+          "startMs": 384066,
+          "endMs": 384158,
+          "role": "narrator"
+        },
+        {
+          "text": "what",
+          "startMs": 384171,
+          "endMs": 384382,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 384395,
+          "endMs": 384500,
+          "role": "narrator"
+        },
+        {
+          "text": "morning",
+          "startMs": 384513,
+          "endMs": 384962,
+          "role": "narrator"
+        },
+        {
+          "text": "would",
+          "startMs": 384975,
+          "endMs": 385133,
+          "role": "narrator"
+        },
+        {
+          "text": "bring",
+          "startMs": 385146,
+          "endMs": 385541,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 386450,
+          "endMs": 386594,
+          "role": "narrator"
+        },
+        {
+          "text": "brass",
+          "startMs": 386608,
+          "endMs": 386976,
+          "role": "narrator"
+        },
+        {
+          "text": "horseman",
+          "startMs": 386989,
+          "endMs": 387529,
+          "role": "narrator"
+        },
+        {
+          "text": "kept",
+          "startMs": 387542,
+          "endMs": 387858,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 387872,
+          "endMs": 388030,
+          "role": "narrator"
+        },
+        {
+          "text": "silent",
+          "startMs": 388043,
+          "endMs": 388569,
+          "role": "narrator"
+        },
+        {
+          "text": "watch",
+          "startMs": 388582,
+          "endMs": 389069,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 389978,
+          "endMs": 390123,
+          "role": "narrator"
+        },
+        {
+          "text": "sea",
+          "startMs": 390136,
+          "endMs": 390399,
+          "role": "narrator"
+        },
+        {
+          "text": "shone",
+          "startMs": 390412,
+          "endMs": 390900,
+          "role": "narrator"
+        },
+        {
+          "text": "Ajib",
+          "startMs": 391808,
+          "endMs": 392204,
+          "role": "narrator"
+        },
+        {
+          "text": "rested",
+          "startMs": 392217,
+          "endMs": 392651,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 392664,
+          "endMs": 392835,
+          "role": "narrator"
+        },
+        {
+          "text": "back",
+          "startMs": 392848,
+          "endMs": 393151,
+          "role": "narrator"
+        },
+        {
+          "text": "against",
+          "startMs": 393164,
+          "endMs": 393586,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 393599,
+          "endMs": 393705,
+          "role": "narrator"
+        },
+        {
+          "text": "yellow",
+          "startMs": 393718,
+          "endMs": 394113,
+          "role": "narrator"
+        },
+        {
+          "text": "dome",
+          "startMs": 394126,
+          "endMs": 394481,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 394494,
+          "endMs": 394599,
+          "role": "narrator"
+        },
+        {
+          "text": "let",
+          "startMs": 394613,
+          "endMs": 394823,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 394836,
+          "endMs": 394942,
+          "role": "narrator"
+        },
+        {
+          "text": "wind",
+          "startMs": 394956,
+          "endMs": 395271,
+          "role": "narrator"
+        },
+        {
+          "text": "dry",
+          "startMs": 395285,
+          "endMs": 395521,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 395535,
+          "endMs": 395653,
+          "role": "narrator"
+        },
+        {
+          "text": "last",
+          "startMs": 395666,
+          "endMs": 396048,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 396061,
+          "endMs": 396153,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 396166,
+          "endMs": 396271,
+          "role": "narrator"
+        },
+        {
+          "text": "spray",
+          "startMs": 396285,
+          "endMs": 396654,
+          "role": "narrator"
+        },
+        {
+          "text": "from",
+          "startMs": 396667,
+          "endMs": 396865,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 396878,
+          "endMs": 397075,
+          "role": "narrator"
+        },
+        {
+          "text": "hair",
+          "startMs": 397088,
+          "endMs": 397536,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "Some shores pull every nail from the wood. Climb on, rest by the dome, and wait for what morning brings.",
+      "startChar": 5280,
+      "endChar": 5384,
+      "startMs": 398558,
+      "endMs": 406351,
+      "words": [
+        {
+          "text": "Some",
+          "startMs": 398558,
+          "endMs": 398927,
+          "role": "moral"
+        },
+        {
+          "text": "shores",
+          "startMs": 398942,
+          "endMs": 399354,
+          "role": "moral"
+        },
+        {
+          "text": "pull",
+          "startMs": 399369,
+          "endMs": 399664,
+          "role": "moral"
+        },
+        {
+          "text": "every",
+          "startMs": 399679,
+          "endMs": 399989,
+          "role": "moral"
+        },
+        {
+          "text": "nail",
+          "startMs": 400004,
+          "endMs": 400387,
+          "role": "moral"
+        },
+        {
+          "text": "from",
+          "startMs": 400402,
+          "endMs": 400593,
+          "role": "moral"
+        },
+        {
+          "text": "the",
+          "startMs": 400607,
+          "endMs": 400711,
+          "role": "moral"
+        },
+        {
+          "text": "wood",
+          "startMs": 400726,
+          "endMs": 401139,
+          "role": "moral"
+        },
+        {
+          "text": "Climb",
+          "startMs": 402179,
+          "endMs": 402607,
+          "role": "moral"
+        },
+        {
+          "text": "on",
+          "startMs": 402621,
+          "endMs": 402916,
+          "role": "moral"
+        },
+        {
+          "text": "rest",
+          "startMs": 403138,
+          "endMs": 403476,
+          "role": "moral"
+        },
+        {
+          "text": "by",
+          "startMs": 403491,
+          "endMs": 403654,
+          "role": "moral"
+        },
+        {
+          "text": "the",
+          "startMs": 403668,
+          "endMs": 403801,
+          "role": "moral"
+        },
+        {
+          "text": "dome",
+          "startMs": 403815,
+          "endMs": 404199,
+          "role": "moral"
+        },
+        {
+          "text": "and",
+          "startMs": 404450,
+          "endMs": 404553,
+          "role": "moral"
+        },
+        {
+          "text": "wait",
+          "startMs": 404567,
+          "endMs": 404863,
+          "role": "moral"
+        },
+        {
+          "text": "for",
+          "startMs": 404877,
+          "endMs": 404995,
+          "role": "moral"
+        },
+        {
+          "text": "what",
+          "startMs": 405010,
+          "endMs": 405275,
+          "role": "moral"
+        },
+        {
+          "text": "morning",
+          "startMs": 405290,
+          "endMs": 405747,
+          "role": "moral"
+        },
+        {
+          "text": "brings",
+          "startMs": 405762,
+          "endMs": 406351,
+          "role": "moral"
+        }
+      ]
+    }
+  ]
+}

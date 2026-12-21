@@ -31,3 +31,5 @@ When the light began to soften, Abdullah went back to his dromedary. The animal 
 He rode home through the cool evening. In his pouch the pearls clicked softly, and the musk sweetened the air. Behind him the empty city kept its silence. Ahead of him lay his own tents, his own people, and a story they would ask him to tell again and again. Abdullah smiled, tired and wondering. He had gone out to look for a lost camel, and he had walked into a wonder.
 
 On the road he met the shepherd again. The shepherd asked if he had found the camel. Abdullah said he had not found her, and that he still hoped she had found her own way home. Then he showed one pearl, not to boast, but because the shepherd had been kind enough to answer a question in the morning. The shepherd turned the pearl in the firelight and said, “The desert keeps more secrets than lost animals.” Abdullah nodded. He did not tell the whole city that night. Some wonders need a quiet evening first, and a cup of water, and sleep.
+
+Moral: Take one pearl from a wonder, not a boast. Still hope the lost camel found her own way home.

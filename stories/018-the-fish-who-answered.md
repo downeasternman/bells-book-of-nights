@@ -51,3 +51,5 @@ The Sultan stared. The wazir stared. The cook-maiden held the pan handle with bo
 Outside, the palace went about its ordinary day. Cooks in other rooms chopped onions. A fountain ticked in the courtyard. Inside, four coloured fish sat up in a frying pan and kept a promise to a figure who had come out of the wall. The Sultan knew then that the lake, and the fish, and the closed wall were the beginning of a mystery, and that he would not rest until he understood it.
 
 For that evening, though, the wonder was enough. The fish had answered. The figure had heard them. And everyone in the kitchen had seen, with their own eyes, that a pan of supper could speak. The Sultan sat down, still listening, and the kitchen grew quiet around the cooling pan.
+
+Moral: Even a pan of supper can speak if you listen. The fish kept their promise, and the kitchen saw it.

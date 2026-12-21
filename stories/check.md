@@ -26,5 +26,6 @@ All 91 stories pass.
 
 - 2+: 5 stories, 700 to 797 words.
 - 3+: 12 stories, 906 to 997 words.
-- 5+: 37 stories, 1001 to 1089 words.
-- 6+: 37 stories, 1103 to 1245 words.
+- 5+: 38 stories, 1001 to 1089 words.
+- 6+: 36 stories, 1103 to 1245 words.
+- Checkmate moved to 5+ and was trimmed to 1,061 words.

@@ -57,3 +57,5 @@ His wife stared at him. Then she laughed, not unkindly, because she knew his sim
 The simple man smiled. He hung the old halter on its peg. The stall was still empty, but the day had given him back his donkey for one strange minute, and he had answered with a whisper.
 
 That night he slept, and in his dream a grey donkey stood in the market and waited, while a simple man leaned close and kept his promise, softly, with a finger to his lips.
+
+Moral: Keep a promise, even a whispered one. Tomorrow ask plain questions, and do not buy a donkey on a tale alone.

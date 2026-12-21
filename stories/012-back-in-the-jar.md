@@ -55,3 +55,5 @@ The jar muttered. The fisherman did not open it. He wrapped the copper jar in a 
 The beach was calm again. A wave came in and went out. The gulls settled. The fisherman breathed slowly until his heart stopped racing.
 
 He lifted the jar carefully. It was heavy, but it was shut. He set it in his basket at last. Then he stood up and looked towards home. The copper jar, sealed once more, made no smoke at all.
+
+Moral: A giant who answers kindness with boasts can go back under the seal. Keep the cap shut, and carry the quiet jar home.
