@@ -1,0 +1,405 @@
+{
+  "image": 512,
+  "reviewed": true,
+  "roles": {
+    "friend": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-5%",
+      "pitch": "-4Hz"
+    },
+    "jinni": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-5%",
+      "pitch": "-14Hz"
+    },
+    "judar": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-5%",
+      "pitch": "+0Hz"
+    },
+    "mother": {
+      "voice": "en-GB-SoniaNeural",
+      "rate": "-5%",
+      "pitch": "-2Hz"
+    },
+    "narrator": {
+      "voice": "en-GB-SoniaNeural",
+      "rate": "-5%",
+      "pitch": "+0Hz"
+    }
+  },
+  "segments": [
+    {
+      "role": "narrator",
+      "text": "After many journeys, Judar came home to Cairo with a gift from his friend Abd al-Samad. The gift was a seal-ring. It looked small and plain, the sort of ring a careful man might wear without anyone noticing. Abd al-Samad had told him the truth of it before they parted.",
+      "paraIndex": 0,
+      "charStart": 0,
+      "charEnd": 269
+    },
+    {
+      "role": "friend",
+      "text": "This ring has a servant,",
+      "paraIndex": 1,
+      "charStart": 1,
+      "charEnd": 25
+    },
+    {
+      "role": "narrator",
+      "text": "he said.",
+      "paraIndex": 1,
+      "charStart": 26,
+      "charEnd": 36
+    },
+    {
+      "role": "friend",
+      "text": "His name is Al-Ra’ad al-Kasif. Rub the ring, and he will come. Ask him for what you need, and he will do it. Keep the ring safe, and do not boast of it in the market.",
+      "paraIndex": 1,
+      "charStart": 37,
+      "charEnd": 203
+    },
+    {
+      "role": "narrator",
+      "text": "Judar thanked him and set out for home. When he wished to travel quickly, he rubbed the ring. Al-Ra’ad appeared, tall and calm, and carried him through the air. By midnight Judar stood in the courtyard of his mother’s house.",
+      "paraIndex": 2,
+      "charStart": 0,
+      "charEnd": 224
+    },
+    {
+      "role": "narrator",
+      "text": "His mother ran out when she heard his step. She held him and wept a little, because she had missed him. Then she told him the news of the house. His two brothers, Sálim and Salím, had fallen on hard times and were staying with her. The rooms were small. The roof leaked in one corner. There was food enough, but there was no room for a returned son and two grown brothers and a mother who liked a quiet corner for her sewing.",
+      "paraIndex": 3,
+      "charStart": 0,
+      "charEnd": 425
+    },
+    {
+      "role": "narrator",
+      "text": "Judar greeted his brothers kindly. They were ashamed of old quarrels, and he told them the quarrels could rest.",
+      "paraIndex": 4,
+      "charStart": 0,
+      "charEnd": 112
+    },
+    {
+      "role": "judar",
+      "text": "We will begin again,",
+      "paraIndex": 4,
+      "charStart": 113,
+      "charEnd": 133
+    },
+    {
+      "role": "narrator",
+      "text": "he said.",
+      "paraIndex": 4,
+      "charStart": 134,
+      "charEnd": 144
+    },
+    {
+      "role": "judar",
+      "text": "Tonight we eat together. Tomorrow we will see what the day brings.",
+      "paraIndex": 4,
+      "charStart": 145,
+      "charEnd": 211
+    },
+    {
+      "role": "narrator",
+      "text": "His mother cooked what she had. They sat on mats and shared the meal. After supper Judar took the ring from his finger and looked at it in the lamplight. He thought of the leaking roof, and of his mother carrying water, and of the narrow beds.",
+      "paraIndex": 5,
+      "charStart": 0,
+      "charEnd": 243
+    },
+    {
+      "role": "judar",
+      "text": "I have a better plan than waiting for tomorrow,",
+      "paraIndex": 6,
+      "charStart": 1,
+      "charEnd": 48
+    },
+    {
+      "role": "narrator",
+      "text": "he said.",
+      "paraIndex": 6,
+      "charStart": 49,
+      "charEnd": 58
+    },
+    {
+      "role": "narrator",
+      "text": "He rubbed the ring. At once Al-Ra’ad stood in the room, so tall that he had to bend his head under the beam. Judar’s brothers jumped up. His mother put a hand to her heart. Al-Ra’ad bowed.",
+      "paraIndex": 7,
+      "charStart": 0,
+      "charEnd": 188
+    },
+    {
+      "role": "jinni",
+      "text": "Here I am,",
+      "paraIndex": 8,
+      "charStart": 1,
+      "charEnd": 11
+    },
+    {
+      "role": "narrator",
+      "text": "he said.",
+      "paraIndex": 8,
+      "charStart": 12,
+      "charEnd": 22
+    },
+    {
+      "role": "jinni",
+      "text": "Ask, and it shall be done.",
+      "paraIndex": 8,
+      "charStart": 23,
+      "charEnd": 49
+    },
+    {
+      "role": "narrator",
+      "text": "Judar spoke clearly, so there could be no mistake.",
+      "paraIndex": 9,
+      "charStart": 0,
+      "charEnd": 51
+    },
+    {
+      "role": "judar",
+      "text": "I command you to build me a lofty palace this night. Overlay it with gold. Furnish it with fine furniture. Let the work be finished before dawn.",
+      "paraIndex": 9,
+      "charStart": 52,
+      "charEnd": 196
+    },
+    {
+      "role": "jinni",
+      "text": "Your bidding shall be obeyed,",
+      "paraIndex": 10,
+      "charStart": 1,
+      "charEnd": 30
+    },
+    {
+      "role": "narrator",
+      "text": "said Al-Ra’ad, and he sank into the earth as if the floor were water.",
+      "paraIndex": 10,
+      "charStart": 31,
+      "charEnd": 101
+    },
+    {
+      "role": "narrator",
+      "text": "Judar’s mother stared at the place where the jinni had stood.",
+      "paraIndex": 11,
+      "charStart": 0,
+      "charEnd": 62
+    },
+    {
+      "role": "mother",
+      "text": "O my son,",
+      "paraIndex": 11,
+      "charStart": 63,
+      "charEnd": 72
+    },
+    {
+      "role": "narrator",
+      "text": "she said,",
+      "paraIndex": 11,
+      "charStart": 73,
+      "charEnd": 84
+    },
+    {
+      "role": "mother",
+      "text": "what have you asked for?",
+      "paraIndex": 11,
+      "charStart": 85,
+      "charEnd": 109
+    },
+    {
+      "role": "judar",
+      "text": "A house where you can live in comfort,",
+      "paraIndex": 12,
+      "charStart": 1,
+      "charEnd": 39
+    },
+    {
+      "role": "narrator",
+      "text": "said Judar.",
+      "paraIndex": 12,
+      "charStart": 40,
+      "charEnd": 53
+    },
+    {
+      "role": "judar",
+      "text": "Eat a little more if you are hungry. Then sleep. In the morning we will look.",
+      "paraIndex": 12,
+      "charStart": 54,
+      "charEnd": 131
+    },
+    {
+      "role": "narrator",
+      "text": "They ate fruit that Judar had brought from the journey. They talked quietly. The brothers asked how a ring could call a jinni, and Judar told them only what was safe to tell: that a friend had given him the ring, and that the servant of the ring was bound to help. Then they lay down. The house was dark. Outside, Cairo settled into night.",
+      "paraIndex": 13,
+      "charStart": 0,
+      "charEnd": 339
+    },
+    {
+      "role": "narrator",
+      "text": "While they slept, Al-Ra’ad called his helpers. Some cut stone. Some set walls. Some laid floors and hung doors. Others painted, and polished, and carried furniture. Gold shone on the walls as if sunlight had been stored in the metal. Lamps were hung. Carpets were spread. A fountain was set in the courtyard, and water began to speak in it before the last star faded.",
+      "paraIndex": 14,
+      "charStart": 0,
+      "charEnd": 367
+    },
+    {
+      "role": "narrator",
+      "text": "Judar slept through all of this. He dreamed of his mother’s old kitchen, and then of a hall so bright that he had to shade his eyes. When he woke, the sky was pale. A voice spoke beside the mat.",
+      "paraIndex": 15,
+      "charStart": 0,
+      "charEnd": 194
+    },
+    {
+      "role": "jinni",
+      "text": "O my lord,",
+      "paraIndex": 16,
+      "charStart": 1,
+      "charEnd": 11
+    },
+    {
+      "role": "narrator",
+      "text": "said Al-Ra’ad,",
+      "paraIndex": 16,
+      "charStart": 12,
+      "charEnd": 28
+    },
+    {
+      "role": "jinni",
+      "text": "the palace is finished. If it please you, come and look.",
+      "paraIndex": 16,
+      "charStart": 29,
+      "charEnd": 85
+    },
+    {
+      "role": "narrator",
+      "text": "Judar rose and woke his mother and his brothers. They went out into the street. There, where empty ground had been the night before, stood a palace. It was high and golden. The doors were carved. The windows caught the first light. Even from the road it looked like a place from a story, and it had cost Judar nothing but a wish and a night’s sleep.",
+      "paraIndex": 17,
+      "charStart": 0,
+      "charEnd": 349
+    },
+    {
+      "role": "narrator",
+      "text": "They walked in together. The halls were cool. The rooms were ready. There were couches, and tables, and shelves, and soft rugs underfoot. In the courtyard the fountain played. Judar’s mother touched a golden pillar and drew her hand back, then touched it again, smiling.",
+      "paraIndex": 18,
+      "charStart": 0,
+      "charEnd": 270
+    },
+    {
+      "role": "judar",
+      "text": "Will you live here?",
+      "paraIndex": 19,
+      "charStart": 1,
+      "charEnd": 20
+    },
+    {
+      "role": "narrator",
+      "text": "Judar asked her.",
+      "paraIndex": 19,
+      "charStart": 21,
+      "charEnd": 38
+    },
+    {
+      "role": "mother",
+      "text": "I will, O my son,",
+      "paraIndex": 20,
+      "charStart": 1,
+      "charEnd": 18
+    },
+    {
+      "role": "narrator",
+      "text": "she said, and she blessed him.",
+      "paraIndex": 20,
+      "charStart": 19,
+      "charEnd": 50
+    },
+    {
+      "role": "narrator",
+      "text": "His brothers walked from room to room and spoke in whispers, as people do in a beautiful place. Judar rubbed the ring once more and asked Al-Ra’ad for clothes for his mother, and for himself, and for his brothers. The jinni brought them. They dressed, and the palace seemed even brighter because the people in it were clean and glad.",
+      "paraIndex": 21,
+      "charStart": 0,
+      "charEnd": 333
+    },
+    {
+      "role": "narrator",
+      "text": "Judar did not ask for servants that morning. He wanted the first day to belong to the family. They sat by the fountain and ate bread and fruit. Neighbours passed the gate and stared, then hurried on to tell what they had seen. By noon the story was all over the quarter: Judar the fisherman had gone away poor, and in one night a golden palace had risen beside his mother’s house.",
+      "paraIndex": 22,
+      "charStart": 0,
+      "charEnd": 380
+    },
+    {
+      "role": "narrator",
+      "text": "In the evening they climbed to the roof. Cairo lay below them, lamps coming on one by one. The gold of the palace held the last of the sun. Judar’s mother sat on a cushion and watched the river in the distance.",
+      "paraIndex": 23,
+      "charStart": 0,
+      "charEnd": 210
+    },
+    {
+      "role": "mother",
+      "text": "Yesterday we had a leaking roof,",
+      "paraIndex": 24,
+      "charStart": 1,
+      "charEnd": 33
+    },
+    {
+      "role": "narrator",
+      "text": "she said.",
+      "paraIndex": 24,
+      "charStart": 34,
+      "charEnd": 45
+    },
+    {
+      "role": "mother",
+      "text": "Today we have a palace. I will not grow proud. I will remember the days when a little fish was a feast.",
+      "paraIndex": 24,
+      "charStart": 46,
+      "charEnd": 149
+    },
+    {
+      "role": "judar",
+      "text": "Remember them,",
+      "paraIndex": 25,
+      "charStart": 1,
+      "charEnd": 15
+    },
+    {
+      "role": "narrator",
+      "text": "said Judar.",
+      "paraIndex": 25,
+      "charStart": 16,
+      "charEnd": 29
+    },
+    {
+      "role": "judar",
+      "text": "And remember that a gift is safest when it is used for kindness.",
+      "paraIndex": 25,
+      "charStart": 30,
+      "charEnd": 94
+    },
+    {
+      "role": "narrator",
+      "text": "His brothers nodded. The old quarrels felt far away. Al-Ra’ad did not appear again that night. The ring sat quietly on Judar’s finger. The fountain went on speaking in the courtyard.",
+      "paraIndex": 26,
+      "charStart": 0,
+      "charEnd": 182
+    },
+    {
+      "role": "narrator",
+      "text": "When the stars came out, they went down to the new rooms. Judar’s mother chose a chamber with a window over the garden. His brothers took rooms of their own. Judar stood a moment in the hall and listened to the quiet of a house that had not existed at dawn.",
+      "paraIndex": 27,
+      "charStart": 0,
+      "charEnd": 257
+    },
+    {
+      "role": "narrator",
+      "text": "Then he lay down in a bed that Al-Ra’ad’s helpers had made ready. The palace held the warmth of the day. Somewhere a door settled on its hinges. Judar thought of Abd al-Samad, and of the ring, and of the jinni who could raise a golden house between supper and dawn.",
+      "paraIndex": 28,
+      "charStart": 0,
+      "charEnd": 265
+    },
+    {
+      "role": "narrator",
+      "text": "He closed his eyes. The night was calm. The palace stood. Morning would come, and the gold would still be there, and his mother would wake in a room with a whole roof over her head.",
+      "paraIndex": 29,
+      "charStart": 0,
+      "charEnd": 181
+    }
+  ],
+  "flags": []
+}

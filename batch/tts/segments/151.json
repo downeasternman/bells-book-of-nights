@@ -1,0 +1,227 @@
+{
+  "image": 151,
+  "reviewed": true,
+  "roles": {
+    "hedgehog": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-5%",
+      "pitch": "-6Hz"
+    },
+    "narrator": {
+      "voice": "en-GB-SoniaNeural",
+      "rate": "-5%",
+      "pitch": "+0Hz"
+    },
+    "pigeon": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-5%",
+      "pitch": "+6Hz"
+    }
+  },
+  "segments": [
+    {
+      "role": "narrator",
+      "text": "Once a Hedgehog came to live beside a tall date-palm. High in the tree a wood-pigeon and his wife had built their nest. They lived at ease. When they were hungry, they ate the sweet dates that grew around them, and when they were tired, they rested among the leaves. The palm gave them shade, fruit, and a safe place above the ground.",
+      "paraIndex": 0,
+      "charStart": 0,
+      "charEnd": 334
+    },
+    {
+      "role": "narrator",
+      "text": "The Hedgehog looked up at the fruit and wished he could reach it. He could not climb. He could not fly. The dates hung far above his prickly back, shining in the sun. Sometimes a ripe date fell, and he ate it gladly, but most of the fruit stayed high in the tree, out of his reach. He sat in the shade and watched the pigeons eat, and he wished for a way to share that plenty. So he dug a hole at the foot of the palm and made a den there for himself and his wife. Then he sat very still beside the trunk, as if he were thinking holy thoughts, and he spoke in a soft, serious voice.",
+      "paraIndex": 1,
+      "charStart": 0,
+      "charEnd": 582
+    },
+    {
+      "role": "narrator",
+      "text": "The male wood-pigeon saw him and felt sorry for him. He flew down to a lower branch and asked,",
+      "paraIndex": 2,
+      "charStart": 0,
+      "charEnd": 95
+    },
+    {
+      "role": "pigeon",
+      "text": "How long have you lived like this?",
+      "paraIndex": 2,
+      "charStart": 96,
+      "charEnd": 130
+    },
+    {
+      "role": "hedgehog",
+      "text": "A long time,",
+      "paraIndex": 3,
+      "charStart": 1,
+      "charEnd": 13
+    },
+    {
+      "role": "narrator",
+      "text": "said the Hedgehog.",
+      "paraIndex": 3,
+      "charStart": 14,
+      "charEnd": 34
+    },
+    {
+      "role": "hedgehog",
+      "text": "I eat only what falls from the palm. My coat is made of prickles, and I stay here so that I may give good advice.",
+      "paraIndex": 3,
+      "charStart": 35,
+      "charEnd": 148
+    },
+    {
+      "role": "pigeon",
+      "text": "And why did you choose this place?",
+      "paraIndex": 4,
+      "charStart": 1,
+      "charEnd": 35
+    },
+    {
+      "role": "narrator",
+      "text": "asked the pigeon.",
+      "paraIndex": 4,
+      "charStart": 36,
+      "charEnd": 54
+    },
+    {
+      "role": "hedgehog",
+      "text": "I chose it,",
+      "paraIndex": 5,
+      "charStart": 1,
+      "charEnd": 12
+    },
+    {
+      "role": "narrator",
+      "text": "said the Hedgehog,",
+      "paraIndex": 5,
+      "charStart": 13,
+      "charEnd": 33
+    },
+    {
+      "role": "hedgehog",
+      "text": "so that I might help anyone who wished to live more simply.",
+      "paraIndex": 5,
+      "charStart": 34,
+      "charEnd": 93
+    },
+    {
+      "role": "narrator",
+      "text": "The pigeon’s heart grew warm.",
+      "paraIndex": 6,
+      "charStart": 0,
+      "charEnd": 30
+    },
+    {
+      "role": "pigeon",
+      "text": "I thought you were only a Hedgehog,",
+      "paraIndex": 6,
+      "charStart": 31,
+      "charEnd": 66
+    },
+    {
+      "role": "narrator",
+      "text": "he said.",
+      "paraIndex": 6,
+      "charStart": 67,
+      "charEnd": 77
+    },
+    {
+      "role": "hedgehog",
+      "text": "Now I wish I could live as simply as you do. What should I do?",
+      "paraIndex": 6,
+      "charStart": 78,
+      "charEnd": 140
+    },
+    {
+      "role": "narrator",
+      "text": "The Hedgehog nodded.",
+      "paraIndex": 7,
+      "charStart": 0,
+      "charEnd": 21
+    },
+    {
+      "role": "hedgehog",
+      "text": "Then prepare a store of food,",
+      "paraIndex": 7,
+      "charStart": 22,
+      "charEnd": 51
+    },
+    {
+      "role": "narrator",
+      "text": "he said.",
+      "paraIndex": 7,
+      "charStart": 52,
+      "charEnd": 62
+    },
+    {
+      "role": "hedgehog",
+      "text": "Shake down enough dates for a year. Bring them to a nest near the trunk. Keep a little, and learn to want less. When the fruit is stored, you and your wife can rest and think quiet thoughts.",
+      "paraIndex": 7,
+      "charStart": 63,
+      "charEnd": 253
+    },
+    {
+      "role": "narrator",
+      "text": "The wood-pigeon thanked him.",
+      "paraIndex": 8,
+      "charStart": 0,
+      "charEnd": 29
+    },
+    {
+      "role": "pigeon",
+      "text": "You have reminded me to be careful,",
+      "paraIndex": 8,
+      "charStart": 30,
+      "charEnd": 65
+    },
+    {
+      "role": "narrator",
+      "text": "he said.",
+      "paraIndex": 8,
+      "charStart": 66,
+      "charEnd": 76
+    },
+    {
+      "role": "pigeon",
+      "text": "My wife and I will do as you say.",
+      "paraIndex": 8,
+      "charStart": 77,
+      "charEnd": 110
+    },
+    {
+      "role": "narrator",
+      "text": "The two pigeons set to work at once, side by side. They hopped along the stems and shook the branches. Dates began to fall. First one date dropped, then another, then a little rain of dates, brown and sweet, tapping on the ground around the palm. The pigeons shook and shook, pleased with the work, until the bunches grew thin and the ground was covered. They flapped from cluster to cluster, knocking the fruit loose, and the dates bounced and rolled in the dust.",
+      "paraIndex": 9,
+      "charStart": 0,
+      "charEnd": 464
+    },
+    {
+      "role": "narrator",
+      "text": "The Hedgehog watched from his den. As soon as the dates lay thick on the earth, he came out and began to gather them. He rolled them with his nose. He carried them in his paws. One by one, and then in little piles, he took the dates into his den. His wife helped him. Soon the den was full of fruit, stored neatly against the days when dates would be scarce.",
+      "paraIndex": 10,
+      "charStart": 0,
+      "charEnd": 358
+    },
+    {
+      "role": "narrator",
+      "text": "The pigeons looked down from the tree and flapped their wings, pleased with the mess they had made. Dates still lay here and there, and the Hedgehog was busy gathering the last of them into his den. The pigeons thought the fruit was being stored for everyone, just as the Hedgehog had advised. They cooed to each other and shook one last small bunch, and two more dates dropped into the Hedgehog’s waiting paws.",
+      "paraIndex": 11,
+      "charStart": 0,
+      "charEnd": 411
+    },
+    {
+      "role": "narrator",
+      "text": "When the work was done, the palm stood lighter, and the ground was clear. The Hedgehog sat at the mouth of his den, round and satisfied, with dates piled behind him. The pigeons settled in their nest. The evening wind moved the long leaves. No one hurried. The day of shaking and gathering was over.",
+      "paraIndex": 12,
+      "charStart": 0,
+      "charEnd": 299
+    },
+    {
+      "role": "narrator",
+      "text": "The Hedgehog’s wife tasted one date and smiled. The pigeons cooed softly to each other. The Hedgehog looked up at the tree, then back at his store, and closed his eyes. Night came over the palm, quiet and warm, and all of them rested until morning.",
+      "paraIndex": 13,
+      "charStart": 0,
+      "charEnd": 248
+    }
+  ],
+  "flags": []
+}

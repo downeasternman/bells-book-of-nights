@@ -1,0 +1,5904 @@
+{
+  "image": 754,
+  "voice": "multi",
+  "rate": "-5%",
+  "durationMs": 394534,
+  "speakText": "Once a blind man and a cripple travelled together. The blind man could walk, but he could not see the road. The cripple could see, but he could not walk far on his own. They begged alms in company, and they shared what they were given. When one was tired, the other waited. When one was hungry, the other asked for bread. In that way they made a pair, like two halves of one traveller. One day they came to a garden that belonged to a kind person. Fruit trees stood in rows. Paths ran between them. Water shone in a little channel. The two friends asked if they might rest inside, out of the hot road. A kind-hearted worker heard them and felt pity. He led them into the garden. He picked some fruit and put it into their hands. Then he left them in the shade, and he said, Rest here. Eat what I have given you. Please do not waste anything, and do not harm the trees. The blind man thanked him. The cripple thanked him. They ate the fruit and listened to the leaves. As the afternoon grew warmer, more fruit ripened. One afternoon the cripple looked up and sighed. I see ripe fruit, he said. I long for it. But I cannot rise and climb. You have two strong legs. Go and fetch us something to eat. The blind man turned his face towards the voice. I had not thought of the fruit, he said. Now that you name it, I long for it too. But I cannot see the branches. How shall we reach them? Just then the overseer of the garden came along the path. He was a man of sense. The cripple called to him. O Overseer, I long for some of that fruit. You can see how we are. I cannot walk to the trees, and my friend cannot see them. What shall we do? The overseer shook his head. Have you forgotten? The master asked you not to waste anything and not to damage the trees. Take the fruit that is given, and leave the trees in peace. The two friends were still hungry for the ripe fruit overhead. They asked again, more gently this time, for some way to reach a share without tearing the garden apart. The overseer thought. He saw that they would keep wishing. He also saw that they could help each other if they were careful. This is my plan, he said. Cripple, let the blind man carry you on his shoulders. You can see, so you can tell him where to walk. He can walk, so he can bring you under the tree you choose. Then you may pick only what you can reach, and only what you need, and you must not break the boughs. The cripple’s face lit up. The blind man stood and bent his knees. The cripple climbed carefully onto his friend’s shoulders and held on. The blind man rose, steady as a post. Straight ahead, said the cripple. Now a little to the left. Mind the water channel. Good. Stop under this tree. The blind man stopped. The cripple reached up. His fingers found warm fruit. He picked one, and another, and he put some into the blind man’s hand so they could both taste. The fruit was sweet. Juice ran down their wrists. They laughed, because the plan had worked, and because it felt fine to do together what neither could do alone. Now the next tree, said the cripple. Three steps, then turn. There is a low branch on the right. The blind man carried him through the garden. They went from tree to tree. At each one the cripple picked, and the blind man held the fruit, and they shared it. They did not strip the trees bare. They remembered the overseer’s warning, and they took a fair share, the way guests should. Leaves brushed their faces. Bees hummed and went about their work. The garden stayed green around them. Once the blind man asked, Is the path clear? Clear, said the cripple. You are my legs, and I am your eyes. We make one walker. They went on, picking as they walked. A bird hopped on a branch and watched them. The overseer, from a distance, saw the blind man carrying his friend, and he saw that the boughs were not being torn. He nodded and let them be. When they had eaten enough, the blind man knelt, and the cripple climbed down. They sat in the shade with fruit in their laps. The blind man could not see the colours, but he could smell the ripe skins and feel the round shapes. The cripple described the garden to him: the high leaves, the bright fruit, the path they had walked together. I could not have reached it, said the cripple. I could not have found it, said the blind man. They smiled. The afternoon was warm. The kind gift of the morning had become a shared walk, and the shared walk had become a meal under the trees. Later the overseer brought them water. You kept the garden whole, he said. That is well done. The two friends thanked him. They rested until the heat eased. Then they made ready to travel on, the cripple seeing the road, the blind man walking it, each lending what the other lacked. And the picture of that garden stayed with them: a blind man carrying his friend through the trees, and the two of them picking fruit together, carefully, gladly, and in peace.",
+  "roles": {
+    "blind": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-5%",
+      "pitch": "+0Hz"
+    },
+    "cripple": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-5%",
+      "pitch": "+2Hz"
+    },
+    "narrator": {
+      "voice": "en-GB-SoniaNeural",
+      "rate": "-5%",
+      "pitch": "+0Hz"
+    },
+    "overseer": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-5%",
+      "pitch": "-4Hz"
+    },
+    "worker": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-5%",
+      "pitch": "+0Hz"
+    }
+  },
+  "paragraphs": [
+    {
+      "text": "Once a blind man and a cripple travelled together. The blind man could walk, but he could not see the road. The cripple could see, but he could not walk far on his own. They begged alms in company, and they shared what they were given. When one was tired, the other waited. When one was hungry, the other asked for bread. In that way they made a pair, like two halves of one traveller.",
+      "startChar": 0,
+      "endChar": 385,
+      "startMs": 102,
+      "endMs": 28349,
+      "words": [
+        {
+          "text": "Once",
+          "startMs": 102,
+          "endMs": 418,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 431,
+          "endMs": 510,
+          "role": "narrator"
+        },
+        {
+          "text": "blind",
+          "startMs": 523,
+          "endMs": 932,
+          "role": "narrator"
+        },
+        {
+          "text": "man",
+          "startMs": 945,
+          "endMs": 1301,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 1314,
+          "endMs": 1432,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 1445,
+          "endMs": 1511,
+          "role": "narrator"
+        },
+        {
+          "text": "cripple",
+          "startMs": 1524,
+          "endMs": 1906,
+          "role": "narrator"
+        },
+        {
+          "text": "travelled",
+          "startMs": 1919,
+          "endMs": 2341,
+          "role": "narrator"
+        },
+        {
+          "text": "together",
+          "startMs": 2354,
+          "endMs": 2907,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 3831,
+          "endMs": 3989,
+          "role": "narrator"
+        },
+        {
+          "text": "blind",
+          "startMs": 4003,
+          "endMs": 4424,
+          "role": "narrator"
+        },
+        {
+          "text": "man",
+          "startMs": 4437,
+          "endMs": 4727,
+          "role": "narrator"
+        },
+        {
+          "text": "could",
+          "startMs": 4740,
+          "endMs": 4938,
+          "role": "narrator"
+        },
+        {
+          "text": "walk",
+          "startMs": 4951,
+          "endMs": 5411,
+          "role": "narrator"
+        },
+        {
+          "text": "but",
+          "startMs": 5688,
+          "endMs": 5846,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 5859,
+          "endMs": 5964,
+          "role": "narrator"
+        },
+        {
+          "text": "could",
+          "startMs": 5977,
+          "endMs": 6202,
+          "role": "narrator"
+        },
+        {
+          "text": "not",
+          "startMs": 6215,
+          "endMs": 6518,
+          "role": "narrator"
+        },
+        {
+          "text": "see",
+          "startMs": 6531,
+          "endMs": 6768,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 6781,
+          "endMs": 6899,
+          "role": "narrator"
+        },
+        {
+          "text": "road",
+          "startMs": 6912,
+          "endMs": 7361,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 8269,
+          "endMs": 8413,
+          "role": "narrator"
+        },
+        {
+          "text": "cripple",
+          "startMs": 8427,
+          "endMs": 8809,
+          "role": "narrator"
+        },
+        {
+          "text": "could",
+          "startMs": 8822,
+          "endMs": 9006,
+          "role": "narrator"
+        },
+        {
+          "text": "see",
+          "startMs": 9020,
+          "endMs": 9414,
+          "role": "narrator"
+        },
+        {
+          "text": "but",
+          "startMs": 9717,
+          "endMs": 9875,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 9888,
+          "endMs": 9980,
+          "role": "narrator"
+        },
+        {
+          "text": "could",
+          "startMs": 9994,
+          "endMs": 10218,
+          "role": "narrator"
+        },
+        {
+          "text": "not",
+          "startMs": 10231,
+          "endMs": 10494,
+          "role": "narrator"
+        },
+        {
+          "text": "walk",
+          "startMs": 10508,
+          "endMs": 10836,
+          "role": "narrator"
+        },
+        {
+          "text": "far",
+          "startMs": 10850,
+          "endMs": 11139,
+          "role": "narrator"
+        },
+        {
+          "text": "on",
+          "startMs": 11152,
+          "endMs": 11271,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 11284,
+          "endMs": 11469,
+          "role": "narrator"
+        },
+        {
+          "text": "own",
+          "startMs": 11482,
+          "endMs": 11903,
+          "role": "narrator"
+        },
+        {
+          "text": "They",
+          "startMs": 12812,
+          "endMs": 12983,
+          "role": "narrator"
+        },
+        {
+          "text": "begged",
+          "startMs": 12996,
+          "endMs": 13391,
+          "role": "narrator"
+        },
+        {
+          "text": "alms",
+          "startMs": 13404,
+          "endMs": 13707,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 13720,
+          "endMs": 13825,
+          "role": "narrator"
+        },
+        {
+          "text": "company",
+          "startMs": 13838,
+          "endMs": 14418,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 14774,
+          "endMs": 14892,
+          "role": "narrator"
+        },
+        {
+          "text": "they",
+          "startMs": 14905,
+          "endMs": 15037,
+          "role": "narrator"
+        },
+        {
+          "text": "shared",
+          "startMs": 15050,
+          "endMs": 15406,
+          "role": "narrator"
+        },
+        {
+          "text": "what",
+          "startMs": 15419,
+          "endMs": 15590,
+          "role": "narrator"
+        },
+        {
+          "text": "they",
+          "startMs": 15604,
+          "endMs": 15722,
+          "role": "narrator"
+        },
+        {
+          "text": "were",
+          "startMs": 15735,
+          "endMs": 15840,
+          "role": "narrator"
+        },
+        {
+          "text": "given",
+          "startMs": 15854,
+          "endMs": 16340,
+          "role": "narrator"
+        },
+        {
+          "text": "When",
+          "startMs": 17249,
+          "endMs": 17512,
+          "role": "narrator"
+        },
+        {
+          "text": "one",
+          "startMs": 17526,
+          "endMs": 17789,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 17802,
+          "endMs": 17974,
+          "role": "narrator"
+        },
+        {
+          "text": "tired",
+          "startMs": 17987,
+          "endMs": 18500,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 18790,
+          "endMs": 18921,
+          "role": "narrator"
+        },
+        {
+          "text": "other",
+          "startMs": 18935,
+          "endMs": 19145,
+          "role": "narrator"
+        },
+        {
+          "text": "waited",
+          "startMs": 19158,
+          "endMs": 19738,
+          "role": "narrator"
+        },
+        {
+          "text": "When",
+          "startMs": 20647,
+          "endMs": 20910,
+          "role": "narrator"
+        },
+        {
+          "text": "one",
+          "startMs": 20923,
+          "endMs": 21160,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 21173,
+          "endMs": 21318,
+          "role": "narrator"
+        },
+        {
+          "text": "hungry",
+          "startMs": 21331,
+          "endMs": 21871,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 22227,
+          "endMs": 22359,
+          "role": "narrator"
+        },
+        {
+          "text": "other",
+          "startMs": 22372,
+          "endMs": 22609,
+          "role": "narrator"
+        },
+        {
+          "text": "asked",
+          "startMs": 22622,
+          "endMs": 23056,
+          "role": "narrator"
+        },
+        {
+          "text": "for",
+          "startMs": 23069,
+          "endMs": 23188,
+          "role": "narrator"
+        },
+        {
+          "text": "bread",
+          "startMs": 23201,
+          "endMs": 23662,
+          "role": "narrator"
+        },
+        {
+          "text": "In",
+          "startMs": 24570,
+          "endMs": 24755,
+          "role": "narrator"
+        },
+        {
+          "text": "that",
+          "startMs": 24769,
+          "endMs": 24966,
+          "role": "narrator"
+        },
+        {
+          "text": "way",
+          "startMs": 24979,
+          "endMs": 25150,
+          "role": "narrator"
+        },
+        {
+          "text": "they",
+          "startMs": 25163,
+          "endMs": 25321,
+          "role": "narrator"
+        },
+        {
+          "text": "made",
+          "startMs": 25334,
+          "endMs": 25558,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 25571,
+          "endMs": 25637,
+          "role": "narrator"
+        },
+        {
+          "text": "pair",
+          "startMs": 25650,
+          "endMs": 26072,
+          "role": "narrator"
+        },
+        {
+          "text": "like",
+          "startMs": 26388,
+          "endMs": 26651,
+          "role": "narrator"
+        },
+        {
+          "text": "two",
+          "startMs": 26664,
+          "endMs": 26927,
+          "role": "narrator"
+        },
+        {
+          "text": "halves",
+          "startMs": 26941,
+          "endMs": 27310,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 27323,
+          "endMs": 27455,
+          "role": "narrator"
+        },
+        {
+          "text": "one",
+          "startMs": 27468,
+          "endMs": 27731,
+          "role": "narrator"
+        },
+        {
+          "text": "traveller",
+          "startMs": 27744,
+          "endMs": 28349,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "One day they came to a garden that belonged to a kind person. Fruit trees stood in rows. Paths ran between them. Water shone in a little channel. The two friends asked if they might rest inside, out of the hot road.",
+      "startChar": 386,
+      "endChar": 601,
+      "startMs": 29380,
+      "endMs": 46075,
+      "words": [
+        {
+          "text": "One",
+          "startMs": 29380,
+          "endMs": 29684,
+          "role": "narrator"
+        },
+        {
+          "text": "day",
+          "startMs": 29697,
+          "endMs": 29934,
+          "role": "narrator"
+        },
+        {
+          "text": "they",
+          "startMs": 29947,
+          "endMs": 30078,
+          "role": "narrator"
+        },
+        {
+          "text": "came",
+          "startMs": 30092,
+          "endMs": 30368,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 30381,
+          "endMs": 30514,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 30527,
+          "endMs": 30593,
+          "role": "narrator"
+        },
+        {
+          "text": "garden",
+          "startMs": 30606,
+          "endMs": 31093,
+          "role": "narrator"
+        },
+        {
+          "text": "that",
+          "startMs": 31106,
+          "endMs": 31264,
+          "role": "narrator"
+        },
+        {
+          "text": "belonged",
+          "startMs": 31277,
+          "endMs": 31725,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 31738,
+          "endMs": 31870,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 31883,
+          "endMs": 31949,
+          "role": "narrator"
+        },
+        {
+          "text": "kind",
+          "startMs": 31962,
+          "endMs": 32358,
+          "role": "narrator"
+        },
+        {
+          "text": "person",
+          "startMs": 32371,
+          "endMs": 32990,
+          "role": "narrator"
+        },
+        {
+          "text": "Fruit",
+          "startMs": 33915,
+          "endMs": 34310,
+          "role": "narrator"
+        },
+        {
+          "text": "trees",
+          "startMs": 34323,
+          "endMs": 34719,
+          "role": "narrator"
+        },
+        {
+          "text": "stood",
+          "startMs": 34732,
+          "endMs": 34995,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 35008,
+          "endMs": 35127,
+          "role": "narrator"
+        },
+        {
+          "text": "rows",
+          "startMs": 35140,
+          "endMs": 35680,
+          "role": "narrator"
+        },
+        {
+          "text": "Paths",
+          "startMs": 36589,
+          "endMs": 37024,
+          "role": "narrator"
+        },
+        {
+          "text": "ran",
+          "startMs": 37038,
+          "endMs": 37353,
+          "role": "narrator"
+        },
+        {
+          "text": "between",
+          "startMs": 37366,
+          "endMs": 37854,
+          "role": "narrator"
+        },
+        {
+          "text": "them",
+          "startMs": 37867,
+          "endMs": 38223,
+          "role": "narrator"
+        },
+        {
+          "text": "Water",
+          "startMs": 39145,
+          "endMs": 39567,
+          "role": "narrator"
+        },
+        {
+          "text": "shone",
+          "startMs": 39580,
+          "endMs": 39948,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 39962,
+          "endMs": 40106,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 40119,
+          "endMs": 40186,
+          "role": "narrator"
+        },
+        {
+          "text": "little",
+          "startMs": 40199,
+          "endMs": 40555,
+          "role": "narrator"
+        },
+        {
+          "text": "channel",
+          "startMs": 40568,
+          "endMs": 41042,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 41951,
+          "endMs": 42096,
+          "role": "narrator"
+        },
+        {
+          "text": "two",
+          "startMs": 42109,
+          "endMs": 42372,
+          "role": "narrator"
+        },
+        {
+          "text": "friends",
+          "startMs": 42386,
+          "endMs": 42781,
+          "role": "narrator"
+        },
+        {
+          "text": "asked",
+          "startMs": 42795,
+          "endMs": 43202,
+          "role": "narrator"
+        },
+        {
+          "text": "if",
+          "startMs": 43216,
+          "endMs": 43347,
+          "role": "narrator"
+        },
+        {
+          "text": "they",
+          "startMs": 43360,
+          "endMs": 43480,
+          "role": "narrator"
+        },
+        {
+          "text": "might",
+          "startMs": 43493,
+          "endMs": 43835,
+          "role": "narrator"
+        },
+        {
+          "text": "rest",
+          "startMs": 43848,
+          "endMs": 44138,
+          "role": "narrator"
+        },
+        {
+          "text": "inside",
+          "startMs": 44151,
+          "endMs": 44704,
+          "role": "narrator"
+        },
+        {
+          "text": "out",
+          "startMs": 44902,
+          "endMs": 45113,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 45126,
+          "endMs": 45232,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 45245,
+          "endMs": 45324,
+          "role": "narrator"
+        },
+        {
+          "text": "hot",
+          "startMs": 45337,
+          "endMs": 45640,
+          "role": "narrator"
+        },
+        {
+          "text": "road",
+          "startMs": 45653,
+          "endMs": 46075,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "A kind-hearted worker heard them and felt pity. He led them into the garden. He picked some fruit and put it into their hands. Then he left them in the shade, and he said, “Rest here. Eat what I have given you. Please do not waste anything, and do not harm the trees.”",
+      "startChar": 602,
+      "endChar": 868,
+      "startMs": 47114,
+      "endMs": 67412,
+      "words": [
+        {
+          "text": "A",
+          "startMs": 47114,
+          "endMs": 47206,
+          "role": "narrator"
+        },
+        {
+          "text": "kind-hearted",
+          "startMs": 47219,
+          "endMs": 47971,
+          "role": "narrator"
+        },
+        {
+          "text": "worker",
+          "startMs": 47985,
+          "endMs": 48340,
+          "role": "narrator"
+        },
+        {
+          "text": "heard",
+          "startMs": 48353,
+          "endMs": 48670,
+          "role": "narrator"
+        },
+        {
+          "text": "them",
+          "startMs": 48683,
+          "endMs": 48920,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 48933,
+          "endMs": 49038,
+          "role": "narrator"
+        },
+        {
+          "text": "felt",
+          "startMs": 49051,
+          "endMs": 49355,
+          "role": "narrator"
+        },
+        {
+          "text": "pity",
+          "startMs": 49368,
+          "endMs": 49830,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 50741,
+          "endMs": 50900,
+          "role": "narrator"
+        },
+        {
+          "text": "led",
+          "startMs": 50913,
+          "endMs": 51137,
+          "role": "narrator"
+        },
+        {
+          "text": "them",
+          "startMs": 51150,
+          "endMs": 51295,
+          "role": "narrator"
+        },
+        {
+          "text": "into",
+          "startMs": 51308,
+          "endMs": 51612,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 51625,
+          "endMs": 51743,
+          "role": "narrator"
+        },
+        {
+          "text": "garden",
+          "startMs": 51756,
+          "endMs": 52349,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 53259,
+          "endMs": 53417,
+          "role": "narrator"
+        },
+        {
+          "text": "picked",
+          "startMs": 53430,
+          "endMs": 53733,
+          "role": "narrator"
+        },
+        {
+          "text": "some",
+          "startMs": 53746,
+          "endMs": 53997,
+          "role": "narrator"
+        },
+        {
+          "text": "fruit",
+          "startMs": 54010,
+          "endMs": 54366,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 54379,
+          "endMs": 54472,
+          "role": "narrator"
+        },
+        {
+          "text": "put",
+          "startMs": 54485,
+          "endMs": 54696,
+          "role": "narrator"
+        },
+        {
+          "text": "it",
+          "startMs": 54709,
+          "endMs": 54840,
+          "role": "narrator"
+        },
+        {
+          "text": "into",
+          "startMs": 54853,
+          "endMs": 55118,
+          "role": "narrator"
+        },
+        {
+          "text": "their",
+          "startMs": 55131,
+          "endMs": 55276,
+          "role": "narrator"
+        },
+        {
+          "text": "hands",
+          "startMs": 55289,
+          "endMs": 55895,
+          "role": "narrator"
+        },
+        {
+          "text": "Then",
+          "startMs": 56804,
+          "endMs": 57002,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 57015,
+          "endMs": 57147,
+          "role": "narrator"
+        },
+        {
+          "text": "left",
+          "startMs": 57160,
+          "endMs": 57424,
+          "role": "narrator"
+        },
+        {
+          "text": "them",
+          "startMs": 57437,
+          "endMs": 57556,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 57569,
+          "endMs": 57661,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 57674,
+          "endMs": 57753,
+          "role": "narrator"
+        },
+        {
+          "text": "shade",
+          "startMs": 57766,
+          "endMs": 58267,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 58478,
+          "endMs": 58624,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 58637,
+          "endMs": 58768,
+          "role": "narrator"
+        },
+        {
+          "text": "said",
+          "startMs": 58782,
+          "endMs": 59176,
+          "role": "narrator"
+        },
+        {
+          "text": "Rest",
+          "startMs": 60192,
+          "endMs": 60535,
+          "role": "worker"
+        },
+        {
+          "text": "here",
+          "startMs": 60548,
+          "endMs": 60931,
+          "role": "worker"
+        },
+        {
+          "text": "Eat",
+          "startMs": 61845,
+          "endMs": 62055,
+          "role": "worker"
+        },
+        {
+          "text": "what",
+          "startMs": 62068,
+          "endMs": 62267,
+          "role": "worker"
+        },
+        {
+          "text": "I",
+          "startMs": 62280,
+          "endMs": 62385,
+          "role": "worker"
+        },
+        {
+          "text": "have",
+          "startMs": 62398,
+          "endMs": 62557,
+          "role": "worker"
+        },
+        {
+          "text": "given",
+          "startMs": 62570,
+          "endMs": 62873,
+          "role": "worker"
+        },
+        {
+          "text": "you",
+          "startMs": 62886,
+          "endMs": 63216,
+          "role": "worker"
+        },
+        {
+          "text": "Please",
+          "startMs": 64127,
+          "endMs": 64444,
+          "role": "worker"
+        },
+        {
+          "text": "do",
+          "startMs": 64457,
+          "endMs": 64588,
+          "role": "worker"
+        },
+        {
+          "text": "not",
+          "startMs": 64602,
+          "endMs": 64826,
+          "role": "worker"
+        },
+        {
+          "text": "waste",
+          "startMs": 64839,
+          "endMs": 65142,
+          "role": "worker"
+        },
+        {
+          "text": "anything",
+          "startMs": 65156,
+          "endMs": 65578,
+          "role": "worker"
+        },
+        {
+          "text": "and",
+          "startMs": 65828,
+          "endMs": 65921,
+          "role": "worker"
+        },
+        {
+          "text": "do",
+          "startMs": 65934,
+          "endMs": 66105,
+          "role": "worker"
+        },
+        {
+          "text": "not",
+          "startMs": 66119,
+          "endMs": 66370,
+          "role": "worker"
+        },
+        {
+          "text": "harm",
+          "startMs": 66383,
+          "endMs": 66686,
+          "role": "worker"
+        },
+        {
+          "text": "the",
+          "startMs": 66700,
+          "endMs": 66805,
+          "role": "worker"
+        },
+        {
+          "text": "trees",
+          "startMs": 66818,
+          "endMs": 67412,
+          "role": "worker"
+        }
+      ]
+    },
+    {
+      "text": "The blind man thanked him. The cripple thanked him. They ate the fruit and listened to the leaves.",
+      "startChar": 869,
+      "endChar": 967,
+      "startMs": 68446,
+      "endMs": 75678,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 68446,
+          "endMs": 68605,
+          "role": "narrator"
+        },
+        {
+          "text": "blind",
+          "startMs": 68618,
+          "endMs": 69067,
+          "role": "narrator"
+        },
+        {
+          "text": "man",
+          "startMs": 69080,
+          "endMs": 69383,
+          "role": "narrator"
+        },
+        {
+          "text": "thanked",
+          "startMs": 69397,
+          "endMs": 69805,
+          "role": "narrator"
+        },
+        {
+          "text": "him",
+          "startMs": 69819,
+          "endMs": 70162,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 71074,
+          "endMs": 71220,
+          "role": "narrator"
+        },
+        {
+          "text": "cripple",
+          "startMs": 71233,
+          "endMs": 71655,
+          "role": "narrator"
+        },
+        {
+          "text": "thanked",
+          "startMs": 71668,
+          "endMs": 72064,
+          "role": "narrator"
+        },
+        {
+          "text": "him",
+          "startMs": 72077,
+          "endMs": 72460,
+          "role": "narrator"
+        },
+        {
+          "text": "They",
+          "startMs": 73370,
+          "endMs": 73568,
+          "role": "narrator"
+        },
+        {
+          "text": "ate",
+          "startMs": 73581,
+          "endMs": 73792,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 73806,
+          "endMs": 73911,
+          "role": "narrator"
+        },
+        {
+          "text": "fruit",
+          "startMs": 73924,
+          "endMs": 74281,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 74294,
+          "endMs": 74412,
+          "role": "narrator"
+        },
+        {
+          "text": "listened",
+          "startMs": 74425,
+          "endMs": 74834,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 74847,
+          "endMs": 74940,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 74954,
+          "endMs": 75072,
+          "role": "narrator"
+        },
+        {
+          "text": "leaves",
+          "startMs": 75085,
+          "endMs": 75678,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "As the afternoon grew warmer, more fruit ripened. One afternoon the cripple looked up and sighed.",
+      "startChar": 968,
+      "endChar": 1065,
+      "startMs": 76724,
+      "endMs": 83325,
+      "words": [
+        {
+          "text": "As",
+          "startMs": 76724,
+          "endMs": 76936,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 76949,
+          "endMs": 77067,
+          "role": "narrator"
+        },
+        {
+          "text": "afternoon",
+          "startMs": 77080,
+          "endMs": 77648,
+          "role": "narrator"
+        },
+        {
+          "text": "grew",
+          "startMs": 77661,
+          "endMs": 77912,
+          "role": "narrator"
+        },
+        {
+          "text": "warmer",
+          "startMs": 77926,
+          "endMs": 78387,
+          "role": "narrator"
+        },
+        {
+          "text": "more",
+          "startMs": 78612,
+          "endMs": 78835,
+          "role": "narrator"
+        },
+        {
+          "text": "fruit",
+          "startMs": 78849,
+          "endMs": 79232,
+          "role": "narrator"
+        },
+        {
+          "text": "ripened",
+          "startMs": 79245,
+          "endMs": 79865,
+          "role": "narrator"
+        },
+        {
+          "text": "One",
+          "startMs": 80778,
+          "endMs": 81056,
+          "role": "narrator"
+        },
+        {
+          "text": "afternoon",
+          "startMs": 81069,
+          "endMs": 81649,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 81663,
+          "endMs": 81755,
+          "role": "narrator"
+        },
+        {
+          "text": "cripple",
+          "startMs": 81768,
+          "endMs": 82164,
+          "role": "narrator"
+        },
+        {
+          "text": "looked",
+          "startMs": 82177,
+          "endMs": 82454,
+          "role": "narrator"
+        },
+        {
+          "text": "up",
+          "startMs": 82467,
+          "endMs": 82665,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 82678,
+          "endMs": 82784,
+          "role": "narrator"
+        },
+        {
+          "text": "sighed",
+          "startMs": 82797,
+          "endMs": 83325,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "“I see ripe fruit,” he said. “I long for it. But I cannot rise and climb. You have two strong legs. Go and fetch us something to eat.”",
+      "startChar": 1066,
+      "endChar": 1196,
+      "startMs": 84355,
+      "endMs": 97334,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 84355,
+          "endMs": 84528,
+          "role": "cripple"
+        },
+        {
+          "text": "see",
+          "startMs": 84541,
+          "endMs": 84820,
+          "role": "cripple"
+        },
+        {
+          "text": "ripe",
+          "startMs": 84834,
+          "endMs": 85125,
+          "role": "cripple"
+        },
+        {
+          "text": "fruit",
+          "startMs": 85138,
+          "endMs": 85643,
+          "role": "cripple"
+        },
+        {
+          "text": "he",
+          "startMs": 86681,
+          "endMs": 86841,
+          "role": "narrator"
+        },
+        {
+          "text": "said",
+          "startMs": 86854,
+          "endMs": 87280,
+          "role": "narrator"
+        },
+        {
+          "text": "I",
+          "startMs": 88574,
+          "endMs": 88679,
+          "role": "cripple"
+        },
+        {
+          "text": "long",
+          "startMs": 88693,
+          "endMs": 88957,
+          "role": "cripple"
+        },
+        {
+          "text": "for",
+          "startMs": 88970,
+          "endMs": 89142,
+          "role": "cripple"
+        },
+        {
+          "text": "it",
+          "startMs": 89155,
+          "endMs": 89418,
+          "role": "cripple"
+        },
+        {
+          "text": "But",
+          "startMs": 90344,
+          "endMs": 90503,
+          "role": "cripple"
+        },
+        {
+          "text": "I",
+          "startMs": 90516,
+          "endMs": 90621,
+          "role": "cripple"
+        },
+        {
+          "text": "cannot",
+          "startMs": 90634,
+          "endMs": 91017,
+          "role": "cripple"
+        },
+        {
+          "text": "rise",
+          "startMs": 91030,
+          "endMs": 91492,
+          "role": "cripple"
+        },
+        {
+          "text": "and",
+          "startMs": 91505,
+          "endMs": 91610,
+          "role": "cripple"
+        },
+        {
+          "text": "climb",
+          "startMs": 91623,
+          "endMs": 92230,
+          "role": "cripple"
+        },
+        {
+          "text": "You",
+          "startMs": 93154,
+          "endMs": 93298,
+          "role": "cripple"
+        },
+        {
+          "text": "have",
+          "startMs": 93311,
+          "endMs": 93509,
+          "role": "cripple"
+        },
+        {
+          "text": "two",
+          "startMs": 93522,
+          "endMs": 93760,
+          "role": "cripple"
+        },
+        {
+          "text": "strong",
+          "startMs": 93773,
+          "endMs": 94208,
+          "role": "cripple"
+        },
+        {
+          "text": "legs",
+          "startMs": 94221,
+          "endMs": 94722,
+          "role": "cripple"
+        },
+        {
+          "text": "Go",
+          "startMs": 95632,
+          "endMs": 95844,
+          "role": "cripple"
+        },
+        {
+          "text": "and",
+          "startMs": 95857,
+          "endMs": 95975,
+          "role": "cripple"
+        },
+        {
+          "text": "fetch",
+          "startMs": 95989,
+          "endMs": 96279,
+          "role": "cripple"
+        },
+        {
+          "text": "us",
+          "startMs": 96292,
+          "endMs": 96411,
+          "role": "cripple"
+        },
+        {
+          "text": "something",
+          "startMs": 96424,
+          "endMs": 96806,
+          "role": "cripple"
+        },
+        {
+          "text": "to",
+          "startMs": 96819,
+          "endMs": 96951,
+          "role": "cripple"
+        },
+        {
+          "text": "eat",
+          "startMs": 96964,
+          "endMs": 97334,
+          "role": "cripple"
+        }
+      ]
+    },
+    {
+      "text": "The blind man turned his face towards the voice. “I had not thought of the fruit,” he said. “Now that you name it, I long for it too. But I cannot see the branches. How shall we reach them?”",
+      "startChar": 1197,
+      "endChar": 1383,
+      "startMs": 98365,
+      "endMs": 114139,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 98365,
+          "endMs": 98523,
+          "role": "narrator"
+        },
+        {
+          "text": "blind",
+          "startMs": 98536,
+          "endMs": 98960,
+          "role": "narrator"
+        },
+        {
+          "text": "man",
+          "startMs": 98973,
+          "endMs": 99304,
+          "role": "narrator"
+        },
+        {
+          "text": "turned",
+          "startMs": 99318,
+          "endMs": 99647,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 99662,
+          "endMs": 99846,
+          "role": "narrator"
+        },
+        {
+          "text": "face",
+          "startMs": 99860,
+          "endMs": 100216,
+          "role": "narrator"
+        },
+        {
+          "text": "towards",
+          "startMs": 100230,
+          "endMs": 100732,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 100746,
+          "endMs": 100852,
+          "role": "narrator"
+        },
+        {
+          "text": "voice",
+          "startMs": 100865,
+          "endMs": 101434,
+          "role": "narrator"
+        },
+        {
+          "text": "I",
+          "startMs": 102467,
+          "endMs": 102600,
+          "role": "blind"
+        },
+        {
+          "text": "had",
+          "startMs": 102613,
+          "endMs": 102799,
+          "role": "blind"
+        },
+        {
+          "text": "not",
+          "startMs": 102812,
+          "endMs": 103025,
+          "role": "blind"
+        },
+        {
+          "text": "thought",
+          "startMs": 103038,
+          "endMs": 103329,
+          "role": "blind"
+        },
+        {
+          "text": "of",
+          "startMs": 103343,
+          "endMs": 103436,
+          "role": "blind"
+        },
+        {
+          "text": "the",
+          "startMs": 103449,
+          "endMs": 103542,
+          "role": "blind"
+        },
+        {
+          "text": "fruit",
+          "startMs": 103555,
+          "endMs": 104072,
+          "role": "blind"
+        },
+        {
+          "text": "he",
+          "startMs": 105105,
+          "endMs": 105265,
+          "role": "narrator"
+        },
+        {
+          "text": "said",
+          "startMs": 105278,
+          "endMs": 105704,
+          "role": "narrator"
+        },
+        {
+          "text": "Now",
+          "startMs": 106998,
+          "endMs": 107210,
+          "role": "blind"
+        },
+        {
+          "text": "that",
+          "startMs": 107223,
+          "endMs": 107420,
+          "role": "blind"
+        },
+        {
+          "text": "you",
+          "startMs": 107433,
+          "endMs": 107553,
+          "role": "blind"
+        },
+        {
+          "text": "name",
+          "startMs": 107566,
+          "endMs": 107816,
+          "role": "blind"
+        },
+        {
+          "text": "it",
+          "startMs": 107830,
+          "endMs": 108041,
+          "role": "blind"
+        },
+        {
+          "text": "I",
+          "startMs": 108200,
+          "endMs": 108278,
+          "role": "blind"
+        },
+        {
+          "text": "long",
+          "startMs": 108292,
+          "endMs": 108569,
+          "role": "blind"
+        },
+        {
+          "text": "for",
+          "startMs": 108582,
+          "endMs": 108753,
+          "role": "blind"
+        },
+        {
+          "text": "it",
+          "startMs": 108766,
+          "endMs": 108911,
+          "role": "blind"
+        },
+        {
+          "text": "too",
+          "startMs": 108924,
+          "endMs": 109360,
+          "role": "blind"
+        },
+        {
+          "text": "But",
+          "startMs": 110273,
+          "endMs": 110418,
+          "role": "blind"
+        },
+        {
+          "text": "I",
+          "startMs": 110432,
+          "endMs": 110550,
+          "role": "blind"
+        },
+        {
+          "text": "cannot",
+          "startMs": 110563,
+          "endMs": 110959,
+          "role": "blind"
+        },
+        {
+          "text": "see",
+          "startMs": 110972,
+          "endMs": 111184,
+          "role": "blind"
+        },
+        {
+          "text": "the",
+          "startMs": 111197,
+          "endMs": 111302,
+          "role": "blind"
+        },
+        {
+          "text": "branches",
+          "startMs": 111315,
+          "endMs": 112015,
+          "role": "blind"
+        },
+        {
+          "text": "How",
+          "startMs": 112925,
+          "endMs": 113189,
+          "role": "blind"
+        },
+        {
+          "text": "shall",
+          "startMs": 113202,
+          "endMs": 113427,
+          "role": "blind"
+        },
+        {
+          "text": "we",
+          "startMs": 113440,
+          "endMs": 113545,
+          "role": "blind"
+        },
+        {
+          "text": "reach",
+          "startMs": 113558,
+          "endMs": 113862,
+          "role": "blind"
+        },
+        {
+          "text": "them",
+          "startMs": 113875,
+          "endMs": 114139,
+          "role": "blind"
+        }
+      ]
+    },
+    {
+      "text": "Just then the overseer of the garden came along the path. He was a man of sense. The cripple called to him.",
+      "startChar": 1384,
+      "endChar": 1491,
+      "startMs": 115156,
+      "endMs": 123047,
+      "words": [
+        {
+          "text": "Just",
+          "startMs": 115156,
+          "endMs": 115460,
+          "role": "narrator"
+        },
+        {
+          "text": "then",
+          "startMs": 115473,
+          "endMs": 115644,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 115657,
+          "endMs": 115790,
+          "role": "narrator"
+        },
+        {
+          "text": "overseer",
+          "startMs": 115803,
+          "endMs": 116291,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 116304,
+          "endMs": 116422,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 116435,
+          "endMs": 116542,
+          "role": "narrator"
+        },
+        {
+          "text": "garden",
+          "startMs": 116555,
+          "endMs": 117030,
+          "role": "narrator"
+        },
+        {
+          "text": "came",
+          "startMs": 117043,
+          "endMs": 117320,
+          "role": "narrator"
+        },
+        {
+          "text": "along",
+          "startMs": 117333,
+          "endMs": 117596,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 117610,
+          "endMs": 117703,
+          "role": "narrator"
+        },
+        {
+          "text": "path",
+          "startMs": 117716,
+          "endMs": 118269,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 119195,
+          "endMs": 119341,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 119354,
+          "endMs": 119512,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 119525,
+          "endMs": 119591,
+          "role": "narrator"
+        },
+        {
+          "text": "man",
+          "startMs": 119604,
+          "endMs": 119934,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 119947,
+          "endMs": 120052,
+          "role": "narrator"
+        },
+        {
+          "text": "sense",
+          "startMs": 120066,
+          "endMs": 120633,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 121543,
+          "endMs": 121688,
+          "role": "narrator"
+        },
+        {
+          "text": "cripple",
+          "startMs": 121701,
+          "endMs": 122136,
+          "role": "narrator"
+        },
+        {
+          "text": "called",
+          "startMs": 122149,
+          "endMs": 122479,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 122493,
+          "endMs": 122612,
+          "role": "narrator"
+        },
+        {
+          "text": "him",
+          "startMs": 122625,
+          "endMs": 123047,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "“O Overseer, I long for some of that fruit. You can see how we are. I cannot walk to the trees, and my friend cannot see them. What shall we do?”",
+      "startChar": 1492,
+      "endChar": 1635,
+      "startMs": 124082,
+      "endMs": 134749,
+      "words": [
+        {
+          "text": "O",
+          "startMs": 124082,
+          "endMs": 124254,
+          "role": "cripple"
+        },
+        {
+          "text": "Overseer",
+          "startMs": 124267,
+          "endMs": 124795,
+          "role": "cripple"
+        },
+        {
+          "text": "I",
+          "startMs": 125005,
+          "endMs": 125084,
+          "role": "cripple"
+        },
+        {
+          "text": "long",
+          "startMs": 125097,
+          "endMs": 125375,
+          "role": "cripple"
+        },
+        {
+          "text": "for",
+          "startMs": 125388,
+          "endMs": 125493,
+          "role": "cripple"
+        },
+        {
+          "text": "some",
+          "startMs": 125506,
+          "endMs": 125717,
+          "role": "cripple"
+        },
+        {
+          "text": "of",
+          "startMs": 125730,
+          "endMs": 125796,
+          "role": "cripple"
+        },
+        {
+          "text": "that",
+          "startMs": 125809,
+          "endMs": 126020,
+          "role": "cripple"
+        },
+        {
+          "text": "fruit",
+          "startMs": 126034,
+          "endMs": 126482,
+          "role": "cripple"
+        },
+        {
+          "text": "You",
+          "startMs": 127407,
+          "endMs": 127552,
+          "role": "cripple"
+        },
+        {
+          "text": "can",
+          "startMs": 127565,
+          "endMs": 127736,
+          "role": "cripple"
+        },
+        {
+          "text": "see",
+          "startMs": 127750,
+          "endMs": 127987,
+          "role": "cripple"
+        },
+        {
+          "text": "how",
+          "startMs": 128001,
+          "endMs": 128224,
+          "role": "cripple"
+        },
+        {
+          "text": "we",
+          "startMs": 128238,
+          "endMs": 128435,
+          "role": "cripple"
+        },
+        {
+          "text": "are",
+          "startMs": 128448,
+          "endMs": 128712,
+          "role": "cripple"
+        },
+        {
+          "text": "I",
+          "startMs": 129622,
+          "endMs": 129740,
+          "role": "cripple"
+        },
+        {
+          "text": "cannot",
+          "startMs": 129754,
+          "endMs": 130110,
+          "role": "cripple"
+        },
+        {
+          "text": "walk",
+          "startMs": 130123,
+          "endMs": 130399,
+          "role": "cripple"
+        },
+        {
+          "text": "to",
+          "startMs": 130413,
+          "endMs": 130505,
+          "role": "cripple"
+        },
+        {
+          "text": "the",
+          "startMs": 130518,
+          "endMs": 130637,
+          "role": "cripple"
+        },
+        {
+          "text": "trees",
+          "startMs": 130650,
+          "endMs": 131111,
+          "role": "cripple"
+        },
+        {
+          "text": "and",
+          "startMs": 131283,
+          "endMs": 131401,
+          "role": "cripple"
+        },
+        {
+          "text": "my",
+          "startMs": 131415,
+          "endMs": 131599,
+          "role": "cripple"
+        },
+        {
+          "text": "friend",
+          "startMs": 131612,
+          "endMs": 131955,
+          "role": "cripple"
+        },
+        {
+          "text": "cannot",
+          "startMs": 131968,
+          "endMs": 132311,
+          "role": "cripple"
+        },
+        {
+          "text": "see",
+          "startMs": 132324,
+          "endMs": 132548,
+          "role": "cripple"
+        },
+        {
+          "text": "them",
+          "startMs": 132561,
+          "endMs": 132825,
+          "role": "cripple"
+        },
+        {
+          "text": "What",
+          "startMs": 133734,
+          "endMs": 133946,
+          "role": "cripple"
+        },
+        {
+          "text": "shall",
+          "startMs": 133959,
+          "endMs": 134170,
+          "role": "cripple"
+        },
+        {
+          "text": "we",
+          "startMs": 134183,
+          "endMs": 134314,
+          "role": "cripple"
+        },
+        {
+          "text": "do",
+          "startMs": 134327,
+          "endMs": 134749,
+          "role": "cripple"
+        }
+      ]
+    },
+    {
+      "text": "The overseer shook his head. “Have you forgotten? The master asked you not to waste anything and not to damage the trees. Take the fruit that is given, and leave the trees in peace.”",
+      "startChar": 1636,
+      "endChar": 1816,
+      "startMs": 135769,
+      "endMs": 147935,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 135769,
+          "endMs": 135928,
+          "role": "narrator"
+        },
+        {
+          "text": "overseer",
+          "startMs": 135941,
+          "endMs": 136486,
+          "role": "narrator"
+        },
+        {
+          "text": "shook",
+          "startMs": 136499,
+          "endMs": 136830,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 136844,
+          "endMs": 136990,
+          "role": "narrator"
+        },
+        {
+          "text": "head",
+          "startMs": 137003,
+          "endMs": 137440,
+          "role": "narrator"
+        },
+        {
+          "text": "Have",
+          "startMs": 138478,
+          "endMs": 138663,
+          "role": "overseer"
+        },
+        {
+          "text": "you",
+          "startMs": 138677,
+          "endMs": 138795,
+          "role": "overseer"
+        },
+        {
+          "text": "forgotten",
+          "startMs": 138808,
+          "endMs": 139388,
+          "role": "overseer"
+        },
+        {
+          "text": "The",
+          "startMs": 140314,
+          "endMs": 140432,
+          "role": "overseer"
+        },
+        {
+          "text": "master",
+          "startMs": 140445,
+          "endMs": 140880,
+          "role": "overseer"
+        },
+        {
+          "text": "asked",
+          "startMs": 140894,
+          "endMs": 141210,
+          "role": "overseer"
+        },
+        {
+          "text": "you",
+          "startMs": 141224,
+          "endMs": 141329,
+          "role": "overseer"
+        },
+        {
+          "text": "not",
+          "startMs": 141342,
+          "endMs": 141554,
+          "role": "overseer"
+        },
+        {
+          "text": "to",
+          "startMs": 141567,
+          "endMs": 141646,
+          "role": "overseer"
+        },
+        {
+          "text": "waste",
+          "startMs": 141659,
+          "endMs": 141989,
+          "role": "overseer"
+        },
+        {
+          "text": "anything",
+          "startMs": 142002,
+          "endMs": 142410,
+          "role": "overseer"
+        },
+        {
+          "text": "and",
+          "startMs": 142423,
+          "endMs": 142516,
+          "role": "overseer"
+        },
+        {
+          "text": "not",
+          "startMs": 142529,
+          "endMs": 142740,
+          "role": "overseer"
+        },
+        {
+          "text": "to",
+          "startMs": 142753,
+          "endMs": 142845,
+          "role": "overseer"
+        },
+        {
+          "text": "damage",
+          "startMs": 142858,
+          "endMs": 143267,
+          "role": "overseer"
+        },
+        {
+          "text": "the",
+          "startMs": 143280,
+          "endMs": 143387,
+          "role": "overseer"
+        },
+        {
+          "text": "trees",
+          "startMs": 143400,
+          "endMs": 143953,
+          "role": "overseer"
+        },
+        {
+          "text": "Take",
+          "startMs": 144863,
+          "endMs": 145087,
+          "role": "overseer"
+        },
+        {
+          "text": "the",
+          "startMs": 145100,
+          "endMs": 145192,
+          "role": "overseer"
+        },
+        {
+          "text": "fruit",
+          "startMs": 145205,
+          "endMs": 145522,
+          "role": "overseer"
+        },
+        {
+          "text": "that",
+          "startMs": 145535,
+          "endMs": 145719,
+          "role": "overseer"
+        },
+        {
+          "text": "is",
+          "startMs": 145733,
+          "endMs": 145852,
+          "role": "overseer"
+        },
+        {
+          "text": "given",
+          "startMs": 145865,
+          "endMs": 146234,
+          "role": "overseer"
+        },
+        {
+          "text": "and",
+          "startMs": 146393,
+          "endMs": 146498,
+          "role": "overseer"
+        },
+        {
+          "text": "leave",
+          "startMs": 146511,
+          "endMs": 146762,
+          "role": "overseer"
+        },
+        {
+          "text": "the",
+          "startMs": 146775,
+          "endMs": 146880,
+          "role": "overseer"
+        },
+        {
+          "text": "trees",
+          "startMs": 146894,
+          "endMs": 147250,
+          "role": "overseer"
+        },
+        {
+          "text": "in",
+          "startMs": 147263,
+          "endMs": 147394,
+          "role": "overseer"
+        },
+        {
+          "text": "peace",
+          "startMs": 147408,
+          "endMs": 147935,
+          "role": "overseer"
+        }
+      ]
+    },
+    {
+      "text": "The two friends were still hungry for the ripe fruit overhead. They asked again, more gently this time, for some way to reach a share without tearing the garden apart.",
+      "startChar": 1817,
+      "endChar": 1984,
+      "startMs": 148964,
+      "endMs": 159579,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 148964,
+          "endMs": 149096,
+          "role": "narrator"
+        },
+        {
+          "text": "two",
+          "startMs": 149109,
+          "endMs": 149386,
+          "role": "narrator"
+        },
+        {
+          "text": "friends",
+          "startMs": 149399,
+          "endMs": 149769,
+          "role": "narrator"
+        },
+        {
+          "text": "were",
+          "startMs": 149782,
+          "endMs": 149887,
+          "role": "narrator"
+        },
+        {
+          "text": "still",
+          "startMs": 149900,
+          "endMs": 150309,
+          "role": "narrator"
+        },
+        {
+          "text": "hungry",
+          "startMs": 150322,
+          "endMs": 150784,
+          "role": "narrator"
+        },
+        {
+          "text": "for",
+          "startMs": 150797,
+          "endMs": 150929,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 150942,
+          "endMs": 151060,
+          "role": "narrator"
+        },
+        {
+          "text": "ripe",
+          "startMs": 151073,
+          "endMs": 151456,
+          "role": "narrator"
+        },
+        {
+          "text": "fruit",
+          "startMs": 151469,
+          "endMs": 151839,
+          "role": "narrator"
+        },
+        {
+          "text": "overhead",
+          "startMs": 151852,
+          "endMs": 152471,
+          "role": "narrator"
+        },
+        {
+          "text": "They",
+          "startMs": 153384,
+          "endMs": 153555,
+          "role": "narrator"
+        },
+        {
+          "text": "asked",
+          "startMs": 153568,
+          "endMs": 153937,
+          "role": "narrator"
+        },
+        {
+          "text": "again",
+          "startMs": 153950,
+          "endMs": 154371,
+          "role": "narrator"
+        },
+        {
+          "text": "more",
+          "startMs": 154623,
+          "endMs": 154807,
+          "role": "narrator"
+        },
+        {
+          "text": "gently",
+          "startMs": 154820,
+          "endMs": 155216,
+          "role": "narrator"
+        },
+        {
+          "text": "this",
+          "startMs": 155229,
+          "endMs": 155439,
+          "role": "narrator"
+        },
+        {
+          "text": "time",
+          "startMs": 155452,
+          "endMs": 155848,
+          "role": "narrator"
+        },
+        {
+          "text": "for",
+          "startMs": 156073,
+          "endMs": 156191,
+          "role": "narrator"
+        },
+        {
+          "text": "some",
+          "startMs": 156204,
+          "endMs": 156481,
+          "role": "narrator"
+        },
+        {
+          "text": "way",
+          "startMs": 156494,
+          "endMs": 156679,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 156692,
+          "endMs": 156850,
+          "role": "narrator"
+        },
+        {
+          "text": "reach",
+          "startMs": 156863,
+          "endMs": 157141,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 157154,
+          "endMs": 157233,
+          "role": "narrator"
+        },
+        {
+          "text": "share",
+          "startMs": 157246,
+          "endMs": 157562,
+          "role": "narrator"
+        },
+        {
+          "text": "without",
+          "startMs": 157575,
+          "endMs": 158010,
+          "role": "narrator"
+        },
+        {
+          "text": "tearing",
+          "startMs": 158023,
+          "endMs": 158445,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 158458,
+          "endMs": 158564,
+          "role": "narrator"
+        },
+        {
+          "text": "garden",
+          "startMs": 158577,
+          "endMs": 158973,
+          "role": "narrator"
+        },
+        {
+          "text": "apart",
+          "startMs": 158986,
+          "endMs": 159579,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "The overseer thought. He saw that they would keep wishing. He also saw that they could help each other if they were careful.",
+      "startChar": 1985,
+      "endChar": 2109,
+      "startMs": 160602,
+      "endMs": 168651,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 160602,
+          "endMs": 160787,
+          "role": "narrator"
+        },
+        {
+          "text": "overseer",
+          "startMs": 160801,
+          "endMs": 161315,
+          "role": "narrator"
+        },
+        {
+          "text": "thought",
+          "startMs": 161328,
+          "endMs": 161829,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 162741,
+          "endMs": 162913,
+          "role": "narrator"
+        },
+        {
+          "text": "saw",
+          "startMs": 162927,
+          "endMs": 163163,
+          "role": "narrator"
+        },
+        {
+          "text": "that",
+          "startMs": 163177,
+          "endMs": 163335,
+          "role": "narrator"
+        },
+        {
+          "text": "they",
+          "startMs": 163349,
+          "endMs": 163480,
+          "role": "narrator"
+        },
+        {
+          "text": "would",
+          "startMs": 163493,
+          "endMs": 163665,
+          "role": "narrator"
+        },
+        {
+          "text": "keep",
+          "startMs": 163679,
+          "endMs": 163968,
+          "role": "narrator"
+        },
+        {
+          "text": "wishing",
+          "startMs": 163981,
+          "endMs": 164549,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 165472,
+          "endMs": 165657,
+          "role": "narrator"
+        },
+        {
+          "text": "also",
+          "startMs": 165670,
+          "endMs": 165986,
+          "role": "narrator"
+        },
+        {
+          "text": "saw",
+          "startMs": 165999,
+          "endMs": 166263,
+          "role": "narrator"
+        },
+        {
+          "text": "that",
+          "startMs": 166277,
+          "endMs": 166435,
+          "role": "narrator"
+        },
+        {
+          "text": "they",
+          "startMs": 166448,
+          "endMs": 166567,
+          "role": "narrator"
+        },
+        {
+          "text": "could",
+          "startMs": 166580,
+          "endMs": 166751,
+          "role": "narrator"
+        },
+        {
+          "text": "help",
+          "startMs": 166765,
+          "endMs": 167042,
+          "role": "narrator"
+        },
+        {
+          "text": "each",
+          "startMs": 167055,
+          "endMs": 167292,
+          "role": "narrator"
+        },
+        {
+          "text": "other",
+          "startMs": 167306,
+          "endMs": 167556,
+          "role": "narrator"
+        },
+        {
+          "text": "if",
+          "startMs": 167569,
+          "endMs": 167714,
+          "role": "narrator"
+        },
+        {
+          "text": "they",
+          "startMs": 167728,
+          "endMs": 167833,
+          "role": "narrator"
+        },
+        {
+          "text": "were",
+          "startMs": 167846,
+          "endMs": 167965,
+          "role": "narrator"
+        },
+        {
+          "text": "careful",
+          "startMs": 167978,
+          "endMs": 168651,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "“This is my plan,” he said. “Cripple, let the blind man carry you on his shoulders. You can see, so you can tell him where to walk. He can walk, so he can bring you under the tree you choose. Then you may pick only what you can reach, and only what you need, and you must not break the boughs.”",
+      "startChar": 2110,
+      "endChar": 2400,
+      "startMs": 169673,
+      "endMs": 190029,
+      "words": [
+        {
+          "text": "This",
+          "startMs": 169673,
+          "endMs": 169846,
+          "role": "overseer"
+        },
+        {
+          "text": "is",
+          "startMs": 169859,
+          "endMs": 169979,
+          "role": "overseer"
+        },
+        {
+          "text": "my",
+          "startMs": 169992,
+          "endMs": 170178,
+          "role": "overseer"
+        },
+        {
+          "text": "plan",
+          "startMs": 170191,
+          "endMs": 170763,
+          "role": "overseer"
+        },
+        {
+          "text": "he",
+          "startMs": 171783,
+          "endMs": 171943,
+          "role": "narrator"
+        },
+        {
+          "text": "said",
+          "startMs": 171956,
+          "endMs": 172382,
+          "role": "narrator"
+        },
+        {
+          "text": "Cripple",
+          "startMs": 173676,
+          "endMs": 174098,
+          "role": "overseer"
+        },
+        {
+          "text": "let",
+          "startMs": 174296,
+          "endMs": 174493,
+          "role": "overseer"
+        },
+        {
+          "text": "the",
+          "startMs": 174506,
+          "endMs": 174611,
+          "role": "overseer"
+        },
+        {
+          "text": "blind",
+          "startMs": 174625,
+          "endMs": 175007,
+          "role": "overseer"
+        },
+        {
+          "text": "man",
+          "startMs": 175020,
+          "endMs": 175283,
+          "role": "overseer"
+        },
+        {
+          "text": "carry",
+          "startMs": 175297,
+          "endMs": 175587,
+          "role": "overseer"
+        },
+        {
+          "text": "you",
+          "startMs": 175600,
+          "endMs": 175745,
+          "role": "overseer"
+        },
+        {
+          "text": "on",
+          "startMs": 175758,
+          "endMs": 175903,
+          "role": "overseer"
+        },
+        {
+          "text": "his",
+          "startMs": 175916,
+          "endMs": 176061,
+          "role": "overseer"
+        },
+        {
+          "text": "shoulders",
+          "startMs": 176074,
+          "endMs": 176693,
+          "role": "overseer"
+        },
+        {
+          "text": "You",
+          "startMs": 177605,
+          "endMs": 177736,
+          "role": "overseer"
+        },
+        {
+          "text": "can",
+          "startMs": 177750,
+          "endMs": 177921,
+          "role": "overseer"
+        },
+        {
+          "text": "see",
+          "startMs": 177935,
+          "endMs": 178264,
+          "role": "overseer"
+        },
+        {
+          "text": "so",
+          "startMs": 178461,
+          "endMs": 178593,
+          "role": "overseer"
+        },
+        {
+          "text": "you",
+          "startMs": 178606,
+          "endMs": 178738,
+          "role": "overseer"
+        },
+        {
+          "text": "can",
+          "startMs": 178752,
+          "endMs": 178909,
+          "role": "overseer"
+        },
+        {
+          "text": "tell",
+          "startMs": 178923,
+          "endMs": 179173,
+          "role": "overseer"
+        },
+        {
+          "text": "him",
+          "startMs": 179186,
+          "endMs": 179331,
+          "role": "overseer"
+        },
+        {
+          "text": "where",
+          "startMs": 179344,
+          "endMs": 179516,
+          "role": "overseer"
+        },
+        {
+          "text": "to",
+          "startMs": 179529,
+          "endMs": 179660,
+          "role": "overseer"
+        },
+        {
+          "text": "walk",
+          "startMs": 179674,
+          "endMs": 180147,
+          "role": "overseer"
+        },
+        {
+          "text": "He",
+          "startMs": 181069,
+          "endMs": 181215,
+          "role": "overseer"
+        },
+        {
+          "text": "can",
+          "startMs": 181228,
+          "endMs": 181412,
+          "role": "overseer"
+        },
+        {
+          "text": "walk",
+          "startMs": 181426,
+          "endMs": 181755,
+          "role": "overseer"
+        },
+        {
+          "text": "so",
+          "startMs": 181940,
+          "endMs": 182085,
+          "role": "overseer"
+        },
+        {
+          "text": "he",
+          "startMs": 182098,
+          "endMs": 182229,
+          "role": "overseer"
+        },
+        {
+          "text": "can",
+          "startMs": 182242,
+          "endMs": 182427,
+          "role": "overseer"
+        },
+        {
+          "text": "bring",
+          "startMs": 182440,
+          "endMs": 182637,
+          "role": "overseer"
+        },
+        {
+          "text": "you",
+          "startMs": 182650,
+          "endMs": 182783,
+          "role": "overseer"
+        },
+        {
+          "text": "under",
+          "startMs": 182796,
+          "endMs": 183007,
+          "role": "overseer"
+        },
+        {
+          "text": "the",
+          "startMs": 183020,
+          "endMs": 183125,
+          "role": "overseer"
+        },
+        {
+          "text": "tree",
+          "startMs": 183138,
+          "endMs": 183388,
+          "role": "overseer"
+        },
+        {
+          "text": "you",
+          "startMs": 183401,
+          "endMs": 183534,
+          "role": "overseer"
+        },
+        {
+          "text": "choose",
+          "startMs": 183547,
+          "endMs": 184152,
+          "role": "overseer"
+        },
+        {
+          "text": "Then",
+          "startMs": 185075,
+          "endMs": 185233,
+          "role": "overseer"
+        },
+        {
+          "text": "you",
+          "startMs": 185246,
+          "endMs": 185352,
+          "role": "overseer"
+        },
+        {
+          "text": "may",
+          "startMs": 185365,
+          "endMs": 185523,
+          "role": "overseer"
+        },
+        {
+          "text": "pick",
+          "startMs": 185536,
+          "endMs": 185799,
+          "role": "overseer"
+        },
+        {
+          "text": "only",
+          "startMs": 185812,
+          "endMs": 186050,
+          "role": "overseer"
+        },
+        {
+          "text": "what",
+          "startMs": 186063,
+          "endMs": 186247,
+          "role": "overseer"
+        },
+        {
+          "text": "you",
+          "startMs": 186261,
+          "endMs": 186379,
+          "role": "overseer"
+        },
+        {
+          "text": "can",
+          "startMs": 186392,
+          "endMs": 186576,
+          "role": "overseer"
+        },
+        {
+          "text": "reach",
+          "startMs": 186590,
+          "endMs": 186946,
+          "role": "overseer"
+        },
+        {
+          "text": "and",
+          "startMs": 187143,
+          "endMs": 187262,
+          "role": "overseer"
+        },
+        {
+          "text": "only",
+          "startMs": 187275,
+          "endMs": 187460,
+          "role": "overseer"
+        },
+        {
+          "text": "what",
+          "startMs": 187473,
+          "endMs": 187670,
+          "role": "overseer"
+        },
+        {
+          "text": "you",
+          "startMs": 187684,
+          "endMs": 187802,
+          "role": "overseer"
+        },
+        {
+          "text": "need",
+          "startMs": 187815,
+          "endMs": 188105,
+          "role": "overseer"
+        },
+        {
+          "text": "and",
+          "startMs": 188329,
+          "endMs": 188408,
+          "role": "overseer"
+        },
+        {
+          "text": "you",
+          "startMs": 188421,
+          "endMs": 188527,
+          "role": "overseer"
+        },
+        {
+          "text": "must",
+          "startMs": 188540,
+          "endMs": 188829,
+          "role": "overseer"
+        },
+        {
+          "text": "not",
+          "startMs": 188843,
+          "endMs": 189054,
+          "role": "overseer"
+        },
+        {
+          "text": "break",
+          "startMs": 189067,
+          "endMs": 189317,
+          "role": "overseer"
+        },
+        {
+          "text": "the",
+          "startMs": 189330,
+          "endMs": 189449,
+          "role": "overseer"
+        },
+        {
+          "text": "boughs",
+          "startMs": 189462,
+          "endMs": 190029,
+          "role": "overseer"
+        }
+      ]
+    },
+    {
+      "text": "The cripple’s face lit up. The blind man stood and bent his knees. The cripple climbed carefully onto his friend’s shoulders and held on. The blind man rose, steady as a post.",
+      "startChar": 2401,
+      "endChar": 2576,
+      "startMs": 191074,
+      "endMs": 204650,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 191074,
+          "endMs": 191206,
+          "role": "narrator"
+        },
+        {
+          "text": "cripple’s",
+          "startMs": 191219,
+          "endMs": 191694,
+          "role": "narrator"
+        },
+        {
+          "text": "face",
+          "startMs": 191707,
+          "endMs": 192050,
+          "role": "narrator"
+        },
+        {
+          "text": "lit",
+          "startMs": 192063,
+          "endMs": 192313,
+          "role": "narrator"
+        },
+        {
+          "text": "up",
+          "startMs": 192326,
+          "endMs": 192656,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 193568,
+          "endMs": 193726,
+          "role": "narrator"
+        },
+        {
+          "text": "blind",
+          "startMs": 193739,
+          "endMs": 194161,
+          "role": "narrator"
+        },
+        {
+          "text": "man",
+          "startMs": 194174,
+          "endMs": 194516,
+          "role": "narrator"
+        },
+        {
+          "text": "stood",
+          "startMs": 194529,
+          "endMs": 194912,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 194925,
+          "endMs": 195070,
+          "role": "narrator"
+        },
+        {
+          "text": "bent",
+          "startMs": 195083,
+          "endMs": 195386,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 195400,
+          "endMs": 195571,
+          "role": "narrator"
+        },
+        {
+          "text": "knees",
+          "startMs": 195584,
+          "endMs": 196111,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 197033,
+          "endMs": 197165,
+          "role": "narrator"
+        },
+        {
+          "text": "cripple",
+          "startMs": 197178,
+          "endMs": 197587,
+          "role": "narrator"
+        },
+        {
+          "text": "climbed",
+          "startMs": 197600,
+          "endMs": 198035,
+          "role": "narrator"
+        },
+        {
+          "text": "carefully",
+          "startMs": 198048,
+          "endMs": 198588,
+          "role": "narrator"
+        },
+        {
+          "text": "onto",
+          "startMs": 198601,
+          "endMs": 198865,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 198878,
+          "endMs": 199076,
+          "role": "narrator"
+        },
+        {
+          "text": "friend’s",
+          "startMs": 199089,
+          "endMs": 199471,
+          "role": "narrator"
+        },
+        {
+          "text": "shoulders",
+          "startMs": 199485,
+          "endMs": 200038,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 200051,
+          "endMs": 200183,
+          "role": "narrator"
+        },
+        {
+          "text": "held",
+          "startMs": 200196,
+          "endMs": 200512,
+          "role": "narrator"
+        },
+        {
+          "text": "on",
+          "startMs": 200525,
+          "endMs": 200894,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 201803,
+          "endMs": 201949,
+          "role": "narrator"
+        },
+        {
+          "text": "blind",
+          "startMs": 201962,
+          "endMs": 202383,
+          "role": "narrator"
+        },
+        {
+          "text": "man",
+          "startMs": 202396,
+          "endMs": 202661,
+          "role": "narrator"
+        },
+        {
+          "text": "rose",
+          "startMs": 202674,
+          "endMs": 203187,
+          "role": "narrator"
+        },
+        {
+          "text": "steady",
+          "startMs": 203359,
+          "endMs": 203846,
+          "role": "narrator"
+        },
+        {
+          "text": "as",
+          "startMs": 203859,
+          "endMs": 203978,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 203992,
+          "endMs": 204057,
+          "role": "narrator"
+        },
+        {
+          "text": "post",
+          "startMs": 204070,
+          "endMs": 204650,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "“Straight ahead,” said the cripple. “Now a little to the left. Mind the water channel. Good. Stop under this tree.”",
+      "startChar": 2577,
+      "endChar": 2688,
+      "startMs": 205689,
+      "endMs": 216631,
+      "words": [
+        {
+          "text": "Straight",
+          "startMs": 205689,
+          "endMs": 206089,
+          "role": "cripple"
+        },
+        {
+          "text": "ahead",
+          "startMs": 206102,
+          "endMs": 206541,
+          "role": "cripple"
+        },
+        {
+          "text": "said",
+          "startMs": 207583,
+          "endMs": 207903,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 207916,
+          "endMs": 208009,
+          "role": "narrator"
+        },
+        {
+          "text": "cripple",
+          "startMs": 208022,
+          "endMs": 208568,
+          "role": "narrator"
+        },
+        {
+          "text": "Now",
+          "startMs": 209596,
+          "endMs": 209926,
+          "role": "cripple"
+        },
+        {
+          "text": "a",
+          "startMs": 209939,
+          "endMs": 209979,
+          "role": "cripple"
+        },
+        {
+          "text": "little",
+          "startMs": 209992,
+          "endMs": 210309,
+          "role": "cripple"
+        },
+        {
+          "text": "to",
+          "startMs": 210322,
+          "endMs": 210428,
+          "role": "cripple"
+        },
+        {
+          "text": "the",
+          "startMs": 210441,
+          "endMs": 210547,
+          "role": "cripple"
+        },
+        {
+          "text": "left",
+          "startMs": 210560,
+          "endMs": 211008,
+          "role": "cripple"
+        },
+        {
+          "text": "Mind",
+          "startMs": 211922,
+          "endMs": 212265,
+          "role": "cripple"
+        },
+        {
+          "text": "the",
+          "startMs": 212278,
+          "endMs": 212370,
+          "role": "cripple"
+        },
+        {
+          "text": "water",
+          "startMs": 212383,
+          "endMs": 212726,
+          "role": "cripple"
+        },
+        {
+          "text": "channel",
+          "startMs": 212739,
+          "endMs": 213214,
+          "role": "cripple"
+        },
+        {
+          "text": "Good",
+          "startMs": 214138,
+          "endMs": 214455,
+          "role": "cripple"
+        },
+        {
+          "text": "Stop",
+          "startMs": 215365,
+          "endMs": 215708,
+          "role": "cripple"
+        },
+        {
+          "text": "under",
+          "startMs": 215721,
+          "endMs": 215959,
+          "role": "cripple"
+        },
+        {
+          "text": "this",
+          "startMs": 215972,
+          "endMs": 216183,
+          "role": "cripple"
+        },
+        {
+          "text": "tree",
+          "startMs": 216196,
+          "endMs": 216631,
+          "role": "cripple"
+        }
+      ]
+    },
+    {
+      "text": "The blind man stopped. The cripple reached up. His fingers found warm fruit. He picked one, and another, and he put some into the blind man’s hand so they could both taste. The fruit was sweet. Juice ran down their wrists. They laughed, because the plan had worked, and because it felt fine to do together what neither could do alone.",
+      "startChar": 2689,
+      "endChar": 3023,
+      "startMs": 217658,
+      "endMs": 243063,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 217658,
+          "endMs": 217816,
+          "role": "narrator"
+        },
+        {
+          "text": "blind",
+          "startMs": 217829,
+          "endMs": 218291,
+          "role": "narrator"
+        },
+        {
+          "text": "man",
+          "startMs": 218304,
+          "endMs": 218580,
+          "role": "narrator"
+        },
+        {
+          "text": "stopped",
+          "startMs": 218593,
+          "endMs": 219199,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 220110,
+          "endMs": 220255,
+          "role": "narrator"
+        },
+        {
+          "text": "cripple",
+          "startMs": 220268,
+          "endMs": 220730,
+          "role": "narrator"
+        },
+        {
+          "text": "reached",
+          "startMs": 220743,
+          "endMs": 221098,
+          "role": "narrator"
+        },
+        {
+          "text": "up",
+          "startMs": 221111,
+          "endMs": 221453,
+          "role": "narrator"
+        },
+        {
+          "text": "His",
+          "startMs": 222362,
+          "endMs": 222612,
+          "role": "narrator"
+        },
+        {
+          "text": "fingers",
+          "startMs": 222625,
+          "endMs": 223113,
+          "role": "narrator"
+        },
+        {
+          "text": "found",
+          "startMs": 223126,
+          "endMs": 223495,
+          "role": "narrator"
+        },
+        {
+          "text": "warm",
+          "startMs": 223508,
+          "endMs": 223876,
+          "role": "narrator"
+        },
+        {
+          "text": "fruit",
+          "startMs": 223889,
+          "endMs": 224469,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 225378,
+          "endMs": 225536,
+          "role": "narrator"
+        },
+        {
+          "text": "picked",
+          "startMs": 225549,
+          "endMs": 225852,
+          "role": "narrator"
+        },
+        {
+          "text": "one",
+          "startMs": 225865,
+          "endMs": 226247,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 226378,
+          "endMs": 226536,
+          "role": "narrator"
+        },
+        {
+          "text": "another",
+          "startMs": 226549,
+          "endMs": 227011,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 227314,
+          "endMs": 227432,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 227445,
+          "endMs": 227577,
+          "role": "narrator"
+        },
+        {
+          "text": "put",
+          "startMs": 227590,
+          "endMs": 227814,
+          "role": "narrator"
+        },
+        {
+          "text": "some",
+          "startMs": 227828,
+          "endMs": 228051,
+          "role": "narrator"
+        },
+        {
+          "text": "into",
+          "startMs": 228065,
+          "endMs": 228315,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 228328,
+          "endMs": 228446,
+          "role": "narrator"
+        },
+        {
+          "text": "blind",
+          "startMs": 228459,
+          "endMs": 228867,
+          "role": "narrator"
+        },
+        {
+          "text": "man’s",
+          "startMs": 228880,
+          "endMs": 229210,
+          "role": "narrator"
+        },
+        {
+          "text": "hand",
+          "startMs": 229223,
+          "endMs": 229579,
+          "role": "narrator"
+        },
+        {
+          "text": "so",
+          "startMs": 229592,
+          "endMs": 229776,
+          "role": "narrator"
+        },
+        {
+          "text": "they",
+          "startMs": 229789,
+          "endMs": 229921,
+          "role": "narrator"
+        },
+        {
+          "text": "could",
+          "startMs": 229934,
+          "endMs": 230185,
+          "role": "narrator"
+        },
+        {
+          "text": "both",
+          "startMs": 230198,
+          "endMs": 230527,
+          "role": "narrator"
+        },
+        {
+          "text": "taste",
+          "startMs": 230540,
+          "endMs": 231119,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 232041,
+          "endMs": 232186,
+          "role": "narrator"
+        },
+        {
+          "text": "fruit",
+          "startMs": 232199,
+          "endMs": 232541,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 232554,
+          "endMs": 232726,
+          "role": "narrator"
+        },
+        {
+          "text": "sweet",
+          "startMs": 232740,
+          "endMs": 233305,
+          "role": "narrator"
+        },
+        {
+          "text": "Juice",
+          "startMs": 234214,
+          "endMs": 234570,
+          "role": "narrator"
+        },
+        {
+          "text": "ran",
+          "startMs": 234583,
+          "endMs": 234859,
+          "role": "narrator"
+        },
+        {
+          "text": "down",
+          "startMs": 234872,
+          "endMs": 235149,
+          "role": "narrator"
+        },
+        {
+          "text": "their",
+          "startMs": 235163,
+          "endMs": 235281,
+          "role": "narrator"
+        },
+        {
+          "text": "wrists",
+          "startMs": 235294,
+          "endMs": 235952,
+          "role": "narrator"
+        },
+        {
+          "text": "They",
+          "startMs": 236861,
+          "endMs": 237006,
+          "role": "narrator"
+        },
+        {
+          "text": "laughed",
+          "startMs": 237019,
+          "endMs": 237546,
+          "role": "narrator"
+        },
+        {
+          "text": "because",
+          "startMs": 237783,
+          "endMs": 238099,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 238112,
+          "endMs": 238217,
+          "role": "narrator"
+        },
+        {
+          "text": "plan",
+          "startMs": 238230,
+          "endMs": 238559,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 238573,
+          "endMs": 238731,
+          "role": "narrator"
+        },
+        {
+          "text": "worked",
+          "startMs": 238745,
+          "endMs": 239218,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 239495,
+          "endMs": 239626,
+          "role": "narrator"
+        },
+        {
+          "text": "because",
+          "startMs": 239639,
+          "endMs": 239930,
+          "role": "narrator"
+        },
+        {
+          "text": "it",
+          "startMs": 239943,
+          "endMs": 240061,
+          "role": "narrator"
+        },
+        {
+          "text": "felt",
+          "startMs": 240075,
+          "endMs": 240390,
+          "role": "narrator"
+        },
+        {
+          "text": "fine",
+          "startMs": 240403,
+          "endMs": 240732,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 240746,
+          "endMs": 240864,
+          "role": "narrator"
+        },
+        {
+          "text": "do",
+          "startMs": 240877,
+          "endMs": 241062,
+          "role": "narrator"
+        },
+        {
+          "text": "together",
+          "startMs": 241076,
+          "endMs": 241523,
+          "role": "narrator"
+        },
+        {
+          "text": "what",
+          "startMs": 241536,
+          "endMs": 241760,
+          "role": "narrator"
+        },
+        {
+          "text": "neither",
+          "startMs": 241773,
+          "endMs": 242128,
+          "role": "narrator"
+        },
+        {
+          "text": "could",
+          "startMs": 242141,
+          "endMs": 242340,
+          "role": "narrator"
+        },
+        {
+          "text": "do",
+          "startMs": 242353,
+          "endMs": 242537,
+          "role": "narrator"
+        },
+        {
+          "text": "alone",
+          "startMs": 242550,
+          "endMs": 243063,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "“Now the next tree,” said the cripple. “Three steps, then turn. There is a low branch on the right.”",
+      "startChar": 3024,
+      "endChar": 3120,
+      "startMs": 244105,
+      "endMs": 252768,
+      "words": [
+        {
+          "text": "Now",
+          "startMs": 244105,
+          "endMs": 244358,
+          "role": "cripple"
+        },
+        {
+          "text": "the",
+          "startMs": 244371,
+          "endMs": 244464,
+          "role": "cripple"
+        },
+        {
+          "text": "next",
+          "startMs": 244478,
+          "endMs": 244796,
+          "role": "cripple"
+        },
+        {
+          "text": "tree",
+          "startMs": 244810,
+          "endMs": 245262,
+          "role": "cripple"
+        },
+        {
+          "text": "said",
+          "startMs": 246287,
+          "endMs": 246607,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 246620,
+          "endMs": 246713,
+          "role": "narrator"
+        },
+        {
+          "text": "cripple",
+          "startMs": 246726,
+          "endMs": 247272,
+          "role": "narrator"
+        },
+        {
+          "text": "Three",
+          "startMs": 248300,
+          "endMs": 248578,
+          "role": "cripple"
+        },
+        {
+          "text": "steps",
+          "startMs": 248592,
+          "endMs": 249053,
+          "role": "cripple"
+        },
+        {
+          "text": "then",
+          "startMs": 249304,
+          "endMs": 249503,
+          "role": "cripple"
+        },
+        {
+          "text": "turn",
+          "startMs": 249516,
+          "endMs": 250031,
+          "role": "cripple"
+        },
+        {
+          "text": "There",
+          "startMs": 250945,
+          "endMs": 251104,
+          "role": "cripple"
+        },
+        {
+          "text": "is",
+          "startMs": 251117,
+          "endMs": 251249,
+          "role": "cripple"
+        },
+        {
+          "text": "a",
+          "startMs": 251262,
+          "endMs": 251329,
+          "role": "cripple"
+        },
+        {
+          "text": "low",
+          "startMs": 251342,
+          "endMs": 251593,
+          "role": "cripple"
+        },
+        {
+          "text": "branch",
+          "startMs": 251606,
+          "endMs": 252028,
+          "role": "cripple"
+        },
+        {
+          "text": "on",
+          "startMs": 252041,
+          "endMs": 252174,
+          "role": "cripple"
+        },
+        {
+          "text": "the",
+          "startMs": 252187,
+          "endMs": 252266,
+          "role": "cripple"
+        },
+        {
+          "text": "right",
+          "startMs": 252279,
+          "endMs": 252768,
+          "role": "cripple"
+        }
+      ]
+    },
+    {
+      "text": "The blind man carried him through the garden. They went from tree to tree. At each one the cripple picked, and the blind man held the fruit, and they shared it. They did not strip the trees bare. They remembered the overseer’s warning, and they took a fair share, the way guests should. Leaves brushed their faces. Bees hummed and went about their work. The garden stayed green around them.",
+      "startChar": 3121,
+      "endChar": 3511,
+      "startMs": 253794,
+      "endMs": 282002,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 253794,
+          "endMs": 253952,
+          "role": "narrator"
+        },
+        {
+          "text": "blind",
+          "startMs": 253965,
+          "endMs": 254400,
+          "role": "narrator"
+        },
+        {
+          "text": "man",
+          "startMs": 254414,
+          "endMs": 254729,
+          "role": "narrator"
+        },
+        {
+          "text": "carried",
+          "startMs": 254743,
+          "endMs": 255124,
+          "role": "narrator"
+        },
+        {
+          "text": "him",
+          "startMs": 255137,
+          "endMs": 255295,
+          "role": "narrator"
+        },
+        {
+          "text": "through",
+          "startMs": 255308,
+          "endMs": 255585,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 255598,
+          "endMs": 255704,
+          "role": "narrator"
+        },
+        {
+          "text": "garden",
+          "startMs": 255717,
+          "endMs": 256322,
+          "role": "narrator"
+        },
+        {
+          "text": "They",
+          "startMs": 257234,
+          "endMs": 257405,
+          "role": "narrator"
+        },
+        {
+          "text": "went",
+          "startMs": 257418,
+          "endMs": 257734,
+          "role": "narrator"
+        },
+        {
+          "text": "from",
+          "startMs": 257747,
+          "endMs": 257971,
+          "role": "narrator"
+        },
+        {
+          "text": "tree",
+          "startMs": 257984,
+          "endMs": 258273,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 258287,
+          "endMs": 258419,
+          "role": "narrator"
+        },
+        {
+          "text": "tree",
+          "startMs": 258432,
+          "endMs": 258919,
+          "role": "narrator"
+        },
+        {
+          "text": "At",
+          "startMs": 259828,
+          "endMs": 260039,
+          "role": "narrator"
+        },
+        {
+          "text": "each",
+          "startMs": 260052,
+          "endMs": 260315,
+          "role": "narrator"
+        },
+        {
+          "text": "one",
+          "startMs": 260328,
+          "endMs": 260578,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 260591,
+          "endMs": 260683,
+          "role": "narrator"
+        },
+        {
+          "text": "cripple",
+          "startMs": 260697,
+          "endMs": 261079,
+          "role": "narrator"
+        },
+        {
+          "text": "picked",
+          "startMs": 261092,
+          "endMs": 261526,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 261763,
+          "endMs": 261882,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 261895,
+          "endMs": 262000,
+          "role": "narrator"
+        },
+        {
+          "text": "blind",
+          "startMs": 262013,
+          "endMs": 262462,
+          "role": "narrator"
+        },
+        {
+          "text": "man",
+          "startMs": 262475,
+          "endMs": 262764,
+          "role": "narrator"
+        },
+        {
+          "text": "held",
+          "startMs": 262777,
+          "endMs": 263080,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 263093,
+          "endMs": 263185,
+          "role": "narrator"
+        },
+        {
+          "text": "fruit",
+          "startMs": 263199,
+          "endMs": 263646,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 263910,
+          "endMs": 264042,
+          "role": "narrator"
+        },
+        {
+          "text": "they",
+          "startMs": 264055,
+          "endMs": 264186,
+          "role": "narrator"
+        },
+        {
+          "text": "shared",
+          "startMs": 264200,
+          "endMs": 264542,
+          "role": "narrator"
+        },
+        {
+          "text": "it",
+          "startMs": 264555,
+          "endMs": 264871,
+          "role": "narrator"
+        },
+        {
+          "text": "They",
+          "startMs": 265793,
+          "endMs": 265937,
+          "role": "narrator"
+        },
+        {
+          "text": "did",
+          "startMs": 265951,
+          "endMs": 266161,
+          "role": "narrator"
+        },
+        {
+          "text": "not",
+          "startMs": 266174,
+          "endMs": 266412,
+          "role": "narrator"
+        },
+        {
+          "text": "strip",
+          "startMs": 266425,
+          "endMs": 266741,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 266754,
+          "endMs": 266859,
+          "role": "narrator"
+        },
+        {
+          "text": "trees",
+          "startMs": 266873,
+          "endMs": 267241,
+          "role": "narrator"
+        },
+        {
+          "text": "bare",
+          "startMs": 267254,
+          "endMs": 267663,
+          "role": "narrator"
+        },
+        {
+          "text": "They",
+          "startMs": 268571,
+          "endMs": 268689,
+          "role": "narrator"
+        },
+        {
+          "text": "remembered",
+          "startMs": 268703,
+          "endMs": 269230,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 269243,
+          "endMs": 269375,
+          "role": "narrator"
+        },
+        {
+          "text": "overseer’s",
+          "startMs": 269388,
+          "endMs": 269901,
+          "role": "narrator"
+        },
+        {
+          "text": "warning",
+          "startMs": 269914,
+          "endMs": 270428,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 270705,
+          "endMs": 270836,
+          "role": "narrator"
+        },
+        {
+          "text": "they",
+          "startMs": 270849,
+          "endMs": 270968,
+          "role": "narrator"
+        },
+        {
+          "text": "took",
+          "startMs": 270981,
+          "endMs": 271218,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 271231,
+          "endMs": 271310,
+          "role": "narrator"
+        },
+        {
+          "text": "fair",
+          "startMs": 271323,
+          "endMs": 271586,
+          "role": "narrator"
+        },
+        {
+          "text": "share",
+          "startMs": 271599,
+          "endMs": 271995,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 272232,
+          "endMs": 272337,
+          "role": "narrator"
+        },
+        {
+          "text": "way",
+          "startMs": 272350,
+          "endMs": 272587,
+          "role": "narrator"
+        },
+        {
+          "text": "guests",
+          "startMs": 272600,
+          "endMs": 273035,
+          "role": "narrator"
+        },
+        {
+          "text": "should",
+          "startMs": 273049,
+          "endMs": 273443,
+          "role": "narrator"
+        },
+        {
+          "text": "Leaves",
+          "startMs": 274365,
+          "endMs": 274786,
+          "role": "narrator"
+        },
+        {
+          "text": "brushed",
+          "startMs": 274800,
+          "endMs": 275181,
+          "role": "narrator"
+        },
+        {
+          "text": "their",
+          "startMs": 275194,
+          "endMs": 275326,
+          "role": "narrator"
+        },
+        {
+          "text": "faces",
+          "startMs": 275339,
+          "endMs": 276051,
+          "role": "narrator"
+        },
+        {
+          "text": "Bees",
+          "startMs": 276960,
+          "endMs": 277210,
+          "role": "narrator"
+        },
+        {
+          "text": "hummed",
+          "startMs": 277223,
+          "endMs": 277591,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 277604,
+          "endMs": 277696,
+          "role": "narrator"
+        },
+        {
+          "text": "went",
+          "startMs": 277710,
+          "endMs": 277986,
+          "role": "narrator"
+        },
+        {
+          "text": "about",
+          "startMs": 277999,
+          "endMs": 278249,
+          "role": "narrator"
+        },
+        {
+          "text": "their",
+          "startMs": 278262,
+          "endMs": 278395,
+          "role": "narrator"
+        },
+        {
+          "text": "work",
+          "startMs": 278408,
+          "endMs": 278987,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 279896,
+          "endMs": 280040,
+          "role": "narrator"
+        },
+        {
+          "text": "garden",
+          "startMs": 280054,
+          "endMs": 280554,
+          "role": "narrator"
+        },
+        {
+          "text": "stayed",
+          "startMs": 280567,
+          "endMs": 280963,
+          "role": "narrator"
+        },
+        {
+          "text": "green",
+          "startMs": 280976,
+          "endMs": 281291,
+          "role": "narrator"
+        },
+        {
+          "text": "around",
+          "startMs": 281305,
+          "endMs": 281673,
+          "role": "narrator"
+        },
+        {
+          "text": "them",
+          "startMs": 281686,
+          "endMs": 282002,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "Once the blind man asked, “Is the path clear?”",
+      "startChar": 3512,
+      "endChar": 3556,
+      "startMs": 283025,
+      "endMs": 286943,
+      "words": [
+        {
+          "text": "Once",
+          "startMs": 283025,
+          "endMs": 283369,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 283383,
+          "endMs": 283516,
+          "role": "narrator"
+        },
+        {
+          "text": "blind",
+          "startMs": 283529,
+          "endMs": 283953,
+          "role": "narrator"
+        },
+        {
+          "text": "man",
+          "startMs": 283966,
+          "endMs": 284231,
+          "role": "narrator"
+        },
+        {
+          "text": "asked",
+          "startMs": 284245,
+          "endMs": 284842,
+          "role": "narrator"
+        },
+        {
+          "text": "Is",
+          "startMs": 285879,
+          "endMs": 286026,
+          "role": "blind"
+        },
+        {
+          "text": "the",
+          "startMs": 286039,
+          "endMs": 286158,
+          "role": "blind"
+        },
+        {
+          "text": "path",
+          "startMs": 286172,
+          "endMs": 286490,
+          "role": "blind"
+        },
+        {
+          "text": "clear",
+          "startMs": 286505,
+          "endMs": 286943,
+          "role": "blind"
+        }
+      ]
+    },
+    {
+      "text": "“Clear,” said the cripple. “You are my legs, and I am your eyes. We make one walker.”",
+      "startChar": 3557,
+      "endChar": 3638,
+      "startMs": 287989,
+      "endMs": 296483,
+      "words": [
+        {
+          "text": "Clear",
+          "startMs": 287989,
+          "endMs": 288402,
+          "role": "cripple"
+        },
+        {
+          "text": "said",
+          "startMs": 289883,
+          "endMs": 290203,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 290216,
+          "endMs": 290309,
+          "role": "narrator"
+        },
+        {
+          "text": "cripple",
+          "startMs": 290322,
+          "endMs": 290868,
+          "role": "narrator"
+        },
+        {
+          "text": "You",
+          "startMs": 291896,
+          "endMs": 292095,
+          "role": "cripple"
+        },
+        {
+          "text": "are",
+          "startMs": 292108,
+          "endMs": 292240,
+          "role": "cripple"
+        },
+        {
+          "text": "my",
+          "startMs": 292253,
+          "endMs": 292478,
+          "role": "cripple"
+        },
+        {
+          "text": "legs",
+          "startMs": 292491,
+          "endMs": 292940,
+          "role": "cripple"
+        },
+        {
+          "text": "and",
+          "startMs": 293125,
+          "endMs": 293205,
+          "role": "cripple"
+        },
+        {
+          "text": "I",
+          "startMs": 293218,
+          "endMs": 293349,
+          "role": "cripple"
+        },
+        {
+          "text": "am",
+          "startMs": 293363,
+          "endMs": 293508,
+          "role": "cripple"
+        },
+        {
+          "text": "your",
+          "startMs": 293522,
+          "endMs": 293773,
+          "role": "cripple"
+        },
+        {
+          "text": "eyes",
+          "startMs": 293786,
+          "endMs": 294340,
+          "role": "cripple"
+        },
+        {
+          "text": "We",
+          "startMs": 295255,
+          "endMs": 295426,
+          "role": "cripple"
+        },
+        {
+          "text": "make",
+          "startMs": 295439,
+          "endMs": 295690,
+          "role": "cripple"
+        },
+        {
+          "text": "one",
+          "startMs": 295703,
+          "endMs": 295954,
+          "role": "cripple"
+        },
+        {
+          "text": "walker",
+          "startMs": 295967,
+          "endMs": 296483,
+          "role": "cripple"
+        }
+      ]
+    },
+    {
+      "text": "They went on, picking as they walked. A bird hopped on a branch and watched them. The overseer, from a distance, saw the blind man carrying his friend, and he saw that the boughs were not being torn. He nodded and let them be.",
+      "startChar": 3639,
+      "endChar": 3865,
+      "startMs": 297510,
+      "endMs": 313560,
+      "words": [
+        {
+          "text": "They",
+          "startMs": 297510,
+          "endMs": 297668,
+          "role": "narrator"
+        },
+        {
+          "text": "went",
+          "startMs": 297681,
+          "endMs": 298037,
+          "role": "narrator"
+        },
+        {
+          "text": "on",
+          "startMs": 298051,
+          "endMs": 298353,
+          "role": "narrator"
+        },
+        {
+          "text": "picking",
+          "startMs": 298644,
+          "endMs": 299012,
+          "role": "narrator"
+        },
+        {
+          "text": "as",
+          "startMs": 299025,
+          "endMs": 299131,
+          "role": "narrator"
+        },
+        {
+          "text": "they",
+          "startMs": 299144,
+          "endMs": 299262,
+          "role": "narrator"
+        },
+        {
+          "text": "walked",
+          "startMs": 299275,
+          "endMs": 299882,
+          "role": "narrator"
+        },
+        {
+          "text": "A",
+          "startMs": 300793,
+          "endMs": 300912,
+          "role": "narrator"
+        },
+        {
+          "text": "bird",
+          "startMs": 300926,
+          "endMs": 301255,
+          "role": "narrator"
+        },
+        {
+          "text": "hopped",
+          "startMs": 301268,
+          "endMs": 301623,
+          "role": "narrator"
+        },
+        {
+          "text": "on",
+          "startMs": 301636,
+          "endMs": 301756,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 301769,
+          "endMs": 301835,
+          "role": "narrator"
+        },
+        {
+          "text": "branch",
+          "startMs": 301848,
+          "endMs": 302295,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 302308,
+          "endMs": 302427,
+          "role": "narrator"
+        },
+        {
+          "text": "watched",
+          "startMs": 302440,
+          "endMs": 302796,
+          "role": "narrator"
+        },
+        {
+          "text": "them",
+          "startMs": 302809,
+          "endMs": 303112,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 304035,
+          "endMs": 304193,
+          "role": "narrator"
+        },
+        {
+          "text": "overseer",
+          "startMs": 304206,
+          "endMs": 304839,
+          "role": "narrator"
+        },
+        {
+          "text": "from",
+          "startMs": 305023,
+          "endMs": 305207,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 305220,
+          "endMs": 305286,
+          "role": "narrator"
+        },
+        {
+          "text": "distance",
+          "startMs": 305299,
+          "endMs": 305918,
+          "role": "narrator"
+        },
+        {
+          "text": "saw",
+          "startMs": 306142,
+          "endMs": 306393,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 306406,
+          "endMs": 306551,
+          "role": "narrator"
+        },
+        {
+          "text": "blind",
+          "startMs": 306564,
+          "endMs": 306972,
+          "role": "narrator"
+        },
+        {
+          "text": "man",
+          "startMs": 306985,
+          "endMs": 307263,
+          "role": "narrator"
+        },
+        {
+          "text": "carrying",
+          "startMs": 307276,
+          "endMs": 307776,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 307789,
+          "endMs": 307961,
+          "role": "narrator"
+        },
+        {
+          "text": "friend",
+          "startMs": 307974,
+          "endMs": 308408,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 308686,
+          "endMs": 308804,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 308817,
+          "endMs": 308949,
+          "role": "narrator"
+        },
+        {
+          "text": "saw",
+          "startMs": 308962,
+          "endMs": 309225,
+          "role": "narrator"
+        },
+        {
+          "text": "that",
+          "startMs": 309238,
+          "endMs": 309409,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 309423,
+          "endMs": 309529,
+          "role": "narrator"
+        },
+        {
+          "text": "boughs",
+          "startMs": 309542,
+          "endMs": 309884,
+          "role": "narrator"
+        },
+        {
+          "text": "were",
+          "startMs": 309897,
+          "endMs": 310002,
+          "role": "narrator"
+        },
+        {
+          "text": "not",
+          "startMs": 310016,
+          "endMs": 310306,
+          "role": "narrator"
+        },
+        {
+          "text": "being",
+          "startMs": 310319,
+          "endMs": 310582,
+          "role": "narrator"
+        },
+        {
+          "text": "torn",
+          "startMs": 310596,
+          "endMs": 311083,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 311992,
+          "endMs": 312163,
+          "role": "narrator"
+        },
+        {
+          "text": "nodded",
+          "startMs": 312177,
+          "endMs": 312585,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 312599,
+          "endMs": 312730,
+          "role": "narrator"
+        },
+        {
+          "text": "let",
+          "startMs": 312743,
+          "endMs": 313006,
+          "role": "narrator"
+        },
+        {
+          "text": "them",
+          "startMs": 313020,
+          "endMs": 313204,
+          "role": "narrator"
+        },
+        {
+          "text": "be",
+          "startMs": 313217,
+          "endMs": 313560,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "When they had eaten enough, the blind man knelt, and the cripple climbed down. They sat in the shade with fruit in their laps. The blind man could not see the colours, but he could smell the ripe skins and feel the round shapes. The cripple described the garden to him: the high leaves, the bright fruit, the path they had walked together.",
+      "startChar": 3866,
+      "endChar": 4205,
+      "startMs": 314572,
+      "endMs": 336977,
+      "words": [
+        {
+          "text": "When",
+          "startMs": 314572,
+          "endMs": 314783,
+          "role": "narrator"
+        },
+        {
+          "text": "they",
+          "startMs": 314796,
+          "endMs": 314914,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 314927,
+          "endMs": 315099,
+          "role": "narrator"
+        },
+        {
+          "text": "eaten",
+          "startMs": 315113,
+          "endMs": 315415,
+          "role": "narrator"
+        },
+        {
+          "text": "enough",
+          "startMs": 315428,
+          "endMs": 315915,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 316087,
+          "endMs": 316219,
+          "role": "narrator"
+        },
+        {
+          "text": "blind",
+          "startMs": 316232,
+          "endMs": 316679,
+          "role": "narrator"
+        },
+        {
+          "text": "man",
+          "startMs": 316693,
+          "endMs": 316982,
+          "role": "narrator"
+        },
+        {
+          "text": "knelt",
+          "startMs": 316995,
+          "endMs": 317404,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 317720,
+          "endMs": 317825,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 317838,
+          "endMs": 317944,
+          "role": "narrator"
+        },
+        {
+          "text": "cripple",
+          "startMs": 317957,
+          "endMs": 318392,
+          "role": "narrator"
+        },
+        {
+          "text": "climbed",
+          "startMs": 318405,
+          "endMs": 318839,
+          "role": "narrator"
+        },
+        {
+          "text": "down",
+          "startMs": 318852,
+          "endMs": 319340,
+          "role": "narrator"
+        },
+        {
+          "text": "They",
+          "startMs": 320251,
+          "endMs": 320383,
+          "role": "narrator"
+        },
+        {
+          "text": "sat",
+          "startMs": 320397,
+          "endMs": 320699,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 320712,
+          "endMs": 320804,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 320818,
+          "endMs": 320897,
+          "role": "narrator"
+        },
+        {
+          "text": "shade",
+          "startMs": 320910,
+          "endMs": 321265,
+          "role": "narrator"
+        },
+        {
+          "text": "with",
+          "startMs": 321278,
+          "endMs": 321424,
+          "role": "narrator"
+        },
+        {
+          "text": "fruit",
+          "startMs": 321437,
+          "endMs": 321766,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 321779,
+          "endMs": 321898,
+          "role": "narrator"
+        },
+        {
+          "text": "their",
+          "startMs": 321911,
+          "endMs": 322029,
+          "role": "narrator"
+        },
+        {
+          "text": "laps",
+          "startMs": 322042,
+          "endMs": 322635,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 323544,
+          "endMs": 323689,
+          "role": "narrator"
+        },
+        {
+          "text": "blind",
+          "startMs": 323702,
+          "endMs": 324123,
+          "role": "narrator"
+        },
+        {
+          "text": "man",
+          "startMs": 324136,
+          "endMs": 324452,
+          "role": "narrator"
+        },
+        {
+          "text": "could",
+          "startMs": 324465,
+          "endMs": 324677,
+          "role": "narrator"
+        },
+        {
+          "text": "not",
+          "startMs": 324690,
+          "endMs": 324953,
+          "role": "narrator"
+        },
+        {
+          "text": "see",
+          "startMs": 324966,
+          "endMs": 325164,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 325177,
+          "endMs": 325282,
+          "role": "narrator"
+        },
+        {
+          "text": "colours",
+          "startMs": 325295,
+          "endMs": 325836,
+          "role": "narrator"
+        },
+        {
+          "text": "but",
+          "startMs": 326086,
+          "endMs": 326257,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 326270,
+          "endMs": 326375,
+          "role": "narrator"
+        },
+        {
+          "text": "could",
+          "startMs": 326388,
+          "endMs": 326586,
+          "role": "narrator"
+        },
+        {
+          "text": "smell",
+          "startMs": 326599,
+          "endMs": 326968,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 326982,
+          "endMs": 327100,
+          "role": "narrator"
+        },
+        {
+          "text": "ripe",
+          "startMs": 327113,
+          "endMs": 327455,
+          "role": "narrator"
+        },
+        {
+          "text": "skins",
+          "startMs": 327468,
+          "endMs": 327982,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 327996,
+          "endMs": 328140,
+          "role": "narrator"
+        },
+        {
+          "text": "feel",
+          "startMs": 328154,
+          "endMs": 328456,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 328469,
+          "endMs": 328588,
+          "role": "narrator"
+        },
+        {
+          "text": "round",
+          "startMs": 328601,
+          "endMs": 328918,
+          "role": "narrator"
+        },
+        {
+          "text": "shapes",
+          "startMs": 328931,
+          "endMs": 329536,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 330445,
+          "endMs": 330590,
+          "role": "narrator"
+        },
+        {
+          "text": "cripple",
+          "startMs": 330603,
+          "endMs": 330999,
+          "role": "narrator"
+        },
+        {
+          "text": "described",
+          "startMs": 331012,
+          "endMs": 331578,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 331591,
+          "endMs": 331683,
+          "role": "narrator"
+        },
+        {
+          "text": "garden",
+          "startMs": 331696,
+          "endMs": 332118,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 332131,
+          "endMs": 332250,
+          "role": "narrator"
+        },
+        {
+          "text": "him",
+          "startMs": 332263,
+          "endMs": 332579,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 332894,
+          "endMs": 332973,
+          "role": "narrator"
+        },
+        {
+          "text": "high",
+          "startMs": 332987,
+          "endMs": 333238,
+          "role": "narrator"
+        },
+        {
+          "text": "leaves",
+          "startMs": 333251,
+          "endMs": 333803,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 334066,
+          "endMs": 334199,
+          "role": "narrator"
+        },
+        {
+          "text": "bright",
+          "startMs": 334212,
+          "endMs": 334541,
+          "role": "narrator"
+        },
+        {
+          "text": "fruit",
+          "startMs": 334554,
+          "endMs": 334962,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 335173,
+          "endMs": 335305,
+          "role": "narrator"
+        },
+        {
+          "text": "path",
+          "startMs": 335318,
+          "endMs": 335687,
+          "role": "narrator"
+        },
+        {
+          "text": "they",
+          "startMs": 335700,
+          "endMs": 335818,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 335832,
+          "endMs": 336029,
+          "role": "narrator"
+        },
+        {
+          "text": "walked",
+          "startMs": 336042,
+          "endMs": 336412,
+          "role": "narrator"
+        },
+        {
+          "text": "together",
+          "startMs": 336425,
+          "endMs": 336977,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "“I could not have reached it,” said the cripple.",
+      "startChar": 4206,
+      "endChar": 4252,
+      "startMs": 337995,
+      "endMs": 341330,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 337995,
+          "endMs": 338115,
+          "role": "cripple"
+        },
+        {
+          "text": "could",
+          "startMs": 338128,
+          "endMs": 338288,
+          "role": "cripple"
+        },
+        {
+          "text": "not",
+          "startMs": 338301,
+          "endMs": 338513,
+          "role": "cripple"
+        },
+        {
+          "text": "have",
+          "startMs": 338526,
+          "endMs": 338672,
+          "role": "cripple"
+        },
+        {
+          "text": "reached",
+          "startMs": 338685,
+          "endMs": 339045,
+          "role": "cripple"
+        },
+        {
+          "text": "it",
+          "startMs": 339058,
+          "endMs": 339297,
+          "role": "cripple"
+        },
+        {
+          "text": "said",
+          "startMs": 340345,
+          "endMs": 340665,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 340678,
+          "endMs": 340771,
+          "role": "narrator"
+        },
+        {
+          "text": "cripple",
+          "startMs": 340784,
+          "endMs": 341330,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "“I could not have found it,” said the blind man.",
+      "startChar": 4253,
+      "endChar": 4299,
+      "startMs": 342359,
+      "endMs": 346141,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 342359,
+          "endMs": 342492,
+          "role": "blind"
+        },
+        {
+          "text": "could",
+          "startMs": 342505,
+          "endMs": 342678,
+          "role": "blind"
+        },
+        {
+          "text": "not",
+          "startMs": 342691,
+          "endMs": 342917,
+          "role": "blind"
+        },
+        {
+          "text": "have",
+          "startMs": 342930,
+          "endMs": 343062,
+          "role": "blind"
+        },
+        {
+          "text": "found",
+          "startMs": 343077,
+          "endMs": 343448,
+          "role": "blind"
+        },
+        {
+          "text": "it",
+          "startMs": 343461,
+          "endMs": 343674,
+          "role": "blind"
+        },
+        {
+          "text": "said",
+          "startMs": 344733,
+          "endMs": 345065,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 345078,
+          "endMs": 345211,
+          "role": "narrator"
+        },
+        {
+          "text": "blind",
+          "startMs": 345224,
+          "endMs": 345675,
+          "role": "narrator"
+        },
+        {
+          "text": "man",
+          "startMs": 345690,
+          "endMs": 346141,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "They smiled. The afternoon was warm. The kind gift of the morning had become a shared walk, and the shared walk had become a meal under the trees.",
+      "startChar": 4300,
+      "endChar": 4446,
+      "startMs": 347178,
+      "endMs": 357464,
+      "words": [
+        {
+          "text": "They",
+          "startMs": 347178,
+          "endMs": 347363,
+          "role": "narrator"
+        },
+        {
+          "text": "smiled",
+          "startMs": 347377,
+          "endMs": 348009,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 348922,
+          "endMs": 349066,
+          "role": "narrator"
+        },
+        {
+          "text": "afternoon",
+          "startMs": 349080,
+          "endMs": 349673,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 349686,
+          "endMs": 349844,
+          "role": "narrator"
+        },
+        {
+          "text": "warm",
+          "startMs": 349857,
+          "endMs": 350358,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 351268,
+          "endMs": 351412,
+          "role": "narrator"
+        },
+        {
+          "text": "kind",
+          "startMs": 351426,
+          "endMs": 351808,
+          "role": "narrator"
+        },
+        {
+          "text": "gift",
+          "startMs": 351821,
+          "endMs": 352085,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 352099,
+          "endMs": 352204,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 352217,
+          "endMs": 352309,
+          "role": "narrator"
+        },
+        {
+          "text": "morning",
+          "startMs": 352322,
+          "endMs": 352784,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 352797,
+          "endMs": 352955,
+          "role": "narrator"
+        },
+        {
+          "text": "become",
+          "startMs": 352968,
+          "endMs": 353272,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 353285,
+          "endMs": 353338,
+          "role": "narrator"
+        },
+        {
+          "text": "shared",
+          "startMs": 353351,
+          "endMs": 353707,
+          "role": "narrator"
+        },
+        {
+          "text": "walk",
+          "startMs": 353720,
+          "endMs": 354116,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 354432,
+          "endMs": 354551,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 354564,
+          "endMs": 354669,
+          "role": "narrator"
+        },
+        {
+          "text": "shared",
+          "startMs": 354683,
+          "endMs": 355065,
+          "role": "narrator"
+        },
+        {
+          "text": "walk",
+          "startMs": 355078,
+          "endMs": 355434,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 355447,
+          "endMs": 355565,
+          "role": "narrator"
+        },
+        {
+          "text": "become",
+          "startMs": 355579,
+          "endMs": 355921,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 355935,
+          "endMs": 356014,
+          "role": "narrator"
+        },
+        {
+          "text": "meal",
+          "startMs": 356027,
+          "endMs": 356422,
+          "role": "narrator"
+        },
+        {
+          "text": "under",
+          "startMs": 356436,
+          "endMs": 356726,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 356739,
+          "endMs": 356845,
+          "role": "narrator"
+        },
+        {
+          "text": "trees",
+          "startMs": 356858,
+          "endMs": 357464,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "Later the overseer brought them water. “You kept the garden whole,” he said. “That is well done.”",
+      "startChar": 4447,
+      "endChar": 4540,
+      "startMs": 358505,
+      "endMs": 367064,
+      "words": [
+        {
+          "text": "Later",
+          "startMs": 358505,
+          "endMs": 358942,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 358956,
+          "endMs": 359114,
+          "role": "narrator"
+        },
+        {
+          "text": "overseer",
+          "startMs": 359128,
+          "endMs": 359604,
+          "role": "narrator"
+        },
+        {
+          "text": "brought",
+          "startMs": 359617,
+          "endMs": 359923,
+          "role": "narrator"
+        },
+        {
+          "text": "them",
+          "startMs": 359936,
+          "endMs": 360108,
+          "role": "narrator"
+        },
+        {
+          "text": "water",
+          "startMs": 360121,
+          "endMs": 360639,
+          "role": "narrator"
+        },
+        {
+          "text": "You",
+          "startMs": 361671,
+          "endMs": 361817,
+          "role": "overseer"
+        },
+        {
+          "text": "kept",
+          "startMs": 361830,
+          "endMs": 362070,
+          "role": "overseer"
+        },
+        {
+          "text": "the",
+          "startMs": 362083,
+          "endMs": 362189,
+          "role": "overseer"
+        },
+        {
+          "text": "garden",
+          "startMs": 362202,
+          "endMs": 362574,
+          "role": "overseer"
+        },
+        {
+          "text": "whole",
+          "startMs": 362587,
+          "endMs": 363052,
+          "role": "overseer"
+        },
+        {
+          "text": "he",
+          "startMs": 364093,
+          "endMs": 364253,
+          "role": "narrator"
+        },
+        {
+          "text": "said",
+          "startMs": 364266,
+          "endMs": 364692,
+          "role": "narrator"
+        },
+        {
+          "text": "That",
+          "startMs": 365987,
+          "endMs": 366227,
+          "role": "overseer"
+        },
+        {
+          "text": "is",
+          "startMs": 366240,
+          "endMs": 366360,
+          "role": "overseer"
+        },
+        {
+          "text": "well",
+          "startMs": 366373,
+          "endMs": 366652,
+          "role": "overseer"
+        },
+        {
+          "text": "done",
+          "startMs": 366665,
+          "endMs": 367064,
+          "role": "overseer"
+        }
+      ]
+    },
+    {
+      "text": "The two friends thanked him. They rested until the heat eased. Then they made ready to travel on, the cripple seeing the road, the blind man walking it, each lending what the other lacked.",
+      "startChar": 4541,
+      "endChar": 4729,
+      "startMs": 368096,
+      "endMs": 380791,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 368096,
+          "endMs": 368241,
+          "role": "narrator"
+        },
+        {
+          "text": "two",
+          "startMs": 368254,
+          "endMs": 368505,
+          "role": "narrator"
+        },
+        {
+          "text": "friends",
+          "startMs": 368518,
+          "endMs": 369006,
+          "role": "narrator"
+        },
+        {
+          "text": "thanked",
+          "startMs": 369019,
+          "endMs": 369388,
+          "role": "narrator"
+        },
+        {
+          "text": "him",
+          "startMs": 369401,
+          "endMs": 369757,
+          "role": "narrator"
+        },
+        {
+          "text": "They",
+          "startMs": 370669,
+          "endMs": 370841,
+          "role": "narrator"
+        },
+        {
+          "text": "rested",
+          "startMs": 370854,
+          "endMs": 371288,
+          "role": "narrator"
+        },
+        {
+          "text": "until",
+          "startMs": 371301,
+          "endMs": 371657,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 371671,
+          "endMs": 371763,
+          "role": "narrator"
+        },
+        {
+          "text": "heat",
+          "startMs": 371776,
+          "endMs": 372066,
+          "role": "narrator"
+        },
+        {
+          "text": "eased",
+          "startMs": 372079,
+          "endMs": 372527,
+          "role": "narrator"
+        },
+        {
+          "text": "Then",
+          "startMs": 373437,
+          "endMs": 373726,
+          "role": "narrator"
+        },
+        {
+          "text": "they",
+          "startMs": 373739,
+          "endMs": 373871,
+          "role": "narrator"
+        },
+        {
+          "text": "made",
+          "startMs": 373884,
+          "endMs": 374135,
+          "role": "narrator"
+        },
+        {
+          "text": "ready",
+          "startMs": 374148,
+          "endMs": 374438,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 374451,
+          "endMs": 374583,
+          "role": "narrator"
+        },
+        {
+          "text": "travel",
+          "startMs": 374597,
+          "endMs": 374991,
+          "role": "narrator"
+        },
+        {
+          "text": "on",
+          "startMs": 375005,
+          "endMs": 375282,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 375545,
+          "endMs": 375663,
+          "role": "narrator"
+        },
+        {
+          "text": "cripple",
+          "startMs": 375677,
+          "endMs": 376085,
+          "role": "narrator"
+        },
+        {
+          "text": "seeing",
+          "startMs": 376099,
+          "endMs": 376401,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 376414,
+          "endMs": 376508,
+          "role": "narrator"
+        },
+        {
+          "text": "road",
+          "startMs": 376521,
+          "endMs": 376942,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 377193,
+          "endMs": 377324,
+          "role": "narrator"
+        },
+        {
+          "text": "blind",
+          "startMs": 377337,
+          "endMs": 377773,
+          "role": "narrator"
+        },
+        {
+          "text": "man",
+          "startMs": 377786,
+          "endMs": 378049,
+          "role": "narrator"
+        },
+        {
+          "text": "walking",
+          "startMs": 378062,
+          "endMs": 378471,
+          "role": "narrator"
+        },
+        {
+          "text": "it",
+          "startMs": 378484,
+          "endMs": 378708,
+          "role": "narrator"
+        },
+        {
+          "text": "each",
+          "startMs": 378959,
+          "endMs": 379222,
+          "role": "narrator"
+        },
+        {
+          "text": "lending",
+          "startMs": 379235,
+          "endMs": 379670,
+          "role": "narrator"
+        },
+        {
+          "text": "what",
+          "startMs": 379684,
+          "endMs": 379868,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 379881,
+          "endMs": 380012,
+          "role": "narrator"
+        },
+        {
+          "text": "other",
+          "startMs": 380026,
+          "endMs": 380250,
+          "role": "narrator"
+        },
+        {
+          "text": "lacked",
+          "startMs": 380264,
+          "endMs": 380791,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "And the picture of that garden stayed with them: a blind man carrying his friend through the trees, and the two of them picking fruit together, carefully, gladly, and in peace.",
+      "startChar": 4730,
+      "endChar": 4906,
+      "startMs": 381822,
+      "endMs": 392368,
+      "words": [
+        {
+          "text": "And",
+          "startMs": 381822,
+          "endMs": 382021,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 382034,
+          "endMs": 382152,
+          "role": "narrator"
+        },
+        {
+          "text": "picture",
+          "startMs": 382165,
+          "endMs": 382587,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 382600,
+          "endMs": 382693,
+          "role": "narrator"
+        },
+        {
+          "text": "that",
+          "startMs": 382706,
+          "endMs": 382903,
+          "role": "narrator"
+        },
+        {
+          "text": "garden",
+          "startMs": 382916,
+          "endMs": 383378,
+          "role": "narrator"
+        },
+        {
+          "text": "stayed",
+          "startMs": 383391,
+          "endMs": 383787,
+          "role": "narrator"
+        },
+        {
+          "text": "with",
+          "startMs": 383800,
+          "endMs": 383958,
+          "role": "narrator"
+        },
+        {
+          "text": "them",
+          "startMs": 383971,
+          "endMs": 384235,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 384498,
+          "endMs": 384577,
+          "role": "narrator"
+        },
+        {
+          "text": "blind",
+          "startMs": 384590,
+          "endMs": 385012,
+          "role": "narrator"
+        },
+        {
+          "text": "man",
+          "startMs": 385026,
+          "endMs": 385290,
+          "role": "narrator"
+        },
+        {
+          "text": "carrying",
+          "startMs": 385303,
+          "endMs": 385791,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 385804,
+          "endMs": 385975,
+          "role": "narrator"
+        },
+        {
+          "text": "friend",
+          "startMs": 385988,
+          "endMs": 386318,
+          "role": "narrator"
+        },
+        {
+          "text": "through",
+          "startMs": 386331,
+          "endMs": 386542,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 386555,
+          "endMs": 386647,
+          "role": "narrator"
+        },
+        {
+          "text": "trees",
+          "startMs": 386660,
+          "endMs": 387201,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 387491,
+          "endMs": 387623,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 387636,
+          "endMs": 387754,
+          "role": "narrator"
+        },
+        {
+          "text": "two",
+          "startMs": 387768,
+          "endMs": 388005,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 388018,
+          "endMs": 388124,
+          "role": "narrator"
+        },
+        {
+          "text": "them",
+          "startMs": 388137,
+          "endMs": 388309,
+          "role": "narrator"
+        },
+        {
+          "text": "picking",
+          "startMs": 388322,
+          "endMs": 388677,
+          "role": "narrator"
+        },
+        {
+          "text": "fruit",
+          "startMs": 388690,
+          "endMs": 388968,
+          "role": "narrator"
+        },
+        {
+          "text": "together",
+          "startMs": 388981,
+          "endMs": 389495,
+          "role": "narrator"
+        },
+        {
+          "text": "carefully",
+          "startMs": 389758,
+          "endMs": 390364,
+          "role": "narrator"
+        },
+        {
+          "text": "gladly",
+          "startMs": 390642,
+          "endMs": 391195,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 391406,
+          "endMs": 391578,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 391591,
+          "endMs": 391762,
+          "role": "narrator"
+        },
+        {
+          "text": "peace",
+          "startMs": 391775,
+          "endMs": 392368,
+          "role": "narrator"
+        }
+      ]
+    }
+  ]
+}

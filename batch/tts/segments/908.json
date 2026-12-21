@@ -1,0 +1,302 @@
+{
+  "image": 908,
+  "reviewed": true,
+  "roles": {
+    "broker": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-5%",
+      "pitch": "-4Hz"
+    },
+    "narrator": {
+      "voice": "en-GB-SoniaNeural",
+      "rate": "-5%",
+      "pitch": "+0Hz"
+    },
+    "prince": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-5%",
+      "pitch": "+2Hz"
+    },
+    "shopkeeper": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-5%",
+      "pitch": "+0Hz"
+    }
+  },
+  "segments": [
+    {
+      "role": "narrator",
+      "text": "Long ago, a Sultan of India had three sons. The eldest was Prince Husayn, the second was Prince Ali, and the youngest was Prince Ahmad. The Sultan sent them travelling, each on his own road, and asked them to bring home the most wonderful thing they could find. They promised to meet again after a year, and then to return together to their father’s palace.",
+      "paraIndex": 0,
+      "charStart": 0,
+      "charEnd": 357
+    },
+    {
+      "role": "narrator",
+      "text": "Prince Ali joined a caravan and journeyed towards Persia. After many days he came to Shiraz, a great city with busy streets and a famous market. He took a room at an inn, changed out of his travelling clothes, and walked into the market with a friend from the caravan. The morning was bright, and the stalls were already open.",
+      "paraIndex": 1,
+      "charStart": 0,
+      "charEnd": 326
+    },
+    {
+      "role": "narrator",
+      "text": "The market was built of brick, with arched roofs and tall columns. Shops shone with cloth, lamps, and fine goods. Brokers walked up and down, calling out the prices of the things they carried. Prince Ali admired the wealth of the place and wondered what riches the whole city must hold. He stopped to look at carpets, then at silver cups, then at a tray of bright stones.",
+      "paraIndex": 2,
+      "charStart": 0,
+      "charEnd": 371
+    },
+    {
+      "role": "narrator",
+      "text": "Then he saw a broker with a small ivory tube in his hand. The tube was about as long as a forearm, pale and smooth, with a little glass at each end. The broker cried that it was for sale, and he asked thirty thousand gold pieces for it.",
+      "paraIndex": 3,
+      "charStart": 0,
+      "charEnd": 236
+    },
+    {
+      "role": "narrator",
+      "text": "Prince Ali thought,",
+      "paraIndex": 4,
+      "charStart": 0,
+      "charEnd": 20
+    },
+    {
+      "role": "prince",
+      "text": "Surely this man is joking. Who would pay so much for a little pipe of ivory?",
+      "paraIndex": 4,
+      "charStart": 21,
+      "charEnd": 97
+    },
+    {
+      "role": "narrator",
+      "text": "He asked a shopkeeper he had met,",
+      "paraIndex": 5,
+      "charStart": 0,
+      "charEnd": 34
+    },
+    {
+      "role": "shopkeeper",
+      "text": "Is that broker unwell? He wants a fortune for a plain tube.",
+      "paraIndex": 5,
+      "charStart": 35,
+      "charEnd": 94
+    },
+    {
+      "role": "narrator",
+      "text": "The shopkeeper shook his head.",
+      "paraIndex": 6,
+      "charStart": 0,
+      "charEnd": 31
+    },
+    {
+      "role": "shopkeeper",
+      "text": "Until yesterday he was as wise as any broker here. If he asks thirty thousand for that ivory tube, it may be worth as much, or more. Sit in my shop and wait. We shall hear what he says.",
+      "paraIndex": 6,
+      "charStart": 32,
+      "charEnd": 217
+    },
+    {
+      "role": "narrator",
+      "text": "Prince Ali sat down on a bench in the shade. Soon the broker came along the street. The shopkeeper called to him.",
+      "paraIndex": 7,
+      "charStart": 0,
+      "charEnd": 114
+    },
+    {
+      "role": "shopkeeper",
+      "text": "People laugh at your price,",
+      "paraIndex": 7,
+      "charStart": 115,
+      "charEnd": 142
+    },
+    {
+      "role": "narrator",
+      "text": "he said.",
+      "paraIndex": 7,
+      "charStart": 143,
+      "charEnd": 153
+    },
+    {
+      "role": "shopkeeper",
+      "text": "This friend of mine thinks you have lost your senses.",
+      "paraIndex": 7,
+      "charStart": 154,
+      "charEnd": 207
+    },
+    {
+      "role": "narrator",
+      "text": "The broker was not angry. He spoke gently.",
+      "paraIndex": 8,
+      "charStart": 0,
+      "charEnd": 43
+    },
+    {
+      "role": "broker",
+      "text": "I know the price sounds strange,",
+      "paraIndex": 8,
+      "charStart": 44,
+      "charEnd": 76
+    },
+    {
+      "role": "narrator",
+      "text": "he said.",
+      "paraIndex": 8,
+      "charStart": 77,
+      "charEnd": 87
+    },
+    {
+      "role": "broker",
+      "text": "When I show you what the tube can do, you will understand. Not you alone have laughed. Many people have called me foolish, until they looked.",
+      "paraIndex": 8,
+      "charStart": 88,
+      "charEnd": 229
+    },
+    {
+      "role": "narrator",
+      "text": "He handed the ivory tube to Prince Ali.",
+      "paraIndex": 9,
+      "charStart": 0,
+      "charEnd": 40
+    },
+    {
+      "role": "prince",
+      "text": "Look well,",
+      "paraIndex": 9,
+      "charStart": 41,
+      "charEnd": 51
+    },
+    {
+      "role": "narrator",
+      "text": "he said.",
+      "paraIndex": 9,
+      "charStart": 52,
+      "charEnd": 62
+    },
+    {
+      "role": "prince",
+      "text": "There is a piece of glass at each end. If you put one end to your eye and wish to see something, you will see it as if it stood close beside you, even if it is many miles away.",
+      "paraIndex": 9,
+      "charStart": 63,
+      "charEnd": 239
+    },
+    {
+      "role": "narrator",
+      "text": "Prince Ali did not believe him yet.",
+      "paraIndex": 10,
+      "charStart": 0,
+      "charEnd": 36
+    },
+    {
+      "role": "prince",
+      "text": "I must try it,",
+      "paraIndex": 10,
+      "charStart": 37,
+      "charEnd": 51
+    },
+    {
+      "role": "narrator",
+      "text": "he said.",
+      "paraIndex": 10,
+      "charStart": 52,
+      "charEnd": 62
+    },
+    {
+      "role": "prince",
+      "text": "A wonder like that is hard to trust until I see it myself.",
+      "paraIndex": 10,
+      "charStart": 63,
+      "charEnd": 121
+    },
+    {
+      "role": "narrator",
+      "text": "The broker showed him how to hold the tube. Prince Ali lifted it to his eye and silently wished to see his father. At once he saw the Sultan, healthy and well, sitting on his throne and listening to the people of his land. Then Prince Ali wished to see the Princess Nur al-Nihar. Straightway he saw her too, sitting at home, talking and laughing, with her attendants around her.",
+      "paraIndex": 11,
+      "charStart": 0,
+      "charEnd": 378
+    },
+    {
+      "role": "narrator",
+      "text": "The Prince was astonished. He lowered the tube, then looked again, and the faraway rooms came close, clear and bright. He could see the Sultan’s kind face and the Princess’s smile as if they stood in the shop beside him.",
+      "paraIndex": 12,
+      "charStart": 0,
+      "charEnd": 221
+    },
+    {
+      "role": "prince",
+      "text": "If I searched the world for ten years,",
+      "paraIndex": 12,
+      "charStart": 222,
+      "charEnd": 260
+    },
+    {
+      "role": "narrator",
+      "text": "he said to himself,",
+      "paraIndex": 12,
+      "charStart": 261,
+      "charEnd": 282
+    },
+    {
+      "role": "prince",
+      "text": "I should never find a wonder like this.",
+      "paraIndex": 12,
+      "charStart": 283,
+      "charEnd": 322
+    },
+    {
+      "role": "narrator",
+      "text": "He turned to the broker.",
+      "paraIndex": 13,
+      "charStart": 0,
+      "charEnd": 25
+    },
+    {
+      "role": "broker",
+      "text": "The tube does what you promised,",
+      "paraIndex": 13,
+      "charStart": 26,
+      "charEnd": 58
+    },
+    {
+      "role": "narrator",
+      "text": "he said.",
+      "paraIndex": 13,
+      "charStart": 59,
+      "charEnd": 69
+    },
+    {
+      "role": "broker",
+      "text": "I will pay the thirty thousand gold pieces.",
+      "paraIndex": 13,
+      "charStart": 70,
+      "charEnd": 113
+    },
+    {
+      "role": "narrator",
+      "text": "The broker bowed.",
+      "paraIndex": 14,
+      "charStart": 0,
+      "charEnd": 18
+    },
+    {
+      "role": "broker",
+      "text": "My master has sworn that he will not sell it for less than forty thousand.",
+      "paraIndex": 14,
+      "charStart": 19,
+      "charEnd": 93
+    },
+    {
+      "role": "narrator",
+      "text": "Prince Ali saw that the broker was honest. He counted out the forty thousand gold pieces and became the owner of the ivory tube. He was glad, because he knew he had found a rare gift to carry home.",
+      "paraIndex": 15,
+      "charStart": 0,
+      "charEnd": 197
+    },
+    {
+      "role": "narrator",
+      "text": "For the rest of that day he walked through Shiraz with the tube wrapped safely in cloth. When evening came, he sat by the lamp in his room, looked through the ivory once more, and saw the palace far away, quiet under the night sky. Then he put the tube beside him and slept, content.",
+      "paraIndex": 16,
+      "charStart": 0,
+      "charEnd": 283
+    }
+  ],
+  "flags": []
+}

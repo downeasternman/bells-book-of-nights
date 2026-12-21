@@ -1,0 +1,360 @@
+{
+  "image": 12,
+  "reviewed": true,
+  "roles": {
+    "fisherman": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-5%",
+      "pitch": "-2Hz"
+    },
+    "jinni": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-5%",
+      "pitch": "-14Hz"
+    },
+    "narrator": {
+      "voice": "en-GB-SoniaNeural",
+      "rate": "-5%",
+      "pitch": "+0Hz"
+    }
+  },
+  "segments": [
+    {
+      "role": "narrator",
+      "text": "Once there lived a poor fisherman by the sea. He had a wife and three children, and every day he cast his net four times, and no more. One noon he went down to the shore with his basket. The water was bright. The sand was warm. He tucked up his shirt, waded in, and made his first cast.",
+      "paraIndex": 0,
+      "charStart": 0,
+      "charEnd": 286
+    },
+    {
+      "role": "narrator",
+      "text": "The net came up heavy. Inside it was a donkey, wet and surprised, with seaweed on one ear. The fisherman laughed, freed the donkey, and sent him up the path. His basket was still empty.",
+      "paraIndex": 1,
+      "charStart": 0,
+      "charEnd": 185
+    },
+    {
+      "role": "narrator",
+      "text": "He mended the net and cast a second time. Again the net was heavy. This time he drew up a large jar full of sand and mud. He tipped it out, washed the net, and tried not to sigh too loudly.",
+      "paraIndex": 2,
+      "charStart": 0,
+      "charEnd": 189
+    },
+    {
+      "role": "narrator",
+      "text": "On the third cast he found only broken pots and bits of glass. He set them aside so no child would cut a foot. Then he stood with the empty basket and looked at the sea.",
+      "paraIndex": 3,
+      "charStart": 0,
+      "charEnd": 169
+    },
+    {
+      "role": "fisherman",
+      "text": "One cast left,",
+      "paraIndex": 4,
+      "charStart": 1,
+      "charEnd": 15
+    },
+    {
+      "role": "narrator",
+      "text": "he said.",
+      "paraIndex": 4,
+      "charStart": 16,
+      "charEnd": 26
+    },
+    {
+      "role": "fisherman",
+      "text": "Please let this one be kind.",
+      "paraIndex": 4,
+      "charStart": 27,
+      "charEnd": 55
+    },
+    {
+      "role": "narrator",
+      "text": "He threw the net as far as he could. When he pulled, it caught on the bottom. He worked and waited and worked again, until at last the net came ashore. In the meshes lay a jar of yellow copper, shaped a little like a cucumber. Its mouth was shut with a lead cap, and on the cap was a stamped seal, old and strange.",
+      "paraIndex": 5,
+      "charStart": 0,
+      "charEnd": 314
+    },
+    {
+      "role": "narrator",
+      "text": "The fisherman’s eyes grew wide.",
+      "paraIndex": 6,
+      "charStart": 0,
+      "charEnd": 32
+    },
+    {
+      "role": "fisherman",
+      "text": "If I sell this in the brass market,",
+      "paraIndex": 6,
+      "charStart": 33,
+      "charEnd": 68
+    },
+    {
+      "role": "narrator",
+      "text": "he said,",
+      "paraIndex": 6,
+      "charStart": 69,
+      "charEnd": 79
+    },
+    {
+      "role": "fisherman",
+      "text": "it may be worth ten gold pieces. Then there will be bread, and oil, and shoes for the little ones.",
+      "paraIndex": 6,
+      "charStart": 80,
+      "charEnd": 178
+    },
+    {
+      "role": "narrator",
+      "text": "He shook the jar. It was heavy. He wondered what was inside. He took out his small knife and worked at the lead until the cap came loose. He set the cap on the sand. He tipped the jar. Nothing poured out. He peered in. The jar looked empty.",
+      "paraIndex": 7,
+      "charStart": 0,
+      "charEnd": 240
+    },
+    {
+      "role": "narrator",
+      "text": "Then smoke came out.",
+      "paraIndex": 8,
+      "charStart": 0,
+      "charEnd": 20
+    },
+    {
+      "role": "narrator",
+      "text": "It rose in a thin thread, then a thick rope, then a cloud that climbed until it seemed to touch the sky. The smoke gathered itself. It grew a head like a round hill, and arms as long as oars, and feet that planted themselves in the sand. In a moment a huge jinni stood over the fisherman, blinking in the sunlight, as if he had just woken from a very long nap.",
+      "paraIndex": 9,
+      "charStart": 0,
+      "charEnd": 360
+    },
+    {
+      "role": "narrator",
+      "text": "The fisherman’s knees knocked together. His basket fell over. He held on to his net because it was the only familiar thing left on the beach.",
+      "paraIndex": 10,
+      "charStart": 0,
+      "charEnd": 141
+    },
+    {
+      "role": "narrator",
+      "text": "The jinni stretched until his shoulders cracked like sails in the wind. Then he looked down and spoke in a voice like a drum in a cave.",
+      "paraIndex": 11,
+      "charStart": 0,
+      "charEnd": 135
+    },
+    {
+      "role": "jinni",
+      "text": "Well, little fisherman,",
+      "paraIndex": 12,
+      "charStart": 1,
+      "charEnd": 24
+    },
+    {
+      "role": "narrator",
+      "text": "he boomed.",
+      "paraIndex": 12,
+      "charStart": 25,
+      "charEnd": 37
+    },
+    {
+      "role": "fisherman",
+      "text": "You have opened my jar. I have been shut in there for a very long time. In the first hundred years I said, ‘Whoever frees me, I will make rich.’ No one came. After that I grew cross. I made a proud promise. I said that whoever opened the jar would have to listen to the biggest boast in the world, and then I would choose a silly punishment for him.",
+      "paraIndex": 12,
+      "charStart": 38,
+      "charEnd": 387
+    },
+    {
+      "role": "narrator",
+      "text": "The fisherman swallowed.",
+      "paraIndex": 13,
+      "charStart": 0,
+      "charEnd": 25
+    },
+    {
+      "role": "fisherman",
+      "text": "I only wanted fish,",
+      "paraIndex": 13,
+      "charStart": 26,
+      "charEnd": 45
+    },
+    {
+      "role": "narrator",
+      "text": "he said.",
+      "paraIndex": 13,
+      "charStart": 46,
+      "charEnd": 56
+    },
+    {
+      "role": "fisherman",
+      "text": "I freed you from the bottom of the sea. I brought you up into the air. Are a boast and a silly punishment a fair thank-you?",
+      "paraIndex": 13,
+      "charStart": 57,
+      "charEnd": 180
+    },
+    {
+      "role": "narrator",
+      "text": "The jinni folded his huge arms.",
+      "paraIndex": 14,
+      "charStart": 0,
+      "charEnd": 32
+    },
+    {
+      "role": "jinni",
+      "text": "A promise is a promise,",
+      "paraIndex": 14,
+      "charStart": 33,
+      "charEnd": 56
+    },
+    {
+      "role": "narrator",
+      "text": "he said.",
+      "paraIndex": 14,
+      "charStart": 57,
+      "charEnd": 67
+    },
+    {
+      "role": "jinni",
+      "text": "Now choose. Shall I tangle your net so it only catches old boots? Shall I fill your basket with seaweed and singing crabs? Shall I make your donkey come back and sit in your kitchen? Speak quickly. I have waited long enough.",
+      "paraIndex": 14,
+      "charStart": 68,
+      "charEnd": 292
+    },
+    {
+      "role": "narrator",
+      "text": "The fisherman thought hard. He was a man, and the jinni was a jinni, but the fisherman had a cunning wit, and fear had not taken all of it.",
+      "paraIndex": 15,
+      "charStart": 0,
+      "charEnd": 139
+    },
+    {
+      "role": "fisherman",
+      "text": "O great jinni,",
+      "paraIndex": 16,
+      "charStart": 1,
+      "charEnd": 15
+    },
+    {
+      "role": "narrator",
+      "text": "he said,",
+      "paraIndex": 16,
+      "charStart": 16,
+      "charEnd": 26
+    },
+    {
+      "role": "jinni",
+      "text": "before you boast any further, answer me one true question. How did a creature as large as you fit into a jar that would not hold even your hand?",
+      "paraIndex": 16,
+      "charStart": 27,
+      "charEnd": 171
+    },
+    {
+      "role": "narrator",
+      "text": "The jinni laughed so loudly that the gulls flew up.",
+      "paraIndex": 17,
+      "charStart": 0,
+      "charEnd": 52
+    },
+    {
+      "role": "jinni",
+      "text": "You do not believe I was in there?",
+      "paraIndex": 17,
+      "charStart": 53,
+      "charEnd": 87
+    },
+    {
+      "role": "fisherman",
+      "text": "I will not believe it,",
+      "paraIndex": 18,
+      "charStart": 1,
+      "charEnd": 23
+    },
+    {
+      "role": "narrator",
+      "text": "said the fisherman,",
+      "paraIndex": 18,
+      "charStart": 24,
+      "charEnd": 45
+    },
+    {
+      "role": "fisherman",
+      "text": "until I see you go in with my own eyes.",
+      "paraIndex": 18,
+      "charStart": 46,
+      "charEnd": 85
+    },
+    {
+      "role": "narrator",
+      "text": "The jinni was proud, and pride made him careless. He shook himself. His great shape loosened into smoke. The smoke thinned and curled and poured back into the copper jar, little by little, until the last grey wisp slipped over the rim and vanished inside.",
+      "paraIndex": 19,
+      "charStart": 0,
+      "charEnd": 255
+    },
+    {
+      "role": "narrator",
+      "text": "Quick as a wink, the fisherman clapped the lead cap onto the mouth of the jar. He pressed it down with both hands. He found the old seal and set it firm. The jar gave a small hop on the sand, then sat still.",
+      "paraIndex": 20,
+      "charStart": 0,
+      "charEnd": 207
+    },
+    {
+      "role": "narrator",
+      "text": "From inside came a muffled voice.",
+      "paraIndex": 21,
+      "charStart": 0,
+      "charEnd": 34
+    },
+    {
+      "role": "jinni",
+      "text": "Open it! I was only boasting! I did not mean the boots, or the crabs, or the donkey in the kitchen!",
+      "paraIndex": 21,
+      "charStart": 35,
+      "charEnd": 134
+    },
+    {
+      "role": "narrator",
+      "text": "The fisherman sat down beside the jar and wiped his forehead. His hands were shaking, but his voice was steady.",
+      "paraIndex": 22,
+      "charStart": 0,
+      "charEnd": 111
+    },
+    {
+      "role": "fisherman",
+      "text": "You had your chance to be kind,",
+      "paraIndex": 23,
+      "charStart": 1,
+      "charEnd": 32
+    },
+    {
+      "role": "narrator",
+      "text": "he said.",
+      "paraIndex": 23,
+      "charStart": 33,
+      "charEnd": 43
+    },
+    {
+      "role": "fisherman",
+      "text": "I opened the jar and gave you the sky. You answered with boasts and silly threats. Now the cap is on, and the seal is shut, and you may think about manners in the quiet.",
+      "paraIndex": 23,
+      "charStart": 44,
+      "charEnd": 213
+    },
+    {
+      "role": "narrator",
+      "text": "The jar muttered. The fisherman did not open it. He wrapped the copper jar in a fold of his net so it would not roll into the sea.",
+      "paraIndex": 24,
+      "charStart": 0,
+      "charEnd": 130
+    },
+    {
+      "role": "narrator",
+      "text": "The beach was calm again. A wave came in and went out. The gulls settled. The fisherman breathed slowly until his heart stopped racing.",
+      "paraIndex": 25,
+      "charStart": 0,
+      "charEnd": 135
+    },
+    {
+      "role": "narrator",
+      "text": "He lifted the jar carefully. It was heavy, but it was shut. He set it in his basket at last. Then he stood up and looked towards home. The copper jar, sealed once more, made no smoke at all.",
+      "paraIndex": 26,
+      "charStart": 0,
+      "charEnd": 190
+    }
+  ],
+  "flags": []
+}

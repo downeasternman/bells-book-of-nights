@@ -6,41 +6,94 @@
   <title>Bell's Book of Nights</title>
   <link rel="stylesheet" href="styles.css">
 </head>
-<body>
+<body class="theme-day">
+  <div id="picker" hidden>
+    <div class="picker-card picker-wide">
+      <h1>Who is reading?</h1>
+      <p>Pick Bell or Finn.</p>
+      <div class="picker-actions">
+        <button type="button" class="player-card" data-player="bell">
+          <span class="player-face" aria-hidden="true">B</span>
+          <span>Bell</span>
+        </button>
+        <button type="button" class="player-card" data-player="finn">
+          <span class="player-face finn-face" aria-hidden="true">F</span>
+          <span>Finn</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
   <div id="app">
     <aside id="sidebar">
       <h1>Bell's Book of Nights</h1>
       <p id="welcome">Pick a story!</p>
-      <!-- <nav id="ages" aria-label="Age"></nav> -->
+      <button type="button" id="theme-toggle">Day</button>
+      <button type="button" id="switch-player">Switch reader</button>
+      <nav id="ages" aria-label="Age"></nav>
+      <section id="leaderboard" aria-label="Leaderboard">
+        <h2>Stars</h2>
+        <ol id="leaderboard-list"></ol>
+        <div id="badge-list"></div>
+      </section>
       <button type="button" id="restore" hidden>Bring back hidden</button>
     </aside>
-    <main id="shelf-view">
-      <div id="shelf-status" aria-live="polite"></div>
-      <div id="shelf"></div>
-    </main>
-    <main id="story-view" hidden>
-      <button type="button" id="back">Back!</button>
-      <article id="story"></article>
-    </main>
-    <main id="play-view" hidden>
-      <button type="button" id="play-back">Back!</button>
-      <div id="play-head" class="story-head">
-        <h2 id="play-title"></h2>
-        <!-- <span id="play-age" class="age-badge"></span> -->
-      </div>
-      <div id="play-scene" class="picture-frame">
-        <img id="play-scene-img" alt="">
-      </div>
-      <div id="karaoke-stage" class="karaoke-stage"></div>
-      <div id="play-controls">
-        <button type="button" id="play-toggle">Play!</button>
-        <div id="play-progress" aria-hidden="true"><span id="play-progress-fill"></span></div>
-      </div>
-      <p id="play-error" hidden></p>
-    </main>
+    <div id="stage">
+      <header id="hud">
+        <div class="hud-player">
+          <span id="hud-face" class="player-face" aria-hidden="true">B</span>
+          <div>
+            <p id="hud-name">Bell</p>
+            <p id="hud-stars">0 stars</p>
+          </div>
+        </div>
+        <div class="hud-meter" aria-hidden="true">
+          <span id="hud-star-fill"></span>
+        </div>
+        <p id="hud-collected">0 stories</p>
+        <p id="hud-streak">Streak 0</p>
+        <button type="button" id="hud-theme">Day</button>
+      </header>
+      <main id="shelf-view">
+        <div id="shelf-status" aria-live="polite"></div>
+        <button type="button" id="featured" hidden></button>
+        <div id="shelf"></div>
+        <button type="button" id="locked-toggle" hidden>Locked stories</button>
+        <div id="locked-shelf" hidden></div>
+      </main>
+      <main id="story-view" hidden>
+        <button type="button" id="back">Back!</button>
+        <article id="story"></article>
+      </main>
+      <main id="play-view" hidden>
+        <button type="button" id="play-back">Back!</button>
+        <div id="play-head" class="story-head">
+          <h2 id="play-title"></h2>
+          <span id="play-age" class="age-badge"></span>
+        </div>
+        <div id="play-stage">
+          <img id="play-scene-img" alt="">
+          <img id="play-scene-next" alt="" hidden>
+        </div>
+        <div id="slide-pips" aria-hidden="true"></div>
+        <div id="caption-bar">
+          <p id="slide-caption"></p>
+          <p id="caption-line"></p>
+        </div>
+        <div id="play-controls">
+          <button type="button" id="play-toggle">Play!</button>
+          <button type="button" id="music-toggle">Music on!</button>
+          <div id="play-progress" role="slider" aria-label="Story progress" tabindex="0">
+            <span id="play-progress-fill"></span>
+          </div>
+        </div>
+        <p id="play-error" hidden></p>
+      </main>
+    </div>
   </div>
 
-  <!--
+  <div id="fx" aria-hidden="true"></div>
+
   <div id="lock" hidden>
     <form id="lock-form">
       <p id="lock-title">Secret code</p>
@@ -55,7 +108,30 @@
       </div>
     </form>
   </div>
-  -->
+
+  <div id="celebrate" hidden>
+    <div class="picker-card">
+      <p id="celebrate-text">Unlocked!</p>
+      <button type="button" id="celebrate-ok">Yay!</button>
+    </div>
+  </div>
+
+  <div id="gift" hidden>
+    <div class="picker-card">
+      <p id="gift-text">Daily star!</p>
+      <button type="button" id="gift-ok">Yay!</button>
+    </div>
+  </div>
+
+  <div id="hide-confirm" hidden>
+    <div class="picker-card">
+      <p>Hide this story?</p>
+      <div class="picker-actions">
+        <button type="button" id="hide-keep">Keep</button>
+        <button type="button" id="hide-yes">Hide</button>
+      </div>
+    </div>
+  </div>
 
   <script src="app.js"></script>
 </body>

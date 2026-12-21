@@ -1,0 +1,4660 @@
+{
+  "image": 908,
+  "voice": "multi",
+  "rate": "-5%",
+  "durationMs": 298414,
+  "speakText": "Long ago, a Sultan of India had three sons. The eldest was Prince Husayn, the second was Prince Ali, and the youngest was Prince Ahmad. The Sultan sent them travelling, each on his own road, and asked them to bring home the most wonderful thing they could find. They promised to meet again after a year, and then to return together to their father’s palace. Prince Ali joined a caravan and journeyed towards Persia. After many days he came to Shiraz, a great city with busy streets and a famous market. He took a room at an inn, changed out of his travelling clothes, and walked into the market with a friend from the caravan. The morning was bright, and the stalls were already open. The market was built of brick, with arched roofs and tall columns. Shops shone with cloth, lamps, and fine goods. Brokers walked up and down, calling out the prices of the things they carried. Prince Ali admired the wealth of the place and wondered what riches the whole city must hold. He stopped to look at carpets, then at silver cups, then at a tray of bright stones. Then he saw a broker with a small ivory tube in his hand. The tube was about as long as a forearm, pale and smooth, with a little glass at each end. The broker cried that it was for sale, and he asked thirty thousand gold pieces for it. Prince Ali thought, Surely this man is joking. Who would pay so much for a little pipe of ivory? He asked a shopkeeper he had met, Is that broker unwell? He wants a fortune for a plain tube. The shopkeeper shook his head. Until yesterday he was as wise as any broker here. If he asks thirty thousand for that ivory tube, it may be worth as much, or more. Sit in my shop and wait. We shall hear what he says. Prince Ali sat down on a bench in the shade. Soon the broker came along the street. The shopkeeper called to him. People laugh at your price, he said. This friend of mine thinks you have lost your senses. The broker was not angry. He spoke gently. I know the price sounds strange, he said. When I show you what the tube can do, you will understand. Not you alone have laughed. Many people have called me foolish, until they looked. He handed the ivory tube to Prince Ali. Look well, he said. There is a piece of glass at each end. If you put one end to your eye and wish to see something, you will see it as if it stood close beside you, even if it is many miles away. Prince Ali did not believe him yet. I must try it, he said. A wonder like that is hard to trust until I see it myself. The broker showed him how to hold the tube. Prince Ali lifted it to his eye and silently wished to see his father. At once he saw the Sultan, healthy and well, sitting on his throne and listening to the people of his land. Then Prince Ali wished to see the Princess Nur al-Nihar. Straightway he saw her too, sitting at home, talking and laughing, with her attendants around her. The Prince was astonished. He lowered the tube, then looked again, and the faraway rooms came close, clear and bright. He could see the Sultan’s kind face and the Princess’s smile as if they stood in the shop beside him. If I searched the world for ten years, he said to himself, I should never find a wonder like this. He turned to the broker. The tube does what you promised, he said. I will pay the thirty thousand gold pieces. The broker bowed. My master has sworn that he will not sell it for less than forty thousand. Prince Ali saw that the broker was honest. He counted out the forty thousand gold pieces and became the owner of the ivory tube. He was glad, because he knew he had found a rare gift to carry home. For the rest of that day he walked through Shiraz with the tube wrapped safely in cloth. When evening came, he sat by the lamp in his room, looked through the ivory once more, and saw the palace far away, quiet under the night sky. Then he put the tube beside him and slept, content.",
+  "roles": {
+    "broker": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-5%",
+      "pitch": "-4Hz"
+    },
+    "narrator": {
+      "voice": "en-GB-SoniaNeural",
+      "rate": "-5%",
+      "pitch": "+0Hz"
+    },
+    "prince": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-5%",
+      "pitch": "+2Hz"
+    },
+    "shopkeeper": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-5%",
+      "pitch": "+0Hz"
+    }
+  },
+  "paragraphs": [
+    {
+      "text": "Long ago, a Sultan of India had three sons. The eldest was Prince Husayn, the second was Prince Ali, and the youngest was Prince Ahmad. The Sultan sent them travelling, each on his own road, and asked them to bring home the most wonderful thing they could find. They promised to meet again after a year, and then to return together to their father’s palace.",
+      "startChar": 0,
+      "endChar": 357,
+      "startMs": 102,
+      "endMs": 24231,
+      "words": [
+        {
+          "text": "Long",
+          "startMs": 102,
+          "endMs": 392,
+          "role": "narrator"
+        },
+        {
+          "text": "ago",
+          "startMs": 405,
+          "endMs": 801,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 1037,
+          "endMs": 1090,
+          "role": "narrator"
+        },
+        {
+          "text": "Sultan",
+          "startMs": 1103,
+          "endMs": 1577,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 1590,
+          "endMs": 1708,
+          "role": "narrator"
+        },
+        {
+          "text": "India",
+          "startMs": 1723,
+          "endMs": 2130,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 2144,
+          "endMs": 2341,
+          "role": "narrator"
+        },
+        {
+          "text": "three",
+          "startMs": 2354,
+          "endMs": 2670,
+          "role": "narrator"
+        },
+        {
+          "text": "sons",
+          "startMs": 2683,
+          "endMs": 3237,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 4148,
+          "endMs": 4319,
+          "role": "narrator"
+        },
+        {
+          "text": "eldest",
+          "startMs": 4332,
+          "endMs": 4846,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 4859,
+          "endMs": 5017,
+          "role": "narrator"
+        },
+        {
+          "text": "Prince",
+          "startMs": 5030,
+          "endMs": 5373,
+          "role": "narrator"
+        },
+        {
+          "text": "Husayn",
+          "startMs": 5386,
+          "endMs": 5912,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 6215,
+          "endMs": 6321,
+          "role": "narrator"
+        },
+        {
+          "text": "second",
+          "startMs": 6334,
+          "endMs": 6821,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 6834,
+          "endMs": 7005,
+          "role": "narrator"
+        },
+        {
+          "text": "Prince",
+          "startMs": 7019,
+          "endMs": 7361,
+          "role": "narrator"
+        },
+        {
+          "text": "Ali",
+          "startMs": 7374,
+          "endMs": 7822,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 8125,
+          "endMs": 8256,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 8270,
+          "endMs": 8362,
+          "role": "narrator"
+        },
+        {
+          "text": "youngest",
+          "startMs": 8375,
+          "endMs": 8955,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 8968,
+          "endMs": 9126,
+          "role": "narrator"
+        },
+        {
+          "text": "Prince",
+          "startMs": 9139,
+          "endMs": 9507,
+          "role": "narrator"
+        },
+        {
+          "text": "Ahmad",
+          "startMs": 9521,
+          "endMs": 10048,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 10970,
+          "endMs": 11115,
+          "role": "narrator"
+        },
+        {
+          "text": "Sultan",
+          "startMs": 11128,
+          "endMs": 11615,
+          "role": "narrator"
+        },
+        {
+          "text": "sent",
+          "startMs": 11628,
+          "endMs": 11904,
+          "role": "narrator"
+        },
+        {
+          "text": "them",
+          "startMs": 11917,
+          "endMs": 12063,
+          "role": "narrator"
+        },
+        {
+          "text": "travelling",
+          "startMs": 12076,
+          "endMs": 12682,
+          "role": "narrator"
+        },
+        {
+          "text": "each",
+          "startMs": 12892,
+          "endMs": 13155,
+          "role": "narrator"
+        },
+        {
+          "text": "on",
+          "startMs": 13169,
+          "endMs": 13275,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 13288,
+          "endMs": 13459,
+          "role": "narrator"
+        },
+        {
+          "text": "own",
+          "startMs": 13472,
+          "endMs": 13696,
+          "role": "narrator"
+        },
+        {
+          "text": "road",
+          "startMs": 13709,
+          "endMs": 14130,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 14381,
+          "endMs": 14526,
+          "role": "narrator"
+        },
+        {
+          "text": "asked",
+          "startMs": 14539,
+          "endMs": 14920,
+          "role": "narrator"
+        },
+        {
+          "text": "them",
+          "startMs": 14934,
+          "endMs": 15078,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 15091,
+          "endMs": 15210,
+          "role": "narrator"
+        },
+        {
+          "text": "bring",
+          "startMs": 15223,
+          "endMs": 15447,
+          "role": "narrator"
+        },
+        {
+          "text": "home",
+          "startMs": 15461,
+          "endMs": 15790,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 15803,
+          "endMs": 15908,
+          "role": "narrator"
+        },
+        {
+          "text": "most",
+          "startMs": 15921,
+          "endMs": 16277,
+          "role": "narrator"
+        },
+        {
+          "text": "wonderful",
+          "startMs": 16290,
+          "endMs": 16857,
+          "role": "narrator"
+        },
+        {
+          "text": "thing",
+          "startMs": 16870,
+          "endMs": 17120,
+          "role": "narrator"
+        },
+        {
+          "text": "they",
+          "startMs": 17133,
+          "endMs": 17251,
+          "role": "narrator"
+        },
+        {
+          "text": "could",
+          "startMs": 17265,
+          "endMs": 17462,
+          "role": "narrator"
+        },
+        {
+          "text": "find",
+          "startMs": 17475,
+          "endMs": 18068,
+          "role": "narrator"
+        },
+        {
+          "text": "They",
+          "startMs": 18977,
+          "endMs": 19109,
+          "role": "narrator"
+        },
+        {
+          "text": "promised",
+          "startMs": 19122,
+          "endMs": 19582,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 19595,
+          "endMs": 19701,
+          "role": "narrator"
+        },
+        {
+          "text": "meet",
+          "startMs": 19714,
+          "endMs": 19924,
+          "role": "narrator"
+        },
+        {
+          "text": "again",
+          "startMs": 19938,
+          "endMs": 20281,
+          "role": "narrator"
+        },
+        {
+          "text": "after",
+          "startMs": 20294,
+          "endMs": 20636,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 20649,
+          "endMs": 20715,
+          "role": "narrator"
+        },
+        {
+          "text": "year",
+          "startMs": 20728,
+          "endMs": 21136,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 21361,
+          "endMs": 21505,
+          "role": "narrator"
+        },
+        {
+          "text": "then",
+          "startMs": 21519,
+          "endMs": 21703,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 21716,
+          "endMs": 21834,
+          "role": "narrator"
+        },
+        {
+          "text": "return",
+          "startMs": 21847,
+          "endMs": 22282,
+          "role": "narrator"
+        },
+        {
+          "text": "together",
+          "startMs": 22295,
+          "endMs": 22809,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 22822,
+          "endMs": 22941,
+          "role": "narrator"
+        },
+        {
+          "text": "their",
+          "startMs": 22954,
+          "endMs": 23085,
+          "role": "narrator"
+        },
+        {
+          "text": "father’s",
+          "startMs": 23098,
+          "endMs": 23599,
+          "role": "narrator"
+        },
+        {
+          "text": "palace",
+          "startMs": 23613,
+          "endMs": 24231,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "Prince Ali joined a caravan and journeyed towards Persia. After many days he came to Shiraz, a great city with busy streets and a famous market. He took a room at an inn, changed out of his travelling clothes, and walked into the market with a friend from the caravan. The morning was bright, and the stalls were already open.",
+      "startChar": 358,
+      "endChar": 684,
+      "startMs": 25276,
+      "endMs": 47708,
+      "words": [
+        {
+          "text": "Prince",
+          "startMs": 25276,
+          "endMs": 25618,
+          "role": "narrator"
+        },
+        {
+          "text": "Ali",
+          "startMs": 25631,
+          "endMs": 26001,
+          "role": "narrator"
+        },
+        {
+          "text": "joined",
+          "startMs": 26014,
+          "endMs": 26330,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 26343,
+          "endMs": 26396,
+          "role": "narrator"
+        },
+        {
+          "text": "caravan",
+          "startMs": 26409,
+          "endMs": 27041,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 27054,
+          "endMs": 27225,
+          "role": "narrator"
+        },
+        {
+          "text": "journeyed",
+          "startMs": 27239,
+          "endMs": 27712,
+          "role": "narrator"
+        },
+        {
+          "text": "towards",
+          "startMs": 27726,
+          "endMs": 28187,
+          "role": "narrator"
+        },
+        {
+          "text": "Persia",
+          "startMs": 28200,
+          "endMs": 28805,
+          "role": "narrator"
+        },
+        {
+          "text": "After",
+          "startMs": 29717,
+          "endMs": 30086,
+          "role": "narrator"
+        },
+        {
+          "text": "many",
+          "startMs": 30100,
+          "endMs": 30415,
+          "role": "narrator"
+        },
+        {
+          "text": "days",
+          "startMs": 30429,
+          "endMs": 30757,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 30771,
+          "endMs": 30876,
+          "role": "narrator"
+        },
+        {
+          "text": "came",
+          "startMs": 30889,
+          "endMs": 31166,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 31180,
+          "endMs": 31298,
+          "role": "narrator"
+        },
+        {
+          "text": "Shiraz",
+          "startMs": 31311,
+          "endMs": 32008,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 32233,
+          "endMs": 32299,
+          "role": "narrator"
+        },
+        {
+          "text": "great",
+          "startMs": 32312,
+          "endMs": 32667,
+          "role": "narrator"
+        },
+        {
+          "text": "city",
+          "startMs": 32681,
+          "endMs": 32996,
+          "role": "narrator"
+        },
+        {
+          "text": "with",
+          "startMs": 33009,
+          "endMs": 33195,
+          "role": "narrator"
+        },
+        {
+          "text": "busy",
+          "startMs": 33208,
+          "endMs": 33510,
+          "role": "narrator"
+        },
+        {
+          "text": "streets",
+          "startMs": 33524,
+          "endMs": 34063,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 34076,
+          "endMs": 34235,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 34248,
+          "endMs": 34314,
+          "role": "narrator"
+        },
+        {
+          "text": "famous",
+          "startMs": 34327,
+          "endMs": 34827,
+          "role": "narrator"
+        },
+        {
+          "text": "market",
+          "startMs": 34840,
+          "endMs": 35473,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 36395,
+          "endMs": 36566,
+          "role": "narrator"
+        },
+        {
+          "text": "took",
+          "startMs": 36579,
+          "endMs": 36790,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 36803,
+          "endMs": 36869,
+          "role": "narrator"
+        },
+        {
+          "text": "room",
+          "startMs": 36882,
+          "endMs": 37145,
+          "role": "narrator"
+        },
+        {
+          "text": "at",
+          "startMs": 37158,
+          "endMs": 37277,
+          "role": "narrator"
+        },
+        {
+          "text": "an",
+          "startMs": 37290,
+          "endMs": 37395,
+          "role": "narrator"
+        },
+        {
+          "text": "inn",
+          "startMs": 37408,
+          "endMs": 37672,
+          "role": "narrator"
+        },
+        {
+          "text": "changed",
+          "startMs": 37936,
+          "endMs": 38396,
+          "role": "narrator"
+        },
+        {
+          "text": "out",
+          "startMs": 38409,
+          "endMs": 38608,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 38621,
+          "endMs": 38713,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 38726,
+          "endMs": 38884,
+          "role": "narrator"
+        },
+        {
+          "text": "travelling",
+          "startMs": 38897,
+          "endMs": 39384,
+          "role": "narrator"
+        },
+        {
+          "text": "clothes",
+          "startMs": 39397,
+          "endMs": 39977,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 40214,
+          "endMs": 40359,
+          "role": "narrator"
+        },
+        {
+          "text": "walked",
+          "startMs": 40372,
+          "endMs": 40741,
+          "role": "narrator"
+        },
+        {
+          "text": "into",
+          "startMs": 40754,
+          "endMs": 41031,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 41044,
+          "endMs": 41149,
+          "role": "narrator"
+        },
+        {
+          "text": "market",
+          "startMs": 41162,
+          "endMs": 41703,
+          "role": "narrator"
+        },
+        {
+          "text": "with",
+          "startMs": 41716,
+          "endMs": 41847,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 41861,
+          "endMs": 41926,
+          "role": "narrator"
+        },
+        {
+          "text": "friend",
+          "startMs": 41940,
+          "endMs": 42374,
+          "role": "narrator"
+        },
+        {
+          "text": "from",
+          "startMs": 42387,
+          "endMs": 42545,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 42558,
+          "endMs": 42650,
+          "role": "narrator"
+        },
+        {
+          "text": "caravan",
+          "startMs": 42663,
+          "endMs": 43348,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 44257,
+          "endMs": 44389,
+          "role": "narrator"
+        },
+        {
+          "text": "morning",
+          "startMs": 44402,
+          "endMs": 44810,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 44823,
+          "endMs": 44995,
+          "role": "narrator"
+        },
+        {
+          "text": "bright",
+          "startMs": 45008,
+          "endMs": 45495,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 45824,
+          "endMs": 45970,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 45983,
+          "endMs": 46088,
+          "role": "narrator"
+        },
+        {
+          "text": "stalls",
+          "startMs": 46101,
+          "endMs": 46588,
+          "role": "narrator"
+        },
+        {
+          "text": "were",
+          "startMs": 46601,
+          "endMs": 46733,
+          "role": "narrator"
+        },
+        {
+          "text": "already",
+          "startMs": 46746,
+          "endMs": 47195,
+          "role": "narrator"
+        },
+        {
+          "text": "open",
+          "startMs": 47208,
+          "endMs": 47708,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "The market was built of brick, with arched roofs and tall columns. Shops shone with cloth, lamps, and fine goods. Brokers walked up and down, calling out the prices of the things they carried. Prince Ali admired the wealth of the place and wondered what riches the whole city must hold. He stopped to look at carpets, then at silver cups, then at a tray of bright stones.",
+      "startChar": 685,
+      "endChar": 1056,
+      "startMs": 48722,
+      "endMs": 74548,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 48722,
+          "endMs": 48841,
+          "role": "narrator"
+        },
+        {
+          "text": "market",
+          "startMs": 48854,
+          "endMs": 49342,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 49355,
+          "endMs": 49526,
+          "role": "narrator"
+        },
+        {
+          "text": "built",
+          "startMs": 49539,
+          "endMs": 49802,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 49815,
+          "endMs": 49960,
+          "role": "narrator"
+        },
+        {
+          "text": "brick",
+          "startMs": 49973,
+          "endMs": 50368,
+          "role": "narrator"
+        },
+        {
+          "text": "with",
+          "startMs": 50579,
+          "endMs": 50750,
+          "role": "narrator"
+        },
+        {
+          "text": "arched",
+          "startMs": 50764,
+          "endMs": 51119,
+          "role": "narrator"
+        },
+        {
+          "text": "roofs",
+          "startMs": 51132,
+          "endMs": 51527,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 51540,
+          "endMs": 51671,
+          "role": "narrator"
+        },
+        {
+          "text": "tall",
+          "startMs": 51686,
+          "endMs": 52001,
+          "role": "narrator"
+        },
+        {
+          "text": "columns",
+          "startMs": 52015,
+          "endMs": 52646,
+          "role": "narrator"
+        },
+        {
+          "text": "Shops",
+          "startMs": 53571,
+          "endMs": 53979,
+          "role": "narrator"
+        },
+        {
+          "text": "shone",
+          "startMs": 53992,
+          "endMs": 54269,
+          "role": "narrator"
+        },
+        {
+          "text": "with",
+          "startMs": 54282,
+          "endMs": 54453,
+          "role": "narrator"
+        },
+        {
+          "text": "cloth",
+          "startMs": 54467,
+          "endMs": 54980,
+          "role": "narrator"
+        },
+        {
+          "text": "lamps",
+          "startMs": 55164,
+          "endMs": 55718,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 55954,
+          "endMs": 56125,
+          "role": "narrator"
+        },
+        {
+          "text": "fine",
+          "startMs": 56139,
+          "endMs": 56507,
+          "role": "narrator"
+        },
+        {
+          "text": "goods",
+          "startMs": 56520,
+          "endMs": 57048,
+          "role": "narrator"
+        },
+        {
+          "text": "Brokers",
+          "startMs": 57956,
+          "endMs": 58456,
+          "role": "narrator"
+        },
+        {
+          "text": "walked",
+          "startMs": 58470,
+          "endMs": 58785,
+          "role": "narrator"
+        },
+        {
+          "text": "up",
+          "startMs": 58799,
+          "endMs": 58983,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 58997,
+          "endMs": 59102,
+          "role": "narrator"
+        },
+        {
+          "text": "down",
+          "startMs": 59115,
+          "endMs": 59576,
+          "role": "narrator"
+        },
+        {
+          "text": "calling",
+          "startMs": 59786,
+          "endMs": 60142,
+          "role": "narrator"
+        },
+        {
+          "text": "out",
+          "startMs": 60155,
+          "endMs": 60301,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 60314,
+          "endMs": 60406,
+          "role": "narrator"
+        },
+        {
+          "text": "prices",
+          "startMs": 60419,
+          "endMs": 60866,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 60880,
+          "endMs": 60985,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 60998,
+          "endMs": 61116,
+          "role": "narrator"
+        },
+        {
+          "text": "things",
+          "startMs": 61130,
+          "endMs": 61459,
+          "role": "narrator"
+        },
+        {
+          "text": "they",
+          "startMs": 61473,
+          "endMs": 61604,
+          "role": "narrator"
+        },
+        {
+          "text": "carried",
+          "startMs": 61617,
+          "endMs": 62170,
+          "role": "narrator"
+        },
+        {
+          "text": "Prince",
+          "startMs": 63092,
+          "endMs": 63447,
+          "role": "narrator"
+        },
+        {
+          "text": "Ali",
+          "startMs": 63460,
+          "endMs": 63789,
+          "role": "narrator"
+        },
+        {
+          "text": "admired",
+          "startMs": 63803,
+          "endMs": 64317,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 64330,
+          "endMs": 64422,
+          "role": "narrator"
+        },
+        {
+          "text": "wealth",
+          "startMs": 64435,
+          "endMs": 64777,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 64790,
+          "endMs": 64896,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 64909,
+          "endMs": 65014,
+          "role": "narrator"
+        },
+        {
+          "text": "place",
+          "startMs": 65027,
+          "endMs": 65489,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 65502,
+          "endMs": 65647,
+          "role": "narrator"
+        },
+        {
+          "text": "wondered",
+          "startMs": 65660,
+          "endMs": 66055,
+          "role": "narrator"
+        },
+        {
+          "text": "what",
+          "startMs": 66068,
+          "endMs": 66265,
+          "role": "narrator"
+        },
+        {
+          "text": "riches",
+          "startMs": 66278,
+          "endMs": 66779,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 66792,
+          "endMs": 66885,
+          "role": "narrator"
+        },
+        {
+          "text": "whole",
+          "startMs": 66898,
+          "endMs": 67240,
+          "role": "narrator"
+        },
+        {
+          "text": "city",
+          "startMs": 67253,
+          "endMs": 67583,
+          "role": "narrator"
+        },
+        {
+          "text": "must",
+          "startMs": 67596,
+          "endMs": 67912,
+          "role": "narrator"
+        },
+        {
+          "text": "hold",
+          "startMs": 67925,
+          "endMs": 68425,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 69347,
+          "endMs": 69479,
+          "role": "narrator"
+        },
+        {
+          "text": "stopped",
+          "startMs": 69492,
+          "endMs": 69847,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 69860,
+          "endMs": 69952,
+          "role": "narrator"
+        },
+        {
+          "text": "look",
+          "startMs": 69965,
+          "endMs": 70164,
+          "role": "narrator"
+        },
+        {
+          "text": "at",
+          "startMs": 70177,
+          "endMs": 70282,
+          "role": "narrator"
+        },
+        {
+          "text": "carpets",
+          "startMs": 70295,
+          "endMs": 70966,
+          "role": "narrator"
+        },
+        {
+          "text": "then",
+          "startMs": 71177,
+          "endMs": 71388,
+          "role": "narrator"
+        },
+        {
+          "text": "at",
+          "startMs": 71402,
+          "endMs": 71533,
+          "role": "narrator"
+        },
+        {
+          "text": "silver",
+          "startMs": 71546,
+          "endMs": 71902,
+          "role": "narrator"
+        },
+        {
+          "text": "cups",
+          "startMs": 71915,
+          "endMs": 72402,
+          "role": "narrator"
+        },
+        {
+          "text": "then",
+          "startMs": 72705,
+          "endMs": 72889,
+          "role": "narrator"
+        },
+        {
+          "text": "at",
+          "startMs": 72903,
+          "endMs": 73034,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 73047,
+          "endMs": 73113,
+          "role": "narrator"
+        },
+        {
+          "text": "tray",
+          "startMs": 73126,
+          "endMs": 73416,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 73429,
+          "endMs": 73561,
+          "role": "narrator"
+        },
+        {
+          "text": "bright",
+          "startMs": 73574,
+          "endMs": 73877,
+          "role": "narrator"
+        },
+        {
+          "text": "stones",
+          "startMs": 73891,
+          "endMs": 74548,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "Then he saw a broker with a small ivory tube in his hand. The tube was about as long as a forearm, pale and smooth, with a little glass at each end. The broker cried that it was for sale, and he asked thirty thousand gold pieces for it.",
+      "startChar": 1057,
+      "endChar": 1293,
+      "startMs": 75576,
+      "endMs": 91218,
+      "words": [
+        {
+          "text": "Then",
+          "startMs": 75576,
+          "endMs": 75760,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 75774,
+          "endMs": 75906,
+          "role": "narrator"
+        },
+        {
+          "text": "saw",
+          "startMs": 75919,
+          "endMs": 76130,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 76143,
+          "endMs": 76222,
+          "role": "narrator"
+        },
+        {
+          "text": "broker",
+          "startMs": 76235,
+          "endMs": 76670,
+          "role": "narrator"
+        },
+        {
+          "text": "with",
+          "startMs": 76683,
+          "endMs": 76828,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 76841,
+          "endMs": 76907,
+          "role": "narrator"
+        },
+        {
+          "text": "small",
+          "startMs": 76920,
+          "endMs": 77328,
+          "role": "narrator"
+        },
+        {
+          "text": "ivory",
+          "startMs": 77341,
+          "endMs": 77737,
+          "role": "narrator"
+        },
+        {
+          "text": "tube",
+          "startMs": 77750,
+          "endMs": 78092,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 78105,
+          "endMs": 78212,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 78225,
+          "endMs": 78396,
+          "role": "narrator"
+        },
+        {
+          "text": "hand",
+          "startMs": 78409,
+          "endMs": 78897,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 79808,
+          "endMs": 79940,
+          "role": "narrator"
+        },
+        {
+          "text": "tube",
+          "startMs": 79953,
+          "endMs": 80322,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 80335,
+          "endMs": 80494,
+          "role": "narrator"
+        },
+        {
+          "text": "about",
+          "startMs": 80507,
+          "endMs": 80836,
+          "role": "narrator"
+        },
+        {
+          "text": "as",
+          "startMs": 80849,
+          "endMs": 80954,
+          "role": "narrator"
+        },
+        {
+          "text": "long",
+          "startMs": 80967,
+          "endMs": 81179,
+          "role": "narrator"
+        },
+        {
+          "text": "as",
+          "startMs": 81192,
+          "endMs": 81297,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 81310,
+          "endMs": 81376,
+          "role": "narrator"
+        },
+        {
+          "text": "forearm",
+          "startMs": 81389,
+          "endMs": 81930,
+          "role": "narrator"
+        },
+        {
+          "text": "pale",
+          "startMs": 82180,
+          "endMs": 82548,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 82561,
+          "endMs": 82681,
+          "role": "narrator"
+        },
+        {
+          "text": "smooth",
+          "startMs": 82694,
+          "endMs": 83181,
+          "role": "narrator"
+        },
+        {
+          "text": "with",
+          "startMs": 83418,
+          "endMs": 83563,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 83577,
+          "endMs": 83642,
+          "role": "narrator"
+        },
+        {
+          "text": "little",
+          "startMs": 83656,
+          "endMs": 83998,
+          "role": "narrator"
+        },
+        {
+          "text": "glass",
+          "startMs": 84011,
+          "endMs": 84420,
+          "role": "narrator"
+        },
+        {
+          "text": "at",
+          "startMs": 84433,
+          "endMs": 84538,
+          "role": "narrator"
+        },
+        {
+          "text": "each",
+          "startMs": 84551,
+          "endMs": 84814,
+          "role": "narrator"
+        },
+        {
+          "text": "end",
+          "startMs": 84828,
+          "endMs": 85197,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 86106,
+          "endMs": 86237,
+          "role": "narrator"
+        },
+        {
+          "text": "broker",
+          "startMs": 86251,
+          "endMs": 86633,
+          "role": "narrator"
+        },
+        {
+          "text": "cried",
+          "startMs": 86646,
+          "endMs": 87015,
+          "role": "narrator"
+        },
+        {
+          "text": "that",
+          "startMs": 87028,
+          "endMs": 87173,
+          "role": "narrator"
+        },
+        {
+          "text": "it",
+          "startMs": 87186,
+          "endMs": 87279,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 87292,
+          "endMs": 87437,
+          "role": "narrator"
+        },
+        {
+          "text": "for",
+          "startMs": 87450,
+          "endMs": 87568,
+          "role": "narrator"
+        },
+        {
+          "text": "sale",
+          "startMs": 87582,
+          "endMs": 88096,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 88359,
+          "endMs": 88477,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 88491,
+          "endMs": 88635,
+          "role": "narrator"
+        },
+        {
+          "text": "asked",
+          "startMs": 88648,
+          "endMs": 89005,
+          "role": "narrator"
+        },
+        {
+          "text": "thirty",
+          "startMs": 89018,
+          "endMs": 89399,
+          "role": "narrator"
+        },
+        {
+          "text": "thousand",
+          "startMs": 89413,
+          "endMs": 89861,
+          "role": "narrator"
+        },
+        {
+          "text": "gold",
+          "startMs": 89874,
+          "endMs": 90243,
+          "role": "narrator"
+        },
+        {
+          "text": "pieces",
+          "startMs": 90257,
+          "endMs": 90704,
+          "role": "narrator"
+        },
+        {
+          "text": "for",
+          "startMs": 90717,
+          "endMs": 90875,
+          "role": "narrator"
+        },
+        {
+          "text": "it",
+          "startMs": 90888,
+          "endMs": 91218,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "Prince Ali thought, “Surely this man is joking. Who would pay so much for a little pipe of ivory?”",
+      "startChar": 1294,
+      "endChar": 1390,
+      "startMs": 92231,
+      "endMs": 99666,
+      "words": [
+        {
+          "text": "Prince",
+          "startMs": 92231,
+          "endMs": 92590,
+          "role": "narrator"
+        },
+        {
+          "text": "Ali",
+          "startMs": 92604,
+          "endMs": 92935,
+          "role": "narrator"
+        },
+        {
+          "text": "thought",
+          "startMs": 92949,
+          "endMs": 93440,
+          "role": "narrator"
+        },
+        {
+          "text": "Surely",
+          "startMs": 94460,
+          "endMs": 94870,
+          "role": "prince"
+        },
+        {
+          "text": "this",
+          "startMs": 94883,
+          "endMs": 95095,
+          "role": "prince"
+        },
+        {
+          "text": "man",
+          "startMs": 95108,
+          "endMs": 95425,
+          "role": "prince"
+        },
+        {
+          "text": "is",
+          "startMs": 95438,
+          "endMs": 95583,
+          "role": "prince"
+        },
+        {
+          "text": "joking",
+          "startMs": 95596,
+          "endMs": 96163,
+          "role": "prince"
+        },
+        {
+          "text": "Who",
+          "startMs": 97078,
+          "endMs": 97236,
+          "role": "prince"
+        },
+        {
+          "text": "would",
+          "startMs": 97249,
+          "endMs": 97434,
+          "role": "prince"
+        },
+        {
+          "text": "pay",
+          "startMs": 97447,
+          "endMs": 97646,
+          "role": "prince"
+        },
+        {
+          "text": "so",
+          "startMs": 97659,
+          "endMs": 97976,
+          "role": "prince"
+        },
+        {
+          "text": "much",
+          "startMs": 97989,
+          "endMs": 98253,
+          "role": "prince"
+        },
+        {
+          "text": "for",
+          "startMs": 98266,
+          "endMs": 98411,
+          "role": "prince"
+        },
+        {
+          "text": "a",
+          "startMs": 98424,
+          "endMs": 98478,
+          "role": "prince"
+        },
+        {
+          "text": "little",
+          "startMs": 98491,
+          "endMs": 98808,
+          "role": "prince"
+        },
+        {
+          "text": "pipe",
+          "startMs": 98821,
+          "endMs": 99072,
+          "role": "prince"
+        },
+        {
+          "text": "of",
+          "startMs": 99085,
+          "endMs": 99190,
+          "role": "prince"
+        },
+        {
+          "text": "ivory",
+          "startMs": 99203,
+          "endMs": 99666,
+          "role": "prince"
+        }
+      ]
+    },
+    {
+      "text": "He asked a shopkeeper he had met, “Is that broker unwell? He wants a fortune for a plain tube.”",
+      "startChar": 1391,
+      "endChar": 1484,
+      "startMs": 100699,
+      "endMs": 108245,
+      "words": [
+        {
+          "text": "He",
+          "startMs": 100699,
+          "endMs": 100884,
+          "role": "narrator"
+        },
+        {
+          "text": "asked",
+          "startMs": 100898,
+          "endMs": 101228,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 101243,
+          "endMs": 101295,
+          "role": "narrator"
+        },
+        {
+          "text": "shopkeeper",
+          "startMs": 101308,
+          "endMs": 101945,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 101958,
+          "endMs": 102130,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 102143,
+          "endMs": 102302,
+          "role": "narrator"
+        },
+        {
+          "text": "met",
+          "startMs": 102315,
+          "endMs": 102792,
+          "role": "narrator"
+        },
+        {
+          "text": "Is",
+          "startMs": 103816,
+          "endMs": 103975,
+          "role": "shopkeeper"
+        },
+        {
+          "text": "that",
+          "startMs": 103988,
+          "endMs": 104187,
+          "role": "shopkeeper"
+        },
+        {
+          "text": "broker",
+          "startMs": 104200,
+          "endMs": 104569,
+          "role": "shopkeeper"
+        },
+        {
+          "text": "unwell",
+          "startMs": 104583,
+          "endMs": 105151,
+          "role": "shopkeeper"
+        },
+        {
+          "text": "He",
+          "startMs": 106079,
+          "endMs": 106250,
+          "role": "shopkeeper"
+        },
+        {
+          "text": "wants",
+          "startMs": 106263,
+          "endMs": 106514,
+          "role": "shopkeeper"
+        },
+        {
+          "text": "a",
+          "startMs": 106527,
+          "endMs": 106594,
+          "role": "shopkeeper"
+        },
+        {
+          "text": "fortune",
+          "startMs": 106607,
+          "endMs": 107162,
+          "role": "shopkeeper"
+        },
+        {
+          "text": "for",
+          "startMs": 107175,
+          "endMs": 107321,
+          "role": "shopkeeper"
+        },
+        {
+          "text": "a",
+          "startMs": 107334,
+          "endMs": 107400,
+          "role": "shopkeeper"
+        },
+        {
+          "text": "plain",
+          "startMs": 107413,
+          "endMs": 107782,
+          "role": "shopkeeper"
+        },
+        {
+          "text": "tube",
+          "startMs": 107795,
+          "endMs": 108245,
+          "role": "shopkeeper"
+        }
+      ]
+    },
+    {
+      "text": "The shopkeeper shook his head. “Until yesterday he was as wise as any broker here. If he asks thirty thousand for that ivory tube, it may be worth as much, or more. Sit in my shop and wait. We shall hear what he says.”",
+      "startChar": 1485,
+      "endChar": 1701,
+      "startMs": 109263,
+      "endMs": 125441,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 109263,
+          "endMs": 109396,
+          "role": "narrator"
+        },
+        {
+          "text": "shopkeeper",
+          "startMs": 109409,
+          "endMs": 110059,
+          "role": "narrator"
+        },
+        {
+          "text": "shook",
+          "startMs": 110072,
+          "endMs": 110377,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 110391,
+          "endMs": 110536,
+          "role": "narrator"
+        },
+        {
+          "text": "head",
+          "startMs": 110549,
+          "endMs": 110974,
+          "role": "narrator"
+        },
+        {
+          "text": "Until",
+          "startMs": 111996,
+          "endMs": 112366,
+          "role": "shopkeeper"
+        },
+        {
+          "text": "yesterday",
+          "startMs": 112379,
+          "endMs": 112852,
+          "role": "shopkeeper"
+        },
+        {
+          "text": "he",
+          "startMs": 112866,
+          "endMs": 113011,
+          "role": "shopkeeper"
+        },
+        {
+          "text": "was",
+          "startMs": 113024,
+          "endMs": 113182,
+          "role": "shopkeeper"
+        },
+        {
+          "text": "as",
+          "startMs": 113196,
+          "endMs": 113301,
+          "role": "shopkeeper"
+        },
+        {
+          "text": "wise",
+          "startMs": 113314,
+          "endMs": 113696,
+          "role": "shopkeeper"
+        },
+        {
+          "text": "as",
+          "startMs": 113710,
+          "endMs": 113815,
+          "role": "shopkeeper"
+        },
+        {
+          "text": "any",
+          "startMs": 113828,
+          "endMs": 114039,
+          "role": "shopkeeper"
+        },
+        {
+          "text": "broker",
+          "startMs": 114052,
+          "endMs": 114421,
+          "role": "shopkeeper"
+        },
+        {
+          "text": "here",
+          "startMs": 114434,
+          "endMs": 114909,
+          "role": "shopkeeper"
+        },
+        {
+          "text": "If",
+          "startMs": 115821,
+          "endMs": 116005,
+          "role": "shopkeeper"
+        },
+        {
+          "text": "he",
+          "startMs": 116018,
+          "endMs": 116177,
+          "role": "shopkeeper"
+        },
+        {
+          "text": "asks",
+          "startMs": 116190,
+          "endMs": 116558,
+          "role": "shopkeeper"
+        },
+        {
+          "text": "thirty",
+          "startMs": 116572,
+          "endMs": 116915,
+          "role": "shopkeeper"
+        },
+        {
+          "text": "thousand",
+          "startMs": 116928,
+          "endMs": 117388,
+          "role": "shopkeeper"
+        },
+        {
+          "text": "for",
+          "startMs": 117402,
+          "endMs": 117480,
+          "role": "shopkeeper"
+        },
+        {
+          "text": "that",
+          "startMs": 117495,
+          "endMs": 117705,
+          "role": "shopkeeper"
+        },
+        {
+          "text": "ivory",
+          "startMs": 117718,
+          "endMs": 118100,
+          "role": "shopkeeper"
+        },
+        {
+          "text": "tube",
+          "startMs": 118113,
+          "endMs": 118482,
+          "role": "shopkeeper"
+        },
+        {
+          "text": "it",
+          "startMs": 118732,
+          "endMs": 118839,
+          "role": "shopkeeper"
+        },
+        {
+          "text": "may",
+          "startMs": 118852,
+          "endMs": 119010,
+          "role": "shopkeeper"
+        },
+        {
+          "text": "be",
+          "startMs": 119023,
+          "endMs": 119128,
+          "role": "shopkeeper"
+        },
+        {
+          "text": "worth",
+          "startMs": 119141,
+          "endMs": 119457,
+          "role": "shopkeeper"
+        },
+        {
+          "text": "as",
+          "startMs": 119471,
+          "endMs": 119577,
+          "role": "shopkeeper"
+        },
+        {
+          "text": "much",
+          "startMs": 119590,
+          "endMs": 119932,
+          "role": "shopkeeper"
+        },
+        {
+          "text": "or",
+          "startMs": 120077,
+          "endMs": 120222,
+          "role": "shopkeeper"
+        },
+        {
+          "text": "more",
+          "startMs": 120235,
+          "endMs": 120656,
+          "role": "shopkeeper"
+        },
+        {
+          "text": "Sit",
+          "startMs": 121580,
+          "endMs": 121843,
+          "role": "shopkeeper"
+        },
+        {
+          "text": "in",
+          "startMs": 121856,
+          "endMs": 121948,
+          "role": "shopkeeper"
+        },
+        {
+          "text": "my",
+          "startMs": 121961,
+          "endMs": 122133,
+          "role": "shopkeeper"
+        },
+        {
+          "text": "shop",
+          "startMs": 122146,
+          "endMs": 122449,
+          "role": "shopkeeper"
+        },
+        {
+          "text": "and",
+          "startMs": 122462,
+          "endMs": 122567,
+          "role": "shopkeeper"
+        },
+        {
+          "text": "wait",
+          "startMs": 122581,
+          "endMs": 123016,
+          "role": "shopkeeper"
+        },
+        {
+          "text": "We",
+          "startMs": 123925,
+          "endMs": 124084,
+          "role": "shopkeeper"
+        },
+        {
+          "text": "shall",
+          "startMs": 124097,
+          "endMs": 124334,
+          "role": "shopkeeper"
+        },
+        {
+          "text": "hear",
+          "startMs": 124347,
+          "endMs": 124531,
+          "role": "shopkeeper"
+        },
+        {
+          "text": "what",
+          "startMs": 124544,
+          "endMs": 124742,
+          "role": "shopkeeper"
+        },
+        {
+          "text": "he",
+          "startMs": 124756,
+          "endMs": 124914,
+          "role": "shopkeeper"
+        },
+        {
+          "text": "says",
+          "startMs": 124927,
+          "endMs": 125441,
+          "role": "shopkeeper"
+        }
+      ]
+    },
+    {
+      "text": "Prince Ali sat down on a bench in the shade. Soon the broker came along the street. The shopkeeper called to him. “People laugh at your price,” he said. “This friend of mine thinks you have lost your senses.”",
+      "startChar": 1702,
+      "endChar": 1906,
+      "startMs": 126466,
+      "endMs": 143086,
+      "words": [
+        {
+          "text": "Prince",
+          "startMs": 126466,
+          "endMs": 126809,
+          "role": "narrator"
+        },
+        {
+          "text": "Ali",
+          "startMs": 126822,
+          "endMs": 127166,
+          "role": "narrator"
+        },
+        {
+          "text": "sat",
+          "startMs": 127179,
+          "endMs": 127495,
+          "role": "narrator"
+        },
+        {
+          "text": "down",
+          "startMs": 127509,
+          "endMs": 127798,
+          "role": "narrator"
+        },
+        {
+          "text": "on",
+          "startMs": 127811,
+          "endMs": 127931,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 127944,
+          "endMs": 128010,
+          "role": "narrator"
+        },
+        {
+          "text": "bench",
+          "startMs": 128023,
+          "endMs": 128392,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 128405,
+          "endMs": 128497,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 128511,
+          "endMs": 128590,
+          "role": "narrator"
+        },
+        {
+          "text": "shade",
+          "startMs": 128603,
+          "endMs": 129104,
+          "role": "narrator"
+        },
+        {
+          "text": "Soon",
+          "startMs": 130017,
+          "endMs": 130359,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 130373,
+          "endMs": 130492,
+          "role": "narrator"
+        },
+        {
+          "text": "broker",
+          "startMs": 130505,
+          "endMs": 130953,
+          "role": "narrator"
+        },
+        {
+          "text": "came",
+          "startMs": 130967,
+          "endMs": 131243,
+          "role": "narrator"
+        },
+        {
+          "text": "along",
+          "startMs": 131257,
+          "endMs": 131520,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 131533,
+          "endMs": 131639,
+          "role": "narrator"
+        },
+        {
+          "text": "street",
+          "startMs": 131652,
+          "endMs": 132180,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 133090,
+          "endMs": 133222,
+          "role": "narrator"
+        },
+        {
+          "text": "shopkeeper",
+          "startMs": 133235,
+          "endMs": 133908,
+          "role": "narrator"
+        },
+        {
+          "text": "called",
+          "startMs": 133921,
+          "endMs": 134238,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 134251,
+          "endMs": 134369,
+          "role": "narrator"
+        },
+        {
+          "text": "him",
+          "startMs": 134383,
+          "endMs": 134791,
+          "role": "narrator"
+        },
+        {
+          "text": "People",
+          "startMs": 135825,
+          "endMs": 136197,
+          "role": "shopkeeper"
+        },
+        {
+          "text": "laugh",
+          "startMs": 136210,
+          "endMs": 136515,
+          "role": "shopkeeper"
+        },
+        {
+          "text": "at",
+          "startMs": 136529,
+          "endMs": 136622,
+          "role": "shopkeeper"
+        },
+        {
+          "text": "your",
+          "startMs": 136635,
+          "endMs": 136820,
+          "role": "shopkeeper"
+        },
+        {
+          "text": "price",
+          "startMs": 136833,
+          "endMs": 137404,
+          "role": "shopkeeper"
+        },
+        {
+          "text": "he",
+          "startMs": 138439,
+          "endMs": 138599,
+          "role": "narrator"
+        },
+        {
+          "text": "said",
+          "startMs": 138612,
+          "endMs": 139038,
+          "role": "narrator"
+        },
+        {
+          "text": "This",
+          "startMs": 140333,
+          "endMs": 140597,
+          "role": "shopkeeper"
+        },
+        {
+          "text": "friend",
+          "startMs": 140610,
+          "endMs": 140876,
+          "role": "shopkeeper"
+        },
+        {
+          "text": "of",
+          "startMs": 140889,
+          "endMs": 140981,
+          "role": "shopkeeper"
+        },
+        {
+          "text": "mine",
+          "startMs": 140994,
+          "endMs": 141285,
+          "role": "shopkeeper"
+        },
+        {
+          "text": "thinks",
+          "startMs": 141299,
+          "endMs": 141630,
+          "role": "shopkeeper"
+        },
+        {
+          "text": "you",
+          "startMs": 141643,
+          "endMs": 141762,
+          "role": "shopkeeper"
+        },
+        {
+          "text": "have",
+          "startMs": 141775,
+          "endMs": 141908,
+          "role": "shopkeeper"
+        },
+        {
+          "text": "lost",
+          "startMs": 141921,
+          "endMs": 142226,
+          "role": "shopkeeper"
+        },
+        {
+          "text": "your",
+          "startMs": 142239,
+          "endMs": 142437,
+          "role": "shopkeeper"
+        },
+        {
+          "text": "senses",
+          "startMs": 142450,
+          "endMs": 143086,
+          "role": "shopkeeper"
+        }
+      ]
+    },
+    {
+      "text": "The broker was not angry. He spoke gently. “I know the price sounds strange,” he said. “When I show you what the tube can do, you will understand. Not you alone have laughed. Many people have called me foolish, until they looked.”",
+      "startChar": 1907,
+      "endChar": 2133,
+      "startMs": 144122,
+      "endMs": 162797,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 144122,
+          "endMs": 144268,
+          "role": "narrator"
+        },
+        {
+          "text": "broker",
+          "startMs": 144281,
+          "endMs": 144717,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 144730,
+          "endMs": 144942,
+          "role": "narrator"
+        },
+        {
+          "text": "not",
+          "startMs": 144955,
+          "endMs": 145273,
+          "role": "narrator"
+        },
+        {
+          "text": "angry",
+          "startMs": 145286,
+          "endMs": 145762,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 146676,
+          "endMs": 146822,
+          "role": "narrator"
+        },
+        {
+          "text": "spoke",
+          "startMs": 146835,
+          "endMs": 147258,
+          "role": "narrator"
+        },
+        {
+          "text": "gently",
+          "startMs": 147271,
+          "endMs": 147827,
+          "role": "narrator"
+        },
+        {
+          "text": "I",
+          "startMs": 148849,
+          "endMs": 148969,
+          "role": "broker"
+        },
+        {
+          "text": "know",
+          "startMs": 148982,
+          "endMs": 149154,
+          "role": "broker"
+        },
+        {
+          "text": "the",
+          "startMs": 149167,
+          "endMs": 149286,
+          "role": "broker"
+        },
+        {
+          "text": "price",
+          "startMs": 149300,
+          "endMs": 149631,
+          "role": "broker"
+        },
+        {
+          "text": "sounds",
+          "startMs": 149645,
+          "endMs": 149977,
+          "role": "broker"
+        },
+        {
+          "text": "strange",
+          "startMs": 149990,
+          "endMs": 150600,
+          "role": "broker"
+        },
+        {
+          "text": "he",
+          "startMs": 151631,
+          "endMs": 151791,
+          "role": "narrator"
+        },
+        {
+          "text": "said",
+          "startMs": 151804,
+          "endMs": 152230,
+          "role": "narrator"
+        },
+        {
+          "text": "When",
+          "startMs": 153524,
+          "endMs": 153709,
+          "role": "broker"
+        },
+        {
+          "text": "I",
+          "startMs": 153723,
+          "endMs": 153815,
+          "role": "broker"
+        },
+        {
+          "text": "show",
+          "startMs": 153828,
+          "endMs": 154025,
+          "role": "broker"
+        },
+        {
+          "text": "you",
+          "startMs": 154038,
+          "endMs": 154158,
+          "role": "broker"
+        },
+        {
+          "text": "what",
+          "startMs": 154171,
+          "endMs": 154355,
+          "role": "broker"
+        },
+        {
+          "text": "the",
+          "startMs": 154368,
+          "endMs": 154460,
+          "role": "broker"
+        },
+        {
+          "text": "tube",
+          "startMs": 154474,
+          "endMs": 154790,
+          "role": "broker"
+        },
+        {
+          "text": "can",
+          "startMs": 154803,
+          "endMs": 155014,
+          "role": "broker"
+        },
+        {
+          "text": "do",
+          "startMs": 155027,
+          "endMs": 155344,
+          "role": "broker"
+        },
+        {
+          "text": "you",
+          "startMs": 155634,
+          "endMs": 155727,
+          "role": "broker"
+        },
+        {
+          "text": "will",
+          "startMs": 155740,
+          "endMs": 155911,
+          "role": "broker"
+        },
+        {
+          "text": "understand",
+          "startMs": 155924,
+          "endMs": 156742,
+          "role": "broker"
+        },
+        {
+          "text": "Not",
+          "startMs": 157654,
+          "endMs": 157892,
+          "role": "broker"
+        },
+        {
+          "text": "you",
+          "startMs": 157905,
+          "endMs": 158037,
+          "role": "broker"
+        },
+        {
+          "text": "alone",
+          "startMs": 158050,
+          "endMs": 158354,
+          "role": "broker"
+        },
+        {
+          "text": "have",
+          "startMs": 158367,
+          "endMs": 158551,
+          "role": "broker"
+        },
+        {
+          "text": "laughed",
+          "startMs": 158564,
+          "endMs": 159105,
+          "role": "broker"
+        },
+        {
+          "text": "Many",
+          "startMs": 160014,
+          "endMs": 160331,
+          "role": "broker"
+        },
+        {
+          "text": "people",
+          "startMs": 160344,
+          "endMs": 160634,
+          "role": "broker"
+        },
+        {
+          "text": "have",
+          "startMs": 160647,
+          "endMs": 160780,
+          "role": "broker"
+        },
+        {
+          "text": "called",
+          "startMs": 160793,
+          "endMs": 161056,
+          "role": "broker"
+        },
+        {
+          "text": "me",
+          "startMs": 161069,
+          "endMs": 161188,
+          "role": "broker"
+        },
+        {
+          "text": "foolish",
+          "startMs": 161202,
+          "endMs": 161703,
+          "role": "broker"
+        },
+        {
+          "text": "until",
+          "startMs": 161900,
+          "endMs": 162190,
+          "role": "broker"
+        },
+        {
+          "text": "they",
+          "startMs": 162204,
+          "endMs": 162322,
+          "role": "broker"
+        },
+        {
+          "text": "looked",
+          "startMs": 162335,
+          "endMs": 162797,
+          "role": "broker"
+        }
+      ]
+    },
+    {
+      "text": "He handed the ivory tube to Prince Ali. “Look well,” he said. “There is a piece of glass at each end. If you put one end to your eye and wish to see something, you will see it as if it stood close beside you, even if it is many miles away.”",
+      "startChar": 2134,
+      "endChar": 2370,
+      "startMs": 163819,
+      "endMs": 181371,
+      "words": [
+        {
+          "text": "He",
+          "startMs": 163819,
+          "endMs": 163991,
+          "role": "narrator"
+        },
+        {
+          "text": "handed",
+          "startMs": 164004,
+          "endMs": 164401,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 164414,
+          "endMs": 164560,
+          "role": "narrator"
+        },
+        {
+          "text": "ivory",
+          "startMs": 164573,
+          "endMs": 164997,
+          "role": "narrator"
+        },
+        {
+          "text": "tube",
+          "startMs": 165010,
+          "endMs": 165368,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 165381,
+          "endMs": 165513,
+          "role": "narrator"
+        },
+        {
+          "text": "Prince",
+          "startMs": 165527,
+          "endMs": 165884,
+          "role": "narrator"
+        },
+        {
+          "text": "Ali",
+          "startMs": 165897,
+          "endMs": 166400,
+          "role": "narrator"
+        },
+        {
+          "text": "Look",
+          "startMs": 167417,
+          "endMs": 167670,
+          "role": "prince"
+        },
+        {
+          "text": "well",
+          "startMs": 167683,
+          "endMs": 168096,
+          "role": "prince"
+        },
+        {
+          "text": "he",
+          "startMs": 169311,
+          "endMs": 169471,
+          "role": "narrator"
+        },
+        {
+          "text": "said",
+          "startMs": 169484,
+          "endMs": 169910,
+          "role": "narrator"
+        },
+        {
+          "text": "There",
+          "startMs": 171204,
+          "endMs": 171363,
+          "role": "prince"
+        },
+        {
+          "text": "is",
+          "startMs": 171376,
+          "endMs": 171508,
+          "role": "prince"
+        },
+        {
+          "text": "a",
+          "startMs": 171521,
+          "endMs": 171600,
+          "role": "prince"
+        },
+        {
+          "text": "piece",
+          "startMs": 171613,
+          "endMs": 171903,
+          "role": "prince"
+        },
+        {
+          "text": "of",
+          "startMs": 171917,
+          "endMs": 172035,
+          "role": "prince"
+        },
+        {
+          "text": "glass",
+          "startMs": 172048,
+          "endMs": 172431,
+          "role": "prince"
+        },
+        {
+          "text": "at",
+          "startMs": 172444,
+          "endMs": 172589,
+          "role": "prince"
+        },
+        {
+          "text": "each",
+          "startMs": 172602,
+          "endMs": 172839,
+          "role": "prince"
+        },
+        {
+          "text": "end",
+          "startMs": 172852,
+          "endMs": 173234,
+          "role": "prince"
+        },
+        {
+          "text": "If",
+          "startMs": 174147,
+          "endMs": 174279,
+          "role": "prince"
+        },
+        {
+          "text": "you",
+          "startMs": 174292,
+          "endMs": 174397,
+          "role": "prince"
+        },
+        {
+          "text": "put",
+          "startMs": 174410,
+          "endMs": 174582,
+          "role": "prince"
+        },
+        {
+          "text": "one",
+          "startMs": 174595,
+          "endMs": 174898,
+          "role": "prince"
+        },
+        {
+          "text": "end",
+          "startMs": 174911,
+          "endMs": 175083,
+          "role": "prince"
+        },
+        {
+          "text": "to",
+          "startMs": 175096,
+          "endMs": 175162,
+          "role": "prince"
+        },
+        {
+          "text": "your",
+          "startMs": 175175,
+          "endMs": 175412,
+          "role": "prince"
+        },
+        {
+          "text": "eye",
+          "startMs": 175425,
+          "endMs": 175597,
+          "role": "prince"
+        },
+        {
+          "text": "and",
+          "startMs": 175611,
+          "endMs": 175716,
+          "role": "prince"
+        },
+        {
+          "text": "wish",
+          "startMs": 175729,
+          "endMs": 175939,
+          "role": "prince"
+        },
+        {
+          "text": "to",
+          "startMs": 175954,
+          "endMs": 176046,
+          "role": "prince"
+        },
+        {
+          "text": "see",
+          "startMs": 176059,
+          "endMs": 176283,
+          "role": "prince"
+        },
+        {
+          "text": "something",
+          "startMs": 176296,
+          "endMs": 176784,
+          "role": "prince"
+        },
+        {
+          "text": "you",
+          "startMs": 176995,
+          "endMs": 177100,
+          "role": "prince"
+        },
+        {
+          "text": "will",
+          "startMs": 177114,
+          "endMs": 177271,
+          "role": "prince"
+        },
+        {
+          "text": "see",
+          "startMs": 177285,
+          "endMs": 177522,
+          "role": "prince"
+        },
+        {
+          "text": "it",
+          "startMs": 177536,
+          "endMs": 177667,
+          "role": "prince"
+        },
+        {
+          "text": "as",
+          "startMs": 177680,
+          "endMs": 177786,
+          "role": "prince"
+        },
+        {
+          "text": "if",
+          "startMs": 177799,
+          "endMs": 177943,
+          "role": "prince"
+        },
+        {
+          "text": "it",
+          "startMs": 177957,
+          "endMs": 178063,
+          "role": "prince"
+        },
+        {
+          "text": "stood",
+          "startMs": 178076,
+          "endMs": 178339,
+          "role": "prince"
+        },
+        {
+          "text": "close",
+          "startMs": 178352,
+          "endMs": 178695,
+          "role": "prince"
+        },
+        {
+          "text": "beside",
+          "startMs": 178709,
+          "endMs": 179144,
+          "role": "prince"
+        },
+        {
+          "text": "you",
+          "startMs": 179157,
+          "endMs": 179354,
+          "role": "prince"
+        },
+        {
+          "text": "even",
+          "startMs": 179553,
+          "endMs": 179790,
+          "role": "prince"
+        },
+        {
+          "text": "if",
+          "startMs": 179803,
+          "endMs": 179934,
+          "role": "prince"
+        },
+        {
+          "text": "it",
+          "startMs": 179947,
+          "endMs": 180041,
+          "role": "prince"
+        },
+        {
+          "text": "is",
+          "startMs": 180054,
+          "endMs": 180185,
+          "role": "prince"
+        },
+        {
+          "text": "many",
+          "startMs": 180198,
+          "endMs": 180488,
+          "role": "prince"
+        },
+        {
+          "text": "miles",
+          "startMs": 180501,
+          "endMs": 180897,
+          "role": "prince"
+        },
+        {
+          "text": "away",
+          "startMs": 180910,
+          "endMs": 181371,
+          "role": "prince"
+        }
+      ]
+    },
+    {
+      "text": "Prince Ali did not believe him yet. “I must try it,” he said. “A wonder like that is hard to trust until I see it myself.”",
+      "startChar": 2371,
+      "endChar": 2489,
+      "startMs": 182411,
+      "endMs": 192915,
+      "words": [
+        {
+          "text": "Prince",
+          "startMs": 182411,
+          "endMs": 182768,
+          "role": "narrator"
+        },
+        {
+          "text": "Ali",
+          "startMs": 182782,
+          "endMs": 183112,
+          "role": "narrator"
+        },
+        {
+          "text": "did",
+          "startMs": 183127,
+          "endMs": 183312,
+          "role": "narrator"
+        },
+        {
+          "text": "not",
+          "startMs": 183325,
+          "endMs": 183630,
+          "role": "narrator"
+        },
+        {
+          "text": "believe",
+          "startMs": 183643,
+          "endMs": 184014,
+          "role": "narrator"
+        },
+        {
+          "text": "him",
+          "startMs": 184027,
+          "endMs": 184186,
+          "role": "narrator"
+        },
+        {
+          "text": "yet",
+          "startMs": 184199,
+          "endMs": 184637,
+          "role": "narrator"
+        },
+        {
+          "text": "I",
+          "startMs": 185673,
+          "endMs": 185793,
+          "role": "prince"
+        },
+        {
+          "text": "must",
+          "startMs": 185807,
+          "endMs": 186059,
+          "role": "prince"
+        },
+        {
+          "text": "try",
+          "startMs": 186073,
+          "endMs": 186338,
+          "role": "prince"
+        },
+        {
+          "text": "it",
+          "startMs": 186352,
+          "endMs": 186618,
+          "role": "prince"
+        },
+        {
+          "text": "he",
+          "startMs": 187663,
+          "endMs": 187823,
+          "role": "narrator"
+        },
+        {
+          "text": "said",
+          "startMs": 187836,
+          "endMs": 188262,
+          "role": "narrator"
+        },
+        {
+          "text": "A",
+          "startMs": 189557,
+          "endMs": 189662,
+          "role": "prince"
+        },
+        {
+          "text": "wonder",
+          "startMs": 189676,
+          "endMs": 190006,
+          "role": "prince"
+        },
+        {
+          "text": "like",
+          "startMs": 190020,
+          "endMs": 190244,
+          "role": "prince"
+        },
+        {
+          "text": "that",
+          "startMs": 190258,
+          "endMs": 190456,
+          "role": "prince"
+        },
+        {
+          "text": "is",
+          "startMs": 190469,
+          "endMs": 190588,
+          "role": "prince"
+        },
+        {
+          "text": "hard",
+          "startMs": 190602,
+          "endMs": 190866,
+          "role": "prince"
+        },
+        {
+          "text": "to",
+          "startMs": 190879,
+          "endMs": 190972,
+          "role": "prince"
+        },
+        {
+          "text": "trust",
+          "startMs": 190985,
+          "endMs": 191341,
+          "role": "prince"
+        },
+        {
+          "text": "until",
+          "startMs": 191356,
+          "endMs": 191633,
+          "role": "prince"
+        },
+        {
+          "text": "I",
+          "startMs": 191646,
+          "endMs": 191779,
+          "role": "prince"
+        },
+        {
+          "text": "see",
+          "startMs": 191792,
+          "endMs": 192095,
+          "role": "prince"
+        },
+        {
+          "text": "it",
+          "startMs": 192109,
+          "endMs": 192228,
+          "role": "prince"
+        },
+        {
+          "text": "myself",
+          "startMs": 192241,
+          "endMs": 192915,
+          "role": "prince"
+        }
+      ]
+    },
+    {
+      "text": "The broker showed him how to hold the tube. Prince Ali lifted it to his eye and silently wished to see his father. At once he saw the Sultan, healthy and well, sitting on his throne and listening to the people of his land. Then Prince Ali wished to see the Princess Nur al-Nihar. Straightway he saw her too, sitting at home, talking and laughing, with her attendants around her.",
+      "startChar": 2490,
+      "endChar": 2868,
+      "startMs": 193946,
+      "endMs": 219786,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 193946,
+          "endMs": 194078,
+          "role": "narrator"
+        },
+        {
+          "text": "broker",
+          "startMs": 194091,
+          "endMs": 194513,
+          "role": "narrator"
+        },
+        {
+          "text": "showed",
+          "startMs": 194526,
+          "endMs": 194816,
+          "role": "narrator"
+        },
+        {
+          "text": "him",
+          "startMs": 194829,
+          "endMs": 194960,
+          "role": "narrator"
+        },
+        {
+          "text": "how",
+          "startMs": 194973,
+          "endMs": 195197,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 195210,
+          "endMs": 195355,
+          "role": "narrator"
+        },
+        {
+          "text": "hold",
+          "startMs": 195368,
+          "endMs": 195711,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 195724,
+          "endMs": 195817,
+          "role": "narrator"
+        },
+        {
+          "text": "tube",
+          "startMs": 195830,
+          "endMs": 196290,
+          "role": "narrator"
+        },
+        {
+          "text": "Prince",
+          "startMs": 197202,
+          "endMs": 197557,
+          "role": "narrator"
+        },
+        {
+          "text": "Ali",
+          "startMs": 197570,
+          "endMs": 197833,
+          "role": "narrator"
+        },
+        {
+          "text": "lifted",
+          "startMs": 197847,
+          "endMs": 198282,
+          "role": "narrator"
+        },
+        {
+          "text": "it",
+          "startMs": 198295,
+          "endMs": 198413,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 198426,
+          "endMs": 198505,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 198519,
+          "endMs": 198716,
+          "role": "narrator"
+        },
+        {
+          "text": "eye",
+          "startMs": 198729,
+          "endMs": 198861,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 198874,
+          "endMs": 199005,
+          "role": "narrator"
+        },
+        {
+          "text": "silently",
+          "startMs": 199019,
+          "endMs": 199612,
+          "role": "narrator"
+        },
+        {
+          "text": "wished",
+          "startMs": 199625,
+          "endMs": 199993,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 200006,
+          "endMs": 200112,
+          "role": "narrator"
+        },
+        {
+          "text": "see",
+          "startMs": 200125,
+          "endMs": 200348,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 200362,
+          "endMs": 200533,
+          "role": "narrator"
+        },
+        {
+          "text": "father",
+          "startMs": 200546,
+          "endMs": 201086,
+          "role": "narrator"
+        },
+        {
+          "text": "At",
+          "startMs": 201995,
+          "endMs": 202219,
+          "role": "narrator"
+        },
+        {
+          "text": "once",
+          "startMs": 202232,
+          "endMs": 202561,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 202574,
+          "endMs": 202706,
+          "role": "narrator"
+        },
+        {
+          "text": "saw",
+          "startMs": 202719,
+          "endMs": 202956,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 202969,
+          "endMs": 203101,
+          "role": "narrator"
+        },
+        {
+          "text": "Sultan",
+          "startMs": 203115,
+          "endMs": 203694,
+          "role": "narrator"
+        },
+        {
+          "text": "healthy",
+          "startMs": 203930,
+          "endMs": 204326,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 204339,
+          "endMs": 204458,
+          "role": "narrator"
+        },
+        {
+          "text": "well",
+          "startMs": 204471,
+          "endMs": 204852,
+          "role": "narrator"
+        },
+        {
+          "text": "sitting",
+          "startMs": 205155,
+          "endMs": 205577,
+          "role": "narrator"
+        },
+        {
+          "text": "on",
+          "startMs": 205590,
+          "endMs": 205696,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 205709,
+          "endMs": 205880,
+          "role": "narrator"
+        },
+        {
+          "text": "throne",
+          "startMs": 205893,
+          "endMs": 206275,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 206288,
+          "endMs": 206406,
+          "role": "narrator"
+        },
+        {
+          "text": "listening",
+          "startMs": 206419,
+          "endMs": 206894,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 206907,
+          "endMs": 207026,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 207039,
+          "endMs": 207170,
+          "role": "narrator"
+        },
+        {
+          "text": "people",
+          "startMs": 207183,
+          "endMs": 207631,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 207644,
+          "endMs": 207736,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 207749,
+          "endMs": 207934,
+          "role": "narrator"
+        },
+        {
+          "text": "land",
+          "startMs": 207948,
+          "endMs": 208434,
+          "role": "narrator"
+        },
+        {
+          "text": "Then",
+          "startMs": 209343,
+          "endMs": 209593,
+          "role": "narrator"
+        },
+        {
+          "text": "Prince",
+          "startMs": 209607,
+          "endMs": 209975,
+          "role": "narrator"
+        },
+        {
+          "text": "Ali",
+          "startMs": 209988,
+          "endMs": 210330,
+          "role": "narrator"
+        },
+        {
+          "text": "wished",
+          "startMs": 210344,
+          "endMs": 210700,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 210713,
+          "endMs": 210805,
+          "role": "narrator"
+        },
+        {
+          "text": "see",
+          "startMs": 210818,
+          "endMs": 211015,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 211029,
+          "endMs": 211147,
+          "role": "narrator"
+        },
+        {
+          "text": "Princess",
+          "startMs": 211160,
+          "endMs": 211727,
+          "role": "narrator"
+        },
+        {
+          "text": "Nur",
+          "startMs": 211740,
+          "endMs": 211911,
+          "role": "narrator"
+        },
+        {
+          "text": "al-Nihar",
+          "startMs": 211924,
+          "endMs": 212530,
+          "role": "narrator"
+        },
+        {
+          "text": "Straightway",
+          "startMs": 213452,
+          "endMs": 214111,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 214124,
+          "endMs": 214295,
+          "role": "narrator"
+        },
+        {
+          "text": "saw",
+          "startMs": 214308,
+          "endMs": 214545,
+          "role": "narrator"
+        },
+        {
+          "text": "her",
+          "startMs": 214558,
+          "endMs": 214755,
+          "role": "narrator"
+        },
+        {
+          "text": "too",
+          "startMs": 214768,
+          "endMs": 215163,
+          "role": "narrator"
+        },
+        {
+          "text": "sitting",
+          "startMs": 215454,
+          "endMs": 215875,
+          "role": "narrator"
+        },
+        {
+          "text": "at",
+          "startMs": 215888,
+          "endMs": 215967,
+          "role": "narrator"
+        },
+        {
+          "text": "home",
+          "startMs": 215980,
+          "endMs": 216414,
+          "role": "narrator"
+        },
+        {
+          "text": "talking",
+          "startMs": 216691,
+          "endMs": 217139,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 217152,
+          "endMs": 217244,
+          "role": "narrator"
+        },
+        {
+          "text": "laughing",
+          "startMs": 217257,
+          "endMs": 217850,
+          "role": "narrator"
+        },
+        {
+          "text": "with",
+          "startMs": 218114,
+          "endMs": 218245,
+          "role": "narrator"
+        },
+        {
+          "text": "her",
+          "startMs": 218258,
+          "endMs": 218416,
+          "role": "narrator"
+        },
+        {
+          "text": "attendants",
+          "startMs": 218429,
+          "endMs": 219022,
+          "role": "narrator"
+        },
+        {
+          "text": "around",
+          "startMs": 219036,
+          "endMs": 219404,
+          "role": "narrator"
+        },
+        {
+          "text": "her",
+          "startMs": 219417,
+          "endMs": 219786,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "The Prince was astonished. He lowered the tube, then looked again, and the faraway rooms came close, clear and bright. He could see the Sultan’s kind face and the Princess’s smile as if they stood in the shop beside him. “If I searched the world for ten years,” he said to himself, “I should never find a wonder like this.”",
+      "startChar": 2869,
+      "endChar": 3188,
+      "startMs": 220824,
+      "endMs": 244320,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 220824,
+          "endMs": 220969,
+          "role": "narrator"
+        },
+        {
+          "text": "Prince",
+          "startMs": 220982,
+          "endMs": 221351,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 221365,
+          "endMs": 221509,
+          "role": "narrator"
+        },
+        {
+          "text": "astonished",
+          "startMs": 221523,
+          "endMs": 222287,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 223198,
+          "endMs": 223357,
+          "role": "narrator"
+        },
+        {
+          "text": "lowered",
+          "startMs": 223370,
+          "endMs": 223726,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 223739,
+          "endMs": 223844,
+          "role": "narrator"
+        },
+        {
+          "text": "tube",
+          "startMs": 223857,
+          "endMs": 224305,
+          "role": "narrator"
+        },
+        {
+          "text": "then",
+          "startMs": 224503,
+          "endMs": 224688,
+          "role": "narrator"
+        },
+        {
+          "text": "looked",
+          "startMs": 224701,
+          "endMs": 224991,
+          "role": "narrator"
+        },
+        {
+          "text": "again",
+          "startMs": 225004,
+          "endMs": 225439,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 225676,
+          "endMs": 225821,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 225834,
+          "endMs": 225926,
+          "role": "narrator"
+        },
+        {
+          "text": "faraway",
+          "startMs": 225939,
+          "endMs": 226466,
+          "role": "narrator"
+        },
+        {
+          "text": "rooms",
+          "startMs": 226480,
+          "endMs": 226875,
+          "role": "narrator"
+        },
+        {
+          "text": "came",
+          "startMs": 226888,
+          "endMs": 227217,
+          "role": "narrator"
+        },
+        {
+          "text": "close",
+          "startMs": 227231,
+          "endMs": 227745,
+          "role": "narrator"
+        },
+        {
+          "text": "clear",
+          "startMs": 227889,
+          "endMs": 228298,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 228390,
+          "endMs": 228509,
+          "role": "narrator"
+        },
+        {
+          "text": "bright",
+          "startMs": 228522,
+          "endMs": 229115,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 230037,
+          "endMs": 230221,
+          "role": "narrator"
+        },
+        {
+          "text": "could",
+          "startMs": 230235,
+          "endMs": 230433,
+          "role": "narrator"
+        },
+        {
+          "text": "see",
+          "startMs": 230446,
+          "endMs": 230670,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 230683,
+          "endMs": 230801,
+          "role": "narrator"
+        },
+        {
+          "text": "Sultan’s",
+          "startMs": 230814,
+          "endMs": 231355,
+          "role": "narrator"
+        },
+        {
+          "text": "kind",
+          "startMs": 231368,
+          "endMs": 231684,
+          "role": "narrator"
+        },
+        {
+          "text": "face",
+          "startMs": 231697,
+          "endMs": 232159,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 232172,
+          "endMs": 232251,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 232264,
+          "endMs": 232356,
+          "role": "narrator"
+        },
+        {
+          "text": "Princess’s",
+          "startMs": 232369,
+          "endMs": 232988,
+          "role": "narrator"
+        },
+        {
+          "text": "smile",
+          "startMs": 233002,
+          "endMs": 233437,
+          "role": "narrator"
+        },
+        {
+          "text": "as",
+          "startMs": 233450,
+          "endMs": 233582,
+          "role": "narrator"
+        },
+        {
+          "text": "if",
+          "startMs": 233595,
+          "endMs": 233753,
+          "role": "narrator"
+        },
+        {
+          "text": "they",
+          "startMs": 233766,
+          "endMs": 233897,
+          "role": "narrator"
+        },
+        {
+          "text": "stood",
+          "startMs": 233911,
+          "endMs": 234267,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 234280,
+          "endMs": 234372,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 234385,
+          "endMs": 234451,
+          "role": "narrator"
+        },
+        {
+          "text": "shop",
+          "startMs": 234464,
+          "endMs": 234847,
+          "role": "narrator"
+        },
+        {
+          "text": "beside",
+          "startMs": 234860,
+          "endMs": 235307,
+          "role": "narrator"
+        },
+        {
+          "text": "him",
+          "startMs": 235320,
+          "endMs": 235624,
+          "role": "narrator"
+        },
+        {
+          "text": "If",
+          "startMs": 236639,
+          "endMs": 236838,
+          "role": "prince"
+        },
+        {
+          "text": "I",
+          "startMs": 236851,
+          "endMs": 236970,
+          "role": "prince"
+        },
+        {
+          "text": "searched",
+          "startMs": 236983,
+          "endMs": 237368,
+          "role": "prince"
+        },
+        {
+          "text": "the",
+          "startMs": 237381,
+          "endMs": 237460,
+          "role": "prince"
+        },
+        {
+          "text": "world",
+          "startMs": 237473,
+          "endMs": 237871,
+          "role": "prince"
+        },
+        {
+          "text": "for",
+          "startMs": 237884,
+          "endMs": 237990,
+          "role": "prince"
+        },
+        {
+          "text": "ten",
+          "startMs": 238003,
+          "endMs": 238321,
+          "role": "prince"
+        },
+        {
+          "text": "years",
+          "startMs": 238334,
+          "endMs": 238904,
+          "role": "prince"
+        },
+        {
+          "text": "he",
+          "startMs": 239925,
+          "endMs": 240071,
+          "role": "narrator"
+        },
+        {
+          "text": "said",
+          "startMs": 240085,
+          "endMs": 240350,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 240363,
+          "endMs": 240456,
+          "role": "narrator"
+        },
+        {
+          "text": "himself",
+          "startMs": 240470,
+          "endMs": 241200,
+          "role": "narrator"
+        },
+        {
+          "text": "I",
+          "startMs": 242227,
+          "endMs": 242347,
+          "role": "prince"
+        },
+        {
+          "text": "should",
+          "startMs": 242360,
+          "endMs": 242571,
+          "role": "prince"
+        },
+        {
+          "text": "never",
+          "startMs": 242584,
+          "endMs": 242850,
+          "role": "prince"
+        },
+        {
+          "text": "find",
+          "startMs": 242863,
+          "endMs": 243234,
+          "role": "prince"
+        },
+        {
+          "text": "a",
+          "startMs": 243247,
+          "endMs": 243287,
+          "role": "prince"
+        },
+        {
+          "text": "wonder",
+          "startMs": 243300,
+          "endMs": 243618,
+          "role": "prince"
+        },
+        {
+          "text": "like",
+          "startMs": 243632,
+          "endMs": 243883,
+          "role": "prince"
+        },
+        {
+          "text": "this",
+          "startMs": 243896,
+          "endMs": 244320,
+          "role": "prince"
+        }
+      ]
+    },
+    {
+      "text": "He turned to the broker. “The tube does what you promised,” he said. “I will pay the thirty thousand gold pieces.”",
+      "startChar": 3189,
+      "endChar": 3299,
+      "startMs": 245369,
+      "endMs": 254880,
+      "words": [
+        {
+          "text": "He",
+          "startMs": 245369,
+          "endMs": 245542,
+          "role": "narrator"
+        },
+        {
+          "text": "turned",
+          "startMs": 245555,
+          "endMs": 245914,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 245927,
+          "endMs": 246020,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 246033,
+          "endMs": 246152,
+          "role": "narrator"
+        },
+        {
+          "text": "broker",
+          "startMs": 246166,
+          "endMs": 246750,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 247791,
+          "endMs": 247937,
+          "role": "broker"
+        },
+        {
+          "text": "tube",
+          "startMs": 247950,
+          "endMs": 248256,
+          "role": "broker"
+        },
+        {
+          "text": "does",
+          "startMs": 248269,
+          "endMs": 248428,
+          "role": "broker"
+        },
+        {
+          "text": "what",
+          "startMs": 248441,
+          "endMs": 248627,
+          "role": "broker"
+        },
+        {
+          "text": "you",
+          "startMs": 248640,
+          "endMs": 248786,
+          "role": "broker"
+        },
+        {
+          "text": "promised",
+          "startMs": 248799,
+          "endMs": 249370,
+          "role": "broker"
+        },
+        {
+          "text": "he",
+          "startMs": 250405,
+          "endMs": 250565,
+          "role": "narrator"
+        },
+        {
+          "text": "said",
+          "startMs": 250578,
+          "endMs": 251004,
+          "role": "narrator"
+        },
+        {
+          "text": "I",
+          "startMs": 252299,
+          "endMs": 252418,
+          "role": "broker"
+        },
+        {
+          "text": "will",
+          "startMs": 252431,
+          "endMs": 252603,
+          "role": "broker"
+        },
+        {
+          "text": "pay",
+          "startMs": 252617,
+          "endMs": 252815,
+          "role": "broker"
+        },
+        {
+          "text": "the",
+          "startMs": 252828,
+          "endMs": 252961,
+          "role": "broker"
+        },
+        {
+          "text": "thirty",
+          "startMs": 252974,
+          "endMs": 253410,
+          "role": "broker"
+        },
+        {
+          "text": "thousand",
+          "startMs": 253425,
+          "endMs": 253914,
+          "role": "broker"
+        },
+        {
+          "text": "gold",
+          "startMs": 253928,
+          "endMs": 254258,
+          "role": "broker"
+        },
+        {
+          "text": "pieces",
+          "startMs": 254272,
+          "endMs": 254880,
+          "role": "broker"
+        }
+      ]
+    },
+    {
+      "text": "The broker bowed. “My master has sworn that he will not sell it for less than forty thousand.”",
+      "startChar": 3300,
+      "endChar": 3392,
+      "startMs": 255897,
+      "endMs": 261871,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 255897,
+          "endMs": 256044,
+          "role": "narrator"
+        },
+        {
+          "text": "broker",
+          "startMs": 256057,
+          "endMs": 256456,
+          "role": "narrator"
+        },
+        {
+          "text": "bowed",
+          "startMs": 256469,
+          "endMs": 256934,
+          "role": "narrator"
+        },
+        {
+          "text": "My",
+          "startMs": 257958,
+          "endMs": 258157,
+          "role": "broker"
+        },
+        {
+          "text": "master",
+          "startMs": 258170,
+          "endMs": 258580,
+          "role": "broker"
+        },
+        {
+          "text": "has",
+          "startMs": 258593,
+          "endMs": 258791,
+          "role": "broker"
+        },
+        {
+          "text": "sworn",
+          "startMs": 258804,
+          "endMs": 259148,
+          "role": "broker"
+        },
+        {
+          "text": "that",
+          "startMs": 259162,
+          "endMs": 259293,
+          "role": "broker"
+        },
+        {
+          "text": "he",
+          "startMs": 259306,
+          "endMs": 259439,
+          "role": "broker"
+        },
+        {
+          "text": "will",
+          "startMs": 259452,
+          "endMs": 259624,
+          "role": "broker"
+        },
+        {
+          "text": "not",
+          "startMs": 259637,
+          "endMs": 259862,
+          "role": "broker"
+        },
+        {
+          "text": "sell",
+          "startMs": 259875,
+          "endMs": 260113,
+          "role": "broker"
+        },
+        {
+          "text": "it",
+          "startMs": 260126,
+          "endMs": 260219,
+          "role": "broker"
+        },
+        {
+          "text": "for",
+          "startMs": 260232,
+          "endMs": 260338,
+          "role": "broker"
+        },
+        {
+          "text": "less",
+          "startMs": 260351,
+          "endMs": 260589,
+          "role": "broker"
+        },
+        {
+          "text": "than",
+          "startMs": 260602,
+          "endMs": 260761,
+          "role": "broker"
+        },
+        {
+          "text": "forty",
+          "startMs": 260774,
+          "endMs": 261171,
+          "role": "broker"
+        },
+        {
+          "text": "thousand",
+          "startMs": 261184,
+          "endMs": 261871,
+          "role": "broker"
+        }
+      ]
+    },
+    {
+      "text": "Prince Ali saw that the broker was honest. He counted out the forty thousand gold pieces and became the owner of the ivory tube. He was glad, because he knew he had found a rare gift to carry home.",
+      "startChar": 3393,
+      "endChar": 3590,
+      "startMs": 262900,
+      "endMs": 276358,
+      "words": [
+        {
+          "text": "Prince",
+          "startMs": 262900,
+          "endMs": 263256,
+          "role": "narrator"
+        },
+        {
+          "text": "Ali",
+          "startMs": 263270,
+          "endMs": 263612,
+          "role": "narrator"
+        },
+        {
+          "text": "saw",
+          "startMs": 263625,
+          "endMs": 263889,
+          "role": "narrator"
+        },
+        {
+          "text": "that",
+          "startMs": 263902,
+          "endMs": 264073,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 264086,
+          "endMs": 264205,
+          "role": "narrator"
+        },
+        {
+          "text": "broker",
+          "startMs": 264218,
+          "endMs": 264640,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 264653,
+          "endMs": 264824,
+          "role": "narrator"
+        },
+        {
+          "text": "honest",
+          "startMs": 264837,
+          "endMs": 265351,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 266276,
+          "endMs": 266448,
+          "role": "narrator"
+        },
+        {
+          "text": "counted",
+          "startMs": 266461,
+          "endMs": 266922,
+          "role": "narrator"
+        },
+        {
+          "text": "out",
+          "startMs": 266935,
+          "endMs": 267173,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 267186,
+          "endMs": 267291,
+          "role": "narrator"
+        },
+        {
+          "text": "forty",
+          "startMs": 267305,
+          "endMs": 267766,
+          "role": "narrator"
+        },
+        {
+          "text": "thousand",
+          "startMs": 267779,
+          "endMs": 268213,
+          "role": "narrator"
+        },
+        {
+          "text": "gold",
+          "startMs": 268227,
+          "endMs": 268583,
+          "role": "narrator"
+        },
+        {
+          "text": "pieces",
+          "startMs": 268596,
+          "endMs": 269084,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 269097,
+          "endMs": 269215,
+          "role": "narrator"
+        },
+        {
+          "text": "became",
+          "startMs": 269229,
+          "endMs": 269557,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 269571,
+          "endMs": 269702,
+          "role": "narrator"
+        },
+        {
+          "text": "owner",
+          "startMs": 269716,
+          "endMs": 270045,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 270059,
+          "endMs": 270177,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 270190,
+          "endMs": 270322,
+          "role": "narrator"
+        },
+        {
+          "text": "ivory",
+          "startMs": 270335,
+          "endMs": 270704,
+          "role": "narrator"
+        },
+        {
+          "text": "tube",
+          "startMs": 270717,
+          "endMs": 271192,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 272101,
+          "endMs": 272259,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 272272,
+          "endMs": 272444,
+          "role": "narrator"
+        },
+        {
+          "text": "glad",
+          "startMs": 272457,
+          "endMs": 272931,
+          "role": "narrator"
+        },
+        {
+          "text": "because",
+          "startMs": 273169,
+          "endMs": 273485,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 273498,
+          "endMs": 273629,
+          "role": "narrator"
+        },
+        {
+          "text": "knew",
+          "startMs": 273642,
+          "endMs": 273907,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 273920,
+          "endMs": 274078,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 274091,
+          "endMs": 274236,
+          "role": "narrator"
+        },
+        {
+          "text": "found",
+          "startMs": 274249,
+          "endMs": 274605,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 274618,
+          "endMs": 274697,
+          "role": "narrator"
+        },
+        {
+          "text": "rare",
+          "startMs": 274710,
+          "endMs": 275027,
+          "role": "narrator"
+        },
+        {
+          "text": "gift",
+          "startMs": 275040,
+          "endMs": 275356,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 275369,
+          "endMs": 275488,
+          "role": "narrator"
+        },
+        {
+          "text": "carry",
+          "startMs": 275501,
+          "endMs": 275883,
+          "role": "narrator"
+        },
+        {
+          "text": "home",
+          "startMs": 275896,
+          "endMs": 276358,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "For the rest of that day he walked through Shiraz with the tube wrapped safely in cloth. When evening came, he sat by the lamp in his room, looked through the ivory once more, and saw the palace far away, quiet under the night sky. Then he put the tube beside him and slept, content.",
+      "startChar": 3591,
+      "endChar": 3874,
+      "startMs": 277370,
+      "endMs": 296499,
+      "words": [
+        {
+          "text": "For",
+          "startMs": 277370,
+          "endMs": 277541,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 277554,
+          "endMs": 277686,
+          "role": "narrator"
+        },
+        {
+          "text": "rest",
+          "startMs": 277699,
+          "endMs": 278003,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 278016,
+          "endMs": 278121,
+          "role": "narrator"
+        },
+        {
+          "text": "that",
+          "startMs": 278134,
+          "endMs": 278332,
+          "role": "narrator"
+        },
+        {
+          "text": "day",
+          "startMs": 278345,
+          "endMs": 278595,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 278608,
+          "endMs": 278767,
+          "role": "narrator"
+        },
+        {
+          "text": "walked",
+          "startMs": 278780,
+          "endMs": 279148,
+          "role": "narrator"
+        },
+        {
+          "text": "through",
+          "startMs": 279162,
+          "endMs": 279398,
+          "role": "narrator"
+        },
+        {
+          "text": "Shiraz",
+          "startMs": 279412,
+          "endMs": 280057,
+          "role": "narrator"
+        },
+        {
+          "text": "with",
+          "startMs": 280071,
+          "endMs": 280202,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 280215,
+          "endMs": 280307,
+          "role": "narrator"
+        },
+        {
+          "text": "tube",
+          "startMs": 280321,
+          "endMs": 280650,
+          "role": "narrator"
+        },
+        {
+          "text": "wrapped",
+          "startMs": 280664,
+          "endMs": 281019,
+          "role": "narrator"
+        },
+        {
+          "text": "safely",
+          "startMs": 281032,
+          "endMs": 281559,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 281573,
+          "endMs": 281744,
+          "role": "narrator"
+        },
+        {
+          "text": "cloth",
+          "startMs": 281757,
+          "endMs": 282310,
+          "role": "narrator"
+        },
+        {
+          "text": "When",
+          "startMs": 283221,
+          "endMs": 283472,
+          "role": "narrator"
+        },
+        {
+          "text": "evening",
+          "startMs": 283485,
+          "endMs": 283880,
+          "role": "narrator"
+        },
+        {
+          "text": "came",
+          "startMs": 283893,
+          "endMs": 284302,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 284578,
+          "endMs": 284697,
+          "role": "narrator"
+        },
+        {
+          "text": "sat",
+          "startMs": 284710,
+          "endMs": 285012,
+          "role": "narrator"
+        },
+        {
+          "text": "by",
+          "startMs": 285026,
+          "endMs": 285145,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 285158,
+          "endMs": 285290,
+          "role": "narrator"
+        },
+        {
+          "text": "lamp",
+          "startMs": 285303,
+          "endMs": 285605,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 285619,
+          "endMs": 285711,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 285724,
+          "endMs": 285882,
+          "role": "narrator"
+        },
+        {
+          "text": "room",
+          "startMs": 285895,
+          "endMs": 286264,
+          "role": "narrator"
+        },
+        {
+          "text": "looked",
+          "startMs": 286580,
+          "endMs": 286870,
+          "role": "narrator"
+        },
+        {
+          "text": "through",
+          "startMs": 286883,
+          "endMs": 287094,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 287107,
+          "endMs": 287265,
+          "role": "narrator"
+        },
+        {
+          "text": "ivory",
+          "startMs": 287279,
+          "endMs": 287621,
+          "role": "narrator"
+        },
+        {
+          "text": "once",
+          "startMs": 287634,
+          "endMs": 287977,
+          "role": "narrator"
+        },
+        {
+          "text": "more",
+          "startMs": 287990,
+          "endMs": 288358,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 288635,
+          "endMs": 288807,
+          "role": "narrator"
+        },
+        {
+          "text": "saw",
+          "startMs": 288820,
+          "endMs": 289070,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 289083,
+          "endMs": 289215,
+          "role": "narrator"
+        },
+        {
+          "text": "palace",
+          "startMs": 289228,
+          "endMs": 289676,
+          "role": "narrator"
+        },
+        {
+          "text": "far",
+          "startMs": 289689,
+          "endMs": 289913,
+          "role": "narrator"
+        },
+        {
+          "text": "away",
+          "startMs": 289926,
+          "endMs": 290334,
+          "role": "narrator"
+        },
+        {
+          "text": "quiet",
+          "startMs": 290638,
+          "endMs": 291098,
+          "role": "narrator"
+        },
+        {
+          "text": "under",
+          "startMs": 291111,
+          "endMs": 291361,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 291375,
+          "endMs": 291481,
+          "role": "narrator"
+        },
+        {
+          "text": "night",
+          "startMs": 291494,
+          "endMs": 291810,
+          "role": "narrator"
+        },
+        {
+          "text": "sky",
+          "startMs": 291823,
+          "endMs": 292323,
+          "role": "narrator"
+        },
+        {
+          "text": "Then",
+          "startMs": 293245,
+          "endMs": 293430,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 293443,
+          "endMs": 293588,
+          "role": "narrator"
+        },
+        {
+          "text": "put",
+          "startMs": 293601,
+          "endMs": 293812,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 293825,
+          "endMs": 293930,
+          "role": "narrator"
+        },
+        {
+          "text": "tube",
+          "startMs": 293943,
+          "endMs": 294300,
+          "role": "narrator"
+        },
+        {
+          "text": "beside",
+          "startMs": 294313,
+          "endMs": 294786,
+          "role": "narrator"
+        },
+        {
+          "text": "him",
+          "startMs": 294800,
+          "endMs": 294931,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 294944,
+          "endMs": 295050,
+          "role": "narrator"
+        },
+        {
+          "text": "slept",
+          "startMs": 295063,
+          "endMs": 295603,
+          "role": "narrator"
+        },
+        {
+          "text": "content",
+          "startMs": 295801,
+          "endMs": 296499,
+          "role": "narrator"
+        }
+      ]
+    }
+  ]
+}

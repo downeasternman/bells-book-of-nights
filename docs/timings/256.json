@@ -1,0 +1,6211 @@
+{
+  "image": 256,
+  "voice": "multi",
+  "rate": "-5%",
+  "durationMs": 408022,
+  "speakText": "One night the Caliph Harun al-Rashid could not sleep. He turned on his cushions. He counted the lamps. His heart felt heavy, and the hours felt long. He sent for his wazir, Ja’afar. When Ja’afar came, the Caliph said, O Ja’afar, I am wakeful and sad. Bring me something that will lighten my heart. Ja’afar bowed. Commander of the Faithful, I have a friend named Ali the Persian. He has a store of tales. His stories can make care walk out of a room. Fetch him, said the Caliph. Ja’afar sent for Ali the Persian. Ali came at once. The Caliph bade him sit, and said, Ali, my heart is heavy. Tell me what you have seen with your own eyes, if you have seen anything worth the telling. Ali the Persian smiled. Hearing and obeying, he said. Some years ago I left Baghdad on a journey. A lad walked with me and carried a light leather bag. In a certain city, while I was buying and selling, a rough fellow from the hills came up and snatched the bag out of the lad’s hands. ‘This is my bag,’ he said, ‘and everything in it is mine.’ I cried out for help. The people in the street gathered round. Some said one thing. Some said another. At last they told us, ‘Go to the Kazi, the judge, and let him decide.’ We agreed, and we stood before the Kazi in his court. The Kazi asked what had brought us. The hill man stepped forward first. He spoke in a loud, sure voice. ‘May the judge be well,’ he said. ‘This bag is my bag. I lost it yesterday, and I slept badly because of the loss. I found it with this man.’ The Kazi asked, ‘If it is your bag, tell me what is in it.’ Then the hill man began to list the contents, and the list grew stranger with every breath. ‘In my bag,’ he said, ‘there are two silver sticks for eye-paint, and two gilt cups, and two candlesticks. There are two tents, two platters, two spoons, a cushion, two rugs, two jugs, a cooking pot, and a long needle. There is a cat, and two dogs, and two saddles, and two fur coats. There is a cow, and two calves, and a goat, and two sheep, and two lambs. There are two green pavilions, a camel, and two she-camels. There is a lioness and two lions. There is a mattress, two sofas, two halls, and a kitchen with two doors. And there is a company of hill men who will swear that the bag is my bag.’ The court grew very quiet. A clerk stopped writing. The Kazi turned to me. ‘And you, Ali? What do you say is in the bag?’ I was bewildered, but I would not be outdone. I stepped forward and said, ‘May the judge be well. In my wallet there is a little ruined house, and another house with no door, and a dog kennel, and a boys’ school. There are tents and tent ropes. There are the cities of Bassorah and Baghdad, and a smith’s forge, and a fishing net, and a crowd of witnesses who will swear that the bag is my bag.’ The hill man heard me and began again, louder than before. He said his bag held castles and towers, and men playing chess. He said it held a mare and two colts, and two long lances. He said it held a lion and two hares, a city and two villages, and a Kazi with two helpers who would swear the bag was his. I felt my temper rise. I answered with an even longer song of nonsense. I said the bag held a coat of mail and a sword, and fighting rams, and barking dogs, and gardens and vines. I said it held figs and apples, feasts and music, drums and flags. I said it held the rivers Tigris and Euphrates, and towns from one end of the land to the other, and a hundred thousand gold pieces. I said it held a thousand sharp razors, unless the Kazi gave the bag to me. By then the Kazi had heard enough marvels to last a year. He looked from me to the hill man and back again. ‘I see that you two are making sport of judges,’ he said. ‘Never has a tongue told such a tale. Is this bag a bottomless sea? Could it hold a cow, a kitchen, two cities, and a pair of lions, and still be carried by a lad?’ He leaned forward. ‘Open the bag,’ he said. ‘We will see with our eyes what our ears cannot believe.’ The lad set the bag on the floor. I loosened the cord. The hill man leaned in. The Kazi leaned in. Even the clerk leaned in. The bag opened. Out came a loaf of bread. Then a lemon. Then a piece of cheese. Then a handful of olives. That was all. No cow. No tent. No lion. No city of Baghdad. Only bread, a lemon, cheese, and olives, the plain food of a traveller on the road. The court stared. Then someone laughed, and then everyone laughed, because the grand lists had shrunk to a picnic. I picked up the bag and set it down in front of the hill man. ‘If you can fit your tents and camels into this,’ I said, ‘you may keep it.’ Then I took my leave and went my way, with the lad beside me. Ali the Persian finished speaking. The Caliph Harun al-Rashid laughed until he leaned back on his cushions. The heavy feeling of the night had gone. He gave Ali a handsome present, and the palace felt light again. And that is how a stolen bag, two wild lists, and one wise order from the Kazi ended with bread, a lemon, cheese, and olives.",
+  "roles": {
+    "ali": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-5%",
+      "pitch": "+2Hz"
+    },
+    "caliph": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-5%",
+      "pitch": "-8Hz"
+    },
+    "jaafar": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-5%",
+      "pitch": "-4Hz"
+    },
+    "narrator": {
+      "voice": "en-GB-SoniaNeural",
+      "rate": "-5%",
+      "pitch": "+0Hz"
+    }
+  },
+  "paragraphs": [
+    {
+      "text": "One night the Caliph Harun al-Rashid could not sleep. He turned on his cushions. He counted the lamps. His heart felt heavy, and the hours felt long.",
+      "startChar": 0,
+      "endChar": 149,
+      "startMs": 102,
+      "endMs": 12019,
+      "words": [
+        {
+          "text": "One",
+          "startMs": 102,
+          "endMs": 419,
+          "role": "narrator"
+        },
+        {
+          "text": "night",
+          "startMs": 432,
+          "endMs": 708,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 722,
+          "endMs": 827,
+          "role": "narrator"
+        },
+        {
+          "text": "Caliph",
+          "startMs": 840,
+          "endMs": 1209,
+          "role": "narrator"
+        },
+        {
+          "text": "Harun",
+          "startMs": 1223,
+          "endMs": 1631,
+          "role": "narrator"
+        },
+        {
+          "text": "al-Rashid",
+          "startMs": 1645,
+          "endMs": 2343,
+          "role": "narrator"
+        },
+        {
+          "text": "could",
+          "startMs": 2356,
+          "endMs": 2580,
+          "role": "narrator"
+        },
+        {
+          "text": "not",
+          "startMs": 2593,
+          "endMs": 2831,
+          "role": "narrator"
+        },
+        {
+          "text": "sleep",
+          "startMs": 2844,
+          "endMs": 3319,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 4230,
+          "endMs": 4415,
+          "role": "narrator"
+        },
+        {
+          "text": "turned",
+          "startMs": 4429,
+          "endMs": 4810,
+          "role": "narrator"
+        },
+        {
+          "text": "on",
+          "startMs": 4823,
+          "endMs": 4955,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 4968,
+          "endMs": 5127,
+          "role": "narrator"
+        },
+        {
+          "text": "cushions",
+          "startMs": 5140,
+          "endMs": 5838,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 6747,
+          "endMs": 6919,
+          "role": "narrator"
+        },
+        {
+          "text": "counted",
+          "startMs": 6933,
+          "endMs": 7447,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 7460,
+          "endMs": 7565,
+          "role": "narrator"
+        },
+        {
+          "text": "lamps",
+          "startMs": 7578,
+          "endMs": 8185,
+          "role": "narrator"
+        },
+        {
+          "text": "His",
+          "startMs": 9093,
+          "endMs": 9292,
+          "role": "narrator"
+        },
+        {
+          "text": "heart",
+          "startMs": 9305,
+          "endMs": 9621,
+          "role": "narrator"
+        },
+        {
+          "text": "felt",
+          "startMs": 9634,
+          "endMs": 9911,
+          "role": "narrator"
+        },
+        {
+          "text": "heavy",
+          "startMs": 9924,
+          "endMs": 10360,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 10689,
+          "endMs": 10820,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 10833,
+          "endMs": 10966,
+          "role": "narrator"
+        },
+        {
+          "text": "hours",
+          "startMs": 10979,
+          "endMs": 11282,
+          "role": "narrator"
+        },
+        {
+          "text": "felt",
+          "startMs": 11295,
+          "endMs": 11572,
+          "role": "narrator"
+        },
+        {
+          "text": "long",
+          "startMs": 11585,
+          "endMs": 12019,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "He sent for his wazir, Ja’afar. When Ja’afar came, the Caliph said, “O Ja’afar, I am wakeful and sad. Bring me something that will lighten my heart.”",
+      "startChar": 150,
+      "endChar": 297,
+      "startMs": 13036,
+      "endMs": 25388,
+      "words": [
+        {
+          "text": "He",
+          "startMs": 13036,
+          "endMs": 13182,
+          "role": "narrator"
+        },
+        {
+          "text": "sent",
+          "startMs": 13195,
+          "endMs": 13499,
+          "role": "narrator"
+        },
+        {
+          "text": "for",
+          "startMs": 13512,
+          "endMs": 13604,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 13617,
+          "endMs": 13829,
+          "role": "narrator"
+        },
+        {
+          "text": "wazir",
+          "startMs": 13842,
+          "endMs": 14331,
+          "role": "narrator"
+        },
+        {
+          "text": "Ja’afar",
+          "startMs": 14567,
+          "endMs": 15320,
+          "role": "narrator"
+        },
+        {
+          "text": "When",
+          "startMs": 16234,
+          "endMs": 16485,
+          "role": "narrator"
+        },
+        {
+          "text": "Ja’afar",
+          "startMs": 16498,
+          "endMs": 17053,
+          "role": "narrator"
+        },
+        {
+          "text": "came",
+          "startMs": 17066,
+          "endMs": 17527,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 17739,
+          "endMs": 17844,
+          "role": "narrator"
+        },
+        {
+          "text": "Caliph",
+          "startMs": 17857,
+          "endMs": 18241,
+          "role": "narrator"
+        },
+        {
+          "text": "said",
+          "startMs": 18254,
+          "endMs": 18663,
+          "role": "narrator"
+        },
+        {
+          "text": "O",
+          "startMs": 19682,
+          "endMs": 19854,
+          "role": "caliph"
+        },
+        {
+          "text": "Ja’afar",
+          "startMs": 19867,
+          "endMs": 20606,
+          "role": "caliph"
+        },
+        {
+          "text": "I",
+          "startMs": 20831,
+          "endMs": 20963,
+          "role": "caliph"
+        },
+        {
+          "text": "am",
+          "startMs": 20977,
+          "endMs": 21108,
+          "role": "caliph"
+        },
+        {
+          "text": "wakeful",
+          "startMs": 21121,
+          "endMs": 21597,
+          "role": "caliph"
+        },
+        {
+          "text": "and",
+          "startMs": 21610,
+          "endMs": 21729,
+          "role": "caliph"
+        },
+        {
+          "text": "sad",
+          "startMs": 21742,
+          "endMs": 22257,
+          "role": "caliph"
+        },
+        {
+          "text": "Bring",
+          "startMs": 23170,
+          "endMs": 23368,
+          "role": "caliph"
+        },
+        {
+          "text": "me",
+          "startMs": 23381,
+          "endMs": 23500,
+          "role": "caliph"
+        },
+        {
+          "text": "something",
+          "startMs": 23514,
+          "endMs": 23949,
+          "role": "caliph"
+        },
+        {
+          "text": "that",
+          "startMs": 23962,
+          "endMs": 24108,
+          "role": "caliph"
+        },
+        {
+          "text": "will",
+          "startMs": 24121,
+          "endMs": 24266,
+          "role": "caliph"
+        },
+        {
+          "text": "lighten",
+          "startMs": 24279,
+          "endMs": 24662,
+          "role": "caliph"
+        },
+        {
+          "text": "my",
+          "startMs": 24675,
+          "endMs": 24846,
+          "role": "caliph"
+        },
+        {
+          "text": "heart",
+          "startMs": 24860,
+          "endMs": 25388,
+          "role": "caliph"
+        }
+      ]
+    },
+    {
+      "text": "Ja’afar bowed. “Commander of the Faithful, I have a friend named Ali the Persian. He has a store of tales. His stories can make care walk out of a room.”",
+      "startChar": 298,
+      "endChar": 449,
+      "startMs": 26401,
+      "endMs": 37923,
+      "words": [
+        {
+          "text": "Ja’afar",
+          "startMs": 26401,
+          "endMs": 27012,
+          "role": "narrator"
+        },
+        {
+          "text": "bowed",
+          "startMs": 27026,
+          "endMs": 27532,
+          "role": "narrator"
+        },
+        {
+          "text": "Commander",
+          "startMs": 28558,
+          "endMs": 29046,
+          "role": "jaafar"
+        },
+        {
+          "text": "of",
+          "startMs": 29059,
+          "endMs": 29125,
+          "role": "jaafar"
+        },
+        {
+          "text": "the",
+          "startMs": 29138,
+          "endMs": 29244,
+          "role": "jaafar"
+        },
+        {
+          "text": "Faithful",
+          "startMs": 29258,
+          "endMs": 29811,
+          "role": "jaafar"
+        },
+        {
+          "text": "I",
+          "startMs": 30009,
+          "endMs": 30101,
+          "role": "jaafar"
+        },
+        {
+          "text": "have",
+          "startMs": 30115,
+          "endMs": 30273,
+          "role": "jaafar"
+        },
+        {
+          "text": "a",
+          "startMs": 30286,
+          "endMs": 30352,
+          "role": "jaafar"
+        },
+        {
+          "text": "friend",
+          "startMs": 30365,
+          "endMs": 30721,
+          "role": "jaafar"
+        },
+        {
+          "text": "named",
+          "startMs": 30734,
+          "endMs": 31050,
+          "role": "jaafar"
+        },
+        {
+          "text": "Ali",
+          "startMs": 31064,
+          "endMs": 31380,
+          "role": "jaafar"
+        },
+        {
+          "text": "the",
+          "startMs": 31393,
+          "endMs": 31511,
+          "role": "jaafar"
+        },
+        {
+          "text": "Persian",
+          "startMs": 31525,
+          "endMs": 32066,
+          "role": "jaafar"
+        },
+        {
+          "text": "He",
+          "startMs": 32979,
+          "endMs": 33123,
+          "role": "jaafar"
+        },
+        {
+          "text": "has",
+          "startMs": 33137,
+          "endMs": 33308,
+          "role": "jaafar"
+        },
+        {
+          "text": "a",
+          "startMs": 33321,
+          "endMs": 33387,
+          "role": "jaafar"
+        },
+        {
+          "text": "store",
+          "startMs": 33400,
+          "endMs": 33743,
+          "role": "jaafar"
+        },
+        {
+          "text": "of",
+          "startMs": 33756,
+          "endMs": 33861,
+          "role": "jaafar"
+        },
+        {
+          "text": "tales",
+          "startMs": 33874,
+          "endMs": 34482,
+          "role": "jaafar"
+        },
+        {
+          "text": "His",
+          "startMs": 35392,
+          "endMs": 35602,
+          "role": "jaafar"
+        },
+        {
+          "text": "stories",
+          "startMs": 35615,
+          "endMs": 36050,
+          "role": "jaafar"
+        },
+        {
+          "text": "can",
+          "startMs": 36064,
+          "endMs": 36208,
+          "role": "jaafar"
+        },
+        {
+          "text": "make",
+          "startMs": 36222,
+          "endMs": 36433,
+          "role": "jaafar"
+        },
+        {
+          "text": "care",
+          "startMs": 36446,
+          "endMs": 36670,
+          "role": "jaafar"
+        },
+        {
+          "text": "walk",
+          "startMs": 36683,
+          "endMs": 37013,
+          "role": "jaafar"
+        },
+        {
+          "text": "out",
+          "startMs": 37026,
+          "endMs": 37225,
+          "role": "jaafar"
+        },
+        {
+          "text": "of",
+          "startMs": 37238,
+          "endMs": 37330,
+          "role": "jaafar"
+        },
+        {
+          "text": "a",
+          "startMs": 37343,
+          "endMs": 37409,
+          "role": "jaafar"
+        },
+        {
+          "text": "room",
+          "startMs": 37422,
+          "endMs": 37923,
+          "role": "jaafar"
+        }
+      ]
+    },
+    {
+      "text": "“Fetch him,” said the Caliph.",
+      "startChar": 450,
+      "endChar": 477,
+      "startMs": 38949,
+      "endMs": 41880,
+      "words": [
+        {
+          "text": "Fetch",
+          "startMs": 38949,
+          "endMs": 39269,
+          "role": "caliph"
+        },
+        {
+          "text": "him",
+          "startMs": 39282,
+          "endMs": 39589,
+          "role": "caliph"
+        },
+        {
+          "text": "said",
+          "startMs": 40843,
+          "endMs": 41163,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 41176,
+          "endMs": 41269,
+          "role": "narrator"
+        },
+        {
+          "text": "Caliph",
+          "startMs": 41282,
+          "endMs": 41880,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "Ja’afar sent for Ali the Persian. Ali came at once. The Caliph bade him sit, and said, “Ali, my heart is heavy. Tell me what you have seen with your own eyes, if you have seen anything worth the telling.”",
+      "startChar": 478,
+      "endChar": 680,
+      "startMs": 42904,
+      "endMs": 58558,
+      "words": [
+        {
+          "text": "Ja’afar",
+          "startMs": 42904,
+          "endMs": 43525,
+          "role": "narrator"
+        },
+        {
+          "text": "sent",
+          "startMs": 43538,
+          "endMs": 43868,
+          "role": "narrator"
+        },
+        {
+          "text": "for",
+          "startMs": 43881,
+          "endMs": 44052,
+          "role": "narrator"
+        },
+        {
+          "text": "Ali",
+          "startMs": 44065,
+          "endMs": 44395,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 44408,
+          "endMs": 44513,
+          "role": "narrator"
+        },
+        {
+          "text": "Persian",
+          "startMs": 44527,
+          "endMs": 45200,
+          "role": "narrator"
+        },
+        {
+          "text": "Ali",
+          "startMs": 46112,
+          "endMs": 46468,
+          "role": "narrator"
+        },
+        {
+          "text": "came",
+          "startMs": 46482,
+          "endMs": 46785,
+          "role": "narrator"
+        },
+        {
+          "text": "at",
+          "startMs": 46798,
+          "endMs": 46917,
+          "role": "narrator"
+        },
+        {
+          "text": "once",
+          "startMs": 46930,
+          "endMs": 47471,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 48381,
+          "endMs": 48526,
+          "role": "narrator"
+        },
+        {
+          "text": "Caliph",
+          "startMs": 48539,
+          "endMs": 48948,
+          "role": "narrator"
+        },
+        {
+          "text": "bade",
+          "startMs": 48961,
+          "endMs": 49225,
+          "role": "narrator"
+        },
+        {
+          "text": "him",
+          "startMs": 49239,
+          "endMs": 49396,
+          "role": "narrator"
+        },
+        {
+          "text": "sit",
+          "startMs": 49410,
+          "endMs": 49833,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 50135,
+          "endMs": 50281,
+          "role": "narrator"
+        },
+        {
+          "text": "said",
+          "startMs": 50294,
+          "endMs": 50716,
+          "role": "narrator"
+        },
+        {
+          "text": "Ali",
+          "startMs": 51734,
+          "endMs": 52104,
+          "role": "caliph"
+        },
+        {
+          "text": "my",
+          "startMs": 52315,
+          "endMs": 52473,
+          "role": "caliph"
+        },
+        {
+          "text": "heart",
+          "startMs": 52486,
+          "endMs": 52829,
+          "role": "caliph"
+        },
+        {
+          "text": "is",
+          "startMs": 52842,
+          "endMs": 52962,
+          "role": "caliph"
+        },
+        {
+          "text": "heavy",
+          "startMs": 52975,
+          "endMs": 53371,
+          "role": "caliph"
+        },
+        {
+          "text": "Tell",
+          "startMs": 54283,
+          "endMs": 54508,
+          "role": "caliph"
+        },
+        {
+          "text": "me",
+          "startMs": 54521,
+          "endMs": 54626,
+          "role": "caliph"
+        },
+        {
+          "text": "what",
+          "startMs": 54640,
+          "endMs": 54825,
+          "role": "caliph"
+        },
+        {
+          "text": "you",
+          "startMs": 54838,
+          "endMs": 54956,
+          "role": "caliph"
+        },
+        {
+          "text": "have",
+          "startMs": 54969,
+          "endMs": 55102,
+          "role": "caliph"
+        },
+        {
+          "text": "seen",
+          "startMs": 55115,
+          "endMs": 55392,
+          "role": "caliph"
+        },
+        {
+          "text": "with",
+          "startMs": 55406,
+          "endMs": 55537,
+          "role": "caliph"
+        },
+        {
+          "text": "your",
+          "startMs": 55550,
+          "endMs": 55721,
+          "role": "caliph"
+        },
+        {
+          "text": "own",
+          "startMs": 55736,
+          "endMs": 55986,
+          "role": "caliph"
+        },
+        {
+          "text": "eyes",
+          "startMs": 55999,
+          "endMs": 56395,
+          "role": "caliph"
+        },
+        {
+          "text": "if",
+          "startMs": 56619,
+          "endMs": 56711,
+          "role": "caliph"
+        },
+        {
+          "text": "you",
+          "startMs": 56724,
+          "endMs": 56844,
+          "role": "caliph"
+        },
+        {
+          "text": "have",
+          "startMs": 56857,
+          "endMs": 57002,
+          "role": "caliph"
+        },
+        {
+          "text": "seen",
+          "startMs": 57015,
+          "endMs": 57305,
+          "role": "caliph"
+        },
+        {
+          "text": "anything",
+          "startMs": 57319,
+          "endMs": 57701,
+          "role": "caliph"
+        },
+        {
+          "text": "worth",
+          "startMs": 57714,
+          "endMs": 57978,
+          "role": "caliph"
+        },
+        {
+          "text": "the",
+          "startMs": 57992,
+          "endMs": 58084,
+          "role": "caliph"
+        },
+        {
+          "text": "telling",
+          "startMs": 58097,
+          "endMs": 58558,
+          "role": "caliph"
+        }
+      ]
+    },
+    {
+      "text": "Ali the Persian smiled. “Hearing and obeying,” he said. “Some years ago I left Baghdad on a journey. A lad walked with me and carried a light leather bag. In a certain city, while I was buying and selling, a rough fellow from the hills came up and snatched the bag out of the lad’s hands.",
+      "startChar": 681,
+      "endChar": 966,
+      "startMs": 59581,
+      "endMs": 81009,
+      "words": [
+        {
+          "text": "Ali",
+          "startMs": 59581,
+          "endMs": 59913,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 59926,
+          "endMs": 60046,
+          "role": "narrator"
+        },
+        {
+          "text": "Persian",
+          "startMs": 60059,
+          "endMs": 60550,
+          "role": "narrator"
+        },
+        {
+          "text": "smiled",
+          "startMs": 60563,
+          "endMs": 61173,
+          "role": "narrator"
+        },
+        {
+          "text": "Hearing",
+          "startMs": 62195,
+          "endMs": 62594,
+          "role": "ali"
+        },
+        {
+          "text": "and",
+          "startMs": 62607,
+          "endMs": 62713,
+          "role": "ali"
+        },
+        {
+          "text": "obeying",
+          "startMs": 62727,
+          "endMs": 63298,
+          "role": "ali"
+        },
+        {
+          "text": "he",
+          "startMs": 64329,
+          "endMs": 64489,
+          "role": "narrator"
+        },
+        {
+          "text": "said",
+          "startMs": 64502,
+          "endMs": 64928,
+          "role": "narrator"
+        },
+        {
+          "text": "Some",
+          "startMs": 66222,
+          "endMs": 66565,
+          "role": "narrator"
+        },
+        {
+          "text": "years",
+          "startMs": 66578,
+          "endMs": 66855,
+          "role": "narrator"
+        },
+        {
+          "text": "ago",
+          "startMs": 66868,
+          "endMs": 67157,
+          "role": "narrator"
+        },
+        {
+          "text": "I",
+          "startMs": 67171,
+          "endMs": 67264,
+          "role": "narrator"
+        },
+        {
+          "text": "left",
+          "startMs": 67277,
+          "endMs": 67606,
+          "role": "narrator"
+        },
+        {
+          "text": "Baghdad",
+          "startMs": 67619,
+          "endMs": 68133,
+          "role": "narrator"
+        },
+        {
+          "text": "on",
+          "startMs": 68146,
+          "endMs": 68278,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 68291,
+          "endMs": 68357,
+          "role": "narrator"
+        },
+        {
+          "text": "journey",
+          "startMs": 68370,
+          "endMs": 68897,
+          "role": "narrator"
+        },
+        {
+          "text": "A",
+          "startMs": 69822,
+          "endMs": 69927,
+          "role": "narrator"
+        },
+        {
+          "text": "lad",
+          "startMs": 69940,
+          "endMs": 70270,
+          "role": "narrator"
+        },
+        {
+          "text": "walked",
+          "startMs": 70283,
+          "endMs": 70639,
+          "role": "narrator"
+        },
+        {
+          "text": "with",
+          "startMs": 70652,
+          "endMs": 70798,
+          "role": "narrator"
+        },
+        {
+          "text": "me",
+          "startMs": 70811,
+          "endMs": 70982,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 70995,
+          "endMs": 71100,
+          "role": "narrator"
+        },
+        {
+          "text": "carried",
+          "startMs": 71113,
+          "endMs": 71482,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 71495,
+          "endMs": 71562,
+          "role": "narrator"
+        },
+        {
+          "text": "light",
+          "startMs": 71575,
+          "endMs": 71943,
+          "role": "narrator"
+        },
+        {
+          "text": "leather",
+          "startMs": 71956,
+          "endMs": 72220,
+          "role": "narrator"
+        },
+        {
+          "text": "bag",
+          "startMs": 72234,
+          "endMs": 72668,
+          "role": "narrator"
+        },
+        {
+          "text": "In",
+          "startMs": 73590,
+          "endMs": 73762,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 73775,
+          "endMs": 73828,
+          "role": "narrator"
+        },
+        {
+          "text": "certain",
+          "startMs": 73841,
+          "endMs": 74288,
+          "role": "narrator"
+        },
+        {
+          "text": "city",
+          "startMs": 74302,
+          "endMs": 74684,
+          "role": "narrator"
+        },
+        {
+          "text": "while",
+          "startMs": 75013,
+          "endMs": 75238,
+          "role": "narrator"
+        },
+        {
+          "text": "I",
+          "startMs": 75251,
+          "endMs": 75330,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 75343,
+          "endMs": 75527,
+          "role": "narrator"
+        },
+        {
+          "text": "buying",
+          "startMs": 75540,
+          "endMs": 75897,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 75910,
+          "endMs": 76015,
+          "role": "narrator"
+        },
+        {
+          "text": "selling",
+          "startMs": 76028,
+          "endMs": 76541,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 76792,
+          "endMs": 76845,
+          "role": "narrator"
+        },
+        {
+          "text": "rough",
+          "startMs": 76858,
+          "endMs": 77161,
+          "role": "narrator"
+        },
+        {
+          "text": "fellow",
+          "startMs": 77174,
+          "endMs": 77557,
+          "role": "narrator"
+        },
+        {
+          "text": "from",
+          "startMs": 77570,
+          "endMs": 77767,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 77780,
+          "endMs": 77859,
+          "role": "narrator"
+        },
+        {
+          "text": "hills",
+          "startMs": 77872,
+          "endMs": 78215,
+          "role": "narrator"
+        },
+        {
+          "text": "came",
+          "startMs": 78229,
+          "endMs": 78492,
+          "role": "narrator"
+        },
+        {
+          "text": "up",
+          "startMs": 78505,
+          "endMs": 78703,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 78716,
+          "endMs": 78822,
+          "role": "narrator"
+        },
+        {
+          "text": "snatched",
+          "startMs": 78835,
+          "endMs": 79269,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 79282,
+          "endMs": 79388,
+          "role": "narrator"
+        },
+        {
+          "text": "bag",
+          "startMs": 79401,
+          "endMs": 79678,
+          "role": "narrator"
+        },
+        {
+          "text": "out",
+          "startMs": 79691,
+          "endMs": 79889,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 79902,
+          "endMs": 79994,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 80007,
+          "endMs": 80099,
+          "role": "narrator"
+        },
+        {
+          "text": "lad’s",
+          "startMs": 80112,
+          "endMs": 80455,
+          "role": "narrator"
+        },
+        {
+          "text": "hands",
+          "startMs": 80468,
+          "endMs": 81009,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "“‘This is my bag,’ he said, ‘and everything in it is mine.’",
+      "startChar": 967,
+      "endChar": 1025,
+      "startMs": 82036,
+      "endMs": 85554,
+      "words": [
+        {
+          "text": "This",
+          "startMs": 82036,
+          "endMs": 82275,
+          "role": "narrator"
+        },
+        {
+          "text": "is",
+          "startMs": 82288,
+          "endMs": 82420,
+          "role": "narrator"
+        },
+        {
+          "text": "my",
+          "startMs": 82433,
+          "endMs": 82605,
+          "role": "narrator"
+        },
+        {
+          "text": "bag",
+          "startMs": 82618,
+          "endMs": 83015,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 83280,
+          "endMs": 83412,
+          "role": "narrator"
+        },
+        {
+          "text": "said",
+          "startMs": 83425,
+          "endMs": 83769,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 84046,
+          "endMs": 84179,
+          "role": "narrator"
+        },
+        {
+          "text": "everything",
+          "startMs": 84192,
+          "endMs": 84654,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 84668,
+          "endMs": 84761,
+          "role": "narrator"
+        },
+        {
+          "text": "it",
+          "startMs": 84774,
+          "endMs": 84905,
+          "role": "narrator"
+        },
+        {
+          "text": "is",
+          "startMs": 84919,
+          "endMs": 85064,
+          "role": "narrator"
+        },
+        {
+          "text": "mine",
+          "startMs": 85077,
+          "endMs": 85554,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "“I cried out for help. The people in the street gathered round. Some said one thing. Some said another. At last they told us, ‘Go to the Kazi, the judge, and let him decide.’ We agreed, and we stood before the Kazi in his court.",
+      "startChar": 1026,
+      "endChar": 1253,
+      "startMs": 86570,
+      "endMs": 105528,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 86570,
+          "endMs": 86689,
+          "role": "narrator"
+        },
+        {
+          "text": "cried",
+          "startMs": 86702,
+          "endMs": 87097,
+          "role": "narrator"
+        },
+        {
+          "text": "out",
+          "startMs": 87111,
+          "endMs": 87321,
+          "role": "narrator"
+        },
+        {
+          "text": "for",
+          "startMs": 87334,
+          "endMs": 87453,
+          "role": "narrator"
+        },
+        {
+          "text": "help",
+          "startMs": 87466,
+          "endMs": 87954,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 88865,
+          "endMs": 88997,
+          "role": "narrator"
+        },
+        {
+          "text": "people",
+          "startMs": 89010,
+          "endMs": 89470,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 89484,
+          "endMs": 89602,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 89615,
+          "endMs": 89722,
+          "role": "narrator"
+        },
+        {
+          "text": "street",
+          "startMs": 89735,
+          "endMs": 90182,
+          "role": "narrator"
+        },
+        {
+          "text": "gathered",
+          "startMs": 90195,
+          "endMs": 90550,
+          "role": "narrator"
+        },
+        {
+          "text": "round",
+          "startMs": 90565,
+          "endMs": 91104,
+          "role": "narrator"
+        },
+        {
+          "text": "Some",
+          "startMs": 92013,
+          "endMs": 92382,
+          "role": "narrator"
+        },
+        {
+          "text": "said",
+          "startMs": 92396,
+          "endMs": 92698,
+          "role": "narrator"
+        },
+        {
+          "text": "one",
+          "startMs": 92711,
+          "endMs": 93040,
+          "role": "narrator"
+        },
+        {
+          "text": "thing",
+          "startMs": 93053,
+          "endMs": 93475,
+          "role": "narrator"
+        },
+        {
+          "text": "Some",
+          "startMs": 94384,
+          "endMs": 94779,
+          "role": "narrator"
+        },
+        {
+          "text": "said",
+          "startMs": 94792,
+          "endMs": 95029,
+          "role": "narrator"
+        },
+        {
+          "text": "another",
+          "startMs": 95042,
+          "endMs": 95609,
+          "role": "narrator"
+        },
+        {
+          "text": "At",
+          "startMs": 96518,
+          "endMs": 96689,
+          "role": "narrator"
+        },
+        {
+          "text": "last",
+          "startMs": 96702,
+          "endMs": 97098,
+          "role": "narrator"
+        },
+        {
+          "text": "they",
+          "startMs": 97111,
+          "endMs": 97229,
+          "role": "narrator"
+        },
+        {
+          "text": "told",
+          "startMs": 97243,
+          "endMs": 97585,
+          "role": "narrator"
+        },
+        {
+          "text": "us",
+          "startMs": 97598,
+          "endMs": 97941,
+          "role": "narrator"
+        },
+        {
+          "text": "Go",
+          "startMs": 98191,
+          "endMs": 98375,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 98388,
+          "endMs": 98507,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 98520,
+          "endMs": 98612,
+          "role": "narrator"
+        },
+        {
+          "text": "Kazi",
+          "startMs": 98625,
+          "endMs": 99047,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 99310,
+          "endMs": 99442,
+          "role": "narrator"
+        },
+        {
+          "text": "judge",
+          "startMs": 99455,
+          "endMs": 99904,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 100127,
+          "endMs": 100259,
+          "role": "narrator"
+        },
+        {
+          "text": "let",
+          "startMs": 100272,
+          "endMs": 100509,
+          "role": "narrator"
+        },
+        {
+          "text": "him",
+          "startMs": 100522,
+          "endMs": 100668,
+          "role": "narrator"
+        },
+        {
+          "text": "decide",
+          "startMs": 100681,
+          "endMs": 101326,
+          "role": "narrator"
+        },
+        {
+          "text": "We",
+          "startMs": 102235,
+          "endMs": 102420,
+          "role": "narrator"
+        },
+        {
+          "text": "agreed",
+          "startMs": 102433,
+          "endMs": 102972,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 103209,
+          "endMs": 103342,
+          "role": "narrator"
+        },
+        {
+          "text": "we",
+          "startMs": 103355,
+          "endMs": 103473,
+          "role": "narrator"
+        },
+        {
+          "text": "stood",
+          "startMs": 103487,
+          "endMs": 103815,
+          "role": "narrator"
+        },
+        {
+          "text": "before",
+          "startMs": 103829,
+          "endMs": 104158,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 104171,
+          "endMs": 104303,
+          "role": "narrator"
+        },
+        {
+          "text": "Kazi",
+          "startMs": 104316,
+          "endMs": 104672,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 104685,
+          "endMs": 104790,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 104803,
+          "endMs": 104961,
+          "role": "narrator"
+        },
+        {
+          "text": "court",
+          "startMs": 104974,
+          "endMs": 105528,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "“The Kazi asked what had brought us. The hill man stepped forward first. He spoke in a loud, sure voice.",
+      "startChar": 1254,
+      "endChar": 1357,
+      "startMs": 106560,
+      "endMs": 114912,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 106560,
+          "endMs": 106706,
+          "role": "narrator"
+        },
+        {
+          "text": "Kazi",
+          "startMs": 106719,
+          "endMs": 107074,
+          "role": "narrator"
+        },
+        {
+          "text": "asked",
+          "startMs": 107087,
+          "endMs": 107483,
+          "role": "narrator"
+        },
+        {
+          "text": "what",
+          "startMs": 107496,
+          "endMs": 107642,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 107655,
+          "endMs": 107826,
+          "role": "narrator"
+        },
+        {
+          "text": "brought",
+          "startMs": 107839,
+          "endMs": 108169,
+          "role": "narrator"
+        },
+        {
+          "text": "us",
+          "startMs": 108183,
+          "endMs": 108605,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 109517,
+          "endMs": 109636,
+          "role": "narrator"
+        },
+        {
+          "text": "hill",
+          "startMs": 109649,
+          "endMs": 109952,
+          "role": "narrator"
+        },
+        {
+          "text": "man",
+          "startMs": 109966,
+          "endMs": 110256,
+          "role": "narrator"
+        },
+        {
+          "text": "stepped",
+          "startMs": 110269,
+          "endMs": 110691,
+          "role": "narrator"
+        },
+        {
+          "text": "forward",
+          "startMs": 110704,
+          "endMs": 111126,
+          "role": "narrator"
+        },
+        {
+          "text": "first",
+          "startMs": 111140,
+          "endMs": 111746,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 112657,
+          "endMs": 112788,
+          "role": "narrator"
+        },
+        {
+          "text": "spoke",
+          "startMs": 112801,
+          "endMs": 113197,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 113210,
+          "endMs": 113316,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 113329,
+          "endMs": 113395,
+          "role": "narrator"
+        },
+        {
+          "text": "loud",
+          "startMs": 113408,
+          "endMs": 113896,
+          "role": "narrator"
+        },
+        {
+          "text": "sure",
+          "startMs": 114107,
+          "endMs": 114371,
+          "role": "narrator"
+        },
+        {
+          "text": "voice",
+          "startMs": 114384,
+          "endMs": 114912,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "“‘May the judge be well,’ he said. ‘This bag is my bag. I lost it yesterday, and I slept badly because of the loss. I found it with this man.’",
+      "startChar": 1358,
+      "endChar": 1499,
+      "startMs": 115942,
+      "endMs": 127360,
+      "words": [
+        {
+          "text": "May",
+          "startMs": 115942,
+          "endMs": 116180,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 116193,
+          "endMs": 116338,
+          "role": "narrator"
+        },
+        {
+          "text": "judge",
+          "startMs": 116351,
+          "endMs": 116694,
+          "role": "narrator"
+        },
+        {
+          "text": "be",
+          "startMs": 116707,
+          "endMs": 116839,
+          "role": "narrator"
+        },
+        {
+          "text": "well",
+          "startMs": 116852,
+          "endMs": 117261,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 117550,
+          "endMs": 117695,
+          "role": "narrator"
+        },
+        {
+          "text": "said",
+          "startMs": 117708,
+          "endMs": 118091,
+          "role": "narrator"
+        },
+        {
+          "text": "This",
+          "startMs": 119003,
+          "endMs": 119253,
+          "role": "narrator"
+        },
+        {
+          "text": "bag",
+          "startMs": 119267,
+          "endMs": 119596,
+          "role": "narrator"
+        },
+        {
+          "text": "is",
+          "startMs": 119610,
+          "endMs": 119741,
+          "role": "narrator"
+        },
+        {
+          "text": "my",
+          "startMs": 119754,
+          "endMs": 119912,
+          "role": "narrator"
+        },
+        {
+          "text": "bag",
+          "startMs": 119925,
+          "endMs": 120400,
+          "role": "narrator"
+        },
+        {
+          "text": "I",
+          "startMs": 121310,
+          "endMs": 121415,
+          "role": "narrator"
+        },
+        {
+          "text": "lost",
+          "startMs": 121428,
+          "endMs": 121731,
+          "role": "narrator"
+        },
+        {
+          "text": "it",
+          "startMs": 121744,
+          "endMs": 121864,
+          "role": "narrator"
+        },
+        {
+          "text": "yesterday",
+          "startMs": 121877,
+          "endMs": 122523,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 122773,
+          "endMs": 122891,
+          "role": "narrator"
+        },
+        {
+          "text": "I",
+          "startMs": 122905,
+          "endMs": 122997,
+          "role": "narrator"
+        },
+        {
+          "text": "slept",
+          "startMs": 123010,
+          "endMs": 123431,
+          "role": "narrator"
+        },
+        {
+          "text": "badly",
+          "startMs": 123445,
+          "endMs": 123867,
+          "role": "narrator"
+        },
+        {
+          "text": "because",
+          "startMs": 123880,
+          "endMs": 124183,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 124197,
+          "endMs": 124315,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 124328,
+          "endMs": 124420,
+          "role": "narrator"
+        },
+        {
+          "text": "loss",
+          "startMs": 124433,
+          "endMs": 124961,
+          "role": "narrator"
+        },
+        {
+          "text": "I",
+          "startMs": 125884,
+          "endMs": 126002,
+          "role": "narrator"
+        },
+        {
+          "text": "found",
+          "startMs": 126015,
+          "endMs": 126398,
+          "role": "narrator"
+        },
+        {
+          "text": "it",
+          "startMs": 126411,
+          "endMs": 126530,
+          "role": "narrator"
+        },
+        {
+          "text": "with",
+          "startMs": 126543,
+          "endMs": 126687,
+          "role": "narrator"
+        },
+        {
+          "text": "this",
+          "startMs": 126701,
+          "endMs": 126899,
+          "role": "narrator"
+        },
+        {
+          "text": "man",
+          "startMs": 126912,
+          "endMs": 127360,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "“The Kazi asked, ‘If it is your bag, tell me what is in it.’",
+      "startChar": 1500,
+      "endChar": 1559,
+      "startMs": 128372,
+      "endMs": 132193,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 128372,
+          "endMs": 128505,
+          "role": "narrator"
+        },
+        {
+          "text": "Kazi",
+          "startMs": 128518,
+          "endMs": 128862,
+          "role": "narrator"
+        },
+        {
+          "text": "asked",
+          "startMs": 128875,
+          "endMs": 129390,
+          "role": "narrator"
+        },
+        {
+          "text": "If",
+          "startMs": 129654,
+          "endMs": 129787,
+          "role": "narrator"
+        },
+        {
+          "text": "it",
+          "startMs": 129800,
+          "endMs": 129919,
+          "role": "narrator"
+        },
+        {
+          "text": "is",
+          "startMs": 129933,
+          "endMs": 130051,
+          "role": "narrator"
+        },
+        {
+          "text": "your",
+          "startMs": 130064,
+          "endMs": 130197,
+          "role": "narrator"
+        },
+        {
+          "text": "bag",
+          "startMs": 130210,
+          "endMs": 130633,
+          "role": "narrator"
+        },
+        {
+          "text": "tell",
+          "startMs": 130924,
+          "endMs": 131214,
+          "role": "narrator"
+        },
+        {
+          "text": "me",
+          "startMs": 131227,
+          "endMs": 131360,
+          "role": "narrator"
+        },
+        {
+          "text": "what",
+          "startMs": 131373,
+          "endMs": 131611,
+          "role": "narrator"
+        },
+        {
+          "text": "is",
+          "startMs": 131624,
+          "endMs": 131757,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 131770,
+          "endMs": 131888,
+          "role": "narrator"
+        },
+        {
+          "text": "it",
+          "startMs": 131901,
+          "endMs": 132193,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "“Then the hill man began to list the contents, and the list grew stranger with every breath.",
+      "startChar": 1560,
+      "endChar": 1651,
+      "startMs": 133218,
+      "endMs": 138527,
+      "words": [
+        {
+          "text": "Then",
+          "startMs": 133218,
+          "endMs": 133443,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 133456,
+          "endMs": 133549,
+          "role": "narrator"
+        },
+        {
+          "text": "hill",
+          "startMs": 133562,
+          "endMs": 133879,
+          "role": "narrator"
+        },
+        {
+          "text": "man",
+          "startMs": 133892,
+          "endMs": 134169,
+          "role": "narrator"
+        },
+        {
+          "text": "began",
+          "startMs": 134183,
+          "endMs": 134539,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 134552,
+          "endMs": 134684,
+          "role": "narrator"
+        },
+        {
+          "text": "list",
+          "startMs": 134697,
+          "endMs": 135001,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 135015,
+          "endMs": 135094,
+          "role": "narrator"
+        },
+        {
+          "text": "contents",
+          "startMs": 135107,
+          "endMs": 135846,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 136083,
+          "endMs": 136203,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 136216,
+          "endMs": 136321,
+          "role": "narrator"
+        },
+        {
+          "text": "list",
+          "startMs": 136334,
+          "endMs": 136664,
+          "role": "narrator"
+        },
+        {
+          "text": "grew",
+          "startMs": 136678,
+          "endMs": 136902,
+          "role": "narrator"
+        },
+        {
+          "text": "stranger",
+          "startMs": 136915,
+          "endMs": 137457,
+          "role": "narrator"
+        },
+        {
+          "text": "with",
+          "startMs": 137470,
+          "endMs": 137655,
+          "role": "narrator"
+        },
+        {
+          "text": "every",
+          "startMs": 137668,
+          "endMs": 137985,
+          "role": "narrator"
+        },
+        {
+          "text": "breath",
+          "startMs": 137998,
+          "endMs": 138527,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "“‘In my bag,’ he said, ‘there are two silver sticks for eye-paint, and two gilt cups, and two candlesticks. There are two tents, two platters, two spoons, a cushion, two rugs, two jugs, a cooking pot, and a long needle. There is a cat, and two dogs, and two saddles, and two fur coats. There is a cow, and two calves, and a goat, and two sheep, and two lambs. There are two green pavilions, a camel, and two she-camels. There is a lioness and two lions. There is a mattress, two sofas, two halls, and a kitchen with two doors. And there is a company of hill men who will swear that the bag is my bag.’",
+      "startChar": 1652,
+      "endChar": 2252,
+      "startMs": 139552,
+      "endMs": 186787,
+      "words": [
+        {
+          "text": "In",
+          "startMs": 139552,
+          "endMs": 139723,
+          "role": "narrator"
+        },
+        {
+          "text": "my",
+          "startMs": 139736,
+          "endMs": 139921,
+          "role": "narrator"
+        },
+        {
+          "text": "bag",
+          "startMs": 139934,
+          "endMs": 140328,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 140619,
+          "endMs": 140750,
+          "role": "narrator"
+        },
+        {
+          "text": "said",
+          "startMs": 140764,
+          "endMs": 141093,
+          "role": "narrator"
+        },
+        {
+          "text": "there",
+          "startMs": 141329,
+          "endMs": 141461,
+          "role": "narrator"
+        },
+        {
+          "text": "are",
+          "startMs": 141474,
+          "endMs": 141606,
+          "role": "narrator"
+        },
+        {
+          "text": "two",
+          "startMs": 141619,
+          "endMs": 141895,
+          "role": "narrator"
+        },
+        {
+          "text": "silver",
+          "startMs": 141908,
+          "endMs": 142329,
+          "role": "narrator"
+        },
+        {
+          "text": "sticks",
+          "startMs": 142343,
+          "endMs": 142737,
+          "role": "narrator"
+        },
+        {
+          "text": "for",
+          "startMs": 142752,
+          "endMs": 142857,
+          "role": "narrator"
+        },
+        {
+          "text": "eye-paint",
+          "startMs": 142870,
+          "endMs": 143462,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 143646,
+          "endMs": 143791,
+          "role": "narrator"
+        },
+        {
+          "text": "two",
+          "startMs": 143804,
+          "endMs": 144067,
+          "role": "narrator"
+        },
+        {
+          "text": "gilt",
+          "startMs": 144080,
+          "endMs": 144370,
+          "role": "narrator"
+        },
+        {
+          "text": "cups",
+          "startMs": 144383,
+          "endMs": 144830,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 145042,
+          "endMs": 145213,
+          "role": "narrator"
+        },
+        {
+          "text": "two",
+          "startMs": 145226,
+          "endMs": 145516,
+          "role": "narrator"
+        },
+        {
+          "text": "candlesticks",
+          "startMs": 145529,
+          "endMs": 146529,
+          "role": "narrator"
+        },
+        {
+          "text": "There",
+          "startMs": 147440,
+          "endMs": 147572,
+          "role": "narrator"
+        },
+        {
+          "text": "are",
+          "startMs": 147585,
+          "endMs": 147756,
+          "role": "narrator"
+        },
+        {
+          "text": "two",
+          "startMs": 147769,
+          "endMs": 148046,
+          "role": "narrator"
+        },
+        {
+          "text": "tents",
+          "startMs": 148059,
+          "endMs": 148651,
+          "role": "narrator"
+        },
+        {
+          "text": "two",
+          "startMs": 148861,
+          "endMs": 149072,
+          "role": "narrator"
+        },
+        {
+          "text": "platters",
+          "startMs": 149085,
+          "endMs": 149678,
+          "role": "narrator"
+        },
+        {
+          "text": "two",
+          "startMs": 149902,
+          "endMs": 150139,
+          "role": "narrator"
+        },
+        {
+          "text": "spoons",
+          "startMs": 150152,
+          "endMs": 150731,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 150876,
+          "endMs": 150928,
+          "role": "narrator"
+        },
+        {
+          "text": "cushion",
+          "startMs": 150941,
+          "endMs": 151534,
+          "role": "narrator"
+        },
+        {
+          "text": "two",
+          "startMs": 151798,
+          "endMs": 152034,
+          "role": "narrator"
+        },
+        {
+          "text": "rugs",
+          "startMs": 152048,
+          "endMs": 152495,
+          "role": "narrator"
+        },
+        {
+          "text": "two",
+          "startMs": 152719,
+          "endMs": 152955,
+          "role": "narrator"
+        },
+        {
+          "text": "jugs",
+          "startMs": 152969,
+          "endMs": 153416,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 153613,
+          "endMs": 153666,
+          "role": "narrator"
+        },
+        {
+          "text": "cooking",
+          "startMs": 153679,
+          "endMs": 154062,
+          "role": "narrator"
+        },
+        {
+          "text": "pot",
+          "startMs": 154075,
+          "endMs": 154470,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 154785,
+          "endMs": 154943,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 154957,
+          "endMs": 155022,
+          "role": "narrator"
+        },
+        {
+          "text": "long",
+          "startMs": 155035,
+          "endMs": 155338,
+          "role": "narrator"
+        },
+        {
+          "text": "needle",
+          "startMs": 155351,
+          "endMs": 155851,
+          "role": "narrator"
+        },
+        {
+          "text": "There",
+          "startMs": 156773,
+          "endMs": 156918,
+          "role": "narrator"
+        },
+        {
+          "text": "is",
+          "startMs": 156931,
+          "endMs": 157102,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 157115,
+          "endMs": 157194,
+          "role": "narrator"
+        },
+        {
+          "text": "cat",
+          "startMs": 157208,
+          "endMs": 157708,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 157971,
+          "endMs": 158143,
+          "role": "narrator"
+        },
+        {
+          "text": "two",
+          "startMs": 158156,
+          "endMs": 158406,
+          "role": "narrator"
+        },
+        {
+          "text": "dogs",
+          "startMs": 158419,
+          "endMs": 158893,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 159143,
+          "endMs": 159301,
+          "role": "narrator"
+        },
+        {
+          "text": "two",
+          "startMs": 159314,
+          "endMs": 159537,
+          "role": "narrator"
+        },
+        {
+          "text": "saddles",
+          "startMs": 159551,
+          "endMs": 160195,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 160420,
+          "endMs": 160591,
+          "role": "narrator"
+        },
+        {
+          "text": "two",
+          "startMs": 160604,
+          "endMs": 160854,
+          "role": "narrator"
+        },
+        {
+          "text": "fur",
+          "startMs": 160867,
+          "endMs": 161144,
+          "role": "narrator"
+        },
+        {
+          "text": "coats",
+          "startMs": 161157,
+          "endMs": 161749,
+          "role": "narrator"
+        },
+        {
+          "text": "There",
+          "startMs": 162671,
+          "endMs": 162816,
+          "role": "narrator"
+        },
+        {
+          "text": "is",
+          "startMs": 162829,
+          "endMs": 163013,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 163026,
+          "endMs": 163092,
+          "role": "narrator"
+        },
+        {
+          "text": "cow",
+          "startMs": 163105,
+          "endMs": 163553,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 163737,
+          "endMs": 163908,
+          "role": "narrator"
+        },
+        {
+          "text": "two",
+          "startMs": 163921,
+          "endMs": 164171,
+          "role": "narrator"
+        },
+        {
+          "text": "calves",
+          "startMs": 164184,
+          "endMs": 164698,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 164948,
+          "endMs": 165106,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 165119,
+          "endMs": 165185,
+          "role": "narrator"
+        },
+        {
+          "text": "goat",
+          "startMs": 165198,
+          "endMs": 165633,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 165869,
+          "endMs": 166014,
+          "role": "narrator"
+        },
+        {
+          "text": "two",
+          "startMs": 166027,
+          "endMs": 166277,
+          "role": "narrator"
+        },
+        {
+          "text": "sheep",
+          "startMs": 166290,
+          "endMs": 166751,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 166936,
+          "endMs": 167107,
+          "role": "narrator"
+        },
+        {
+          "text": "two",
+          "startMs": 167120,
+          "endMs": 167357,
+          "role": "narrator"
+        },
+        {
+          "text": "lambs",
+          "startMs": 167370,
+          "endMs": 167949,
+          "role": "narrator"
+        },
+        {
+          "text": "There",
+          "startMs": 168870,
+          "endMs": 169002,
+          "role": "narrator"
+        },
+        {
+          "text": "are",
+          "startMs": 169015,
+          "endMs": 169148,
+          "role": "narrator"
+        },
+        {
+          "text": "two",
+          "startMs": 169161,
+          "endMs": 169450,
+          "role": "narrator"
+        },
+        {
+          "text": "green",
+          "startMs": 169464,
+          "endMs": 169753,
+          "role": "narrator"
+        },
+        {
+          "text": "pavilions",
+          "startMs": 169766,
+          "endMs": 170516,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 170635,
+          "endMs": 170687,
+          "role": "narrator"
+        },
+        {
+          "text": "camel",
+          "startMs": 170700,
+          "endMs": 171174,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 171425,
+          "endMs": 171583,
+          "role": "narrator"
+        },
+        {
+          "text": "two",
+          "startMs": 171596,
+          "endMs": 171872,
+          "role": "narrator"
+        },
+        {
+          "text": "she-camels",
+          "startMs": 171886,
+          "endMs": 172833,
+          "role": "narrator"
+        },
+        {
+          "text": "There",
+          "startMs": 173755,
+          "endMs": 173926,
+          "role": "narrator"
+        },
+        {
+          "text": "is",
+          "startMs": 173939,
+          "endMs": 174123,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 174137,
+          "endMs": 174202,
+          "role": "narrator"
+        },
+        {
+          "text": "lioness",
+          "startMs": 174216,
+          "endMs": 174847,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 174860,
+          "endMs": 174992,
+          "role": "narrator"
+        },
+        {
+          "text": "two",
+          "startMs": 175005,
+          "endMs": 175242,
+          "role": "narrator"
+        },
+        {
+          "text": "lions",
+          "startMs": 175255,
+          "endMs": 175940,
+          "role": "narrator"
+        },
+        {
+          "text": "There",
+          "startMs": 176848,
+          "endMs": 177006,
+          "role": "narrator"
+        },
+        {
+          "text": "is",
+          "startMs": 177019,
+          "endMs": 177203,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 177217,
+          "endMs": 177282,
+          "role": "narrator"
+        },
+        {
+          "text": "mattress",
+          "startMs": 177295,
+          "endMs": 177928,
+          "role": "narrator"
+        },
+        {
+          "text": "two",
+          "startMs": 178073,
+          "endMs": 178310,
+          "role": "narrator"
+        },
+        {
+          "text": "sofas",
+          "startMs": 178323,
+          "endMs": 178968,
+          "role": "narrator"
+        },
+        {
+          "text": "two",
+          "startMs": 179125,
+          "endMs": 179389,
+          "role": "narrator"
+        },
+        {
+          "text": "halls",
+          "startMs": 179402,
+          "endMs": 179928,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 180153,
+          "endMs": 180311,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 180324,
+          "endMs": 180390,
+          "role": "narrator"
+        },
+        {
+          "text": "kitchen",
+          "startMs": 180403,
+          "endMs": 180811,
+          "role": "narrator"
+        },
+        {
+          "text": "with",
+          "startMs": 180824,
+          "endMs": 181034,
+          "role": "narrator"
+        },
+        {
+          "text": "two",
+          "startMs": 181047,
+          "endMs": 181297,
+          "role": "narrator"
+        },
+        {
+          "text": "doors",
+          "startMs": 181311,
+          "endMs": 181850,
+          "role": "narrator"
+        },
+        {
+          "text": "And",
+          "startMs": 182759,
+          "endMs": 182943,
+          "role": "narrator"
+        },
+        {
+          "text": "there",
+          "startMs": 182956,
+          "endMs": 183088,
+          "role": "narrator"
+        },
+        {
+          "text": "is",
+          "startMs": 183101,
+          "endMs": 183285,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 183298,
+          "endMs": 183364,
+          "role": "narrator"
+        },
+        {
+          "text": "company",
+          "startMs": 183377,
+          "endMs": 183891,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 183904,
+          "endMs": 184009,
+          "role": "narrator"
+        },
+        {
+          "text": "hill",
+          "startMs": 184022,
+          "endMs": 184233,
+          "role": "narrator"
+        },
+        {
+          "text": "men",
+          "startMs": 184246,
+          "endMs": 184576,
+          "role": "narrator"
+        },
+        {
+          "text": "who",
+          "startMs": 184589,
+          "endMs": 184734,
+          "role": "narrator"
+        },
+        {
+          "text": "will",
+          "startMs": 184747,
+          "endMs": 184918,
+          "role": "narrator"
+        },
+        {
+          "text": "swear",
+          "startMs": 184931,
+          "endMs": 185286,
+          "role": "narrator"
+        },
+        {
+          "text": "that",
+          "startMs": 185299,
+          "endMs": 185457,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 185471,
+          "endMs": 185589,
+          "role": "narrator"
+        },
+        {
+          "text": "bag",
+          "startMs": 185602,
+          "endMs": 185984,
+          "role": "narrator"
+        },
+        {
+          "text": "is",
+          "startMs": 185997,
+          "endMs": 186128,
+          "role": "narrator"
+        },
+        {
+          "text": "my",
+          "startMs": 186142,
+          "endMs": 186313,
+          "role": "narrator"
+        },
+        {
+          "text": "bag",
+          "startMs": 186326,
+          "endMs": 186787,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "“The court grew very quiet. A clerk stopped writing.",
+      "startChar": 2253,
+      "endChar": 2304,
+      "startMs": 187814,
+      "endMs": 192189,
+      "words": [
+        {
+          "text": "The court",
+          "startMs": 187814,
+          "endMs": 188343,
+          "role": "narrator"
+        },
+        {
+          "text": "grew",
+          "startMs": 188357,
+          "endMs": 188687,
+          "role": "narrator"
+        },
+        {
+          "text": "very",
+          "startMs": 188700,
+          "endMs": 189043,
+          "role": "narrator"
+        },
+        {
+          "text": "quiet",
+          "startMs": 189056,
+          "endMs": 189743,
+          "role": "narrator"
+        },
+        {
+          "text": "A",
+          "startMs": 190657,
+          "endMs": 190762,
+          "role": "narrator"
+        },
+        {
+          "text": "clerk",
+          "startMs": 190775,
+          "endMs": 191159,
+          "role": "narrator"
+        },
+        {
+          "text": "stopped",
+          "startMs": 191172,
+          "endMs": 191569,
+          "role": "narrator"
+        },
+        {
+          "text": "writing",
+          "startMs": 191582,
+          "endMs": 192189,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "“The Kazi turned to me. ‘And you, Ali? What do you say is in the bag?’",
+      "startChar": 2305,
+      "endChar": 2374,
+      "startMs": 193212,
+      "endMs": 198984,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 193212,
+          "endMs": 193358,
+          "role": "narrator"
+        },
+        {
+          "text": "Kazi",
+          "startMs": 193371,
+          "endMs": 193727,
+          "role": "narrator"
+        },
+        {
+          "text": "turned",
+          "startMs": 193740,
+          "endMs": 194070,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 194084,
+          "endMs": 194203,
+          "role": "narrator"
+        },
+        {
+          "text": "me",
+          "startMs": 194216,
+          "endMs": 194520,
+          "role": "narrator"
+        },
+        {
+          "text": "And",
+          "startMs": 195432,
+          "endMs": 195604,
+          "role": "narrator"
+        },
+        {
+          "text": "you",
+          "startMs": 195618,
+          "endMs": 195882,
+          "role": "narrator"
+        },
+        {
+          "text": "Ali",
+          "startMs": 195987,
+          "endMs": 196489,
+          "role": "narrator"
+        },
+        {
+          "text": "What",
+          "startMs": 197400,
+          "endMs": 197624,
+          "role": "narrator"
+        },
+        {
+          "text": "do",
+          "startMs": 197638,
+          "endMs": 197730,
+          "role": "narrator"
+        },
+        {
+          "text": "you",
+          "startMs": 197743,
+          "endMs": 197861,
+          "role": "narrator"
+        },
+        {
+          "text": "say",
+          "startMs": 197875,
+          "endMs": 198139,
+          "role": "narrator"
+        },
+        {
+          "text": "is",
+          "startMs": 198152,
+          "endMs": 198284,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 198298,
+          "endMs": 198403,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 198416,
+          "endMs": 198508,
+          "role": "narrator"
+        },
+        {
+          "text": "bag",
+          "startMs": 198521,
+          "endMs": 198984,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "“I was bewildered, but I would not be outdone. I stepped forward and said, ‘May the judge be well. In my wallet there is a little ruined house, and another house with no door, and a dog kennel, and a boys’ school. There are tents and tent ropes. There are the cities of Bassorah and Baghdad, and a smith’s forge, and a fishing net, and a crowd of witnesses who will swear that the bag is my bag.’",
+      "startChar": 2375,
+      "endChar": 2770,
+      "startMs": 200026,
+      "endMs": 226813,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 200026,
+          "endMs": 200197,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 200210,
+          "endMs": 200381,
+          "role": "narrator"
+        },
+        {
+          "text": "bewildered",
+          "startMs": 200395,
+          "endMs": 201080,
+          "role": "narrator"
+        },
+        {
+          "text": "but",
+          "startMs": 201409,
+          "endMs": 201580,
+          "role": "narrator"
+        },
+        {
+          "text": "I",
+          "startMs": 201593,
+          "endMs": 201672,
+          "role": "narrator"
+        },
+        {
+          "text": "would",
+          "startMs": 201685,
+          "endMs": 201870,
+          "role": "narrator"
+        },
+        {
+          "text": "not",
+          "startMs": 201883,
+          "endMs": 202186,
+          "role": "narrator"
+        },
+        {
+          "text": "be",
+          "startMs": 202199,
+          "endMs": 202331,
+          "role": "narrator"
+        },
+        {
+          "text": "outdone",
+          "startMs": 202344,
+          "endMs": 202936,
+          "role": "narrator"
+        },
+        {
+          "text": "I",
+          "startMs": 203848,
+          "endMs": 203966,
+          "role": "narrator"
+        },
+        {
+          "text": "stepped",
+          "startMs": 203979,
+          "endMs": 204375,
+          "role": "narrator"
+        },
+        {
+          "text": "forward",
+          "startMs": 204388,
+          "endMs": 204756,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 204770,
+          "endMs": 204888,
+          "role": "narrator"
+        },
+        {
+          "text": "said",
+          "startMs": 204901,
+          "endMs": 205256,
+          "role": "narrator"
+        },
+        {
+          "text": "May",
+          "startMs": 205506,
+          "endMs": 205705,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 205718,
+          "endMs": 205850,
+          "role": "narrator"
+        },
+        {
+          "text": "judge",
+          "startMs": 205863,
+          "endMs": 206178,
+          "role": "narrator"
+        },
+        {
+          "text": "be",
+          "startMs": 206192,
+          "endMs": 206310,
+          "role": "narrator"
+        },
+        {
+          "text": "well",
+          "startMs": 206323,
+          "endMs": 206771,
+          "role": "narrator"
+        },
+        {
+          "text": "In",
+          "startMs": 207693,
+          "endMs": 207864,
+          "role": "narrator"
+        },
+        {
+          "text": "my",
+          "startMs": 207877,
+          "endMs": 208048,
+          "role": "narrator"
+        },
+        {
+          "text": "wallet",
+          "startMs": 208061,
+          "endMs": 208470,
+          "role": "narrator"
+        },
+        {
+          "text": "there",
+          "startMs": 208483,
+          "endMs": 208602,
+          "role": "narrator"
+        },
+        {
+          "text": "is",
+          "startMs": 208615,
+          "endMs": 208799,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 208812,
+          "endMs": 208878,
+          "role": "narrator"
+        },
+        {
+          "text": "little",
+          "startMs": 208891,
+          "endMs": 209273,
+          "role": "narrator"
+        },
+        {
+          "text": "ruined",
+          "startMs": 209286,
+          "endMs": 209603,
+          "role": "narrator"
+        },
+        {
+          "text": "house",
+          "startMs": 209616,
+          "endMs": 210103,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 210287,
+          "endMs": 210445,
+          "role": "narrator"
+        },
+        {
+          "text": "another",
+          "startMs": 210458,
+          "endMs": 210801,
+          "role": "narrator"
+        },
+        {
+          "text": "house",
+          "startMs": 210814,
+          "endMs": 211182,
+          "role": "narrator"
+        },
+        {
+          "text": "with",
+          "startMs": 211196,
+          "endMs": 211367,
+          "role": "narrator"
+        },
+        {
+          "text": "no",
+          "startMs": 211380,
+          "endMs": 211617,
+          "role": "narrator"
+        },
+        {
+          "text": "door",
+          "startMs": 211630,
+          "endMs": 212026,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 212302,
+          "endMs": 212473,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 212486,
+          "endMs": 212578,
+          "role": "narrator"
+        },
+        {
+          "text": "dog",
+          "startMs": 212591,
+          "endMs": 212894,
+          "role": "narrator"
+        },
+        {
+          "text": "kennel",
+          "startMs": 212907,
+          "endMs": 213342,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 213592,
+          "endMs": 213711,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 213724,
+          "endMs": 213803,
+          "role": "narrator"
+        },
+        {
+          "text": "boys’",
+          "startMs": 213816,
+          "endMs": 214158,
+          "role": "narrator"
+        },
+        {
+          "text": "school",
+          "startMs": 214171,
+          "endMs": 214672,
+          "role": "narrator"
+        },
+        {
+          "text": "There",
+          "startMs": 215580,
+          "endMs": 215712,
+          "role": "narrator"
+        },
+        {
+          "text": "are",
+          "startMs": 215725,
+          "endMs": 215844,
+          "role": "narrator"
+        },
+        {
+          "text": "tents",
+          "startMs": 215858,
+          "endMs": 216344,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 216358,
+          "endMs": 216489,
+          "role": "narrator"
+        },
+        {
+          "text": "tent",
+          "startMs": 216502,
+          "endMs": 216818,
+          "role": "narrator"
+        },
+        {
+          "text": "ropes",
+          "startMs": 216831,
+          "endMs": 217385,
+          "role": "narrator"
+        },
+        {
+          "text": "There",
+          "startMs": 218294,
+          "endMs": 218439,
+          "role": "narrator"
+        },
+        {
+          "text": "are",
+          "startMs": 218452,
+          "endMs": 218596,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 218610,
+          "endMs": 218715,
+          "role": "narrator"
+        },
+        {
+          "text": "cities",
+          "startMs": 218728,
+          "endMs": 219096,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 219110,
+          "endMs": 219241,
+          "role": "narrator"
+        },
+        {
+          "text": "Bassorah",
+          "startMs": 219254,
+          "endMs": 219834,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 219847,
+          "endMs": 219966,
+          "role": "narrator"
+        },
+        {
+          "text": "Baghdad",
+          "startMs": 219979,
+          "endMs": 220545,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 220755,
+          "endMs": 220901,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 220914,
+          "endMs": 220980,
+          "role": "narrator"
+        },
+        {
+          "text": "smith’s",
+          "startMs": 220993,
+          "endMs": 221414,
+          "role": "narrator"
+        },
+        {
+          "text": "forge",
+          "startMs": 221427,
+          "endMs": 221862,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 222192,
+          "endMs": 222323,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 222336,
+          "endMs": 222402,
+          "role": "narrator"
+        },
+        {
+          "text": "fishing",
+          "startMs": 222415,
+          "endMs": 222810,
+          "role": "narrator"
+        },
+        {
+          "text": "net",
+          "startMs": 222823,
+          "endMs": 223152,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 223390,
+          "endMs": 223535,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 223548,
+          "endMs": 223614,
+          "role": "narrator"
+        },
+        {
+          "text": "crowd",
+          "startMs": 223627,
+          "endMs": 223982,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 223995,
+          "endMs": 224114,
+          "role": "narrator"
+        },
+        {
+          "text": "witnesses",
+          "startMs": 224127,
+          "endMs": 224667,
+          "role": "narrator"
+        },
+        {
+          "text": "who",
+          "startMs": 224680,
+          "endMs": 224799,
+          "role": "narrator"
+        },
+        {
+          "text": "will",
+          "startMs": 224812,
+          "endMs": 224983,
+          "role": "narrator"
+        },
+        {
+          "text": "swear",
+          "startMs": 224996,
+          "endMs": 225338,
+          "role": "narrator"
+        },
+        {
+          "text": "that",
+          "startMs": 225351,
+          "endMs": 225509,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 225522,
+          "endMs": 225641,
+          "role": "narrator"
+        },
+        {
+          "text": "bag",
+          "startMs": 225654,
+          "endMs": 226010,
+          "role": "narrator"
+        },
+        {
+          "text": "is",
+          "startMs": 226023,
+          "endMs": 226155,
+          "role": "narrator"
+        },
+        {
+          "text": "my",
+          "startMs": 226168,
+          "endMs": 226339,
+          "role": "narrator"
+        },
+        {
+          "text": "bag",
+          "startMs": 226352,
+          "endMs": 226813,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "“The hill man heard me and began again, louder than before. He said his bag held castles and towers, and men playing chess. He said it held a mare and two colts, and two long lances. He said it held a lion and two hares, a city and two villages, and a Kazi with two helpers who would swear the bag was his.",
+      "startChar": 2771,
+      "endChar": 3076,
+      "startMs": 227840,
+      "endMs": 249837,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 227840,
+          "endMs": 227945,
+          "role": "narrator"
+        },
+        {
+          "text": "hill",
+          "startMs": 227959,
+          "endMs": 228248,
+          "role": "narrator"
+        },
+        {
+          "text": "man",
+          "startMs": 228261,
+          "endMs": 228538,
+          "role": "narrator"
+        },
+        {
+          "text": "heard",
+          "startMs": 228552,
+          "endMs": 228867,
+          "role": "narrator"
+        },
+        {
+          "text": "me",
+          "startMs": 228881,
+          "endMs": 229025,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 229039,
+          "endMs": 229144,
+          "role": "narrator"
+        },
+        {
+          "text": "began",
+          "startMs": 229157,
+          "endMs": 229513,
+          "role": "narrator"
+        },
+        {
+          "text": "again",
+          "startMs": 229526,
+          "endMs": 229974,
+          "role": "narrator"
+        },
+        {
+          "text": "louder",
+          "startMs": 230211,
+          "endMs": 230646,
+          "role": "narrator"
+        },
+        {
+          "text": "than",
+          "startMs": 230659,
+          "endMs": 230830,
+          "role": "narrator"
+        },
+        {
+          "text": "before",
+          "startMs": 230843,
+          "endMs": 231410,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 232334,
+          "endMs": 232466,
+          "role": "narrator"
+        },
+        {
+          "text": "said",
+          "startMs": 232479,
+          "endMs": 232716,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 232729,
+          "endMs": 232927,
+          "role": "narrator"
+        },
+        {
+          "text": "bag",
+          "startMs": 232940,
+          "endMs": 233216,
+          "role": "narrator"
+        },
+        {
+          "text": "held",
+          "startMs": 233229,
+          "endMs": 233546,
+          "role": "narrator"
+        },
+        {
+          "text": "castles",
+          "startMs": 233559,
+          "endMs": 234086,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 234099,
+          "endMs": 234204,
+          "role": "narrator"
+        },
+        {
+          "text": "towers",
+          "startMs": 234217,
+          "endMs": 234837,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 235047,
+          "endMs": 235192,
+          "role": "narrator"
+        },
+        {
+          "text": "men",
+          "startMs": 235205,
+          "endMs": 235468,
+          "role": "narrator"
+        },
+        {
+          "text": "playing",
+          "startMs": 235481,
+          "endMs": 235851,
+          "role": "narrator"
+        },
+        {
+          "text": "chess",
+          "startMs": 235864,
+          "endMs": 236390,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 237312,
+          "endMs": 237457,
+          "role": "narrator"
+        },
+        {
+          "text": "said",
+          "startMs": 237470,
+          "endMs": 237695,
+          "role": "narrator"
+        },
+        {
+          "text": "it",
+          "startMs": 237708,
+          "endMs": 237813,
+          "role": "narrator"
+        },
+        {
+          "text": "held",
+          "startMs": 237826,
+          "endMs": 238103,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 238116,
+          "endMs": 238182,
+          "role": "narrator"
+        },
+        {
+          "text": "mare",
+          "startMs": 238195,
+          "endMs": 238458,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 238471,
+          "endMs": 238642,
+          "role": "narrator"
+        },
+        {
+          "text": "two",
+          "startMs": 238655,
+          "endMs": 238906,
+          "role": "narrator"
+        },
+        {
+          "text": "colts",
+          "startMs": 238920,
+          "endMs": 239512,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 239696,
+          "endMs": 239842,
+          "role": "narrator"
+        },
+        {
+          "text": "two",
+          "startMs": 239855,
+          "endMs": 240105,
+          "role": "narrator"
+        },
+        {
+          "text": "long",
+          "startMs": 240118,
+          "endMs": 240381,
+          "role": "narrator"
+        },
+        {
+          "text": "lances",
+          "startMs": 240394,
+          "endMs": 241119,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 242041,
+          "endMs": 242199,
+          "role": "narrator"
+        },
+        {
+          "text": "said",
+          "startMs": 242212,
+          "endMs": 242423,
+          "role": "narrator"
+        },
+        {
+          "text": "it",
+          "startMs": 242436,
+          "endMs": 242541,
+          "role": "narrator"
+        },
+        {
+          "text": "held",
+          "startMs": 242554,
+          "endMs": 242817,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 242830,
+          "endMs": 242896,
+          "role": "narrator"
+        },
+        {
+          "text": "lion",
+          "startMs": 242909,
+          "endMs": 243384,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 243397,
+          "endMs": 243516,
+          "role": "narrator"
+        },
+        {
+          "text": "two",
+          "startMs": 243529,
+          "endMs": 243792,
+          "role": "narrator"
+        },
+        {
+          "text": "hares",
+          "startMs": 243805,
+          "endMs": 244332,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 244582,
+          "endMs": 244635,
+          "role": "narrator"
+        },
+        {
+          "text": "city",
+          "startMs": 244648,
+          "endMs": 245097,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 245202,
+          "endMs": 245347,
+          "role": "narrator"
+        },
+        {
+          "text": "two",
+          "startMs": 245360,
+          "endMs": 245597,
+          "role": "narrator"
+        },
+        {
+          "text": "villages",
+          "startMs": 245610,
+          "endMs": 246269,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 246571,
+          "endMs": 246716,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 246729,
+          "endMs": 246795,
+          "role": "narrator"
+        },
+        {
+          "text": "Kazi",
+          "startMs": 246808,
+          "endMs": 247151,
+          "role": "narrator"
+        },
+        {
+          "text": "with",
+          "startMs": 247164,
+          "endMs": 247362,
+          "role": "narrator"
+        },
+        {
+          "text": "two",
+          "startMs": 247375,
+          "endMs": 247612,
+          "role": "narrator"
+        },
+        {
+          "text": "helpers",
+          "startMs": 247625,
+          "endMs": 248112,
+          "role": "narrator"
+        },
+        {
+          "text": "who",
+          "startMs": 248125,
+          "endMs": 248257,
+          "role": "narrator"
+        },
+        {
+          "text": "would",
+          "startMs": 248271,
+          "endMs": 248455,
+          "role": "narrator"
+        },
+        {
+          "text": "swear",
+          "startMs": 248468,
+          "endMs": 248744,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 248758,
+          "endMs": 248889,
+          "role": "narrator"
+        },
+        {
+          "text": "bag",
+          "startMs": 248902,
+          "endMs": 249206,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 249219,
+          "endMs": 249390,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 249403,
+          "endMs": 249837,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "“I felt my temper rise. I answered with an even longer song of nonsense. I said the bag held a coat of mail and a sword, and fighting rams, and barking dogs, and gardens and vines. I said it held figs and apples, feasts and music, drums and flags. I said it held the rivers Tigris and Euphrates, and towns from one end of the land to the other, and a hundred thousand gold pieces. I said it held a thousand sharp razors, unless the Kazi gave the bag to me.",
+      "startChar": 3077,
+      "endChar": 3532,
+      "startMs": 250878,
+      "endMs": 284573,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 250878,
+          "endMs": 250997,
+          "role": "narrator"
+        },
+        {
+          "text": "felt",
+          "startMs": 251010,
+          "endMs": 251339,
+          "role": "narrator"
+        },
+        {
+          "text": "my",
+          "startMs": 251352,
+          "endMs": 251497,
+          "role": "narrator"
+        },
+        {
+          "text": "temper",
+          "startMs": 251510,
+          "endMs": 251919,
+          "role": "narrator"
+        },
+        {
+          "text": "rise",
+          "startMs": 251932,
+          "endMs": 252471,
+          "role": "narrator"
+        },
+        {
+          "text": "I",
+          "startMs": 253383,
+          "endMs": 253541,
+          "role": "narrator"
+        },
+        {
+          "text": "answered",
+          "startMs": 253554,
+          "endMs": 254027,
+          "role": "narrator"
+        },
+        {
+          "text": "with",
+          "startMs": 254041,
+          "endMs": 254172,
+          "role": "narrator"
+        },
+        {
+          "text": "an",
+          "startMs": 254185,
+          "endMs": 254304,
+          "role": "narrator"
+        },
+        {
+          "text": "even",
+          "startMs": 254317,
+          "endMs": 254659,
+          "role": "narrator"
+        },
+        {
+          "text": "longer",
+          "startMs": 254672,
+          "endMs": 255029,
+          "role": "narrator"
+        },
+        {
+          "text": "song",
+          "startMs": 255042,
+          "endMs": 255384,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 255397,
+          "endMs": 255515,
+          "role": "narrator"
+        },
+        {
+          "text": "nonsense",
+          "startMs": 255529,
+          "endMs": 256306,
+          "role": "narrator"
+        },
+        {
+          "text": "I",
+          "startMs": 257214,
+          "endMs": 257345,
+          "role": "narrator"
+        },
+        {
+          "text": "said",
+          "startMs": 257358,
+          "endMs": 257608,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 257622,
+          "endMs": 257727,
+          "role": "narrator"
+        },
+        {
+          "text": "bag",
+          "startMs": 257740,
+          "endMs": 258057,
+          "role": "narrator"
+        },
+        {
+          "text": "held",
+          "startMs": 258070,
+          "endMs": 258346,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 258359,
+          "endMs": 258425,
+          "role": "narrator"
+        },
+        {
+          "text": "coat",
+          "startMs": 258438,
+          "endMs": 258715,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 258728,
+          "endMs": 258859,
+          "role": "narrator"
+        },
+        {
+          "text": "mail",
+          "startMs": 258873,
+          "endMs": 259241,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 259254,
+          "endMs": 259346,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 259359,
+          "endMs": 259412,
+          "role": "narrator"
+        },
+        {
+          "text": "sword",
+          "startMs": 259425,
+          "endMs": 259887,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 260137,
+          "endMs": 260295,
+          "role": "narrator"
+        },
+        {
+          "text": "fighting",
+          "startMs": 260308,
+          "endMs": 260795,
+          "role": "narrator"
+        },
+        {
+          "text": "rams",
+          "startMs": 260808,
+          "endMs": 261282,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 261559,
+          "endMs": 261730,
+          "role": "narrator"
+        },
+        {
+          "text": "barking",
+          "startMs": 261743,
+          "endMs": 262177,
+          "role": "narrator"
+        },
+        {
+          "text": "dogs",
+          "startMs": 262190,
+          "endMs": 262626,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 262836,
+          "endMs": 263020,
+          "role": "narrator"
+        },
+        {
+          "text": "gardens",
+          "startMs": 263034,
+          "endMs": 263665,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 263757,
+          "endMs": 263902,
+          "role": "narrator"
+        },
+        {
+          "text": "vines",
+          "startMs": 263915,
+          "endMs": 264534,
+          "role": "narrator"
+        },
+        {
+          "text": "I",
+          "startMs": 265456,
+          "endMs": 265574,
+          "role": "narrator"
+        },
+        {
+          "text": "said",
+          "startMs": 265587,
+          "endMs": 265812,
+          "role": "narrator"
+        },
+        {
+          "text": "it",
+          "startMs": 265825,
+          "endMs": 265930,
+          "role": "narrator"
+        },
+        {
+          "text": "held",
+          "startMs": 265943,
+          "endMs": 266233,
+          "role": "narrator"
+        },
+        {
+          "text": "figs",
+          "startMs": 266246,
+          "endMs": 266562,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 266575,
+          "endMs": 266680,
+          "role": "narrator"
+        },
+        {
+          "text": "apples",
+          "startMs": 266693,
+          "endMs": 267272,
+          "role": "narrator"
+        },
+        {
+          "text": "feasts",
+          "startMs": 267458,
+          "endMs": 268023,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 268037,
+          "endMs": 268168,
+          "role": "narrator"
+        },
+        {
+          "text": "music",
+          "startMs": 268181,
+          "endMs": 268734,
+          "role": "narrator"
+        },
+        {
+          "text": "drums",
+          "startMs": 269011,
+          "endMs": 269537,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 269643,
+          "endMs": 269788,
+          "role": "narrator"
+        },
+        {
+          "text": "flags",
+          "startMs": 269801,
+          "endMs": 270406,
+          "role": "narrator"
+        },
+        {
+          "text": "I",
+          "startMs": 271328,
+          "endMs": 271460,
+          "role": "narrator"
+        },
+        {
+          "text": "said",
+          "startMs": 271473,
+          "endMs": 271696,
+          "role": "narrator"
+        },
+        {
+          "text": "it",
+          "startMs": 271710,
+          "endMs": 271815,
+          "role": "narrator"
+        },
+        {
+          "text": "held",
+          "startMs": 271828,
+          "endMs": 272105,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 272118,
+          "endMs": 272224,
+          "role": "narrator"
+        },
+        {
+          "text": "rivers",
+          "startMs": 272237,
+          "endMs": 272579,
+          "role": "narrator"
+        },
+        {
+          "text": "Tigris",
+          "startMs": 272592,
+          "endMs": 273132,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 273145,
+          "endMs": 273250,
+          "role": "narrator"
+        },
+        {
+          "text": "Euphrates",
+          "startMs": 273263,
+          "endMs": 274106,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 274330,
+          "endMs": 274501,
+          "role": "narrator"
+        },
+        {
+          "text": "towns",
+          "startMs": 274514,
+          "endMs": 274909,
+          "role": "narrator"
+        },
+        {
+          "text": "from",
+          "startMs": 274922,
+          "endMs": 275119,
+          "role": "narrator"
+        },
+        {
+          "text": "one",
+          "startMs": 275133,
+          "endMs": 275384,
+          "role": "narrator"
+        },
+        {
+          "text": "end",
+          "startMs": 275397,
+          "endMs": 275581,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 275594,
+          "endMs": 275686,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 275699,
+          "endMs": 275792,
+          "role": "narrator"
+        },
+        {
+          "text": "land",
+          "startMs": 275805,
+          "endMs": 276120,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 276134,
+          "endMs": 276239,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 276252,
+          "endMs": 276384,
+          "role": "narrator"
+        },
+        {
+          "text": "other",
+          "startMs": 276397,
+          "endMs": 276739,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 277043,
+          "endMs": 277187,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 277200,
+          "endMs": 277240,
+          "role": "narrator"
+        },
+        {
+          "text": "hundred",
+          "startMs": 277253,
+          "endMs": 277674,
+          "role": "narrator"
+        },
+        {
+          "text": "thousand",
+          "startMs": 277687,
+          "endMs": 278121,
+          "role": "narrator"
+        },
+        {
+          "text": "gold",
+          "startMs": 278135,
+          "endMs": 278491,
+          "role": "narrator"
+        },
+        {
+          "text": "pieces",
+          "startMs": 278504,
+          "endMs": 279136,
+          "role": "narrator"
+        },
+        {
+          "text": "I",
+          "startMs": 280045,
+          "endMs": 280163,
+          "role": "narrator"
+        },
+        {
+          "text": "said",
+          "startMs": 280176,
+          "endMs": 280400,
+          "role": "narrator"
+        },
+        {
+          "text": "it",
+          "startMs": 280413,
+          "endMs": 280518,
+          "role": "narrator"
+        },
+        {
+          "text": "held",
+          "startMs": 280531,
+          "endMs": 280794,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 280808,
+          "endMs": 280887,
+          "role": "narrator"
+        },
+        {
+          "text": "thousand",
+          "startMs": 280900,
+          "endMs": 281347,
+          "role": "narrator"
+        },
+        {
+          "text": "sharp",
+          "startMs": 281360,
+          "endMs": 281703,
+          "role": "narrator"
+        },
+        {
+          "text": "razors",
+          "startMs": 281717,
+          "endMs": 282295,
+          "role": "narrator"
+        },
+        {
+          "text": "unless",
+          "startMs": 282572,
+          "endMs": 282927,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 282940,
+          "endMs": 283059,
+          "role": "narrator"
+        },
+        {
+          "text": "Kazi",
+          "startMs": 283072,
+          "endMs": 283428,
+          "role": "narrator"
+        },
+        {
+          "text": "gave",
+          "startMs": 283441,
+          "endMs": 283718,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 283731,
+          "endMs": 283836,
+          "role": "narrator"
+        },
+        {
+          "text": "bag",
+          "startMs": 283849,
+          "endMs": 284152,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 284165,
+          "endMs": 284283,
+          "role": "narrator"
+        },
+        {
+          "text": "me",
+          "startMs": 284297,
+          "endMs": 284573,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "“By then the Kazi had heard enough marvels to last a year. He looked from me to the hill man and back again.",
+      "startChar": 3533,
+      "endChar": 3640,
+      "startMs": 285604,
+      "endMs": 292560,
+      "words": [
+        {
+          "text": "By",
+          "startMs": 285604,
+          "endMs": 285763,
+          "role": "narrator"
+        },
+        {
+          "text": "then",
+          "startMs": 285776,
+          "endMs": 286013,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 286026,
+          "endMs": 286132,
+          "role": "narrator"
+        },
+        {
+          "text": "Kazi",
+          "startMs": 286146,
+          "endMs": 286502,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 286515,
+          "endMs": 286673,
+          "role": "narrator"
+        },
+        {
+          "text": "heard",
+          "startMs": 286686,
+          "endMs": 286977,
+          "role": "narrator"
+        },
+        {
+          "text": "enough",
+          "startMs": 286990,
+          "endMs": 287280,
+          "role": "narrator"
+        },
+        {
+          "text": "marvels",
+          "startMs": 287293,
+          "endMs": 287821,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 287834,
+          "endMs": 287966,
+          "role": "narrator"
+        },
+        {
+          "text": "last",
+          "startMs": 287980,
+          "endMs": 288388,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 288402,
+          "endMs": 288441,
+          "role": "narrator"
+        },
+        {
+          "text": "year",
+          "startMs": 288454,
+          "endMs": 288943,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 289856,
+          "endMs": 290027,
+          "role": "narrator"
+        },
+        {
+          "text": "looked",
+          "startMs": 290041,
+          "endMs": 290317,
+          "role": "narrator"
+        },
+        {
+          "text": "from",
+          "startMs": 290330,
+          "endMs": 290515,
+          "role": "narrator"
+        },
+        {
+          "text": "me",
+          "startMs": 290529,
+          "endMs": 290660,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 290673,
+          "endMs": 290793,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 290806,
+          "endMs": 290898,
+          "role": "narrator"
+        },
+        {
+          "text": "hill",
+          "startMs": 290911,
+          "endMs": 291202,
+          "role": "narrator"
+        },
+        {
+          "text": "man",
+          "startMs": 291215,
+          "endMs": 291558,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 291571,
+          "endMs": 291716,
+          "role": "narrator"
+        },
+        {
+          "text": "back",
+          "startMs": 291729,
+          "endMs": 292033,
+          "role": "narrator"
+        },
+        {
+          "text": "again",
+          "startMs": 292046,
+          "endMs": 292560,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "“‘I see that you two are making sport of judges,’ he said. ‘Never has a tongue told such a tale. Is this bag a bottomless sea? Could it hold a cow, a kitchen, two cities, and a pair of lions, and still be carried by a lad?’",
+      "startChar": 3641,
+      "endChar": 3863,
+      "startMs": 293570,
+      "endMs": 310436,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 293570,
+          "endMs": 293702,
+          "role": "narrator"
+        },
+        {
+          "text": "see",
+          "startMs": 293715,
+          "endMs": 293966,
+          "role": "narrator"
+        },
+        {
+          "text": "that",
+          "startMs": 293979,
+          "endMs": 294137,
+          "role": "narrator"
+        },
+        {
+          "text": "you",
+          "startMs": 294150,
+          "endMs": 294295,
+          "role": "narrator"
+        },
+        {
+          "text": "two",
+          "startMs": 294308,
+          "endMs": 294571,
+          "role": "narrator"
+        },
+        {
+          "text": "are",
+          "startMs": 294584,
+          "endMs": 294650,
+          "role": "narrator"
+        },
+        {
+          "text": "making",
+          "startMs": 294663,
+          "endMs": 295046,
+          "role": "narrator"
+        },
+        {
+          "text": "sport",
+          "startMs": 295059,
+          "endMs": 295441,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 295454,
+          "endMs": 295573,
+          "role": "narrator"
+        },
+        {
+          "text": "judges",
+          "startMs": 295586,
+          "endMs": 296139,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 296377,
+          "endMs": 296495,
+          "role": "narrator"
+        },
+        {
+          "text": "said",
+          "startMs": 296508,
+          "endMs": 296877,
+          "role": "narrator"
+        },
+        {
+          "text": "Never",
+          "startMs": 297788,
+          "endMs": 298158,
+          "role": "narrator"
+        },
+        {
+          "text": "has",
+          "startMs": 298171,
+          "endMs": 298355,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 298368,
+          "endMs": 298447,
+          "role": "narrator"
+        },
+        {
+          "text": "tongue",
+          "startMs": 298460,
+          "endMs": 298817,
+          "role": "narrator"
+        },
+        {
+          "text": "told",
+          "startMs": 298830,
+          "endMs": 299198,
+          "role": "narrator"
+        },
+        {
+          "text": "such",
+          "startMs": 299211,
+          "endMs": 299567,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 299581,
+          "endMs": 299647,
+          "role": "narrator"
+        },
+        {
+          "text": "tale",
+          "startMs": 299660,
+          "endMs": 300160,
+          "role": "narrator"
+        },
+        {
+          "text": "Is",
+          "startMs": 301069,
+          "endMs": 301267,
+          "role": "narrator"
+        },
+        {
+          "text": "this",
+          "startMs": 301280,
+          "endMs": 301504,
+          "role": "narrator"
+        },
+        {
+          "text": "bag",
+          "startMs": 301517,
+          "endMs": 301806,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 301820,
+          "endMs": 301899,
+          "role": "narrator"
+        },
+        {
+          "text": "bottomless",
+          "startMs": 301912,
+          "endMs": 302478,
+          "role": "narrator"
+        },
+        {
+          "text": "sea",
+          "startMs": 302492,
+          "endMs": 302940,
+          "role": "narrator"
+        },
+        {
+          "text": "Could",
+          "startMs": 303849,
+          "endMs": 304007,
+          "role": "narrator"
+        },
+        {
+          "text": "it",
+          "startMs": 304020,
+          "endMs": 304138,
+          "role": "narrator"
+        },
+        {
+          "text": "hold",
+          "startMs": 304152,
+          "endMs": 304455,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 304468,
+          "endMs": 304534,
+          "role": "narrator"
+        },
+        {
+          "text": "cow",
+          "startMs": 304547,
+          "endMs": 304955,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 305166,
+          "endMs": 305218,
+          "role": "narrator"
+        },
+        {
+          "text": "kitchen",
+          "startMs": 305232,
+          "endMs": 305772,
+          "role": "narrator"
+        },
+        {
+          "text": "two",
+          "startMs": 306035,
+          "endMs": 306247,
+          "role": "narrator"
+        },
+        {
+          "text": "cities",
+          "startMs": 306260,
+          "endMs": 306826,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 307129,
+          "endMs": 307261,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 307274,
+          "endMs": 307353,
+          "role": "narrator"
+        },
+        {
+          "text": "pair",
+          "startMs": 307366,
+          "endMs": 307590,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 307603,
+          "endMs": 307775,
+          "role": "narrator"
+        },
+        {
+          "text": "lions",
+          "startMs": 307788,
+          "endMs": 308367,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 308644,
+          "endMs": 308789,
+          "role": "narrator"
+        },
+        {
+          "text": "still",
+          "startMs": 308802,
+          "endMs": 309131,
+          "role": "narrator"
+        },
+        {
+          "text": "be",
+          "startMs": 309144,
+          "endMs": 309263,
+          "role": "narrator"
+        },
+        {
+          "text": "carried",
+          "startMs": 309276,
+          "endMs": 309698,
+          "role": "narrator"
+        },
+        {
+          "text": "by",
+          "startMs": 309711,
+          "endMs": 309869,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 309882,
+          "endMs": 309948,
+          "role": "narrator"
+        },
+        {
+          "text": "lad",
+          "startMs": 309961,
+          "endMs": 310436,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "“He leaned forward. ‘Open the bag,’ he said. ‘We will see with our eyes what our ears cannot believe.’",
+      "startChar": 3864,
+      "endChar": 3965,
+      "startMs": 311472,
+      "endMs": 318982,
+      "words": [
+        {
+          "text": "He",
+          "startMs": 311472,
+          "endMs": 311644,
+          "role": "narrator"
+        },
+        {
+          "text": "leaned",
+          "startMs": 311657,
+          "endMs": 312000,
+          "role": "narrator"
+        },
+        {
+          "text": "forward",
+          "startMs": 312014,
+          "endMs": 312607,
+          "role": "narrator"
+        },
+        {
+          "text": "Open",
+          "startMs": 313520,
+          "endMs": 313849,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 313862,
+          "endMs": 313969,
+          "role": "narrator"
+        },
+        {
+          "text": "bag",
+          "startMs": 313982,
+          "endMs": 314364,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 314628,
+          "endMs": 314747,
+          "role": "narrator"
+        },
+        {
+          "text": "said",
+          "startMs": 314760,
+          "endMs": 315156,
+          "role": "narrator"
+        },
+        {
+          "text": "We",
+          "startMs": 316066,
+          "endMs": 316225,
+          "role": "narrator"
+        },
+        {
+          "text": "will",
+          "startMs": 316238,
+          "endMs": 316409,
+          "role": "narrator"
+        },
+        {
+          "text": "see",
+          "startMs": 316422,
+          "endMs": 316660,
+          "role": "narrator"
+        },
+        {
+          "text": "with",
+          "startMs": 316673,
+          "endMs": 316844,
+          "role": "narrator"
+        },
+        {
+          "text": "our",
+          "startMs": 316857,
+          "endMs": 317016,
+          "role": "narrator"
+        },
+        {
+          "text": "eyes",
+          "startMs": 317029,
+          "endMs": 317306,
+          "role": "narrator"
+        },
+        {
+          "text": "what",
+          "startMs": 317319,
+          "endMs": 317530,
+          "role": "narrator"
+        },
+        {
+          "text": "our",
+          "startMs": 317543,
+          "endMs": 317688,
+          "role": "narrator"
+        },
+        {
+          "text": "ears",
+          "startMs": 317701,
+          "endMs": 317979,
+          "role": "narrator"
+        },
+        {
+          "text": "cannot",
+          "startMs": 317992,
+          "endMs": 318374,
+          "role": "narrator"
+        },
+        {
+          "text": "believe",
+          "startMs": 318388,
+          "endMs": 318982,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "“The lad set the bag on the floor. I loosened the cord. The hill man leaned in. The Kazi leaned in. Even the clerk leaned in.",
+      "startChar": 3966,
+      "endChar": 4090,
+      "startMs": 320014,
+      "endMs": 331142,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 320014,
+          "endMs": 320159,
+          "role": "narrator"
+        },
+        {
+          "text": "lad",
+          "startMs": 320172,
+          "endMs": 320489,
+          "role": "narrator"
+        },
+        {
+          "text": "set",
+          "startMs": 320502,
+          "endMs": 320779,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 320792,
+          "endMs": 320911,
+          "role": "narrator"
+        },
+        {
+          "text": "bag",
+          "startMs": 320924,
+          "endMs": 321240,
+          "role": "narrator"
+        },
+        {
+          "text": "on",
+          "startMs": 321253,
+          "endMs": 321372,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 321386,
+          "endMs": 321478,
+          "role": "narrator"
+        },
+        {
+          "text": "floor",
+          "startMs": 321491,
+          "endMs": 321952,
+          "role": "narrator"
+        },
+        {
+          "text": "I",
+          "startMs": 322877,
+          "endMs": 322983,
+          "role": "narrator"
+        },
+        {
+          "text": "loosened",
+          "startMs": 322996,
+          "endMs": 323496,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 323511,
+          "endMs": 323603,
+          "role": "narrator"
+        },
+        {
+          "text": "cord",
+          "startMs": 323616,
+          "endMs": 324130,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 325039,
+          "endMs": 325171,
+          "role": "narrator"
+        },
+        {
+          "text": "hill",
+          "startMs": 325185,
+          "endMs": 325487,
+          "role": "narrator"
+        },
+        {
+          "text": "man",
+          "startMs": 325500,
+          "endMs": 325804,
+          "role": "narrator"
+        },
+        {
+          "text": "leaned",
+          "startMs": 325817,
+          "endMs": 326173,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 326186,
+          "endMs": 326542,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 327465,
+          "endMs": 327610,
+          "role": "narrator"
+        },
+        {
+          "text": "Kazi",
+          "startMs": 327623,
+          "endMs": 327979,
+          "role": "narrator"
+        },
+        {
+          "text": "leaned",
+          "startMs": 327992,
+          "endMs": 328334,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 328348,
+          "endMs": 328677,
+          "role": "narrator"
+        },
+        {
+          "text": "Even",
+          "startMs": 329601,
+          "endMs": 329929,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 329943,
+          "endMs": 330048,
+          "role": "narrator"
+        },
+        {
+          "text": "clerk",
+          "startMs": 330061,
+          "endMs": 330444,
+          "role": "narrator"
+        },
+        {
+          "text": "leaned",
+          "startMs": 330457,
+          "endMs": 330800,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 330813,
+          "endMs": 331142,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "“The bag opened.",
+      "startChar": 4091,
+      "endChar": 4106,
+      "startMs": 332181,
+      "endMs": 333232,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 332181,
+          "endMs": 332328,
+          "role": "narrator"
+        },
+        {
+          "text": "bag",
+          "startMs": 332341,
+          "endMs": 332647,
+          "role": "narrator"
+        },
+        {
+          "text": "opened",
+          "startMs": 332660,
+          "endMs": 333232,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "“Out came a loaf of bread. Then a lemon. Then a piece of cheese. Then a handful of olives. That was all. No cow. No tent. No lion. No city of Baghdad. Only bread, a lemon, cheese, and olives, the plain food of a traveller on the road.",
+      "startChar": 4107,
+      "endChar": 4340,
+      "startMs": 334266,
+      "endMs": 358053,
+      "words": [
+        {
+          "text": "Out",
+          "startMs": 334266,
+          "endMs": 334529,
+          "role": "narrator"
+        },
+        {
+          "text": "came",
+          "startMs": 334542,
+          "endMs": 334793,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 334807,
+          "endMs": 334872,
+          "role": "narrator"
+        },
+        {
+          "text": "loaf",
+          "startMs": 334886,
+          "endMs": 335175,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 335188,
+          "endMs": 335320,
+          "role": "narrator"
+        },
+        {
+          "text": "bread",
+          "startMs": 335333,
+          "endMs": 335741,
+          "role": "narrator"
+        },
+        {
+          "text": "Then",
+          "startMs": 336652,
+          "endMs": 336889,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 336902,
+          "endMs": 336968,
+          "role": "narrator"
+        },
+        {
+          "text": "lemon",
+          "startMs": 336981,
+          "endMs": 337495,
+          "role": "narrator"
+        },
+        {
+          "text": "Then",
+          "startMs": 338404,
+          "endMs": 338628,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 338641,
+          "endMs": 338720,
+          "role": "narrator"
+        },
+        {
+          "text": "piece",
+          "startMs": 338733,
+          "endMs": 339023,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 339036,
+          "endMs": 339154,
+          "role": "narrator"
+        },
+        {
+          "text": "cheese",
+          "startMs": 339168,
+          "endMs": 339721,
+          "role": "narrator"
+        },
+        {
+          "text": "Then",
+          "startMs": 340630,
+          "endMs": 340854,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 340867,
+          "endMs": 340920,
+          "role": "narrator"
+        },
+        {
+          "text": "handful",
+          "startMs": 340933,
+          "endMs": 341498,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 341513,
+          "endMs": 341618,
+          "role": "narrator"
+        },
+        {
+          "text": "olives",
+          "startMs": 341631,
+          "endMs": 342157,
+          "role": "narrator"
+        },
+        {
+          "text": "That",
+          "startMs": 343066,
+          "endMs": 343356,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 343369,
+          "endMs": 343527,
+          "role": "narrator"
+        },
+        {
+          "text": "all",
+          "startMs": 343540,
+          "endMs": 343949,
+          "role": "narrator"
+        },
+        {
+          "text": "No",
+          "startMs": 344857,
+          "endMs": 345134,
+          "role": "narrator"
+        },
+        {
+          "text": "cow",
+          "startMs": 345147,
+          "endMs": 345634,
+          "role": "narrator"
+        },
+        {
+          "text": "No",
+          "startMs": 346543,
+          "endMs": 346819,
+          "role": "narrator"
+        },
+        {
+          "text": "tent",
+          "startMs": 346832,
+          "endMs": 347399,
+          "role": "narrator"
+        },
+        {
+          "text": "No",
+          "startMs": 348308,
+          "endMs": 348558,
+          "role": "narrator"
+        },
+        {
+          "text": "lion",
+          "startMs": 348571,
+          "endMs": 349163,
+          "role": "narrator"
+        },
+        {
+          "text": "No",
+          "startMs": 350072,
+          "endMs": 350375,
+          "role": "narrator"
+        },
+        {
+          "text": "city",
+          "startMs": 350388,
+          "endMs": 350784,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 350797,
+          "endMs": 350928,
+          "role": "narrator"
+        },
+        {
+          "text": "Baghdad",
+          "startMs": 350942,
+          "endMs": 351560,
+          "role": "narrator"
+        },
+        {
+          "text": "Only",
+          "startMs": 352469,
+          "endMs": 352812,
+          "role": "narrator"
+        },
+        {
+          "text": "bread",
+          "startMs": 352825,
+          "endMs": 353220,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 353470,
+          "endMs": 353523,
+          "role": "narrator"
+        },
+        {
+          "text": "lemon",
+          "startMs": 353536,
+          "endMs": 354010,
+          "role": "narrator"
+        },
+        {
+          "text": "cheese",
+          "startMs": 354221,
+          "endMs": 354734,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 354892,
+          "endMs": 355104,
+          "role": "narrator"
+        },
+        {
+          "text": "olives",
+          "startMs": 355117,
+          "endMs": 355604,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 355775,
+          "endMs": 355893,
+          "role": "narrator"
+        },
+        {
+          "text": "plain",
+          "startMs": 355906,
+          "endMs": 356289,
+          "role": "narrator"
+        },
+        {
+          "text": "food",
+          "startMs": 356302,
+          "endMs": 356618,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 356631,
+          "endMs": 356736,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 356749,
+          "endMs": 356815,
+          "role": "narrator"
+        },
+        {
+          "text": "traveller",
+          "startMs": 356828,
+          "endMs": 357329,
+          "role": "narrator"
+        },
+        {
+          "text": "on",
+          "startMs": 357342,
+          "endMs": 357474,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 357487,
+          "endMs": 357579,
+          "role": "narrator"
+        },
+        {
+          "text": "road",
+          "startMs": 357592,
+          "endMs": 358053,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "“The court stared. Then someone laughed, and then everyone laughed, because the grand lists had shrunk to a picnic.",
+      "startChar": 4341,
+      "endChar": 4455,
+      "startMs": 359104,
+      "endMs": 366903,
+      "words": [
+        {
+          "text": "The court",
+          "startMs": 359104,
+          "endMs": 359632,
+          "role": "narrator"
+        },
+        {
+          "text": "stared",
+          "startMs": 359646,
+          "endMs": 360226,
+          "role": "narrator"
+        },
+        {
+          "text": "Then",
+          "startMs": 361138,
+          "endMs": 361363,
+          "role": "narrator"
+        },
+        {
+          "text": "someone",
+          "startMs": 361376,
+          "endMs": 361798,
+          "role": "narrator"
+        },
+        {
+          "text": "laughed",
+          "startMs": 361811,
+          "endMs": 362299,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 362589,
+          "endMs": 362747,
+          "role": "narrator"
+        },
+        {
+          "text": "then",
+          "startMs": 362761,
+          "endMs": 362959,
+          "role": "narrator"
+        },
+        {
+          "text": "everyone",
+          "startMs": 362972,
+          "endMs": 363407,
+          "role": "narrator"
+        },
+        {
+          "text": "laughed",
+          "startMs": 363420,
+          "endMs": 363908,
+          "role": "narrator"
+        },
+        {
+          "text": "because",
+          "startMs": 364146,
+          "endMs": 364450,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 364463,
+          "endMs": 364568,
+          "role": "narrator"
+        },
+        {
+          "text": "grand",
+          "startMs": 364581,
+          "endMs": 364977,
+          "role": "narrator"
+        },
+        {
+          "text": "lists",
+          "startMs": 364990,
+          "endMs": 365412,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 365425,
+          "endMs": 365610,
+          "role": "narrator"
+        },
+        {
+          "text": "shrunk",
+          "startMs": 365623,
+          "endMs": 366046,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 366059,
+          "endMs": 366191,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 366204,
+          "endMs": 366269,
+          "role": "narrator"
+        },
+        {
+          "text": "picnic",
+          "startMs": 366283,
+          "endMs": 366903,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "“I picked up the bag and set it down in front of the hill man. ‘If you can fit your tents and camels into this,’ I said, ‘you may keep it.’ Then I took my leave and went my way, with the lad beside me.”",
+      "startChar": 4456,
+      "endChar": 4656,
+      "startMs": 367934,
+      "endMs": 380312,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 367934,
+          "endMs": 368053,
+          "role": "ali"
+        },
+        {
+          "text": "picked",
+          "startMs": 368066,
+          "endMs": 368330,
+          "role": "ali"
+        },
+        {
+          "text": "up",
+          "startMs": 368343,
+          "endMs": 368475,
+          "role": "ali"
+        },
+        {
+          "text": "the",
+          "startMs": 368488,
+          "endMs": 368593,
+          "role": "ali"
+        },
+        {
+          "text": "bag",
+          "startMs": 368606,
+          "endMs": 368949,
+          "role": "ali"
+        },
+        {
+          "text": "and",
+          "startMs": 368962,
+          "endMs": 369081,
+          "role": "ali"
+        },
+        {
+          "text": "set",
+          "startMs": 369094,
+          "endMs": 369371,
+          "role": "ali"
+        },
+        {
+          "text": "it",
+          "startMs": 369385,
+          "endMs": 369477,
+          "role": "ali"
+        },
+        {
+          "text": "down",
+          "startMs": 369490,
+          "endMs": 369779,
+          "role": "ali"
+        },
+        {
+          "text": "in",
+          "startMs": 369792,
+          "endMs": 369898,
+          "role": "ali"
+        },
+        {
+          "text": "front",
+          "startMs": 369911,
+          "endMs": 370214,
+          "role": "ali"
+        },
+        {
+          "text": "of",
+          "startMs": 370228,
+          "endMs": 370307,
+          "role": "ali"
+        },
+        {
+          "text": "the",
+          "startMs": 370320,
+          "endMs": 370412,
+          "role": "ali"
+        },
+        {
+          "text": "hill",
+          "startMs": 370425,
+          "endMs": 370650,
+          "role": "ali"
+        },
+        {
+          "text": "man",
+          "startMs": 370663,
+          "endMs": 371097,
+          "role": "ali"
+        },
+        {
+          "text": "If",
+          "startMs": 372010,
+          "endMs": 372141,
+          "role": "ali"
+        },
+        {
+          "text": "you",
+          "startMs": 372154,
+          "endMs": 372260,
+          "role": "ali"
+        },
+        {
+          "text": "can",
+          "startMs": 372273,
+          "endMs": 372432,
+          "role": "ali"
+        },
+        {
+          "text": "fit",
+          "startMs": 372445,
+          "endMs": 372695,
+          "role": "ali"
+        },
+        {
+          "text": "your",
+          "startMs": 372708,
+          "endMs": 372866,
+          "role": "ali"
+        },
+        {
+          "text": "tents",
+          "startMs": 372879,
+          "endMs": 373248,
+          "role": "ali"
+        },
+        {
+          "text": "and",
+          "startMs": 373262,
+          "endMs": 373354,
+          "role": "ali"
+        },
+        {
+          "text": "camels",
+          "startMs": 373367,
+          "endMs": 373789,
+          "role": "ali"
+        },
+        {
+          "text": "into",
+          "startMs": 373802,
+          "endMs": 374052,
+          "role": "ali"
+        },
+        {
+          "text": "this",
+          "startMs": 374065,
+          "endMs": 374342,
+          "role": "ali"
+        },
+        {
+          "text": "I",
+          "startMs": 374540,
+          "endMs": 374671,
+          "role": "ali"
+        },
+        {
+          "text": "said",
+          "startMs": 374685,
+          "endMs": 375028,
+          "role": "ali"
+        },
+        {
+          "text": "you",
+          "startMs": 375159,
+          "endMs": 375265,
+          "role": "ali"
+        },
+        {
+          "text": "may",
+          "startMs": 375278,
+          "endMs": 375476,
+          "role": "ali"
+        },
+        {
+          "text": "keep",
+          "startMs": 375489,
+          "endMs": 375792,
+          "role": "ali"
+        },
+        {
+          "text": "it",
+          "startMs": 375805,
+          "endMs": 376042,
+          "role": "ali"
+        },
+        {
+          "text": "Then",
+          "startMs": 376965,
+          "endMs": 377149,
+          "role": "ali"
+        },
+        {
+          "text": "I",
+          "startMs": 377162,
+          "endMs": 377254,
+          "role": "ali"
+        },
+        {
+          "text": "took",
+          "startMs": 377268,
+          "endMs": 377466,
+          "role": "ali"
+        },
+        {
+          "text": "my",
+          "startMs": 377479,
+          "endMs": 377650,
+          "role": "ali"
+        },
+        {
+          "text": "leave",
+          "startMs": 377663,
+          "endMs": 377980,
+          "role": "ali"
+        },
+        {
+          "text": "and",
+          "startMs": 377993,
+          "endMs": 378085,
+          "role": "ali"
+        },
+        {
+          "text": "went",
+          "startMs": 378099,
+          "endMs": 378349,
+          "role": "ali"
+        },
+        {
+          "text": "my",
+          "startMs": 378362,
+          "endMs": 378521,
+          "role": "ali"
+        },
+        {
+          "text": "way",
+          "startMs": 378534,
+          "endMs": 378849,
+          "role": "ali"
+        },
+        {
+          "text": "with",
+          "startMs": 379073,
+          "endMs": 379166,
+          "role": "ali"
+        },
+        {
+          "text": "the",
+          "startMs": 379179,
+          "endMs": 379272,
+          "role": "ali"
+        },
+        {
+          "text": "lad",
+          "startMs": 379285,
+          "endMs": 379548,
+          "role": "ali"
+        },
+        {
+          "text": "beside",
+          "startMs": 379561,
+          "endMs": 380049,
+          "role": "ali"
+        },
+        {
+          "text": "me",
+          "startMs": 380062,
+          "endMs": 380312,
+          "role": "ali"
+        }
+      ]
+    },
+    {
+      "text": "Ali the Persian finished speaking. The Caliph Harun al-Rashid laughed until he leaned back on his cushions. The heavy feeling of the night had gone. He gave Ali a handsome present, and the palace felt light again.",
+      "startChar": 4657,
+      "endChar": 4870,
+      "startMs": 381348,
+      "endMs": 396385,
+      "words": [
+        {
+          "text": "Ali",
+          "startMs": 381348,
+          "endMs": 381665,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 381678,
+          "endMs": 381796,
+          "role": "narrator"
+        },
+        {
+          "text": "Persian",
+          "startMs": 381810,
+          "endMs": 382310,
+          "role": "narrator"
+        },
+        {
+          "text": "finished",
+          "startMs": 382323,
+          "endMs": 382758,
+          "role": "narrator"
+        },
+        {
+          "text": "speaking",
+          "startMs": 382771,
+          "endMs": 383430,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 384355,
+          "endMs": 384486,
+          "role": "narrator"
+        },
+        {
+          "text": "Caliph",
+          "startMs": 384500,
+          "endMs": 384869,
+          "role": "narrator"
+        },
+        {
+          "text": "Harun",
+          "startMs": 384882,
+          "endMs": 385278,
+          "role": "narrator"
+        },
+        {
+          "text": "al-Rashid",
+          "startMs": 385291,
+          "endMs": 385923,
+          "role": "narrator"
+        },
+        {
+          "text": "laughed",
+          "startMs": 385936,
+          "endMs": 386358,
+          "role": "narrator"
+        },
+        {
+          "text": "until",
+          "startMs": 386371,
+          "endMs": 386700,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 386713,
+          "endMs": 386846,
+          "role": "narrator"
+        },
+        {
+          "text": "leaned",
+          "startMs": 386859,
+          "endMs": 387148,
+          "role": "narrator"
+        },
+        {
+          "text": "back",
+          "startMs": 387161,
+          "endMs": 387451,
+          "role": "narrator"
+        },
+        {
+          "text": "on",
+          "startMs": 387465,
+          "endMs": 387570,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 387583,
+          "endMs": 387741,
+          "role": "narrator"
+        },
+        {
+          "text": "cushions",
+          "startMs": 387755,
+          "endMs": 388466,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 389375,
+          "endMs": 389480,
+          "role": "narrator"
+        },
+        {
+          "text": "heavy",
+          "startMs": 389493,
+          "endMs": 389836,
+          "role": "narrator"
+        },
+        {
+          "text": "feeling",
+          "startMs": 389850,
+          "endMs": 390271,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 390284,
+          "endMs": 390376,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 390390,
+          "endMs": 390482,
+          "role": "narrator"
+        },
+        {
+          "text": "night",
+          "startMs": 390495,
+          "endMs": 390837,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 390851,
+          "endMs": 390995,
+          "role": "narrator"
+        },
+        {
+          "text": "gone",
+          "startMs": 391009,
+          "endMs": 391470,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 392379,
+          "endMs": 392550,
+          "role": "narrator"
+        },
+        {
+          "text": "gave",
+          "startMs": 392563,
+          "endMs": 392854,
+          "role": "narrator"
+        },
+        {
+          "text": "Ali",
+          "startMs": 392867,
+          "endMs": 393169,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 393183,
+          "endMs": 393235,
+          "role": "narrator"
+        },
+        {
+          "text": "handsome",
+          "startMs": 393248,
+          "endMs": 393749,
+          "role": "narrator"
+        },
+        {
+          "text": "present",
+          "startMs": 393763,
+          "endMs": 394303,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 394592,
+          "endMs": 394711,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 394724,
+          "endMs": 394830,
+          "role": "narrator"
+        },
+        {
+          "text": "palace",
+          "startMs": 394843,
+          "endMs": 395278,
+          "role": "narrator"
+        },
+        {
+          "text": "felt",
+          "startMs": 395291,
+          "endMs": 395594,
+          "role": "narrator"
+        },
+        {
+          "text": "light",
+          "startMs": 395608,
+          "endMs": 395884,
+          "role": "narrator"
+        },
+        {
+          "text": "again",
+          "startMs": 395897,
+          "endMs": 396385,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "And that is how a stolen bag, two wild lists, and one wise order from the Kazi ended with bread, a lemon, cheese, and olives.",
+      "startChar": 4871,
+      "endChar": 4996,
+      "startMs": 397426,
+      "endMs": 406209,
+      "words": [
+        {
+          "text": "And",
+          "startMs": 397426,
+          "endMs": 397625,
+          "role": "narrator"
+        },
+        {
+          "text": "that",
+          "startMs": 397638,
+          "endMs": 397861,
+          "role": "narrator"
+        },
+        {
+          "text": "is",
+          "startMs": 397875,
+          "endMs": 398007,
+          "role": "narrator"
+        },
+        {
+          "text": "how",
+          "startMs": 398020,
+          "endMs": 398191,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 398204,
+          "endMs": 398297,
+          "role": "narrator"
+        },
+        {
+          "text": "stolen",
+          "startMs": 398310,
+          "endMs": 398798,
+          "role": "narrator"
+        },
+        {
+          "text": "bag",
+          "startMs": 398811,
+          "endMs": 399180,
+          "role": "narrator"
+        },
+        {
+          "text": "two",
+          "startMs": 399497,
+          "endMs": 399760,
+          "role": "narrator"
+        },
+        {
+          "text": "wild",
+          "startMs": 399773,
+          "endMs": 400116,
+          "role": "narrator"
+        },
+        {
+          "text": "lists",
+          "startMs": 400130,
+          "endMs": 400684,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 400960,
+          "endMs": 401132,
+          "role": "narrator"
+        },
+        {
+          "text": "one",
+          "startMs": 401146,
+          "endMs": 401369,
+          "role": "narrator"
+        },
+        {
+          "text": "wise",
+          "startMs": 401383,
+          "endMs": 401699,
+          "role": "narrator"
+        },
+        {
+          "text": "order",
+          "startMs": 401712,
+          "endMs": 402042,
+          "role": "narrator"
+        },
+        {
+          "text": "from",
+          "startMs": 402056,
+          "endMs": 402240,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 402253,
+          "endMs": 402345,
+          "role": "narrator"
+        },
+        {
+          "text": "Kazi",
+          "startMs": 402358,
+          "endMs": 402714,
+          "role": "narrator"
+        },
+        {
+          "text": "ended",
+          "startMs": 402728,
+          "endMs": 403058,
+          "role": "narrator"
+        },
+        {
+          "text": "with",
+          "startMs": 403071,
+          "endMs": 403242,
+          "role": "narrator"
+        },
+        {
+          "text": "bread",
+          "startMs": 403255,
+          "endMs": 403664,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 403941,
+          "endMs": 403994,
+          "role": "narrator"
+        },
+        {
+          "text": "lemon",
+          "startMs": 404007,
+          "endMs": 404482,
+          "role": "narrator"
+        },
+        {
+          "text": "cheese",
+          "startMs": 404719,
+          "endMs": 405260,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 405457,
+          "endMs": 405642,
+          "role": "narrator"
+        },
+        {
+          "text": "olives",
+          "startMs": 405656,
+          "endMs": 406209,
+          "role": "narrator"
+        }
+      ]
+    }
+  ]
+}

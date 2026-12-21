@@ -1,0 +1,6305 @@
+{
+  "image": 143,
+  "voice": "multi",
+  "rate": "-5%",
+  "durationMs": 432742,
+  "speakText": "Once a fox and a wolf shared a den. By day they rested in the shade. By night they went out to look for food. The fox was small and quick. The wolf was large and loud, and he liked his own way. If the fox found a berry bush, the wolf ate the berries first. If the fox chose the warm corner of the den, the wolf took that corner. When the fox spoke, the wolf often said, Hush. I am thinking. One evening the fox tried a gentle word. Friend wolf, he said, if we share the den fairly, we will both sleep better. A kind neighbour is a warm neighbour. The wolf frowned. Who asked you to teach me? he said. He gave the fox a rough bump with his shoulder, and the fox sat down hard in the dust. It was rude, and the fox’s ears rang with surprise. When the fox got up, he smiled, because he did not wish for another bump. I am sorry I spoke out of turn, he said. The wolf nodded, pleased with himself. Speak only of what concerns you, he said. Then we shall get along. I hear you, said the fox. In his heart he decided that he would be careful. Days passed. The wolf still took the best place and the best bite. Then one morning the fox went walking near a vineyard. The vines were heavy with grapes. Bees hummed over the warm stones. In the wall there was a gap, wide enough for a wolf to walk through without climbing. The fox stopped. An open gap in a vineyard wall was odd. People who grew grapes usually mended their walls, because foxes and wolves and hungry birds all loved fruit. A hole like this may be a door, the fox said to himself, or it may be a trick. Caution is half of cleverness. He did not rush in. He walked around the gap. He sniffed the dust. He looked closely, and he saw that the ground just inside the wall was not quite like the ground around it. Dry leaves lay too neatly. A thin mat of twigs hid the earth. When he pressed one paw at the edge, the covering dipped. Under the leaves was a pit. The owner of the vineyard had dug it to stop wild animals from spoiling the vines. The pit was deep. The sides were steep. The covering was light, made to look like ordinary ground. Anyone who hurried through the gap without looking would step on the leaves and go down. The fox drew back at once. I am glad I looked, he said. Greed would have put me in that hole. Care has kept me out. He sat on a stone and thought of the bumped shoulder and the berries the wolf had eaten first. Then he thought of a plan that would teach the wolf a lesson without any lasting harm. The pit was deep enough to hold a wolf, and soft leaves lay at the bottom. A wolf who fell in would be startled and stuck and very cross. The fox ran back to the den. He put on a bright, friendly face. Good news, friend wolf! he said. The vineyard wall has a gap. The way is open. The grapes are ripe and shining. You can walk straight in, with no climbing and no trouble. Such luck belongs to a strong wolf like you. The wolf lifted his head. What proof have you? I went close, said the fox. I saw the fruit. The path is ready. Come and look, if you doubt me. The wolf’s stomach rumbled. He loved grapes. He loved an easy path even more. He stood up, shook the dust from his coat, and set off towards the vineyard. The fox trotted behind him, a little way back, looking as mild as milk. When they reached the wall, the wolf saw the gap and the green leaves beyond it. His eyes shone. He did not walk around the hole, as the fox had done. He did not sniff the neat mat of twigs. He did not test the ground with one careful paw. He thought only of grapes. Go in, said the fox softly. The wall is broken. You need no ladder. The wolf walked into the vineyard gap. He took one proud step. He took another. His paws came down on the leafy covering. The twigs bent. The dust slipped. The mat gave way with a rustle, and the wolf dropped into the hidden pit. There was a thump, a scramble, and a very surprised yelp. Leaves flew up. Then all was still, except for the wolf’s cross breathing at the bottom. The fox crept to the edge and looked down. The wolf sat among the leaves, unhurt, with dust on his nose and a twig in his ear. His legs were tangled. His pride was more tangled still. He looked up at the circle of sky and the fox’s pointed face. What is this? the wolf growled. The ground has cheated me! The ground was a pit, said the fox. I looked before I stepped. You hurried because you wanted the grapes at once. The wolf tried to jump. The sides were too steep. He tried to climb. The earth crumbled under his claws. He sat down again, cross and dusty and unhurt. The fox sat at the rim, tail curled around his paws. Bees still hummed. Grapes still hung on the vines. Down in the pit, the wolf grumbled about leaves and luck and foxes. The wolf looked up once more. Will you help me out? The fox tipped his head. First sit still, he said. A pit is a hard teacher. And there the wolf stayed, in the hidden pit under the vineyard gap, dusty, cross, and caught by his own hurry, while the careful fox kept his paws on solid ground.",
+  "roles": {
+    "fox": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-5%",
+      "pitch": "+4Hz"
+    },
+    "narrator": {
+      "voice": "en-GB-SoniaNeural",
+      "rate": "-5%",
+      "pitch": "+0Hz"
+    },
+    "wolf": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-5%",
+      "pitch": "-10Hz"
+    }
+  },
+  "paragraphs": [
+    {
+      "text": "Once a fox and a wolf shared a den. By day they rested in the shade. By night they went out to look for food. The fox was small and quick. The wolf was large and loud, and he liked his own way.",
+      "startChar": 0,
+      "endChar": 193,
+      "startMs": 102,
+      "endMs": 15034,
+      "words": [
+        {
+          "text": "Once",
+          "startMs": 102,
+          "endMs": 406,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 419,
+          "endMs": 485,
+          "role": "narrator"
+        },
+        {
+          "text": "fox",
+          "startMs": 498,
+          "endMs": 945,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 958,
+          "endMs": 1064,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 1077,
+          "endMs": 1144,
+          "role": "narrator"
+        },
+        {
+          "text": "wolf",
+          "startMs": 1157,
+          "endMs": 1499,
+          "role": "narrator"
+        },
+        {
+          "text": "shared",
+          "startMs": 1512,
+          "endMs": 1816,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 1829,
+          "endMs": 1895,
+          "role": "narrator"
+        },
+        {
+          "text": "den",
+          "startMs": 1908,
+          "endMs": 2408,
+          "role": "narrator"
+        },
+        {
+          "text": "By",
+          "startMs": 3320,
+          "endMs": 3478,
+          "role": "narrator"
+        },
+        {
+          "text": "day",
+          "startMs": 3491,
+          "endMs": 3754,
+          "role": "narrator"
+        },
+        {
+          "text": "they",
+          "startMs": 3768,
+          "endMs": 3912,
+          "role": "narrator"
+        },
+        {
+          "text": "rested",
+          "startMs": 3926,
+          "endMs": 4440,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 4453,
+          "endMs": 4558,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 4571,
+          "endMs": 4650,
+          "role": "narrator"
+        },
+        {
+          "text": "shade",
+          "startMs": 4663,
+          "endMs": 5178,
+          "role": "narrator"
+        },
+        {
+          "text": "By",
+          "startMs": 6086,
+          "endMs": 6245,
+          "role": "narrator"
+        },
+        {
+          "text": "night",
+          "startMs": 6259,
+          "endMs": 6587,
+          "role": "narrator"
+        },
+        {
+          "text": "they",
+          "startMs": 6601,
+          "endMs": 6719,
+          "role": "narrator"
+        },
+        {
+          "text": "went",
+          "startMs": 6732,
+          "endMs": 7009,
+          "role": "narrator"
+        },
+        {
+          "text": "out",
+          "startMs": 7023,
+          "endMs": 7207,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 7220,
+          "endMs": 7325,
+          "role": "narrator"
+        },
+        {
+          "text": "look",
+          "startMs": 7338,
+          "endMs": 7562,
+          "role": "narrator"
+        },
+        {
+          "text": "for",
+          "startMs": 7575,
+          "endMs": 7708,
+          "role": "narrator"
+        },
+        {
+          "text": "food",
+          "startMs": 7721,
+          "endMs": 8221,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 9131,
+          "endMs": 9276,
+          "role": "narrator"
+        },
+        {
+          "text": "fox",
+          "startMs": 9289,
+          "endMs": 9670,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 9684,
+          "endMs": 9842,
+          "role": "narrator"
+        },
+        {
+          "text": "small",
+          "startMs": 9856,
+          "endMs": 10290,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 10303,
+          "endMs": 10421,
+          "role": "narrator"
+        },
+        {
+          "text": "quick",
+          "startMs": 10435,
+          "endMs": 10949,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 11858,
+          "endMs": 11990,
+          "role": "narrator"
+        },
+        {
+          "text": "wolf",
+          "startMs": 12003,
+          "endMs": 12319,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 12332,
+          "endMs": 12490,
+          "role": "narrator"
+        },
+        {
+          "text": "large",
+          "startMs": 12503,
+          "endMs": 12833,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 12846,
+          "endMs": 12952,
+          "role": "narrator"
+        },
+        {
+          "text": "loud",
+          "startMs": 12965,
+          "endMs": 13386,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 13611,
+          "endMs": 13729,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 13742,
+          "endMs": 13861,
+          "role": "narrator"
+        },
+        {
+          "text": "liked",
+          "startMs": 13874,
+          "endMs": 14164,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 14177,
+          "endMs": 14322,
+          "role": "narrator"
+        },
+        {
+          "text": "own",
+          "startMs": 14335,
+          "endMs": 14559,
+          "role": "narrator"
+        },
+        {
+          "text": "way",
+          "startMs": 14572,
+          "endMs": 15034,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "If the fox found a berry bush, the wolf ate the berries first. If the fox chose the warm corner of the den, the wolf took that corner. When the fox spoke, the wolf often said, “Hush. I am thinking.”",
+      "startChar": 194,
+      "endChar": 390,
+      "startMs": 16060,
+      "endMs": 32236,
+      "words": [
+        {
+          "text": "If",
+          "startMs": 16060,
+          "endMs": 16244,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 16258,
+          "endMs": 16364,
+          "role": "narrator"
+        },
+        {
+          "text": "fox",
+          "startMs": 16377,
+          "endMs": 16772,
+          "role": "narrator"
+        },
+        {
+          "text": "found",
+          "startMs": 16785,
+          "endMs": 17062,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 17075,
+          "endMs": 17141,
+          "role": "narrator"
+        },
+        {
+          "text": "berry",
+          "startMs": 17154,
+          "endMs": 17483,
+          "role": "narrator"
+        },
+        {
+          "text": "bush",
+          "startMs": 17496,
+          "endMs": 17905,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 18142,
+          "endMs": 18248,
+          "role": "narrator"
+        },
+        {
+          "text": "wolf",
+          "startMs": 18262,
+          "endMs": 18643,
+          "role": "narrator"
+        },
+        {
+          "text": "ate",
+          "startMs": 18656,
+          "endMs": 18868,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 18881,
+          "endMs": 18986,
+          "role": "narrator"
+        },
+        {
+          "text": "berries",
+          "startMs": 18999,
+          "endMs": 19407,
+          "role": "narrator"
+        },
+        {
+          "text": "first",
+          "startMs": 19420,
+          "endMs": 20000,
+          "role": "narrator"
+        },
+        {
+          "text": "If",
+          "startMs": 20913,
+          "endMs": 21097,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 21110,
+          "endMs": 21229,
+          "role": "narrator"
+        },
+        {
+          "text": "fox",
+          "startMs": 21242,
+          "endMs": 21638,
+          "role": "narrator"
+        },
+        {
+          "text": "chose",
+          "startMs": 21651,
+          "endMs": 21940,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 21953,
+          "endMs": 22060,
+          "role": "narrator"
+        },
+        {
+          "text": "warm",
+          "startMs": 22073,
+          "endMs": 22454,
+          "role": "narrator"
+        },
+        {
+          "text": "corner",
+          "startMs": 22468,
+          "endMs": 22837,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 22850,
+          "endMs": 22955,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 22969,
+          "endMs": 23074,
+          "role": "narrator"
+        },
+        {
+          "text": "den",
+          "startMs": 23087,
+          "endMs": 23509,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 23759,
+          "endMs": 23878,
+          "role": "narrator"
+        },
+        {
+          "text": "wolf",
+          "startMs": 23892,
+          "endMs": 24299,
+          "role": "narrator"
+        },
+        {
+          "text": "took",
+          "startMs": 24313,
+          "endMs": 24577,
+          "role": "narrator"
+        },
+        {
+          "text": "that",
+          "startMs": 24590,
+          "endMs": 24761,
+          "role": "narrator"
+        },
+        {
+          "text": "corner",
+          "startMs": 24774,
+          "endMs": 25328,
+          "role": "narrator"
+        },
+        {
+          "text": "When",
+          "startMs": 26250,
+          "endMs": 26474,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 26488,
+          "endMs": 26580,
+          "role": "narrator"
+        },
+        {
+          "text": "fox",
+          "startMs": 26593,
+          "endMs": 26948,
+          "role": "narrator"
+        },
+        {
+          "text": "spoke",
+          "startMs": 26961,
+          "endMs": 27423,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 27674,
+          "endMs": 27779,
+          "role": "narrator"
+        },
+        {
+          "text": "wolf",
+          "startMs": 27792,
+          "endMs": 28174,
+          "role": "narrator"
+        },
+        {
+          "text": "often",
+          "startMs": 28187,
+          "endMs": 28543,
+          "role": "narrator"
+        },
+        {
+          "text": "said",
+          "startMs": 28556,
+          "endMs": 28939,
+          "role": "narrator"
+        },
+        {
+          "text": "Hush",
+          "startMs": 29955,
+          "endMs": 30392,
+          "role": "wolf"
+        },
+        {
+          "text": "I",
+          "startMs": 31309,
+          "endMs": 31441,
+          "role": "wolf"
+        },
+        {
+          "text": "am",
+          "startMs": 31455,
+          "endMs": 31614,
+          "role": "wolf"
+        },
+        {
+          "text": "thinking",
+          "startMs": 31627,
+          "endMs": 32236,
+          "role": "wolf"
+        }
+      ]
+    },
+    {
+      "text": "One evening the fox tried a gentle word. “Friend wolf,” he said, “if we share the den fairly, we will both sleep better. A kind neighbour is a warm neighbour.”",
+      "startChar": 391,
+      "endChar": 546,
+      "startMs": 33265,
+      "endMs": 46614,
+      "words": [
+        {
+          "text": "One",
+          "startMs": 33265,
+          "endMs": 33556,
+          "role": "narrator"
+        },
+        {
+          "text": "evening",
+          "startMs": 33569,
+          "endMs": 33953,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 33967,
+          "endMs": 34073,
+          "role": "narrator"
+        },
+        {
+          "text": "fox",
+          "startMs": 34086,
+          "endMs": 34483,
+          "role": "narrator"
+        },
+        {
+          "text": "tried",
+          "startMs": 34496,
+          "endMs": 34827,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 34840,
+          "endMs": 34920,
+          "role": "narrator"
+        },
+        {
+          "text": "gentle",
+          "startMs": 34933,
+          "endMs": 35397,
+          "role": "narrator"
+        },
+        {
+          "text": "word",
+          "startMs": 35410,
+          "endMs": 35859,
+          "role": "narrator"
+        },
+        {
+          "text": "Friend",
+          "startMs": 36887,
+          "endMs": 37274,
+          "role": "fox"
+        },
+        {
+          "text": "wolf",
+          "startMs": 37287,
+          "endMs": 37779,
+          "role": "fox"
+        },
+        {
+          "text": "he",
+          "startMs": 38805,
+          "endMs": 38965,
+          "role": "narrator"
+        },
+        {
+          "text": "said",
+          "startMs": 38978,
+          "endMs": 39404,
+          "role": "narrator"
+        },
+        {
+          "text": "if",
+          "startMs": 40698,
+          "endMs": 40883,
+          "role": "wolf"
+        },
+        {
+          "text": "we",
+          "startMs": 40897,
+          "endMs": 41002,
+          "role": "wolf"
+        },
+        {
+          "text": "share",
+          "startMs": 41015,
+          "endMs": 41240,
+          "role": "wolf"
+        },
+        {
+          "text": "the",
+          "startMs": 41253,
+          "endMs": 41385,
+          "role": "wolf"
+        },
+        {
+          "text": "den",
+          "startMs": 41399,
+          "endMs": 41662,
+          "role": "wolf"
+        },
+        {
+          "text": "fairly",
+          "startMs": 41675,
+          "endMs": 42098,
+          "role": "wolf"
+        },
+        {
+          "text": "we",
+          "startMs": 42322,
+          "endMs": 42454,
+          "role": "wolf"
+        },
+        {
+          "text": "will",
+          "startMs": 42467,
+          "endMs": 42652,
+          "role": "wolf"
+        },
+        {
+          "text": "both",
+          "startMs": 42666,
+          "endMs": 42942,
+          "role": "wolf"
+        },
+        {
+          "text": "sleep",
+          "startMs": 42955,
+          "endMs": 43312,
+          "role": "wolf"
+        },
+        {
+          "text": "better",
+          "startMs": 43326,
+          "endMs": 43734,
+          "role": "wolf"
+        },
+        {
+          "text": "A",
+          "startMs": 44661,
+          "endMs": 44740,
+          "role": "wolf"
+        },
+        {
+          "text": "kind",
+          "startMs": 44753,
+          "endMs": 45176,
+          "role": "wolf"
+        },
+        {
+          "text": "neighbour",
+          "startMs": 45189,
+          "endMs": 45559,
+          "role": "wolf"
+        },
+        {
+          "text": "is",
+          "startMs": 45572,
+          "endMs": 45717,
+          "role": "wolf"
+        },
+        {
+          "text": "a",
+          "startMs": 45730,
+          "endMs": 45797,
+          "role": "wolf"
+        },
+        {
+          "text": "warm",
+          "startMs": 45810,
+          "endMs": 46114,
+          "role": "wolf"
+        },
+        {
+          "text": "neighbour",
+          "startMs": 46127,
+          "endMs": 46614,
+          "role": "wolf"
+        }
+      ]
+    },
+    {
+      "text": "The wolf frowned. “Who asked you to teach me?” he said. He gave the fox a rough bump with his shoulder, and the fox sat down hard in the dust. It was rude, and the fox’s ears rang with surprise.",
+      "startChar": 547,
+      "endChar": 739,
+      "startMs": 47633,
+      "endMs": 63057,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 47633,
+          "endMs": 47780,
+          "role": "narrator"
+        },
+        {
+          "text": "wolf",
+          "startMs": 47793,
+          "endMs": 48179,
+          "role": "narrator"
+        },
+        {
+          "text": "frowned",
+          "startMs": 48192,
+          "endMs": 48790,
+          "role": "narrator"
+        },
+        {
+          "text": "Who",
+          "startMs": 49815,
+          "endMs": 49987,
+          "role": "wolf"
+        },
+        {
+          "text": "asked",
+          "startMs": 50001,
+          "endMs": 50346,
+          "role": "wolf"
+        },
+        {
+          "text": "you",
+          "startMs": 50360,
+          "endMs": 50492,
+          "role": "wolf"
+        },
+        {
+          "text": "to",
+          "startMs": 50505,
+          "endMs": 50625,
+          "role": "wolf"
+        },
+        {
+          "text": "teach",
+          "startMs": 50638,
+          "endMs": 50957,
+          "role": "wolf"
+        },
+        {
+          "text": "me",
+          "startMs": 50970,
+          "endMs": 51249,
+          "role": "wolf"
+        },
+        {
+          "text": "he",
+          "startMs": 52284,
+          "endMs": 52442,
+          "role": "narrator"
+        },
+        {
+          "text": "said",
+          "startMs": 52456,
+          "endMs": 52877,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 53790,
+          "endMs": 53961,
+          "role": "narrator"
+        },
+        {
+          "text": "gave",
+          "startMs": 53974,
+          "endMs": 54225,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 54238,
+          "endMs": 54357,
+          "role": "narrator"
+        },
+        {
+          "text": "fox",
+          "startMs": 54370,
+          "endMs": 54713,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 54726,
+          "endMs": 54792,
+          "role": "narrator"
+        },
+        {
+          "text": "rough",
+          "startMs": 54805,
+          "endMs": 55081,
+          "role": "narrator"
+        },
+        {
+          "text": "bump",
+          "startMs": 55094,
+          "endMs": 55411,
+          "role": "narrator"
+        },
+        {
+          "text": "with",
+          "startMs": 55424,
+          "endMs": 55543,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 55556,
+          "endMs": 55702,
+          "role": "narrator"
+        },
+        {
+          "text": "shoulder",
+          "startMs": 55715,
+          "endMs": 56216,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 56492,
+          "endMs": 56624,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 56637,
+          "endMs": 56756,
+          "role": "narrator"
+        },
+        {
+          "text": "fox",
+          "startMs": 56769,
+          "endMs": 57164,
+          "role": "narrator"
+        },
+        {
+          "text": "sat",
+          "startMs": 57177,
+          "endMs": 57468,
+          "role": "narrator"
+        },
+        {
+          "text": "down",
+          "startMs": 57481,
+          "endMs": 57744,
+          "role": "narrator"
+        },
+        {
+          "text": "hard",
+          "startMs": 57757,
+          "endMs": 58074,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 58087,
+          "endMs": 58179,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 58193,
+          "endMs": 58298,
+          "role": "narrator"
+        },
+        {
+          "text": "dust",
+          "startMs": 58311,
+          "endMs": 58838,
+          "role": "narrator"
+        },
+        {
+          "text": "It",
+          "startMs": 59748,
+          "endMs": 59919,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 59932,
+          "endMs": 60091,
+          "role": "narrator"
+        },
+        {
+          "text": "rude",
+          "startMs": 60104,
+          "endMs": 60540,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 60803,
+          "endMs": 60948,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 60961,
+          "endMs": 61067,
+          "role": "narrator"
+        },
+        {
+          "text": "fox’s",
+          "startMs": 61080,
+          "endMs": 61607,
+          "role": "narrator"
+        },
+        {
+          "text": "ears",
+          "startMs": 61621,
+          "endMs": 61871,
+          "role": "narrator"
+        },
+        {
+          "text": "rang",
+          "startMs": 61884,
+          "endMs": 62161,
+          "role": "narrator"
+        },
+        {
+          "text": "with",
+          "startMs": 62174,
+          "endMs": 62332,
+          "role": "narrator"
+        },
+        {
+          "text": "surprise",
+          "startMs": 62345,
+          "endMs": 63057,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "When the fox got up, he smiled, because he did not wish for another bump. “I am sorry I spoke out of turn,” he said.",
+      "startChar": 740,
+      "endChar": 854,
+      "startMs": 64090,
+      "endMs": 73518,
+      "words": [
+        {
+          "text": "When",
+          "startMs": 64090,
+          "endMs": 64341,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 64354,
+          "endMs": 64461,
+          "role": "narrator"
+        },
+        {
+          "text": "fox",
+          "startMs": 64474,
+          "endMs": 64830,
+          "role": "narrator"
+        },
+        {
+          "text": "got",
+          "startMs": 64843,
+          "endMs": 65068,
+          "role": "narrator"
+        },
+        {
+          "text": "up",
+          "startMs": 65081,
+          "endMs": 65358,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 65596,
+          "endMs": 65716,
+          "role": "narrator"
+        },
+        {
+          "text": "smiled",
+          "startMs": 65729,
+          "endMs": 66336,
+          "role": "narrator"
+        },
+        {
+          "text": "because",
+          "startMs": 66587,
+          "endMs": 66904,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 66917,
+          "endMs": 67009,
+          "role": "narrator"
+        },
+        {
+          "text": "did",
+          "startMs": 67023,
+          "endMs": 67207,
+          "role": "narrator"
+        },
+        {
+          "text": "not",
+          "startMs": 67221,
+          "endMs": 67498,
+          "role": "narrator"
+        },
+        {
+          "text": "wish",
+          "startMs": 67511,
+          "endMs": 67829,
+          "role": "narrator"
+        },
+        {
+          "text": "for",
+          "startMs": 67842,
+          "endMs": 68000,
+          "role": "narrator"
+        },
+        {
+          "text": "another",
+          "startMs": 68013,
+          "endMs": 68397,
+          "role": "narrator"
+        },
+        {
+          "text": "bump",
+          "startMs": 68410,
+          "endMs": 68859,
+          "role": "narrator"
+        },
+        {
+          "text": "I",
+          "startMs": 69873,
+          "endMs": 70019,
+          "role": "fox"
+        },
+        {
+          "text": "am",
+          "startMs": 70032,
+          "endMs": 70178,
+          "role": "fox"
+        },
+        {
+          "text": "sorry",
+          "startMs": 70191,
+          "endMs": 70575,
+          "role": "fox"
+        },
+        {
+          "text": "I",
+          "startMs": 70589,
+          "endMs": 70721,
+          "role": "fox"
+        },
+        {
+          "text": "spoke",
+          "startMs": 70734,
+          "endMs": 71093,
+          "role": "fox"
+        },
+        {
+          "text": "out",
+          "startMs": 71106,
+          "endMs": 71291,
+          "role": "fox"
+        },
+        {
+          "text": "of",
+          "startMs": 71304,
+          "endMs": 71424,
+          "role": "fox"
+        },
+        {
+          "text": "turn",
+          "startMs": 71437,
+          "endMs": 71887,
+          "role": "fox"
+        },
+        {
+          "text": "he",
+          "startMs": 72919,
+          "endMs": 73079,
+          "role": "narrator"
+        },
+        {
+          "text": "said",
+          "startMs": 73092,
+          "endMs": 73518,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "The wolf nodded, pleased with himself. “Speak only of what concerns you,” he said. “Then we shall get along.”",
+      "startChar": 855,
+      "endChar": 960,
+      "startMs": 74813,
+      "endMs": 84369,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 74813,
+          "endMs": 74959,
+          "role": "narrator"
+        },
+        {
+          "text": "wolf",
+          "startMs": 74972,
+          "endMs": 75342,
+          "role": "narrator"
+        },
+        {
+          "text": "nodded",
+          "startMs": 75356,
+          "endMs": 75832,
+          "role": "narrator"
+        },
+        {
+          "text": "pleased",
+          "startMs": 76044,
+          "endMs": 76468,
+          "role": "narrator"
+        },
+        {
+          "text": "with",
+          "startMs": 76481,
+          "endMs": 76600,
+          "role": "narrator"
+        },
+        {
+          "text": "himself",
+          "startMs": 76614,
+          "endMs": 77302,
+          "role": "narrator"
+        },
+        {
+          "text": "Speak",
+          "startMs": 78339,
+          "endMs": 78750,
+          "role": "wolf"
+        },
+        {
+          "text": "only",
+          "startMs": 78763,
+          "endMs": 79015,
+          "role": "wolf"
+        },
+        {
+          "text": "of",
+          "startMs": 79028,
+          "endMs": 79108,
+          "role": "wolf"
+        },
+        {
+          "text": "what",
+          "startMs": 79121,
+          "endMs": 79333,
+          "role": "wolf"
+        },
+        {
+          "text": "concerns",
+          "startMs": 79346,
+          "endMs": 79904,
+          "role": "wolf"
+        },
+        {
+          "text": "you",
+          "startMs": 79917,
+          "endMs": 80235,
+          "role": "wolf"
+        },
+        {
+          "text": "he",
+          "startMs": 81265,
+          "endMs": 81425,
+          "role": "narrator"
+        },
+        {
+          "text": "said",
+          "startMs": 81438,
+          "endMs": 81864,
+          "role": "narrator"
+        },
+        {
+          "text": "Then",
+          "startMs": 83159,
+          "endMs": 83345,
+          "role": "wolf"
+        },
+        {
+          "text": "we",
+          "startMs": 83359,
+          "endMs": 83478,
+          "role": "wolf"
+        },
+        {
+          "text": "shall",
+          "startMs": 83491,
+          "endMs": 83690,
+          "role": "wolf"
+        },
+        {
+          "text": "get",
+          "startMs": 83704,
+          "endMs": 83903,
+          "role": "wolf"
+        },
+        {
+          "text": "along",
+          "startMs": 83916,
+          "endMs": 84369,
+          "role": "wolf"
+        }
+      ]
+    },
+    {
+      "text": "“I hear you,” said the fox. In his heart he decided that he would be careful.",
+      "startChar": 961,
+      "endChar": 1036,
+      "startMs": 85389,
+      "endMs": 92027,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 85389,
+          "endMs": 85523,
+          "role": "fox"
+        },
+        {
+          "text": "hear",
+          "startMs": 85536,
+          "endMs": 85776,
+          "role": "fox"
+        },
+        {
+          "text": "you",
+          "startMs": 85789,
+          "endMs": 86109,
+          "role": "fox"
+        },
+        {
+          "text": "said",
+          "startMs": 87282,
+          "endMs": 87600,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 87613,
+          "endMs": 87731,
+          "role": "narrator"
+        },
+        {
+          "text": "fox",
+          "startMs": 87745,
+          "endMs": 88339,
+          "role": "narrator"
+        },
+        {
+          "text": "In",
+          "startMs": 89253,
+          "endMs": 89412,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 89425,
+          "endMs": 89583,
+          "role": "narrator"
+        },
+        {
+          "text": "heart",
+          "startMs": 89596,
+          "endMs": 89887,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 89900,
+          "endMs": 90006,
+          "role": "narrator"
+        },
+        {
+          "text": "decided",
+          "startMs": 90019,
+          "endMs": 90692,
+          "role": "narrator"
+        },
+        {
+          "text": "that",
+          "startMs": 90706,
+          "endMs": 90865,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 90878,
+          "endMs": 91037,
+          "role": "narrator"
+        },
+        {
+          "text": "would",
+          "startMs": 91050,
+          "endMs": 91208,
+          "role": "narrator"
+        },
+        {
+          "text": "be",
+          "startMs": 91221,
+          "endMs": 91340,
+          "role": "narrator"
+        },
+        {
+          "text": "careful",
+          "startMs": 91353,
+          "endMs": 92027,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "Days passed. The wolf still took the best place and the best bite. Then one morning the fox went walking near a vineyard. The vines were heavy with grapes. Bees hummed over the warm stones.",
+      "startChar": 1037,
+      "endChar": 1226,
+      "startMs": 93040,
+      "endMs": 107814,
+      "words": [
+        {
+          "text": "Days",
+          "startMs": 93040,
+          "endMs": 93357,
+          "role": "narrator"
+        },
+        {
+          "text": "passed",
+          "startMs": 93370,
+          "endMs": 93962,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 94875,
+          "endMs": 95019,
+          "role": "narrator"
+        },
+        {
+          "text": "wolf",
+          "startMs": 95033,
+          "endMs": 95348,
+          "role": "narrator"
+        },
+        {
+          "text": "still",
+          "startMs": 95362,
+          "endMs": 95731,
+          "role": "narrator"
+        },
+        {
+          "text": "took",
+          "startMs": 95744,
+          "endMs": 95955,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 95968,
+          "endMs": 96099,
+          "role": "narrator"
+        },
+        {
+          "text": "best",
+          "startMs": 96113,
+          "endMs": 96482,
+          "role": "narrator"
+        },
+        {
+          "text": "place",
+          "startMs": 96495,
+          "endMs": 96917,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 96930,
+          "endMs": 97022,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 97036,
+          "endMs": 97154,
+          "role": "narrator"
+        },
+        {
+          "text": "best",
+          "startMs": 97167,
+          "endMs": 97549,
+          "role": "narrator"
+        },
+        {
+          "text": "bite",
+          "startMs": 97562,
+          "endMs": 98076,
+          "role": "narrator"
+        },
+        {
+          "text": "Then",
+          "startMs": 98998,
+          "endMs": 99236,
+          "role": "narrator"
+        },
+        {
+          "text": "one",
+          "startMs": 99249,
+          "endMs": 99512,
+          "role": "narrator"
+        },
+        {
+          "text": "morning",
+          "startMs": 99525,
+          "endMs": 99882,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 99895,
+          "endMs": 100000,
+          "role": "narrator"
+        },
+        {
+          "text": "fox",
+          "startMs": 100013,
+          "endMs": 100447,
+          "role": "narrator"
+        },
+        {
+          "text": "went",
+          "startMs": 100461,
+          "endMs": 100698,
+          "role": "narrator"
+        },
+        {
+          "text": "walking",
+          "startMs": 100712,
+          "endMs": 101146,
+          "role": "narrator"
+        },
+        {
+          "text": "near",
+          "startMs": 101159,
+          "endMs": 101371,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 101384,
+          "endMs": 101449,
+          "role": "narrator"
+        },
+        {
+          "text": "vineyard",
+          "startMs": 101463,
+          "endMs": 102069,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 102978,
+          "endMs": 103123,
+          "role": "narrator"
+        },
+        {
+          "text": "vines",
+          "startMs": 103136,
+          "endMs": 103531,
+          "role": "narrator"
+        },
+        {
+          "text": "were",
+          "startMs": 103545,
+          "endMs": 103637,
+          "role": "narrator"
+        },
+        {
+          "text": "heavy",
+          "startMs": 103650,
+          "endMs": 104005,
+          "role": "narrator"
+        },
+        {
+          "text": "with",
+          "startMs": 104018,
+          "endMs": 104177,
+          "role": "narrator"
+        },
+        {
+          "text": "grapes",
+          "startMs": 104190,
+          "endMs": 104836,
+          "role": "narrator"
+        },
+        {
+          "text": "Bees",
+          "startMs": 105745,
+          "endMs": 106021,
+          "role": "narrator"
+        },
+        {
+          "text": "hummed",
+          "startMs": 106034,
+          "endMs": 106378,
+          "role": "narrator"
+        },
+        {
+          "text": "over",
+          "startMs": 106391,
+          "endMs": 106614,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 106628,
+          "endMs": 106746,
+          "role": "narrator"
+        },
+        {
+          "text": "warm",
+          "startMs": 106759,
+          "endMs": 107129,
+          "role": "narrator"
+        },
+        {
+          "text": "stones",
+          "startMs": 107142,
+          "endMs": 107814,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "In the wall there was a gap, wide enough for a wolf to walk through without climbing. The fox stopped. An open gap in a vineyard wall was odd. People who grew grapes usually mended their walls, because foxes and wolves and hungry birds all loved fruit.",
+      "startChar": 1227,
+      "endChar": 1479,
+      "startMs": 108830,
+      "endMs": 126656,
+      "words": [
+        {
+          "text": "In",
+          "startMs": 108830,
+          "endMs": 109001,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 109014,
+          "endMs": 109106,
+          "role": "narrator"
+        },
+        {
+          "text": "wall",
+          "startMs": 109120,
+          "endMs": 109397,
+          "role": "narrator"
+        },
+        {
+          "text": "there",
+          "startMs": 109410,
+          "endMs": 109528,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 109542,
+          "endMs": 109700,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 109713,
+          "endMs": 109778,
+          "role": "narrator"
+        },
+        {
+          "text": "gap",
+          "startMs": 109792,
+          "endMs": 110201,
+          "role": "narrator"
+        },
+        {
+          "text": "wide",
+          "startMs": 110398,
+          "endMs": 110635,
+          "role": "narrator"
+        },
+        {
+          "text": "enough",
+          "startMs": 110648,
+          "endMs": 110991,
+          "role": "narrator"
+        },
+        {
+          "text": "for",
+          "startMs": 111004,
+          "endMs": 111149,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 111162,
+          "endMs": 111228,
+          "role": "narrator"
+        },
+        {
+          "text": "wolf",
+          "startMs": 111241,
+          "endMs": 111623,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 111636,
+          "endMs": 111782,
+          "role": "narrator"
+        },
+        {
+          "text": "walk",
+          "startMs": 111795,
+          "endMs": 112137,
+          "role": "narrator"
+        },
+        {
+          "text": "through",
+          "startMs": 112150,
+          "endMs": 112453,
+          "role": "narrator"
+        },
+        {
+          "text": "without",
+          "startMs": 112466,
+          "endMs": 112848,
+          "role": "narrator"
+        },
+        {
+          "text": "climbing",
+          "startMs": 112861,
+          "endMs": 113468,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 114379,
+          "endMs": 114524,
+          "role": "narrator"
+        },
+        {
+          "text": "fox",
+          "startMs": 114537,
+          "endMs": 114958,
+          "role": "narrator"
+        },
+        {
+          "text": "stopped",
+          "startMs": 114971,
+          "endMs": 115538,
+          "role": "narrator"
+        },
+        {
+          "text": "An",
+          "startMs": 116447,
+          "endMs": 116618,
+          "role": "narrator"
+        },
+        {
+          "text": "open",
+          "startMs": 116631,
+          "endMs": 117001,
+          "role": "narrator"
+        },
+        {
+          "text": "gap",
+          "startMs": 117014,
+          "endMs": 117330,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 117343,
+          "endMs": 117448,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 117461,
+          "endMs": 117527,
+          "role": "narrator"
+        },
+        {
+          "text": "vineyard",
+          "startMs": 117540,
+          "endMs": 118067,
+          "role": "narrator"
+        },
+        {
+          "text": "wall",
+          "startMs": 118081,
+          "endMs": 118357,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 118370,
+          "endMs": 118541,
+          "role": "narrator"
+        },
+        {
+          "text": "odd",
+          "startMs": 118554,
+          "endMs": 118884,
+          "role": "narrator"
+        },
+        {
+          "text": "People",
+          "startMs": 119793,
+          "endMs": 120227,
+          "role": "narrator"
+        },
+        {
+          "text": "who",
+          "startMs": 120241,
+          "endMs": 120386,
+          "role": "narrator"
+        },
+        {
+          "text": "grew",
+          "startMs": 120399,
+          "endMs": 120676,
+          "role": "narrator"
+        },
+        {
+          "text": "grapes",
+          "startMs": 120689,
+          "endMs": 121084,
+          "role": "narrator"
+        },
+        {
+          "text": "usually",
+          "startMs": 121097,
+          "endMs": 121519,
+          "role": "narrator"
+        },
+        {
+          "text": "mended",
+          "startMs": 121532,
+          "endMs": 121927,
+          "role": "narrator"
+        },
+        {
+          "text": "their",
+          "startMs": 121940,
+          "endMs": 122059,
+          "role": "narrator"
+        },
+        {
+          "text": "walls",
+          "startMs": 122072,
+          "endMs": 122612,
+          "role": "narrator"
+        },
+        {
+          "text": "because",
+          "startMs": 122809,
+          "endMs": 123166,
+          "role": "narrator"
+        },
+        {
+          "text": "foxes",
+          "startMs": 123179,
+          "endMs": 123759,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 123877,
+          "endMs": 124022,
+          "role": "narrator"
+        },
+        {
+          "text": "wolves",
+          "startMs": 124035,
+          "endMs": 124509,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 124522,
+          "endMs": 124654,
+          "role": "narrator"
+        },
+        {
+          "text": "hungry",
+          "startMs": 124668,
+          "endMs": 125075,
+          "role": "narrator"
+        },
+        {
+          "text": "birds",
+          "startMs": 125089,
+          "endMs": 125524,
+          "role": "narrator"
+        },
+        {
+          "text": "all",
+          "startMs": 125537,
+          "endMs": 125761,
+          "role": "narrator"
+        },
+        {
+          "text": "loved",
+          "startMs": 125774,
+          "endMs": 126116,
+          "role": "narrator"
+        },
+        {
+          "text": "fruit",
+          "startMs": 126129,
+          "endMs": 126656,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "“A hole like this may be a door,” the fox said to himself, “or it may be a trick. Caution is half of cleverness.”",
+      "startChar": 1480,
+      "endChar": 1589,
+      "startMs": 127669,
+      "endMs": 136951,
+      "words": [
+        {
+          "text": "A",
+          "startMs": 127669,
+          "endMs": 127748,
+          "role": "fox"
+        },
+        {
+          "text": "hole",
+          "startMs": 127762,
+          "endMs": 128001,
+          "role": "fox"
+        },
+        {
+          "text": "like",
+          "startMs": 128014,
+          "endMs": 128226,
+          "role": "fox"
+        },
+        {
+          "text": "this",
+          "startMs": 128239,
+          "endMs": 128438,
+          "role": "fox"
+        },
+        {
+          "text": "may",
+          "startMs": 128451,
+          "endMs": 128638,
+          "role": "fox"
+        },
+        {
+          "text": "be",
+          "startMs": 128651,
+          "endMs": 128810,
+          "role": "fox"
+        },
+        {
+          "text": "a",
+          "startMs": 128823,
+          "endMs": 128903,
+          "role": "fox"
+        },
+        {
+          "text": "door",
+          "startMs": 128916,
+          "endMs": 129340,
+          "role": "fox"
+        },
+        {
+          "text": "the",
+          "startMs": 130379,
+          "endMs": 130525,
+          "role": "narrator"
+        },
+        {
+          "text": "fox",
+          "startMs": 130538,
+          "endMs": 130963,
+          "role": "narrator"
+        },
+        {
+          "text": "said",
+          "startMs": 130976,
+          "endMs": 131215,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 131228,
+          "endMs": 131320,
+          "role": "narrator"
+        },
+        {
+          "text": "himself",
+          "startMs": 131335,
+          "endMs": 132050,
+          "role": "narrator"
+        },
+        {
+          "text": "or",
+          "startMs": 133088,
+          "endMs": 133273,
+          "role": "fox"
+        },
+        {
+          "text": "it",
+          "startMs": 133287,
+          "endMs": 133406,
+          "role": "fox"
+        },
+        {
+          "text": "may",
+          "startMs": 133419,
+          "endMs": 133591,
+          "role": "fox"
+        },
+        {
+          "text": "be",
+          "startMs": 133604,
+          "endMs": 133762,
+          "role": "fox"
+        },
+        {
+          "text": "a",
+          "startMs": 133776,
+          "endMs": 133842,
+          "role": "fox"
+        },
+        {
+          "text": "trick",
+          "startMs": 133855,
+          "endMs": 134305,
+          "role": "fox"
+        },
+        {
+          "text": "Caution",
+          "startMs": 135219,
+          "endMs": 135682,
+          "role": "fox"
+        },
+        {
+          "text": "is",
+          "startMs": 135695,
+          "endMs": 135801,
+          "role": "fox"
+        },
+        {
+          "text": "half",
+          "startMs": 135814,
+          "endMs": 136157,
+          "role": "fox"
+        },
+        {
+          "text": "of",
+          "startMs": 136171,
+          "endMs": 136277,
+          "role": "fox"
+        },
+        {
+          "text": "cleverness",
+          "startMs": 136290,
+          "endMs": 136951,
+          "role": "fox"
+        }
+      ]
+    },
+    {
+      "text": "He did not rush in. He walked around the gap. He sniffed the dust. He looked closely, and he saw that the ground just inside the wall was not quite like the ground around it. Dry leaves lay too neatly. A thin mat of twigs hid the earth. When he pressed one paw at the edge, the covering dipped.",
+      "startChar": 1590,
+      "endChar": 1884,
+      "startMs": 137982,
+      "endMs": 161045,
+      "words": [
+        {
+          "text": "He",
+          "startMs": 137982,
+          "endMs": 138153,
+          "role": "narrator"
+        },
+        {
+          "text": "did",
+          "startMs": 138166,
+          "endMs": 138364,
+          "role": "narrator"
+        },
+        {
+          "text": "not",
+          "startMs": 138377,
+          "endMs": 138641,
+          "role": "narrator"
+        },
+        {
+          "text": "rush",
+          "startMs": 138654,
+          "endMs": 138930,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 138944,
+          "endMs": 139259,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 140171,
+          "endMs": 140329,
+          "role": "narrator"
+        },
+        {
+          "text": "walked",
+          "startMs": 140342,
+          "endMs": 140685,
+          "role": "narrator"
+        },
+        {
+          "text": "around",
+          "startMs": 140698,
+          "endMs": 141054,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 141067,
+          "endMs": 141146,
+          "role": "narrator"
+        },
+        {
+          "text": "gap",
+          "startMs": 141159,
+          "endMs": 141632,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 142541,
+          "endMs": 142699,
+          "role": "narrator"
+        },
+        {
+          "text": "sniffed",
+          "startMs": 142712,
+          "endMs": 143121,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 143135,
+          "endMs": 143266,
+          "role": "narrator"
+        },
+        {
+          "text": "dust",
+          "startMs": 143279,
+          "endMs": 143832,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 144754,
+          "endMs": 144912,
+          "role": "narrator"
+        },
+        {
+          "text": "looked",
+          "startMs": 144925,
+          "endMs": 145215,
+          "role": "narrator"
+        },
+        {
+          "text": "closely",
+          "startMs": 145229,
+          "endMs": 145847,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 146124,
+          "endMs": 146256,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 146269,
+          "endMs": 146401,
+          "role": "narrator"
+        },
+        {
+          "text": "saw",
+          "startMs": 146414,
+          "endMs": 146690,
+          "role": "narrator"
+        },
+        {
+          "text": "that",
+          "startMs": 146703,
+          "endMs": 146887,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 146901,
+          "endMs": 146993,
+          "role": "narrator"
+        },
+        {
+          "text": "ground",
+          "startMs": 147006,
+          "endMs": 147481,
+          "role": "narrator"
+        },
+        {
+          "text": "just",
+          "startMs": 147494,
+          "endMs": 147823,
+          "role": "narrator"
+        },
+        {
+          "text": "inside",
+          "startMs": 147836,
+          "endMs": 148363,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 148376,
+          "endMs": 148468,
+          "role": "narrator"
+        },
+        {
+          "text": "wall",
+          "startMs": 148482,
+          "endMs": 148811,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 148824,
+          "endMs": 149021,
+          "role": "narrator"
+        },
+        {
+          "text": "not",
+          "startMs": 149034,
+          "endMs": 149297,
+          "role": "narrator"
+        },
+        {
+          "text": "quite",
+          "startMs": 149311,
+          "endMs": 149693,
+          "role": "narrator"
+        },
+        {
+          "text": "like",
+          "startMs": 149706,
+          "endMs": 149943,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 149956,
+          "endMs": 150035,
+          "role": "narrator"
+        },
+        {
+          "text": "ground",
+          "startMs": 150048,
+          "endMs": 150404,
+          "role": "narrator"
+        },
+        {
+          "text": "around",
+          "startMs": 150417,
+          "endMs": 150826,
+          "role": "narrator"
+        },
+        {
+          "text": "it",
+          "startMs": 150839,
+          "endMs": 151128,
+          "role": "narrator"
+        },
+        {
+          "text": "Dry",
+          "startMs": 152037,
+          "endMs": 152340,
+          "role": "narrator"
+        },
+        {
+          "text": "leaves",
+          "startMs": 152353,
+          "endMs": 152815,
+          "role": "narrator"
+        },
+        {
+          "text": "lay",
+          "startMs": 152828,
+          "endMs": 153078,
+          "role": "narrator"
+        },
+        {
+          "text": "too",
+          "startMs": 153091,
+          "endMs": 153354,
+          "role": "narrator"
+        },
+        {
+          "text": "neatly",
+          "startMs": 153367,
+          "endMs": 153881,
+          "role": "narrator"
+        },
+        {
+          "text": "A",
+          "startMs": 154789,
+          "endMs": 154896,
+          "role": "narrator"
+        },
+        {
+          "text": "thin",
+          "startMs": 154909,
+          "endMs": 155211,
+          "role": "narrator"
+        },
+        {
+          "text": "mat",
+          "startMs": 155224,
+          "endMs": 155488,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 155501,
+          "endMs": 155619,
+          "role": "narrator"
+        },
+        {
+          "text": "twigs",
+          "startMs": 155632,
+          "endMs": 156041,
+          "role": "narrator"
+        },
+        {
+          "text": "hid",
+          "startMs": 156054,
+          "endMs": 156278,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 156291,
+          "endMs": 156423,
+          "role": "narrator"
+        },
+        {
+          "text": "earth",
+          "startMs": 156436,
+          "endMs": 156857,
+          "role": "narrator"
+        },
+        {
+          "text": "When",
+          "startMs": 157766,
+          "endMs": 157976,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 157990,
+          "endMs": 158121,
+          "role": "narrator"
+        },
+        {
+          "text": "pressed",
+          "startMs": 158134,
+          "endMs": 158491,
+          "role": "narrator"
+        },
+        {
+          "text": "one",
+          "startMs": 158504,
+          "endMs": 158780,
+          "role": "narrator"
+        },
+        {
+          "text": "paw",
+          "startMs": 158793,
+          "endMs": 159070,
+          "role": "narrator"
+        },
+        {
+          "text": "at",
+          "startMs": 159083,
+          "endMs": 159227,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 159242,
+          "endMs": 159386,
+          "role": "narrator"
+        },
+        {
+          "text": "edge",
+          "startMs": 159400,
+          "endMs": 159742,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 159939,
+          "endMs": 160044,
+          "role": "narrator"
+        },
+        {
+          "text": "covering",
+          "startMs": 160057,
+          "endMs": 160532,
+          "role": "narrator"
+        },
+        {
+          "text": "dipped",
+          "startMs": 160545,
+          "endMs": 161045,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "Under the leaves was a pit.",
+      "startChar": 1885,
+      "endChar": 1912,
+      "startMs": 162077,
+      "endMs": 163656,
+      "words": [
+        {
+          "text": "Under",
+          "startMs": 162077,
+          "endMs": 162382,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 162396,
+          "endMs": 162515,
+          "role": "narrator"
+        },
+        {
+          "text": "leaves",
+          "startMs": 162529,
+          "endMs": 162926,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 162939,
+          "endMs": 163072,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 163085,
+          "endMs": 163152,
+          "role": "narrator"
+        },
+        {
+          "text": "pit",
+          "startMs": 163165,
+          "endMs": 163656,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "The owner of the vineyard had dug it to stop wild animals from spoiling the vines. The pit was deep. The sides were steep. The covering was light, made to look like ordinary ground. Anyone who hurried through the gap without looking would step on the leaves and go down.",
+      "startChar": 1913,
+      "endChar": 2183,
+      "startMs": 164690,
+      "endMs": 183543,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 164690,
+          "endMs": 164848,
+          "role": "narrator"
+        },
+        {
+          "text": "owner",
+          "startMs": 164861,
+          "endMs": 165152,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 165165,
+          "endMs": 165257,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 165270,
+          "endMs": 165388,
+          "role": "narrator"
+        },
+        {
+          "text": "vineyard",
+          "startMs": 165402,
+          "endMs": 165888,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 165902,
+          "endMs": 166113,
+          "role": "narrator"
+        },
+        {
+          "text": "dug",
+          "startMs": 166126,
+          "endMs": 166363,
+          "role": "narrator"
+        },
+        {
+          "text": "it",
+          "startMs": 166376,
+          "endMs": 166508,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 166521,
+          "endMs": 166639,
+          "role": "narrator"
+        },
+        {
+          "text": "stop",
+          "startMs": 166653,
+          "endMs": 167009,
+          "role": "narrator"
+        },
+        {
+          "text": "wild",
+          "startMs": 167022,
+          "endMs": 167417,
+          "role": "narrator"
+        },
+        {
+          "text": "animals",
+          "startMs": 167430,
+          "endMs": 167997,
+          "role": "narrator"
+        },
+        {
+          "text": "from",
+          "startMs": 168010,
+          "endMs": 168194,
+          "role": "narrator"
+        },
+        {
+          "text": "spoiling",
+          "startMs": 168207,
+          "endMs": 168708,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 168721,
+          "endMs": 168800,
+          "role": "narrator"
+        },
+        {
+          "text": "vines",
+          "startMs": 168814,
+          "endMs": 169445,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 170357,
+          "endMs": 170502,
+          "role": "narrator"
+        },
+        {
+          "text": "pit",
+          "startMs": 170516,
+          "endMs": 170792,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 170805,
+          "endMs": 171002,
+          "role": "narrator"
+        },
+        {
+          "text": "deep",
+          "startMs": 171016,
+          "endMs": 171451,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 172360,
+          "endMs": 172491,
+          "role": "narrator"
+        },
+        {
+          "text": "sides",
+          "startMs": 172504,
+          "endMs": 172939,
+          "role": "narrator"
+        },
+        {
+          "text": "were",
+          "startMs": 172952,
+          "endMs": 173057,
+          "role": "narrator"
+        },
+        {
+          "text": "steep",
+          "startMs": 173070,
+          "endMs": 173611,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 174520,
+          "endMs": 174651,
+          "role": "narrator"
+        },
+        {
+          "text": "covering",
+          "startMs": 174664,
+          "endMs": 175126,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 175139,
+          "endMs": 175310,
+          "role": "narrator"
+        },
+        {
+          "text": "light",
+          "startMs": 175323,
+          "endMs": 175757,
+          "role": "narrator"
+        },
+        {
+          "text": "made",
+          "startMs": 176008,
+          "endMs": 176245,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 176258,
+          "endMs": 176377,
+          "role": "narrator"
+        },
+        {
+          "text": "look",
+          "startMs": 176390,
+          "endMs": 176614,
+          "role": "narrator"
+        },
+        {
+          "text": "like",
+          "startMs": 176627,
+          "endMs": 176878,
+          "role": "narrator"
+        },
+        {
+          "text": "ordinary",
+          "startMs": 176891,
+          "endMs": 177404,
+          "role": "narrator"
+        },
+        {
+          "text": "ground",
+          "startMs": 177417,
+          "endMs": 177984,
+          "role": "narrator"
+        },
+        {
+          "text": "Anyone",
+          "startMs": 178893,
+          "endMs": 179353,
+          "role": "narrator"
+        },
+        {
+          "text": "who",
+          "startMs": 179367,
+          "endMs": 179512,
+          "role": "narrator"
+        },
+        {
+          "text": "hurried",
+          "startMs": 179526,
+          "endMs": 179907,
+          "role": "narrator"
+        },
+        {
+          "text": "through",
+          "startMs": 179920,
+          "endMs": 180157,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 180170,
+          "endMs": 180276,
+          "role": "narrator"
+        },
+        {
+          "text": "gap",
+          "startMs": 180289,
+          "endMs": 180658,
+          "role": "narrator"
+        },
+        {
+          "text": "without",
+          "startMs": 180671,
+          "endMs": 181040,
+          "role": "narrator"
+        },
+        {
+          "text": "looking",
+          "startMs": 181053,
+          "endMs": 181409,
+          "role": "narrator"
+        },
+        {
+          "text": "would",
+          "startMs": 181422,
+          "endMs": 181593,
+          "role": "narrator"
+        },
+        {
+          "text": "step",
+          "startMs": 181607,
+          "endMs": 181962,
+          "role": "narrator"
+        },
+        {
+          "text": "on",
+          "startMs": 181975,
+          "endMs": 182106,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 182120,
+          "endMs": 182213,
+          "role": "narrator"
+        },
+        {
+          "text": "leaves",
+          "startMs": 182226,
+          "endMs": 182713,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 182726,
+          "endMs": 182818,
+          "role": "narrator"
+        },
+        {
+          "text": "go",
+          "startMs": 182831,
+          "endMs": 183042,
+          "role": "narrator"
+        },
+        {
+          "text": "down",
+          "startMs": 183055,
+          "endMs": 183543,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "The fox drew back at once. “I am glad I looked,” he said. “Greed would have put me in that hole. Care has kept me out.”",
+      "startChar": 2184,
+      "endChar": 2299,
+      "startMs": 184561,
+      "endMs": 195405,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 184561,
+          "endMs": 184707,
+          "role": "narrator"
+        },
+        {
+          "text": "fox",
+          "startMs": 184720,
+          "endMs": 185131,
+          "role": "narrator"
+        },
+        {
+          "text": "drew",
+          "startMs": 185144,
+          "endMs": 185409,
+          "role": "narrator"
+        },
+        {
+          "text": "back",
+          "startMs": 185422,
+          "endMs": 185728,
+          "role": "narrator"
+        },
+        {
+          "text": "at",
+          "startMs": 185741,
+          "endMs": 185834,
+          "role": "narrator"
+        },
+        {
+          "text": "once",
+          "startMs": 185847,
+          "endMs": 186378,
+          "role": "narrator"
+        },
+        {
+          "text": "I",
+          "startMs": 187415,
+          "endMs": 187548,
+          "role": "fox"
+        },
+        {
+          "text": "am",
+          "startMs": 187562,
+          "endMs": 187668,
+          "role": "fox"
+        },
+        {
+          "text": "glad",
+          "startMs": 187681,
+          "endMs": 187974,
+          "role": "fox"
+        },
+        {
+          "text": "I",
+          "startMs": 187987,
+          "endMs": 188080,
+          "role": "fox"
+        },
+        {
+          "text": "looked",
+          "startMs": 188093,
+          "endMs": 188559,
+          "role": "fox"
+        },
+        {
+          "text": "he",
+          "startMs": 189597,
+          "endMs": 189757,
+          "role": "narrator"
+        },
+        {
+          "text": "said",
+          "startMs": 189770,
+          "endMs": 190196,
+          "role": "narrator"
+        },
+        {
+          "text": "Greed",
+          "startMs": 191490,
+          "endMs": 191808,
+          "role": "fox"
+        },
+        {
+          "text": "would",
+          "startMs": 191821,
+          "endMs": 191926,
+          "role": "fox"
+        },
+        {
+          "text": "have",
+          "startMs": 191940,
+          "endMs": 192046,
+          "role": "fox"
+        },
+        {
+          "text": "put",
+          "startMs": 192059,
+          "endMs": 192257,
+          "role": "fox"
+        },
+        {
+          "text": "me",
+          "startMs": 192270,
+          "endMs": 192416,
+          "role": "fox"
+        },
+        {
+          "text": "in",
+          "startMs": 192429,
+          "endMs": 192521,
+          "role": "fox"
+        },
+        {
+          "text": "that",
+          "startMs": 192535,
+          "endMs": 192746,
+          "role": "fox"
+        },
+        {
+          "text": "hole",
+          "startMs": 192759,
+          "endMs": 193195,
+          "role": "fox"
+        },
+        {
+          "text": "Care",
+          "startMs": 194110,
+          "endMs": 194361,
+          "role": "fox"
+        },
+        {
+          "text": "has",
+          "startMs": 194374,
+          "endMs": 194546,
+          "role": "fox"
+        },
+        {
+          "text": "kept",
+          "startMs": 194559,
+          "endMs": 194863,
+          "role": "fox"
+        },
+        {
+          "text": "me",
+          "startMs": 194877,
+          "endMs": 195009,
+          "role": "fox"
+        },
+        {
+          "text": "out",
+          "startMs": 195022,
+          "endMs": 195405,
+          "role": "fox"
+        }
+      ]
+    },
+    {
+      "text": "He sat on a stone and thought of the bumped shoulder and the berries the wolf had eaten first. Then he thought of a plan that would teach the wolf a lesson without any lasting harm. The pit was deep enough to hold a wolf, and soft leaves lay at the bottom. A wolf who fell in would be startled and stuck and very cross.",
+      "startChar": 2300,
+      "endChar": 2619,
+      "startMs": 196432,
+      "endMs": 216877,
+      "words": [
+        {
+          "text": "He",
+          "startMs": 196432,
+          "endMs": 196577,
+          "role": "narrator"
+        },
+        {
+          "text": "sat",
+          "startMs": 196590,
+          "endMs": 196867,
+          "role": "narrator"
+        },
+        {
+          "text": "on",
+          "startMs": 196881,
+          "endMs": 196986,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 196999,
+          "endMs": 197065,
+          "role": "narrator"
+        },
+        {
+          "text": "stone",
+          "startMs": 197078,
+          "endMs": 197552,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 197565,
+          "endMs": 197696,
+          "role": "narrator"
+        },
+        {
+          "text": "thought",
+          "startMs": 197709,
+          "endMs": 198026,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 198039,
+          "endMs": 198145,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 198158,
+          "endMs": 198263,
+          "role": "narrator"
+        },
+        {
+          "text": "bumped",
+          "startMs": 198276,
+          "endMs": 198632,
+          "role": "narrator"
+        },
+        {
+          "text": "shoulder",
+          "startMs": 198645,
+          "endMs": 199146,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 199159,
+          "endMs": 199304,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 199317,
+          "endMs": 199448,
+          "role": "narrator"
+        },
+        {
+          "text": "berries",
+          "startMs": 199461,
+          "endMs": 199910,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 199923,
+          "endMs": 200041,
+          "role": "narrator"
+        },
+        {
+          "text": "wolf",
+          "startMs": 200055,
+          "endMs": 200436,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 200449,
+          "endMs": 200607,
+          "role": "narrator"
+        },
+        {
+          "text": "eaten",
+          "startMs": 200620,
+          "endMs": 200977,
+          "role": "narrator"
+        },
+        {
+          "text": "first",
+          "startMs": 200990,
+          "endMs": 201582,
+          "role": "narrator"
+        },
+        {
+          "text": "Then",
+          "startMs": 202493,
+          "endMs": 202679,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 202692,
+          "endMs": 202810,
+          "role": "narrator"
+        },
+        {
+          "text": "thought",
+          "startMs": 202823,
+          "endMs": 203086,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 203100,
+          "endMs": 203205,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 203218,
+          "endMs": 203284,
+          "role": "narrator"
+        },
+        {
+          "text": "plan",
+          "startMs": 203297,
+          "endMs": 203653,
+          "role": "narrator"
+        },
+        {
+          "text": "that",
+          "startMs": 203666,
+          "endMs": 203824,
+          "role": "narrator"
+        },
+        {
+          "text": "would",
+          "startMs": 203838,
+          "endMs": 203982,
+          "role": "narrator"
+        },
+        {
+          "text": "teach",
+          "startMs": 203995,
+          "endMs": 204311,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 204324,
+          "endMs": 204430,
+          "role": "narrator"
+        },
+        {
+          "text": "wolf",
+          "startMs": 204443,
+          "endMs": 204799,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 204812,
+          "endMs": 204878,
+          "role": "narrator"
+        },
+        {
+          "text": "lesson",
+          "startMs": 204891,
+          "endMs": 205352,
+          "role": "narrator"
+        },
+        {
+          "text": "without",
+          "startMs": 205365,
+          "endMs": 205774,
+          "role": "narrator"
+        },
+        {
+          "text": "any",
+          "startMs": 205787,
+          "endMs": 206024,
+          "role": "narrator"
+        },
+        {
+          "text": "lasting",
+          "startMs": 206037,
+          "endMs": 206537,
+          "role": "narrator"
+        },
+        {
+          "text": "harm",
+          "startMs": 206550,
+          "endMs": 206998,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 207907,
+          "endMs": 208039,
+          "role": "narrator"
+        },
+        {
+          "text": "pit",
+          "startMs": 208052,
+          "endMs": 208315,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 208328,
+          "endMs": 208526,
+          "role": "narrator"
+        },
+        {
+          "text": "deep",
+          "startMs": 208540,
+          "endMs": 208816,
+          "role": "narrator"
+        },
+        {
+          "text": "enough",
+          "startMs": 208829,
+          "endMs": 209119,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 209132,
+          "endMs": 209237,
+          "role": "narrator"
+        },
+        {
+          "text": "hold",
+          "startMs": 209250,
+          "endMs": 209515,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 209528,
+          "endMs": 209593,
+          "role": "narrator"
+        },
+        {
+          "text": "wolf",
+          "startMs": 209607,
+          "endMs": 210107,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 210357,
+          "endMs": 210502,
+          "role": "narrator"
+        },
+        {
+          "text": "soft",
+          "startMs": 210516,
+          "endMs": 210897,
+          "role": "narrator"
+        },
+        {
+          "text": "leaves",
+          "startMs": 210910,
+          "endMs": 211305,
+          "role": "narrator"
+        },
+        {
+          "text": "lay",
+          "startMs": 211318,
+          "endMs": 211582,
+          "role": "narrator"
+        },
+        {
+          "text": "at",
+          "startMs": 211596,
+          "endMs": 211688,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 211701,
+          "endMs": 211806,
+          "role": "narrator"
+        },
+        {
+          "text": "bottom",
+          "startMs": 211819,
+          "endMs": 212359,
+          "role": "narrator"
+        },
+        {
+          "text": "A",
+          "startMs": 213268,
+          "endMs": 213386,
+          "role": "narrator"
+        },
+        {
+          "text": "wolf",
+          "startMs": 213399,
+          "endMs": 213729,
+          "role": "narrator"
+        },
+        {
+          "text": "who",
+          "startMs": 213742,
+          "endMs": 213874,
+          "role": "narrator"
+        },
+        {
+          "text": "fell",
+          "startMs": 213887,
+          "endMs": 214255,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 214269,
+          "endMs": 214401,
+          "role": "narrator"
+        },
+        {
+          "text": "would",
+          "startMs": 214414,
+          "endMs": 214546,
+          "role": "narrator"
+        },
+        {
+          "text": "be",
+          "startMs": 214559,
+          "endMs": 214677,
+          "role": "narrator"
+        },
+        {
+          "text": "startled",
+          "startMs": 214691,
+          "endMs": 215309,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 215322,
+          "endMs": 215442,
+          "role": "narrator"
+        },
+        {
+          "text": "stuck",
+          "startMs": 215455,
+          "endMs": 215836,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 215850,
+          "endMs": 215968,
+          "role": "narrator"
+        },
+        {
+          "text": "very",
+          "startMs": 215981,
+          "endMs": 216336,
+          "role": "narrator"
+        },
+        {
+          "text": "cross",
+          "startMs": 216351,
+          "endMs": 216877,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "The fox ran back to the den. He put on a bright, friendly face.",
+      "startChar": 2620,
+      "endChar": 2683,
+      "startMs": 217910,
+      "endMs": 223063,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 217910,
+          "endMs": 218056,
+          "role": "narrator"
+        },
+        {
+          "text": "fox",
+          "startMs": 218069,
+          "endMs": 218438,
+          "role": "narrator"
+        },
+        {
+          "text": "ran",
+          "startMs": 218452,
+          "endMs": 218729,
+          "role": "narrator"
+        },
+        {
+          "text": "back",
+          "startMs": 218742,
+          "endMs": 219033,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 219046,
+          "endMs": 219165,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 219178,
+          "endMs": 219310,
+          "role": "narrator"
+        },
+        {
+          "text": "den",
+          "startMs": 219323,
+          "endMs": 219772,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 220686,
+          "endMs": 220845,
+          "role": "narrator"
+        },
+        {
+          "text": "put",
+          "startMs": 220858,
+          "endMs": 221083,
+          "role": "narrator"
+        },
+        {
+          "text": "on",
+          "startMs": 221096,
+          "endMs": 221214,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 221227,
+          "endMs": 221293,
+          "role": "narrator"
+        },
+        {
+          "text": "bright",
+          "startMs": 221306,
+          "endMs": 221782,
+          "role": "narrator"
+        },
+        {
+          "text": "friendly",
+          "startMs": 222007,
+          "endMs": 222456,
+          "role": "narrator"
+        },
+        {
+          "text": "face",
+          "startMs": 222469,
+          "endMs": 223063,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "“Good news, friend wolf!” he said. “The vineyard wall has a gap. The way is open. The grapes are ripe and shining. You can walk straight in, with no climbing and no trouble. Such luck belongs to a strong wolf like you.”",
+      "startChar": 2684,
+      "endChar": 2899,
+      "startMs": 224101,
+      "endMs": 242664,
+      "words": [
+        {
+          "text": "Good",
+          "startMs": 224101,
+          "endMs": 224366,
+          "role": "fox"
+        },
+        {
+          "text": "news",
+          "startMs": 224379,
+          "endMs": 224857,
+          "role": "fox"
+        },
+        {
+          "text": "friend",
+          "startMs": 224977,
+          "endMs": 225321,
+          "role": "fox"
+        },
+        {
+          "text": "wolf",
+          "startMs": 225334,
+          "endMs": 225891,
+          "role": "fox"
+        },
+        {
+          "text": "he",
+          "startMs": 226931,
+          "endMs": 227091,
+          "role": "narrator"
+        },
+        {
+          "text": "said",
+          "startMs": 227104,
+          "endMs": 227530,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 228824,
+          "endMs": 228969,
+          "role": "wolf"
+        },
+        {
+          "text": "vineyard",
+          "startMs": 228982,
+          "endMs": 229457,
+          "role": "wolf"
+        },
+        {
+          "text": "wall",
+          "startMs": 229470,
+          "endMs": 229800,
+          "role": "wolf"
+        },
+        {
+          "text": "has",
+          "startMs": 229813,
+          "endMs": 229971,
+          "role": "wolf"
+        },
+        {
+          "text": "a",
+          "startMs": 229984,
+          "endMs": 230050,
+          "role": "wolf"
+        },
+        {
+          "text": "gap",
+          "startMs": 230063,
+          "endMs": 230511,
+          "role": "wolf"
+        },
+        {
+          "text": "The",
+          "startMs": 231436,
+          "endMs": 231568,
+          "role": "wolf"
+        },
+        {
+          "text": "way",
+          "startMs": 231581,
+          "endMs": 231858,
+          "role": "wolf"
+        },
+        {
+          "text": "is",
+          "startMs": 231871,
+          "endMs": 232029,
+          "role": "wolf"
+        },
+        {
+          "text": "open",
+          "startMs": 232042,
+          "endMs": 232464,
+          "role": "wolf"
+        },
+        {
+          "text": "The",
+          "startMs": 233373,
+          "endMs": 233518,
+          "role": "wolf"
+        },
+        {
+          "text": "grapes",
+          "startMs": 233531,
+          "endMs": 233887,
+          "role": "wolf"
+        },
+        {
+          "text": "are",
+          "startMs": 233901,
+          "endMs": 233979,
+          "role": "wolf"
+        },
+        {
+          "text": "ripe",
+          "startMs": 233993,
+          "endMs": 234348,
+          "role": "wolf"
+        },
+        {
+          "text": "and",
+          "startMs": 234361,
+          "endMs": 234466,
+          "role": "wolf"
+        },
+        {
+          "text": "shining",
+          "startMs": 234481,
+          "endMs": 235033,
+          "role": "wolf"
+        },
+        {
+          "text": "You",
+          "startMs": 235943,
+          "endMs": 236075,
+          "role": "wolf"
+        },
+        {
+          "text": "can",
+          "startMs": 236088,
+          "endMs": 236246,
+          "role": "wolf"
+        },
+        {
+          "text": "walk",
+          "startMs": 236259,
+          "endMs": 236536,
+          "role": "wolf"
+        },
+        {
+          "text": "straight",
+          "startMs": 236549,
+          "endMs": 236944,
+          "role": "wolf"
+        },
+        {
+          "text": "in",
+          "startMs": 236957,
+          "endMs": 237128,
+          "role": "wolf"
+        },
+        {
+          "text": "with",
+          "startMs": 237313,
+          "endMs": 237445,
+          "role": "wolf"
+        },
+        {
+          "text": "no",
+          "startMs": 237458,
+          "endMs": 237682,
+          "role": "wolf"
+        },
+        {
+          "text": "climbing",
+          "startMs": 237695,
+          "endMs": 238209,
+          "role": "wolf"
+        },
+        {
+          "text": "and",
+          "startMs": 238222,
+          "endMs": 238314,
+          "role": "wolf"
+        },
+        {
+          "text": "no",
+          "startMs": 238328,
+          "endMs": 238539,
+          "role": "wolf"
+        },
+        {
+          "text": "trouble",
+          "startMs": 238552,
+          "endMs": 239039,
+          "role": "wolf"
+        },
+        {
+          "text": "Such",
+          "startMs": 239949,
+          "endMs": 240265,
+          "role": "wolf"
+        },
+        {
+          "text": "luck",
+          "startMs": 240278,
+          "endMs": 240528,
+          "role": "wolf"
+        },
+        {
+          "text": "belongs",
+          "startMs": 240541,
+          "endMs": 240937,
+          "role": "wolf"
+        },
+        {
+          "text": "to",
+          "startMs": 240950,
+          "endMs": 241095,
+          "role": "wolf"
+        },
+        {
+          "text": "a",
+          "startMs": 241108,
+          "endMs": 241174,
+          "role": "wolf"
+        },
+        {
+          "text": "strong",
+          "startMs": 241187,
+          "endMs": 241662,
+          "role": "wolf"
+        },
+        {
+          "text": "wolf",
+          "startMs": 241675,
+          "endMs": 241965,
+          "role": "wolf"
+        },
+        {
+          "text": "like",
+          "startMs": 241978,
+          "endMs": 242255,
+          "role": "wolf"
+        },
+        {
+          "text": "you",
+          "startMs": 242268,
+          "endMs": 242664,
+          "role": "wolf"
+        }
+      ]
+    },
+    {
+      "text": "The wolf lifted his head. “What proof have you?”",
+      "startChar": 2900,
+      "endChar": 2946,
+      "startMs": 243703,
+      "endMs": 247394,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 243703,
+          "endMs": 243849,
+          "role": "narrator"
+        },
+        {
+          "text": "wolf",
+          "startMs": 243862,
+          "endMs": 244233,
+          "role": "narrator"
+        },
+        {
+          "text": "lifted",
+          "startMs": 244247,
+          "endMs": 244659,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 244672,
+          "endMs": 244844,
+          "role": "narrator"
+        },
+        {
+          "text": "head",
+          "startMs": 244858,
+          "endMs": 245282,
+          "role": "narrator"
+        },
+        {
+          "text": "What",
+          "startMs": 246317,
+          "endMs": 246543,
+          "role": "wolf"
+        },
+        {
+          "text": "proof",
+          "startMs": 246557,
+          "endMs": 246902,
+          "role": "wolf"
+        },
+        {
+          "text": "have",
+          "startMs": 246915,
+          "endMs": 247088,
+          "role": "wolf"
+        },
+        {
+          "text": "you",
+          "startMs": 247101,
+          "endMs": 247394,
+          "role": "wolf"
+        }
+      ]
+    },
+    {
+      "text": "“I went close,” said the fox. “I saw the fruit. The path is ready. Come and look, if you doubt me.”",
+      "startChar": 2947,
+      "endChar": 3042,
+      "startMs": 248427,
+      "endMs": 257963,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 248427,
+          "endMs": 248533,
+          "role": "fox"
+        },
+        {
+          "text": "went",
+          "startMs": 248548,
+          "endMs": 248827,
+          "role": "fox"
+        },
+        {
+          "text": "close",
+          "startMs": 248840,
+          "endMs": 249346,
+          "role": "fox"
+        },
+        {
+          "text": "said",
+          "startMs": 250369,
+          "endMs": 250688,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 250702,
+          "endMs": 250821,
+          "role": "narrator"
+        },
+        {
+          "text": "fox",
+          "startMs": 250835,
+          "endMs": 251433,
+          "role": "narrator"
+        },
+        {
+          "text": "I",
+          "startMs": 252454,
+          "endMs": 252600,
+          "role": "fox"
+        },
+        {
+          "text": "saw",
+          "startMs": 252613,
+          "endMs": 252851,
+          "role": "fox"
+        },
+        {
+          "text": "the",
+          "startMs": 252864,
+          "endMs": 252969,
+          "role": "fox"
+        },
+        {
+          "text": "fruit",
+          "startMs": 252982,
+          "endMs": 253471,
+          "role": "fox"
+        },
+        {
+          "text": "The",
+          "startMs": 254385,
+          "endMs": 254530,
+          "role": "fox"
+        },
+        {
+          "text": "path",
+          "startMs": 254543,
+          "endMs": 254873,
+          "role": "fox"
+        },
+        {
+          "text": "is",
+          "startMs": 254887,
+          "endMs": 255018,
+          "role": "fox"
+        },
+        {
+          "text": "ready",
+          "startMs": 255032,
+          "endMs": 255454,
+          "role": "fox"
+        },
+        {
+          "text": "Come",
+          "startMs": 256365,
+          "endMs": 256616,
+          "role": "fox"
+        },
+        {
+          "text": "and",
+          "startMs": 256629,
+          "endMs": 256735,
+          "role": "fox"
+        },
+        {
+          "text": "look",
+          "startMs": 256748,
+          "endMs": 257012,
+          "role": "fox"
+        },
+        {
+          "text": "if",
+          "startMs": 257144,
+          "endMs": 257276,
+          "role": "fox"
+        },
+        {
+          "text": "you",
+          "startMs": 257290,
+          "endMs": 257421,
+          "role": "fox"
+        },
+        {
+          "text": "doubt",
+          "startMs": 257434,
+          "endMs": 257712,
+          "role": "fox"
+        },
+        {
+          "text": "me",
+          "startMs": 257725,
+          "endMs": 257963,
+          "role": "fox"
+        }
+      ]
+    },
+    {
+      "text": "The wolf’s stomach rumbled. He loved grapes. He loved an easy path even more. He stood up, shook the dust from his coat, and set off towards the vineyard. The fox trotted behind him, a little way back, looking as mild as milk.",
+      "startChar": 3043,
+      "endChar": 3269,
+      "startMs": 259004,
+      "endMs": 277080,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 259004,
+          "endMs": 259149,
+          "role": "narrator"
+        },
+        {
+          "text": "wolf’s",
+          "startMs": 259162,
+          "endMs": 259610,
+          "role": "narrator"
+        },
+        {
+          "text": "stomach",
+          "startMs": 259624,
+          "endMs": 260071,
+          "role": "narrator"
+        },
+        {
+          "text": "rumbled",
+          "startMs": 260084,
+          "endMs": 260664,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 261589,
+          "endMs": 261760,
+          "role": "narrator"
+        },
+        {
+          "text": "loved",
+          "startMs": 261773,
+          "endMs": 262155,
+          "role": "narrator"
+        },
+        {
+          "text": "grapes",
+          "startMs": 262169,
+          "endMs": 262787,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 263697,
+          "endMs": 263842,
+          "role": "narrator"
+        },
+        {
+          "text": "loved",
+          "startMs": 263855,
+          "endMs": 264131,
+          "role": "narrator"
+        },
+        {
+          "text": "an",
+          "startMs": 264144,
+          "endMs": 264276,
+          "role": "narrator"
+        },
+        {
+          "text": "easy",
+          "startMs": 264289,
+          "endMs": 264619,
+          "role": "narrator"
+        },
+        {
+          "text": "path",
+          "startMs": 264632,
+          "endMs": 265014,
+          "role": "narrator"
+        },
+        {
+          "text": "even",
+          "startMs": 265027,
+          "endMs": 265316,
+          "role": "narrator"
+        },
+        {
+          "text": "more",
+          "startMs": 265330,
+          "endMs": 265738,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 266647,
+          "endMs": 266792,
+          "role": "narrator"
+        },
+        {
+          "text": "stood",
+          "startMs": 266805,
+          "endMs": 267095,
+          "role": "narrator"
+        },
+        {
+          "text": "up",
+          "startMs": 267108,
+          "endMs": 267398,
+          "role": "narrator"
+        },
+        {
+          "text": "shook",
+          "startMs": 267662,
+          "endMs": 267951,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 267964,
+          "endMs": 268097,
+          "role": "narrator"
+        },
+        {
+          "text": "dust",
+          "startMs": 268110,
+          "endMs": 268452,
+          "role": "narrator"
+        },
+        {
+          "text": "from",
+          "startMs": 268465,
+          "endMs": 268597,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 268610,
+          "endMs": 268781,
+          "role": "narrator"
+        },
+        {
+          "text": "coat",
+          "startMs": 268794,
+          "endMs": 269242,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 269519,
+          "endMs": 269664,
+          "role": "narrator"
+        },
+        {
+          "text": "set",
+          "startMs": 269677,
+          "endMs": 269993,
+          "role": "narrator"
+        },
+        {
+          "text": "off",
+          "startMs": 270007,
+          "endMs": 270191,
+          "role": "narrator"
+        },
+        {
+          "text": "towards",
+          "startMs": 270204,
+          "endMs": 270652,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 270666,
+          "endMs": 270771,
+          "role": "narrator"
+        },
+        {
+          "text": "vineyard",
+          "startMs": 270784,
+          "endMs": 271363,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 272272,
+          "endMs": 272431,
+          "role": "narrator"
+        },
+        {
+          "text": "fox",
+          "startMs": 272444,
+          "endMs": 272825,
+          "role": "narrator"
+        },
+        {
+          "text": "trotted",
+          "startMs": 272839,
+          "endMs": 273247,
+          "role": "narrator"
+        },
+        {
+          "text": "behind",
+          "startMs": 273261,
+          "endMs": 273629,
+          "role": "narrator"
+        },
+        {
+          "text": "him",
+          "startMs": 273642,
+          "endMs": 273905,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 274209,
+          "endMs": 274248,
+          "role": "narrator"
+        },
+        {
+          "text": "little",
+          "startMs": 274262,
+          "endMs": 274604,
+          "role": "narrator"
+        },
+        {
+          "text": "way",
+          "startMs": 274617,
+          "endMs": 274788,
+          "role": "narrator"
+        },
+        {
+          "text": "back",
+          "startMs": 274801,
+          "endMs": 275184,
+          "role": "narrator"
+        },
+        {
+          "text": "looking",
+          "startMs": 275486,
+          "endMs": 275843,
+          "role": "narrator"
+        },
+        {
+          "text": "as",
+          "startMs": 275856,
+          "endMs": 275974,
+          "role": "narrator"
+        },
+        {
+          "text": "mild",
+          "startMs": 275987,
+          "endMs": 276435,
+          "role": "narrator"
+        },
+        {
+          "text": "as",
+          "startMs": 276448,
+          "endMs": 276579,
+          "role": "narrator"
+        },
+        {
+          "text": "milk",
+          "startMs": 276593,
+          "endMs": 277080,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "When they reached the wall, the wolf saw the gap and the green leaves beyond it. His eyes shone. He did not walk around the hole, as the fox had done. He did not sniff the neat mat of twigs. He did not test the ground with one careful paw. He thought only of grapes.",
+      "startChar": 3270,
+      "endChar": 3536,
+      "startMs": 278106,
+      "endMs": 298564,
+      "words": [
+        {
+          "text": "When",
+          "startMs": 278106,
+          "endMs": 278330,
+          "role": "narrator"
+        },
+        {
+          "text": "they",
+          "startMs": 278343,
+          "endMs": 278461,
+          "role": "narrator"
+        },
+        {
+          "text": "reached",
+          "startMs": 278475,
+          "endMs": 278870,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 278883,
+          "endMs": 278962,
+          "role": "narrator"
+        },
+        {
+          "text": "wall",
+          "startMs": 278976,
+          "endMs": 279397,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 279648,
+          "endMs": 279766,
+          "role": "narrator"
+        },
+        {
+          "text": "wolf",
+          "startMs": 279779,
+          "endMs": 280148,
+          "role": "narrator"
+        },
+        {
+          "text": "saw",
+          "startMs": 280161,
+          "endMs": 280424,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 280437,
+          "endMs": 280570,
+          "role": "narrator"
+        },
+        {
+          "text": "gap",
+          "startMs": 280583,
+          "endMs": 280938,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 280951,
+          "endMs": 281043,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 281057,
+          "endMs": 281175,
+          "role": "narrator"
+        },
+        {
+          "text": "green",
+          "startMs": 281188,
+          "endMs": 281557,
+          "role": "narrator"
+        },
+        {
+          "text": "leaves",
+          "startMs": 281571,
+          "endMs": 282031,
+          "role": "narrator"
+        },
+        {
+          "text": "beyond",
+          "startMs": 282044,
+          "endMs": 282453,
+          "role": "narrator"
+        },
+        {
+          "text": "it",
+          "startMs": 282466,
+          "endMs": 282782,
+          "role": "narrator"
+        },
+        {
+          "text": "His",
+          "startMs": 283694,
+          "endMs": 283904,
+          "role": "narrator"
+        },
+        {
+          "text": "eyes",
+          "startMs": 283917,
+          "endMs": 284167,
+          "role": "narrator"
+        },
+        {
+          "text": "shone",
+          "startMs": 284181,
+          "endMs": 284682,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 285590,
+          "endMs": 285735,
+          "role": "narrator"
+        },
+        {
+          "text": "did",
+          "startMs": 285748,
+          "endMs": 285906,
+          "role": "narrator"
+        },
+        {
+          "text": "not",
+          "startMs": 285919,
+          "endMs": 286143,
+          "role": "narrator"
+        },
+        {
+          "text": "walk",
+          "startMs": 286156,
+          "endMs": 286434,
+          "role": "narrator"
+        },
+        {
+          "text": "around",
+          "startMs": 286447,
+          "endMs": 286776,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 286789,
+          "endMs": 286855,
+          "role": "narrator"
+        },
+        {
+          "text": "hole",
+          "startMs": 286868,
+          "endMs": 287290,
+          "role": "narrator"
+        },
+        {
+          "text": "as",
+          "startMs": 287606,
+          "endMs": 287750,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 287764,
+          "endMs": 287895,
+          "role": "narrator"
+        },
+        {
+          "text": "fox",
+          "startMs": 287908,
+          "endMs": 288304,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 288317,
+          "endMs": 288488,
+          "role": "narrator"
+        },
+        {
+          "text": "done",
+          "startMs": 288501,
+          "endMs": 288922,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 289831,
+          "endMs": 289963,
+          "role": "narrator"
+        },
+        {
+          "text": "did",
+          "startMs": 289976,
+          "endMs": 290147,
+          "role": "narrator"
+        },
+        {
+          "text": "not",
+          "startMs": 290160,
+          "endMs": 290411,
+          "role": "narrator"
+        },
+        {
+          "text": "sniff",
+          "startMs": 290424,
+          "endMs": 290714,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 290727,
+          "endMs": 290845,
+          "role": "narrator"
+        },
+        {
+          "text": "neat",
+          "startMs": 290859,
+          "endMs": 291148,
+          "role": "narrator"
+        },
+        {
+          "text": "mat",
+          "startMs": 291161,
+          "endMs": 291399,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 291412,
+          "endMs": 291531,
+          "role": "narrator"
+        },
+        {
+          "text": "twigs",
+          "startMs": 291544,
+          "endMs": 292123,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 293032,
+          "endMs": 293191,
+          "role": "narrator"
+        },
+        {
+          "text": "did",
+          "startMs": 293204,
+          "endMs": 293388,
+          "role": "narrator"
+        },
+        {
+          "text": "not",
+          "startMs": 293401,
+          "endMs": 293677,
+          "role": "narrator"
+        },
+        {
+          "text": "test",
+          "startMs": 293691,
+          "endMs": 294046,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 294059,
+          "endMs": 294139,
+          "role": "narrator"
+        },
+        {
+          "text": "ground",
+          "startMs": 294152,
+          "endMs": 294639,
+          "role": "narrator"
+        },
+        {
+          "text": "with",
+          "startMs": 294652,
+          "endMs": 294849,
+          "role": "narrator"
+        },
+        {
+          "text": "one",
+          "startMs": 294863,
+          "endMs": 295166,
+          "role": "narrator"
+        },
+        {
+          "text": "careful",
+          "startMs": 295179,
+          "endMs": 295640,
+          "role": "narrator"
+        },
+        {
+          "text": "paw",
+          "startMs": 295653,
+          "endMs": 296101,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 297009,
+          "endMs": 297168,
+          "role": "narrator"
+        },
+        {
+          "text": "thought",
+          "startMs": 297181,
+          "endMs": 297497,
+          "role": "narrator"
+        },
+        {
+          "text": "only",
+          "startMs": 297510,
+          "endMs": 297826,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 297839,
+          "endMs": 297945,
+          "role": "narrator"
+        },
+        {
+          "text": "grapes",
+          "startMs": 297958,
+          "endMs": 298564,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "“Go in,” said the fox softly. “The wall is broken. You need no ladder.”",
+      "startChar": 3537,
+      "endChar": 3604,
+      "startMs": 299585,
+      "endMs": 307163,
+      "words": [
+        {
+          "text": "Go",
+          "startMs": 299585,
+          "endMs": 299786,
+          "role": "fox"
+        },
+        {
+          "text": "in",
+          "startMs": 299799,
+          "endMs": 300091,
+          "role": "fox"
+        },
+        {
+          "text": "said",
+          "startMs": 301479,
+          "endMs": 301798,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 301811,
+          "endMs": 301930,
+          "role": "narrator"
+        },
+        {
+          "text": "fox",
+          "startMs": 301944,
+          "endMs": 302342,
+          "role": "narrator"
+        },
+        {
+          "text": "softly",
+          "startMs": 302356,
+          "endMs": 302939,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 303973,
+          "endMs": 304092,
+          "role": "fox"
+        },
+        {
+          "text": "wall",
+          "startMs": 304105,
+          "endMs": 304436,
+          "role": "fox"
+        },
+        {
+          "text": "is",
+          "startMs": 304449,
+          "endMs": 304581,
+          "role": "fox"
+        },
+        {
+          "text": "broken",
+          "startMs": 304595,
+          "endMs": 305150,
+          "role": "fox"
+        },
+        {
+          "text": "You",
+          "startMs": 306065,
+          "endMs": 306210,
+          "role": "fox"
+        },
+        {
+          "text": "need",
+          "startMs": 306224,
+          "endMs": 306448,
+          "role": "fox"
+        },
+        {
+          "text": "no",
+          "startMs": 306462,
+          "endMs": 306687,
+          "role": "fox"
+        },
+        {
+          "text": "ladder",
+          "startMs": 306700,
+          "endMs": 307163,
+          "role": "fox"
+        }
+      ]
+    },
+    {
+      "text": "The wolf walked into the vineyard gap.",
+      "startChar": 3605,
+      "endChar": 3643,
+      "startMs": 308195,
+      "endMs": 310539,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 308195,
+          "endMs": 308341,
+          "role": "narrator"
+        },
+        {
+          "text": "wolf",
+          "startMs": 308354,
+          "endMs": 308738,
+          "role": "narrator"
+        },
+        {
+          "text": "walked",
+          "startMs": 308751,
+          "endMs": 309135,
+          "role": "narrator"
+        },
+        {
+          "text": "into",
+          "startMs": 309149,
+          "endMs": 309453,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 309466,
+          "endMs": 309586,
+          "role": "narrator"
+        },
+        {
+          "text": "vineyard",
+          "startMs": 309599,
+          "endMs": 310076,
+          "role": "narrator"
+        },
+        {
+          "text": "gap",
+          "startMs": 310089,
+          "endMs": 310539,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "He took one proud step. He took another. His paws came down on the leafy covering. The twigs bent. The dust slipped. The mat gave way with a rustle, and the wolf dropped into the hidden pit.",
+      "startChar": 3644,
+      "endChar": 3834,
+      "startMs": 311576,
+      "endMs": 327837,
+      "words": [
+        {
+          "text": "He",
+          "startMs": 311576,
+          "endMs": 311747,
+          "role": "narrator"
+        },
+        {
+          "text": "took",
+          "startMs": 311760,
+          "endMs": 311998,
+          "role": "narrator"
+        },
+        {
+          "text": "one",
+          "startMs": 312011,
+          "endMs": 312327,
+          "role": "narrator"
+        },
+        {
+          "text": "proud",
+          "startMs": 312340,
+          "endMs": 312736,
+          "role": "narrator"
+        },
+        {
+          "text": "step",
+          "startMs": 312749,
+          "endMs": 313262,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 314174,
+          "endMs": 314359,
+          "role": "narrator"
+        },
+        {
+          "text": "took",
+          "startMs": 314372,
+          "endMs": 314609,
+          "role": "narrator"
+        },
+        {
+          "text": "another",
+          "startMs": 314622,
+          "endMs": 315176,
+          "role": "narrator"
+        },
+        {
+          "text": "His",
+          "startMs": 316085,
+          "endMs": 316295,
+          "role": "narrator"
+        },
+        {
+          "text": "paws",
+          "startMs": 316308,
+          "endMs": 316704,
+          "role": "narrator"
+        },
+        {
+          "text": "came",
+          "startMs": 316717,
+          "endMs": 317033,
+          "role": "narrator"
+        },
+        {
+          "text": "down",
+          "startMs": 317046,
+          "endMs": 317336,
+          "role": "narrator"
+        },
+        {
+          "text": "on",
+          "startMs": 317349,
+          "endMs": 317468,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 317482,
+          "endMs": 317587,
+          "role": "narrator"
+        },
+        {
+          "text": "leafy",
+          "startMs": 317600,
+          "endMs": 317995,
+          "role": "narrator"
+        },
+        {
+          "text": "covering",
+          "startMs": 318008,
+          "endMs": 318680,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 319589,
+          "endMs": 319735,
+          "role": "narrator"
+        },
+        {
+          "text": "twigs",
+          "startMs": 319748,
+          "endMs": 320142,
+          "role": "narrator"
+        },
+        {
+          "text": "bent",
+          "startMs": 320156,
+          "endMs": 320657,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 321565,
+          "endMs": 321723,
+          "role": "narrator"
+        },
+        {
+          "text": "dust",
+          "startMs": 321737,
+          "endMs": 322145,
+          "role": "narrator"
+        },
+        {
+          "text": "slipped",
+          "startMs": 322159,
+          "endMs": 322737,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 323646,
+          "endMs": 323766,
+          "role": "narrator"
+        },
+        {
+          "text": "mat",
+          "startMs": 323779,
+          "endMs": 324068,
+          "role": "narrator"
+        },
+        {
+          "text": "gave",
+          "startMs": 324082,
+          "endMs": 324358,
+          "role": "narrator"
+        },
+        {
+          "text": "way",
+          "startMs": 324371,
+          "endMs": 324569,
+          "role": "narrator"
+        },
+        {
+          "text": "with",
+          "startMs": 324583,
+          "endMs": 324727,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 324741,
+          "endMs": 324793,
+          "role": "narrator"
+        },
+        {
+          "text": "rustle",
+          "startMs": 324806,
+          "endMs": 325334,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 325636,
+          "endMs": 325742,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 325755,
+          "endMs": 325847,
+          "role": "narrator"
+        },
+        {
+          "text": "wolf",
+          "startMs": 325860,
+          "endMs": 326229,
+          "role": "narrator"
+        },
+        {
+          "text": "dropped",
+          "startMs": 326243,
+          "endMs": 326598,
+          "role": "narrator"
+        },
+        {
+          "text": "into",
+          "startMs": 326611,
+          "endMs": 326901,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 326915,
+          "endMs": 327007,
+          "role": "narrator"
+        },
+        {
+          "text": "hidden",
+          "startMs": 327020,
+          "endMs": 327388,
+          "role": "narrator"
+        },
+        {
+          "text": "pit",
+          "startMs": 327401,
+          "endMs": 327837,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "There was a thump, a scramble, and a very surprised yelp. Leaves flew up. Then all was still, except for the wolf’s cross breathing at the bottom.",
+      "startChar": 3835,
+      "endChar": 3981,
+      "startMs": 328854,
+      "endMs": 339574,
+      "words": [
+        {
+          "text": "There",
+          "startMs": 328854,
+          "endMs": 328973,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 328986,
+          "endMs": 329158,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 329171,
+          "endMs": 329250,
+          "role": "narrator"
+        },
+        {
+          "text": "thump",
+          "startMs": 329263,
+          "endMs": 329698,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 329922,
+          "endMs": 329975,
+          "role": "narrator"
+        },
+        {
+          "text": "scramble",
+          "startMs": 329988,
+          "endMs": 330634,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 330950,
+          "endMs": 331056,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 331069,
+          "endMs": 331134,
+          "role": "narrator"
+        },
+        {
+          "text": "very",
+          "startMs": 331148,
+          "endMs": 331517,
+          "role": "narrator"
+        },
+        {
+          "text": "surprised",
+          "startMs": 331530,
+          "endMs": 332123,
+          "role": "narrator"
+        },
+        {
+          "text": "yelp",
+          "startMs": 332136,
+          "endMs": 332558,
+          "role": "narrator"
+        },
+        {
+          "text": "Leaves",
+          "startMs": 333471,
+          "endMs": 333906,
+          "role": "narrator"
+        },
+        {
+          "text": "flew",
+          "startMs": 333919,
+          "endMs": 334209,
+          "role": "narrator"
+        },
+        {
+          "text": "up",
+          "startMs": 334222,
+          "endMs": 334578,
+          "role": "narrator"
+        },
+        {
+          "text": "Then",
+          "startMs": 335488,
+          "endMs": 335751,
+          "role": "narrator"
+        },
+        {
+          "text": "all",
+          "startMs": 335765,
+          "endMs": 335963,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 335976,
+          "endMs": 336147,
+          "role": "narrator"
+        },
+        {
+          "text": "still",
+          "startMs": 336160,
+          "endMs": 336609,
+          "role": "narrator"
+        },
+        {
+          "text": "except",
+          "startMs": 336885,
+          "endMs": 337386,
+          "role": "narrator"
+        },
+        {
+          "text": "for",
+          "startMs": 337399,
+          "endMs": 337491,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 337504,
+          "endMs": 337611,
+          "role": "narrator"
+        },
+        {
+          "text": "wolf’s",
+          "startMs": 337624,
+          "endMs": 338058,
+          "role": "narrator"
+        },
+        {
+          "text": "cross",
+          "startMs": 338071,
+          "endMs": 338401,
+          "role": "narrator"
+        },
+        {
+          "text": "breathing",
+          "startMs": 338414,
+          "endMs": 338823,
+          "role": "narrator"
+        },
+        {
+          "text": "at",
+          "startMs": 338836,
+          "endMs": 338915,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 338928,
+          "endMs": 339034,
+          "role": "narrator"
+        },
+        {
+          "text": "bottom",
+          "startMs": 339047,
+          "endMs": 339574,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "The fox crept to the edge and looked down. The wolf sat among the leaves, unhurt, with dust on his nose and a twig in his ear. His legs were tangled. His pride was more tangled still. He looked up at the circle of sky and the fox’s pointed face.",
+      "startChar": 3982,
+      "endChar": 4227,
+      "startMs": 340588,
+      "endMs": 359309,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 340588,
+          "endMs": 340733,
+          "role": "narrator"
+        },
+        {
+          "text": "fox",
+          "startMs": 340746,
+          "endMs": 341142,
+          "role": "narrator"
+        },
+        {
+          "text": "crept",
+          "startMs": 341155,
+          "endMs": 341497,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 341510,
+          "endMs": 341615,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 341629,
+          "endMs": 341787,
+          "role": "narrator"
+        },
+        {
+          "text": "edge",
+          "startMs": 341800,
+          "endMs": 342051,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 342064,
+          "endMs": 342169,
+          "role": "narrator"
+        },
+        {
+          "text": "looked",
+          "startMs": 342182,
+          "endMs": 342485,
+          "role": "narrator"
+        },
+        {
+          "text": "down",
+          "startMs": 342498,
+          "endMs": 342973,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 343884,
+          "endMs": 344016,
+          "role": "narrator"
+        },
+        {
+          "text": "wolf",
+          "startMs": 344029,
+          "endMs": 344371,
+          "role": "narrator"
+        },
+        {
+          "text": "sat",
+          "startMs": 344384,
+          "endMs": 344662,
+          "role": "narrator"
+        },
+        {
+          "text": "among",
+          "startMs": 344675,
+          "endMs": 344951,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 344964,
+          "endMs": 345056,
+          "role": "narrator"
+        },
+        {
+          "text": "leaves",
+          "startMs": 345069,
+          "endMs": 345610,
+          "role": "narrator"
+        },
+        {
+          "text": "unhurt",
+          "startMs": 345807,
+          "endMs": 346453,
+          "role": "narrator"
+        },
+        {
+          "text": "with",
+          "startMs": 346703,
+          "endMs": 346940,
+          "role": "narrator"
+        },
+        {
+          "text": "dust",
+          "startMs": 346953,
+          "endMs": 347296,
+          "role": "narrator"
+        },
+        {
+          "text": "on",
+          "startMs": 347309,
+          "endMs": 347415,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 347428,
+          "endMs": 347599,
+          "role": "narrator"
+        },
+        {
+          "text": "nose",
+          "startMs": 347612,
+          "endMs": 347980,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 347994,
+          "endMs": 348112,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 348126,
+          "endMs": 348192,
+          "role": "narrator"
+        },
+        {
+          "text": "twig",
+          "startMs": 348205,
+          "endMs": 348521,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 348534,
+          "endMs": 348639,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 348652,
+          "endMs": 348837,
+          "role": "narrator"
+        },
+        {
+          "text": "ear",
+          "startMs": 348850,
+          "endMs": 349193,
+          "role": "narrator"
+        },
+        {
+          "text": "His",
+          "startMs": 350102,
+          "endMs": 350352,
+          "role": "narrator"
+        },
+        {
+          "text": "legs",
+          "startMs": 350365,
+          "endMs": 350733,
+          "role": "narrator"
+        },
+        {
+          "text": "were",
+          "startMs": 350747,
+          "endMs": 350853,
+          "role": "narrator"
+        },
+        {
+          "text": "tangled",
+          "startMs": 350866,
+          "endMs": 351576,
+          "role": "narrator"
+        },
+        {
+          "text": "His",
+          "startMs": 352485,
+          "endMs": 352684,
+          "role": "narrator"
+        },
+        {
+          "text": "pride",
+          "startMs": 352697,
+          "endMs": 353078,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 353092,
+          "endMs": 353263,
+          "role": "narrator"
+        },
+        {
+          "text": "more",
+          "startMs": 353276,
+          "endMs": 353527,
+          "role": "narrator"
+        },
+        {
+          "text": "tangled",
+          "startMs": 353540,
+          "endMs": 354106,
+          "role": "narrator"
+        },
+        {
+          "text": "still",
+          "startMs": 354119,
+          "endMs": 354633,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 355542,
+          "endMs": 355700,
+          "role": "narrator"
+        },
+        {
+          "text": "looked",
+          "startMs": 355713,
+          "endMs": 355976,
+          "role": "narrator"
+        },
+        {
+          "text": "up",
+          "startMs": 355989,
+          "endMs": 356187,
+          "role": "narrator"
+        },
+        {
+          "text": "at",
+          "startMs": 356201,
+          "endMs": 356293,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 356306,
+          "endMs": 356398,
+          "role": "narrator"
+        },
+        {
+          "text": "circle",
+          "startMs": 356411,
+          "endMs": 356872,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 356885,
+          "endMs": 356990,
+          "role": "narrator"
+        },
+        {
+          "text": "sky",
+          "startMs": 357004,
+          "endMs": 357426,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 357439,
+          "endMs": 357583,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 357597,
+          "endMs": 357702,
+          "role": "narrator"
+        },
+        {
+          "text": "fox’s",
+          "startMs": 357715,
+          "endMs": 358242,
+          "role": "narrator"
+        },
+        {
+          "text": "pointed",
+          "startMs": 358256,
+          "endMs": 358690,
+          "role": "narrator"
+        },
+        {
+          "text": "face",
+          "startMs": 358703,
+          "endMs": 359309,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "“What is this?” the wolf growled. “The ground has cheated me!”",
+      "startChar": 4228,
+      "endChar": 4286,
+      "startMs": 360339,
+      "endMs": 365923,
+      "words": [
+        {
+          "text": "What",
+          "startMs": 360339,
+          "endMs": 360566,
+          "role": "wolf"
+        },
+        {
+          "text": "is",
+          "startMs": 360579,
+          "endMs": 360713,
+          "role": "wolf"
+        },
+        {
+          "text": "this",
+          "startMs": 360726,
+          "endMs": 361124,
+          "role": "wolf"
+        },
+        {
+          "text": "the",
+          "startMs": 362233,
+          "endMs": 362379,
+          "role": "narrator"
+        },
+        {
+          "text": "wolf",
+          "startMs": 362393,
+          "endMs": 362805,
+          "role": "narrator"
+        },
+        {
+          "text": "growled",
+          "startMs": 362818,
+          "endMs": 363429,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 364463,
+          "endMs": 364622,
+          "role": "wolf"
+        },
+        {
+          "text": "ground",
+          "startMs": 364635,
+          "endMs": 365021,
+          "role": "wolf"
+        },
+        {
+          "text": "has",
+          "startMs": 365034,
+          "endMs": 365206,
+          "role": "wolf"
+        },
+        {
+          "text": "cheated",
+          "startMs": 365220,
+          "endMs": 365631,
+          "role": "wolf"
+        },
+        {
+          "text": "me",
+          "startMs": 365644,
+          "endMs": 365923,
+          "role": "wolf"
+        }
+      ]
+    },
+    {
+      "text": "“The ground was a pit,” said the fox. “I looked before I stepped. You hurried because you wanted the grapes at once.”",
+      "startChar": 4287,
+      "endChar": 4400,
+      "startMs": 366957,
+      "endMs": 375942,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 366957,
+          "endMs": 367090,
+          "role": "fox"
+        },
+        {
+          "text": "ground",
+          "startMs": 367104,
+          "endMs": 367488,
+          "role": "fox"
+        },
+        {
+          "text": "was",
+          "startMs": 367503,
+          "endMs": 367648,
+          "role": "fox"
+        },
+        {
+          "text": "a",
+          "startMs": 367662,
+          "endMs": 367728,
+          "role": "fox"
+        },
+        {
+          "text": "pit",
+          "startMs": 367741,
+          "endMs": 368101,
+          "role": "fox"
+        },
+        {
+          "text": "said",
+          "startMs": 369139,
+          "endMs": 369458,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 369472,
+          "endMs": 369591,
+          "role": "narrator"
+        },
+        {
+          "text": "fox",
+          "startMs": 369605,
+          "endMs": 370203,
+          "role": "narrator"
+        },
+        {
+          "text": "I",
+          "startMs": 371224,
+          "endMs": 371330,
+          "role": "fox"
+        },
+        {
+          "text": "looked",
+          "startMs": 371344,
+          "endMs": 371595,
+          "role": "fox"
+        },
+        {
+          "text": "before",
+          "startMs": 371608,
+          "endMs": 371990,
+          "role": "fox"
+        },
+        {
+          "text": "I",
+          "startMs": 372003,
+          "endMs": 372136,
+          "role": "fox"
+        },
+        {
+          "text": "stepped",
+          "startMs": 372149,
+          "endMs": 372677,
+          "role": "fox"
+        },
+        {
+          "text": "You",
+          "startMs": 373605,
+          "endMs": 373763,
+          "role": "fox"
+        },
+        {
+          "text": "hurried",
+          "startMs": 373776,
+          "endMs": 374093,
+          "role": "fox"
+        },
+        {
+          "text": "because",
+          "startMs": 374106,
+          "endMs": 374398,
+          "role": "fox"
+        },
+        {
+          "text": "you",
+          "startMs": 374411,
+          "endMs": 374490,
+          "role": "fox"
+        },
+        {
+          "text": "wanted",
+          "startMs": 374503,
+          "endMs": 374820,
+          "role": "fox"
+        },
+        {
+          "text": "the",
+          "startMs": 374833,
+          "endMs": 374926,
+          "role": "fox"
+        },
+        {
+          "text": "grapes",
+          "startMs": 374939,
+          "endMs": 375295,
+          "role": "fox"
+        },
+        {
+          "text": "at",
+          "startMs": 375309,
+          "endMs": 375414,
+          "role": "fox"
+        },
+        {
+          "text": "once",
+          "startMs": 375428,
+          "endMs": 375942,
+          "role": "fox"
+        }
+      ]
+    },
+    {
+      "text": "The wolf tried to jump. The sides were too steep. He tried to climb. The earth crumbled under his claws. He sat down again, cross and dusty and unhurt.",
+      "startChar": 4401,
+      "endChar": 4552,
+      "startMs": 376958,
+      "endMs": 390245,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 376958,
+          "endMs": 377103,
+          "role": "narrator"
+        },
+        {
+          "text": "wolf",
+          "startMs": 377116,
+          "endMs": 377499,
+          "role": "narrator"
+        },
+        {
+          "text": "tried",
+          "startMs": 377512,
+          "endMs": 377868,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 377881,
+          "endMs": 377986,
+          "role": "narrator"
+        },
+        {
+          "text": "jump",
+          "startMs": 378000,
+          "endMs": 378487,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 379399,
+          "endMs": 379531,
+          "role": "narrator"
+        },
+        {
+          "text": "sides",
+          "startMs": 379544,
+          "endMs": 379966,
+          "role": "narrator"
+        },
+        {
+          "text": "were",
+          "startMs": 379979,
+          "endMs": 380097,
+          "role": "narrator"
+        },
+        {
+          "text": "too",
+          "startMs": 380111,
+          "endMs": 380387,
+          "role": "narrator"
+        },
+        {
+          "text": "steep",
+          "startMs": 380400,
+          "endMs": 380927,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 381837,
+          "endMs": 382008,
+          "role": "narrator"
+        },
+        {
+          "text": "tried",
+          "startMs": 382021,
+          "endMs": 382390,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 382404,
+          "endMs": 382522,
+          "role": "narrator"
+        },
+        {
+          "text": "climb",
+          "startMs": 382536,
+          "endMs": 383076,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 383985,
+          "endMs": 384156,
+          "role": "narrator"
+        },
+        {
+          "text": "earth",
+          "startMs": 384169,
+          "endMs": 384420,
+          "role": "narrator"
+        },
+        {
+          "text": "crumbled",
+          "startMs": 384433,
+          "endMs": 384973,
+          "role": "narrator"
+        },
+        {
+          "text": "under",
+          "startMs": 384986,
+          "endMs": 385250,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 385263,
+          "endMs": 385447,
+          "role": "narrator"
+        },
+        {
+          "text": "claws",
+          "startMs": 385461,
+          "endMs": 386080,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 386990,
+          "endMs": 387121,
+          "role": "narrator"
+        },
+        {
+          "text": "sat",
+          "startMs": 387135,
+          "endMs": 387424,
+          "role": "narrator"
+        },
+        {
+          "text": "down",
+          "startMs": 387437,
+          "endMs": 387688,
+          "role": "narrator"
+        },
+        {
+          "text": "again",
+          "startMs": 387701,
+          "endMs": 388136,
+          "role": "narrator"
+        },
+        {
+          "text": "cross",
+          "startMs": 388400,
+          "endMs": 388781,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 388795,
+          "endMs": 388914,
+          "role": "narrator"
+        },
+        {
+          "text": "dusty",
+          "startMs": 388927,
+          "endMs": 389414,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 389427,
+          "endMs": 389560,
+          "role": "narrator"
+        },
+        {
+          "text": "unhurt",
+          "startMs": 389573,
+          "endMs": 390245,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "The fox sat at the rim, tail curled around his paws. Bees still hummed. Grapes still hung on the vines. Down in the pit, the wolf grumbled about leaves and luck and foxes.",
+      "startChar": 4553,
+      "endChar": 4724,
+      "startMs": 391284,
+      "endMs": 404821,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 391284,
+          "endMs": 391442,
+          "role": "narrator"
+        },
+        {
+          "text": "fox",
+          "startMs": 391455,
+          "endMs": 391838,
+          "role": "narrator"
+        },
+        {
+          "text": "sat",
+          "startMs": 391851,
+          "endMs": 392127,
+          "role": "narrator"
+        },
+        {
+          "text": "at",
+          "startMs": 392140,
+          "endMs": 392234,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 392247,
+          "endMs": 392352,
+          "role": "narrator"
+        },
+        {
+          "text": "rim",
+          "startMs": 392365,
+          "endMs": 392733,
+          "role": "narrator"
+        },
+        {
+          "text": "tail",
+          "startMs": 392985,
+          "endMs": 393340,
+          "role": "narrator"
+        },
+        {
+          "text": "curled",
+          "startMs": 393353,
+          "endMs": 393696,
+          "role": "narrator"
+        },
+        {
+          "text": "around",
+          "startMs": 393709,
+          "endMs": 394078,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 394091,
+          "endMs": 394263,
+          "role": "narrator"
+        },
+        {
+          "text": "paws",
+          "startMs": 394276,
+          "endMs": 394882,
+          "role": "narrator"
+        },
+        {
+          "text": "Bees",
+          "startMs": 395794,
+          "endMs": 396083,
+          "role": "narrator"
+        },
+        {
+          "text": "still",
+          "startMs": 396096,
+          "endMs": 396453,
+          "role": "narrator"
+        },
+        {
+          "text": "hummed",
+          "startMs": 396466,
+          "endMs": 396954,
+          "role": "narrator"
+        },
+        {
+          "text": "Grapes",
+          "startMs": 397863,
+          "endMs": 398298,
+          "role": "narrator"
+        },
+        {
+          "text": "still",
+          "startMs": 398311,
+          "endMs": 398679,
+          "role": "narrator"
+        },
+        {
+          "text": "hung",
+          "startMs": 398693,
+          "endMs": 398970,
+          "role": "narrator"
+        },
+        {
+          "text": "on",
+          "startMs": 398983,
+          "endMs": 399088,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 399101,
+          "endMs": 399194,
+          "role": "narrator"
+        },
+        {
+          "text": "vines",
+          "startMs": 399207,
+          "endMs": 399826,
+          "role": "narrator"
+        },
+        {
+          "text": "Down",
+          "startMs": 400735,
+          "endMs": 401025,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 401039,
+          "endMs": 401131,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 401144,
+          "endMs": 401236,
+          "role": "narrator"
+        },
+        {
+          "text": "pit",
+          "startMs": 401249,
+          "endMs": 401645,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 401842,
+          "endMs": 401948,
+          "role": "narrator"
+        },
+        {
+          "text": "wolf",
+          "startMs": 401961,
+          "endMs": 402317,
+          "role": "narrator"
+        },
+        {
+          "text": "grumbled",
+          "startMs": 402330,
+          "endMs": 402805,
+          "role": "narrator"
+        },
+        {
+          "text": "about",
+          "startMs": 402818,
+          "endMs": 403121,
+          "role": "narrator"
+        },
+        {
+          "text": "leaves",
+          "startMs": 403134,
+          "endMs": 403595,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 403608,
+          "endMs": 403714,
+          "role": "narrator"
+        },
+        {
+          "text": "luck",
+          "startMs": 403727,
+          "endMs": 404003,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 404016,
+          "endMs": 404123,
+          "role": "narrator"
+        },
+        {
+          "text": "foxes",
+          "startMs": 404136,
+          "endMs": 404821,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "The wolf looked up once more. “Will you help me out?”",
+      "startChar": 4725,
+      "endChar": 4776,
+      "startMs": 405851,
+      "endMs": 409732,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 405851,
+          "endMs": 406010,
+          "role": "narrator"
+        },
+        {
+          "text": "wolf",
+          "startMs": 406023,
+          "endMs": 406368,
+          "role": "narrator"
+        },
+        {
+          "text": "looked",
+          "startMs": 406381,
+          "endMs": 406699,
+          "role": "narrator"
+        },
+        {
+          "text": "up",
+          "startMs": 406712,
+          "endMs": 406899,
+          "role": "narrator"
+        },
+        {
+          "text": "once",
+          "startMs": 406912,
+          "endMs": 407244,
+          "role": "narrator"
+        },
+        {
+          "text": "more",
+          "startMs": 407257,
+          "endMs": 407641,
+          "role": "narrator"
+        },
+        {
+          "text": "Will",
+          "startMs": 408681,
+          "endMs": 408841,
+          "role": "wolf"
+        },
+        {
+          "text": "you",
+          "startMs": 408854,
+          "endMs": 408974,
+          "role": "wolf"
+        },
+        {
+          "text": "help",
+          "startMs": 408987,
+          "endMs": 409227,
+          "role": "wolf"
+        },
+        {
+          "text": "me",
+          "startMs": 409240,
+          "endMs": 409359,
+          "role": "wolf"
+        },
+        {
+          "text": "out",
+          "startMs": 409372,
+          "endMs": 409732,
+          "role": "wolf"
+        }
+      ]
+    },
+    {
+      "text": "The fox tipped his head. “First sit still,” he said. “A pit is a hard teacher.”",
+      "startChar": 4777,
+      "endChar": 4852,
+      "startMs": 410767,
+      "endMs": 418763,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 410767,
+          "endMs": 410913,
+          "role": "narrator"
+        },
+        {
+          "text": "fox",
+          "startMs": 410926,
+          "endMs": 411338,
+          "role": "narrator"
+        },
+        {
+          "text": "tipped",
+          "startMs": 411351,
+          "endMs": 411644,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 411657,
+          "endMs": 411816,
+          "role": "narrator"
+        },
+        {
+          "text": "head",
+          "startMs": 411829,
+          "endMs": 412254,
+          "role": "narrator"
+        },
+        {
+          "text": "First",
+          "startMs": 413285,
+          "endMs": 413671,
+          "role": "fox"
+        },
+        {
+          "text": "sit",
+          "startMs": 413684,
+          "endMs": 413870,
+          "role": "fox"
+        },
+        {
+          "text": "still",
+          "startMs": 413883,
+          "endMs": 414362,
+          "role": "fox"
+        },
+        {
+          "text": "he",
+          "startMs": 415395,
+          "endMs": 415555,
+          "role": "narrator"
+        },
+        {
+          "text": "said",
+          "startMs": 415568,
+          "endMs": 415994,
+          "role": "narrator"
+        },
+        {
+          "text": "A",
+          "startMs": 417289,
+          "endMs": 417382,
+          "role": "fox"
+        },
+        {
+          "text": "pit",
+          "startMs": 417395,
+          "endMs": 417647,
+          "role": "fox"
+        },
+        {
+          "text": "is",
+          "startMs": 417661,
+          "endMs": 417780,
+          "role": "fox"
+        },
+        {
+          "text": "a",
+          "startMs": 417793,
+          "endMs": 417847,
+          "role": "fox"
+        },
+        {
+          "text": "hard",
+          "startMs": 417860,
+          "endMs": 418244,
+          "role": "fox"
+        },
+        {
+          "text": "teacher",
+          "startMs": 418258,
+          "endMs": 418763,
+          "role": "fox"
+        }
+      ]
+    },
+    {
+      "text": "And there the wolf stayed, in the hidden pit under the vineyard gap, dusty, cross, and caught by his own hurry, while the careful fox kept his paws on solid ground.",
+      "startChar": 4853,
+      "endChar": 5017,
+      "startMs": 419806,
+      "endMs": 430155,
+      "words": [
+        {
+          "text": "And",
+          "startMs": 419806,
+          "endMs": 420005,
+          "role": "narrator"
+        },
+        {
+          "text": "there",
+          "startMs": 420018,
+          "endMs": 420136,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 420149,
+          "endMs": 420281,
+          "role": "narrator"
+        },
+        {
+          "text": "wolf",
+          "startMs": 420294,
+          "endMs": 420611,
+          "role": "narrator"
+        },
+        {
+          "text": "stayed",
+          "startMs": 420624,
+          "endMs": 421125,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 421375,
+          "endMs": 421493,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 421507,
+          "endMs": 421586,
+          "role": "narrator"
+        },
+        {
+          "text": "hidden",
+          "startMs": 421600,
+          "endMs": 421942,
+          "role": "narrator"
+        },
+        {
+          "text": "pit",
+          "startMs": 421955,
+          "endMs": 422219,
+          "role": "narrator"
+        },
+        {
+          "text": "under",
+          "startMs": 422232,
+          "endMs": 422482,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 422495,
+          "endMs": 422615,
+          "role": "narrator"
+        },
+        {
+          "text": "vineyard",
+          "startMs": 422628,
+          "endMs": 423089,
+          "role": "narrator"
+        },
+        {
+          "text": "gap",
+          "startMs": 423103,
+          "endMs": 423497,
+          "role": "narrator"
+        },
+        {
+          "text": "dusty",
+          "startMs": 423696,
+          "endMs": 424170,
+          "role": "narrator"
+        },
+        {
+          "text": "cross",
+          "startMs": 424420,
+          "endMs": 424935,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 425199,
+          "endMs": 425357,
+          "role": "narrator"
+        },
+        {
+          "text": "caught",
+          "startMs": 425370,
+          "endMs": 425660,
+          "role": "narrator"
+        },
+        {
+          "text": "by",
+          "startMs": 425673,
+          "endMs": 425818,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 425831,
+          "endMs": 426029,
+          "role": "narrator"
+        },
+        {
+          "text": "own",
+          "startMs": 426042,
+          "endMs": 426240,
+          "role": "narrator"
+        },
+        {
+          "text": "hurry",
+          "startMs": 426253,
+          "endMs": 426689,
+          "role": "narrator"
+        },
+        {
+          "text": "while",
+          "startMs": 426965,
+          "endMs": 427149,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 427162,
+          "endMs": 427282,
+          "role": "narrator"
+        },
+        {
+          "text": "careful",
+          "startMs": 427295,
+          "endMs": 427743,
+          "role": "narrator"
+        },
+        {
+          "text": "fox",
+          "startMs": 427756,
+          "endMs": 428112,
+          "role": "narrator"
+        },
+        {
+          "text": "kept",
+          "startMs": 428125,
+          "endMs": 428402,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 428415,
+          "endMs": 428573,
+          "role": "narrator"
+        },
+        {
+          "text": "paws",
+          "startMs": 428586,
+          "endMs": 428995,
+          "role": "narrator"
+        },
+        {
+          "text": "on",
+          "startMs": 429008,
+          "endMs": 429166,
+          "role": "narrator"
+        },
+        {
+          "text": "solid",
+          "startMs": 429179,
+          "endMs": 429615,
+          "role": "narrator"
+        },
+        {
+          "text": "ground",
+          "startMs": 429628,
+          "endMs": 430155,
+          "role": "narrator"
+        }
+      ]
+    }
+  ]
+}

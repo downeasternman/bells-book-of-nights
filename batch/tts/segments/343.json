@@ -1,0 +1,379 @@
+{
+  "image": 343,
+  "reviewed": true,
+  "roles": {
+    "narrator": {
+      "voice": "en-GB-SoniaNeural",
+      "rate": "-5%",
+      "pitch": "+0Hz"
+    },
+    "sharper": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-5%",
+      "pitch": "-2Hz"
+    },
+    "sharper2": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-5%",
+      "pitch": "+4Hz"
+    },
+    "simple": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-5%",
+      "pitch": "+0Hz"
+    }
+  },
+  "segments": [
+    {
+      "role": "narrator",
+      "text": "Once there was a simple man who trusted what he saw, and sometimes trusted what he heard even more. He was not wicked. He was not lazy. He simply believed that the world was as plain as a loaf of bread, and that people said what they meant.",
+      "paraIndex": 0,
+      "charStart": 0,
+      "charEnd": 240
+    },
+    {
+      "role": "narrator",
+      "text": "One morning he walked along the road, leading his donkey by the halter. The donkey was grey and patient. The rope lay easy in the man’s hand. Dust rose in little puffs. Birds hopped in the hedges. It was an ordinary day, which is often when a trick likes to arrive.",
+      "paraIndex": 1,
+      "charStart": 0,
+      "charEnd": 265
+    },
+    {
+      "role": "narrator",
+      "text": "Two sharpers saw him coming. A sharper is a person who lives by tricks. One of them nudged the other and said,",
+      "paraIndex": 2,
+      "charStart": 0,
+      "charEnd": 111
+    },
+    {
+      "role": "sharper",
+      "text": "I will take that donkey from that fellow.",
+      "paraIndex": 2,
+      "charStart": 112,
+      "charEnd": 153
+    },
+    {
+      "role": "sharper2",
+      "text": "How?",
+      "paraIndex": 3,
+      "charStart": 1,
+      "charEnd": 5
+    },
+    {
+      "role": "narrator",
+      "text": "asked the second.",
+      "paraIndex": 3,
+      "charStart": 6,
+      "charEnd": 24
+    },
+    {
+      "role": "sharper",
+      "text": "Follow me,",
+      "paraIndex": 4,
+      "charStart": 1,
+      "charEnd": 11
+    },
+    {
+      "role": "narrator",
+      "text": "said the first,",
+      "paraIndex": 4,
+      "charStart": 12,
+      "charEnd": 29
+    },
+    {
+      "role": "sharper",
+      "text": "and I will show you.",
+      "paraIndex": 4,
+      "charStart": 30,
+      "charEnd": 50
+    },
+    {
+      "role": "narrator",
+      "text": "The first sharper slipped up behind the simple man. The simple man was humming, and the donkey was plodding, and neither of them looked back. With quick fingers the sharper loosened the donkey from the halter. He passed the donkey to his friend. The friend led the donkey away down a side lane, quietly, so that the hooves made almost no sound.",
+      "paraIndex": 5,
+      "charStart": 0,
+      "charEnd": 344
+    },
+    {
+      "role": "narrator",
+      "text": "Then the first sharper did a very odd thing. He put the empty halter over his own head. The rope sat around his neck like a collar. He bent forward a little, the way a donkey bends when it is being led, and he followed the simple man along the road.",
+      "paraIndex": 6,
+      "charStart": 0,
+      "charEnd": 249
+    },
+    {
+      "role": "narrator",
+      "text": "For a while the simple man walked on, humming. He felt the rope in his hand. He felt a weight behind him, so he thought the donkey was still there. He did not turn around. Why should he? A donkey on a rope is a donkey on a rope.",
+      "paraIndex": 7,
+      "charStart": 0,
+      "charEnd": 228
+    },
+    {
+      "role": "narrator",
+      "text": "The second sharper and the real donkey were soon out of sight.",
+      "paraIndex": 8,
+      "charStart": 0,
+      "charEnd": 62
+    },
+    {
+      "role": "narrator",
+      "text": "Then the first sharper stopped walking.",
+      "paraIndex": 9,
+      "charStart": 0,
+      "charEnd": 39
+    },
+    {
+      "role": "narrator",
+      "text": "The simple man walked on two steps, and the rope pulled tight. He tugged. The rope did not come. He tugged again, harder. Still nothing moved. He thought the donkey had planted its feet, as donkeys sometimes do when they see a thistle and wish to discuss it.",
+      "paraIndex": 10,
+      "charStart": 0,
+      "charEnd": 258
+    },
+    {
+      "role": "simple",
+      "text": "Come along,",
+      "paraIndex": 11,
+      "charStart": 1,
+      "charEnd": 12
+    },
+    {
+      "role": "narrator",
+      "text": "he said, without turning.",
+      "paraIndex": 11,
+      "charStart": 13,
+      "charEnd": 40
+    },
+    {
+      "role": "simple",
+      "text": "We have work to do, and the sun is climbing.",
+      "paraIndex": 11,
+      "charStart": 41,
+      "charEnd": 85
+    },
+    {
+      "role": "narrator",
+      "text": "The rope stayed tight. The simple man frowned. He gave one more pull. Then he turned around to see what the matter was.",
+      "paraIndex": 12,
+      "charStart": 0,
+      "charEnd": 119
+    },
+    {
+      "role": "narrator",
+      "text": "He found a man standing in the donkey’s halter.",
+      "paraIndex": 13,
+      "charStart": 0,
+      "charEnd": 47
+    },
+    {
+      "role": "narrator",
+      "text": "The man stood in the road with the rope around his neck, looking as solemn as a judge and as dusty as a traveller. His ears were ordinary human ears. His face was an ordinary human face. Only the halter belonged to the donkey, and the donkey was gone.",
+      "paraIndex": 14,
+      "charStart": 0,
+      "charEnd": 251
+    },
+    {
+      "role": "narrator",
+      "text": "The simple man stared. He blinked. He looked at the rope in his own hand, then at the rope around the stranger’s neck, then at the empty road behind them.",
+      "paraIndex": 15,
+      "charStart": 0,
+      "charEnd": 154
+    },
+    {
+      "role": "simple",
+      "text": "What are you?",
+      "paraIndex": 16,
+      "charStart": 1,
+      "charEnd": 14
+    },
+    {
+      "role": "narrator",
+      "text": "he asked.",
+      "paraIndex": 16,
+      "charStart": 15,
+      "charEnd": 25
+    },
+    {
+      "role": "narrator",
+      "text": "The sharper had his story ready. He sighed, as if the tale were a heavy sack.",
+      "paraIndex": 17,
+      "charStart": 0,
+      "charEnd": 77
+    },
+    {
+      "role": "sharper",
+      "text": "I am your donkey,",
+      "paraIndex": 18,
+      "charStart": 1,
+      "charEnd": 18
+    },
+    {
+      "role": "narrator",
+      "text": "he said.",
+      "paraIndex": 18,
+      "charStart": 19,
+      "charEnd": 29
+    },
+    {
+      "role": "sharper",
+      "text": "My story is a wondrous one. I had a good old mother. One day I came home after a foolish evening, and I spoke to her rudely. She told me to mend my ways. I would not listen. She grew sad, and she wished that I might learn what it is to be led and loaded and given only hay. After that, I found myself changed into a donkey, and I fell into your hands. I have stayed with you until this moment. Today my mother remembered me. Her heart softened. She wished me well, and I became a man again, here in your halter.",
+      "paraIndex": 18,
+      "charStart": 30,
+      "charEnd": 541
+    },
+    {
+      "role": "narrator",
+      "text": "The simple man’s mouth fell open. He had heard of wonders, but he had never led one home by a rope.",
+      "paraIndex": 19,
+      "charStart": 0,
+      "charEnd": 99
+    },
+    {
+      "role": "simple",
+      "text": "Can this be true?",
+      "paraIndex": 20,
+      "charStart": 1,
+      "charEnd": 18
+    },
+    {
+      "role": "narrator",
+      "text": "he said.",
+      "paraIndex": 20,
+      "charStart": 19,
+      "charEnd": 29
+    },
+    {
+      "role": "simple",
+      "text": "Have I been riding a man, and loading a man, and tying a man in the yard?",
+      "paraIndex": 20,
+      "charStart": 30,
+      "charEnd": 103
+    },
+    {
+      "role": "sharper",
+      "text": "As true as this halter,",
+      "paraIndex": 21,
+      "charStart": 1,
+      "charEnd": 24
+    },
+    {
+      "role": "narrator",
+      "text": "said the sharper, and he touched the rope.",
+      "paraIndex": 21,
+      "charStart": 25,
+      "charEnd": 68
+    },
+    {
+      "role": "narrator",
+      "text": "The simple man felt sorry at once. He was simple, but he was not unkind.",
+      "paraIndex": 22,
+      "charStart": 0,
+      "charEnd": 73
+    },
+    {
+      "role": "simple",
+      "text": "O my brother,",
+      "paraIndex": 22,
+      "charStart": 74,
+      "charEnd": 87
+    },
+    {
+      "role": "narrator",
+      "text": "he said,",
+      "paraIndex": 22,
+      "charStart": 88,
+      "charEnd": 98
+    },
+    {
+      "role": "simple",
+      "text": "please forgive me for every ride and every load. I did not know. If I had known, I would have given you the shade and carried the baskets myself.",
+      "paraIndex": 22,
+      "charStart": 99,
+      "charEnd": 244
+    },
+    {
+      "role": "sharper",
+      "text": "I forgive you,",
+      "paraIndex": 23,
+      "charStart": 1,
+      "charEnd": 15
+    },
+    {
+      "role": "narrator",
+      "text": "said the sharper, hiding a smile.",
+      "paraIndex": 23,
+      "charStart": 16,
+      "charEnd": 51
+    },
+    {
+      "role": "sharper",
+      "text": "Only take this halter off, and let me go to my mother.",
+      "paraIndex": 23,
+      "charStart": 52,
+      "charEnd": 106
+    },
+    {
+      "role": "narrator",
+      "text": "The simple man lifted the rope from the stranger’s neck with careful hands. He coiled it. He looked down the road, hoping, perhaps, to see grey ears and a patient face. He saw only dust and hedges and the two of them standing in the sun.",
+      "paraIndex": 24,
+      "charStart": 0,
+      "charEnd": 237
+    },
+    {
+      "role": "narrator",
+      "text": "The sharper thanked him, bowed, and walked away, a free man with a stolen donkey waiting at the end of a lane.",
+      "paraIndex": 25,
+      "charStart": 0,
+      "charEnd": 110
+    },
+    {
+      "role": "narrator",
+      "text": "The simple man stood alone with an empty halter. He turned the rope over in his hands. He thought of his donkey’s soft nose and steady steps. He thought of the strange tale. The road was quiet. A bird sang as if nothing odd had happened at all.",
+      "paraIndex": 26,
+      "charStart": 0,
+      "charEnd": 244
+    },
+    {
+      "role": "narrator",
+      "text": "He did not chase anyone. He did not shout. He only shook his head slowly, the way a person does when the world has turned a corner without asking.",
+      "paraIndex": 27,
+      "charStart": 0,
+      "charEnd": 146
+    },
+    {
+      "role": "simple",
+      "text": "A man in a halter,",
+      "paraIndex": 28,
+      "charStart": 1,
+      "charEnd": 19
+    },
+    {
+      "role": "narrator",
+      "text": "he said.",
+      "paraIndex": 28,
+      "charStart": 20,
+      "charEnd": 30
+    },
+    {
+      "role": "simple",
+      "text": "Yesterday I led a donkey. Today I led a man. I must go home and tell this, because no one will believe it unless I say it plainly.",
+      "paraIndex": 28,
+      "charStart": 31,
+      "charEnd": 161
+    },
+    {
+      "role": "narrator",
+      "text": "He started back along the road, the empty halter over his arm, already thinking of the tale he would tell.",
+      "paraIndex": 29,
+      "charStart": 0,
+      "charEnd": 106
+    },
+    {
+      "role": "narrator",
+      "text": "The dust settled. And that moment stayed clear: a simple man turning on the road, and a stranger standing where the donkey should have been.",
+      "paraIndex": 30,
+      "charStart": 0,
+      "charEnd": 140
+    }
+  ],
+  "flags": []
+}

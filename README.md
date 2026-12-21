@@ -32,10 +32,14 @@ The 91 bedtime stories are in `stories/`. Each file matches one picture. `storie
 
 The 91 stories are on GitHub Pages at https://downeasternman.github.io/bells-book-of-nights/
 
-The page files are in `docs/`. The shelf shows all 91 pictures. Only the five pilot stories open: The Bull Who Wanted a Day Off, The Fisherman’s First Catch, Shahrazad’s Brave Offer, The Honey Cake, and Checkmate. The other pictures stay greyed out for now. A tap on an open title opens the story in cream cards, with the title card, then the story, then the scene card, and the original picture at the end.
+The page files are in `docs/`. The shelf shows picture tiles with full titles, Play stickers, and a featured Continue or Play next card. Day mode is the bright sky shelf. Night mode is a navy bedtime shelf. The Day / Night button follows the clock until someone taps it.
 
-Five stories also have **Play story!** read-along: The Bull Who Wanted a Day Off, The Fisherman’s First Catch, Shahrazad’s Brave Offer, The Honey Cake, and Checkmate. Play keeps the scene picture on screen, reads the full story in a British voice, and highlights each word as it is spoken. The narrator and the characters use different voices or pitches. The audio was built on this Mac with edge-tts. The stories and the spoken text use God. To rebuild a pilot story, check `batch/tts/segments/NNN.json`, then run `batch/tts/.venv/bin/python batch/tts/build_pilot.py --id NNN`.
+A tap on an open title opens the story. Slide stories show the title card, then Play story, then the paragraphs with the matching pictures and captions. Stories without slides keep the title card, scene card, and the original picture at the end.
+
+28 stories have **Play story!** read-along. Ten of those also have Play slides: The City Under the Lake, The Wolf and the Hidden Pit, The Crow Who Called the Dogs, The Flea, the Mouse, and the Gold, The Horse That Flew, The Island That Was a Fish, Riding the Rukh, The Valley of Diamonds, The Ape in the Net, and The Kite and the Turban. Play reads the full story, highlights one sentence at a time, and shows the slide caption under the picture. Day mode uses a bright music bed. Night mode uses the bedtime oud. The narrator and the characters use different voices or pitches. The audio was built on this Mac with edge-tts. The stories and the spoken text use God. To rebuild a story voice, check `batch/tts/segments/NNN.json`, then run `batch/tts/.venv/bin/python batch/tts/build_pilot.py --id NNN`.
+
+Stars, a daily gift, a friendly streak, and picture badges sit on the HUD. Bell and Finn keep separate scores on the same device.
 
 ## Still to come
 
-Any Roblox game is not in this folder yet.
+Play slides for the other voiced stories, voices for the remaining stories, and finished audio for Walking Under the Sea.

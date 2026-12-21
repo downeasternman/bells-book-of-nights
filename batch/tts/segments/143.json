@@ -1,0 +1,479 @@
+{
+  "image": 143,
+  "reviewed": true,
+  "roles": {
+    "fox": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-5%",
+      "pitch": "+4Hz"
+    },
+    "narrator": {
+      "voice": "en-GB-SoniaNeural",
+      "rate": "-5%",
+      "pitch": "+0Hz"
+    },
+    "wolf": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-5%",
+      "pitch": "-10Hz"
+    }
+  },
+  "segments": [
+    {
+      "role": "narrator",
+      "text": "Once a fox and a wolf shared a den. By day they rested in the shade. By night they went out to look for food. The fox was small and quick. The wolf was large and loud, and he liked his own way.",
+      "paraIndex": 0,
+      "charStart": 0,
+      "charEnd": 193
+    },
+    {
+      "role": "narrator",
+      "text": "If the fox found a berry bush, the wolf ate the berries first. If the fox chose the warm corner of the den, the wolf took that corner. When the fox spoke, the wolf often said,",
+      "paraIndex": 1,
+      "charStart": 0,
+      "charEnd": 176
+    },
+    {
+      "role": "wolf",
+      "text": "Hush. I am thinking.",
+      "paraIndex": 1,
+      "charStart": 177,
+      "charEnd": 197
+    },
+    {
+      "role": "narrator",
+      "text": "One evening the fox tried a gentle word.",
+      "paraIndex": 2,
+      "charStart": 0,
+      "charEnd": 41
+    },
+    {
+      "role": "fox",
+      "text": "Friend wolf,",
+      "paraIndex": 2,
+      "charStart": 42,
+      "charEnd": 54
+    },
+    {
+      "role": "narrator",
+      "text": "he said,",
+      "paraIndex": 2,
+      "charStart": 55,
+      "charEnd": 65
+    },
+    {
+      "role": "wolf",
+      "text": "if we share the den fairly, we will both sleep better. A kind neighbour is a warm neighbour.",
+      "paraIndex": 2,
+      "charStart": 66,
+      "charEnd": 158
+    },
+    {
+      "role": "narrator",
+      "text": "The wolf frowned.",
+      "paraIndex": 3,
+      "charStart": 0,
+      "charEnd": 18
+    },
+    {
+      "role": "wolf",
+      "text": "Who asked you to teach me?",
+      "paraIndex": 3,
+      "charStart": 19,
+      "charEnd": 45
+    },
+    {
+      "role": "narrator",
+      "text": "he said. He gave the fox a rough bump with his shoulder, and the fox sat down hard in the dust. It was rude, and the fox’s ears rang with surprise.",
+      "paraIndex": 3,
+      "charStart": 46,
+      "charEnd": 194
+    },
+    {
+      "role": "narrator",
+      "text": "When the fox got up, he smiled, because he did not wish for another bump.",
+      "paraIndex": 4,
+      "charStart": 0,
+      "charEnd": 74
+    },
+    {
+      "role": "fox",
+      "text": "I am sorry I spoke out of turn,",
+      "paraIndex": 4,
+      "charStart": 75,
+      "charEnd": 106
+    },
+    {
+      "role": "narrator",
+      "text": "he said.",
+      "paraIndex": 4,
+      "charStart": 107,
+      "charEnd": 116
+    },
+    {
+      "role": "narrator",
+      "text": "The wolf nodded, pleased with himself.",
+      "paraIndex": 5,
+      "charStart": 0,
+      "charEnd": 39
+    },
+    {
+      "role": "wolf",
+      "text": "Speak only of what concerns you,",
+      "paraIndex": 5,
+      "charStart": 40,
+      "charEnd": 72
+    },
+    {
+      "role": "narrator",
+      "text": "he said.",
+      "paraIndex": 5,
+      "charStart": 73,
+      "charEnd": 83
+    },
+    {
+      "role": "wolf",
+      "text": "Then we shall get along.",
+      "paraIndex": 5,
+      "charStart": 84,
+      "charEnd": 108
+    },
+    {
+      "role": "fox",
+      "text": "I hear you,",
+      "paraIndex": 6,
+      "charStart": 1,
+      "charEnd": 12
+    },
+    {
+      "role": "narrator",
+      "text": "said the fox. In his heart he decided that he would be careful.",
+      "paraIndex": 6,
+      "charStart": 13,
+      "charEnd": 77
+    },
+    {
+      "role": "narrator",
+      "text": "Days passed. The wolf still took the best place and the best bite. Then one morning the fox went walking near a vineyard. The vines were heavy with grapes. Bees hummed over the warm stones.",
+      "paraIndex": 7,
+      "charStart": 0,
+      "charEnd": 189
+    },
+    {
+      "role": "narrator",
+      "text": "In the wall there was a gap, wide enough for a wolf to walk through without climbing. The fox stopped. An open gap in a vineyard wall was odd. People who grew grapes usually mended their walls, because foxes and wolves and hungry birds all loved fruit.",
+      "paraIndex": 8,
+      "charStart": 0,
+      "charEnd": 252
+    },
+    {
+      "role": "fox",
+      "text": "A hole like this may be a door,",
+      "paraIndex": 9,
+      "charStart": 1,
+      "charEnd": 32
+    },
+    {
+      "role": "narrator",
+      "text": "the fox said to himself,",
+      "paraIndex": 9,
+      "charStart": 33,
+      "charEnd": 59
+    },
+    {
+      "role": "fox",
+      "text": "or it may be a trick. Caution is half of cleverness.",
+      "paraIndex": 9,
+      "charStart": 60,
+      "charEnd": 112
+    },
+    {
+      "role": "narrator",
+      "text": "He did not rush in. He walked around the gap. He sniffed the dust. He looked closely, and he saw that the ground just inside the wall was not quite like the ground around it. Dry leaves lay too neatly. A thin mat of twigs hid the earth. When he pressed one paw at the edge, the covering dipped.",
+      "paraIndex": 10,
+      "charStart": 0,
+      "charEnd": 294
+    },
+    {
+      "role": "narrator",
+      "text": "Under the leaves was a pit.",
+      "paraIndex": 11,
+      "charStart": 0,
+      "charEnd": 27
+    },
+    {
+      "role": "narrator",
+      "text": "The owner of the vineyard had dug it to stop wild animals from spoiling the vines. The pit was deep. The sides were steep. The covering was light, made to look like ordinary ground. Anyone who hurried through the gap without looking would step on the leaves and go down.",
+      "paraIndex": 12,
+      "charStart": 0,
+      "charEnd": 270
+    },
+    {
+      "role": "narrator",
+      "text": "The fox drew back at once.",
+      "paraIndex": 13,
+      "charStart": 0,
+      "charEnd": 27
+    },
+    {
+      "role": "fox",
+      "text": "I am glad I looked,",
+      "paraIndex": 13,
+      "charStart": 28,
+      "charEnd": 47
+    },
+    {
+      "role": "narrator",
+      "text": "he said.",
+      "paraIndex": 13,
+      "charStart": 48,
+      "charEnd": 58
+    },
+    {
+      "role": "fox",
+      "text": "Greed would have put me in that hole. Care has kept me out.",
+      "paraIndex": 13,
+      "charStart": 59,
+      "charEnd": 118
+    },
+    {
+      "role": "narrator",
+      "text": "He sat on a stone and thought of the bumped shoulder and the berries the wolf had eaten first. Then he thought of a plan that would teach the wolf a lesson without any lasting harm. The pit was deep enough to hold a wolf, and soft leaves lay at the bottom. A wolf who fell in would be startled and stuck and very cross.",
+      "paraIndex": 14,
+      "charStart": 0,
+      "charEnd": 319
+    },
+    {
+      "role": "narrator",
+      "text": "The fox ran back to the den. He put on a bright, friendly face.",
+      "paraIndex": 15,
+      "charStart": 0,
+      "charEnd": 63
+    },
+    {
+      "role": "fox",
+      "text": "Good news, friend wolf!",
+      "paraIndex": 16,
+      "charStart": 1,
+      "charEnd": 24
+    },
+    {
+      "role": "narrator",
+      "text": "he said.",
+      "paraIndex": 16,
+      "charStart": 25,
+      "charEnd": 35
+    },
+    {
+      "role": "wolf",
+      "text": "The vineyard wall has a gap. The way is open. The grapes are ripe and shining. You can walk straight in, with no climbing and no trouble. Such luck belongs to a strong wolf like you.",
+      "paraIndex": 16,
+      "charStart": 36,
+      "charEnd": 218
+    },
+    {
+      "role": "narrator",
+      "text": "The wolf lifted his head.",
+      "paraIndex": 17,
+      "charStart": 0,
+      "charEnd": 26
+    },
+    {
+      "role": "wolf",
+      "text": "What proof have you?",
+      "paraIndex": 17,
+      "charStart": 27,
+      "charEnd": 47
+    },
+    {
+      "role": "fox",
+      "text": "I went close,",
+      "paraIndex": 18,
+      "charStart": 1,
+      "charEnd": 14
+    },
+    {
+      "role": "narrator",
+      "text": "said the fox.",
+      "paraIndex": 18,
+      "charStart": 15,
+      "charEnd": 30
+    },
+    {
+      "role": "fox",
+      "text": "I saw the fruit. The path is ready. Come and look, if you doubt me.",
+      "paraIndex": 18,
+      "charStart": 31,
+      "charEnd": 98
+    },
+    {
+      "role": "narrator",
+      "text": "The wolf’s stomach rumbled. He loved grapes. He loved an easy path even more. He stood up, shook the dust from his coat, and set off towards the vineyard. The fox trotted behind him, a little way back, looking as mild as milk.",
+      "paraIndex": 19,
+      "charStart": 0,
+      "charEnd": 226
+    },
+    {
+      "role": "narrator",
+      "text": "When they reached the wall, the wolf saw the gap and the green leaves beyond it. His eyes shone. He did not walk around the hole, as the fox had done. He did not sniff the neat mat of twigs. He did not test the ground with one careful paw. He thought only of grapes.",
+      "paraIndex": 20,
+      "charStart": 0,
+      "charEnd": 266
+    },
+    {
+      "role": "fox",
+      "text": "Go in,",
+      "paraIndex": 21,
+      "charStart": 1,
+      "charEnd": 7
+    },
+    {
+      "role": "narrator",
+      "text": "said the fox softly.",
+      "paraIndex": 21,
+      "charStart": 8,
+      "charEnd": 30
+    },
+    {
+      "role": "fox",
+      "text": "The wall is broken. You need no ladder.",
+      "paraIndex": 21,
+      "charStart": 31,
+      "charEnd": 70
+    },
+    {
+      "role": "narrator",
+      "text": "The wolf walked into the vineyard gap.",
+      "paraIndex": 22,
+      "charStart": 0,
+      "charEnd": 38
+    },
+    {
+      "role": "narrator",
+      "text": "He took one proud step. He took another. His paws came down on the leafy covering. The twigs bent. The dust slipped. The mat gave way with a rustle, and the wolf dropped into the hidden pit.",
+      "paraIndex": 23,
+      "charStart": 0,
+      "charEnd": 190
+    },
+    {
+      "role": "narrator",
+      "text": "There was a thump, a scramble, and a very surprised yelp. Leaves flew up. Then all was still, except for the wolf’s cross breathing at the bottom.",
+      "paraIndex": 24,
+      "charStart": 0,
+      "charEnd": 146
+    },
+    {
+      "role": "narrator",
+      "text": "The fox crept to the edge and looked down. The wolf sat among the leaves, unhurt, with dust on his nose and a twig in his ear. His legs were tangled. His pride was more tangled still. He looked up at the circle of sky and the fox’s pointed face.",
+      "paraIndex": 25,
+      "charStart": 0,
+      "charEnd": 245
+    },
+    {
+      "role": "wolf",
+      "text": "What is this?",
+      "paraIndex": 26,
+      "charStart": 1,
+      "charEnd": 14
+    },
+    {
+      "role": "narrator",
+      "text": "the wolf growled.",
+      "paraIndex": 26,
+      "charStart": 15,
+      "charEnd": 34
+    },
+    {
+      "role": "wolf",
+      "text": "The ground has cheated me!",
+      "paraIndex": 26,
+      "charStart": 35,
+      "charEnd": 61
+    },
+    {
+      "role": "fox",
+      "text": "The ground was a pit,",
+      "paraIndex": 27,
+      "charStart": 1,
+      "charEnd": 22
+    },
+    {
+      "role": "narrator",
+      "text": "said the fox.",
+      "paraIndex": 27,
+      "charStart": 23,
+      "charEnd": 38
+    },
+    {
+      "role": "fox",
+      "text": "I looked before I stepped. You hurried because you wanted the grapes at once.",
+      "paraIndex": 27,
+      "charStart": 39,
+      "charEnd": 116
+    },
+    {
+      "role": "narrator",
+      "text": "The wolf tried to jump. The sides were too steep. He tried to climb. The earth crumbled under his claws. He sat down again, cross and dusty and unhurt.",
+      "paraIndex": 28,
+      "charStart": 0,
+      "charEnd": 151
+    },
+    {
+      "role": "narrator",
+      "text": "The fox sat at the rim, tail curled around his paws. Bees still hummed. Grapes still hung on the vines. Down in the pit, the wolf grumbled about leaves and luck and foxes.",
+      "paraIndex": 29,
+      "charStart": 0,
+      "charEnd": 171
+    },
+    {
+      "role": "narrator",
+      "text": "The wolf looked up once more.",
+      "paraIndex": 30,
+      "charStart": 0,
+      "charEnd": 30
+    },
+    {
+      "role": "wolf",
+      "text": "Will you help me out?",
+      "paraIndex": 30,
+      "charStart": 31,
+      "charEnd": 52
+    },
+    {
+      "role": "narrator",
+      "text": "The fox tipped his head.",
+      "paraIndex": 31,
+      "charStart": 0,
+      "charEnd": 25
+    },
+    {
+      "role": "fox",
+      "text": "First sit still,",
+      "paraIndex": 31,
+      "charStart": 26,
+      "charEnd": 42
+    },
+    {
+      "role": "narrator",
+      "text": "he said.",
+      "paraIndex": 31,
+      "charStart": 43,
+      "charEnd": 53
+    },
+    {
+      "role": "fox",
+      "text": "A pit is a hard teacher.",
+      "paraIndex": 31,
+      "charStart": 54,
+      "charEnd": 78
+    },
+    {
+      "role": "narrator",
+      "text": "And there the wolf stayed, in the hidden pit under the vineyard gap, dusty, cross, and caught by his own hurry, while the careful fox kept his paws on solid ground.",
+      "paraIndex": 32,
+      "charStart": 0,
+      "charEnd": 164
+    }
+  ],
+  "flags": []
+}

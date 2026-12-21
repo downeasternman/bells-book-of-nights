@@ -1,0 +1,199 @@
+{
+  "image": 148,
+  "reviewed": true,
+  "roles": {
+    "cat": {
+      "voice": "en-GB-SoniaNeural",
+      "rate": "-5%",
+      "pitch": "+8Hz"
+    },
+    "crow": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-5%",
+      "pitch": "+8Hz"
+    },
+    "narrator": {
+      "voice": "en-GB-SoniaNeural",
+      "rate": "-5%",
+      "pitch": "+0Hz"
+    }
+  },
+  "segments": [
+    {
+      "role": "narrator",
+      "text": "Once upon a time a Crow and a Cat lived as friends. They shared a shady tree at the edge of a meadow, and they liked to sit together in the warm afternoon. The Crow brought news from the sky. The Cat brought news from the grass. They talked, they rested, and they trusted each other. If one of them found a sunny stone, the other was welcome to share it. If one of them heard a strange sound, the other came close to listen.",
+      "paraIndex": 0,
+      "charStart": 0,
+      "charEnd": 424
+    },
+    {
+      "role": "narrator",
+      "text": "One day they were under the tree, watching the light move on the leaves. The meadow was quiet. Sheep grazed far off, and a light wind stirred the grass. The Crow and the Cat did not notice a Leopard coming across the field until he was close. They had been talking about the clouds, and neither of them was watching the far grass. The Leopard was large and spotted, and he walked as if the whole meadow belonged to him. He had seen the Cat, and he meant to catch her and give her a fright.",
+      "paraIndex": 1,
+      "charStart": 0,
+      "charEnd": 489
+    },
+    {
+      "role": "narrator",
+      "text": "The Crow flew up to the top of the tree at once. The Cat stayed on the ground, too startled to run. She looked up at her friend and said,",
+      "paraIndex": 2,
+      "charStart": 0,
+      "charEnd": 138
+    },
+    {
+      "role": "cat",
+      "text": "O Crow, have you no plan to help me? All my hope is in you.",
+      "paraIndex": 2,
+      "charStart": 139,
+      "charEnd": 198
+    },
+    {
+      "role": "narrator",
+      "text": "The Crow looked down and spoke kindly.",
+      "paraIndex": 3,
+      "charStart": 0,
+      "charEnd": 39
+    },
+    {
+      "role": "crow",
+      "text": "Friends help friends when trouble comes,",
+      "paraIndex": 3,
+      "charStart": 40,
+      "charEnd": 80
+    },
+    {
+      "role": "narrator",
+      "text": "he said.",
+      "paraIndex": 3,
+      "charStart": 81,
+      "charEnd": 91
+    },
+    {
+      "role": "crow",
+      "text": "Stay close to the tree. I will find a way.",
+      "paraIndex": 3,
+      "charStart": 92,
+      "charEnd": 134
+    },
+    {
+      "role": "narrator",
+      "text": "Not far off, shepherds were watching their sheep. Their dogs lay in the grass, ears up, ready to run. The Crow flew towards them, low and quick. He beat the ground with his wings. He cawed and cried, as if he had found something wonderful. Then he flew right up to one of the dogs and flapped in the dog’s face.",
+      "paraIndex": 4,
+      "charStart": 0,
+      "charEnd": 311
+    },
+    {
+      "role": "narrator",
+      "text": "The dog jumped up and ran after him. The Crow flew just high enough to stay safe, and just low enough to keep the dog interested. He landed, hopped, and flew again. Soon the other dogs joined the chase. They barked and bounced and thought this was a fine game. Tails wagged. Paws thudded on the dry earth. The Crow kept just ahead of them, calling and dipping, never letting them catch a feather.",
+      "paraIndex": 5,
+      "charStart": 0,
+      "charEnd": 396
+    },
+    {
+      "role": "narrator",
+      "text": "One shepherd lifted his head and saw the bird flying near the ground. He followed, and the dogs followed him. The Crow led them on, never letting them catch him, always tempting them to come a little farther. Across the meadow they went, past the sheep and the stones, until they came to the tree where the Cat waited and the Leopard stood.",
+      "paraIndex": 6,
+      "charStart": 0,
+      "charEnd": 340
+    },
+    {
+      "role": "narrator",
+      "text": "When the dogs saw the Leopard, they rushed towards him, barking loudly. The Leopard did not like dogs at all. He had wanted a quiet scare, and now a whole pack was racing at him. He turned, tucked his tail, and ran off across the meadow as fast as his spotted legs could carry him. The shepherds called their dogs, and the dogs, pleased with the chase, trotted back towards the sheep.",
+      "paraIndex": 7,
+      "charStart": 0,
+      "charEnd": 384
+    },
+    {
+      "role": "narrator",
+      "text": "The Cat was safe. She looked up at the Crow and let out a long breath. The Crow came down from the tree-top and sat beside her.",
+      "paraIndex": 8,
+      "charStart": 0,
+      "charEnd": 127
+    },
+    {
+      "role": "cat",
+      "text": "You called the dogs,",
+      "paraIndex": 9,
+      "charStart": 1,
+      "charEnd": 21
+    },
+    {
+      "role": "narrator",
+      "text": "said the Cat.",
+      "paraIndex": 9,
+      "charStart": 22,
+      "charEnd": 37
+    },
+    {
+      "role": "cat",
+      "text": "You led them all the way here.",
+      "paraIndex": 9,
+      "charStart": 38,
+      "charEnd": 68
+    },
+    {
+      "role": "crow",
+      "text": "I did,",
+      "paraIndex": 10,
+      "charStart": 1,
+      "charEnd": 7
+    },
+    {
+      "role": "narrator",
+      "text": "said the Crow.",
+      "paraIndex": 10,
+      "charStart": 8,
+      "charEnd": 24
+    },
+    {
+      "role": "crow",
+      "text": "A friend in need should think of a plan, and the dogs were the plan.",
+      "paraIndex": 10,
+      "charStart": 25,
+      "charEnd": 93
+    },
+    {
+      "role": "narrator",
+      "text": "The Cat rubbed her cheek against the bark of the tree.",
+      "paraIndex": 11,
+      "charStart": 0,
+      "charEnd": 55
+    },
+    {
+      "role": "cat",
+      "text": "I was frightened,",
+      "paraIndex": 11,
+      "charStart": 56,
+      "charEnd": 73
+    },
+    {
+      "role": "narrator",
+      "text": "she said.",
+      "paraIndex": 11,
+      "charStart": 74,
+      "charEnd": 85
+    },
+    {
+      "role": "cat",
+      "text": "Now I am only glad.",
+      "paraIndex": 11,
+      "charStart": 86,
+      "charEnd": 105
+    },
+    {
+      "role": "narrator",
+      "text": "The Leopard was gone. The meadow was quiet again, except for the sheep and the far-off bark of a happy dog. The Crow and the Cat sat together under their tree. The afternoon light moved on the leaves, just as it had before, and the two friends rested in the shade.",
+      "paraIndex": 12,
+      "charStart": 0,
+      "charEnd": 264
+    },
+    {
+      "role": "narrator",
+      "text": "They talked a little more, softly, about ordinary things: the wind, the grass, and the taste of the evening air. Then the Crow tucked his head under his wing, and the Cat curled her tail around her paws. Night came gently over the meadow, and both of them slept in peace.",
+      "paraIndex": 13,
+      "charStart": 0,
+      "charEnd": 271
+    }
+  ],
+  "flags": []
+}

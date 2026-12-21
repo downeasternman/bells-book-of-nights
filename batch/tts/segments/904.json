@@ -1,0 +1,295 @@
+{
+  "image": 904,
+  "reviewed": true,
+  "roles": {
+    "ali": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-5%",
+      "pitch": "+2Hz"
+    },
+    "boyjudge": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-5%",
+      "pitch": "+12Hz"
+    },
+    "narrator": {
+      "voice": "en-GB-SoniaNeural",
+      "rate": "-5%",
+      "pitch": "+0Hz"
+    },
+    "seller": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-5%",
+      "pitch": "-6Hz"
+    }
+  },
+  "segments": [
+    {
+      "role": "narrator",
+      "text": "In Baghdad, in the days of the Caliph Harun al-Rashid, there lived a merchant named Ali Khwajah. He bought and sold a small stock of goods and made a plain living. One night he dreamed that a wise old man told him to go on pilgrimage to Meccah. The dream came again the next night, and the next. Ali Khwajah took it to heart. He sold his shop and his goods. He made ready to travel.",
+      "paraIndex": 0,
+      "charStart": 0,
+      "charEnd": 382
+    },
+    {
+      "role": "narrator",
+      "text": "Before he left, he had a thousand gold pieces more than he needed for the road. He put the gold into an earthen jar. He filled the jar with olives, so that anyone looking in would see only fruit. He closed the mouth of the jar and carried it to a merchant friend.",
+      "paraIndex": 1,
+      "charStart": 0,
+      "charEnd": 263
+    },
+    {
+      "role": "ali",
+      "text": "I am going on pilgrimage,",
+      "paraIndex": 2,
+      "charStart": 1,
+      "charEnd": 26
+    },
+    {
+      "role": "narrator",
+      "text": "he said.",
+      "paraIndex": 2,
+      "charStart": 27,
+      "charEnd": 37
+    },
+    {
+      "role": "ali",
+      "text": "Please keep this jar of olives for me until I return.",
+      "paraIndex": 2,
+      "charStart": 38,
+      "charEnd": 91
+    },
+    {
+      "role": "narrator",
+      "text": "The friend gave him the key of his store. Ali Khwajah set the jar inside, locked the door, and gave the key back. Then he joined a caravan and went away.",
+      "paraIndex": 3,
+      "charStart": 0,
+      "charEnd": 153
+    },
+    {
+      "role": "narrator",
+      "text": "The journey was long. After Meccah he travelled on to Cairo, and then to other cities. Years passed. Seven years passed. At last Ali Khwajah came home to Baghdad.",
+      "paraIndex": 4,
+      "charStart": 0,
+      "charEnd": 162
+    },
+    {
+      "role": "narrator",
+      "text": "In those seven years the merchant friend had almost forgotten the jar. One evening his wife spoke of olives. The merchant remembered the jar in the store. He thought Ali Khwajah might never return. He went to the jar, opened it, and found that the old olives were spoiled. When he tipped some out, a gold piece fell into the dish. He emptied the jar and found the lower half full of gold.",
+      "paraIndex": 5,
+      "charStart": 0,
+      "charEnd": 388
+    },
+    {
+      "role": "narrator",
+      "text": "Greed took hold of him. He kept the gold. He bought fresh olives in the market, filled the jar again, closed it, and set it back in its place.",
+      "paraIndex": 6,
+      "charStart": 0,
+      "charEnd": 142
+    },
+    {
+      "role": "narrator",
+      "text": "When Ali Khwajah returned, he asked for his jar. The merchant smiled and gave him the key. Ali Khwajah carried the jar home. He opened it and found no gold. He went back and asked, gently at first, for the thousand pieces he had hidden under the olives.",
+      "paraIndex": 7,
+      "charStart": 0,
+      "charEnd": 253
+    },
+    {
+      "role": "narrator",
+      "text": "The merchant said he knew nothing of any gold. He said the jar had been left as a jar of olives, and a jar of olives had been returned. The two men argued. Neighbours gathered. The quarrel became known through the city.",
+      "paraIndex": 8,
+      "charStart": 0,
+      "charEnd": 219
+    },
+    {
+      "role": "narrator",
+      "text": "Ali Khwajah took the case to the Kazi, the judge. He had no witnesses, because he had kept the gold a secret. The merchant swore that he knew nothing of the gold. The Kazi, hearing an oath and seeing no proof, let the merchant go. Ali Khwajah went home sad.",
+      "paraIndex": 9,
+      "charStart": 0,
+      "charEnd": 257
+    },
+    {
+      "role": "narrator",
+      "text": "The next day he gave a written petition to the Caliph on the way to Friday prayers. Harun al-Rashid read it and said he would hear the case himself.",
+      "paraIndex": 10,
+      "charStart": 0,
+      "charEnd": 148
+    },
+    {
+      "role": "narrator",
+      "text": "That night the Caliph walked through Baghdad in disguise, as he sometimes did, with Ja’afar and Masrur beside him. In an open place near the market they heard children playing. Ten or twelve boys were making sport in the moonlight.",
+      "paraIndex": 11,
+      "charStart": 0,
+      "charEnd": 231
+    },
+    {
+      "role": "narrator",
+      "text": "One boy, bright-faced and serious, said,",
+      "paraIndex": 12,
+      "charStart": 0,
+      "charEnd": 41
+    },
+    {
+      "role": "boyjudge",
+      "text": "Let us play at judge. I will be the Kazi. One of you be Ali Khwajah. Another be the merchant who kept the jar. Come before me, and let each one tell his side.",
+      "paraIndex": 12,
+      "charStart": 42,
+      "charEnd": 200
+    },
+    {
+      "role": "narrator",
+      "text": "The Caliph stopped. He knew that name from the petition. He stayed in the shadow and watched.",
+      "paraIndex": 13,
+      "charStart": 0,
+      "charEnd": 93
+    },
+    {
+      "role": "narrator",
+      "text": "The boy who played Ali Khwajah told the tale of the gold under the olives. The boy who played the merchant denied it, just as the real merchant had done. The boy-judge sat up straight, as if the moonlight were a court lamp.",
+      "paraIndex": 14,
+      "charStart": 0,
+      "charEnd": 223
+    },
+    {
+      "role": "boyjudge",
+      "text": "Before anyone swears,",
+      "paraIndex": 15,
+      "charStart": 1,
+      "charEnd": 22
+    },
+    {
+      "role": "narrator",
+      "text": "said the boy-judge,",
+      "paraIndex": 15,
+      "charStart": 23,
+      "charEnd": 44
+    },
+    {
+      "role": "boyjudge",
+      "text": "I want to see the jar.",
+      "paraIndex": 15,
+      "charStart": 45,
+      "charEnd": 67
+    },
+    {
+      "role": "narrator",
+      "text": "A jar was brought, the play jar of their game. The boy-judge asked if it was the same jar. The two sides said it was. Then he said,",
+      "paraIndex": 16,
+      "charStart": 0,
+      "charEnd": 132
+    },
+    {
+      "role": "boyjudge",
+      "text": "Open it. Bring some of the olives, so I can see what state they are in.",
+      "paraIndex": 16,
+      "charStart": 133,
+      "charEnd": 204
+    },
+    {
+      "role": "narrator",
+      "text": "The jar was opened. The boy-judge took an olive and tasted it.",
+      "paraIndex": 17,
+      "charStart": 0,
+      "charEnd": 62
+    },
+    {
+      "role": "narrator",
+      "text": "The other boys leaned in. The Caliph leaned in from the dark. The night was quiet except for the small sound of a child tasting fruit as if taste itself could tell the truth.",
+      "paraIndex": 18,
+      "charStart": 0,
+      "charEnd": 174
+    },
+    {
+      "role": "boyjudge",
+      "text": "How is this?",
+      "paraIndex": 19,
+      "charStart": 1,
+      "charEnd": 13
+    },
+    {
+      "role": "narrator",
+      "text": "said the boy-judge.",
+      "paraIndex": 19,
+      "charStart": 14,
+      "charEnd": 35
+    },
+    {
+      "role": "boyjudge",
+      "text": "These olives taste fresh. They are still fresh. After seven years, olives would be spoiled. Bring two olive-sellers, and let them give an opinion.",
+      "paraIndex": 19,
+      "charStart": 36,
+      "charEnd": 182
+    },
+    {
+      "role": "narrator",
+      "text": "Two boys stepped forward and played the olive-sellers. The boy-judge asked how long olives stay fresh. The play sellers said that even with care, after a few years the fruit changes and is no longer good to eat.",
+      "paraIndex": 20,
+      "charStart": 0,
+      "charEnd": 211
+    },
+    {
+      "role": "boyjudge",
+      "text": "Taste these,",
+      "paraIndex": 21,
+      "charStart": 1,
+      "charEnd": 13
+    },
+    {
+      "role": "narrator",
+      "text": "said the boy-judge.",
+      "paraIndex": 21,
+      "charStart": 14,
+      "charEnd": 34
+    },
+    {
+      "role": "narrator",
+      "text": "The two boys tasted the olives from the jar. They chewed with great seriousness, moonlight on their faces, as if Baghdad itself were waiting for their answer.",
+      "paraIndex": 22,
+      "charStart": 0,
+      "charEnd": 158
+    },
+    {
+      "role": "seller",
+      "text": "These olives are fresh,",
+      "paraIndex": 23,
+      "charStart": 1,
+      "charEnd": 24
+    },
+    {
+      "role": "narrator",
+      "text": "they said.",
+      "paraIndex": 23,
+      "charStart": 25,
+      "charEnd": 37
+    },
+    {
+      "role": "boyjudge",
+      "text": "They taste like this year’s fruit.",
+      "paraIndex": 23,
+      "charStart": 38,
+      "charEnd": 72
+    },
+    {
+      "role": "narrator",
+      "text": "The boy-judge nodded. The boy who played the merchant looked uncomfortable. The children around them held their breath, half in play and half in wonder.",
+      "paraIndex": 24,
+      "charStart": 0,
+      "charEnd": 152
+    },
+    {
+      "role": "narrator",
+      "text": "The Caliph watched the small court: the jar, the olives, the tasting, the earnest faces. He saw that a child at play had asked the question the grown court had not asked. He did not step out yet. He only marked the boy who had played judge, so that the true case might be heard again in the morning, with real olive-sellers and the real jar.",
+      "paraIndex": 25,
+      "charStart": 0,
+      "charEnd": 341
+    },
+    {
+      "role": "narrator",
+      "text": "For now the game went on under the moon. The boys tasted the olives. The jar stood open. And the night kept the secret of a Caliph in the shadows, listening while children found the truth by flavour.",
+      "paraIndex": 26,
+      "charStart": 0,
+      "charEnd": 199
+    }
+  ],
+  "flags": []
+}

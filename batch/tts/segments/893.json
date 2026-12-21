@@ -1,0 +1,239 @@
+{
+  "image": 893,
+  "reviewed": true,
+  "roles": {
+    "hasan": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-5%",
+      "pitch": "+2Hz"
+    },
+    "narrator": {
+      "voice": "en-GB-SoniaNeural",
+      "rate": "-5%",
+      "pitch": "+0Hz"
+    },
+    "sad": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-5%",
+      "pitch": "+0Hz"
+    },
+    "sadi": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-5%",
+      "pitch": "-2Hz"
+    }
+  },
+  "segments": [
+    {
+      "role": "narrator",
+      "text": "Once in Baghdad there lived a rope-maker named Hasan. People called him Hasan al-Habbal, because habbal means rope-maker. His father had twisted rope, and his grandfather before that. Hasan worked from dawn to evening. He sold what he made the same day. With part of the money he bought food. With the rest he bought hemp for the next day’s ropes. He had a wife and five small children. They had enough dry bread, and not much more.",
+      "paraIndex": 0,
+      "charStart": 0,
+      "charEnd": 432
+    },
+    {
+      "role": "narrator",
+      "text": "Two friends in Baghdad liked to argue about fortune. One was named Sa’di, and he was rich. The other was named Sa’d, and he was poor. Sa’di believed that a person grew rich by work and careful planning. Sa’d believed that fortune could lift a person up or set a person down, whatever plans were made.",
+      "paraIndex": 1,
+      "charStart": 0,
+      "charEnd": 300
+    },
+    {
+      "role": "narrator",
+      "text": "One day they passed Hasan’s street and saw him twisting rope. Sa’d said,",
+      "paraIndex": 2,
+      "charStart": 0,
+      "charEnd": 73
+    },
+    {
+      "role": "sad",
+      "text": "Here is a worthy man for a test. Give him gold, and see what comes of it.",
+      "paraIndex": 2,
+      "charStart": 74,
+      "charEnd": 147
+    },
+    {
+      "role": "narrator",
+      "text": "Sa’di agreed. They greeted Hasan and asked how he lived. Hasan told them the truth: long work, little rest, and no store of money.",
+      "paraIndex": 3,
+      "charStart": 0,
+      "charEnd": 130
+    },
+    {
+      "role": "narrator",
+      "text": "Sa’di took out a purse of two hundred gold pieces.",
+      "paraIndex": 4,
+      "charStart": 0,
+      "charEnd": 51
+    },
+    {
+      "role": "sadi",
+      "text": "Take these,",
+      "paraIndex": 4,
+      "charStart": 52,
+      "charEnd": 63
+    },
+    {
+      "role": "narrator",
+      "text": "he said.",
+      "paraIndex": 4,
+      "charStart": 64,
+      "charEnd": 74
+    },
+    {
+      "role": "sadi",
+      "text": "Trade with them. Use them with care. My friend and I will be glad to hear that you are well.",
+      "paraIndex": 4,
+      "charStart": 75,
+      "charEnd": 167
+    },
+    {
+      "role": "narrator",
+      "text": "Hasan thanked him with a full heart. The two friends went away. Hasan stood with the purse and felt both joy and worry. His house had no cupboard and no strong box. He did not want to frighten his family with sudden gold, and he did not want the children to play with coins they did not understand.",
+      "paraIndex": 5,
+      "charStart": 0,
+      "charEnd": 298
+    },
+    {
+      "role": "narrator",
+      "text": "He went home. When he was alone, he took out ten gold pieces for spending. He tied the purse shut. Then he hid it in the folds of his turban and wound the cloth around his head. The gold sat above his thoughts, secret and heavy.",
+      "paraIndex": 6,
+      "charStart": 0,
+      "charEnd": 228
+    },
+    {
+      "role": "narrator",
+      "text": "He went to the market and bought a good stock of hemp. On the way home he also bought meat for supper, because it had been a long time since the family had tasted meat. He carried the hemp under one arm and the meat in his hand. The turban sat firmly on his head. Or so he thought.",
+      "paraIndex": 7,
+      "charStart": 0,
+      "charEnd": 281
+    },
+    {
+      "role": "narrator",
+      "text": "As he walked, a kite came swooping down.",
+      "paraIndex": 8,
+      "charStart": 0,
+      "charEnd": 40
+    },
+    {
+      "role": "narrator",
+      "text": "The kite was a bird of prey, quick and bold. It wanted the meat. It dived at Hasan’s hand. Hasan jerked the meat aside and waved the bird off with his other hand. The kite circled and came again, this time from the left. Hasan turned. He flapped. He shouted. He hopped to keep the meat safe.",
+      "paraIndex": 9,
+      "charStart": 0,
+      "charEnd": 291
+    },
+    {
+      "role": "narrator",
+      "text": "In all that waving and turning, his turban slipped.",
+      "paraIndex": 10,
+      "charStart": 0,
+      "charEnd": 51
+    },
+    {
+      "role": "narrator",
+      "text": "It fell to the ground with a soft thump.",
+      "paraIndex": 11,
+      "charStart": 0,
+      "charEnd": 40
+    },
+    {
+      "role": "narrator",
+      "text": "At once the kite forgot the meat. A loose turban is easier to snatch than meat from a waving hand. The bird swooped, caught the cloth in its talons, and flew up.",
+      "paraIndex": 12,
+      "charStart": 0,
+      "charEnd": 161
+    },
+    {
+      "role": "narrator",
+      "text": "Hasan cried out. He ran after it, still holding the meat, still carrying the hemp.",
+      "paraIndex": 13,
+      "charStart": 0,
+      "charEnd": 83
+    },
+    {
+      "role": "hasan",
+      "text": "My turban!",
+      "paraIndex": 13,
+      "charStart": 84,
+      "charEnd": 94
+    },
+    {
+      "role": "narrator",
+      "text": "he shouted.",
+      "paraIndex": 13,
+      "charStart": 95,
+      "charEnd": 108
+    },
+    {
+      "role": "hasan",
+      "text": "Stop that bird!",
+      "paraIndex": 13,
+      "charStart": 109,
+      "charEnd": 124
+    },
+    {
+      "role": "narrator",
+      "text": "People in the market heard him. Men and women and a crowd of children looked up. They shouted too. They waved their arms. Some threw little stones, hoping to scare the kite into dropping the cloth. The kite did not drop it. The turban flapped like a flag. For a moment the gold inside made the cloth hang heavy, and Hasan’s heart hung with it.",
+      "paraIndex": 14,
+      "charStart": 0,
+      "charEnd": 343
+    },
+    {
+      "role": "narrator",
+      "text": "Then the kite flew higher, over the roofs, over the market noise, and out of sight.",
+      "paraIndex": 15,
+      "charStart": 0,
+      "charEnd": 83
+    },
+    {
+      "role": "narrator",
+      "text": "Hasan stood in the street, bareheaded, breathing hard. The meat was still in his hand. The hemp was still under his arm. The ten gold pieces for spending were still in his pocket. The purse of gold that Sa’di had given him was gone, tied inside a turban, carried off by a bird.",
+      "paraIndex": 16,
+      "charStart": 0,
+      "charEnd": 277
+    },
+    {
+      "role": "narrator",
+      "text": "He walked home slowly. He was sad about the gold. He was also worried about what Sa’di would say. A kite stealing a turban sounded like a tale made up to hide a wasteful spending. Who would believe that a bird had flown off with a rope-maker’s fortune?",
+      "paraIndex": 17,
+      "charStart": 0,
+      "charEnd": 252
+    },
+    {
+      "role": "narrator",
+      "text": "At home he set down the hemp and the meat. His wife saw his bare head and his troubled face. The children asked where his turban was. Hasan told them the truth. Some neighbours later laughed, because the tale was so odd. His wife believed him, and she was sorry.",
+      "paraIndex": 18,
+      "charStart": 0,
+      "charEnd": 262
+    },
+    {
+      "role": "narrator",
+      "text": "For a few days the family ate well, because the ten gold pieces remained. Meat and bread and a little sweetness came into the house. The children were glad. Hasan was glad for them, even while he missed the hidden purse.",
+      "paraIndex": 19,
+      "charStart": 0,
+      "charEnd": 220
+    },
+    {
+      "role": "narrator",
+      "text": "When those coins were spent, life returned to rope and hemp and dry bread. Hasan did not curse the sky. He had been given gold without asking, and a kite had taken it without asking. He went back to twisting rope, turn after turn, the way his father had done.",
+      "paraIndex": 20,
+      "charStart": 0,
+      "charEnd": 259
+    },
+    {
+      "role": "narrator",
+      "text": "Sometimes he looked up when a bird crossed the street. Sometimes he touched his new turban, tied tighter than the old one. He still remembered the sudden flap of cloth, the shout of the market, and the kite flying off with the gold inside.",
+      "paraIndex": 21,
+      "charStart": 0,
+      "charEnd": 239
+    },
+    {
+      "role": "narrator",
+      "text": "That was the day fortune visited the rope-maker, and the day a kite carried the visit away.",
+      "paraIndex": 22,
+      "charStart": 0,
+      "charEnd": 91
+    }
+  ],
+  "flags": []
+}

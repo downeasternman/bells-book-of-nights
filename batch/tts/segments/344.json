@@ -1,0 +1,363 @@
+{
+  "image": 344,
+  "reviewed": true,
+  "roles": {
+    "ass": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-5%",
+      "pitch": "+10Hz"
+    },
+    "narrator": {
+      "voice": "en-GB-SoniaNeural",
+      "rate": "-5%",
+      "pitch": "+0Hz"
+    },
+    "sharper": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-5%",
+      "pitch": "-2Hz"
+    },
+    "simple": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-5%",
+      "pitch": "+0Hz"
+    },
+    "wife": {
+      "voice": "en-GB-SoniaNeural",
+      "rate": "-5%",
+      "pitch": "+4Hz"
+    }
+  },
+  "segments": [
+    {
+      "role": "narrator",
+      "text": "Once there was a simple man who led his donkey everywhere by a halter. He was kind, and he believed people, which is a good thing until a trickster comes along.",
+      "paraIndex": 0,
+      "charStart": 0,
+      "charEnd": 160
+    },
+    {
+      "role": "narrator",
+      "text": "One day two sharpers saw him on the road. One sharper slipped the donkey free and gave it to his friend. Then he put the empty halter over his own head and followed. When the friend had gone off with the donkey, the first sharper stopped. The simple man tugged, turned around, and found a man standing in the donkey’s halter.",
+      "paraIndex": 1,
+      "charStart": 0,
+      "charEnd": 325
+    },
+    {
+      "role": "simple",
+      "text": "What are you?",
+      "paraIndex": 2,
+      "charStart": 1,
+      "charEnd": 14
+    },
+    {
+      "role": "narrator",
+      "text": "asked the simple man.",
+      "paraIndex": 2,
+      "charStart": 15,
+      "charEnd": 37
+    },
+    {
+      "role": "sharper",
+      "text": "I am your donkey,",
+      "paraIndex": 3,
+      "charStart": 1,
+      "charEnd": 18
+    },
+    {
+      "role": "narrator",
+      "text": "said the sharper.",
+      "paraIndex": 3,
+      "charStart": 19,
+      "charEnd": 38
+    },
+    {
+      "role": "sharper",
+      "text": "I was rude to my good old mother, and I was changed into a donkey until she forgave me. Today I am a man again.",
+      "paraIndex": 3,
+      "charStart": 39,
+      "charEnd": 150
+    },
+    {
+      "role": "narrator",
+      "text": "The simple man was amazed and sorry. He asked pardon for every ride and every load. Then he took off the halter and let the stranger go. He walked home with an empty rope and a head full of wonder.",
+      "paraIndex": 4,
+      "charStart": 0,
+      "charEnd": 197
+    },
+    {
+      "role": "narrator",
+      "text": "His wife met him at the door.",
+      "paraIndex": 5,
+      "charStart": 0,
+      "charEnd": 30
+    },
+    {
+      "role": "wife",
+      "text": "Where is the donkey?",
+      "paraIndex": 5,
+      "charStart": 31,
+      "charEnd": 51
+    },
+    {
+      "role": "narrator",
+      "text": "she asked.",
+      "paraIndex": 5,
+      "charStart": 52,
+      "charEnd": 63
+    },
+    {
+      "role": "narrator",
+      "text": "He told her the whole tale: the road, the stuck rope, the man in the halter, the mother, and the pardon. His wife sat down on the step.",
+      "paraIndex": 6,
+      "charStart": 0,
+      "charEnd": 135
+    },
+    {
+      "role": "wife",
+      "text": "If that tale is true,",
+      "paraIndex": 7,
+      "charStart": 1,
+      "charEnd": 22
+    },
+    {
+      "role": "narrator",
+      "text": "she said,",
+      "paraIndex": 7,
+      "charStart": 23,
+      "charEnd": 34
+    },
+    {
+      "role": "wife",
+      "text": "then we must be careful never to treat a person like a beast. And if the tale is a trick, then we have lost our donkey to a pair of clever thieves. Either way, the stall is empty.",
+      "paraIndex": 7,
+      "charStart": 35,
+      "charEnd": 214
+    },
+    {
+      "role": "narrator",
+      "text": "The simple man stayed at home for a while. He mended a stool. He watched the clouds. He told the story to a neighbour, who laughed, and to another neighbour, who did not laugh, and to a child, who asked if the donkey-man ate hay or bread. The simple man said he did not know.",
+      "paraIndex": 8,
+      "charStart": 0,
+      "charEnd": 275
+    },
+    {
+      "role": "narrator",
+      "text": "At last his wife put her hands on her hips, in a practical way.",
+      "paraIndex": 9,
+      "charStart": 0,
+      "charEnd": 64
+    },
+    {
+      "role": "wife",
+      "text": "How long will you sit here doing nothing?",
+      "paraIndex": 9,
+      "charStart": 65,
+      "charEnd": 106
+    },
+    {
+      "role": "narrator",
+      "text": "she said.",
+      "paraIndex": 9,
+      "charStart": 107,
+      "charEnd": 118
+    },
+    {
+      "role": "wife",
+      "text": "We need a donkey for the work. Go to the market and buy one. Choose carefully. Look at the teeth. Look at the feet. And if anyone tells you the donkey used to be a person, come home and ask me first.",
+      "paraIndex": 9,
+      "charStart": 119,
+      "charEnd": 318
+    },
+    {
+      "role": "narrator",
+      "text": "The simple man nodded. He took a small purse of coins. He walked to the market, where the air smelled of spices, rope, and animals. Sellers called their prices. Baskets bumped. A boy ran past with a tray of bread. Near the far side of the market was the place where donkeys stood for sale, ears turning, tails swishing, feet shifting in the dust.",
+      "paraIndex": 10,
+      "charStart": 0,
+      "charEnd": 346
+    },
+    {
+      "role": "narrator",
+      "text": "The simple man stopped at the donkey stand.",
+      "paraIndex": 11,
+      "charStart": 0,
+      "charEnd": 43
+    },
+    {
+      "role": "narrator",
+      "text": "There, among the other animals, stood a grey donkey with a patient face.",
+      "paraIndex": 12,
+      "charStart": 0,
+      "charEnd": 72
+    },
+    {
+      "role": "narrator",
+      "text": "He knew that face. He knew the nick in one ear. He knew the way the donkey leaned on one hip when it was bored. He knew the soft nose that had nudged his sleeve on a hundred mornings.",
+      "paraIndex": 13,
+      "charStart": 0,
+      "charEnd": 183
+    },
+    {
+      "role": "narrator",
+      "text": "It was his own donkey.",
+      "paraIndex": 14,
+      "charStart": 0,
+      "charEnd": 22
+    },
+    {
+      "role": "narrator",
+      "text": "The simple man’s heart jumped. For a moment he wanted to throw his arms around the grey neck and lead the donkey home at once. Then he remembered the road, and the halter, and the man who had said he used to be a donkey. He remembered his wife’s empty stall. He remembered the coins in his purse, saved for a new beginning.",
+      "paraIndex": 15,
+      "charStart": 0,
+      "charEnd": 323
+    },
+    {
+      "role": "narrator",
+      "text": "He stepped closer. The donkey saw him and flicked both ears, as if to say,",
+      "paraIndex": 16,
+      "charStart": 0,
+      "charEnd": 75
+    },
+    {
+      "role": "ass",
+      "text": "There you are. I wondered when you would come.",
+      "paraIndex": 16,
+      "charStart": 76,
+      "charEnd": 122
+    },
+    {
+      "role": "narrator",
+      "text": "The simple man did not shout. He did not call the seller a thief. He leaned in until his mouth was near the donkey’s ear, and he whispered, so that only the donkey could hear.",
+      "paraIndex": 17,
+      "charStart": 0,
+      "charEnd": 175
+    },
+    {
+      "role": "ass",
+      "text": "Woe to you, you rascal,",
+      "paraIndex": 18,
+      "charStart": 1,
+      "charEnd": 24
+    },
+    {
+      "role": "narrator",
+      "text": "he whispered.",
+      "paraIndex": 18,
+      "charStart": 25,
+      "charEnd": 40
+    },
+    {
+      "role": "ass",
+      "text": "No doubt you were rude to your mother again, and here you are, back in the market. But I will never buy you again.",
+      "paraIndex": 18,
+      "charStart": 41,
+      "charEnd": 155
+    },
+    {
+      "role": "narrator",
+      "text": "The donkey blinked. Perhaps it understood. Perhaps it only liked the warm breath by its ear. It stood still, patient as ever, while the seller called out a price to the crowd.",
+      "paraIndex": 19,
+      "charStart": 0,
+      "charEnd": 175
+    },
+    {
+      "role": "narrator",
+      "text": "The simple man straightened up. He put a finger to his lips, as if the whisper were a secret between old friends. Then he turned away from the donkey stand.",
+      "paraIndex": 20,
+      "charStart": 0,
+      "charEnd": 156
+    },
+    {
+      "role": "narrator",
+      "text": "He walked through the market with the purse still shut. He looked at onions. He looked at pots. He looked at a cage of yellow birds. He did not look back at the grey donkey, though his feet wanted to.",
+      "paraIndex": 21,
+      "charStart": 0,
+      "charEnd": 200
+    },
+    {
+      "role": "narrator",
+      "text": "On the way home he thought about the whisper. It had felt brave and a little sad. He had found what he lost, and he had left it standing in the dust, because he would not be fooled twice by the same grey face.",
+      "paraIndex": 22,
+      "charStart": 0,
+      "charEnd": 209
+    },
+    {
+      "role": "narrator",
+      "text": "When he reached the door, his wife asked,",
+      "paraIndex": 23,
+      "charStart": 0,
+      "charEnd": 42
+    },
+    {
+      "role": "wife",
+      "text": "Did you buy a donkey?",
+      "paraIndex": 23,
+      "charStart": 43,
+      "charEnd": 64
+    },
+    {
+      "role": "ass",
+      "text": "I found our old one,",
+      "paraIndex": 24,
+      "charStart": 1,
+      "charEnd": 21
+    },
+    {
+      "role": "narrator",
+      "text": "he said.",
+      "paraIndex": 24,
+      "charStart": 22,
+      "charEnd": 32
+    },
+    {
+      "role": "ass",
+      "text": "I whispered to it that I would never buy it again. Then I came home.",
+      "paraIndex": 24,
+      "charStart": 33,
+      "charEnd": 101
+    },
+    {
+      "role": "narrator",
+      "text": "His wife stared at him. Then she laughed, not unkindly, because she knew his simple heart.",
+      "paraIndex": 25,
+      "charStart": 0,
+      "charEnd": 91
+    },
+    {
+      "role": "wife",
+      "text": "Tomorrow,",
+      "paraIndex": 25,
+      "charStart": 92,
+      "charEnd": 101
+    },
+    {
+      "role": "narrator",
+      "text": "she said,",
+      "paraIndex": 25,
+      "charStart": 102,
+      "charEnd": 113
+    },
+    {
+      "role": "wife",
+      "text": "we will go to the market together. If that donkey is still there, we will ask the seller plain questions, and we will not listen to any tale about a man in a halter unless the donkey itself can speak.",
+      "paraIndex": 25,
+      "charStart": 114,
+      "charEnd": 314
+    },
+    {
+      "role": "narrator",
+      "text": "The simple man smiled. He hung the old halter on its peg. The stall was still empty, but the day had given him back his donkey for one strange minute, and he had answered with a whisper.",
+      "paraIndex": 26,
+      "charStart": 0,
+      "charEnd": 186
+    },
+    {
+      "role": "narrator",
+      "text": "That night he slept, and in his dream a grey donkey stood in the market and waited, while a simple man leaned close and kept his promise, softly, with a finger to his lips.",
+      "paraIndex": 27,
+      "charStart": 0,
+      "charEnd": 172
+    }
+  ],
+  "flags": []
+}

@@ -12,10 +12,16 @@ ROOT = Path(__file__).resolve().parents[2]
 DOCS = ROOT / "docs"
 TTS = Path(__file__).resolve().parent
 PILOT_IDS = ["005", "010", "004", "825", "387"]
+PHASE1_IDS = [
+    "005", "148", "149", "151", "908",
+    "010", "012", "143", "256", "343", "344", "676", "745", "754", "825", "893", "904",
+    "011", "020", "028", "236", "307", "387",
+    "440", "443", "444", "512", "782",
+]
 OPEN_Q = "“"
 CLOSE_Q = "”"
 
-SPEECH_VERBS = r"(?:said|asked|cried|called|answered|whispered|shouted)"
+SPEECH_VERBS = r"(?:said|asked|cried|called|answered|whispered|shouted|boomed|growled|dreamed)"
 
 STORY_SPEAKERS = {
     "005": [
@@ -54,6 +60,129 @@ STORY_SPEAKERS = {
         (r"\bexpert\b", "expert"),
         (r"\bprofessor\b", "expert"),
     ],
+    "148": [
+        (r"\bCrow\b", "crow"),
+        (r"\bCat\b", "cat"),
+    ],
+    "149": [
+        (r"\bMouse\b", "mouse"),
+        (r"\bFlea\b", "flea"),
+        (r"\bmerchant\b", "merchant"),
+    ],
+    "151": [
+        (r"\bHedgehog\b", "hedgehog"),
+        (r"wood-pigeon", "pigeon"),
+        (r"\bpigeon\b", "pigeon"),
+    ],
+    "908": [
+        (r"Prince Ali", "prince"),
+        (r"\bPrince\b", "prince"),
+        (r"\bbroker\b", "broker"),
+        (r"\bshopkeeper\b", "shopkeeper"),
+    ],
+    "012": [
+        (r"\bfisherman\b", "fisherman"),
+        (r"\bjinni\b", "jinni"),
+    ],
+    "143": [
+        (r"\bfox\b", "fox"),
+        (r"\bwolf\b", "wolf"),
+    ],
+    "256": [
+        (r"\bCaliph\b", "caliph"),
+        (r"Harun al-Rashid", "caliph"),
+        (r"Ja[’']afar", "jaafar"),
+        (r"Ali the Persian", "ali"),
+        (r"\bAli\b", "ali"),
+    ],
+    "343": [
+        (r"simple man", "simple"),
+        (r"\bsharper\b", "sharper"),
+        (r"\bfirst\b", "sharper"),
+        (r"\bsecond\b", "sharper2"),
+    ],
+    "344": [
+        (r"simple man", "simple"),
+        (r"\bsharper\b", "sharper"),
+        (r"\bwife\b", "wife"),
+        (r"\bdonkey\b", "ass"),
+    ],
+    "676": [
+        (r"\bKhalifah\b", "khalifah"),
+        (r"\bape\b", "ape"),
+    ],
+    "745": [
+        (r"\bFakir\b", "fakir"),
+        (r"rich man", "richman"),
+    ],
+    "754": [
+        (r"blind man", "blind"),
+        (r"\bcripple\b", "cripple"),
+        (r"\boverseer\b", "overseer"),
+        (r"kind-hearted worker", "worker"),
+        (r"\bworker\b", "worker"),
+    ],
+    "893": [
+        (r"\bHasan\b", "hasan"),
+        (r"\bSa[’']di\b", "sadi"),
+        (r"\bSa[’']d\b", "sad"),
+    ],
+    "904": [
+        (r"Ali Khwajah", "ali"),
+        (r"boy-judge", "boyjudge"),
+        (r"\bCaliph\b", "caliph"),
+        (r"olive-sellers", "seller"),
+    ],
+    "011": [
+        (r"\bfisherman\b", "fisherman"),
+        (r"\bgiant\b", "giant"),
+        (r"\bdonkey\b", "ass"),
+    ],
+    "020": [
+        (r"\bSultan\b", "sultan"),
+        (r"\bprince\b", "prince"),
+        (r"\bsorceress\b", "sorceress"),
+    ],
+    "028": [
+        (r"look-out", "lookout"),
+        (r"\bcaptain\b", "captain"),
+        (r"\bAjib\b", "ajib"),
+    ],
+    "236": [
+        (r"Husn Maryam", "husn"),
+        (r"Ala al-Din", "ala"),
+        (r"\bZubaydah\b", "zubaydah"),
+    ],
+    "307": [
+        (r"King Sabur", "king"),
+        (r"\bking\b", "king"),
+        (r"\bsage\b", "sage"),
+        (r"keeper of the hall", "keeper"),
+    ],
+    "440": [
+        (r"\bSindbad\b", "sindbad"),
+        (r"\bcaptain\b", "captain"),
+    ],
+    "443": [
+        (r"\bSindbad\b", "sindbad"),
+    ],
+    "444": [
+        (r"\bSindbad\b", "sindbad"),
+        (r"one of them", "merchant"),
+    ],
+    "512": [
+        (r"\bJudar\b", "judar"),
+        (r"Al-Ra[’']ad", "jinni"),
+        (r"Judar[’']s mother", "mother"),
+        (r"\bmother\b", "mother"),
+        (r"\bfriend\b", "friend"),
+    ],
+    "782": [
+        (r"Abdullah of the land", "abdullah"),
+        (r"\bAbdullah\b", "abdullah"),
+        (r"\bmerman\b", "merman"),
+        (r"\bfisherman\b", "abdullah"),
+    ],
 }
 
 GENDER = {
@@ -76,6 +205,53 @@ GENDER = {
     "caliph": "m",
     "expert": "m",
     "abu": "m",
+    "crow": "m",
+    "cat": "f",
+    "mouse": "f",
+    "flea": "m",
+    "hedgehog": "m",
+    "pigeon": "m",
+    "prince": "m",
+    "broker": "m",
+    "shopkeeper": "m",
+    "jinni": "m",
+    "fox": "m",
+    "wolf": "m",
+    "jaafar": "m",
+    "ali": "m",
+    "simple": "m",
+    "sharper": "m",
+    "sharper2": "m",
+    "wife": "f",
+    "khalifah": "m",
+    "ape": "m",
+    "fakir": "m",
+    "richman": "m",
+    "blind": "m",
+    "cripple": "m",
+    "overseer": "m",
+    "worker": "m",
+    "hasan": "m",
+    "sadi": "m",
+    "sad": "m",
+    "boyjudge": "m",
+    "giant": "m",
+    "sultan": "m",
+    "sorceress": "f",
+    "lookout": "m",
+    "captain": "m",
+    "ajib": "m",
+    "husn": "f",
+    "ala": "m",
+    "zubaydah": "f",
+    "sage": "m",
+    "keeper": "m",
+    "sindbad": "m",
+    "judar": "m",
+    "mother": "f",
+    "friend": "m",
+    "abdullah": "m",
+    "merman": "m",
 }
 
 
@@ -85,7 +261,7 @@ def load_json(path: Path):
 
 def names_in(text: str, story_id: str) -> list[tuple[int, str]]:
     found = []
-    for pattern, role in STORY_SPEAKERS[story_id]:
+    for pattern, role in STORY_SPEAKERS.get(story_id, []):
         for match in re.finditer(pattern, text):
             found.append((match.start(), role))
     found.sort()
@@ -272,7 +448,7 @@ def main():
     parser.add_argument("--id", dest="story_id")
     args = parser.parse_args()
     cast = load_json(TTS / "cast.json")
-    ids = [args.story_id] if args.story_id else PILOT_IDS
+    ids = [args.story_id] if args.story_id else PHASE1_IDS
     out_dir = TTS / "segments"
     out_dir.mkdir(parents=True, exist_ok=True)
     for story_id in ids:
