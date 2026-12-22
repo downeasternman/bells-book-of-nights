@@ -108,3 +108,9 @@ body:has(#game[open]) { overflow: hidden; }
   #game .rush-stats { font-size: .86em; }
   #answers { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); }
 }
+#game .rush-modes { grid-template-columns: repeat(2,minmax(0,1fr)); }
+#game .rush-modes button:only-child, #game .rush-modes button:last-child:nth-child(odd) { grid-column: 1/-1; }
+#game .rush-modes button:disabled { opacity: .65; }
+#game #answers .hint { outline: 5px solid #f3ac17; background: #fff4b8; }
+#game #clock { padding: 4px 12px; min-height: 44px; font-variant-numeric: tabular-nums; }
+#game #game-content > p { margin: 12px 0; }

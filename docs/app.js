@@ -94,6 +94,7 @@ function storyUnlocked(item) {
 }
 function setParentMode(active) {
   parentMode = active;
+  document.getElementById("rush-help").hidden = !active;
   parentToggle.textContent = active ? "Exit parent mode" : "Parent mode";
   parentToggle.setAttribute("aria-pressed", String(active));
   parentExit.hidden = !active;

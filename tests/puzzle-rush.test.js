@@ -81,3 +81,28 @@ test("story order takes all steps and rejects repeated taps", () => {
   assert.equal(r.answer(q.answer[1]),"right");
   assert.equal(r.state.silver,1);
 });
+
+test("switching out of Extreme preserves the current puzzle and earned rewards", () => {
+  let now = 0;
+  const r = create("both","today",{},()=>now);
+  for (let i=0;i<3;i++) {
+    const q = r.next([]);
+    r.begin(q);
+    r.answer(q.answer);
+  }
+  const q = r.next([]);
+  r.begin(q);
+  r.pause();
+  r.relax();
+  now += 90000;
+  assert.equal(r.state.q,q);
+  assert.equal(r.state.silver,3);
+  for (let i=0;i<4;i++) {
+    assert.equal(r.answer(q.options.find(v=>v!==q.answer)),"wrong");
+    assert.equal(r.state.over,false);
+  }
+  assert.equal(r.answer(q.answer),"right");
+  assert.equal(r.state.silver,4);
+  assert.equal(r.state.ms,Infinity);
+  assert.equal(r.state.goal,8);
+});

@@ -6,11 +6,11 @@ const Games = (() => {
   const back = get("game-back");
   const pause = get("game-pause");
   const launch = get("rush-open");
-  const modes = { clock: "Beat the Clock", strikes: "Three Strikes", both: "Both" };
+  const modes = { calm: "Cozy Five", clock: "Beat the Clock", strikes: "Three Strikes", both: "Extreme" };
   const key = player => "bell-nights-rush-v1-" + player;
   let prefs, run, interval, delay, books, paused, generation = 0;
   function load(player) {
-    return { es: true, ko: true, silver: 0, best: {}, ...JSON.parse(localStorage.getItem(key(player)) || "{}") };
+    return { es: true, ko: true, silver: 0, best: {}, coins: "0", owned: [], sticker: "", ...JSON.parse(localStorage.getItem(key(player)) || "{}") };
   }
   function save() {
     localStorage.setItem(key(currentPlayer), JSON.stringify(prefs));
@@ -21,9 +21,41 @@ const Games = (() => {
     b.onclick = action;
     return b;
   }
+  const stickers = [["🐉", 1000000n], ["🚀", 1000000000n], ["🏰", 1000000000000n]];
+  const amount = n => BigInt(n).toLocaleString("en-US");
+  function shop() {
+    prefs = load(currentPlayer);
+    content.innerHTML = '<h3>Choose a shelf sticker</h3><p role="status"></p><div class="rush-modes"></div>';
+    content.querySelector("p").textContent = amount(prefs.coins) + " moon coins";
+    for (const [icon, price] of stickers) {
+      const owned = prefs.owned.includes(icon);
+      const label = owned ? (prefs.sticker === icon ? "Take off" : "Wear") : "Buy · " + amount(price);
+      const b = button(icon + " " + label, () => {
+        if (!owned) {
+          if (BigInt(prefs.coins) < price) return;
+          prefs.coins = String(BigInt(prefs.coins) - price);
+          prefs.owned.push(icon);
+        }
+        prefs.sticker = prefs.sticker === icon ? "" : icon;
+        save();
+        renderScores();
+        shop();
+      });
+      b.disabled = !owned && BigInt(prefs.coins) < price;
+      content.querySelector(".rush-modes").append(b);
+    }
+    content.append(button("Back to games", menu));
+  }
+  const cozy = button("No clock", () => {
+    run.relax();
+    setPaused(false);
+    stats();
+  });
+  cozy.hidden = true;
+  pause.after(cozy);
   function renderScores() {
     launch.hidden = currentPlayer !== "bell" || parentMode;
-    launch.querySelector("span").textContent = "★ " + load("bell").silver + " silver";
+    launch.querySelector("span").textContent = load("bell").sticker + " ★ " + load("bell").silver + " silver";
     const scores = PLAYERS.map(player => ({ player, silver: load(player).silver }));
     get("silver-list").replaceChildren(...scores.sort((a,b) => b.silver - a.silver).map(row => {
       const li = document.createElement("li");
@@ -37,7 +69,7 @@ const Games = (() => {
     clearTimeout(delay);
     if (dialog.open) window.speechSynthesis?.cancel();
     run = null;
-    pause.hidden = true;
+    cozy.hidden = pause.hidden = true;
     paused = false;
     content.inert = false;
     pause.textContent = "Pause";
@@ -106,7 +138,14 @@ const Games = (() => {
     stop();
     content.innerHTML = '<h3>Pick a challenge</h3><div class="rush-modes"></div><p id="daily"></p><p>Earn a silver star for each answer you get right. Get five in a row for a bonus!</p>';
     get("daily").textContent = prefs.day !== todayKey() ? "First rush today · English only" : "Mix languages as you play";
-    const hints = { clock: "60 seconds", strikes: "3 lives · No timer", both: "60 seconds · 3 lives" };
+    const badges = [prefs.silver && "🌱 Starter", prefs.comboBadge && "🔥 Five in a row", prefs.owned.length && "🎨 Collector"].filter(Boolean);
+    content.append(button("Sticker shop · " + amount(prefs.coins) + " moon coins", shop));
+    if (badges.length) {
+      const line = document.createElement("p");
+      line.textContent = badges.join("  ·  ");
+      content.append(line);
+    }
+    const hints = { calm: "5 puzzles · No timer · Take your time", clock: "60 seconds", strikes: "3 lives · No timer", both: "60 seconds · 3 lives" };
     for (const [id, name] of Object.entries(modes)) {
       const b = button(name, () => start(id));
       b.dataset.mode = id;
@@ -141,14 +180,15 @@ const Games = (() => {
     run = PuzzleRush.create(mode, todayKey(), prefs);
     pause.hidden = false;
     content.innerHTML = `
-      <div class="rush-stats"><span id="score"></span><span id="combo"></span><span id="clock"></span><span id="lives"></span></div>
+      <div class="rush-stats"><span id="score"></span><span id="combo"></span><button id="clock" aria-label="Pause clock"></button><span id="lives"></span></div>
       <div class="rush-board">
         <div><strong id="prompt"></strong> <button id="listen" aria-label="Hear the question">▶ Listen</button></div>
         <div id="clue"></div><div id="answers"></div>
         <div id="result" role="status"></div>
       </div>
-      <div class="languages"><span></span><button lang="es">Español</button><button lang="ko">한국어</button></div>`;
-    content.querySelector(".languages span").textContent = run.state.english ? "Next rush" : "English +";
+      <div class="languages"><span></span><button lang="en">English</button><button lang="es">Español</button><button lang="ko">한국어</button></div>`;
+    content.querySelector(".languages span").textContent = run.state.english ? "Next rush" : "";
+    content.querySelector("[lang=en]").hidden = run.state.english;
     for (const b of content.querySelectorAll(".languages button")) {
       b.onclick = () => {
         run.toggle(b.lang);
@@ -156,24 +196,27 @@ const Games = (() => {
         translate();
       };
     }
+    get("clock").onclick = () => setPaused(true);
+    get("clock").hidden = !Number.isFinite(run.state.ms);
     get("listen").hidden = !window.speechSynthesis;
     get("listen").onclick = speak;
     interval = setInterval(() => {
       if (paused) return;
       run.tick();
-      if (run.state.over) finish();
+      if (run.state.over && run.state.mode !== "calm") finish();
       else updateClock();
     }, 100);
     question();
   }
   function updateClock() {
     const seconds = Math.ceil(run.state.ms / 1000);
+    get("clock").hidden = !Number.isFinite(seconds);
     const time = Number.isFinite(seconds) ? seconds + "s" : "";
     if (get("clock").textContent !== time) get("clock").textContent = time;
   }
   function stats() {
     const s = run.state;
-    get("score").textContent = "Score " + s.score;
+    get("score").textContent = s.mode === "calm" ? "Cozy · " + s.score + " / " + s.goal : "Score " + s.score;
     get("combo").textContent = "Combo " + s.combo + " · " + "●".repeat(s.combo % 5) + "○".repeat(5 - s.combo % 5);
     get("lives").textContent = Number.isFinite(s.lives) ? "♥".repeat(s.lives) : "";
     updateClock();
@@ -181,7 +224,7 @@ const Games = (() => {
   function translate() {
     window.speechSynthesis?.cancel();
     const { lang, q } = run.state;
-    for (const b of content.querySelectorAll(".languages button")) b.setAttribute("aria-pressed", prefs[b.lang]);
+    for (const b of content.querySelectorAll(".languages button")) b.setAttribute("aria-pressed", b.lang === "en" ? lang === "en" : prefs[b.lang]);
     if (!q) return;
     get("prompt").lang = lang;
     get("prompt").textContent = PuzzleLanguages.words[lang][q.type];
@@ -257,6 +300,9 @@ const Games = (() => {
   function choose(b, value) {
     const s = run.state;
     const result = run.answer(value);
+    if (result) {
+      for (const option of get("answers").children) option.classList.remove("hint", "miss");
+    }
     if (!result) return;
     window.speechSynthesis?.cancel();
     prefs.day = s.day;
@@ -264,37 +310,46 @@ const Games = (() => {
     b.classList.add(result === "wrong" ? "miss" : "hit");
     if (s.q.type === "order" && result !== "wrong") b.dataset.step = s.step;
     if (result === "step") { save(); return; }
-    const right = result === "right";
-    const reward = right ? (s.combo % 5 ? 1 : 2) : 0;
+    if (result === "wrong") {
+      if (s.over) run.relax();
+      const correct = s.q.type === "order" ? s.q.answer[s.step] : s.q.answer;
+      // Later pictures must still be selectable after the current step.
+      if (s.q.type === "order") b.disabled = false;
+      get("answers").children[s.q.options.indexOf(correct)].classList.add("hint");
+      get("result").textContent = "Try the glowing one!";
+      save();
+      stats();
+      return;
+    }
+    const reward = s.combo % 5 ? 1 : 2;
+    const coins = prefs.silver === 0 ? 1000000n : prefs.silver < 4 ? 1000000000n : 1000000000000n;
+    prefs.coins = String(BigInt(prefs.coins) + coins);
+    if (reward === 2) prefs.comboBadge = true;
     prefs.silver += reward;
-    prefs.best[s.mode] = Math.max(s.score, prefs.best[s.mode] || 0);
+    const modeScore = s.mode === "calm" ? s.score - (s.goal - 5) : s.score;
+    prefs.best[s.mode] = Math.max(modeScore, prefs.best[s.mode] || 0);
     save();
     stats();
     for (const option of get("answers").children) option.disabled = true;
-    get("result").textContent = right ? "✓ +" + reward + " silver ★" : "✗ Keep going!";
-    if (!right) {
-      const q = s.q;
-      q.options.forEach((v, i) => {
-        const option = get("answers").children[i];
-        if (q.type === "order") option.dataset.step = q.answer.indexOf(v) + 1;
-        else if (q.answer === v) option.classList.add("hit");
-      });
-    }
-    if (s.over) return finish();
-    delay = setTimeout(question, right ? 450 : 1050);
+    get("result").textContent = "✓ +" + reward + " silver ★ · +" + amount(coins) + " moon coins";
+    delay = setTimeout(() => {
+      if (s.over) finish();
+      else question();
+    }, 850);
   }
   function finish() {
     const s = run.state;
     stop();
     content.innerHTML = '<h3></h3><p></p><div class="rush-modes"></div>';
-    content.querySelector("h3").textContent = modes[s.mode] + " · " + s.score + " right";
-    content.querySelector("p").textContent = "Best " + (prefs.best[s.mode] || 0) + " · +" + s.silver + " silver ★";
-    content.querySelector(".rush-modes").append(button("Play again", () => start(s.mode)), button("Change mode", menu));
+    content.querySelector("h3").textContent = s.score ? "Well done! " + s.score + " right" : "Ready for a cozy puzzle?";
+    content.querySelector("p").textContent = "You earned " + s.silver + " silver ★ · " + amount(prefs.coins) + " moon coins saved";
+    content.querySelector(".rush-modes").append(button("Play again", () => start(s.mode)), button("Change mode", menu), button("Sticker shop", shop));
     renderScores();
   }
   function setPaused(value) {
     if (!run) return;
     paused = value;
+    cozy.hidden = !paused || !Number.isFinite(run.state.ms) || run.state.over;
     if (paused) {
       run.pause();
       window.speechSynthesis?.cancel();

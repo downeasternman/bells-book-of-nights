@@ -125,12 +125,14 @@ test("parent access ends during playback, switching, leaving and reloading witho
     await wait('#parent-toggle[aria-pressed="true"]');
   };
   await enter();
+  await wait("#rush-help");
   await age("6+");
   assert.equal(await page.locator(".tile:not(.greyed)").count(), 36);
   await click(".tile");
   await click("#play-story");
   await wait("#play-toggle:has-text('Pause')");
   await click("#parent-exit");
+  assert.equal(await page.isVisible("#rush-help"),false);
   await wait(".greyed");
   assert.equal(await page.evaluate(() => playAudio === null), true);
   assert.equal(await page.evaluate(() => localStorage.getItem("bell-nights-continue-finn")), null);
@@ -503,6 +505,8 @@ test("Rush tablet play, languages, pause, silver, and reader separation", async 
   await click('.languages [lang=es]');
   await wait("#prompt[lang=es]");
   assert.equal(await page.locator("#answers").innerText(),options);
+  await click(".languages [lang=en]");
+  await wait("#prompt[lang=en]");
   await page.evaluate(() => window.dispatchEvent(new Event("pagehide")));
   await wait("#game-pause:has-text('Resume')");
   await click("#game-pause");
@@ -512,7 +516,7 @@ test("Rush tablet play, languages, pause, silver, and reader separation", async 
     const clue = document.querySelector("#clue");
     if (clue.className === "count") return clue.children.length;
     if (clue.className === "multiply") return clue.textContent.match(/\d+/g).reduce((a,b)=>a*b,1);
-    return Array.from({length:100}, (_,i)=>i+1).find(n=>PuzzleLanguages.number(n,"es")===clue.textContent);
+    return Array.from({length:100}, (_,i)=>i+1).find(n=>PuzzleLanguages.number(n,"en")===clue.textContent);
   });
   await page.getByRole("button",{name:String(value),exact:true}).tap();
   await wait("#result:has-text('silver')");
@@ -583,4 +587,62 @@ test("Rush picture puzzles only use finished accessible books", async t => {
     }
   }
   assert.fail("No matching puzzle appeared");
+});
+
+test("Cozy play, clock controls, hints, badges and sticker purchases survive reload", async t => {
+  const {page,click,pick,wait} = await setup(t,undefined,true);
+  const wallet = () => page.evaluate(() => JSON.parse(localStorage.getItem("bell-nights-rush-v1-bell")));
+  await page.goto(base);
+  await pick("bell");
+  for (const mode of ["clock","both"]) {
+    await click("#rush-open");
+    await click('[data-mode="'+mode+'"]');
+    await click("#clock");
+    const time = await page.locator("#clock").textContent();
+    await page.waitForTimeout(1150);
+    assert.equal(await page.locator("#clock").textContent(),time);
+    await click("#game-pause");
+    await page.waitForFunction(old => document.querySelector("#clock").textContent !== old,time);
+    await click("#clock");
+    await click('#game button:has-text("No clock")');
+    assert.equal(await page.isVisible("#clock"),false);
+    await click("#game-back");
+  }
+  await click("#rush-open");
+  await click('[data-mode="calm"]');
+  for (let i=0;i<5;i++) {
+    await wait("#answers button:enabled");
+    const answer = await page.evaluate(() => {
+      const clue = document.querySelector("#clue");
+      if (clue.className === "count") return clue.children.length;
+      if (clue.className === "multiply") return clue.textContent.match(/\d+/g).reduce((a,b)=>a*b,1);
+      return Array.from({length:100}, (_,i)=>i+1).find(n=>PuzzleLanguages.number(n,"en")===clue.textContent);
+    });
+    if (!i) {
+      await page.locator("#answers button").filter({hasNotText:new RegExp("^"+answer+"$")}).first().tap();
+      await wait("#answers .hint");
+      assert.equal((await wallet()).coins,"0");
+    }
+    await page.getByRole("button",{name:String(answer),exact:true}).tap();
+    await wait("#result:has-text('silver')");
+  }
+  await wait("#game:has-text('Well done')");
+  assert.equal((await wallet()).coins,"1003001000000");
+  assert.equal((await wallet()).silver,6);
+  await click('#game button:has-text("Sticker shop")');
+  await fitsGame(page);
+  await click('#game button:has-text("🏰")');
+  assert.equal((await wallet()).coins,"3001000000");
+  await click('#game button:has-text("Take off")');
+  await click('#game button:has-text("Wear")');
+  await page.reload();
+  await wait('#rush-open:has-text("🏰")');
+  assert.equal((await wallet()).coins,"3001000000");
+  await click("#rush-open");
+  await wait('#game:has-text("Five in a row")');
+  await fitsGame(page);
+  await click("#game-back");
+  await click("#switch-player");
+  await pick("finn");
+  assert.equal(await page.evaluate(()=>localStorage.getItem("bell-nights-rush-v1-finn")),null);
 });

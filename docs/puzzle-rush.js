@@ -10,8 +10,8 @@ const PuzzleRush = (() => {
 
   function create(mode, day, prefs, now = () => performance.now(), random = Math.random) {
     const state = {
-      mode, day, english: prefs.day !== day, score: 0, combo: 0, silver: 0,
-      lives: mode === "clock" ? Infinity : 3, ms: mode === "strikes" ? Infinity : 60000,
+      mode, day, goal: 5, english: prefs.day !== day, score: 0, combo: 0, silver: 0,
+      lives: ["clock","calm"].includes(mode) ? Infinity : 3, ms: ["strikes","calm"].includes(mode) ? Infinity : 60000,
       over: false, active: false, lang: "en", step: 0,
     };
     let start = null;
@@ -20,6 +20,10 @@ const PuzzleRush = (() => {
     const mix = items => shuffle(items, random);
     const languages = () => state.english ? ["en"] : ["en", "es", "ko"].filter(l => l === "en" || prefs[l]);
     function toggle(lang) {
+      if (lang === "en") {
+        state.lang = "en";
+        return;
+      }
       prefs[lang] = !prefs[lang];
       if (state.english) return;
       if (prefs[lang]) state.lang = lang;
@@ -38,6 +42,13 @@ const PuzzleRush = (() => {
     }
     function resume() {
       if (state.active && !state.over && start === null) start = now();
+    }
+    function relax() {
+      state.ms = state.lives = Infinity;
+      state.mode = "calm";
+      state.goal = state.score + 5;
+      state.over = false;
+      resume();
     }
     function math(type) {
       const level = Math.floor(state.score / 4);
@@ -98,14 +109,17 @@ const PuzzleRush = (() => {
       if (right) {
         state.score++;
         state.combo++;
+        if (state.mode === "calm" && state.score === state.goal) state.over = true;
         state.silver += state.combo % 5 === 0 ? 2 : 1;
       } else {
         state.combo = 0;
+        state.active = true;
         if (--state.lives === 0) state.over = true;
+        else resume();
       }
       return right ? "right" : "wrong";
     }
-    return { state, tick, pause, resume, toggle, next, begin, answer, fallback: () => math("number") };
+    return { state, relax, tick, pause, resume, toggle, next, begin, answer, fallback: () => math("number") };
   }
   return { create, shuffle };
 })();
