@@ -24,10 +24,19 @@ const Kingdom = (() => {
     coin.className = "flying-medal";
     coin.style.left = a.left+a.width/2-20+"px";
     coin.style.top = a.top+a.height/2-20+"px";
-    target.closest("dialog").append(coin);
+    (target.closest("dialog") || document.body).append(coin);
     coin.animate([{transform:"scale(.7)"},{transform:"scale(1.35)",offset:.25},
       {transform:"translate("+(b.left+b.width/2-a.left-a.width/2)+"px,"+(b.top-a.top-a.height/2)+"px) scale(.5)",opacity:0}],
       {duration:630,easing:"ease-out"}).onfinish = () => coin.remove();
+  }
+  function spendFly(from) {
+    const header = hub.querySelector(".coin");
+    if (!header || quiet() || !from) return;
+    cheer(from, "", header);
+  }
+  function refreshCoins() {
+    const amount = hub.querySelector(".coin strong");
+    if (amount) amount.textContent = Adventure.label(Games.wallet().coins);
   }
   // Illustrations already belong to the story. Featured tales also carry
   // a small keepsake, selectable from the album without a purchase.
@@ -55,6 +64,15 @@ const Kingdom = (() => {
     const found = new Set([...readSet(),...finishedSet()]);
     return catalog.filter(item => found.has(item.image) && storyUnlocked(item) && !profile().hidden.includes(item.image));
   }
+  function priceOf(id) {
+    return Adventure.price(id, currentPlayer);
+  }
+  function sortedIds(ids) {
+    return ids.filter(id => priceOf(id)).sort((a,b) => {
+      const pa = priceOf(a), pb = priceOf(b);
+      return pa < pb ? -1 : pa > pb ? 1 : 0;
+    });
+  }
   function album() {
     const data = scene("bazaar");
     const books = discoveries();
@@ -75,7 +93,7 @@ const Kingdom = (() => {
     if (data.christmasGift2026) loot.append(art(86,"Christmas North Star"));
     for (const item of data.owned) {
       const id = Number(String(item).split("-")[1]);
-      if (Adventure.price(id)) loot.append(art(id,decorations[id-70] || treasures[id-80]));
+      if (priceOf(id) || Adventure.price(id)) loot.append(art(id,decorations[id-70] || treasures[id-80]));
       else loot.append(document.createTextNode(item+" "));
     }
     const heading = document.createElement("h3");
@@ -108,7 +126,7 @@ const Kingdom = (() => {
     hub.append(panel);
   }
   const side = document.getElementById("side-game");
-  function matchPictures(images, title, again) {
+  function matchPictures(images, title, again, onWin) {
     side.replaceChildren();
     const answer = images[Math.floor(Math.random()*images.length)];
     const prompt = document.createElement("h2");
@@ -125,7 +143,8 @@ const Kingdom = (() => {
           return;
         }
         for (const option of row.children) option.disabled = true;
-        status.textContent = "You found it! ★";
+        const coins = onWin ? onWin() : 0n;
+        status.textContent = coins ? "You found it! +" + Adventure.label(coins) + " Moon Coins" : "You found it! ★";
         cheer(b,"star");
         if (again) side.append(button("Again!",again));
       },"");
@@ -137,7 +156,7 @@ const Kingdom = (() => {
   }
   function pals() {
     if (currentPlayer !== "finn" || parentMode) return;
-    matchPictures([art(84,"Tiger"),art(85,"Falcon"),art(87,"Camel")],"Find my twin!",pals);
+    matchPictures([art(84,"Tiger"),art(85,"Falcon"),art(87,"Camel")],"Find my twin!",pals,() => Games.finnWin());
   }
   document.getElementById("little-pals").onclick = pals;
   document.getElementById("picture-hunt").onclick = () => {
@@ -192,7 +211,7 @@ const Kingdom = (() => {
     }
     header.querySelector(".coin").prepend(art(82));
     const amount = header.querySelector("strong");
-    amount.textContent = BigInt(data.coins).toLocaleString("en-US");
+    amount.textContent = Adventure.label(data.coins);
     const counter = header.querySelector(".coin");
     counter.title = "View collection";
     counter.tabIndex = 0;
@@ -228,7 +247,7 @@ const Kingdom = (() => {
     },"bell");
     bell.setAttribute("aria-label","Say hello");
 
-    bell.append(art(2,"Bell"));
+    bell.append(art(currentPlayer === "finn" ? 84 : 2, PLAYER_NAMES[currentPlayer] || "Bell"));
     if (treasures[data.treasure - 80]) {
       const gear = art(data.treasure,treasures[data.treasure - 80]);
       gear.className = "gear";
@@ -247,16 +266,27 @@ const Kingdom = (() => {
       bell.append(star);
     }
     world.append(bell);
-    const destinations = [
+    const destinations = currentPlayer === "finn" ? [
+      ["Story Portals",shelf,"#9754f5"],
+      ["Animal Friends",pals,"#ec4746"],
+      ["Treasure Bazaar",() => shop(),"#dc730c"],
+      ["My Kingdom",() => palace(),"#009e9b"]
+    ] : [
       ["Story Portals",shelf,"#9754f5"],
       ["Puzzle Arena",() => Games.arena(),"#ec4746"],
       ["Treasure Bazaar",() => shop(),"#dc730c"],
       ["My Kingdom",() => palace(),"#009e9b"]
     ];
     destinations.forEach(([label,action,color],index) => {
-      const b = button("",()=>{ if (!quiet()) playSfx("tap"); action(); },"pin");
+      const b = button("",()=>{
+        if (!quiet()) {
+          playSfx("tap");
+          b.animate([{scale:"1"},{scale:"1.08"},{scale:"1"}],280);
+        }
+        action();
+      },"pin");
       const tag = document.createElement("span");
-      tag.dataset.icon = ["📖","🧩","💎","🏰"][index];
+      tag.dataset.icon = currentPlayer === "finn" ? ["📖","🐯","💎","🏰"][index] : ["📖","🧩","💎","🏰"][index];
       tag.textContent = label;
       b.append(tag);
       b.style.setProperty("--tone",color);
@@ -274,28 +304,36 @@ const Kingdom = (() => {
     if (!hub.open) hub.showModal();
     world.querySelector(".pin").focus({preventScroll:true});
   }
-  function shop(message = "Buy a treasure, then equip it in the plaza.") {
+  function shop(message) {
+    const finn = currentPlayer === "finn";
+    message ??= finn ? "Buy a decoration for your kingdom." : "Buy a treasure, then equip it in the plaza.";
     const data = scene("bazaar");
     const panel = document.createElement("section");
     panel.innerHTML = '<h2>Treasure Bazaar</h2><p role="status"></p><div class="cards"></div>';
     panel.querySelector("p").textContent = message;
-    treasures.forEach((name,i) => {
-      const id = 80 + i;
+    const ids = finn ? sortedIds([70,74,75]) : sortedIds([80,81,82,83,84,85,86,87,88]);
+    ids.forEach(id => {
+      const name = id < 80 ? decorations[id-70] : treasures[id-80];
       const owned = data.owned.includes("kingdom-" + id);
       const active = data.treasure === id;
       const b = button(name, () => {
-        if (!Games.collect(id,null)) return shop("Earn more by reading or playing!");
+        const result = Games.collect(id, finn ? spot : null);
+        if (!result) return shop("Earn more by reading or playing!");
         shop(!owned ? "Yours! Tap Equip to take it along." :
           active ? "Saved in your collection." : name + " is with you!");
-        const chosen = hub.querySelectorAll(".cards button")[i];
-        chosen.focus();
-        cheer(chosen);
+        const chosen = [...hub.querySelectorAll(".cards button")].find(node => node.textContent.includes(name));
+        chosen?.focus();
+        if (result === "bought") {
+          cheer(chosen);
+          spendFly(chosen);
+        }
       }, active ? "on" : "");
       b.prepend(art(id));
-      b.append(document.createElement("br"),active ? "Take off" : owned ? "Equip" : "Buy · " + Adventure.label(Adventure.price(id)));
+      b.append(document.createElement("br"), finn ? (owned ? "Owned" : "Buy · " + Adventure.label(priceOf(id))) :
+        active ? "Take off" : owned ? "Equip" : "Buy · " + Adventure.label(priceOf(id)));
       panel.querySelector(".cards").append(b);
     });
-    panel.append(button("Sticker shop",() => Games.arena(true)),button("Play & earn",() => Games.arena()));
+    if (!finn) panel.append(button("Sticker shop",() => Games.arena(true)),button("Play & earn",() => Games.arena()));
     hub.append(panel);
   }
   function palace(message) {
@@ -345,28 +383,36 @@ const Kingdom = (() => {
     tray.className = "tray";
     tray.innerHTML = '<span role="status"></span><div></div>';
     tray.querySelector("span").textContent = message || "Spot " + (spot+1) + " · Choose a spot, then a decoration";
-    decorations.forEach((name,i) => {
-      const id = 70+i;
+    const decoIds = sortedIds(currentPlayer === "finn" ? [70,74,75] : [70,71,72,73,74,75,76,77,78]);
+    decoIds.forEach(id => {
+      const name = decorations[id-70];
       const owned = data.owned.includes("kingdom-" + id);
       const b = button("",() => {
-        if (!Games.collect(id,spot)) return palace("Read or play to earn more coins!");
+        const result = Games.collect(id,spot);
+        if (!result) return palace("Read or play to earn more coins!");
         const placed = spot%3;
         spot = island*3 + (spot+1)%3;
         palace();
-        cheer(hub.querySelectorAll(".slot")[placed]);
-        hub.querySelectorAll(".tray button")[i].focus({preventScroll:true});
+        const slot = hub.querySelectorAll(".slot")[placed];
+        cheer(slot);
+        if (result === "bought") spendFly(slot);
+        hub.querySelectorAll(".tray button")[decoIds.indexOf(id)]?.focus({preventScroll:true});
       },"");
       b.append(art(id,name));
-      b.setAttribute("aria-label",name + (owned ? " · Place" : " · Buy and place for " + Adventure.label(Adventure.price(id))));
-      b.append(owned ? "Place" : Adventure.label(Adventure.price(id)).replace(" million","M").replace(" billion","B").replace(" trillion","T"));
+      b.setAttribute("aria-label",name + (owned ? " · Place" : " · Buy and place for " + Adventure.label(priceOf(id))));
+      b.append(owned ? "Place" : Adventure.label(priceOf(id)));
       tray.querySelector("div").append(b);
     });
     hub.append(tray);
   }
+  function giftAmount() {
+    if (currentPlayer === "bell") return Adventure.label(42600);
+    if (currentPlayer === "finn") return Adventure.label(48);
+    return Adventure.label(18470);
+  }
   function openGift() {
     if (!kingdomPlayer() || parentMode || giftDialog.open) return;
-    const amount = currentPlayer === "bell" ? "1 trillion" : "1 billion";
-    document.getElementById("christmas-promise").textContent = "Your gift is " + amount + " Moon Coins!";
+    document.getElementById("christmas-promise").textContent = "Your gift is " + giftAmount() + " Moon Coins!";
     giftDialog.querySelector(".unwrap")?.remove();
     giftInput.value = "";
     giftStatus.textContent = Games.wallet().christmasGift2026 ? "This gift has already been claimed here." : "";
@@ -378,8 +424,9 @@ const Kingdom = (() => {
     event.preventDefault();
     const result = Games.claimGift(giftInput.value);
     if (result.status === "success") {
-      giftStatus.textContent = "🎉 You got " + BigInt(result.credit).toLocaleString("en-US") + " Moon Coins!";
+      giftStatus.textContent = "🎉 You got " + Adventure.label(result.credit) + " Moon Coins!";
       giftInput.value = "";
+      refreshCoins();
       const parcel = button("🎁 Unwrap your star", () => {
         parcel.replaceChildren(art(86,"Christmas North Star")," North Star · saved in your album");
         parcel.disabled = true;
@@ -400,5 +447,5 @@ const Kingdom = (() => {
     if (hub.className === "map") shelf();
     else home();
   };
-  return {home, openGift, cheer, nudge, refresh() { if (hub.open) home(); }};
+  return {home, openGift, cheer, nudge, shelf, refresh() { if (hub.open) home(); }, refreshCoins};
 })();

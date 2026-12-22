@@ -34,6 +34,7 @@ body:has(#kingdom[open]) { overflow:hidden }
   font-size:clamp(14px,2.1vw,30px); text-shadow:0 2px 3px #291344;
 }
 #kingdom .pin:hover span { translate:0 -4px }
+#kingdom .pin:active { scale:1.06 }
 #kingdom .bell { position:absolute; left:50%; top:51%; transform:translate(-50%,-70%); pointer-events:none }
 #kingdom .bell img:first-child { height:min(22vh,18vw); filter:drop-shadow(0 8px 6px #13102e55) }
 #kingdom .gear { position:absolute; right:-30%; bottom:0; width:60% }

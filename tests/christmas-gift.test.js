@@ -11,9 +11,9 @@ test("a Bell gift adds to his actual wallet once, preserving his inventory and p
     assert.deepEqual(wallet, before);
   }
   assert.equal(redeem("bell", wallet, " bell-1001 ").status, "success");
-  assert.deepEqual(wallet, {...before, coins:"1000000000042", christmasGift2026:true});
+  assert.deepEqual(wallet, {...before, coins:"42642", christmasGift2026:true, economy:2});
   assert.equal(redeem("bell", wallet, "BELL-1001").status, "already");
-  assert.equal(wallet.coins, "1000000000042");
+  assert.equal(wallet.coins, "42642");
 });
 test("each invitation works in its own guest browser but cannot stack with other cards", () => {
   for (const code of codes) {
@@ -21,12 +21,13 @@ test("each invitation works in its own guest browser but cannot stack with other
     assert.equal(redeem("guest", wallet, "BELL-1001").status, "wrong");
     assert.equal(redeem("guest", wallet, code).status, "success");
     for (const other of codes) assert.equal(redeem("guest", wallet, other).status, "already");
-    assert.equal(wallet.coins, "1000000000");
+    assert.equal(wallet.coins, "18470");
   }
   const wallet = {coins:"42"};
   assert.equal(redeem("finn", wallet, "BELL-1001").status, "wrong");
   assert.equal(redeem("finn", wallet, codes[0]).status, "wrong");
-  assert.deepEqual(wallet, {coins:"42"});
+  assert.equal(redeem("finn", wallet, "FINN-STAR").status, "success");
+  assert.equal(wallet.coins, "90");
 });
 test("guest access is independent of gifts and never accepts parent or story codes", () => {
   const profile = {rank:3,earned:[],hidden:[],firstUnlock:false};

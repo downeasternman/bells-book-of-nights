@@ -10,7 +10,15 @@ const Games = (() => {
   const key = player => "bell-nights-rush-v1-" + player;
   let prefs, run, interval, delay, books, paused, generation = 0;
   function load(player) {
-    return { es: true, ko: true, silver: 0, best: {}, coins: "0", owned: [], sticker: "", ...JSON.parse(localStorage.getItem(key(player)) || "{}") };
+    const raw = JSON.parse(localStorage.getItem(key(player)) || "{}");
+    const data = Adventure.migrate({
+      es: true, ko: true, silver: 0, best: {}, coins: "0", owned: [], sticker: "",
+      places: [null, null, null, null, null, null, null, null, null], treasure: null, ...raw
+    });
+    if (Object.keys(raw).length && raw.economy !== 2) {
+      try { localStorage.setItem(key(player), JSON.stringify(data)); } catch {}
+    }
+    return data;
   }
   function save() {
     localStorage.setItem(key(currentPlayer), JSON.stringify(prefs));
@@ -21,8 +29,15 @@ const Games = (() => {
     b.onclick = action;
     return b;
   }
-  const stickers = [["🐉", 1000000n], ["🚀", 1000000000n], ["🏰", 1000000000000n]];
-  const amount = n => BigInt(n).toLocaleString("en-US");
+  const stickers = [["🐉", Adventure.stickerPrice("🐉")], ["🚀", Adventure.stickerPrice("🚀")], ["🏰", Adventure.stickerPrice("🏰")]];
+  const amount = n => Adventure.label(n);
+  function finishedCount(item) {
+    const done = new Set([...finishedSet(), ...readSet()]);
+    return Math.max(1, done.has(item?.image) ? done.size : done.size + 1);
+  }
+  function maybeAdventure(data) {
+    return Adventure.claimAdventure(data, todayKey(), Math.max(1, finishedSet().size));
+  }
   function shop() {
     prefs = load(currentPlayer);
     content.innerHTML = '<h3>Choose a shelf sticker</h3><p role="status"></p><div class="rush-modes"></div>';
@@ -40,7 +55,7 @@ const Games = (() => {
         save();
         renderScores();
         shop();
-        Kingdom.cheer(content.querySelector("h3"), "sparkle");
+        if (!owned) Kingdom.cheer(content.querySelector("h3"), "sparkle");
       });
       b.disabled = !owned && BigInt(prefs.coins) < price;
       content.querySelector(".rush-modes").append(b);
@@ -55,7 +70,7 @@ const Games = (() => {
   cozy.hidden = true;
   pause.after(cozy);
   function renderScores() {
-    launch.hidden = !kingdomPlayer() || parentMode;
+    launch.hidden = !kingdomPlayer() || parentMode || currentPlayer === "finn";
     const stats = load(currentPlayer || "bell");
     launch.querySelector("span").textContent = stats.sticker + " ★ " + stats.silver + " silver";
     const scores = visiblePlayers().map(player => ({ player, silver: load(player).silver }));
@@ -97,7 +112,7 @@ const Games = (() => {
     dialog.showModal();
   }
   function offerQuiz(item, trigger) {
-    if (!kingdomPlayer() || parentMode || !storyUnlocked(item)) return;
+    if (!kingdomPlayer() || parentMode || !storyUnlocked(item) || currentPlayer === "finn") return;
     const quizKey = playerKey("quiz");
     trigger.hidden = false;
     trigger.textContent = loadSet(quizKey).has(item.image) ? "Quiz ✓" : "Quiz +1 ★";
@@ -125,10 +140,10 @@ const Games = (() => {
             won.add(item.image);
             saveSet(quizKey, won);
             addStars(1);
-            storyBonus(item,"quiz");
+            const coins = storyBonus(item,"quiz");
             Kingdom.cheer(b,"star");
             trigger.textContent = "Quiz ✓";
-            status.textContent = "✓ Correct! +1 gold star · +1 billion Moon Coins";
+            status.textContent = "✓ Correct! +1 gold star · +" + amount(coins) + " Moon Coins";
           }
           content.append(button("Done", close));
         });
@@ -149,9 +164,10 @@ const Games = (() => {
       line.textContent = badges.join("  ·  ");
       content.append(line);
     }
-    if (currentTheme === "night") content.querySelector("h3").textContent = "☾ Try Cozy Five tonight";
+    if (currentTheme === "night") content.querySelector("h3").textContent = "☾ Cozy Five tonight";
     const hints = { calm: "5 puzzles · No timer · Take your time", clock: "60 seconds", strikes: "3 lives · No timer", both: "60 seconds · 3 lives" };
     for (const [id, name] of Object.entries(modes)) {
+      if (currentTheme === "night" && id !== "calm") continue;
       const b = button(name, () => start(id));
       b.dataset.mode = id;
       const label = document.createElement("small");
@@ -161,7 +177,7 @@ const Games = (() => {
     }
   }
   function arena(stickerShop = false) {
-    if (parentMode || !kingdomPlayer()) return;
+    if (parentMode || !kingdomPlayer() || currentPlayer === "finn") return;
     stopPlay();
     prefs = load(currentPlayer);
     if (stickerShop) shop();
@@ -339,13 +355,19 @@ const Games = (() => {
       return;
     }
     const reward = s.combo % 5 ? 1 : 2;
-    const coins = prefs.silver === 0 ? 1000000n : prefs.silver < 4 ? 1000000000n : 1000000000000n;
+    if (prefs.rushDay !== todayKey()) { prefs.rushDay = todayKey(); prefs.rushPaid = 0; }
+    const coins = Adventure.rushPay(prefs.silver, prefs.rushPaid || 0, currentPlayer);
+    prefs.rushPaid = (prefs.rushPaid || 0) + 1;
     prefs.coins = String(BigInt(prefs.coins) + coins);
-    if (reward === 2) prefs.comboBadge = true;
+    if (reward === 2) {
+      prefs.comboBadge = true;
+      prefs.comboWins = (prefs.comboWins || 0) + 1;
+    }
     Adventure.mark(prefs,todayKey(),"puzzle");
     prefs.silver += reward;
     const modeScore = s.mode === "calm" ? s.score - (s.goal - 5) : s.score;
     prefs.best[s.mode] = Math.max(modeScore, prefs.best[s.mode] || 0);
+    maybeAdventure(prefs);
     save();
     stats();
     for (const option of get("answers").children) option.disabled = true;
@@ -383,22 +405,24 @@ const Games = (() => {
   window.addEventListener("pagehide", () => setPaused(true));
   // Read fresh before each purchase and retain existing Rush fields.
   function wallet() {
-    return { places: [null, null, null], treasure: null, ...load(currentPlayer) };
+    return load(currentPlayer);
   }
   function storyBonus(item, event, first = true) {
     if (!kingdomPlayer() || parentMode || !storyUnlocked(item)) return 0n;
     const data = wallet();
-    const coins = Adventure.credit(data,event,item.image,todayKey(),first);
+    const coins = Adventure.credit(data,event,item.image,todayKey(),first,finishedCount(item),currentPlayer);
+    maybeAdventure(data);
     localStorage.setItem(key(currentPlayer), JSON.stringify(data));
     return coins;
   }
   function collect(id, spot) {
-    const price = Adventure.price(id);
+    const price = Adventure.price(id, currentPlayer);
     if (!price) return false;
     if (!kingdomPlayer() || parentMode || dialog.open) return;
     const data = wallet();
     const item = "kingdom-" + id;
-    if (!data.owned.includes(item)) {
+    const buying = !data.owned.includes(item);
+    if (buying) {
       if (BigInt(data.coins) < price) return false;
       data.coins = String(BigInt(data.coins) - price);
       data.owned.push(item);
@@ -409,8 +433,22 @@ const Games = (() => {
       data.places[spot] = id;
       Adventure.mark(data,todayKey(),"placed");
     }
+    maybeAdventure(data);
     localStorage.setItem(key(currentPlayer), JSON.stringify(data));
-    return true;
+    return buying ? "bought" : true;
+  }
+  function finnWin() {
+    if (currentPlayer !== "finn" || parentMode) return 0n;
+    const data = wallet();
+    if (data.palsDay !== todayKey()) { data.palsDay = todayKey(); data.palsPaid = 0; }
+    if ((data.palsPaid || 0) >= 10) {
+      localStorage.setItem(key(currentPlayer), JSON.stringify(data));
+      return 0n;
+    }
+    data.palsPaid = (data.palsPaid || 0) + 1;
+    data.coins = String(BigInt(data.coins) + 3n);
+    localStorage.setItem(key(currentPlayer), JSON.stringify(data));
+    return 3n;
   }
   function toggleStar() {
     if (!kingdomPlayer() || parentMode) return;
@@ -435,5 +473,5 @@ const Games = (() => {
     }
     return result;
   }
-  return { reset, offerQuiz, renderScores, arena, wallet, collect, storyBonus, toggleStar, claimGift };
+  return { reset, offerQuiz, renderScores, arena, wallet, collect, storyBonus, toggleStar, claimGift, finnWin };
 })();

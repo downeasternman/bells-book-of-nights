@@ -1054,6 +1054,7 @@ body.theme-night .story-moral {
   display: inline-flex;
   align-items: center;
   gap: 4px;
+  position: relative;
   background: var(--gold);
   color: #2a1848;
   border: 2px solid var(--outline);
@@ -1061,6 +1062,23 @@ body.theme-night .story-moral {
   padding: 4px 8px;
   font-size: 0.8rem;
   font-weight: 800;
+}
+.mini-badge.bronze { background: #d0894b; color: #2a1408; }
+.mini-badge.silver { background: #d5dbe3; color: #1d2430; }
+.mini-badge.gold { background: var(--gold); }
+.badge-count {
+  position: absolute;
+  top: -7px;
+  right: -7px;
+  min-width: 18px;
+  height: 18px;
+  padding: 0 4px;
+  border-radius: 999px;
+  background: #2a1848;
+  color: #fff6d8;
+  font-size: 0.7rem;
+  line-height: 18px;
+  text-align: center;
 }
 
 .badge-pic {

@@ -9,7 +9,7 @@ let friendReaders = [];
 let pendingFriendGift = giftRoute === "friend";
 const PLAYERS = ["bell", "finn"];
 const PLAYER_NAMES = { bell: "Bell", finn: "Finn", guest: "Guest" };
-function kingdomPlayer() { return currentPlayer === "bell" || GuestReaders.isGuest(currentPlayer); }
+function kingdomPlayer() { return currentPlayer === "bell" || currentPlayer === "finn" || GuestReaders.isGuest(currentPlayer); }
 function visiblePlayers() { return GuestReaders.isGuest(currentPlayer) ? [currentPlayer] : PLAYERS; }
 
 const picker = document.getElementById("picker");
@@ -123,6 +123,7 @@ async function sha256(text) {
   return [...new Uint8Array(hash)].map((b) => b.toString(16).padStart(2, "0")).join("");
 }
 function playSfx(name) {
+  if (currentTheme === "night" && name !== "page" && name !== "night" && name !== "day") return;
   const audio = new Audio(`sfx/${name}.wav`);
   audio.volume = name === "tap" || name === "pop" ? 0.35 : 0.42;
   audio.play().catch(() => {});
@@ -159,6 +160,11 @@ function applyTheme(theme, chime) {
   if (chime) playSfx(currentTheme === "day" ? "day" : "night");
   if (playMusic && !playMusic.src.endsWith(musicSrc())) stopMusic();
   if (playAudio && !playAudio.paused && musicOn) startMusic();
+  if (currentPlayer) {
+    document.getElementById("plaza-home").hidden = currentTheme === "night" || !kingdomPlayer() || parentMode;
+    document.getElementById("little-pals").hidden = currentPlayer !== "finn" || parentMode || currentTheme === "night";
+    if (currentTheme === "night" && document.getElementById("kingdom").open) Kingdom.shelf();
+  }
 }
 function toggleTheme() {
   const next = currentTheme === "day" ? "night" : "day";
@@ -190,9 +196,11 @@ function maybeDailyGift() {
   localStorage.setItem(playerKey("streak"), String(streak));
   localStorage.setItem(playerKey("gift-day"), today);
   addStars(1);
-  playSfx("gift");
-  burst("sparkle");
-  document.getElementById("gift-text").textContent = `Daily star! Streak ${streak}`;
+  if (currentTheme !== "night") {
+    playSfx("gift");
+    burst("sparkle");
+  }
+  document.getElementById("gift-text").textContent = currentTheme === "night" ? `A quiet star. Streak ${streak}` : `Daily star! Streak ${streak}`;
   gift.hidden = false;
 }
 
@@ -354,23 +362,40 @@ function readSet() {
   return loadSet(playerKey("read"));
 }
 const BADGE_PICS = {
-  "First story": "⭐",
-  "5 stories": "🌟",
-  "10 stories": "🏆",
+  "Story bronze": "🥉",
+  "Story silver": "🥈",
+  "Story gold": "🥇",
+  "Rush bronze": "🥉",
+  "Rush silver": "🥈",
+  "Rush gold": "🥇",
   "First unlock": "🔓",
   "Night owl": "🌙",
   "Day reader": "☀️",
 };
+function medalName(kind, count, bronze, silver, gold) {
+  if (count >= gold) return kind + " gold";
+  if (count >= silver) return kind + " silver";
+  if (count >= bronze) return kind + " bronze";
+  return "";
+}
 function badgeState() {
   const finished = finishedSet().size;
   const badges = [];
-  if (finished >= 1) badges.push("First story");
-  if (finished >= 5) badges.push("5 stories");
-  if (finished >= 10) badges.push("10 stories");
+  const story = medalName("Story", finished, 1, 5, 10);
+  if (story) badges.push(story);
+  if (kingdomPlayer() && currentPlayer) {
+    const rush = medalName("Rush", Games.wallet().silver, 1, 10, 50);
+    if (rush) badges.push(rush);
+  }
   if (profile().firstUnlock || profile().earned.length) badges.push("First unlock");
   if (localStorage.getItem(playerKey("night-owl")) === "1") badges.push("Night owl");
   if (localStorage.getItem(playerKey("day-reader")) === "1") badges.push("Day reader");
   return badges;
+}
+function badgeCount(badge) {
+  if (badge.startsWith("Story")) return finishedSet().size;
+  if (badge.startsWith("Rush")) return Games.wallet().silver;
+  return 0;
 }
 function renderHud() {
   const name = PLAYER_NAMES[currentPlayer] || "Bell";
@@ -403,7 +428,7 @@ function renderLeaderboard() {
   badgesEl.innerHTML = "";
   for (const badge of badgeState()) {
     const span = document.createElement("span");
-    span.className = "mini-badge";
+    span.className = "mini-badge" + (badge.includes("bronze") ? " bronze" : badge.includes("silver") ? " silver" : badge.includes("gold") ? " gold" : "");
     const pic = document.createElement("span");
     pic.className = "badge-pic";
     pic.setAttribute("aria-hidden", "true");
@@ -411,6 +436,13 @@ function renderLeaderboard() {
     const label = document.createElement("span");
     label.textContent = badge;
     span.append(pic, label);
+    const count = badgeCount(badge);
+    if (count) {
+      const overlay = document.createElement("span");
+      overlay.className = "badge-count";
+      overlay.textContent = String(count);
+      span.append(overlay);
+    }
     badgesEl.appendChild(span);
   }
   renderHud();
@@ -590,7 +622,7 @@ function choosePlayer(player, claim = false) {
     gift.hidden = true;
     Kingdom.home();
     Kingdom.openGift();
-  } else if (gift.hidden) Kingdom.home();
+  } else if (gift.hidden && currentTheme !== "night") Kingdom.home();
 }
 
 function shelfStories() {
@@ -631,8 +663,8 @@ function showShelf() {
   playView.hidden = true;
   storyView.hidden = true;
   shelfView.hidden = false;
-  document.getElementById("little-pals").hidden = currentPlayer !== "finn" || parentMode;
-  document.getElementById("plaza-home").hidden = !kingdomPlayer() || parentMode;
+  document.getElementById("little-pals").hidden = currentPlayer !== "finn" || parentMode || currentTheme === "night";
+  document.getElementById("plaza-home").hidden = currentTheme === "night" || !kingdomPlayer() || parentMode;
   lastStoryItem = null;
   lastStoryData = null;
   storyEl.replaceChildren();
@@ -823,47 +855,59 @@ function markModeBadge() {
   if (currentTheme === "night") localStorage.setItem(playerKey("night-owl"), "1");
   else localStorage.setItem(playerKey("day-reader"), "1");
 }
-function awardPlayFinish(item) {
-  Games.offerQuiz(item, document.getElementById("play-quiz"));
-  const played = finishedSet();
-  const coins = Games.storyBonus(item,"story",!played.has(item.image) && !readSet().has(item.image));
-  markModeBadge();
-  if (played.has(item.image)) {
-    burst("star");
-    return;
-  }
-  played.add(item.image);
-  saveSet(playerKey("played"), played);
-  addStars(3);
-  if (currentTheme !== "night") playSfx("star");
-  burst("star");
+function showCompleteCard(item, coins, replay) {
   const text = document.getElementById("celebrate-text");
-  text.textContent = (currentTheme === "night" ? "Good night! " : "Story complete! ") +
-    "★★★" + (coins ? " · +10 billion Moon Coins" : "");
-  if (kingdomPlayer()) {
-    const extras = document.createElement("div");
-    extras.id = "story-prizes";
-    const cover = new Image();
-    cover.src = item.tile;
-    cover.alt = item.title;
-    extras.append(cover);
-    const action = (label, run) => {
-      const button = document.createElement("button");
-      button.textContent = label;
-      button.onclick = () => {
-        document.getElementById("celebrate-ok").click();
-        run();
-      };
-      extras.append(button);
+  const night = currentTheme === "night";
+  text.textContent = (night ? "Good night! " : replay ? "You finished it again! " : "Story complete! ") +
+    (replay ? "" : "★★★") +
+    (coins ? " · +" + Adventure.label(coins) + " Moon Coins" : "") +
+    (replay ? "" : " · Story jewel saved!");
+  document.getElementById("story-prizes")?.remove();
+  const extras = document.createElement("div");
+  extras.id = "story-prizes";
+  const cover = new Image();
+  cover.src = item.tile;
+  cover.alt = item.title;
+  extras.append(cover);
+  const action = (label, run) => {
+    const button = document.createElement("button");
+    button.textContent = label;
+    button.onclick = () => {
+      document.getElementById("celebrate-ok").click();
+      run();
     };
-    action("Play quiz",()=>document.getElementById("play-quiz").click());
+    extras.append(button);
+  };
+  action("Play again", () => {
+    if (!playView.hidden && playAudio) {
+      playAudio.currentTime = 0;
+      startPlayAudio();
+    } else document.getElementById("play-story")?.click();
+  });
+  if (!night) {
+    if (kingdomPlayer() && currentPlayer !== "finn") action("Play quiz",()=>document.getElementById("play-quiz").click());
     const open = shelfStories().filter(storyUnlocked);
     const next = open[(open.indexOf(item)+1)%open.length];
     if (next && next !== item) action("Next story",()=>openStory(next));
-    action("My plaza",()=>{showShelf(); Kingdom.home();});
-    text.after(extras);
+    if (kingdomPlayer()) action("My plaza",()=>{showShelf(); Kingdom.home();});
   }
+  text.after(extras);
   celebrate.hidden = false;
+}
+function awardPlayFinish(item) {
+  Games.offerQuiz(item, document.getElementById("play-quiz"));
+  const played = finishedSet();
+  const replay = played.has(item.image);
+  const coins = Games.storyBonus(item,"story",!replay && !readSet().has(item.image));
+  markModeBadge();
+  if (!replay) {
+    played.add(item.image);
+    saveSet(playerKey("played"), played);
+    addStars(3);
+    if (currentTheme !== "night") playSfx("star");
+  }
+  burst("star");
+  showCompleteCard(item, coins, replay);
 }
 
 function showPlayError(message) {
@@ -1153,18 +1197,13 @@ async function openStory(item) {
     const read = readSet();
     if (!read.has(item.image)) {
       const coins = Games.storyBonus(item,"story",!finishedSet().has(item.image));
-      if (coins) {
-        const note = document.createElement("p");
-        note.setAttribute("role","status");
-        note.textContent = "★ +10 billion Moon Coins · Story jewel saved!";
-        actions.after(note);
-      }
       read.add(item.image);
       saveSet(playerKey("read"), read);
       addStars(1);
       if (currentTheme !== "night") playSfx("star");
       burst("star");
       markModeBadge();
+      showCompleteCard(item, coins, false);
     }
     readBtn.textContent = "Read!";
     Games.offerQuiz(item, quizBtn);
@@ -1250,8 +1289,10 @@ document.getElementById("celebrate-ok").addEventListener("click", () => {
 });
 document.getElementById("gift-ok").addEventListener("click", () => {
   gift.hidden = true;
-  Kingdom.home();
-  playSfx("sparkle");
+  if (currentTheme !== "night") {
+    Kingdom.home();
+    playSfx("sparkle");
+  }
 });
 document.getElementById("hide-keep").addEventListener("click", () => {
   hideConfirm.hidden = true;
@@ -1404,6 +1445,10 @@ async function initialise() {
     }
     choosePlayer(currentPlayer, claim);
   }
+}
+
+if ("serviceWorker" in navigator && location.hostname !== "book.test") {
+  navigator.serviceWorker.register("sw.js").catch(() => {});
 }
 
 initialise();
