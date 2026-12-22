@@ -6,6 +6,7 @@
   <title>Bell's Book of Nights</title>
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="games.css?v=adaptive1">
+  <link rel="stylesheet" href="kingdom.css">
 </head>
 <body class="theme-day">
   <div id="picker" hidden>
@@ -59,6 +60,7 @@
         <button type="button" id="hud-theme">Day</button>
       </header>
       <main id="shelf-view">
+        <button id="plaza-home" hidden>✦ Treasure Kingdom</button>
         <div id="shelf-status" aria-live="polite"></div>
         <p id="rush-help" hidden>For caregivers · In Beat the Clock or Extreme, tap the seconds to pause. Choose Resume to restart the clock or No clock to keep this puzzle and play without time or life limits. Cozy Five starts untimed.</p>
         <button id="rush-open" hidden>⚡ Puzzle Rush <span></span></button>
@@ -146,6 +148,7 @@
     </div>
   </div>
 
+  <dialog id="kingdom" aria-label="Treasure Kingdom"></dialog>
   <dialog id="game" aria-labelledby="game-title">
     <div class="game-top">
       <button id="game-back">← Shelf</button>
@@ -158,9 +161,10 @@
   <script src="puzzle-generator.js?v=adaptive1"></script>
   <script src="puzzle-rush.js?v=adaptive1"></script>
   <script src="story-quiz.js"></script>
-  <script src="games.js?v=adaptive1"></script>
+  <script src="games.js?v=kingdom1"></script>
   <script src="access.js"></script>
   <script src="read-along.js"></script>
-  <script src="app.js"></script>
+  <script src="kingdom.js"></script>
+  <script src="app.js?v=kingdom1"></script>
 </body>
 </html>

@@ -504,6 +504,7 @@ function choosePlayer(player) {
   playSfx("tap");
   showShelf();
   maybeDailyGift();
+  if (gift.hidden) Kingdom.home();
 }
 
 function shelfStories() {
@@ -544,6 +545,7 @@ function showShelf() {
   playView.hidden = true;
   storyView.hidden = true;
   shelfView.hidden = false;
+  document.getElementById("plaza-home").hidden = currentPlayer !== "bell" || parentMode;
   lastStoryItem = null;
   lastStoryData = null;
   storyEl.replaceChildren();
@@ -1127,6 +1129,7 @@ document.getElementById("celebrate-ok").addEventListener("click", () => {
 });
 document.getElementById("gift-ok").addEventListener("click", () => {
   gift.hidden = true;
+  Kingdom.home();
   playSfx("sparkle");
 });
 document.getElementById("hide-keep").addEventListener("click", () => {

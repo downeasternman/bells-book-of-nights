@@ -1,0 +1,80 @@
+#plaza-home, #kingdom .pill, #kingdom .coin, #kingdom .pin span {
+  background: linear-gradient(#39549a,#172556);
+  color: white; border: 3px solid #fff5bc; border-radius: 28px;
+  padding: 9px 16px; box-shadow: 0 4px #152045,0 6px 14px #100d3455;
+}
+#plaza-home { min-height:48px; font:inherit; font-weight:800; cursor:pointer; }
+#kingdom {
+  margin:0; padding:0; border:0; width:100%; height:100dvh; max-width:none; max-height:none;
+  background:#172955; color:white; text-align:center; overflow:hidden;
+  font:800 clamp(16px,2vw,24px)/1.2 ui-rounded,system-ui;
+}
+body:has(#kingdom[open]) { overflow:hidden }
+#kingdom button { min-height:46px; cursor:pointer; color:inherit; background:none; border:none; font:inherit; touch-action:manipulation }
+#kingdom button:focus-visible { outline:5px solid gold }
+#kingdom .world { position:absolute; inset:0; background:url(kingdom/5.webp) center/100% 100%; --scale:1 }
+#kingdom.palace .world { background-image:url(kingdom/6.webp) }
+#kingdom header, #kingdom footer {
+  position:absolute; inset:0 0 auto; display:flex; justify-content:space-between; align-items:center;
+  padding:max(12px,env(safe-area-inset-top)) 2vw 14px; background:linear-gradient(#071034ac,transparent);
+  pointer-events:none; text-shadow:0 2px 4px #130c42;
+}
+#kingdom footer { inset:auto 0 0; background:linear-gradient(transparent,#081342bd) }
+#kingdom header button, #kingdom footer button { pointer-events:auto }
+#kingdom .coin {display:flex; gap:6px; align-items:center; font-size:.83em; padding:5px 12px}
+#kingdom .coin img {height:38px}
+#kingdom small {display:block; color:#ffe38b; text-transform:uppercase; letter-spacing:1px}
+#kingdom .pin, #kingdom .slot { position:absolute; transform:translate(-50%,-50%); padding:0 }
+#kingdom .pin {
+  left:calc(50% + var(--side)*20%*var(--scale)); width:calc(34% * var(--scale)); height:35%;
+  display:flex; align-items:flex-end; justify-content:center;
+}
+#kingdom .pin span {
+  white-space:nowrap; background:linear-gradient(var(--tone),color-mix(in srgb,var(--tone),black 42%));
+  font-size:clamp(14px,2.1vw,30px); text-shadow:0 2px 3px #291344;
+}
+#kingdom .pin:hover span { translate:0 -4px }
+#kingdom .bell { position:absolute; left:50%; top:51%; transform:translate(-50%,-70%); pointer-events:none }
+#kingdom .bell img:first-child { height:min(22vh,18vw); filter:drop-shadow(0 8px 6px #13102e55) }
+#kingdom .gear { position:absolute; right:-30%; bottom:0; width:60% }
+@media(prefers-reduced-motion:no-preference) {
+  #kingdom .bell {animation:float-bell 3s ease-in-out infinite}
+  @keyframes float-bell {50% {translate:0 -5px}}
+}
+#kingdom.bazaar .world {filter:brightness(.55)}
+#kingdom.bazaar section {
+  position:absolute; top:55%; left:50%; transform:translate(-50%,-50%); width:min(94%,750px);
+  max-height:78%; overflow:auto; background:#fff3d6; color:#30204b; border:5px solid #ffca51;
+  border-radius:28px; box-shadow:0 8px #572846; padding:14px;
+}
+#kingdom h2, #kingdom p { margin:0 0 10px }
+#kingdom .cards { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; margin-bottom:12px }
+#kingdom .cards button, #kingdom .tray button { background:white; border-radius:14px; box-shadow:0 4px #e3c491; font-size:.75em; padding:5px }
+#kingdom .cards img { height:clamp(48px,9vh,116px); max-width:100%; display:block; margin:auto; object-fit:contain }
+#kingdom .cards .on {outline:4px solid #00b9ad; background:#ceffea}
+#kingdom .slot { left:calc(50% + var(--offset)*1%*var(--scale)); width:calc(12% * var(--scale)); height:12% }
+#kingdom .slot img { position:absolute; width:100%; height:190%; object-fit:contain; object-position:center bottom; bottom:46%; left:0 }
+#kingdom .slot b { display:inline-grid; place-items:center; background:#18a995; border:3px solid white; border-radius:50%; width:44px; height:44px; box-shadow:0 4px #084554; font-size:28px }
+#kingdom .selected b { background:#ffad00; outline:4px solid #fffa98 }
+#kingdom .selected img { filter:drop-shadow(0 0 6px gold) }
+#kingdom .tray { position:absolute; bottom:2%; width:min(94%,830px); left:50%; transform:translateX(-50%); border-radius:24px; background:#131d49eb; border:3px solid #ffe17a; padding:9px }
+#kingdom .tray div {display:grid; grid-template-columns:repeat(9,1fr); gap:6px; margin-top:8px}
+#kingdom .tray button {min-width:0; color:#30204b; font-size:14px}
+#kingdom .tray img {display:block; width:100%; height:min(8vh,74px); object-fit:contain}
+@media(max-aspect-ratio:1/1) {
+  #kingdom .world {inset:14% 0 25%; background-size:130% 100%; --scale:1.3}
+  #kingdom .pin span, #kingdom .pill {padding:9px 6px}
+  #kingdom .tray div {grid-template-columns:repeat(5,1fr)}
+  #kingdom .tray {font-size:13px}
+  #kingdom .tray img {height:5vh}
+  #kingdom .coin {font-size:12px}
+  #kingdom footer {bottom:5%; flex-direction:column; gap:10px}
+  #kingdom .cards img {height:8vh}
+}
+@media(max-height:520px) {
+  #kingdom footer {display:none}
+  #kingdom .tray {font-size:13px}
+  #kingdom .tray img {height:26px}
+  #kingdom .pin span {padding:4px 10px}
+  #kingdom.bazaar section {top:59%; max-height:72%}
+}

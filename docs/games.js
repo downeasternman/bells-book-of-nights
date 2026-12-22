@@ -78,6 +78,7 @@ const Games = (() => {
   function close() {
     stop();
     dialog.close();
+    Kingdom.refresh();
     content.replaceChildren();
     renderScores();
   }
@@ -89,7 +90,7 @@ const Games = (() => {
   dialog.oncancel = e => { e.preventDefault(); close(); };
   function open(title, isQuiz) {
     get("game-title").textContent = title;
-    back.textContent = isQuiz ? "← Back" : "← Shelf";
+    back.textContent = isQuiz ? "← Back" : get("kingdom").open ? "← Plaza" : "← Shelf";
     dialog.classList.toggle("quiz", isQuiz);
     dialog.showModal();
   }
@@ -155,13 +156,15 @@ const Games = (() => {
       content.querySelector(".rush-modes").append(b);
     }
   }
-  launch.onclick = () => {
+  function arena(stickerShop = false) {
     if (parentMode || currentPlayer !== "bell") return;
     stopPlay();
     prefs = load(currentPlayer);
-    menu();
+    if (stickerShop) shop();
+    else menu();
     open("Puzzle Rush", false);
-  };
+  }
+  launch.onclick = () => arena();
   function start(mode) {
     stop();
     const id = generation;
@@ -371,5 +374,24 @@ const Games = (() => {
   pause.onclick = () => setPaused(!paused);
   document.addEventListener("visibilitychange", () => { if (document.hidden) setPaused(true); });
   window.addEventListener("pagehide", () => setPaused(true));
-  return { reset, offerQuiz, renderScores };
+  // Read fresh before each purchase and retain existing Rush fields.
+  function wallet() {
+    return { places: [null, null, null], treasure: null, ...load("bell") };
+  }
+  function collect(id, price, spot) {
+    if (currentPlayer !== "bell" || parentMode || dialog.open) return;
+    const data = wallet();
+    const item = "kingdom-" + id;
+    if (!data.owned.includes(item)) {
+      if (BigInt(data.coins) < price) return false;
+      data.coins = String(BigInt(data.coins) - price);
+      data.owned.push(item);
+    } else if (spot === null) {
+      data.treasure = data.treasure === id ? null : id;
+    }
+    if (spot !== null) data.places[spot] = id;
+    localStorage.setItem(key("bell"), JSON.stringify(data));
+    return true;
+  }
+  return { reset, offerQuiz, renderScores, arena, wallet, collect };
 })();

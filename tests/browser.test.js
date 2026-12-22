@@ -52,6 +52,7 @@ async function setup(t, date = "2026-12-25T12:00:00", landscape = false) {
   const pick = async player => {
     await click('[data-player="' + player + '"]');
     await click("#gift-ok");
+    if (player === "bell") await click(".pin:has-text('Story Portals')");
   };
   const age = label => page.locator("#ages button").filter({hasText:label}).tap();
   const submit = async code => {
@@ -92,6 +93,7 @@ test("Bell opens a shelf, previews, redeems one title and switches to Finn", asy
   await wait("#lock-feedback:has-text('already used')");
   await click("#lock-cancel");
   await page.reload();
+  await click(".pin:has-text('Story Portals')");
   await wait("#ages button");
   assert.deepEqual((await state()).bell.earned, [4]);
   await click(".tile");
@@ -110,6 +112,7 @@ test("Bell opens a shelf, previews, redeems one title and switches to Finn", asy
   await click("#lock-cancel");
   await click("#switch-player");
   await click('[data-player="bell"]');
+  await click(".pin:has-text('Story Portals')");
   await click("#restore");
   assert.equal(await page.locator(".tile").count(), 5);
 });
@@ -146,6 +149,7 @@ test("parent access ends during playback, switching, leaving and reloading witho
   await wait('#parent-toggle[aria-pressed="false"]');
   await enter();
   await page.reload();
+  await click(".pin:has-text('Story Portals')");
   await wait('#parent-toggle[aria-pressed="false"]');
   assert.deepEqual(await state(), start);
 });
@@ -200,6 +204,7 @@ test("a former full unlock retains history while rewards reset only once", async
     localStorage.setItem("bell-nights-continue-bell", "4");
   }, catalog.map(i => i.image));
   await page.goto(base);
+  await click(".pin:has-text('Story Portals')");
   await wait("#badge-list:has-text('First unlock')");
   await wait("#hud-stars:has-text('27 stars')");
   assert.equal((await state()).bell.rank, 2);
@@ -216,6 +221,7 @@ test("a former full unlock retains history while rewards reset only once", async
   });
   await click("#celebrate-ok");
   await page.reload();
+  await click(".pin:has-text('Story Portals')");
   await wait("#ages button");
   await age("5+");
   assert.deepEqual((await state()).bell.earned, [4]);
@@ -576,6 +582,7 @@ test("Story quiz allows retries and one gold star across reloads", async t => {
   await wait("#game:has-text('+1 gold')");
   await click("#game-back");
   await page.reload();
+  await click(".pin:has-text('Story Portals')");
   await click(".tile");
   await click(".story-actions button:has-text('Quiz')");
   await page.getByRole("button",{name:correct,exact:true}).tap();
@@ -654,6 +661,7 @@ test("Cozy play, clock controls, hints, badges and sticker purchases survive rel
   await click('#game button:has-text("Take off")');
   await click('#game button:has-text("Wear")');
   await page.reload();
+  await click(".pin:has-text('Story Portals')");
   await wait('#rush-open:has-text("🏰")');
   assert.equal((await wallet()).coins,"3001000000");
   await click("#rush-open");
@@ -697,3 +705,66 @@ test("Rush Hint translates words in place and the third miss ends competitive pl
     await click("#game-back");
   }
 });
+
+for (const width of [1024,390]) {
+  test("Treasure Kingdom real wallet and reader routes at " + width, async t => {
+    const {page,click,wait,pick} = await setup(t,undefined,true);
+    await page.setViewportSize({width,height:width===1024?768:844});
+    const key = "bell-nights-rush-v1-bell";
+    const wallet = () => page.evaluate(k=>JSON.parse(localStorage.getItem(k)),key);
+    await page.goto(base);
+    await page.evaluate(k=>localStorage.setItem(k,JSON.stringify({
+      sticker:"🐉",owned:["🐉"],coins:"2000000",silver:0,best:{both:12},ko:false
+    })),key);
+    await click('[data-player="bell"]');
+    await click("#gift-ok");
+    await wait("#kingdom[open]");
+    const world = await page.locator(".world").boundingBox();
+    for (let i=0;i<4;i++) {
+      const x=world.x+world.width*(.5+(i%2?1:-1)*(width===390?.26:.2));
+      const y=world.y+world.height*(i<2?.26:.72);
+      assert.equal(await page.evaluate(([x,y])=>Array.from(document.querySelectorAll(".pin")).indexOf(
+        document.elementFromPoint(x,y)?.closest(".pin")),[x,y]),i);
+    }
+    if (process.env.KINGDOM_SHOTS) await page.screenshot({path:"/tmp/kingdom-"+width+".jpg"});
+    await observeRush(page);
+    await click(".pin:has-text('Puzzle Arena')");
+    await click('[data-mode="calm"]');
+    await wait("#answers button:enabled");
+    await page.locator("#answers button").nth(await answerIndex(page)).tap();
+    await wait("#result:has-text('silver')");
+    await click("#game-back");
+    assert.equal((await wallet()).coins,"3000000");
+    await click(".pin:has-text('Treasure Bazaar')");
+    await click(".cards button:has-text('Tiger')");
+    await click(".cards button:has-text('Tiger')");
+    assert.equal((await wallet()).coins,"2000000");
+    await click("#kingdom header button");
+    await wait(".gear");
+    await click(".pin:has-text('My Kingdom')");
+    await click(".tray button");
+    await click(".tray button");
+    assert.equal((await wallet()).coins,"1000000");
+    await page.reload();
+    await wait(".gear");
+    await click(".pin:has-text('My Kingdom')");
+    assert.equal(await page.locator(".slot img").count(),2);
+    const data = await wallet();
+    assert.equal(data.sticker,"🐉");
+    assert.ok(data.owned.includes("🐉"));
+    assert.equal(data.best.both,12);
+    assert.equal(data.ko,false);
+    await click("#kingdom header button");
+    await click(".pin:has-text('Story Portals')");
+    await click(".tile");
+    await wait("#play-story");
+    await click("#back");
+    await click("#plaza-home");
+    await click("#kingdom header button");
+    await pick("finn");
+    assert.equal(await page.isVisible("#kingdom"),false);
+    assert.equal(await page.isVisible("#plaza-home"),false);
+    assert.equal(await page.evaluate(()=>localStorage.getItem("bell-nights-rush-v1-finn")),null);
+    assert.deepEqual(await wallet(),data);
+  });
+}
