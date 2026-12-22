@@ -1,6 +1,7 @@
 // The shelf, reader and player all use the same access rules. Media readiness
 // determines whether to show Play, never whether a child earned a story.
 const BookAccess = (() => {
+  const guestReaders = typeof module !== "undefined" ? require("./guest-readers") : GuestReaders;
   const FINN_BIRTHDAY = "2027-03-05";
   const BELL_BIRTHDAY = "2027-05-14";
   const STATE = "bell-nights-access-v2";
@@ -65,7 +66,7 @@ const BookAccess = (() => {
 
   function shelf(player, rank, age, now = new Date()) {
     if (age === "2+") return "open";
-    if (player === "guest") return age === "3+" ? "open" : "older";
+    if (guestReaders.isGuest(player)) return age === "3+" ? "open" : "older";
     if (player === "finn") {
       if (age !== "3+") return "older";
       return now < new Date(FINN_BIRTHDAY + "T00:00:00") ? FINN_BIRTHDAY : "open";
@@ -86,7 +87,7 @@ const BookAccess = (() => {
   }
 
   function redeem(player, profile, item, hash, codes, now) {
-    if (player === "guest" || !hash) return "wrong";
+    if (guestReaders.isGuest(player) || !hash) return "wrong";
     if (hash === codes.age.parent) return "parent";
     if (!item) return "wrong";
     const gate = status(player, profile, item, now);

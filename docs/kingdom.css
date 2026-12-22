@@ -108,3 +108,15 @@ body:has(#kingdom[open]) { overflow:hidden }
   #kingdom .coin {padding-inline:5px; gap:3px}
   #kingdom .coin img {height:26px}
 }
+
+#picker [hidden] {display:none !important}
+#picker .picker-card {max-height:92dvh; overflow:auto}
+#friend-reader-list {flex-wrap:wrap; justify-content:center; max-height:36dvh; overflow:auto; padding:6px}
+#friend-reader-list .player-card {min-width:96px; max-width:160px; min-height:64px; overflow-wrap:anywhere; flex:1 1 92px}
+#picker .reader-tools {flex-wrap:wrap; justify-content:center; gap:8px; margin-top:16px}
+#picker .reader-tools button {min-height:48px; font-size:clamp(14px,4vw,18px); padding:8px 12px}
+#reader-form {display:grid; gap:8px; margin:12px auto; max-width:340px}
+#reader-form input, #reader-form button {box-sizing:border-box; width:100%; min-height:48px; padding:10px; border-radius:12px; font:inherit}
+#reader-form input {background:#fff; color:#30204b; border:2px solid #ffca51}
+#reader-form-status {font-size:15px; margin:0}
+#reader-local-note {font-size:14px; margin-bottom:0}

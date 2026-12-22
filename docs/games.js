@@ -397,7 +397,11 @@ const Games = (() => {
   function claimGift(code) {
     if (!kingdomPlayer() || parentMode) return { status: "wrong" };
     const data = wallet();
-    const result = ChristmasGift.redeem(currentPlayer, data, code);
+    let result;
+    try {
+      const used = GuestReaders.isGuest(currentPlayer) ? GuestReaders.usedGiftCodes(localStorage) : [];
+      result = ChristmasGift.redeem(currentPlayer, data, code, used);
+    } catch { return {status: "unavailable"}; }
     if (result.status === "success") {
       // Store the credit and the claim marker together: no partial credit or
       // separate 'used' flag if the browser cannot save.

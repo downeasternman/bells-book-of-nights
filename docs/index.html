@@ -6,14 +6,14 @@
   <title>Bell's Book of Nights</title>
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="games.css?v=adaptive1">
-  <link rel="stylesheet" href="kingdom.css?v=christmas1">
+  <link rel="stylesheet" href="kingdom.css?v=readers1">
 </head>
 <body class="theme-day">
   <div id="picker" hidden>
     <div class="picker-card picker-wide">
       <h1>Who is reading?</h1>
-      <p>Pick Bell or Finn.</p>
-      <div class="picker-actions">
+      <p id="reader-intro">Pick Bell or Finn.</p>
+      <div id="family-readers" class="picker-actions">
         <button type="button" class="player-card" data-player="bell">
           <span class="player-face" aria-hidden="true">B</span>
           <span>Bell</span>
@@ -23,6 +23,22 @@
           <span>Finn</span>
         </button>
       </div>
+      <div id="friend-readers" hidden>
+        <div id="friend-reader-list" class="picker-actions"></div>
+        <form id="reader-form" hidden>
+          <label for="reader-name">First name or nickname</label>
+          <input id="reader-name" type="text" maxlength="24" required autocomplete="off" placeholder="Your name">
+          <button type="submit">Start adventure!</button>
+          <button type="button" id="reader-cancel">Cancel</button>
+          <p id="reader-form-status" role="status"></p>
+        </form>
+      </div>
+      <div class="picker-actions reader-tools">
+        <button type="button" id="add-reader">+ Add Reader</button>
+        <button type="button" id="friend-reader-link">Friend Readers</button>
+        <button type="button" id="back-family" hidden>Back to main readers</button>
+      </div>
+      <p id="reader-local-note" hidden>Names and progress stay in this browser. No account needed.</p>
     </div>
   </div>
 
@@ -173,11 +189,12 @@
   <script src="puzzle-generator.js?v=adaptive1"></script>
   <script src="puzzle-rush.js?v=adaptive1"></script>
   <script src="story-quiz.js"></script>
-  <script src="christmas-gift.js"></script>
-  <script src="games.js?v=christmas1"></script>
-  <script src="access.js?v=christmas1"></script>
+  <script src="guest-readers.js"></script>
+  <script src="christmas-gift.js?v=readers1"></script>
+  <script src="games.js?v=readers1"></script>
+  <script src="access.js?v=readers1"></script>
   <script src="read-along.js"></script>
-  <script src="kingdom.js?v=christmas1"></script>
-  <script src="app.js?v=christmas1"></script>
+  <script src="kingdom.js?v=readers1"></script>
+  <script src="app.js?v=readers1"></script>
 </body>
 </html>

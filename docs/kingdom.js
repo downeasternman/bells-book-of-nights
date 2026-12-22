@@ -38,7 +38,7 @@ const Kingdom = (() => {
     else {
       const actions = document.createElement("div");
       actions.className = "map-actions";
-      if (currentPlayer !== "guest") actions.append(button("Switch reader", () => {
+      actions.append(button("Switch reader", () => {
         shelf();
         document.getElementById("switch-player").click();
       }));
@@ -82,8 +82,8 @@ const Kingdom = (() => {
       world.append(b);
     });
     const footer = document.createElement("footer");
-    footer.textContent = currentPlayer === "guest" ? "Welcome, adventurer!" : "Welcome, Bell!";
-    footer.append(button(currentPlayer === "guest" ? "Read stories" : "Books & grown-ups",shelf));
+    footer.textContent = "Welcome, " + (currentPlayer === "guest" ? "adventurer" : PLAYER_NAMES[currentPlayer]) + "!";
+    footer.append(button(GuestReaders.isGuest(currentPlayer) ? "Read stories" : "Books & grown-ups",shelf));
     hub.append(footer);
     if (!hub.open) hub.showModal();
     world.querySelector("button").focus({preventScroll:true});
@@ -166,6 +166,7 @@ const Kingdom = (() => {
       giftStatus.textContent = "🎉 You got " + BigInt(result.credit).toLocaleString("en-US") + " Moon Coins!";
       giftInput.value = "";
     } else if (result.status === "already") giftStatus.textContent = "This gift has already been claimed here.";
+    else if (result.status === "used") giftStatus.textContent = "This card was already claimed by another reader on this browser.";
     else if (result.status === "unavailable") giftStatus.textContent = "Couldn’t save your gift. Please try again.";
     else giftStatus.textContent = "That code doesn’t match this gift. Try again!";
   };
