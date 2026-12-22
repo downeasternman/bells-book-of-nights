@@ -21,8 +21,8 @@ const Games = (() => {
     b.onclick = action;
     return b;
   }
-  const stickers = [["🐉", 1000000n], ["🚀", 1000000000n], ["🏰", 1000000000000n]];
-  const amount = n => BigInt(n).toLocaleString("en-US");
+  const stickers = Adventure.stickers;
+  const amount = Adventure.label;
   function shop() {
     prefs = load(currentPlayer);
     content.innerHTML = '<h3>Choose a shelf sticker</h3><p role="status"></p><div class="rush-modes"></div>';
@@ -152,6 +152,7 @@ const Games = (() => {
     if (currentTheme === "night") content.querySelector("h3").textContent = "☾ Try Cozy Five tonight";
     const hints = { calm: "5 puzzles · No timer · Take your time", clock: "60 seconds", strikes: "3 lives · No timer", both: "60 seconds · 3 lives" };
     for (const [id, name] of Object.entries(modes)) {
+      if (currentTheme === "night" && id !== "calm") continue;
       const b = button(name, () => start(id));
       b.dataset.mode = id;
       const label = document.createElement("small");
@@ -339,8 +340,7 @@ const Games = (() => {
       return;
     }
     const reward = s.combo % 5 ? 1 : 2;
-    const coins = prefs.silver === 0 ? 1000000n : prefs.silver < 4 ? 1000000000n : 1000000000000n;
-    prefs.coins = String(BigInt(prefs.coins) + coins);
+    const coins = Adventure.solve(prefs);
     if (reward === 2) prefs.comboBadge = true;
     Adventure.mark(prefs,todayKey(),"puzzle");
     prefs.silver += reward;
@@ -349,12 +349,22 @@ const Games = (() => {
     save();
     stats();
     for (const option of get("answers").children) option.disabled = true;
-    get("result").textContent = (reward === 2 ? "Five in a row! " : "✓ ") + "+" + reward + " silver ★ · +" + Adventure.label(coins) + " moon coins";
+    const bonus = coins ? " · +" + Adventure.label(coins) + " Moon Coins" : "";
+    get("result").textContent = (reward === 2 ? "Five in a row! " : "✓ ") + "+" + reward + " silver ★" + bonus;
     Kingdom.cheer(b, reward === 2 ? "sparkle" : "pop", get("score"));
+    if (prefs.wins === 1 && s.mode === "calm" && currentTheme !== "night" && !prefs.owned.includes("kingdom-70")) {
+      const build = button("🏰 Build now", goBuild);
+      build.id = "first-build";
+      content.querySelector(".rush-stats").append(build);
+    }
     delay = setTimeout(() => {
       if (s.over) finish();
       else question();
     }, 850);
+  }
+  function goBuild() {
+    close();
+    Kingdom.build();
   }
   function finish() {
     const s = run.state;
@@ -363,6 +373,7 @@ const Games = (() => {
     const title = s.over && s.mode !== "calm" ? "Nice try!" : "Well done!";
     content.querySelector("h3").textContent = title + " · " + s.score + " right";
     content.querySelector("p").textContent = "Best " + (prefs.best[s.mode] || 0) + " · You earned " + s.silver + " silver ★ · " + amount(prefs.coins) + " moon coins saved";
+    if (currentTheme !== "night") content.append(button("🏰 Build & open chests",goBuild));
     content.querySelector(".rush-modes").append(button("Play again", () => start(s.mode)), button("Change mode", menu), button("Sticker shop", shop));
     renderScores();
   }
@@ -412,6 +423,13 @@ const Games = (() => {
     localStorage.setItem(key(currentPlayer), JSON.stringify(data));
     return true;
   }
+  function claimBuilder(stories) {
+    if (!kingdomPlayer() || parentMode || dialog.open) return false;
+    const data = wallet();
+    if (!Adventure.claim(data,stories)) return false;
+    localStorage.setItem(key(currentPlayer), JSON.stringify(data));
+    return true;
+  }
   function toggleStar() {
     if (!kingdomPlayer() || parentMode) return;
     const data = wallet();
@@ -435,5 +453,5 @@ const Games = (() => {
     }
     return result;
   }
-  return { reset, offerQuiz, renderScores, arena, wallet, collect, storyBonus, toggleStar, claimGift };
+  return { claimBuilder, reset, offerQuiz, renderScores, arena, wallet, collect, storyBonus, toggleStar, claimGift };
 })();

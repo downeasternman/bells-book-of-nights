@@ -1,0 +1,10 @@
+{
+  "name": "Bell’s Book of Nights",
+  "short_name": "Bell’s Nights",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#131d49",
+  "theme_color": "#131d49",
+  "icons": [{"src":"./bell.png","sizes":"512x512","type":"image/png"}]
+}
