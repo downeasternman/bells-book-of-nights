@@ -113,6 +113,7 @@ function exitParentMode() {
   if (!parentMode) return;
   setParentMode(false);
   closeLock();
+  document.getElementById("story-prizes")?.remove();
   celebrate.hidden = true;
   showShelf();
 }
@@ -127,6 +128,7 @@ function playSfx(name) {
   audio.play().catch(() => {});
 }
 function burst(kind) {
+  if (currentTheme === "night" || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
   const count = kind === "star" ? 10 : 14;
   for (let i = 0; i < count; i += 1) {
     const spark = document.createElement("span");
@@ -480,6 +482,8 @@ function stopMusic() {
 }
 function stopPlay() {
   Games.reset();
+  document.getElementById("picture-hunt").hidden = true;
+  document.getElementById("side-game").close();
   viewVersion++;
   slideVersion++;
   sentences = [];
@@ -627,6 +631,7 @@ function showShelf() {
   playView.hidden = true;
   storyView.hidden = true;
   shelfView.hidden = false;
+  document.getElementById("little-pals").hidden = currentPlayer !== "finn" || parentMode;
   document.getElementById("plaza-home").hidden = !kingdomPlayer() || parentMode;
   lastStoryItem = null;
   lastStoryData = null;
@@ -821,6 +826,7 @@ function markModeBadge() {
 function awardPlayFinish(item) {
   Games.offerQuiz(item, document.getElementById("play-quiz"));
   const played = finishedSet();
+  const coins = Games.storyBonus(item,"story",!played.has(item.image) && !readSet().has(item.image));
   markModeBadge();
   if (played.has(item.image)) {
     burst("star");
@@ -829,9 +835,34 @@ function awardPlayFinish(item) {
   played.add(item.image);
   saveSet(playerKey("played"), played);
   addStars(3);
-  playSfx("star");
+  if (currentTheme !== "night") playSfx("star");
   burst("star");
-  document.getElementById("celebrate-text").textContent = "3 stars!";
+  const text = document.getElementById("celebrate-text");
+  text.textContent = (currentTheme === "night" ? "Good night! " : "Story complete! ") +
+    "★★★" + (coins ? " · +10 billion Moon Coins" : "");
+  if (kingdomPlayer()) {
+    const extras = document.createElement("div");
+    extras.id = "story-prizes";
+    const cover = new Image();
+    cover.src = item.tile;
+    cover.alt = item.title;
+    extras.append(cover);
+    const action = (label, run) => {
+      const button = document.createElement("button");
+      button.textContent = label;
+      button.onclick = () => {
+        document.getElementById("celebrate-ok").click();
+        run();
+      };
+      extras.append(button);
+    };
+    action("Play quiz",()=>document.getElementById("play-quiz").click());
+    const open = shelfStories().filter(storyUnlocked);
+    const next = open[(open.indexOf(item)+1)%open.length];
+    if (next && next !== item) action("Next story",()=>openStory(next));
+    action("My plaza",()=>{showShelf(); Kingdom.home();});
+    text.after(extras);
+  }
   celebrate.hidden = false;
 }
 
@@ -1121,10 +1152,17 @@ async function openStory(item) {
   readBtn.addEventListener("click", () => {
     const read = readSet();
     if (!read.has(item.image)) {
+      const coins = Games.storyBonus(item,"story",!finishedSet().has(item.image));
+      if (coins) {
+        const note = document.createElement("p");
+        note.setAttribute("role","status");
+        note.textContent = "★ +10 billion Moon Coins · Story jewel saved!";
+        actions.after(note);
+      }
       read.add(item.image);
       saveSet(playerKey("read"), read);
       addStars(1);
-      playSfx("star");
+      if (currentTheme !== "night") playSfx("star");
       burst("star");
       markModeBadge();
     }
@@ -1207,6 +1245,7 @@ document.getElementById("lock-preview").addEventListener("click", () => {
   if (story) openStory(story);
 });
 document.getElementById("celebrate-ok").addEventListener("click", () => {
+  document.getElementById("story-prizes")?.remove();
   celebrate.hidden = true;
 });
 document.getElementById("gift-ok").addEventListener("click", () => {
@@ -1306,12 +1345,15 @@ musicToggle.addEventListener("click", () => {
 playToggle.addEventListener("click", async () => {
   if (playbackFailed) return openPlay(playItem);
   if (!playAudio) return;
+  const hunt = document.getElementById("picture-hunt");
+  hunt.hidden = true;
   if (playAudio.paused) await startPlayAudio();
   else {
     playAudio.pause();
     if (playMusic) playMusic.pause();
     setPlayButton("Play!");
     updateKaraoke();
+    hunt.hidden = parentMode || playSlideIndex < 2;
   }
 });
 restoreBtn.addEventListener("click", () => {

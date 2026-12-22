@@ -21,7 +21,7 @@ async function setup(t, date = "2026-12-25T12:00:00", landscape = false) {
     timezoneId: "America/New_York", hasTouch: true, isMobile: true,
     viewport: landscape ? { width: 1024, height: 768 } : { width: 768, height: 1024 },
   });
-  page.setDefaultTimeout(4500);
+  page.setDefaultTimeout(process.env.BOOK_CHROME_PATH ? 15000 : 4500);
   const errors = [];
   page.on("pageerror", e => errors.push(e.message));
   t.after(async () => {
@@ -700,7 +700,7 @@ test("Rush Hint translates words in place and the third miss ends competitive pl
     for (let i=0;i<4;i++) {
       if (i!==correct) await page.locator("#answers button").nth(i).tap();
     }
-    await wait("#game:has-text('Out of lives')");
+    await wait("#game:has-text('Nice try!')");
     assert.equal(await page.locator("#answers").count(),0);
     await click("#game-back");
   }
@@ -796,6 +796,8 @@ test("Bell's Christmas QR preserves real wallet, purchases and profile; friend c
   assert.deepEqual(await wallet(), original);
   await redeem("bell-1001");
   await wait("#christmas-status:has-text('1,000,000,000,000')");
+  await click(".unwrap");
+  await wait(".unwrap:has-text('North Star')");
   const result = await wallet();
   assert.equal(result.coins,"1000000000025");
   for (const [field,value] of Object.entries(original)) if(field!=="coins") assert.deepEqual(result[field],value);
@@ -810,6 +812,11 @@ test("Bell's Christmas QR preserves real wallet, purchases and profile; friend c
   await redeem("BELL-1001");
   await wait("#christmas-status:has-text('already')");
   assert.deepEqual(await wallet(), result);
+  await click("#christmas-play");
+  await click("footer button:has-text('Album')");
+  await click("#album button:has-text('Wear North Star')");
+  await wait(".north-star");
+  assert.equal((await wallet()).coins,result.coins);
 });
 
 for(const width of [1024,390]) {
@@ -948,7 +955,7 @@ test("named friend readers from QR have independent gifts, purchases, game and s
   await click("#back");
   assert.equal(await page.locator("#hud-name").textContent(),"Ava");
   const original = await wallet(ava);
-  assert.equal(original.coins,"1000000000");
+  assert.equal(original.coins,"11000000000");
   assert.equal(original.christmasGiftCode2026,"GOLD-TIGER");
   assert.equal(original.silver,1);
   assert.equal(original.places[0],70);
@@ -1024,4 +1031,58 @@ test("legacy anonymous Guest survives named readers and family Add Reader keeps 
   assert.deepEqual(await page.evaluate(()=>JSON.parse(localStorage.getItem("bell-nights-access-v2"))),family);
   assert.equal(await page.evaluate(()=>JSON.parse(localStorage.getItem("bell-nights-rush-v1-bell")).coins),"42");
   assert.equal(await page.evaluate(()=>JSON.parse(localStorage.getItem("bell-nights-rush-v1-finn")).coins),"24");
+});
+
+test("Story jewels, quiz and palace islands keep independent progress", async t=>{
+  const {page,click,wait,pick} = await setup(t,undefined,true);
+  const wallet = () => page.evaluate(()=>Games.wallet());
+  await page.goto(base);
+  await pick("bell");
+  await click(".tile");
+  await click(".story-actions button");
+  assert.equal((await wallet()).coins,"10000000000");
+  await click(".story-actions button:has-text('Quiz')");
+  const answer = await page.evaluate(()=>StoryQuiz[lastStoryItem.image][1]);
+  await page.getByRole("button",{name:answer,exact:true}).tap();
+  await click("#game-back");
+  assert.equal((await wallet()).coins,"11000000000");
+  await click("#play-story");
+  await wait("#play-toggle:has-text('Pause')");
+  await page.evaluate(()=>{playAudio.currentTime=playAudio.duration-10});
+  await page.waitForFunction(()=>playSlideIndex>=2);
+  await click("#play-toggle");
+  await click("#picture-hunt");
+  await wait("#side-game[open]");
+  await click("#side-game > button");
+  await page.evaluate(()=>{playAudio.currentTime=playAudio.duration-1});
+  await click("#play-toggle");
+  await click("#story-prizes button:has-text('My plaza')");
+  assert.equal((await wallet()).coins,"11000000000");
+  await click("footer button:has-text('Album')");
+  await wait("#album:has-text('1 of 91')");
+  await click(".jewels button");
+  await wait(".jewel");
+  for (const island of ["Palace","Oasis","Sky"]) {
+    await click(".islands button:has-text('"+island+"')");
+    await click(".tray button");
+  }
+  assert.equal((await wallet()).coins,"10999000000");
+  await page.reload();
+  await click(".pin:has-text('My Kingdom')");
+  for (const island of ["Palace","Oasis","Sky"]) {
+    await click(".islands button:has-text('"+island+"')");
+    await wait(".slot img");
+  }
+});
+
+test("Finn can match a friendly animal without a wallet",async t=>{
+  const {page,click,pick} = await setup(t);
+  await page.goto(base);
+  await pick("finn");
+  await click("#little-pals");
+  const animal = await page.locator("#side-game > img").getAttribute("alt");
+  await click('#side-game div img[alt="'+animal+'"]');
+  await click("#side-game button:has-text('Again')");
+  await click("#side-game button:has-text('Back')");
+  assert.equal(await page.evaluate(()=>localStorage.getItem("bell-nights-rush-v1-finn")),null);
 });

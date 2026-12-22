@@ -8,7 +8,149 @@ const Kingdom = (() => {
   const giftStatus = document.getElementById("christmas-status");
   const treasures = ["Crown","Carpet","Chest","Lamp","Tiger","Falcon","Medal","Camel","Shield"];
   const decorations = ["Dome","Tower","Garden","Fountain","Palm","Lantern","Lion","Gate","Pavilion"];
-  const price = 1000000n;
+  function quiet() {
+    return currentTheme === "night" || matchMedia("(prefers-reduced-motion: reduce)").matches;
+  }
+  function nudge(node) {
+    if (!quiet()) node.animate([{translate:"-4px"},{translate:"4px"},{translate:"0"}],220);
+  }
+  function cheer(node, sound = "sparkle", target) {
+    if (currentTheme !== "night" && sound) playSfx(sound);
+    if (quiet() || !node) return;
+    node.animate([{scale:".87"},{scale:"1.06",translate:"0 -5px"},{scale:"1"}],360);
+    if (!target) return;
+    const a = node.getBoundingClientRect(), b = target.getBoundingClientRect();
+    const coin = art(86);
+    coin.className = "flying-medal";
+    coin.style.left = a.left+a.width/2-20+"px";
+    coin.style.top = a.top+a.height/2-20+"px";
+    target.closest("dialog").append(coin);
+    coin.animate([{transform:"scale(.7)"},{transform:"scale(1.35)",offset:.25},
+      {transform:"translate("+(b.left+b.width/2-a.left-a.width/2)+"px,"+(b.top-a.top-a.height/2)+"px) scale(.5)",opacity:0}],
+      {duration:630,easing:"ease-out"}).onfinish = () => coin.remove();
+  }
+  // Illustrations already belong to the story. Featured tales also carry
+  // a small keepsake, selectable from the album without a purchase.
+  const keepsakes = {
+    5:["🐂","Merchant’s bull"], 11:["🏺","Copper jar"], 15:["🦅","Faithful falcon"],
+    28:["🧲","Mountain magnet"], 71:["🍞","Shared bread"], 177:["💍","Lost jewel"],
+    307:["🐎","Flying horse"], 387:["♞","Chess knight"], 440:["🐋","Island fish"],
+    442:["🥚","Giant egg"], 444:["💎","Valley diamond"], 908:["🔭","Ivory telescope"]
+  };
+  function mountJewel(button, item) {
+    const cover = new Image();
+    cover.src = item.tile;
+    cover.alt = item.title;
+    cover.loading = "lazy";
+    button.append(cover);
+    const token = keepsakes[item.image];
+    if (token) {
+      const charm = document.createElement("span");
+      charm.textContent = token[0];
+      charm.setAttribute("aria-label",token[1]);
+      button.append(charm);
+    }
+  }
+  function discoveries() {
+    const found = new Set([...readSet(),...finishedSet()]);
+    return catalog.filter(item => found.has(item.image) && storyUnlocked(item) && !profile().hidden.includes(item.image));
+  }
+  function album() {
+    const data = scene("bazaar");
+    const books = discoveries();
+    const panel = document.createElement("section");
+    panel.id = "album";
+    panel.innerHTML = '<h2>My collection</h2><p></p><p></p><h3>Today’s adventure</h3><p></p><div class="loot"></div>';
+    const [stats,badges,tasks] = panel.querySelectorAll("p");
+    stats.textContent = loadNum(playerKey("stars")) + " gold ★ · " + data.silver + " silver ★ · " +
+      Adventure.label(data.coins) + " Moon Coins";
+    badges.textContent = [...badgeState(),data.silver && "Starter",data.comboBadge && "Five in a row",
+      data.owned.length && "Collector",data.christmasGift2026 && "🎄 North Star"].filter(Boolean).join(" · ");
+    const day = data.adventure?.day === todayKey() ? data.adventure : {};
+    const done = day.story && day.placed && day.puzzles === 5;
+    tasks.textContent = done ? "✨ You found today’s treasure!" :
+      (day.story ? "✓ " : "")+"Read a story · "+(day.puzzles || 0)+"/5 puzzles · "+(day.placed?"✓ ":"")+"Decorate";
+    const loot = panel.querySelector(".loot");
+    if (done) loot.append(art(82,"Today’s chest"));
+    if (data.christmasGift2026) loot.append(art(86,"Christmas North Star"));
+    for (const item of data.owned) {
+      const id = Number(String(item).split("-")[1]);
+      if (Adventure.price(id)) loot.append(art(id,decorations[id-70] || treasures[id-80]));
+      else loot.append(document.createTextNode(item+" "));
+    }
+    const heading = document.createElement("h3");
+    heading.textContent = "Story jewels · "+books.length+" of "+catalog.length;
+    if (data.christmasGift2026) {
+      const star = button(data.northStar ? "Put away North Star" : "Wear North Star",()=>{
+        Games.toggleStar();
+        home();
+        cheer(hub.querySelector(".bell"));
+      });
+      panel.append(star);
+    }
+    panel.append(heading);
+    const note = document.createElement("p");
+    note.textContent = books.length ? "Tap a jewel to display it in your kingdom." : "Finish a story to find your first jewel.";
+    panel.append(note);
+    const grid = document.createElement("div");
+    grid.className = "jewels";
+    for (const item of books) {
+      const b = button("", () => {
+        localStorage.setItem(playerKey("jewel"),String(item.image));
+        spot = 0;
+        palace("Your story jewel shines above the palace!");
+        cheer(hub.querySelector(".jewel"));
+      },"");
+      mountJewel(b,item);
+      grid.append(b);
+    }
+    panel.append(grid,button("Story Portals",shelf),button("My Kingdom",()=>palace()));
+    hub.append(panel);
+  }
+  const side = document.getElementById("side-game");
+  function matchPictures(images, title, again) {
+    side.replaceChildren();
+    const answer = images[Math.floor(Math.random()*images.length)];
+    const prompt = document.createElement("h2");
+    prompt.textContent = title;
+    const status = document.createElement("p");
+    status.setAttribute("role","status");
+    const row = document.createElement("div");
+    const close = button("Back",()=>side.close());
+    for (const image of PuzzleRush.shuffle(images)) {
+      const b = button("",()=>{
+        if (image !== answer) {
+          status.textContent = "Look again. You can do it!";
+          nudge(b);
+          return;
+        }
+        for (const option of row.children) option.disabled = true;
+        status.textContent = "You found it! ★";
+        cheer(b,"star");
+        if (again) side.append(button("Again!",again));
+      },"");
+      b.append(image);
+      row.append(b);
+    }
+    side.append(close,prompt,answer.cloneNode(),row,status);
+    if (!side.open) side.showModal();
+  }
+  function pals() {
+    if (currentPlayer !== "finn" || parentMode) return;
+    matchPictures([art(84,"Tiger"),art(85,"Falcon"),art(87,"Camel")],"Find my twin!",pals);
+  }
+  document.getElementById("little-pals").onclick = pals;
+  document.getElementById("picture-hunt").onclick = () => {
+    if (!playAudio?.paused || playSlideIndex < 2 || parentMode) return;
+    const images = playSlides.slice(1,playSlideIndex+1).slice(-3).map(slide => {
+      const image = new Image();
+      image.src = slide.src;
+      image.alt = slide.caption;
+      return image;
+    });
+    matchPictures(images,"Find this picture");
+  };
+
   let spot = 0;
 
   function art(id, alt = "") {
@@ -49,20 +191,60 @@ const Kingdom = (() => {
       header.prepend(actions);
     }
     header.querySelector(".coin").prepend(art(82));
-    header.querySelector("strong").textContent = BigInt(data.coins).toLocaleString("en-US");
+    const amount = header.querySelector("strong");
+    amount.textContent = BigInt(data.coins).toLocaleString("en-US");
+    const counter = header.querySelector(".coin");
+    counter.title = "View collection";
+    counter.tabIndex = 0;
+    counter.setAttribute("role","button");
+    counter.onclick = album;
+    counter.onkeydown = event => {
+      if (event.key === "Enter" || event.key === " ") {
+        event.preventDefault();
+        album();
+      }
+    };
     return data;
   }
   function home() {
     if (!kingdomPlayer() || parentMode) return;
     const data = scene("map");
     const world = hub.querySelector(".world");
-    const bell = document.createElement("div");
-    bell.className = "bell";
+    spot = 0;
+    const bell = button("", () => {
+      cheer(bell,"pop");
+      const welcome = hub.querySelector("footer span");
+      const night = currentTheme === "night";
+      const name = PLAYER_NAMES[currentPlayer];
+      const phrase = (night ? "Sweet dreams, " : "Hello, ") + name + "!";
+      welcome.textContent = phrase;
+      // Speak only a fixed greeting. Never send a guest’s name to a voice service.
+      const voice = !night && window.speechSynthesis?.getVoices().find(v=>v.localService && v.lang.startsWith("en"));
+      if (voice && currentPlayer === "bell" && !speechSynthesis.speaking) {
+        const speech = new SpeechSynthesisUtterance("Hello, Bell!");
+        speech.voice = voice;
+        speechSynthesis.speak(speech);
+      }
+    },"bell");
+    bell.setAttribute("aria-label","Say hello");
+
     bell.append(art(2,"Bell"));
     if (treasures[data.treasure - 80]) {
       const gear = art(data.treasure,treasures[data.treasure - 80]);
       gear.className = "gear";
       bell.append(gear);
+      if ([84,85,87].includes(data.treasure)) {
+        gear.onclick = event => {
+          event.stopPropagation();
+          cheer(gear,"pop");
+          hub.querySelector("footer span").textContent = ["Purr!","Chirp!","Hello!","Humm!"][data.treasure-84];
+        };
+      }
+    }
+    if (data.christmasGift2026 && data.northStar) {
+      const star = art(86,"North Star");
+      star.className = "north-star";
+      bell.append(star);
     }
     world.append(bell);
     const destinations = [
@@ -72,8 +254,9 @@ const Kingdom = (() => {
       ["My Kingdom",() => palace(),"#009e9b"]
     ];
     destinations.forEach(([label,action,color],index) => {
-      const b = button("",action,"pin");
+      const b = button("",()=>{ if (!quiet()) playSfx("tap"); action(); },"pin");
       const tag = document.createElement("span");
+      tag.dataset.icon = ["📖","🧩","💎","🏰"][index];
       tag.textContent = label;
       b.append(tag);
       b.style.setProperty("--tone",color);
@@ -82,11 +265,14 @@ const Kingdom = (() => {
       world.append(b);
     });
     const footer = document.createElement("footer");
-    footer.textContent = "Welcome, " + (currentPlayer === "guest" ? "adventurer" : PLAYER_NAMES[currentPlayer]) + "!";
+    const welcome = document.createElement("span");
+    welcome.textContent = (currentTheme === "night" ? "Good night, " : "Welcome, ") +
+      (currentPlayer === "guest" ? "adventurer" : PLAYER_NAMES[currentPlayer]) + "!";
+    footer.append(welcome,button("★ Album",album));
     footer.append(button(GuestReaders.isGuest(currentPlayer) ? "Read stories" : "Books & grown-ups",shelf));
     hub.append(footer);
     if (!hub.open) hub.showModal();
-    world.querySelector("button").focus({preventScroll:true});
+    world.querySelector(".pin").focus({preventScroll:true});
   }
   function shop(message = "Buy a treasure, then equip it in the plaza.") {
     const data = scene("bazaar");
@@ -98,13 +284,15 @@ const Kingdom = (() => {
       const owned = data.owned.includes("kingdom-" + id);
       const active = data.treasure === id;
       const b = button(name, () => {
-        if (!Games.collect(id,price,null)) return shop("Play Puzzle Arena to earn a million!");
+        if (!Games.collect(id,null)) return shop("Earn more by reading or playing!");
         shop(!owned ? "Yours! Tap Equip to take it along." :
           active ? "Saved in your collection." : name + " is with you!");
-        hub.querySelectorAll(".cards button")[i].focus();
+        const chosen = hub.querySelectorAll(".cards button")[i];
+        chosen.focus();
+        cheer(chosen);
       }, active ? "on" : "");
       b.prepend(art(id));
-      b.append(document.createElement("br"),active ? "Take off" : owned ? "Equip" : "Buy · 1 million");
+      b.append(document.createElement("br"),active ? "Take off" : owned ? "Equip" : "Buy · " + Adventure.label(Adventure.price(id)));
       panel.querySelector(".cards").append(b);
     });
     panel.append(button("Sticker shop",() => Games.arena(true)),button("Play & earn",() => Games.arena()));
@@ -113,8 +301,32 @@ const Kingdom = (() => {
   function palace(message) {
     const data = scene("palace");
     const world = hub.querySelector(".world");
+    const books = discoveries();
+    const featured = books.find(item=>item.image === Number(localStorage.getItem(playerKey("jewel")))) || books.at(-1);
+    const island = Math.floor(spot/3);
+    const landscapes = [["Palace",73,76],["Oasis",74,72],["Sky",71,77]];
+    for (const side of [1,2]) {
+      const landmark = art(landscapes[island][side]);
+      landmark.className = "landmark bank-" + side;
+      world.append(landmark);
+    }
+    hub.dataset.island = island;
+    const nav = document.createElement("nav");
+    nav.className = "islands";
+    landscapes.forEach(([label],i)=>{
+      const b = button(label,()=>{spot=i*3; palace();});
+      b.setAttribute("aria-pressed",i===island);
+      nav.append(b);
+    });
+    hub.append(nav);
+    if (featured) {
+      const jewel = button("",album,"jewel");
+      mountJewel(jewel,featured);
+      hub.querySelector(".world").append(jewel);
+    }
     // Centers of the three gold pads, in the original artwork.
-    [[-15,47],[0,52],[14,46]].forEach(([offset,top],i) => {
+    [[-15,47],[0,52],[14,46]].forEach(([offset,top],position) => {
+      const i = island*3+position;
       const b = button("",() => { spot = i; palace(); }, "slot" + (spot === i ? " selected" : ""));
       b.style.setProperty("--offset",offset);
       b.style.top = top + "%";
@@ -132,19 +344,21 @@ const Kingdom = (() => {
     const tray = document.createElement("section");
     tray.className = "tray";
     tray.innerHTML = '<span role="status"></span><div></div>';
-    tray.querySelector("span").textContent = message || "Spot " + (spot+1) + " · Buy & place for 1 million each";
+    tray.querySelector("span").textContent = message || "Spot " + (spot+1) + " · Choose a spot, then a decoration";
     decorations.forEach((name,i) => {
       const id = 70+i;
       const owned = data.owned.includes("kingdom-" + id);
       const b = button("",() => {
-        if (!Games.collect(id,price,spot)) return palace("Earn a million in Puzzle Arena first!");
-        spot = (spot+1)%3;
+        if (!Games.collect(id,spot)) return palace("Read or play to earn more coins!");
+        const placed = spot%3;
+        spot = island*3 + (spot+1)%3;
         palace();
+        cheer(hub.querySelectorAll(".slot")[placed]);
         hub.querySelectorAll(".tray button")[i].focus({preventScroll:true});
       },"");
       b.append(art(id,name));
-      b.setAttribute("aria-label",name + (owned ? " · Place" : " · Buy and place for one million"));
-      b.append(owned ? "Place" : "Buy");
+      b.setAttribute("aria-label",name + (owned ? " · Place" : " · Buy and place for " + Adventure.label(Adventure.price(id))));
+      b.append(owned ? "Place" : Adventure.label(Adventure.price(id)).replace(" million","M").replace(" billion","B").replace(" trillion","T"));
       tray.querySelector("div").append(b);
     });
     hub.append(tray);
@@ -153,6 +367,7 @@ const Kingdom = (() => {
     if (!kingdomPlayer() || parentMode || giftDialog.open) return;
     const amount = currentPlayer === "bell" ? "1 trillion" : "1 billion";
     document.getElementById("christmas-promise").textContent = "Your gift is " + amount + " Moon Coins!";
+    giftDialog.querySelector(".unwrap")?.remove();
     giftInput.value = "";
     giftStatus.textContent = Games.wallet().christmasGift2026 ? "This gift has already been claimed here." : "";
     giftDialog.showModal();
@@ -165,6 +380,13 @@ const Kingdom = (() => {
     if (result.status === "success") {
       giftStatus.textContent = "🎉 You got " + BigInt(result.credit).toLocaleString("en-US") + " Moon Coins!";
       giftInput.value = "";
+      const parcel = button("🎁 Unwrap your star", () => {
+        parcel.replaceChildren(art(86,"Christmas North Star")," North Star · saved in your album");
+        parcel.disabled = true;
+        cheer(parcel,"gift");
+      },"unwrap");
+      giftForm.after(parcel);
+      parcel.focus();
     } else if (result.status === "already") giftStatus.textContent = "This gift has already been claimed here.";
     else if (result.status === "used") giftStatus.textContent = "This card was already claimed by another reader on this browser.";
     else if (result.status === "unavailable") giftStatus.textContent = "Couldn’t save your gift. Please try again.";
@@ -178,5 +400,5 @@ const Kingdom = (() => {
     if (hub.className === "map") shelf();
     else home();
   };
-  return {home, openGift, refresh() { if (hub.open) home(); }};
+  return {home, openGift, cheer, nudge, refresh() { if (hub.open) home(); }};
 })();

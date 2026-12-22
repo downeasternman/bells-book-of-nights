@@ -40,6 +40,7 @@ const Games = (() => {
         save();
         renderScores();
         shop();
+        Kingdom.cheer(content.querySelector("h3"), "sparkle");
       });
       b.disabled = !owned && BigInt(prefs.coins) < price;
       content.querySelector(".rush-modes").append(b);
@@ -124,9 +125,10 @@ const Games = (() => {
             won.add(item.image);
             saveSet(quizKey, won);
             addStars(1);
-            playSfx("star");
+            storyBonus(item,"quiz");
+            Kingdom.cheer(b,"star");
             trigger.textContent = "Quiz ✓";
-            status.textContent = "✓ Correct! +1 gold star";
+            status.textContent = "✓ Correct! +1 gold star · +1 billion Moon Coins";
           }
           content.append(button("Done", close));
         });
@@ -147,6 +149,7 @@ const Games = (() => {
       line.textContent = badges.join("  ·  ");
       content.append(line);
     }
+    if (currentTheme === "night") content.querySelector("h3").textContent = "☾ Try Cozy Five tonight";
     const hints = { calm: "5 puzzles · No timer · Take your time", clock: "60 seconds", strikes: "3 lives · No timer", both: "60 seconds · 3 lives" };
     for (const [id, name] of Object.entries(modes)) {
       const b = button(name, () => start(id));
@@ -324,6 +327,7 @@ const Games = (() => {
     if (s.q.type === "order" && result !== "wrong") b.dataset.step = s.step;
     if (result === "step") { save(); return; }
     if (result === "wrong") {
+      Kingdom.nudge(b);
       if (s.over) return finish();
       const correct = s.q.type === "order" ? s.q.answer[s.step] : s.q.answer;
       // Later pictures must still be selectable after the current step.
@@ -338,13 +342,15 @@ const Games = (() => {
     const coins = prefs.silver === 0 ? 1000000n : prefs.silver < 4 ? 1000000000n : 1000000000000n;
     prefs.coins = String(BigInt(prefs.coins) + coins);
     if (reward === 2) prefs.comboBadge = true;
+    Adventure.mark(prefs,todayKey(),"puzzle");
     prefs.silver += reward;
     const modeScore = s.mode === "calm" ? s.score - (s.goal - 5) : s.score;
     prefs.best[s.mode] = Math.max(modeScore, prefs.best[s.mode] || 0);
     save();
     stats();
     for (const option of get("answers").children) option.disabled = true;
-    get("result").textContent = "✓ +" + reward + " silver ★ · +" + amount(coins) + " moon coins";
+    get("result").textContent = (reward === 2 ? "Five in a row! " : "✓ ") + "+" + reward + " silver ★ · +" + Adventure.label(coins) + " moon coins";
+    Kingdom.cheer(b, reward === 2 ? "sparkle" : "pop", get("score"));
     delay = setTimeout(() => {
       if (s.over) finish();
       else question();
@@ -354,9 +360,9 @@ const Games = (() => {
     const s = run.state;
     stop();
     content.innerHTML = '<h3></h3><p></p><div class="rush-modes"></div>';
-    const title = s.lives === 0 ? "Out of lives" : s.ms === 0 ? "Time’s up" : "Well done!";
+    const title = s.over && s.mode !== "calm" ? "Nice try!" : "Well done!";
     content.querySelector("h3").textContent = title + " · " + s.score + " right";
-    content.querySelector("p").textContent = "You earned " + s.silver + " silver ★ · " + amount(prefs.coins) + " moon coins saved";
+    content.querySelector("p").textContent = "Best " + (prefs.best[s.mode] || 0) + " · You earned " + s.silver + " silver ★ · " + amount(prefs.coins) + " moon coins saved";
     content.querySelector(".rush-modes").append(button("Play again", () => start(s.mode)), button("Change mode", menu), button("Sticker shop", shop));
     renderScores();
   }
@@ -379,7 +385,16 @@ const Games = (() => {
   function wallet() {
     return { places: [null, null, null], treasure: null, ...load(currentPlayer) };
   }
-  function collect(id, price, spot) {
+  function storyBonus(item, event, first = true) {
+    if (!kingdomPlayer() || parentMode || !storyUnlocked(item)) return 0n;
+    const data = wallet();
+    const coins = Adventure.credit(data,event,item.image,todayKey(),first);
+    localStorage.setItem(key(currentPlayer), JSON.stringify(data));
+    return coins;
+  }
+  function collect(id, spot) {
+    const price = Adventure.price(id);
+    if (!price) return false;
     if (!kingdomPlayer() || parentMode || dialog.open) return;
     const data = wallet();
     const item = "kingdom-" + id;
@@ -390,9 +405,19 @@ const Games = (() => {
     } else if (spot === null) {
       data.treasure = data.treasure === id ? null : id;
     }
-    if (spot !== null) data.places[spot] = id;
+    if (spot !== null) {
+      data.places[spot] = id;
+      Adventure.mark(data,todayKey(),"placed");
+    }
     localStorage.setItem(key(currentPlayer), JSON.stringify(data));
     return true;
+  }
+  function toggleStar() {
+    if (!kingdomPlayer() || parentMode) return;
+    const data = wallet();
+    if (!data.christmasGift2026) return;
+    data.northStar = !data.northStar;
+    localStorage.setItem(key(currentPlayer), JSON.stringify(data));
   }
   function claimGift(code) {
     if (!kingdomPlayer() || parentMode) return { status: "wrong" };
@@ -410,5 +435,5 @@ const Games = (() => {
     }
     return result;
   }
-  return { reset, offerQuiz, renderScores, arena, wallet, collect, claimGift };
+  return { reset, offerQuiz, renderScores, arena, wallet, collect, storyBonus, toggleStar, claimGift };
 })();

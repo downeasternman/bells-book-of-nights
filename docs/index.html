@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Bell's Book of Nights</title>
   <link rel="stylesheet" href="styles.css">
-  <link rel="stylesheet" href="games.css?v=adaptive1">
-  <link rel="stylesheet" href="kingdom.css?v=readers1">
+  <link rel="stylesheet" href="games.css?v=world2">
+  <link rel="stylesheet" href="kingdom.css?v=world2">
 </head>
 <body class="theme-day">
   <div id="picker" hidden>
@@ -76,6 +76,7 @@
         <button type="button" id="hud-theme">Day</button>
       </header>
       <main id="shelf-view">
+        <button id="little-pals" hidden>🐯 Animal friends</button>
         <button id="plaza-home" hidden>✦ Treasure Kingdom</button>
         <div id="shelf-status" aria-live="polite"></div>
         <p id="rush-help" hidden>For caregivers · In Beat the Clock or Extreme, tap the seconds to pause. Choose Resume to restart the clock or No clock to keep this puzzle and play without time or life limits. Cozy Five starts untimed.</p>
@@ -98,6 +99,7 @@
           <button type="button" id="parent-exit" hidden>Exit parent mode</button>
         </div>
         <div id="play-stage">
+          <button id="picture-hunt" hidden>Find a picture</button>
           <img id="play-scene-img" alt="">
           <img id="play-scene-next" alt="" hidden>
         </div>
@@ -164,6 +166,7 @@
     </div>
   </div>
 
+  <dialog id="side-game" aria-label="Picture games"></dialog>
   <dialog id="kingdom" aria-label="Treasure Kingdom"></dialog>
   <dialog id="christmas-gift" aria-labelledby="christmas-title">
     <h2 id="christmas-title">🎁 Merry Christmas!</h2>
@@ -191,10 +194,11 @@
   <script src="story-quiz.js"></script>
   <script src="guest-readers.js"></script>
   <script src="christmas-gift.js?v=readers1"></script>
-  <script src="games.js?v=readers1"></script>
+  <script src="adventure.js"></script>
+  <script src="games.js?v=world2"></script>
   <script src="access.js?v=readers1"></script>
   <script src="read-along.js"></script>
-  <script src="kingdom.js?v=readers1"></script>
-  <script src="app.js?v=readers1"></script>
+  <script src="kingdom.js?v=world2"></script>
+  <script src="app.js?v=world2"></script>
 </body>
 </html>

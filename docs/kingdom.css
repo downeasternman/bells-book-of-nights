@@ -21,7 +21,7 @@ body:has(#kingdom[open]) { overflow:hidden }
 }
 #kingdom footer { inset:auto 0 0; background:linear-gradient(transparent,#081342bd) }
 #kingdom header button, #kingdom footer button { pointer-events:auto }
-#kingdom .coin {display:flex; gap:6px; align-items:center; font-size:.83em; padding:5px 12px}
+#kingdom .coin {pointer-events:auto; cursor:pointer; display:flex; gap:6px; align-items:center; font-size:.83em; padding:5px 12px}
 #kingdom .coin img {height:38px}
 #kingdom small {display:block; color:#ffe38b; text-transform:uppercase; letter-spacing:1px}
 #kingdom .pin, #kingdom .slot { position:absolute; transform:translate(-50%,-50%); padding:0 }
@@ -120,3 +120,68 @@ body:has(#kingdom[open]) { overflow:hidden }
 #reader-form input {background:#fff; color:#30204b; border:2px solid #ffca51}
 #reader-form-status {font-size:15px; margin:0}
 #reader-local-note {font-size:14px; margin-bottom:0}
+
+/* Keep the artwork itself tappable, including the companion. */
+#kingdom button.bell { pointer-events:auto; padding:0; z-index:1 }
+#kingdom .pin span::before {content:attr(data-icon); margin-right:.3em}
+#kingdom .pin:active span, #kingdom .pill:active {scale:.94}
+.flying-medal {position:fixed; width:40px; pointer-events:none; z-index:99}
+#kingdom .islands {position:absolute; top:14%; width:100%; display:flex; justify-content:center; gap:6px}
+#kingdom .islands [aria-pressed=true] {background:#ffdb67; color:#352044}
+#kingdom[data-island="1"].palace .world {background:linear-gradient(#00978e30,#36d76020),url(kingdom/6.webp) center/100% 100%}
+#kingdom[data-island="2"].palace .world {background:linear-gradient(#7d51ef77,#fd7cb22c),url(kingdom/6.webp) center/100% 100%}
+#kingdom .jewel {position:absolute; top:26%; left:50%; transform:translateX(-50%); padding:0}
+#kingdom .jewel img, #album .jewels img {width:clamp(52px,7vw,86px); aspect-ratio:1; object-fit:cover; border-radius:50%; border:4px solid gold; box-shadow:0 2px 5px #392045}
+#album .loot img, #christmas-gift .unwrap img {height:64px; vertical-align:middle}
+#album h3 {margin:.5em}
+#kingdom .tray div button {font-size:clamp(11px,1.5vw,14px)}
+#side-game, #little-pals, #picture-hunt, #story-prizes button, #side-game button {
+  padding:10px; font:inherit; font-weight:800; background:#ffdb67; color:#352044;
+  min-height:48px; border:3px solid #352044; border-radius:18px; cursor:pointer
+}
+#side-game {background:#fff4db; text-align:center; max-width:94vw; cursor:default}
+#side-game::backdrop {background:#161236ce}
+#side-game img {width:min(21vw,170px); height:min(22vh,160px); object-fit:contain; display:block; margin:auto}
+#side-game button {padding:6px; margin:3px}
+#side-game > img {margin:10px auto}
+#picture-hunt {position:absolute; right:8px; bottom:8px; z-index:3}
+#story-prizes img {display:block; margin:10px auto; max-height:22vh; border-radius:14px}
+#story-prizes button {margin:4px}
+#celebrate .picker-card {max-height:93dvh; overflow:auto}
+.theme-night #kingdom .world {box-shadow:inset 0 0 12vw #201446bb}
+.theme-night #kingdom .world::before {content:"";position:absolute;inset:0;background:#1a14564d;pointer-events:none}
+.theme-night #kingdom .bell, .theme-night #celebrate * {animation:none}
+@media(max-width:580px) {
+  #kingdom .pin span {font-size:clamp(11px,3.4vw,15px)}
+  #kingdom .pin span::before {display:block}
+  #kingdom .islands {top:11%}
+  #kingdom .tray div {gap:5px}
+  #kingdom .tray button {padding:2px}
+  #kingdom footer {bottom:0; gap:6px}
+  #kingdom footer span {font-size:13px}
+  #kingdom.palace .world {background-size:130% 100%!important}
+}
+@media(max-height:520px) {
+  #kingdom .islands {top:2%}
+  #kingdom footer {display:flex; justify-content:center; padding:0; background:none}
+  #kingdom footer span, #kingdom footer button:last-child {display:none}
+}
+@media(prefers-reduced-motion:reduce) {
+  #kingdom *, #celebrate *, #game * {animation:none!important;transition:none!important}
+}
+#kingdom .jewels button {position:relative; margin:4px}
+#kingdom .jewel span, #kingdom .jewels span {position:absolute; bottom:0; right:0; background:#fff5bc; border-radius:50%; padding:2px}
+#kingdom .north-star {position:absolute; width:36%; top:-15%; left:32%; filter:drop-shadow(0 0 8px gold)}
+#kingdom .landmark {position:absolute; width:10%; height:18%; top:33%; object-fit:contain; pointer-events:none}
+#kingdom .bank-1 {left:6%}
+#kingdom .bank-2 {right:6%}
+#kingdom .islands {z-index:1}
+#kingdom .coin:focus-visible {outline:4px solid gold}
+#christmas-gift .unwrap {margin:6px; background:#a51e44; color:white; font-size:1.1em}
+#christmas-gift .unwrap:disabled {background:#ffdf74;color:#422357}
+@media(max-width:420px) {
+  #kingdom .coin {font-size:11px}
+  #kingdom .coin strong {overflow-wrap:anywhere}
+  #kingdom .map-actions {flex-shrink:0}
+  #kingdom .cards button {padding:4px 2px}
+}
