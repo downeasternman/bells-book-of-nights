@@ -171,7 +171,6 @@ body.theme-night #hud {
 #back,
 #theme-toggle,
 #hud-theme,
-#locked-toggle,
 #featured,
 .story-actions button {
   border: 4px solid var(--outline);
@@ -190,7 +189,6 @@ body.theme-night #hud {
 #back:active,
 #theme-toggle:active,
 #hud-theme:active,
-#locked-toggle:active,
 #featured:active,
 .story-actions button:active,
 button:active {
@@ -274,25 +272,13 @@ button:active {
   border: 3px solid var(--outline);
 }
 
-#featured[hidden],
-#locked-toggle[hidden],
-#locked-shelf[hidden] { display: none; }
+#featured[hidden] { display: none; }
 
-#locked-toggle {
-  width: 100%;
-  margin-top: 18px;
-  background: #e8e0ff;
-  color: #2a1848;
-}
-
-#shelf,
-#locked-shelf {
+#shelf {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
   gap: 16px;
 }
-
-#locked-shelf { margin-top: 16px; }
 
 .tile {
   position: relative;

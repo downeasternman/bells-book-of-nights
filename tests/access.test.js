@@ -136,3 +136,23 @@ test("a retry after interruption reuses the original backup, malformed data neve
   assert.throws(() => access.migrate(storage));
   assert.equal(storage.getItem(key), "{");
 });
+
+test("rolling back reads the original access keys and returning preserves new rewards", () => {
+  const legacy = {
+    "bell-nights-unlock-bell": "3", "bell-nights-unlock-finn": "2",
+    "bell-nights-trash": "[5]", "bell-nights-unlocked": "[5,10]",
+  };
+  const storage = memory(legacy);
+  access.migrate(storage);
+  access.update(storage, "bell", child => {
+    child.rank = 5;
+    child.earned.push(4);
+    child.hidden = [];
+  });
+  for (const [k, v] of Object.entries(legacy)) assert.equal(storage.getItem(k), v);
+  storage.setItem("bell-nights-unlocked", "[5,10,11]");
+  storage.setItem("bell-nights-stars-bell", "13");
+  assert.deepEqual(access.migrate(storage).bell.earned, [4]);
+  assert.equal(storage.getItem("bell-nights-stars-bell"), "13");
+  assert.deepEqual(JSON.parse(storage.getItem(backup)), legacy);
+});

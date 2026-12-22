@@ -50,7 +50,6 @@ let playSlides = [];
 let playAudio = null;
 let playMusic = null;
 let playRaf = null;
-let playWordIndex = -1;
 let playSlideIndex = -1;
 let currentPlayer = "";
 let musicOn = true;
@@ -186,9 +185,6 @@ function setShelfStatus(lines) {
     shelfStatus.appendChild(p);
   }
 }
-function setLockPlain(html) {
-  lockMessage.innerHTML = `<p class="lock-plain">${html}</p>`;
-}
 function remainingMs(isoDate) {
   return new Date(isoDate + "T00:00:00") - new Date();
 }
@@ -247,11 +243,15 @@ function refreshLock() {
   if (lockMessage.querySelector(".countdown-tiles")) {
     countdownTimer = setInterval(() => {
       lockMessage.innerHTML = gateMessage(pendingStory);
-      if (!lockMessage.querySelector(".countdown-tiles")) refreshLock();
+      if (!lockMessage.querySelector(".countdown-tiles")) {
+        lockFeedback.textContent = "";
+        refreshBirthday();
+      }
     }, 100);
   }
 }
 function closeLock() {
+  if (lock.hidden) return;
   stopCountdown();
   lockVersion++;
   pendingStory = null;
@@ -279,10 +279,10 @@ function scheduleBirthday() {
   clearTimeout(birthdayTimer);
   const date = currentPlayer === "bell" ? BookAccess.BELL_BIRTHDAY : BookAccess.FINN_BIRTHDAY;
   const ms = remainingMs(date);
-  if (ms > 0) birthdayTimer = setTimeout(refreshBirthday, Math.min(ms, 86400000));
+  if (ms > 0) birthdayTimer = setTimeout(ms > 86400000 ? scheduleBirthday : refreshBirthday, Math.min(ms, 86400000));
 }
 function refreshBirthday() {
-  if (!currentPlayer || !profiles || !picker.hidden) return;
+  if (!currentPlayer || !profiles || !catalog.length || !picker.hidden) return;
   scheduleBirthday();
   if (!shelfView.hidden) showShelf();
   else {
@@ -352,7 +352,6 @@ function badgeState() {
 function renderHud() {
   const name = PLAYER_NAMES[currentPlayer] || "Bell";
   const stars = starsFor(currentPlayer || "bell");
-  const collected = finishedSet().size + readSet().size;
   document.getElementById("hud-name").textContent = name;
   document.getElementById("hud-stars").textContent = `${stars} ${stars === 1 ? "star" : "stars"}`;
   document.getElementById("hud-collected").textContent = `${finishedSet().size} stories`;
@@ -361,7 +360,6 @@ function renderHud() {
   document.getElementById("hud-face").classList.toggle("finn-face", currentPlayer === "finn");
   const fill = Math.min(100, Math.max(stars > 0 ? 12 : 0, (stars / 10) * 100));
   document.getElementById("hud-star-fill").style.width = `${fill}%`;
-  void collected;
 }
 function renderLeaderboard() {
   const list = document.getElementById("leaderboard-list");
@@ -472,23 +470,23 @@ function stopPlay() {
     playAudio = null;
   }
   stopMusic();
-  playWordIndex = -1;
   playSlideIndex = -1;
   document.body.classList.remove("play-open");
 }
 
 function showPicker() {
+  document.getElementById("app").inert = true;
   picker.hidden = false;
 }
 function choosePlayer(player) {
   currentPlayer = player;
   localStorage.setItem(PLAYER_KEY, player);
   picker.hidden = true;
+  document.getElementById("app").inert = false;
   scheduleBirthday();
   currentAge = "2+";
   document.getElementById("welcome").textContent = `${PLAYER_NAMES[player]}, pick a story!`;
   playSfx("tap");
-  renderLeaderboard();
   showShelf();
   maybeDailyGift();
 }
@@ -681,7 +679,9 @@ function showSlide(index) {
   next.classList.remove("fade-in");
   void next.offsetWidth;
   next.classList.add("fade-in");
+  const version = viewVersion;
   window.setTimeout(() => {
+    if (viewVersion !== version || index !== playSlideIndex) return;
     current.src = slide.src;
     next.hidden = true;
     next.classList.remove("fade-in");
@@ -764,14 +764,15 @@ function awardPlayFinish(item) {
 async function startPlayAudio() {
   if (!playAudio) return;
   if (playAudio.ended) playAudio.currentTime = 0;
+  const audio = playAudio;
   try {
-    const audio = playAudio;
     await audio.play();
     if (audio !== playAudio || audio.paused) return;
     startMusic();
     setPlayButton("Pause!");
     if (playRaf === null) playRaf = requestAnimationFrame(playLoop);
   } catch {
+    if (audio !== playAudio) return;
     const errorEl = document.getElementById("play-error");
     errorEl.hidden = false;
     errorEl.textContent = "Tap Play! to hear the story.";
@@ -785,6 +786,9 @@ async function openPlay(item) {
   errorEl.textContent = "";
   stopPlay();
   const version = viewVersion;
+  document.getElementById("caption-line").replaceChildren();
+  document.getElementById("play-scene-img").src = item.tile;
+  document.getElementById("play-scene-next").hidden = true;
   playItem = item;
   document.body.classList.add("play-open");
   shelfView.hidden = true;
@@ -1175,7 +1179,6 @@ async function initialise() {
     setShelfStatus("The stories need a moment. Reload to try again.");
     return;
   }
-  document.getElementById("app").inert = false;
   if (!currentPlayer) showPicker();
   else choosePlayer(currentPlayer);
 }
