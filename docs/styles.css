@@ -200,6 +200,8 @@ button:active {
 
 #ages button,
 #switch-player,
+#parent-toggle,
+#parent-exit,
 #theme-toggle,
 #hud-theme {
   background: var(--button);
@@ -442,7 +444,15 @@ body.play-open.theme-night #play-view:not([hidden]) {
 }
 
 #back,
-#play-back { margin-bottom: 18px; }
+.play-nav { margin-bottom: 18px; }
+
+.play-nav { display: flex; gap: 12px; }
+#play-back { flex: 1; }
+#parent-toggle[aria-pressed="true"], #parent-exit { background: #94f6c7; }
+#lock { overflow-y: auto; }
+#lock-feedback { margin: 8px 0; font-weight: 800; color: #85245a; }
+#lock-feedback:empty { margin: 0; }
+#lock-message { overflow-wrap: anywhere; }
 
 #play-story,
 #play-toggle,

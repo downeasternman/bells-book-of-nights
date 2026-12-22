@@ -1,15 +1,7 @@
 const AGES = ["2+", "3+", "5+", "6+"];
-const AGE_RANK = { "2+": 2, "3+": 3, "5+": 5, "6+": 6 };
-const UNLOCK_KEY = "bell-nights-unlock";
-const STORY_UNLOCK_KEY = "bell-nights-unlocked";
-const BELL_CODE_AGES = new Set(["3+", "5+", "6+"]);
 const PLAYER_KEY = "bell-nights-player";
-const TRASH_KEY = "bell-nights-trash";
 const MUSIC_KEY = "bell-nights-music";
 const THEME_KEY = "bell-nights-theme";
-const MARCH_OPEN = "2027-03-05";
-const MAY_OPEN = "2027-05-14";
-const YOUNG_OPEN = new Set([5, 148, 149, 151, 908, 10, 12, 143, 256, 343, 344, 676, 745, 754, 825, 893, 904]);
 const PLAYERS = ["bell", "finn"];
 const PLAYER_NAMES = { bell: "Bell", finn: "Finn" };
 
@@ -18,8 +10,9 @@ const shelfView = document.getElementById("shelf-view");
 const storyView = document.getElementById("story-view");
 const playView = document.getElementById("play-view");
 const shelf = document.getElementById("shelf");
-const lockedShelf = document.getElementById("locked-shelf");
-const lockedToggle = document.getElementById("locked-toggle");
+const parentToggle = document.getElementById("parent-toggle");
+const parentExit = document.getElementById("parent-exit");
+const lockFeedback = document.getElementById("lock-feedback");
 const featuredBtn = document.getElementById("featured");
 const shelfStatus = document.getElementById("shelf-status");
 const agesNav = document.getElementById("ages");
@@ -41,12 +34,14 @@ const fx = document.getElementById("fx");
 let catalog = [];
 let unlockHashes = { age: {}, stories: {} };
 let currentAge = "2+";
-let pendingAge = null;
+let profiles;
+let parentMode = false;
+let viewVersion = 0;
+let lockVersion = 0;
+let birthdayTimer;
 let pendingStory = null;
 let pendingHide = null;
-let openImage = null;
 let countdownTimer = null;
-let countdownKind = null;
 let lastStoryItem = null;
 let lastStoryData = null;
 let playItem = null;
@@ -57,10 +52,9 @@ let playMusic = null;
 let playRaf = null;
 let playWordIndex = -1;
 let playSlideIndex = -1;
-let currentPlayer = localStorage.getItem(PLAYER_KEY) || "";
-let musicOn = localStorage.getItem(MUSIC_KEY) !== "off";
+let currentPlayer = "";
+let musicOn = true;
 let currentTheme = "day";
-let lockedOpen = false;
 
 function playerKey(kind) {
   return `bell-nights-${kind}-${currentPlayer || "bell"}`;
@@ -76,69 +70,33 @@ function loadNum(key) {
   const value = Number(localStorage.getItem(key) || "0");
   return Number.isFinite(value) ? value : 0;
 }
-function unlockStorageKey(player) {
-  return `${UNLOCK_KEY}-${player || currentPlayer || "bell"}`;
+function profile() {
+  return profiles[currentPlayer];
 }
-function unlockedRank() {
-  const saved = Number(localStorage.getItem(unlockStorageKey()) || "2");
-  return Number.isFinite(saved) ? saved : 2;
-}
-function setUnlockedRank(rank, player) {
-  localStorage.setItem(unlockStorageKey(player), String(rank));
-}
-function waitDate(age) {
-  if (age === "6+") return MAY_OPEN;
-  if (age === "3+" || age === "5+") return MARCH_OPEN;
-  return null;
-}
-function unlockedStories() {
-  return loadSet(STORY_UNLOCK_KEY);
-}
-function ageDate(age) {
-  if (age === "3+") return MARCH_OPEN;
-  if (age === "6+") return MAY_OPEN;
-  return null;
-}
-function dateReady(age) {
-  const iso = ageDate(age);
-  return !iso || new Date() >= new Date(iso + "T00:00:00");
+function saveProfile(change) {
+  profiles = BookAccess.update(localStorage, currentPlayer, change);
 }
 function ageUnlocked(age) {
-  if (age === "2+") return true;
-  if (age === "6+") return unlockedRank() >= AGE_RANK["6+"];
-  if (AGE_RANK[age] <= unlockedRank()) return true;
-  if (age === "3+" && dateReady("3+")) return true;
-  return false;
-}
-function slidesComplete(item) {
-  return Boolean(item.slides);
+  return parentMode || BookAccess.shelf(currentPlayer, profile().rank, age) === "open";
 }
 function hasVoice(item) {
   return Boolean(item.audio && item.timings);
 }
-function hasRewardCode(item) {
-  return Boolean(unlockHashes.stories[String(item.image)]);
-}
-function fivePlusOpen() {
-  return unlockedRank() >= AGE_RANK["5+"];
-}
-function ageBrowsable(age) {
-  return true;
-}
 function storyUnlocked(item) {
-  if (!ageUnlocked(item.age)) return false;
-  if (hasVoice(item) && !hasRewardCode(item)) return true;
-  if (slidesComplete(item) && fivePlusOpen()) return true;
-  if (YOUNG_OPEN.has(item.image)) return true;
-  return unlockedStories().has(item.image);
+  return parentMode || BookAccess.status(currentPlayer, profile(), item) === "open";
 }
-function unlockReadyStories() {
-  const unlocked = unlockedStories();
-  for (const item of catalog) {
-    if (slidesComplete(item) && fivePlusOpen()) unlocked.add(item.image);
-    if (hasVoice(item) && !hasRewardCode(item) && ageUnlocked(item.age)) unlocked.add(item.image);
-  }
-  saveSet(STORY_UNLOCK_KEY, unlocked);
+function setParentMode(active) {
+  parentMode = active;
+  parentToggle.textContent = active ? "Exit parent mode" : "Parent mode";
+  parentToggle.setAttribute("aria-pressed", String(active));
+  parentExit.hidden = !active;
+}
+function exitParentMode() {
+  if (!parentMode) return;
+  setParentMode(false);
+  closeLock();
+  celebrate.hidden = true;
+  showShelf();
 }
 async function sha256(text) {
   const data = new TextEncoder().encode(text);
@@ -246,9 +204,10 @@ function countdownParts(isoDate) {
     tenth: tenthsTotal % 10,
   };
 }
-function countdownLead(kind) {
-  if (kind === "6+") return "<b>Wait</b> until <u>14 May</u>!";
-  return "<b>Wait</b> until <u>5 March</u>!";
+function countdownLead(date) {
+  return date === BookAccess.BELL_BIRTHDAY
+    ? "<b>Bell’s 6+ shelf</b> opens on <u>14 May</u>!"
+    : "<b>Finn’s 3+ shelf</b> opens on <u>5 March</u>!";
 }
 function renderCountdownTiles(isoDate) {
   const parts = countdownParts(isoDate);
@@ -262,62 +221,80 @@ function renderCountdownTiles(isoDate) {
       <div class="countdown-tile seconds"><span class="count">${sec}</span><span class="label">seconds</span></div>
     </div>`;
 }
-function renderLockMessage(kind) {
-  const isoDate = waitDate(kind);
-  if (!isoDate || remainingMs(isoDate) <= 0) {
-    setLockPlain("<b>Enter code</b>, preview, or go back.");
-    return;
-  }
-  lockMessage.innerHTML =
-    `<p class="lock-lead">${countdownLead(kind)}</p>${renderCountdownTiles(isoDate)}<p class="lock-plain">Enter code, preview, or go back.</p>`;
+function gateMessage(item) {
+  if (!item) return "Enter the parent code for this visit.";
+  const gate = BookAccess.status(currentPlayer, profile(), item);
+  if (gate === "shelf") return "Use Bell’s code to open the <b>" + item.age + " shelf</b>.";
+  if (gate === "reward") return "Got a <b>good-deed code</b> for this story?";
+  if (gate === "older") return "This one is for later. Try a <b>preview</b>!";
+  if (gate === "open") return "Ready to read!";
+  return '<p class="lock-lead">' + countdownLead(gate) + "</p>" + renderCountdownTiles(gate);
 }
 function stopCountdown() {
-  if (countdownTimer !== null) {
-    clearInterval(countdownTimer);
-    countdownTimer = null;
-  }
-  countdownKind = null;
+  clearInterval(countdownTimer);
+  countdownTimer = null;
 }
-function startCountdown(kind) {
+function refreshLock() {
   stopCountdown();
-  countdownKind = kind;
-  const tick = () => {
-    if (!countdownKind) return;
-    renderLockMessage(countdownKind);
-    const isoDate = waitDate(countdownKind);
-    if (!isoDate || remainingMs(isoDate) <= 0) stopCountdown();
-  };
-  tick();
-  countdownTimer = setInterval(tick, 100);
+  if (lock.hidden) return;
+  if (pendingStory && storyUnlocked(pendingStory)) {
+    const story = pendingStory;
+    closeLock();
+    openStory(story);
+    return;
+  }
+  lockMessage.innerHTML = gateMessage(pendingStory);
+  if (lockMessage.querySelector(".countdown-tiles")) {
+    countdownTimer = setInterval(() => {
+      lockMessage.innerHTML = gateMessage(pendingStory);
+      if (!lockMessage.querySelector(".countdown-tiles")) refreshLock();
+    }, 100);
+  }
 }
 function closeLock() {
   stopCountdown();
-  pendingAge = null;
+  lockVersion++;
   pendingStory = null;
   lock.hidden = true;
-  lockMessage.innerHTML = "";
-}
-function openLock(title) {
-  lock.hidden = false;
-  lockTitle.textContent = title;
   lockInput.value = "";
-  const previewBtn = document.getElementById("lock-preview");
-  previewBtn.hidden = !pendingStory;
-  lockInput.focus();
+  lockMessage.innerHTML = "";
+  document.getElementById("app").inert = false;
 }
 function openLockedStory(item) {
+  lockVersion++;
   pendingStory = item;
-  pendingAge = ageUnlocked(item.age) ? null : item.age;
-  openLock(item.title);
-  const waitAge = pendingAge || item.age;
-  if (waitDate(waitAge) && remainingMs(waitDate(waitAge)) > 0 && !ageUnlocked(item.age)) {
-    startCountdown(waitAge);
-  } else {
-    stopCountdown();
-    setLockPlain("Enter code, preview, or go back.");
-  }
+  lock.hidden = false;
+  lockTitle.textContent = item ? item.title : "Parent mode";
+  lockInput.value = "";
+  lockFeedback.textContent = "";
+  lockForm.querySelector("button[type=submit]").disabled = false;
+  document.getElementById("lock-preview").hidden = !item;
+  document.getElementById("app").inert = true;
+  refreshLock();
+  if (!lock.hidden) lockInput.focus();
 }
 
+// Timers can be suspended while an iPad is asleep. Recheck on resume too.
+function scheduleBirthday() {
+  clearTimeout(birthdayTimer);
+  const date = currentPlayer === "bell" ? BookAccess.BELL_BIRTHDAY : BookAccess.FINN_BIRTHDAY;
+  const ms = remainingMs(date);
+  if (ms > 0) birthdayTimer = setTimeout(refreshBirthday, Math.min(ms, 86400000));
+}
+function refreshBirthday() {
+  if (!currentPlayer || !profiles || !picker.hidden) return;
+  scheduleBirthday();
+  if (!shelfView.hidden) showShelf();
+  else {
+    renderAges();
+    const panel = storyEl.querySelector(".paywall");
+    if (!storyView.hidden && panel && lastStoryItem) {
+      if (storyUnlocked(lastStoryItem)) openStory(lastStoryItem);
+      else panel.querySelector(".paywall-lead").innerHTML = gateMessage(lastStoryItem);
+    }
+  }
+  refreshLock();
+}
 function renderAges() {
   agesNav.innerHTML = "";
   for (const age of AGES) {
@@ -330,12 +307,11 @@ function renderAges() {
     button.addEventListener("click", () => chooseAge(age));
     agesNav.appendChild(button);
   }
-  restoreBtn.hidden = loadSet(TRASH_KEY).size === 0;
+  restoreBtn.hidden = parentMode || !profile().hidden.length;
 }
 function chooseAge(age) {
   playSfx("tap");
   currentAge = age;
-  lockedOpen = false;
   showShelf();
 }
 
@@ -364,12 +340,11 @@ const BADGE_PICS = {
 };
 function badgeState() {
   const finished = finishedSet().size;
-  const unlocked = unlockedStories().size;
   const badges = [];
   if (finished >= 1) badges.push("First story");
   if (finished >= 5) badges.push("5 stories");
   if (finished >= 10) badges.push("10 stories");
-  if (unlocked >= 1) badges.push("First unlock");
+  if (profile().firstUnlock || profile().earned.length) badges.push("First unlock");
   if (localStorage.getItem(playerKey("night-owl")) === "1") badges.push("Night owl");
   if (localStorage.getItem(playerKey("day-reader")) === "1") badges.push("Day reader");
   return badges;
@@ -484,6 +459,8 @@ function stopMusic() {
   }
 }
 function stopPlay() {
+  viewVersion++;
+  playTimings = null;
   if (playRaf !== null) {
     cancelAnimationFrame(playRaf);
     playRaf = null;
@@ -507,6 +484,7 @@ function choosePlayer(player) {
   currentPlayer = player;
   localStorage.setItem(PLAYER_KEY, player);
   picker.hidden = true;
+  scheduleBirthday();
   currentAge = "2+";
   document.getElementById("welcome").textContent = `${PLAYER_NAMES[player]}, pick a story!`;
   playSfx("tap");
@@ -516,10 +494,10 @@ function choosePlayer(player) {
 }
 
 function shelfStories() {
-  const trash = loadSet(TRASH_KEY);
+  const trash = new Set(parentMode ? [] : profile().hidden);
   return catalog.filter((item) => {
     if (trash.has(item.image)) return false;
-    if (currentAge === "5+" && fivePlusOpen()) return AGE_RANK[item.age] <= AGE_RANK["5+"];
+    if (currentAge === "5+" && ageUnlocked("5+")) return item.age !== "6+";
     return item.age === currentAge;
   });
 }
@@ -553,26 +531,21 @@ function showShelf() {
   playView.hidden = true;
   storyView.hidden = true;
   shelfView.hidden = false;
-  openImage = null;
   lastStoryItem = null;
   lastStoryData = null;
-  const trash = loadSet(TRASH_KEY);
-  restoreBtn.hidden = trash.size === 0;
+  storyEl.replaceChildren();
   renderAges();
   renderLeaderboard();
   shelf.innerHTML = "";
-  lockedShelf.innerHTML = "";
   const stories = shelfStories();
   const open = stories.filter((item) => storyUnlocked(item));
   const locked = stories.filter((item) => !storyUnlocked(item));
   setShelfStatus([
-    "Tap a picture!",
+    parentMode ? "Parent mode • Progress paused" : "Tap a picture!",
     `${open.length} stories are open.`,
   ]);
   renderFeatured(open);
   for (const item of open) addTile(item, false, shelf);
-  lockedToggle.hidden = true;
-  lockedShelf.hidden = true;
   for (const item of locked) addTile(item, true, shelf);
 }
 
@@ -792,7 +765,9 @@ async function startPlayAudio() {
   if (!playAudio) return;
   if (playAudio.ended) playAudio.currentTime = 0;
   try {
-    await playAudio.play();
+    const audio = playAudio;
+    await audio.play();
+    if (audio !== playAudio || audio.paused) return;
     startMusic();
     setPlayButton("Pause!");
     if (playRaf === null) playRaf = requestAnimationFrame(playLoop);
@@ -804,10 +779,12 @@ async function startPlayAudio() {
 }
 
 async function openPlay(item) {
+  if (!storyUnlocked(item)) return openLockedStory(item);
   const errorEl = document.getElementById("play-error");
   errorEl.hidden = true;
   errorEl.textContent = "";
   stopPlay();
+  const version = viewVersion;
   playItem = item;
   document.body.classList.add("play-open");
   shelfView.hidden = true;
@@ -826,25 +803,33 @@ async function openPlay(item) {
   playAudio = new Audio(item.audio);
   playAudio.preload = "auto";
   playAudio.addEventListener("ended", () => {
+    if (version !== viewVersion) return;
     updateKaraoke();
     setPlayButton("Play again!");
     if (playMusic) playMusic.pause();
-    awardPlayFinish(item);
+    if (!parentMode && storyUnlocked(item)) awardPlayFinish(item);
   });
   playAudio.addEventListener("timeupdate", updateKaraoke);
   const playAttempt = startPlayAudio();
   try {
     if (item.slides) {
       const slideRes = await fetch(item.slides);
-      if (slideRes.ok) playSlides = await slideRes.json();
+      if (slideRes.ok) {
+        const slides = await slideRes.json();
+        if (version !== viewVersion) return;
+        playSlides = slides;
+      }
     }
     const response = await fetch(item.timings);
     if (!response.ok) throw new Error("timings");
-    playTimings = await response.json();
+    const timings = await response.json();
+    if (version !== viewVersion) return;
+    playTimings = timings;
     renderCaption(playTimings);
     showSlide(0);
     await playAttempt;
   } catch {
+    if (version !== viewVersion) return;
     playTimings = null;
     document.getElementById("caption-line").innerHTML = "";
     document.getElementById("slide-caption").textContent = item.title;
@@ -872,16 +857,10 @@ function seekPlay(event) {
 function renderPaywall(item) {
   const panel = document.createElement("div");
   panel.className = "paywall";
-  const lead = document.createElement("p");
+  const lead = document.createElement("div");
   lead.className = "paywall-lead";
-  if (!ageUnlocked(item.age) && waitDate(item.age) && remainingMs(waitDate(item.age)) > 0) {
-    lead.innerHTML = countdownLead(item.age);
-    panel.appendChild(lead);
-    panel.insertAdjacentHTML("beforeend", renderCountdownTiles(waitDate(item.age)));
-  } else {
-    lead.textContent = "Enter code, or go back.";
-    panel.appendChild(lead);
-  }
+  lead.innerHTML = gateMessage(item);
+  panel.appendChild(lead);
   const button = document.createElement("button");
   button.type = "button";
   button.id = "unlock-story";
@@ -909,13 +888,14 @@ async function openStory(item) {
   stopPlay();
   playSfx("whoosh");
   playView.hidden = true;
+  const version = viewVersion;
   const story = lastStoryItem && lastStoryItem.image === item.image && lastStoryData
     ? lastStoryData
     : await (await fetch(item.story)).json();
+  if (version !== viewVersion) return;
   lastStoryItem = item;
   lastStoryData = story;
-  openImage = item.image;
-  if (storyUnlocked(item)) localStorage.setItem(playerKey("continue"), String(item.image));
+  if (!parentMode && storyUnlocked(item)) localStorage.setItem(playerKey("continue"), String(item.image));
   shelfView.hidden = true;
   storyView.hidden = false;
   storyEl.innerHTML = "";
@@ -948,6 +928,7 @@ async function openStory(item) {
       storySlides = [];
     }
   }
+  if (version !== viewVersion) return;
   const paras = preview ? story.paragraphs.slice(0, 2) : story.paragraphs;
   paras.forEach((para, index) => {
     const p = document.createElement("p");
@@ -1001,6 +982,10 @@ async function openStory(item) {
     storyEl.appendChild(moral);
   }
 
+  if (parentMode) {
+    window.scrollTo(0, 0);
+    return;
+  }
   const actions = document.createElement("div");
   actions.className = "story-actions";
   const readBtn = document.createElement("button");
@@ -1033,78 +1018,57 @@ async function openStory(item) {
   window.scrollTo(0, 0);
 }
 
-async function tryUnlock(password) {
-  stopCountdown();
-  const hash = await sha256(password);
-  const parentOk = hash === unlockHashes.age.parent;
-  const bellOk = hash === unlockHashes.age["5+"] || hash === unlockHashes.age["3+"] || hash === unlockHashes.age["6+"];
-  const targetAge = pendingAge || (pendingStory && pendingStory.age) || null;
-
-  if (parentOk) {
-    return { ok: true, rank: 6, allStories: true, bothPlayers: true };
-  }
-
-  if (bellOk && targetAge && BELL_CODE_AGES.has(targetAge)) {
-    if (targetAge === "6+" && !dateReady("6+")) {
-      startCountdown("6+");
-      return { ok: false, countdown: true };
-    }
-    return {
-      ok: true,
-      rank: Math.max(unlockedRank(), AGE_RANK[targetAge]),
-      story: pendingStory ? pendingStory.image : null,
-    };
-  }
-
-  if (pendingStory) {
-    const storyHash = unlockHashes.stories[String(pendingStory.image)];
-    if (hash === storyHash && ageUnlocked(pendingStory.age)) {
-      return { ok: true, story: pendingStory.image };
-    }
-  }
-  if (targetAge && waitDate(targetAge) && remainingMs(waitDate(targetAge)) > 0 && !ageUnlocked(targetAge)) {
-    startCountdown(targetAge);
-    return { ok: false, countdown: true };
-  }
-  return { ok: false, message: "<b>Nope!</b> Try again." };
-}
-
 lockForm.addEventListener("submit", async (event) => {
   event.preventDefault();
-  const result = await tryUnlock(lockInput.value.trim());
-  if (!result.ok) {
-    if (!result.countdown) {
-      playSfx("nope");
-      setLockPlain(result.message);
-    }
-    return;
-  }
-  if (result.rank) {
-    if (result.bothPlayers) {
-      for (const player of PLAYERS) setUnlockedRank(result.rank, player);
+  const submit = lockForm.querySelector("button[type=submit]");
+  if (submit.disabled || lock.hidden) return;
+  submit.disabled = true;
+  const version = lockVersion;
+  const story = pendingStory;
+  try {
+    const hash = await sha256(lockInput.value.trim());
+    if (version !== lockVersion) return;
+    const result = BookAccess.redeem(currentPlayer, profile(), story, hash, unlockHashes);
+    lockInput.value = "";
+    if (result === "parent") {
+      setParentMode(true);
+    } else if (result === "shelf") {
+      saveProfile(child => { child.rank = parseInt(story.age, 10); });
+    } else if (result === "reward") {
+      saveProfile(child => {
+        if (!child.earned.includes(story.image)) child.earned.push(story.image);
+      });
     } else {
-      setUnlockedRank(result.rank);
+      const messages = {
+        "shelf-open": "Shelf open! Try this story’s good-deed code.",
+        used: "You already used that code for another story.",
+        wrong: "Try another code!",
+      };
+      lockFeedback.textContent = messages[result] || "Already open!";
+      playSfx("nope");
+      lockInput.focus();
+      return;
     }
-    if (pendingAge) currentAge = pendingAge;
-    else if (pendingStory) currentAge = pendingStory.age;
+    closeLock();
+    playSfx("unlock");
+    burst("sparkle");
+    if (story) currentAge = story.age;
+    showShelf();
+    if (result === "shelf" && !storyUnlocked(story)) {
+      openLockedStory(story);
+      lockFeedback.textContent = "Your " + story.age + " shelf is open!";
+      return;
+    }
+    if (result !== "parent") {
+      document.getElementById("celebrate-text").textContent = result === "shelf" ? "Shelf open!" : "Story unlocked!";
+      celebrate.hidden = false;
+    }
+    if (story) openStory(story);
+  } catch {
+    if (version === lockVersion) lockFeedback.textContent = "Couldn’t save this code. Try again.";
+  } finally {
+    if (version === lockVersion) submit.disabled = false;
   }
-  if (result.allStories) {
-    saveSet(STORY_UNLOCK_KEY, new Set(catalog.map((item) => item.image)));
-  } else if (result.story) {
-    const unlocked = unlockedStories();
-    unlocked.add(result.story);
-    saveSet(STORY_UNLOCK_KEY, unlocked);
-  }
-  unlockReadyStories();
-  const story = pendingStory || lastStoryItem;
-  closeLock();
-  playSfx("unlock");
-  burst("sparkle");
-  document.getElementById("celebrate-text").textContent = "Unlocked!";
-  celebrate.hidden = false;
-  renderLeaderboard();
-  if (story) openStory(story);
-  else showShelf();
 });
 document.getElementById("lock-cancel").addEventListener("click", closeLock);
 document.getElementById("lock-preview").addEventListener("click", () => {
@@ -1125,9 +1089,9 @@ document.getElementById("hide-keep").addEventListener("click", () => {
 });
 document.getElementById("hide-yes").addEventListener("click", () => {
   if (pendingHide) {
-    const trash = loadSet(TRASH_KEY);
-    trash.add(pendingHide.image);
-    saveSet(TRASH_KEY, trash);
+    saveProfile(child => {
+      if (!child.hidden.includes(pendingHide.image)) child.hidden.push(pendingHide.image);
+    });
   }
   pendingHide = null;
   hideConfirm.hidden = true;
@@ -1139,7 +1103,10 @@ document.getElementById("back").addEventListener("click", () => {
 });
 document.getElementById("play-back").addEventListener("click", showStoryFromPlay);
 document.getElementById("switch-player").addEventListener("click", () => {
+  exitParentMode();
+  closeLock();
   stopPlay();
+  clearTimeout(birthdayTimer);
   showPicker();
 });
 document.querySelectorAll("#picker [data-player]").forEach((button) => {
@@ -1147,10 +1114,23 @@ document.querySelectorAll("#picker [data-player]").forEach((button) => {
 });
 themeToggle.addEventListener("click", toggleTheme);
 hudTheme.addEventListener("click", toggleTheme);
-lockedToggle.addEventListener("click", () => {
-  lockedOpen = !lockedOpen;
-  playSfx("pop");
-  showShelf();
+parentToggle.addEventListener("click", () => {
+  if (parentMode) exitParentMode();
+  else {
+    if (!playView.hidden) showShelf();
+    openLockedStory(null);
+  }
+});
+parentExit.addEventListener("click", exitParentMode);
+window.addEventListener("pagehide", () => {
+  closeLock();
+  exitParentMode();
+});
+document.addEventListener("visibilitychange", () => {
+  if (document.hidden) {
+    closeLock();
+    exitParentMode();
+  } else refreshBirthday();
 });
 document.getElementById("play-progress").addEventListener("click", seekPlay);
 musicToggle.addEventListener("click", () => {
@@ -1171,30 +1151,33 @@ document.getElementById("play-toggle").addEventListener("click", async () => {
   }
 });
 restoreBtn.addEventListener("click", () => {
-  localStorage.removeItem(TRASH_KEY);
+  saveProfile(child => { child.hidden = []; });
   showShelf();
 });
 
-const savedTheme = localStorage.getItem(THEME_KEY);
-applyTheme(savedTheme || clockTheme(), false);
+async function initialise() {
+  document.getElementById("app").inert = true;
+  try {
+    profiles = BookAccess.migrate(localStorage);
+    const savedPlayer = localStorage.getItem(PLAYER_KEY);
+    currentPlayer = PLAYERS.includes(savedPlayer) ? savedPlayer : "";
+    musicOn = localStorage.getItem(MUSIC_KEY) !== "off";
+    applyTheme(localStorage.getItem(THEME_KEY) || clockTheme(), false);
+  } catch {
+    setShelfStatus("Couldn’t save your progress. Check browser storage and reload. Keep your saved data.");
+    return;
+  }
+  try {
+    const responses = await Promise.all([fetch("catalog.json"), fetch("unlocks.json")]);
+    if (!responses.every(response => response.ok)) throw new Error("Library unavailable");
+    [catalog, unlockHashes] = await Promise.all(responses.map(response => response.json()));
+  } catch {
+    setShelfStatus("The stories need a moment. Reload to try again.");
+    return;
+  }
+  document.getElementById("app").inert = false;
+  if (!currentPlayer) showPicker();
+  else choosePlayer(currentPlayer);
+}
 
-Promise.all([
-  fetch("catalog.json").then((response) => response.json()),
-  fetch("unlocks.json").then((response) => response.json()),
-])
-  .then(([data, unlocks]) => {
-    catalog = data;
-    unlockHashes = unlocks;
-    unlockReadyStories();
-    currentAge = "2+";
-    renderLeaderboard();
-    if (!currentPlayer) showPicker();
-    else {
-      document.getElementById("welcome").textContent = `${PLAYER_NAMES[currentPlayer]}, pick a story!`;
-      showShelf();
-      maybeDailyGift();
-    }
-  })
-  .catch(() => {
-    setShelfStatus("The stories need a moment. <b>Try again.</b>");
-  });
+initialise();
