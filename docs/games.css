@@ -114,3 +114,26 @@ body:has(#game[open]) { overflow: hidden; }
 #game #answers .hint { outline: 5px solid #f3ac17; background: #fff4b8; }
 #game #clock { padding: 4px 12px; min-height: 44px; font-variant-numeric: tabular-nums; }
 #game #game-content > p { margin: 12px 0; }
+
+#game #english-hint { background: #ffe490; font-size: .85em; }
+#clue.story, #clue.money {
+  max-width: 32em;
+  font-size: clamp(21px, 3vw, 32px);
+  line-height: 1.34;
+  text-wrap: balance;
+}
+#clue.translate + #answers {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0,1fr));
+}
+#game #clue.translate + #answers button {
+  font-size: clamp(18px, 3vw, 30px);
+  overflow-wrap: anywhere;
+}
+#clue.sequence { font-size: clamp(24px, 4vw, 42px); }
+@media (max-height: 800px) {
+  #clue.order + #answers img { height: 17vh; }
+  #clue.match img { height: 19vh; }
+  #answers img { height: 16vh; }
+  #prompt { font-size: 1em; }
+}

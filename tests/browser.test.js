@@ -435,19 +435,25 @@ test("a continuous Night story reaches every slide and the spoken moral", { time
   await page.goto(base);
   await pick("bell");
   await page.getByRole("button", { name: "The Ivory Tube", exact: true }).tap();
+  // The first scene starts 102 ms in. Observe the displayed images before
+  // tapping Play so WebKit cannot advance past the cover before we subscribe.
+  await page.evaluate(() => {
+    window.seenSlides = new Set();
+    const image = document.getElementById("play-scene-img");
+    image.addEventListener("load", () => seenSlides.add(image.getAttribute("src")));
+  });
   await click("#play-story");
   await wait("#play-toggle:has-text('Pause')");
   await page.evaluate(() => {
-    window.seenSlides = new Set([playSlideIndex]);
     window.sawMoral = false;
     playAudio.addEventListener("timeupdate", () => {
-      seenSlides.add(playSlideIndex);
       if (captionLine.querySelector(".karaoke-word--role-moral")) sawMoral = true;
     });
     playAudio.playbackRate = 12;
   });
   await page.waitForSelector("#celebrate-ok", {timeout: 55000});
-  assert.deepEqual(await page.evaluate(() => [...seenSlides]), [0, 1, 2, 3, 4, 5]);
+  assert.deepEqual(await page.evaluate(() => [...seenSlides]),
+    require("../docs/slides/908.json").map(slide => slide.src));
   assert.ok(await page.evaluate(() => sawMoral && playMusic.paused && playAudio.ended));
   await click("#celebrate-ok");
   await click("#play-back");
@@ -483,14 +489,44 @@ async function fitsGame(page) {
   assert.deepEqual(sizes, {width:0,height:0,targets:true});
 }
 
+// Inspect the generated model in the test page only. Option labels may be
+// translated words, numbers, pictures, or whole mathematical expressions.
+async function observeRush(page, types = []) {
+  await page.evaluate(types => {
+    const create = PuzzleRush.create;
+    PuzzleRush.create = (...args) => {
+      const run = create(...args);
+      window.rushState = run.state;
+      const next = run.next;
+      run.next = books => {
+        if (!types.length || (["match","order"].includes(types[0]) && books.length < 2)) return next(books);
+        const type = types.shift();
+        for (let i=0;i<500;i++) {
+          const q = next(books);
+          if (q.type === type) return q;
+        }
+        throw Error("Could not generate " + type);
+      };
+      return run;
+    };
+  },types);
+}
+async function answerIndex(page) {
+  return page.evaluate(() => {
+    const {q,step} = window.rushState;
+    return q.options.indexOf(q.type==="order" ? q.answer[step] : q.answer);
+  });
+}
+
 test("Rush tablet play, languages, pause, silver, and reader separation", async t => {
   const {page, click, pick, wait} = await setup(t, undefined, true);
   await page.goto(base);
   await pick("bell");
+  await observeRush(page);
   await click("#rush-open");
   await fitsGame(page);
   await click('[data-mode="clock"]');
-  await click('[lang="ko"]');
+  await click('.languages [lang="ko"]');
   await wait("#prompt[lang=en]");
   await fitsGame(page);
   await page.evaluate(() =>
@@ -498,27 +534,21 @@ test("Rush tablet play, languages, pause, silver, and reader separation", async 
   await click("#game-back");
   await click("#rush-open");
   await click('[data-mode="both"]');
-  const options = await page.locator("#answers").innerText();
+  const options = await page.evaluate(()=>rushState.q.options);
   await click('.languages [lang=ko]');
   await wait("#prompt[lang=ko]");
   await click('.languages [lang=es]');
   await click('.languages [lang=es]');
   await wait("#prompt[lang=es]");
-  assert.equal(await page.locator("#answers").innerText(),options);
-  await click(".languages [lang=en]");
+  assert.deepEqual(await page.evaluate(()=>rushState.q.options),options);
+  await click("#english-hint");
   await wait("#prompt[lang=en]");
   await page.evaluate(() => window.dispatchEvent(new Event("pagehide")));
   await wait("#game-pause:has-text('Resume')");
   await click("#game-pause");
   await page.setViewportSize({width:768,height:1024});
   await fitsGame(page);
-  const value = await page.evaluate(() => {
-    const clue = document.querySelector("#clue");
-    if (clue.className === "count") return clue.children.length;
-    if (clue.className === "multiply") return clue.textContent.match(/\d+/g).reduce((a,b)=>a*b,1);
-    return Array.from({length:100}, (_,i)=>i+1).find(n=>PuzzleLanguages.number(n,"en")===clue.textContent);
-  });
-  await page.getByRole("button",{name:String(value),exact:true}).tap();
+  await page.locator("#answers button").nth(await answerIndex(page)).tap();
   await wait("#result:has-text('silver')");
   await click("#game-back");
   await wait("#hud-stars:has-text('1 star')");
@@ -558,6 +588,7 @@ test("Rush picture puzzles only use finished accessible books", async t => {
   const {page,click,pick,wait} = await setup(t, "2026-12-25T21:00:00",true);
   await page.goto(base);
   await pick("bell");
+  await observeRush(page, ["order","match"]);
   await page.evaluate(() => {
     localStorage.setItem("bell-nights-played-bell",JSON.stringify([5,148,149,4]));
     saveProfile(p=>p.hidden.push(149));
@@ -572,19 +603,10 @@ test("Rush picture puzzles only use finished accessible books", async t => {
       const urls = await page.locator("#game img").evaluateAll(imgs=>imgs.map(img=>img.src));
       assert.ok(urls.every(url=>/005|148/.test(url)));
       if (type === "match") return;
-      const first = urls.findIndex(url=>url.includes("slide-1."));
-      await page.locator("#answers button").nth(first).tap();
+      await page.locator("#answers button").nth(await answerIndex(page)).tap();
       await wait("[data-step]");
-      await click("#answers button:not([disabled])");
-    } else {
-      const value = await page.evaluate(() => {
-        const clue = document.querySelector("#clue");
-        if (clue.className === "count") return clue.children.length;
-        if (clue.className === "multiply") return clue.textContent.match(/\d+/g).reduce((a,b)=>a*b,1);
-        return Array.from({length:100}, (_,i)=>i+1).find(n=>PuzzleLanguages.number(n,"en")===clue.textContent);
-      });
-      await page.getByRole("button",{name:String(value),exact:true}).tap();
     }
+    await page.locator("#answers button").nth(await answerIndex(page)).tap();
   }
   assert.fail("No matching puzzle appeared");
 });
@@ -594,6 +616,7 @@ test("Cozy play, clock controls, hints, badges and sticker purchases survive rel
   const wallet = () => page.evaluate(() => JSON.parse(localStorage.getItem("bell-nights-rush-v1-bell")));
   await page.goto(base);
   await pick("bell");
+  await observeRush(page);
   for (const mode of ["clock","both"]) {
     await click("#rush-open");
     await click('[data-mode="'+mode+'"]');
@@ -612,18 +635,13 @@ test("Cozy play, clock controls, hints, badges and sticker purchases survive rel
   await click('[data-mode="calm"]');
   for (let i=0;i<5;i++) {
     await wait("#answers button:enabled");
-    const answer = await page.evaluate(() => {
-      const clue = document.querySelector("#clue");
-      if (clue.className === "count") return clue.children.length;
-      if (clue.className === "multiply") return clue.textContent.match(/\d+/g).reduce((a,b)=>a*b,1);
-      return Array.from({length:100}, (_,i)=>i+1).find(n=>PuzzleLanguages.number(n,"en")===clue.textContent);
-    });
+    const index = await answerIndex(page);
     if (!i) {
-      await page.locator("#answers button").filter({hasNotText:new RegExp("^"+answer+"$")}).first().tap();
+      await page.locator("#answers button").nth(index===0 ? 1 : 0).tap();
       await wait("#answers .hint");
       assert.equal((await wallet()).coins,"0");
     }
-    await page.getByRole("button",{name:String(answer),exact:true}).tap();
+    await page.locator("#answers button").nth(index).tap();
     await wait("#result:has-text('silver')");
   }
   await wait("#game:has-text('Well done')");
@@ -645,4 +663,37 @@ test("Cozy play, clock controls, hints, badges and sticker purchases survive rel
   await click("#switch-player");
   await pick("finn");
   assert.equal(await page.evaluate(()=>localStorage.getItem("bell-nights-rush-v1-finn")),null);
+});
+
+test("Rush Hint translates words in place and the third miss ends competitive play", async t => {
+  const {page,click,pick,wait} = await setup(t,undefined,true);
+  await page.goto(base);
+  await pick("bell");
+  await observeRush(page,["translate","story"]);
+  await page.evaluate(()=>localStorage.setItem("bell-nights-rush-v1-bell",
+    JSON.stringify({day:todayKey(),es:false,ko:false})));
+  for (const [mode,lang] of [["strikes","ko"],["both","es"]]) {
+    await click("#rush-open");
+    await click('[data-mode="'+mode+'"]');
+    await click(".languages [lang="+lang+"]");
+    await wait("#prompt[lang="+lang+"]");
+    await fitsGame(page);
+    const before = await page.evaluate(()=>JSON.stringify(rushState.q));
+    const original = await page.locator("#clue").textContent();
+    const labels = await page.locator("#answers button").allTextContents();
+    await click("#english-hint");
+    await wait("#prompt[lang=en]");
+    assert.equal(await page.evaluate(()=>JSON.stringify(rushState.q)),before);
+    assert.equal(await page.evaluate(()=>rushState.score),0);
+    assert.equal(await page.getAttribute(".languages [lang="+lang+"]","aria-pressed"),"true");
+    if (mode==="strikes") assert.notDeepEqual(await page.locator("#answers button").allTextContents(),labels);
+    else assert.notEqual(await page.locator("#clue").textContent(),original);
+    const correct = await answerIndex(page);
+    for (let i=0;i<4;i++) {
+      if (i!==correct) await page.locator("#answers button").nth(i).tap();
+    }
+    await wait("#game:has-text('Out of lives')");
+    assert.equal(await page.locator("#answers").count(),0);
+    await click("#game-back");
+  }
 });

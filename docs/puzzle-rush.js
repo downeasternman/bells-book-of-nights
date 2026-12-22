@@ -1,4 +1,5 @@
 const PuzzleRush = (() => {
+  const generator = typeof module !== "undefined" ? require("./puzzle-generator.js") : PuzzleGenerator;
   function shuffle(items, random = Math.random) {
     const result = [...items];
     for (let i = result.length - 1; i > 0; i--) {
@@ -15,13 +16,14 @@ const PuzzleRush = (() => {
       over: false, active: false, lang: "en", step: 0,
     };
     let start = null;
-    let deck = [];
+    let assessed = false;
     const pick = items => items[Math.floor(random() * items.length)];
     const mix = items => shuffle(items, random);
+    const practice = generator.create(prefs, random, mix);
     const languages = () => state.english ? ["en"] : ["en", "es", "ko"].filter(l => l === "en" || prefs[l]);
     function toggle(lang) {
       if (lang === "en") {
-        state.lang = "en";
+        hint();
         return;
       }
       prefs[lang] = !prefs[lang];
@@ -50,47 +52,20 @@ const PuzzleRush = (() => {
       state.over = false;
       resume();
     }
-    function math(type) {
-      const level = Math.floor(state.score / 4);
-      const max = type === "count" ? Math.min(20, 5 + level * 5) : Math.min(100, 10 + level * 15);
-      let value = 1 + Math.floor(random() * max);
-      let factors;
-      if (type === "multiply") {
-        const a = pick([2, 5, 10, 3, 4, 6, 7, 8, 9, 11, 12].slice(0, 3 + level * 2));
-        const b = 1 + Math.floor(random() * Math.min(12, 5 + level * 2));
-        value = a * b;
-        factors = [a, b];
-      }
-      const limit = factors ? 144 : max;
-      const wrong = Array.from({length: limit}, (_, i) => i + 1)
-        .filter(n => n !== value && Math.abs(n - value) <= (factors ? 12 : 5));
-      return { type, factors, answer: value, options: mix([value, ...mix(wrong).slice(0, 3)]) };
+    function hint() {
+      if (!state.active || state.lang === "en") return;
+      state.lang = "en";
+      state.hinted = true;
     }
     function next(books) {
-      if (!deck.length) {
-        deck = mix(["number", "count", "multiply"]);
-        if (books.length) deck.splice(1, 0, "order");
-        if (books.length > 1) deck.push("match");
-      }
-      const type = deck.shift();
-      if (type === "match" && books.length > 1) {
-        const choices = mix(books).slice(0, state.score < 5 ? 2 : 3);
-        const book = pick(choices);
-        return { type, scene: pick(book.scenes), answer: book.tile, options: choices.map(b => b.tile) };
-      }
-      if (type === "order" && books.length) {
-        const scenes = pick(books).scenes;
-        const count = Math.min(scenes.length, 2 + Math.min(2, Math.floor(state.score / 6)));
-        const answer = Array.from({length: count}, (_, i) => scenes[Math.round(i * (scenes.length - 1) / (count - 1))]);
-        const options = mix(answer);
-        if (options.every((v,i) => v === answer[i])) options.reverse();
-        return { type, answer, options };
-      }
-      return math(["number", "count", "multiply"].includes(type) ? type : "number");
+      return practice.next(pick(languages()), books);
     }
     function begin(q) {
       state.q = q;
-      state.lang = pick(languages());
+      state.lang = languages().includes(q.lang) ? q.lang : "en";
+      state.hinted = false;
+      assessed = false;
+      practice.remember(q);
       state.step = 0;
       state.active = true;
       resume();
@@ -106,6 +81,9 @@ const PuzzleRush = (() => {
       if (right && order && ++state.step < q.answer.length) return "step";
       pause();
       state.active = false;
+      // Retries still earn stars. Only an independent first attempt advances a skill.
+      if (!assessed && state.lang === q.lang && !state.hinted) practice.assess(q, right);
+      assessed = true;
       if (right) {
         state.score++;
         state.combo++;
@@ -119,7 +97,7 @@ const PuzzleRush = (() => {
       }
       return right ? "right" : "wrong";
     }
-    return { state, relax, tick, pause, resume, toggle, next, begin, answer, fallback: () => math("number") };
+    return { state, relax, tick, pause, resume, toggle, hint, next, begin, answer, fallback: () => practice.next(pick(languages()), [], true) };
   }
   return { create, shuffle };
 })();

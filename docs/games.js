@@ -182,7 +182,7 @@ const Games = (() => {
     content.innerHTML = `
       <div class="rush-stats"><span id="score"></span><span id="combo"></span><button id="clock" aria-label="Pause clock"></button><span id="lives"></span></div>
       <div class="rush-board">
-        <div><strong id="prompt"></strong> <button id="listen" aria-label="Hear the question">▶ Listen</button></div>
+        <div><strong id="prompt"></strong> <button id="listen" aria-label="Hear the question">▶ Listen</button> <button id="english-hint" hidden>Hint · English</button></div>
         <div id="clue"></div><div id="answers"></div>
         <div id="result" role="status"></div>
       </div>
@@ -200,6 +200,10 @@ const Games = (() => {
     get("clock").hidden = !Number.isFinite(run.state.ms);
     get("listen").hidden = !window.speechSynthesis;
     get("listen").onclick = speak;
+    get("english-hint").onclick = () => {
+      run.hint();
+      translate();
+    };
     interval = setInterval(() => {
       if (paused) return;
       run.tick();
@@ -226,20 +230,24 @@ const Games = (() => {
     const { lang, q } = run.state;
     for (const b of content.querySelectorAll(".languages button")) b.setAttribute("aria-pressed", b.lang === "en" ? lang === "en" : prefs[b.lang]);
     if (!q) return;
+    const text = PuzzleLanguages.describe(q, lang);
+    get("english-hint").hidden = lang === "en";
     get("prompt").lang = lang;
-    get("prompt").textContent = PuzzleLanguages.words[lang][q.type];
-    if (q.type === "number") {
-      get("clue").lang = lang;
-      get("clue").textContent = PuzzleLanguages.number(q.answer, lang);
+    get("prompt").textContent = text.prompt;
+    get("clue").lang = lang;
+    if (text.clue) get("clue").textContent = text.clue;
+    if (q.type === "translate") {
+      Array.from(get("answers").children).forEach((b,i) => {
+        b.lang = lang;
+        b.textContent = text.labels[i];
+      });
     }
   }
   function speak() {
     const { lang, q } = run.state;
     if (!q) return;
     const locale = {en:"en-US", es:"es-ES", ko:"ko-KR"}[lang];
-    const extra = q.type === "number" ? get("clue").textContent :
-      q.factors ? q.factors.map(n => PuzzleLanguages.number(n, lang)).join(" " + PuzzleLanguages.words[lang].times + " ") : "";
-    const utterance = new SpeechSynthesisUtterance(get("prompt").textContent + ". " + extra);
+    const utterance = new SpeechSynthesisUtterance(PuzzleLanguages.describe(q,lang).speech);
     utterance.lang = locale;
     utterance.voice = speechSynthesis.getVoices().find(v => v.lang.startsWith(lang)) || null;
     utterance.rate = 0.85;
@@ -273,7 +281,7 @@ const Games = (() => {
     clue.replaceChildren();
     clue.className = puzzle.type;
     if (puzzle.scene) clue.append(images.get(puzzle.scene));
-    if (puzzle.factors) clue.textContent = puzzle.factors.join(" × ") + " = ?";
+
     if (puzzle.type === "count") {
       for (let i = 0; i < puzzle.answer; i++) {
         const star = document.createElement("span");
@@ -293,6 +301,7 @@ const Games = (() => {
     }
     get("result").textContent = "";
     run.begin(puzzle);
+    save();
     if (paused) run.pause();
     translate();
     stats();
@@ -311,7 +320,7 @@ const Games = (() => {
     if (s.q.type === "order" && result !== "wrong") b.dataset.step = s.step;
     if (result === "step") { save(); return; }
     if (result === "wrong") {
-      if (s.over) run.relax();
+      if (s.over) return finish();
       const correct = s.q.type === "order" ? s.q.answer[s.step] : s.q.answer;
       // Later pictures must still be selectable after the current step.
       if (s.q.type === "order") b.disabled = false;
@@ -341,7 +350,8 @@ const Games = (() => {
     const s = run.state;
     stop();
     content.innerHTML = '<h3></h3><p></p><div class="rush-modes"></div>';
-    content.querySelector("h3").textContent = s.score ? "Well done! " + s.score + " right" : "Ready for a cozy puzzle?";
+    const title = s.lives === 0 ? "Out of lives" : s.ms === 0 ? "Time’s up" : "Well done!";
+    content.querySelector("h3").textContent = title + " · " + s.score + " right";
     content.querySelector("p").textContent = "You earned " + s.silver + " silver ★ · " + amount(prefs.coins) + " moon coins saved";
     content.querySelector(".rush-modes").append(button("Play again", () => start(s.mode)), button("Change mode", menu), button("Sticker shop", shop));
     renderScores();
