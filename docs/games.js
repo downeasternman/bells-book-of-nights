@@ -54,9 +54,10 @@ const Games = (() => {
   cozy.hidden = true;
   pause.after(cozy);
   function renderScores() {
-    launch.hidden = currentPlayer !== "bell" || parentMode;
-    launch.querySelector("span").textContent = load("bell").sticker + " ★ " + load("bell").silver + " silver";
-    const scores = PLAYERS.map(player => ({ player, silver: load(player).silver }));
+    launch.hidden = !kingdomPlayer() || parentMode;
+    const stats = load(currentPlayer || "bell");
+    launch.querySelector("span").textContent = stats.sticker + " ★ " + stats.silver + " silver";
+    const scores = visiblePlayers().map(player => ({ player, silver: load(player).silver }));
     get("silver-list").replaceChildren(...scores.sort((a,b) => b.silver - a.silver).map(row => {
       const li = document.createElement("li");
       li.textContent = PLAYER_NAMES[row.player] + " · " + row.silver;
@@ -95,12 +96,12 @@ const Games = (() => {
     dialog.showModal();
   }
   function offerQuiz(item, trigger) {
-    if (currentPlayer !== "bell" || parentMode || !storyUnlocked(item)) return;
+    if (!kingdomPlayer() || parentMode || !storyUnlocked(item)) return;
     const quizKey = playerKey("quiz");
     trigger.hidden = false;
     trigger.textContent = loadSet(quizKey).has(item.image) ? "Quiz ✓" : "Quiz +1 ★";
     trigger.onclick = () => {
-      if (parentMode || currentPlayer !== "bell" || !storyUnlocked(item)) return;
+      if (parentMode || !kingdomPlayer() || !storyUnlocked(item)) return;
       playAudio?.pause();
       const [prompt, ...choices] = StoryQuiz[item.image];
       content.innerHTML = '<h3></h3><div class="quiz-options"></div><p role="status"></p>';
@@ -157,7 +158,7 @@ const Games = (() => {
     }
   }
   function arena(stickerShop = false) {
-    if (parentMode || currentPlayer !== "bell") return;
+    if (parentMode || !kingdomPlayer()) return;
     stopPlay();
     prefs = load(currentPlayer);
     if (stickerShop) shop();
@@ -376,10 +377,10 @@ const Games = (() => {
   window.addEventListener("pagehide", () => setPaused(true));
   // Read fresh before each purchase and retain existing Rush fields.
   function wallet() {
-    return { places: [null, null, null], treasure: null, ...load("bell") };
+    return { places: [null, null, null], treasure: null, ...load(currentPlayer) };
   }
   function collect(id, price, spot) {
-    if (currentPlayer !== "bell" || parentMode || dialog.open) return;
+    if (!kingdomPlayer() || parentMode || dialog.open) return;
     const data = wallet();
     const item = "kingdom-" + id;
     if (!data.owned.includes(item)) {
@@ -390,8 +391,20 @@ const Games = (() => {
       data.treasure = data.treasure === id ? null : id;
     }
     if (spot !== null) data.places[spot] = id;
-    localStorage.setItem(key("bell"), JSON.stringify(data));
+    localStorage.setItem(key(currentPlayer), JSON.stringify(data));
     return true;
   }
-  return { reset, offerQuiz, renderScores, arena, wallet, collect };
+  function claimGift(code) {
+    if (!kingdomPlayer() || parentMode) return { status: "wrong" };
+    const data = wallet();
+    const result = ChristmasGift.redeem(currentPlayer, data, code);
+    if (result.status === "success") {
+      // Store the credit and the claim marker together: no partial credit or
+      // separate 'used' flag if the browser cannot save.
+      try { localStorage.setItem(key(currentPlayer), JSON.stringify(data)); }
+      catch { return { status: "unavailable" }; }
+    }
+    return result;
+  }
+  return { reset, offerQuiz, renderScores, arena, wallet, collect, claimGift };
 })();

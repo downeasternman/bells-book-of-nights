@@ -6,7 +6,7 @@
   <title>Bell's Book of Nights</title>
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="games.css?v=adaptive1">
-  <link rel="stylesheet" href="kingdom.css">
+  <link rel="stylesheet" href="kingdom.css?v=christmas1">
 </head>
 <body class="theme-day">
   <div id="picker" hidden>
@@ -149,6 +149,18 @@
   </div>
 
   <dialog id="kingdom" aria-label="Treasure Kingdom"></dialog>
+  <dialog id="christmas-gift" aria-labelledby="christmas-title">
+    <h2 id="christmas-title">🎁 Merry Christmas!</h2>
+    <p id="christmas-promise"></p>
+    <form>
+      <label for="christmas-code">Enter your gift code</label>
+      <input id="christmas-code" required type="text" autocapitalize="characters" autocomplete="off" spellcheck="false" maxlength="40">
+      <button type="submit">Claim treasure!</button>
+      <p id="christmas-status" role="status"></p>
+    </form>
+    <button id="christmas-play" type="button">Play!</button>
+    <small>Game coins only. One gift per local player in this browser.</small>
+  </dialog>
   <dialog id="game" aria-labelledby="game-title">
     <div class="game-top">
       <button id="game-back">← Shelf</button>
@@ -161,10 +173,11 @@
   <script src="puzzle-generator.js?v=adaptive1"></script>
   <script src="puzzle-rush.js?v=adaptive1"></script>
   <script src="story-quiz.js"></script>
-  <script src="games.js?v=kingdom1"></script>
-  <script src="access.js"></script>
+  <script src="christmas-gift.js"></script>
+  <script src="games.js?v=christmas1"></script>
+  <script src="access.js?v=christmas1"></script>
   <script src="read-along.js"></script>
-  <script src="kingdom.js"></script>
-  <script src="app.js?v=kingdom1"></script>
+  <script src="kingdom.js?v=christmas1"></script>
+  <script src="app.js?v=christmas1"></script>
 </body>
 </html>

@@ -1,9 +1,15 @@
 const AGES = ["2+", "3+", "5+", "6+"];
 const PLAYER_KEY = "bell-nights-player";
-const MUSIC_KEY = "bell-nights-music";
-const THEME_KEY = "bell-nights-theme";
+const entryParams = new URLSearchParams(location.search);
+const giftRoute = entryParams.get("gift");
+const guestMode = giftRoute === "friend" || entryParams.get("guest") === "1";
+const MUSIC_KEY = "bell-nights-music" + (guestMode ? "-guest" : "");
+const THEME_KEY = "bell-nights-theme" + (guestMode ? "-guest" : "");
+const GUEST_ACCESS_KEY = "bell-nights-access-guest-v1";
 const PLAYERS = ["bell", "finn"];
-const PLAYER_NAMES = { bell: "Bell", finn: "Finn" };
+const PLAYER_NAMES = { bell: "Bell", finn: "Finn", guest: "Guest" };
+function kingdomPlayer() { return currentPlayer === "bell" || currentPlayer === "guest"; }
+function visiblePlayers() { return currentPlayer === "guest" ? ["guest"] : PLAYERS; }
 
 const picker = document.getElementById("picker");
 const shelfView = document.getElementById("shelf-view");
@@ -81,7 +87,10 @@ function profile() {
   return profiles[currentPlayer];
 }
 function saveProfile(change) {
-  profiles = BookAccess.update(localStorage, currentPlayer, change);
+  if (currentPlayer === "guest") {
+    change(profiles.guest);
+    localStorage.setItem(GUEST_ACCESS_KEY, JSON.stringify(profiles.guest));
+  } else profiles = BookAccess.update(localStorage, currentPlayer, change);
 }
 function ageUnlocked(age) {
   return parentMode || BookAccess.shelf(currentPlayer, profile().rank, age) === "open";
@@ -270,6 +279,7 @@ function closeLock() {
   document.getElementById("app").inert = false;
 }
 function openLockedStory(item) {
+  if (currentPlayer === "guest") return;
   lockVersion++;
   pendingStory = item;
   lock.hidden = false;
@@ -286,6 +296,7 @@ function openLockedStory(item) {
 // Timers can be suspended while an iPad is asleep. Recheck on resume too.
 function scheduleBirthday() {
   clearTimeout(birthdayTimer);
+  if (currentPlayer === "guest") return;
   const date = currentPlayer === "bell" ? BookAccess.BELL_BIRTHDAY : BookAccess.FINN_BIRTHDAY;
   const ms = remainingMs(date);
   if (ms > 0) birthdayTimer = setTimeout(ms > 86400000 ? scheduleBirthday : refreshBirthday, Math.min(ms, 86400000));
@@ -306,7 +317,7 @@ function refreshBirthday() {
 }
 function renderAges() {
   agesNav.innerHTML = "";
-  for (const age of AGES) {
+  for (const age of (currentPlayer === "guest" ? ["2+", "3+"] : AGES)) {
     const button = document.createElement("button");
     button.type = "button";
     const locked = !ageUnlocked(age);
@@ -374,7 +385,7 @@ function renderLeaderboard() {
   Games.renderScores();
   const list = document.getElementById("leaderboard-list");
   const badgesEl = document.getElementById("badge-list");
-  const rows = PLAYERS.map((player) => ({
+  const rows = visiblePlayers().map((player) => ({
     player,
     stars: starsFor(player),
     finished: loadSet(`bell-nights-played-${player}`).size,
@@ -493,9 +504,12 @@ function showPicker() {
   document.getElementById("app").inert = true;
   picker.hidden = false;
 }
-function choosePlayer(player) {
+function choosePlayer(player, claim = false) {
+  if (guestMode ? player !== "guest" : !PLAYERS.includes(player)) return;
   currentPlayer = player;
-  localStorage.setItem(PLAYER_KEY, player);
+  if (player !== "guest") localStorage.setItem(PLAYER_KEY, player);
+  parentToggle.hidden = player === "guest";
+  document.getElementById("switch-player").hidden = player === "guest";
   picker.hidden = true;
   document.getElementById("app").inert = false;
   scheduleBirthday();
@@ -504,7 +518,13 @@ function choosePlayer(player) {
   playSfx("tap");
   showShelf();
   maybeDailyGift();
-  if (gift.hidden) Kingdom.home();
+  // A QR scan should open the Christmas claim directly, not behind the
+  // usual daily star popup. The daily star is still saved normally.
+  if (claim) {
+    gift.hidden = true;
+    Kingdom.home();
+    Kingdom.openGift();
+  } else if (gift.hidden) Kingdom.home();
 }
 
 function shelfStories() {
@@ -545,7 +565,7 @@ function showShelf() {
   playView.hidden = true;
   storyView.hidden = true;
   shelfView.hidden = false;
-  document.getElementById("plaza-home").hidden = currentPlayer !== "bell" || parentMode;
+  document.getElementById("plaza-home").hidden = !kingdomPlayer() || parentMode;
   lastStoryItem = null;
   lastStoryData = null;
   storyEl.replaceChildren();
@@ -1069,7 +1089,7 @@ async function openStory(item) {
 lockForm.addEventListener("submit", async (event) => {
   event.preventDefault();
   const submit = lockForm.querySelector("button[type=submit]");
-  if (submit.disabled || lock.hidden) return;
+  if (submit.disabled || lock.hidden || currentPlayer === "guest") return;
   submit.disabled = true;
   const version = lockVersion;
   const story = pendingStory;
@@ -1152,6 +1172,7 @@ document.getElementById("back").addEventListener("click", () => {
 });
 document.getElementById("play-back").addEventListener("click", showStoryFromPlay);
 document.getElementById("switch-player").addEventListener("click", () => {
+  if (currentPlayer === "guest") return;
   exitParentMode();
   closeLock();
   stopPlay();
@@ -1165,6 +1186,7 @@ themeToggle.addEventListener("click", toggleTheme);
 hudTheme.addEventListener("click", toggleTheme);
 playTheme.addEventListener("click", toggleTheme);
 parentToggle.addEventListener("click", () => {
+  if (currentPlayer === "guest") return;
   if (parentMode) exitParentMode();
   else {
     if (!playView.hidden) showShelf();
@@ -1214,9 +1236,17 @@ restoreBtn.addEventListener("click", () => {
 async function initialise() {
   document.getElementById("app").inert = true;
   try {
-    profiles = BookAccess.migrate(localStorage);
-    const savedPlayer = localStorage.getItem(PLAYER_KEY);
-    currentPlayer = PLAYERS.includes(savedPlayer) ? savedPlayer : "";
+    if (guestMode) {
+      // Never migrate, read or change the family's saved access profile on
+      // the invitation path. Guests have their own progress and wallet.
+      const guest = JSON.parse(localStorage.getItem(GUEST_ACCESS_KEY) || "null");
+      profiles = {guest: guest || {rank: 3, earned: [], hidden: [], firstUnlock: false}};
+      currentPlayer = "guest";
+    } else {
+      profiles = BookAccess.migrate(localStorage);
+      const savedPlayer = localStorage.getItem(PLAYER_KEY);
+      currentPlayer = giftRoute === "bell" ? "bell" : PLAYERS.includes(savedPlayer) ? savedPlayer : "";
+    }
     musicOn = localStorage.getItem(MUSIC_KEY) !== "off";
     applyTheme(localStorage.getItem(THEME_KEY) || clockTheme(), false);
   } catch {
@@ -1232,7 +1262,18 @@ async function initialise() {
     return;
   }
   if (!currentPlayer) showPicker();
-  else choosePlayer(currentPlayer);
+  else {
+    const claim = giftRoute === (currentPlayer === "guest" ? "friend" : "bell");
+    if (claim) {
+      // Reloads resume play rather than reopening the claim dialog. Another
+      // scan still opens it, and the Guest URL keeps the session separate.
+      const url = new URL(location.href);
+      url.searchParams.delete("gift");
+      if (guestMode) url.searchParams.set("guest", "1");
+      history.replaceState(null, "", url);
+    }
+    choosePlayer(currentPlayer, claim);
+  }
 }
 
 initialise();

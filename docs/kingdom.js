@@ -2,6 +2,10 @@
 const Kingdom = (() => {
   const hub = document.getElementById("kingdom");
   const portal = document.getElementById("plaza-home");
+  const giftDialog = document.getElementById("christmas-gift");
+  const giftForm = giftDialog.querySelector("form");
+  const giftInput = document.getElementById("christmas-code");
+  const giftStatus = document.getElementById("christmas-status");
   const treasures = ["Crown","Carpet","Chest","Lamp","Tiger","Falcon","Medal","Camel","Shield"];
   const decorations = ["Dome","Tower","Garden","Fountain","Palm","Lantern","Lion","Gate","Pavilion"];
   const price = 1000000n;
@@ -30,16 +34,26 @@ const Kingdom = (() => {
     hub.className = page;
     hub.innerHTML = '<div class="world"></div><header><div class="coin"><div><strong></strong><small>Moon coins</small></div></div></header>';
     const header = hub.querySelector("header");
-    header.prepend(page === "map" ? button("Switch reader", () => {
-      shelf();
-      document.getElementById("switch-player").click();
-    }) : button("‹ Plaza", home));
+    if (page !== "map") header.prepend(button("‹ Plaza", home));
+    else {
+      const actions = document.createElement("div");
+      actions.className = "map-actions";
+      if (currentPlayer !== "guest") actions.append(button("Switch reader", () => {
+        shelf();
+        document.getElementById("switch-player").click();
+      }));
+      const claim = button("🎁 Gift", openGift);
+      claim.id = "claim-gift";
+      claim.setAttribute("aria-label", "Claim Christmas gift");
+      actions.append(claim);
+      header.prepend(actions);
+    }
     header.querySelector(".coin").prepend(art(82));
     header.querySelector("strong").textContent = BigInt(data.coins).toLocaleString("en-US");
     return data;
   }
   function home() {
-    if (currentPlayer !== "bell" || parentMode) return;
+    if (!kingdomPlayer() || parentMode) return;
     const data = scene("map");
     const world = hub.querySelector(".world");
     const bell = document.createElement("div");
@@ -68,8 +82,8 @@ const Kingdom = (() => {
       world.append(b);
     });
     const footer = document.createElement("footer");
-    footer.textContent = "Welcome, Bell!";
-    footer.append(button("Books & grown-ups",shelf));
+    footer.textContent = currentPlayer === "guest" ? "Welcome, adventurer!" : "Welcome, Bell!";
+    footer.append(button(currentPlayer === "guest" ? "Read stories" : "Books & grown-ups",shelf));
     hub.append(footer);
     if (!hub.open) hub.showModal();
     world.querySelector("button").focus({preventScroll:true});
@@ -86,7 +100,7 @@ const Kingdom = (() => {
       const b = button(name, () => {
         if (!Games.collect(id,price,null)) return shop("Play Puzzle Arena to earn a million!");
         shop(!owned ? "Yours! Tap Equip to take it along." :
-          active ? "Saved in your collection." : name + " is with Bell!");
+          active ? "Saved in your collection." : name + " is with you!");
         hub.querySelectorAll(".cards button")[i].focus();
       }, active ? "on" : "");
       b.prepend(art(id));
@@ -135,11 +149,33 @@ const Kingdom = (() => {
     });
     hub.append(tray);
   }
+  function openGift() {
+    if (!kingdomPlayer() || parentMode || giftDialog.open) return;
+    const amount = currentPlayer === "bell" ? "1 trillion" : "1 billion";
+    document.getElementById("christmas-promise").textContent = "Your gift is " + amount + " Moon Coins!";
+    giftInput.value = "";
+    giftStatus.textContent = Games.wallet().christmasGift2026 ? "This gift has already been claimed here." : "";
+    giftDialog.showModal();
+    // Don't force a phone keyboard to appear over the whole invitation.
+    document.getElementById("christmas-play").focus();
+  }
+  giftForm.onsubmit = event => {
+    event.preventDefault();
+    const result = Games.claimGift(giftInput.value);
+    if (result.status === "success") {
+      giftStatus.textContent = "🎉 You got " + BigInt(result.credit).toLocaleString("en-US") + " Moon Coins!";
+      giftInput.value = "";
+    } else if (result.status === "already") giftStatus.textContent = "This gift has already been claimed here.";
+    else if (result.status === "unavailable") giftStatus.textContent = "Couldn’t save your gift. Please try again.";
+    else giftStatus.textContent = "That code doesn’t match this gift. Try again!";
+  };
+  document.getElementById("christmas-play").onclick = () => giftDialog.close();
+  giftDialog.onclose = () => { if (hub.open) home(); };
   portal.onclick = home;
   hub.oncancel = event => {
     event.preventDefault();
     if (hub.className === "map") shelf();
     else home();
   };
-  return {home, refresh() { if (hub.open) home(); }};
+  return {home, openGift, refresh() { if (hub.open) home(); }};
 })();

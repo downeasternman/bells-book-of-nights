@@ -65,6 +65,7 @@ const BookAccess = (() => {
 
   function shelf(player, rank, age, now = new Date()) {
     if (age === "2+") return "open";
+    if (player === "guest") return age === "3+" ? "open" : "older";
     if (player === "finn") {
       if (age !== "3+") return "older";
       return now < new Date(FINN_BIRTHDAY + "T00:00:00") ? FINN_BIRTHDAY : "open";
@@ -85,7 +86,7 @@ const BookAccess = (() => {
   }
 
   function redeem(player, profile, item, hash, codes, now) {
-    if (!hash) return "wrong";
+    if (player === "guest" || !hash) return "wrong";
     if (hash === codes.age.parent) return "parent";
     if (!item) return "wrong";
     const gate = status(player, profile, item, now);

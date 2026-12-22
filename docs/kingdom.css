@@ -78,3 +78,33 @@ body:has(#kingdom[open]) { overflow:hidden }
   #kingdom .pin span {padding:4px 10px}
   #kingdom.bazaar section {top:59%; max-height:72%}
 }
+
+#kingdom .map-actions {display:flex; gap:6px; align-items:center}
+#kingdom .map-actions button {white-space:nowrap}
+#kingdom #claim-gift {background:linear-gradient(#d72b4d,#881e3c); padding-inline:10px}
+#christmas-gift {
+  box-sizing:border-box; width:min(92vw,420px); max-height:92dvh; overflow:auto;
+  border:5px solid #ffca51; background:#fff3d6; color:#30204b;
+  border-radius:28px; padding:clamp(14px,4vw,26px); text-align:center;
+  box-shadow:0 8px #572846; font:700 18px/1.35 ui-rounded,system-ui;
+}
+#christmas-gift::backdrop {background:#101d46bc}
+#christmas-gift h2 {margin:0 0 8px; font-size:clamp(24px,6vw,34px); color:#a32a4c}
+#christmas-gift p {margin:12px 0}
+#christmas-gift form {display:grid; gap:8px}
+#christmas-gift input, #christmas-gift button {
+  box-sizing:border-box; width:100%; min-height:46px; padding:9px;
+  border:2px solid #b4a0a2; border-radius:14px; font:inherit;
+}
+#christmas-gift input {background:white; color:#30204b; text-transform:uppercase}
+#christmas-gift button {background:#245b9b; color:white; border:2px solid #ffe17a; cursor:pointer}
+#christmas-gift #christmas-play {background:#17786c}
+#christmas-gift small {display:block; margin-top:12px; font-size:13px; font-weight:500}
+#christmas-gift #christmas-status {font-size:16px; min-height:24px; margin:0; color:#285d45}
+@media(max-width:500px) {
+  #kingdom .map-actions {gap:4px}
+  #kingdom .map-actions .pill {font-size:12px; padding:6px; border-width:2px}
+  #kingdom #claim-gift {padding-inline:6px}
+  #kingdom .coin {padding-inline:5px; gap:3px}
+  #kingdom .coin img {height:26px}
+}
