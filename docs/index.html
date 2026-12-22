@@ -67,11 +67,12 @@
       <main id="play-view" hidden>
         <div class="play-nav">
           <button type="button" id="play-back">Back!</button>
+          <div id="play-head">
+            <h2 id="play-title"></h2>
+            <span id="play-age" class="age-badge"></span>
+          </div>
+          <button type="button" id="play-theme">Day</button>
           <button type="button" id="parent-exit" hidden>Exit parent mode</button>
-        </div>
-        <div id="play-head" class="story-head">
-          <h2 id="play-title"></h2>
-          <span id="play-age" class="age-badge"></span>
         </div>
         <div id="play-stage">
           <img id="play-scene-img" alt="">
@@ -85,11 +86,13 @@
         <div id="play-controls">
           <button type="button" id="play-toggle">Play!</button>
           <button type="button" id="music-toggle">Music on!</button>
-          <div id="play-progress" role="slider" aria-label="Story progress" tabindex="0">
-            <span id="play-progress-fill"></span>
+          <div class="play-timeline">
+            <time id="elapsed">0:00</time>
+            <input type="range" id="play-progress" aria-label="Story position" min="0" max="1" step="1" value="0">
+            <time id="duration">0:00</time>
           </div>
         </div>
-        <p id="play-error" hidden></p>
+        <p id="play-error" role="status" hidden></p>
       </main>
     </div>
   </div>
@@ -138,6 +141,7 @@
   </div>
 
   <script src="access.js"></script>
+  <script src="read-along.js"></script>
   <script src="app.js"></script>
 </body>
 </html>

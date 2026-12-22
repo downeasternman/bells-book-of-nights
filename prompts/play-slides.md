@@ -1203,7 +1203,7 @@ Scene beat: {beat}
 - Prompt: The first attached picture is the Roblox title card for this story. Match its faces, clothes, colours, and toy-block look. Keep Tawaddud in the blue dress with long black hair, the grey-haired chess expert in the brown robe, and the Caliph in the white turban and blue-and-gold robe, exactly as on the title card. Do not add a kitten unless it sits quietly in a corner. If a second picture is attached, it is the previous approved slide from this same story. Keep the same characters and places. Do not copy the previous slide's composition. If a Burton picture is attached, use it only as a story reference. Do not copy its painting style. Draw a brand-new wordless scene. Use landscape 3:2. Blocky Roblox avatars, cylinder limbs, block heads, simple smiles, bright plastic materials, saturated colour. Cover every body from neck to ankle. Make the moment funny and safe for bedtime: no blood, no wounds, no weapons aimed at anyone. No lettering, no signs, no Zzz, no caption, no title, no border, and no watermark. Scene beat: Tawaddud checkmates the expert a third time. His hat sits slightly crooked. She stays calm.
 
 ### Slide 6
-- Paragraphs: 14–17
+- Paragraphs: 14–23
 - Reuse existing scene: no
 - Orientation: landscape 3:2
 - Beat: The expert lays his hat and cloak beside the board. The Caliph sends a fresh cloak.
@@ -1211,7 +1211,7 @@ Scene beat: {beat}
 - Prompt: The first attached picture is the Roblox title card for this story. Match its faces, clothes, colours, and toy-block look. Keep Tawaddud in the blue dress with long black hair, the grey-haired chess expert in the brown robe, and the Caliph in the white turban and blue-and-gold robe, exactly as on the title card. Do not add a kitten unless it sits quietly in a corner. If a second picture is attached, it is the previous approved slide from this same story. Keep the same characters and places. Do not copy the previous slide's composition. If a Burton picture is attached, use it only as a story reference. Do not copy its painting style. Draw a brand-new wordless scene. Use landscape 3:2. Blocky Roblox avatars, cylinder limbs, block heads, simple smiles, bright plastic materials, saturated colour. Cover every body from neck to ankle. Make the moment funny and safe for bedtime: no blood, no wounds, no weapons aimed at anyone. No lettering, no signs, no Zzz, no caption, no title, no border, and no watermark. Scene beat: The expert lays his hat and cloak beside the board. The Caliph sends a fresh cloak.
 
 ### Slide 7
-- Paragraphs: 18–24
+- Paragraphs: 24
 - Reuse existing scene: no
 - Orientation: landscape 3:2
 - Beat: Later Tawaddud walks in the palace garden and remembers the quiet chess moves. The hall is behind her.

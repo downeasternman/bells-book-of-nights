@@ -28,6 +28,7 @@ const gift = document.getElementById("gift");
 const hideConfirm = document.getElementById("hide-confirm");
 const musicToggle = document.getElementById("music-toggle");
 const themeToggle = document.getElementById("theme-toggle");
+const playTheme = document.getElementById("play-theme");
 const hudTheme = document.getElementById("hud-theme");
 const fx = document.getElementById("fx");
 
@@ -45,7 +46,14 @@ let countdownTimer = null;
 let lastStoryItem = null;
 let lastStoryData = null;
 let playItem = null;
-let playTimings = null;
+const progress = document.getElementById("play-progress");
+const captionLine = document.getElementById("caption-line");
+const playError = document.getElementById("play-error");
+const playToggle = document.getElementById("play-toggle");
+let sentences = [];
+let sentenceIndex = -1;
+let highlightedIndex = -1;
+let playbackFailed = false;
 let playSlides = [];
 let playAudio = null;
 let playMusic = null;
@@ -133,11 +141,11 @@ function applyTheme(theme, chime) {
   const label = currentTheme === "day" ? "Day" : "Night";
   themeToggle.textContent = label;
   hudTheme.textContent = label;
+  playTheme.textContent = currentTheme === "day" ? "Night" : "Day";
+  playTheme.setAttribute("aria-label", "Switch to " + playTheme.textContent + " mode");
   if (chime) playSfx(currentTheme === "day" ? "day" : "night");
-  if (playAudio && !playAudio.paused && musicOn) {
-    stopMusic();
-    startMusic();
-  }
+  if (playMusic && !playMusic.src.endsWith(musicSrc())) stopMusic();
+  if (playAudio && !playAudio.paused && musicOn) startMusic();
 }
 function toggleTheme() {
   const next = currentTheme === "day" ? "night" : "day";
@@ -458,7 +466,11 @@ function stopMusic() {
 }
 function stopPlay() {
   viewVersion++;
-  playTimings = null;
+  slideVersion++;
+  sentences = [];
+  sentenceIndex = -1;
+  highlightedIndex = -1;
+  playbackFailed = false;
   if (playRaf !== null) {
     cancelAnimationFrame(playRaf);
     playRaf = null;
@@ -567,6 +579,10 @@ function addPictureFrame(src, className, alt, caption) {
   frame.className = "picture-frame";
   const picture = document.createElement("img");
   picture.className = className;
+  picture.addEventListener("error", () => {
+    frame.hidden = true;
+    cap.hidden = true;
+  });
   picture.src = src;
   picture.alt = alt;
   frame.appendChild(picture);
@@ -576,72 +592,45 @@ function addPictureFrame(src, className, alt, caption) {
 function roleClass(role) {
   return "karaoke-word--role-" + String(role || "narrator").replace(/[^a-z0-9]+/gi, "");
 }
-function punctuateWords(para) {
-  const text = para.text || "";
-  let cursor = 0;
-  return (para.words || []).map((word) => {
-    const needle = word.text || "";
-    let idx = text.indexOf(needle, cursor);
-    if (idx < 0) idx = text.toLowerCase().indexOf(needle.toLowerCase(), cursor);
-    let display = needle;
-    if (idx >= 0) {
-      cursor = idx + needle.length;
-      let extra = "";
-      while (cursor < text.length && /[.,!?;:'"”’)\]]/.test(text[cursor])) {
-        extra += text[cursor];
-        cursor += 1;
-      }
-      display = needle + extra;
-      while (cursor < text.length && /\s/.test(text[cursor])) cursor += 1;
+function updateCaption(now) {
+  const index = ReadAlong.indexAt(sentences, now);
+  const { words } = sentences[index];
+  if (index !== sentenceIndex) {
+    const sentence = document.createElement("span");
+    sentence.className = "karaoke-sentence";
+    for (const word of words) {
+      const span = document.createElement("span");
+      span.className = "karaoke-word " + roleClass(word.role);
+      span.textContent = word.display;
+      sentence.append(span, " ");
     }
-    return { ...word, display };
-  });
-}
-function sentenceGroups(words) {
-  const groups = [];
-  let current = [];
-  for (const word of words) {
-    current.push(word);
-    if (/[.!?]["”']?$/.test(word.display || word.text)) {
-      groups.push(current);
-      current = [];
-    }
+    captionLine.replaceChildren(sentence);
+    captionLine.scrollTop = 0;
+    sentenceIndex = index;
+    highlightedIndex = -1;
   }
-  if (current.length) groups.push(current);
-  return groups;
-}
-function renderCaption(timings) {
-  const line = document.getElementById("caption-line");
-  line.innerHTML = "";
-  timings.paragraphs.forEach((para) => {
-    sentenceGroups(punctuateWords(para)).forEach((group) => {
-      const sentence = document.createElement("span");
-      sentence.className = "karaoke-sentence";
-      group.forEach((word) => {
-        const span = document.createElement("span");
-        span.className = "karaoke-word " + roleClass(word.role);
-        span.textContent = word.display || word.text;
-        span.dataset.start = String(word.startMs);
-        span.dataset.end = String(word.endMs);
-        sentence.appendChild(span);
-        sentence.appendChild(document.createTextNode(" "));
-      });
-      line.appendChild(sentence);
-    });
-  });
-  [...line.querySelectorAll(".karaoke-sentence")].forEach((node, index) => {
-    node.hidden = index !== 0;
-  });
+  const pos = ReadAlong.indexAt(words, now);
+  const active = now >= words[pos].startMs && now < words[pos].endMs;
+  const past = now >= words[pos].endMs ? pos + 1 : pos;
+  // Avoid layout work between word boundaries.
+  const key = pos * 3 + (active ? 1 : past > pos ? 2 : 0);
+  if (key === highlightedIndex) return;
+  highlightedIndex = key;
+  const sentence = captionLine.firstElementChild;
+  sentence.classList.toggle("karaoke-sentence--active", active);
+  for (let i = 0; i < words.length; i++) {
+    const classes = sentence.children[i].classList;
+    classes.toggle("karaoke-word--past", i < past);
+    classes.toggle("karaoke-word--active", active && i === pos);
+  }
+  const word = sentence.children[pos];
+  const top = word.offsetTop;
+  if (top < captionLine.scrollTop || top + word.offsetHeight > captionLine.scrollTop + captionLine.clientHeight) {
+    captionLine.scrollTop = Math.max(0, top - word.offsetHeight);
+  }
 }
 function setPlayButton(label) {
-  document.getElementById("play-toggle").textContent = label;
-}
-function currentSlideIndex(now) {
-  let index = 0;
-  for (let i = 0; i < playSlides.length; i += 1) {
-    if (now >= playSlides[i].startMs) index = i;
-  }
-  return index;
+  playToggle.textContent = label;
 }
 function renderPips() {
   const pips = document.getElementById("slide-pips");
@@ -656,69 +645,62 @@ function setSlideCaption(slide) {
   const caption = document.getElementById("slide-caption");
   caption.textContent = (slide && slide.caption) || (playItem && playItem.title) || "";
 }
+let slideVersion = 0;
 function showSlide(index) {
-  if (!playSlides.length) return;
+  if (!playSlides.length || playSlideIndex === index) return;
   const current = document.getElementById("play-scene-img");
   const next = document.getElementById("play-scene-next");
   const slide = playSlides[index];
-  if (playSlideIndex === index) {
-    renderPips();
-    return;
-  }
-  setSlideCaption(slide);
-  if (playSlideIndex < 0) {
-    current.src = slide.src;
-    current.hidden = false;
-    next.hidden = true;
-    playSlideIndex = index;
-    renderPips();
-    return;
-  }
-  next.src = slide.src;
-  next.hidden = false;
-  next.classList.remove("fade-in");
-  void next.offsetWidth;
-  next.classList.add("fade-in");
-  const version = viewVersion;
-  window.setTimeout(() => {
-    if (viewVersion !== version || index !== playSlideIndex) return;
-    current.src = slide.src;
-    next.hidden = true;
-    next.classList.remove("fade-in");
-  }, 700);
+  const first = playSlideIndex < 0;
   playSlideIndex = index;
   renderPips();
+  setSlideCaption(slide);
+  const version = ++slideVersion;
+  next.hidden = true;
+  next.classList.remove("fade-in");
+  if (first) {
+    current.src = slide.src;
+    return;
+  }
+  // Keep the last illustration visible until the incoming one actually loads.
+  // A late response or animation must never overwrite a newer seek.
+  next.onerror = () => {
+    if (version !== slideVersion || playbackFailed) return;
+    current.src = playItem.tile;
+    showPlayError("This picture didn’t load. You can still listen.");
+  };
+  next.onload = () => {
+    if (version !== slideVersion) return;
+    const swap = () => {
+      if (version !== slideVersion) return;
+      current.src = slide.src;
+      next.hidden = true;
+      next.classList.remove("fade-in");
+    };
+    if (!playAudio || playAudio.paused || window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      swap();
+      return;
+    }
+    next.hidden = false;
+    next.classList.add("fade-in");
+    setTimeout(swap, 700);
+  };
+  next.src = slide.src;
+}
+function clockLabel(seconds) {
+  return Math.floor(seconds / 60) + ":" + String(Math.floor(seconds % 60)).padStart(2, "0");
 }
 function updateKaraoke() {
-  if (!playAudio || !playTimings) return;
+  if (!playAudio || !sentences.length) return;
   const now = playAudio.currentTime * 1000;
-  const words = [...document.querySelectorAll("#caption-line .karaoke-word")];
-  let active = -1;
-  for (let i = 0; i < words.length; i += 1) {
-    const start = Number(words[i].dataset.start);
-    const end = Number(words[i].dataset.end);
-    words[i].classList.toggle("karaoke-word--past", now >= end);
-    const on = now >= start && now < end;
-    words[i].classList.toggle("karaoke-word--active", on);
-    if (on) active = i;
-  }
-  document.querySelectorAll("#caption-line .karaoke-sentence").forEach((sentence) => {
-    sentence.classList.toggle(
-      "karaoke-sentence--active",
-      Boolean(sentence.querySelector(".karaoke-word--active"))
-    );
-  });
-  if (active >= 0) {
-    const sentence = words[active].closest(".karaoke-sentence");
-    const line = document.getElementById("caption-line");
-    [...line.querySelectorAll(".karaoke-sentence")].forEach((node) => {
-      node.hidden = node !== sentence;
-    });
-  }
-  showSlide(currentSlideIndex(now));
-  const fill = document.getElementById("play-progress-fill");
-  if (playAudio.duration) {
-    fill.style.width = `${Math.min(100, (playAudio.currentTime / playAudio.duration) * 100)}%`;
+  updateCaption(now);
+  showSlide(ReadAlong.indexAt(playSlides, now));
+  const seconds = playAudio.ended ? Number(progress.max) : Math.floor(now / 1000);
+  if (progress.dataset.seconds !== String(seconds)) {
+    progress.dataset.seconds = seconds;
+    progress.value = seconds;
+    document.getElementById("elapsed").textContent = clockLabel(seconds);
+    progress.setAttribute("aria-valuetext", clockLabel(seconds) + " of " + clockLabel(progress.max));
   }
 }
 function playLoop() {
@@ -730,16 +712,20 @@ function playLoop() {
   }
 }
 function musicSrc() {
-  return currentTheme === "day" ? "music/daytime-play.mp3" : "music/bedtime-oud.mp3";
+  return currentTheme === "day" ? "music/quiet/daytime-play.mp3" : "music/quiet/bedtime-oud.mp3";
 }
 function startMusic() {
   if (!musicOn) return;
   if (!playMusic) {
     playMusic = new Audio(musicSrc());
     playMusic.loop = true;
-    playMusic.volume = currentTheme === "day" ? 0.12 : 0.14;
   }
-  playMusic.play().catch(() => {});
+  const music = playMusic;
+  music.play().catch(error => {
+    if (music !== playMusic || error.name === "AbortError") return;
+    stopMusic();
+    musicToggle.textContent = "Retry music";
+  });
 }
 function markModeBadge() {
   if (currentTheme === "night") localStorage.setItem(playerKey("night-owl"), "1");
@@ -761,86 +747,131 @@ function awardPlayFinish(item) {
   celebrate.hidden = false;
 }
 
+function showPlayError(message) {
+  playError.hidden = false;
+  playError.textContent = message;
+}
+function failPlayback() {
+  playbackFailed = true;
+  playAudio?.pause();
+  stopMusic();
+  progress.disabled = true;
+  playToggle.disabled = false;
+  setPlayButton("Try again");
+  showPlayError("We couldn’t load this story. Check your connection and try again.");
+}
 async function startPlayAudio() {
-  if (!playAudio) return;
-  if (playAudio.ended) playAudio.currentTime = 0;
   const audio = playAudio;
+  if (audio.ended) audio.currentTime = 0;
   try {
     await audio.play();
-    if (audio !== playAudio || audio.paused) return;
-    startMusic();
-    setPlayButton("Pause!");
-    if (playRaf === null) playRaf = requestAnimationFrame(playLoop);
-  } catch {
-    if (audio !== playAudio) return;
-    const errorEl = document.getElementById("play-error");
-    errorEl.hidden = false;
-    errorEl.textContent = "Tap Play! to hear the story.";
+  } catch (error) {
+    if (audio !== playAudio || error.name === "AbortError") return;
+    if (error.name !== "NotAllowedError") return failPlayback();
+    setPlayButton("Play!");
+    showPlayError("Tap Play! to hear the story.");
   }
 }
 
-async function openPlay(item) {
+async function loadJson(path) {
+  const controller = new AbortController();
+  const timeout = setTimeout(() => controller.abort(), 15000);
+  try {
+    const response = await fetch(path, { signal: controller.signal });
+    if (!response.ok) throw new Error("Could not load " + path);
+    return await response.json();
+  } finally {
+    clearTimeout(timeout);
+  }
+}
+function loadSlides(item) {
+  if (!item.slides) return Promise.resolve([]);
+  return loadJson(item.slides).then(slides => {
+    if (!Array.isArray(slides) || !slides.every(s => s.src && Number.isFinite(s.startMs))) return [];
+    return slides;
+  }).catch(() => []);
+}
+async function openPlay(item, prepared) {
   if (!storyUnlocked(item)) return openLockedStory(item);
-  const errorEl = document.getElementById("play-error");
-  errorEl.hidden = true;
-  errorEl.textContent = "";
   stopPlay();
   const version = viewVersion;
-  document.getElementById("caption-line").replaceChildren();
-  document.getElementById("play-scene-img").src = item.tile;
-  document.getElementById("play-scene-next").hidden = true;
   playItem = item;
+  playError.hidden = true;
   document.body.classList.add("play-open");
   shelfView.hidden = true;
   storyView.hidden = true;
   playView.hidden = false;
   document.getElementById("play-title").textContent = item.title;
   document.getElementById("play-age").textContent = item.age;
-  setPlayButton("Play!");
   musicToggle.textContent = musicOn ? "Music on!" : "Music off!";
-  document.getElementById("play-progress-fill").style.width = "0";
-  playSlides = [
-    { src: item.tile, startMs: 0, caption: item.title },
-    { src: item.scene, startMs: 8000, caption: item.title },
-  ];
-  document.getElementById("slide-caption").textContent = item.title;
-  playAudio = new Audio(item.audio);
-  playAudio.preload = "auto";
-  playAudio.addEventListener("ended", () => {
-    if (version !== viewVersion) return;
-    updateKaraoke();
-    setPlayButton("Play again!");
-    if (playMusic) playMusic.pause();
-    if (!parentMode && storyUnlocked(item)) awardPlayFinish(item);
-  });
-  playAudio.addEventListener("timeupdate", updateKaraoke);
-  const playAttempt = startPlayAudio();
-  try {
-    if (item.slides) {
-      const slideRes = await fetch(item.slides);
-      if (slideRes.ok) {
-        const slides = await slideRes.json();
-        if (version !== viewVersion) return;
-        playSlides = slides;
-      }
-    }
-    const response = await fetch(item.timings);
-    if (!response.ok) throw new Error("timings");
-    const timings = await response.json();
-    if (version !== viewVersion) return;
-    playTimings = timings;
-    renderCaption(playTimings);
-    showSlide(0);
-    await playAttempt;
-  } catch {
-    if (version !== viewVersion) return;
-    playTimings = null;
-    document.getElementById("caption-line").innerHTML = "";
-    document.getElementById("slide-caption").textContent = item.title;
-    errorEl.hidden = false;
-    errorEl.textContent = "The story voice needs a moment. Try again.";
-  }
+  progress.disabled = true;
+  progress.value = 0;
+  delete progress.dataset.seconds;
+  progress.removeAttribute("aria-valuetext");
+  document.getElementById("elapsed").textContent = "0:00";
+  document.getElementById("duration").textContent = "0:00";
+  playToggle.disabled = true;
+  setPlayButton("Loading…");
+  captionLine.replaceChildren();
+  playSlides = [{ src: item.tile, startMs: 0, caption: item.title }];
+  showSlide(0);
   window.scrollTo(0, 0);
+
+  // A prepared timeline lets Safari start audio directly on the child's tap.
+  // On a slow connection keep the cover visible until the words are ready.
+  try {
+    const data = prepared?.ready || await (prepared?.pending || preparePlay(item, loadSlides(item)));
+    if (version !== viewVersion) return;
+    if (!data) return failPlayback();
+    sentences = data.sentences;
+    if (data.slides.length) playSlides = data.slides;
+    else playSlides.push({ src: item.fallbackScene || item.scene, startMs: 8000, caption: item.title });
+    if (item.slides && !data.slides.length) showPlayError("Some pictures didn’t load. You can still listen.");
+    progress.max = Math.ceil(data.durationMs / 1000);
+    document.getElementById("duration").textContent = clockLabel(progress.max);
+    playSlideIndex = -1;
+    const audio = new Audio(item.audio);
+    playAudio = audio;
+    audio.addEventListener("error", () => {
+      if (audio === playAudio) failPlayback();
+    });
+    audio.addEventListener("playing", () => {
+      if (audio !== playAudio || audio.paused) return;
+      if (data.slides.length) playError.hidden = true;
+      setPlayButton("Pause!");
+      startMusic();
+      if (playRaf === null) playRaf = requestAnimationFrame(playLoop);
+    });
+    audio.addEventListener("waiting", () => {
+      if (audio === playAudio) playMusic?.pause();
+    });
+    audio.addEventListener("pause", () => {
+      if (audio !== playAudio || !audio.paused) return;
+      playMusic?.pause();
+      if (!audio.ended && !playbackFailed) setPlayButton("Play!");
+    });
+    audio.addEventListener("ended", () => {
+      if (audio !== playAudio) return;
+      updateKaraoke();
+      setPlayButton("Play again!");
+      playMusic?.pause();
+      if (!parentMode && storyUnlocked(item)) awardPlayFinish(item);
+    });
+    audio.addEventListener("timeupdate", updateKaraoke);
+    audio.addEventListener("loadedmetadata", () => {
+      if (audio === playAudio && !playbackFailed) progress.disabled = false;
+    });
+    playToggle.disabled = false;
+    updateKaraoke();
+    startPlayAudio();
+  } catch {
+    if (version === viewVersion) failPlayback();
+  }
+}
+async function preparePlay(item, slides) {
+  const timings = await loadJson(item.timings);
+  if (timings.image !== item.image || !(timings.durationMs > 0)) throw new Error("Invalid timings");
+  return { sentences: ReadAlong.captions(timings), durationMs: timings.durationMs, slides: await slides };
 }
 function showStoryFromPlay() {
   playSfx("page");
@@ -849,12 +880,9 @@ function showStoryFromPlay() {
   if (lastStoryItem) openStory(lastStoryItem);
   else showShelf();
 }
-function seekPlay(event) {
+function seekPlay() {
   if (!playAudio || !playAudio.duration) return;
-  const bar = document.getElementById("play-progress");
-  const rect = bar.getBoundingClientRect();
-  const ratio = Math.min(1, Math.max(0, (event.clientX - rect.left) / rect.width));
-  playAudio.currentTime = ratio * playAudio.duration;
+  playAudio.currentTime = Math.min(progress.valueAsNumber, playAudio.duration);
   updateKaraoke();
 }
 
@@ -876,14 +904,19 @@ function renderPaywall(item) {
   storyEl.appendChild(panel);
 }
 
-function makePlayButton(item) {
+function makePlayButton(item, slides) {
+  const prepared = {};
+  prepared.pending = preparePlay(item, slides).then(data => {
+    prepared.ready = data;
+    return data;
+  }).catch(() => null);
   const playBtn = document.createElement("button");
   playBtn.type = "button";
   playBtn.id = "play-story";
   playBtn.textContent = "Play story!";
   playBtn.addEventListener("click", () => {
     playSfx("whoosh");
-    openPlay(item);
+    openPlay(item, prepared);
   });
   return playBtn;
 }
@@ -893,9 +926,17 @@ async function openStory(item) {
   playSfx("whoosh");
   playView.hidden = true;
   const version = viewVersion;
-  const story = lastStoryItem && lastStoryItem.image === item.image && lastStoryData
-    ? lastStoryData
-    : await (await fetch(item.story)).json();
+  let story;
+  try {
+    story = lastStoryItem?.image === item.image && lastStoryData
+      ? lastStoryData
+      : await loadJson(item.story);
+  } catch {
+    if (version !== viewVersion) return;
+    showShelf();
+    setShelfStatus("We couldn’t load this story. Tap its cover to try again.");
+    return;
+  }
   if (version !== viewVersion) return;
   lastStoryItem = item;
   lastStoryData = story;
@@ -916,22 +957,15 @@ async function openStory(item) {
   storyEl.appendChild(head);
 
   addPictureFrame(item.tile, "title-card", item.title, item.slides ? item.title : "The picture!");
-  if (!preview && hasVoice(item)) storyEl.appendChild(makePlayButton(item));
+  const slides = loadSlides(item);
+  if (!preview && hasVoice(item)) storyEl.appendChild(makePlayButton(item, slides));
   for (const label of story.labels) {
     const p = document.createElement("p");
     p.className = "label";
     p.textContent = label;
     storyEl.appendChild(p);
   }
-  let storySlides = [];
-  if (item.slides) {
-    try {
-      const slideRes = await fetch(item.slides);
-      if (slideRes.ok) storySlides = await slideRes.json();
-    } catch {
-      storySlides = [];
-    }
-  }
+  const storySlides = await slides;
   if (version !== viewVersion) return;
   const paras = preview ? story.paragraphs.slice(0, 2) : story.paragraphs;
   paras.forEach((para, index) => {
@@ -946,8 +980,8 @@ async function openStory(item) {
         addPictureFrame(slide.src, "scene", item.title, slide.caption || item.title);
       });
   });
-  if (!item.slides) {
-    addPictureFrame(item.scene, "scene", item.title, "The scene!");
+  if (!storySlides.length) {
+    addPictureFrame(item.fallbackScene || item.scene, "scene", item.title, "The scene!");
   }
 
   if (preview) {
@@ -1118,6 +1152,7 @@ document.querySelectorAll("#picker [data-player]").forEach((button) => {
 });
 themeToggle.addEventListener("click", toggleTheme);
 hudTheme.addEventListener("click", toggleTheme);
+playTheme.addEventListener("click", toggleTheme);
 parentToggle.addEventListener("click", () => {
   if (parentMode) exitParentMode();
   else {
@@ -1136,15 +1171,21 @@ document.addEventListener("visibilitychange", () => {
     exitParentMode();
   } else refreshBirthday();
 });
-document.getElementById("play-progress").addEventListener("click", seekPlay);
+progress.addEventListener("input", seekPlay);
 musicToggle.addEventListener("click", () => {
+  if (musicOn && !playMusic && playAudio && !playAudio.paused) {
+    musicToggle.textContent = "Music on!";
+    startMusic();
+    return;
+  }
   musicOn = !musicOn;
   localStorage.setItem(MUSIC_KEY, musicOn ? "on" : "off");
   musicToggle.textContent = musicOn ? "Music on!" : "Music off!";
   if (!musicOn) stopMusic();
   else if (playAudio && !playAudio.paused) startMusic();
 });
-document.getElementById("play-toggle").addEventListener("click", async () => {
+playToggle.addEventListener("click", async () => {
+  if (playbackFailed) return openPlay(playItem);
   if (!playAudio) return;
   if (playAudio.paused) await startPlayAudio();
   else {

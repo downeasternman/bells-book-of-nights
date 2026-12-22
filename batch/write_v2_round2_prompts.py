@@ -228,8 +228,8 @@ STORIES = [
             (6, 8, "They play a second careful game. Tawaddud offers a wager for a third. The Caliph watches from his couch.", "They play a second game, then a wager."),
             (9, 11, "Tawaddud gives up queen, rook, and knight. Those pieces sit off the board. The empty squares look strange.", "She gives up queen, rook, and knight."),
             (12, 13, "Tawaddud checkmates the expert a third time. His hat sits slightly crooked. She stays calm.", "Tawaddud checkmates the expert a third time."),
-            (14, 17, "The expert lays his hat and cloak beside the board. The Caliph sends a fresh cloak.", "The expert lays his hat and cloak by the board."),
-            (18, 24, "Later Tawaddud walks in the palace garden and remembers the quiet chess moves. The hall is behind her.", "Tawaddud walks in the garden after the games."),
+            (14, 23, "The expert lays his hat and cloak beside the board. The Caliph sends a fresh cloak.", "The expert lays his hat and cloak by the board."),
+            (24, 24, "Later Tawaddud walks in the palace garden and remembers the quiet chess moves. The hall is behind her.", "Tawaddud walks in the garden after the games."),
         ],
     },
     {

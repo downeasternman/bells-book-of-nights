@@ -9,6 +9,7 @@ import json
 import shutil
 import subprocess
 import sys
+import tempfile
 from pathlib import Path
 
 import edge_tts
@@ -136,6 +137,19 @@ def whitespace_tokens(text: str) -> list[str]:
     return [tok for tok in text.split() if tok]
 
 
+def letters(text: str) -> str:
+    return "".join(c for c in text.casefold() if c.isalnum())
+
+
+def cached_words(raw, encoded, words_path, request_path, request):
+    if not all(p.is_file() and p.stat().st_size for p in (raw, encoded, words_path)):
+        return None
+    if not request_path.exists() or load_json(request_path) != request:
+        return None
+    words = load_json(words_path)
+    return words if letters("".join(w["text"] for w in words)) == letters(request["text"]) else None
+
+
 async def build_story(story_id: str) -> None:
     story = load_json(DOCS / "stories" / f"{story_id}.json")
     paragraphs = list(story["paragraphs"])
@@ -149,6 +163,8 @@ async def build_story(story_id: str) -> None:
 
     out_dir = TTS / "out" / story_id
     out_dir.mkdir(parents=True, exist_ok=True)
+    timings_path = DOCS / "timings" / f"{story_id}.json"
+    previous = load_json(timings_path) if timings_path.exists() else {}
 
     speak_parts = []
     para_words: dict[int, list[dict]] = {i: [] for i in range(len(paragraphs))}
@@ -168,12 +184,27 @@ async def build_story(story_id: str) -> None:
         enc_path = out_dir / f"seg-{index:03d}.mp3"
         words_path = out_dir / f"seg-{index:03d}.words.json"
         print(f"  {index:03d} {role:10s} {spec['voice']} {spec['pitch']} :: {text[:64]}")
-        if raw_path.exists() and words_path.exists() and enc_path.exists():
-            words = load_json(words_path)
-        else:
-            words = await synth_segment(text, spec["voice"], spec["rate"], spec["pitch"], raw_path)
-            words_path.write_text(json.dumps(words), encoding="utf-8")
-            encode_mono(raw_path, enc_path)
+        request_path = out_dir / f"seg-{index:03d}.request.json"
+        request = dict(text=text, role=role, spec=spec)
+        # Adopt a legacy segment only if the last build agrees on the voice
+        # and the actual word boundaries agree with the current script.
+        if (not request_path.exists() and words_path.exists()
+                and previous.get("roles", {}).get(role) == spec
+                and text in previous.get("speakText", "")
+                and letters("".join(w["text"] for w in load_json(words_path))) == letters(text)):
+            request_path.write_text(json.dumps(request), encoding="utf-8")
+        words = cached_words(raw_path, enc_path, words_path, request_path, request)
+        if words is None:
+            with tempfile.TemporaryDirectory(dir=out_dir) as tmp:
+                raw, encoded = Path(tmp) / raw_path.name, Path(tmp) / enc_path.name
+                words = await synth_segment(text, spec["voice"], spec["rate"], spec["pitch"], raw)
+                if letters("".join(w["text"] for w in words)) != letters(text):
+                    raise ValueError(f"Spoken words do not match segment {index} of {story_id}")
+                encode_mono(raw, encoded)
+                raw.replace(raw_path)
+                encoded.replace(enc_path)
+                words_path.write_text(json.dumps(words), encoding="utf-8")
+                request_path.write_text(json.dumps(request), encoding="utf-8")
         raw_ms = probe_ms(raw_path)
         enc_ms = probe_ms(enc_path)
         scale = (enc_ms / raw_ms) if raw_ms else 1.0
@@ -242,7 +273,6 @@ async def build_story(story_id: str) -> None:
         "roles": payload["roles"],
         "paragraphs": timed_paragraphs,
     }
-    timings_path = DOCS / "timings" / f"{story_id}.json"
     timings_path.write_text(json.dumps(timings, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     size_kb = audio_path.stat().st_size / 1024
     print(f"  wrote {audio_path.name} ({size_kb:.0f} KB, {duration_ms} ms) and {timings_path.name}")

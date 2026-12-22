@@ -2,6 +2,7 @@
 const { test, before, after } = require("node:test");
 const assert = require("node:assert/strict");
 const path = require("node:path");
+const fs = require("node:fs");
 const { createHash } = require("node:crypto");
 const { chromium } = require("playwright");
 const catalog = require("../docs/catalog.json");
@@ -12,7 +13,7 @@ const codes = {
 };
 const base = "https://book.test/";
 let browser;
-before(async () => { browser = await chromium.launch({ channel: "chrome" }); });
+before(async () => { browser = await chromium.launch({ channel: "chrome", args: ["--disable-gpu"] }); });
 after(async () => { await browser?.close(); });
 
 async function setup(t, date = "2026-12-25T12:00:00", landscape = false) {
@@ -32,6 +33,18 @@ async function setup(t, date = "2026-12-25T12:00:00", landscape = false) {
     if (!url.startsWith(base)) return route.abort();
     const file = new URL(url).pathname.slice(1) || "index.html";
     if (file === "unlocks.json") return route.fulfill({ json: codes });
+    // Media seeking needs the same byte-range support as the deployed site.
+    const range = /^bytes=(\d+)-(\d*)$/.exec(route.request().headers().range);
+    if (range && file.endsWith(".mp3")) {
+      const bytes = fs.readFileSync(path.join(__dirname, "../docs", file));
+      const start = Number(range[1]);
+      const end = Math.min(Number(range[2] || bytes.length - 1), bytes.length - 1);
+      return route.fulfill({
+        status: 206, contentType: "audio/mpeg",
+        headers: { "accept-ranges": "bytes", "content-range": `bytes ${start}-${end}/${bytes.length}` },
+        body: bytes.subarray(start, end + 1),
+      });
+    }
     return route.fulfill({ path: path.join(__dirname, "../docs", file) });
   });
   await page.clock.setFixedTime(new Date(date + "-05:00"));
@@ -243,4 +256,218 @@ test("returning after sleep refreshes a locked preview on the birthday", async t
   await page.evaluate(() => document.dispatchEvent(new Event("visibilitychange")));
   await wait("#play-story");
   assert.equal(await page.locator(".paywall").count(), 0);
+});
+
+test("Day playback pauses with its music, seeks both ways, and rewards a finish once", async t => {
+  const { page, pick, click, wait } = await setup(t, undefined, true);
+  await page.goto(base);
+  await pick("bell");
+  await click(".tile");
+  await click("#play-story");
+  await wait("#play-toggle:has-text('Pause')");
+  await page.waitForFunction(() => playMusic && !playMusic.paused);
+  assert.ok(await page.evaluate(() => playMusic.src.endsWith("daytime-play.mp3")));
+  await click("#play-toggle");
+  assert.ok(await page.evaluate(() => playAudio.paused && playMusic.paused));
+  await click("#play-theme");
+  assert.ok(await page.evaluate(() => !playMusic));
+  await page.locator("#play-progress").fill("150");
+  await page.waitForFunction(() => playAudio.currentTime >= 149);
+  assert.equal(await page.locator("#elapsed").innerText(), "2:30");
+  assert.ok(await page.evaluate(() => playSlideIndex > 1 && sentenceIndex > 1));
+  assert.equal(await page.locator(".karaoke-sentence").count(), 1);
+  await page.locator("#play-progress").press("ArrowLeft");
+  assert.equal(await page.locator("#elapsed").innerText(), "2:29");
+  await page.locator("#play-progress").press("Home");
+  assert.equal(await page.evaluate(() => sentenceIndex), 0);
+  assert.equal(await page.evaluate(() => playSlideIndex), 0);
+  await click("#music-toggle");
+  await click("#play-toggle");
+  await wait("#play-toggle:has-text('Pause')");
+  assert.equal(await page.evaluate(() => playMusic), null);
+  for (let run = 0; run < 2; run++) {
+    await page.evaluate(() => { playAudio.currentTime = playAudio.duration - 0.3; });
+    await wait("#play-toggle:has-text('Play again')");
+    assert.equal(await page.evaluate(() => localStorage.getItem("bell-nights-stars-bell")), "4");
+    if (!run) {
+      await click("#celebrate-ok");
+      await click("#play-toggle");
+      await wait("#play-toggle:has-text('Pause')");
+    }
+  }
+  await click("#play-back");
+  await wait(".story-moral");
+  assert.ok(await page.evaluate(() => !playAudio && !playMusic));
+});
+
+test("Night mode recovers from missing timings and narration and falls back on a missing slide list", async t => {
+  const { page, pick, click, wait } = await setup(t, "2026-12-25T21:00:00");
+  await page.route("**/timings/*.json", route => route.abort(), { times: 1 });
+  await page.route("**/audio/*.mp3", route => route.abort(), { times: 1 });
+  await page.route("**/slides/*.json", route => route.fulfill({status: 503}));
+  await page.goto(base);
+  await pick("bell");
+  await click(".tile");
+  await click("#play-story");
+  await wait("#play-toggle:has-text('Try again')");
+  assert.ok(await page.evaluate(() => !playAudio && !playMusic));
+  await click("#play-toggle");
+  await page.waitForFunction(() => playbackFailed && playAudio?.error);
+  await click("#play-toggle");
+  await wait("#play-toggle:has-text('Pause')");
+  await wait("#play-error:has-text('pictures')");
+  assert.ok(await page.evaluate(() => playMusic.src.endsWith("bedtime-oud.mp3")));
+  await click("#play-back");
+  assert.ok(await page.evaluate(() => !playAudio && !playMusic));
+});
+
+test("leaving a slow story invalidates its delayed narration and captions", async t => {
+  const { page, pick, click, wait } = await setup(t);
+  let sendTimings;
+  const gate = new Promise(resolve => { sendTimings = resolve; });
+  await page.route("**/timings/005.json", async route => {
+    await gate;
+    await route.fallback();
+  });
+  await page.goto(base);
+  await pick("bell");
+  await click(".tile");
+  await click("#play-story");
+  await wait("#play-toggle:has-text('Loading')");
+  assert.ok(await page.evaluate(() => !playAudio));
+  await click("#play-back");
+  await click("#back");
+  await page.locator(".tile").nth(1).tap();
+  await click("#play-story");
+  await wait("#play-toggle:has-text('Pause')");
+  const second = await page.evaluate(() => playAudio.src);
+  const oldResponse = page.waitForResponse("**/timings/005.json");
+  sendTimings();
+  await oldResponse;
+  assert.equal(await page.evaluate(() => playAudio.src), second);
+  assert.ok(!second.endsWith("005.mp3"));
+});
+
+test("iPad-sized Day and Night views keep the current words and controls reachable", async t => {
+  const { page, pick, click, wait } = await setup(t);
+  await page.emulateMedia({ reducedMotion: "reduce" });
+  await page.goto(base);
+  await pick("bell");
+  await click(".tile");
+  await click("#play-story");
+  await wait("#play-toggle:has-text('Pause')");
+  await click("#play-toggle");
+  for (const theme of ["day", "night"]) {
+    if (theme === "night") await click("#play-theme");
+    for (const [width, height] of [[768, 1024], [1024, 768]]) {
+      await page.setViewportSize({width, height});
+      await page.evaluate(() => {
+        const long = sentences.reduce((a, b) => a.words.length > b.words.length ? a : b);
+        const last = long.words.at(-1);
+        playAudio.currentTime = (last.startMs + last.endMs) / 2000;
+        updateKaraoke();
+      });
+      await wait(".karaoke-word--active");
+      await page.waitForFunction(() => {
+        const image = document.getElementById("play-scene-img");
+        return image.complete && image.naturalWidth && image.getAttribute("src") === playSlides[playSlideIndex].src;
+      });
+      if (process.env.BOOK_SCREENSHOTS) {
+        await page.screenshot({fullPage: true, animations: "disabled", path: path.join(process.env.BOOK_SCREENSHOTS, theme + width + ".png")});
+      }
+      await page.locator("#play-toggle").click({trial:true});
+      const layout = await page.evaluate(() => {
+        const rect = selector => document.querySelector(selector).getBoundingClientRect();
+        return {
+          controls: rect("#play-controls").bottom, image: rect("#play-stage").height,
+          clipped: rect(".karaoke-word--active").bottom > rect("#caption-line").bottom + 1,
+          motion: getComputedStyle(document.querySelector("#play-scene-img")).animationName,
+        };
+      });
+      assert.ok(layout.controls <= height && layout.image > 130 && !layout.clipped, JSON.stringify(layout));
+      assert.equal(layout.motion, "none");
+    }
+  }
+});
+
+test("a missing illustration keeps the story playable and the next slide recovers", async t => {
+  const { page, pick, click, wait } = await setup(t);
+  await page.route("**/slides/v2/005-slide-1.jpg", route => route.abort());
+  await page.goto(base);
+  await pick("bell");
+  await click(".tile");
+  await click("#play-story");
+  await wait("#play-toggle:has-text('Pause')");
+  await wait("#play-error:has-text('picture')");
+  assert.ok(await page.evaluate(() => !playAudio.paused));
+  await click("#play-toggle");
+  await page.locator("#play-progress").fill("72");
+  await wait('#play-scene-img[src$="005-slide-2.jpg"]');
+  await click("#play-back");
+  await wait("#play-story");
+});
+
+test("reading recovers after a failed story fetch and music can be retried separately", async t => {
+  const { page, pick, click, wait } = await setup(t);
+  await page.route("**/stories/005.json", route => route.abort(), { times: 1 });
+  await page.route("**/music/quiet/daytime-play.mp3", route => route.abort(), { times: 1 });
+  await page.goto(base);
+  await pick("bell");
+  await click(".tile");
+  await wait("#shelf-status:has-text('try again')");
+  await click(".tile");
+  await click("#play-story");
+  await wait("#music-toggle:has-text('Retry')");
+  await click("#music-toggle");
+  await page.waitForFunction(() => playMusic && !playMusic.paused && !playAudio.paused);
+  await click("#play-theme");
+  await page.waitForFunction(() => playMusic && !playMusic.paused && playMusic.src.endsWith("/quiet/bedtime-oud.mp3"));
+  await page.evaluate(() => playAudio.pause());
+  await wait("#play-toggle:has-text('Play!')");
+  assert.ok(await page.evaluate(() => playMusic.paused));
+});
+
+test("a continuous Night story reaches every slide and the spoken moral", { timeout: 65000 }, async t => {
+  const { page, pick, click, wait } = await setup(t, "2026-12-25T21:00:00", true);
+  await page.goto(base);
+  await pick("bell");
+  await page.getByRole("button", { name: "The Ivory Tube", exact: true }).tap();
+  await click("#play-story");
+  await wait("#play-toggle:has-text('Pause')");
+  await page.evaluate(() => {
+    window.seenSlides = new Set([playSlideIndex]);
+    window.sawMoral = false;
+    playAudio.addEventListener("timeupdate", () => {
+      seenSlides.add(playSlideIndex);
+      if (captionLine.querySelector(".karaoke-word--role-moral")) sawMoral = true;
+    });
+    playAudio.playbackRate = 12;
+  });
+  await page.waitForSelector("#celebrate-ok", {timeout: 55000});
+  assert.deepEqual(await page.evaluate(() => [...seenSlides]), [0, 1, 2, 3, 4, 5]);
+  assert.ok(await page.evaluate(() => sawMoral && playMusic.paused && playAudio.ended));
+  await click("#celebrate-ok");
+  await click("#play-back");
+  await wait(".story-moral");
+  await click("#back");
+  await wait("#badge-list:has-text('Night owl')");
+  await wait("#badge-list:has-text('First story')");
+  await wait("#hud-stars:has-text('4 stars')");
+});
+
+test("the Great Bird keeps the correct bundle illustration if its cue sheet is missing", async t => {
+  const { page, pick, age, click, submit, wait } = await setup(t);
+  await page.route("**/slides/425.json", route => route.abort());
+  await page.goto(base);
+  await pick("bell");
+  await click("#parent-toggle");
+  await submit("P");
+  await age("6+");
+  await page.getByRole("button", { name: "Sewn Up for the Great Bird", exact: true }).tap();
+  await wait('#story img.scene[src$="425-slide-4.jpg"]');
+  await click("#play-story");
+  await wait("#play-toggle:has-text('Pause')");
+  await click("#play-toggle");
+  await page.locator("#play-progress").fill("15");
+  await wait('#play-scene-img[src$="425-slide-4.jpg"]');
 });

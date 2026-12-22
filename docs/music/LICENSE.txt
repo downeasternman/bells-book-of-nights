@@ -12,3 +12,8 @@ This mellow temple-style track is the CC0 fallback named in the project plan. It
 Daytime music daytime-play.mp3 was made for this project and may be used freely.
 
 UI sounds tap.wav, unlock.wav, star.wav, pop.wav, whoosh.wav, sparkle.wav, page.wav, gift.wav, nope.wav, day.wav, and night.wav were made for this project and may be used freely.
+
+The quiet/ playback copies use the same tracks and licences above. FFmpeg
+applied a gain of 0.12 to daytime-play.mp3 and 0.045 to bedtime-oud.mp3
+before encoding, so both have a consistent background level even when the
+device controls media volume. The source tracks remain unchanged.
