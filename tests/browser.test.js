@@ -4,7 +4,7 @@ const assert = require("node:assert/strict");
 const path = require("node:path");
 const fs = require("node:fs");
 const { createHash } = require("node:crypto");
-const { chromium } = require("playwright");
+const { chromium, webkit } = require("playwright");
 const catalog = require("../docs/catalog.json");
 const hash = value => createHash("sha256").update(value).digest("hex");
 const codes = {
@@ -13,7 +13,7 @@ const codes = {
 };
 const base = "https://book.test/";
 let browser;
-before(async () => { browser = await chromium.launch({ channel: "chrome", args: ["--disable-gpu"] }); });
+before(async () => { browser = process.env.BOOK_WEBKIT ? await webkit.launch() : await chromium.launch({ channel: "chrome", args: ["--disable-gpu"] }); });
 after(async () => { await browser?.close(); });
 
 async function setup(t, date = "2026-12-25T12:00:00", landscape = false) {
@@ -291,6 +291,7 @@ test("Day playback pauses with its music, seeks both ways, and rewards a finish 
     assert.equal(await page.evaluate(() => localStorage.getItem("bell-nights-stars-bell")), "4");
     if (!run) {
       await click("#celebrate-ok");
+      await wait("#play-quiz");
       await click("#play-toggle");
       await wait("#play-toggle:has-text('Pause')");
     }
@@ -470,4 +471,116 @@ test("the Great Bird keeps the correct bundle illustration if its cue sheet is m
   await click("#play-toggle");
   await page.locator("#play-progress").fill("15");
   await wait('#play-scene-img[src$="425-slide-4.jpg"]');
+});
+
+async function fitsGame(page) {
+  const sizes = await page.locator("#game").evaluate(el => ({
+    width: el.scrollWidth - el.clientWidth, height: el.scrollHeight - el.clientHeight,
+    targets: Array.from(el.querySelectorAll("button:not([hidden])")).every(b => b.offsetHeight >= 44)
+  }));
+  assert.deepEqual(sizes, {width:0,height:0,targets:true});
+}
+
+test("Rush tablet play, languages, pause, silver, and reader separation", async t => {
+  const {page, click, pick, wait} = await setup(t, undefined, true);
+  await page.goto(base);
+  await pick("bell");
+  await click("#rush-open");
+  await fitsGame(page);
+  await click('[data-mode="clock"]');
+  await click('[lang="ko"]');
+  await wait("#prompt[lang=en]");
+  await fitsGame(page);
+  await page.evaluate(() =>
+    document.querySelector("#answers button").click());
+  await click("#game-back");
+  await click("#rush-open");
+  await click('[data-mode="both"]');
+  const options = await page.locator("#answers").innerText();
+  await click('.languages [lang=ko]');
+  await wait("#prompt[lang=ko]");
+  await click('.languages [lang=es]');
+  await click('.languages [lang=es]');
+  await wait("#prompt[lang=es]");
+  assert.equal(await page.locator("#answers").innerText(),options);
+  await page.evaluate(() => window.dispatchEvent(new Event("pagehide")));
+  await wait("#game-pause:has-text('Resume')");
+  await click("#game-pause");
+  await page.setViewportSize({width:768,height:1024});
+  await fitsGame(page);
+  const value = await page.evaluate(() => {
+    const clue = document.querySelector("#clue");
+    if (clue.className === "count") return clue.children.length;
+    if (clue.className === "multiply") return clue.textContent.match(/\d+/g).reduce((a,b)=>a*b,1);
+    return Array.from({length:100}, (_,i)=>i+1).find(n=>PuzzleLanguages.number(n,"es")===clue.textContent);
+  });
+  await page.getByRole("button",{name:String(value),exact:true}).tap();
+  await wait("#result:has-text('silver')");
+  await click("#game-back");
+  await wait("#hud-stars:has-text('1 star')");
+  await click("#switch-player");
+  await pick("finn");
+  assert.equal(await page.isVisible("#rush-open"),false);
+  await click(".tile");
+  await click(".story-actions button");
+  assert.equal(await page.isVisible(".story-actions button:has-text('Quiz')"),false);
+});
+
+test("Story quiz allows retries and one gold star across reloads", async t => {
+  const {page, click, pick, wait} = await setup(t);
+  await page.goto(base);
+  await pick("bell");
+  await click(".tile");
+  await click(".story-actions button");
+  await click(".story-actions button:has-text('Quiz')");
+  await fitsGame(page);
+  const correct = await page.evaluate(() => StoryQuiz[lastStoryItem.image][1]);
+  const wrong = await page.evaluate(() => StoryQuiz[lastStoryItem.image][2]);
+  await page.getByRole("button",{name:wrong,exact:true}).tap();
+  await wait("#game:has-text('Try another')");
+  await page.getByRole("button",{name:correct,exact:true}).tap();
+  await wait("#game:has-text('+1 gold')");
+  await click("#game-back");
+  await page.reload();
+  await click(".tile");
+  await click(".story-actions button:has-text('Quiz')");
+  await page.getByRole("button",{name:correct,exact:true}).tap();
+  await wait("#game:has-text('already')");
+  await click("#game-back");
+  await wait("#hud-stars:has-text('3 stars')");
+});
+
+test("Rush picture puzzles only use finished accessible books", async t => {
+  const {page,click,pick,wait} = await setup(t, "2026-12-25T21:00:00",true);
+  await page.goto(base);
+  await pick("bell");
+  await page.evaluate(() => {
+    localStorage.setItem("bell-nights-played-bell",JSON.stringify([5,148,149,4]));
+    saveProfile(p=>p.hidden.push(149));
+  });
+  await click("#rush-open");
+  await click('[data-mode="strikes"]');
+  for (let i=0;i<8;i++) {
+    await wait("#answers button:not([disabled])");
+    const type = await page.locator("#clue").getAttribute("class");
+    await fitsGame(page);
+    if (type === "order" || type === "match") {
+      const urls = await page.locator("#game img").evaluateAll(imgs=>imgs.map(img=>img.src));
+      assert.ok(urls.every(url=>/005|148/.test(url)));
+      if (type === "match") return;
+      const first = urls.findIndex(url=>url.includes("slide-1."));
+      await page.locator("#answers button").nth(first).tap();
+      await wait("[data-step]");
+      await click("#answers button:not([disabled])");
+    } else {
+      const value = await page.evaluate(() => {
+        const clue = document.querySelector("#clue");
+        if (clue.className === "count") return clue.children.length;
+        if (clue.className === "multiply") return clue.textContent.match(/\d+/g).reduce((a,b)=>a*b,1);
+        return Array.from({length:100}, (_,i)=>i+1).find(n=>PuzzleLanguages.number(n,"en")===clue.textContent);
+      });
+      await page.getByRole("button",{name:String(value),exact:true}).tap();
+    }
+  }
+  assert.fail("No matching puzzle appeared");
 });

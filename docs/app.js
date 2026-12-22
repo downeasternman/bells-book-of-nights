@@ -292,7 +292,7 @@ function scheduleBirthday() {
 function refreshBirthday() {
   if (!currentPlayer || !profiles || !catalog.length || !picker.hidden) return;
   scheduleBirthday();
-  if (!shelfView.hidden) showShelf();
+  if (!shelfView.hidden && !document.getElementById("game").open) showShelf();
   else {
     renderAges();
     const panel = storyEl.querySelector(".paywall");
@@ -370,6 +370,7 @@ function renderHud() {
   document.getElementById("hud-star-fill").style.width = `${fill}%`;
 }
 function renderLeaderboard() {
+  Games.renderScores();
   const list = document.getElementById("leaderboard-list");
   const badgesEl = document.getElementById("badge-list");
   const rows = PLAYERS.map((player) => ({
@@ -465,6 +466,7 @@ function stopMusic() {
   }
 }
 function stopPlay() {
+  Games.reset();
   viewVersion++;
   slideVersion++;
   sentences = [];
@@ -732,6 +734,7 @@ function markModeBadge() {
   else localStorage.setItem(playerKey("day-reader"), "1");
 }
 function awardPlayFinish(item) {
+  Games.offerQuiz(item, document.getElementById("play-quiz"));
   const played = finishedSet();
   markModeBadge();
   if (played.has(item.image)) {
@@ -1041,6 +1044,7 @@ async function openStory(item) {
       markModeBadge();
     }
     readBtn.textContent = "Read!";
+    Games.offerQuiz(item, quizBtn);
     renderLeaderboard();
   });
   const trashBtn = document.createElement("button");
@@ -1051,7 +1055,10 @@ async function openStory(item) {
     pendingHide = item;
     hideConfirm.hidden = false;
   });
-  actions.append(readBtn, trashBtn);
+  const quizBtn = document.createElement("button");
+  quizBtn.hidden = true;
+  if (already || finishedSet().has(item.image)) Games.offerQuiz(item, quizBtn);
+  actions.append(readBtn, quizBtn, trashBtn);
   storyEl.appendChild(actions);
   window.scrollTo(0, 0);
 }
