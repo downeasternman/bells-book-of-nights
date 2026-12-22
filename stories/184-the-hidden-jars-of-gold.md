@@ -44,4 +44,4 @@ They worked the next day. Kamar al-Zaman packed fifty bottles. In one of them, u
 
 That night they ate bread and olives under the carob tree. The sea wind moved the leaves. Kamar al-Zaman touched the bottle that held the jewel and thought of Budur. The ship would come. The road would be long. But the hidden jars had given him a way forward, and the old gardener, who had shared his bread, now shared his good fortune. They sat until the stars came out. Then the garden grew quiet, and for the first time in a long while the prince slept without weeping.
 
-Moral: Hidden gold can open a way forward when the road is long. Pack the jewel with care, and wait for the ship.
+Moral: The gardener shared his bread when the prince had little. When the prince found gold, he shared it too.

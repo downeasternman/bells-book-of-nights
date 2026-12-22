@@ -38,4 +38,4 @@ At last a ship came, and merchants bought coconuts. Sindbad had a store ready. H
 
 Sindbad smiled. He had come as a stranded stranger. He had learned a comic trade: toss a pebble, catch a coconut, and let the apes have the last chatter. The sea was calm. The nuts were stacked. He kept one coconut unopened, as a keepsake of the valley, and set it beside him on the deck. The city faded behind him, and the voyage home began in good humour. That night he slept without needing a boat, and in his dream the apes still threw, and he still laughed, and every coconut landed kindly in his arms.
 
-Moral: A comic trade can fill a stranded man’s store. Toss a pebble, catch a coconut, and let the apes have the last chatter.
+Moral: One kind way to help someone is to teach them how to do something for themselves.

@@ -62,4 +62,4 @@ He stood a moment by the Tigris and looked at the water where the apes had gone.
 
 Khalifah set off. The basket rode on his shoulder. The grass smelled fresh. Behind him the river kept its secrets. Ahead of him the city waited, and the road was still quiet enough for a fisherman to walk it in peace, with a great cat-fish hidden under green leaves, and an ape’s clear instructions held carefully in his mind.
 
-Moral: A morning of empty nets can end with a talking ape and a fish as big as a lamb. Walk the quiet road, and keep the wonder hidden under leaves.
+Moral: An empty net doesn’t mean an empty river. Some good things take more than ten tries.

@@ -37,4 +37,4 @@ For the rest of that day he walked through Shiraz with the tube wrapped safely i
 Note:
 A broker is a person who sells things for other people in the market.
 
-Moral: A small tube can show a far palace. Pay the honest price, and keep the wonder for the evening lamp.
+Moral: First take a peek. Does it do what the man says?

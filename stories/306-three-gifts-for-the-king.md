@@ -46,4 +46,4 @@ Before the hall emptied, the king walked from gift to gift. He touched the golde
 
 A child at the edge of the hall asked his mother which gift she liked best. She said the peacock, because it kept time. The child said the horse, because it flew. The king, overhearing, smiled and said both answers were good. A kingdom needs warning, and hours, and wonder. That night the three gifts stood together, and the festival slept.
 
-Moral: A kingdom needs warning, hours, and wonder. Both the peacock and the flying horse can be the right gift.
+Moral: You can love the peacock best and I can love the horse best. We can both be right.

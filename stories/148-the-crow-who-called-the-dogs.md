@@ -30,4 +30,4 @@ The Leopard was gone. The meadow was quiet again, except for the sheep and the f
 
 They talked a little more, softly, about ordinary things: the wind, the grass, and the taste of the evening air. Then the Crow tucked his head under his wing, and the Cat curled her tail around her paws. Night came gently over the meadow, and both of them slept in peace.
 
-Moral: Friends who warn each other can send danger away. The Crow called the dogs, and the meadow grew quiet again.
+Moral: When a friend is in trouble, you can call for help.

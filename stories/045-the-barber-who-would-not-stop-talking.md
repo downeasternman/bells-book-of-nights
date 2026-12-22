@@ -60,4 +60,4 @@ The young man sat with soap on one side of his head and hair on the other, watch
 
 So the young man waited, half shaved, while the barber who would not stop talking sat among the open bottles and enjoyed every scent, as if a Friday visit could wait forever on a cork and a story.
 
-Moral: A Friday visit can wait forever if the talk never stops. A tidy head is no use if the guest never leaves the bottles.
+Moral: When someone is waiting for a haircut, finish the haircut first. The story can wait.

@@ -54,4 +54,4 @@ Talib said that such bottles might still be found in the far west, near the road
 
 On the beach in Talib’s tale, the important moment had already happened. A fisherman had opened a sealed copper bottle. A jinni had risen, sorry for the trouble, and gone in peace. The nets were mended. The children went back to their play. The fisherman coiled his rope and said he would tell the story at supper, and no one would believe the bottle until he showed the broken seal. The sea kept its small waves, and the evening came down kindly on the shore.
 
-Moral: Open a sealed bottle with care. Some jinn go in peace if you let them, and the nets can be mended after.
+Moral: A good way to say thank you is to lend a hand. The jinni mended the fisherman’s net.

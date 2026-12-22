@@ -50,4 +50,4 @@ That evening the lamps were lit, and the house felt larger than it had in the mo
 
 Before bed he went back to the quiet room, not because he had to, but because he wanted to fetch his favourite book. The trap-door stood open. The lamp below made a warm square on the steps. Ala al-Din looked down, then up at the sitting room, and smiled. Both places belonged to him now. He carried the book upstairs, closed the trap-door gently, and slept in a room with a window that opened on the street.
 
-Moral: A child belongs in the open rooms of home. The quiet room below can still be his, but supper belongs at the family table.
+Moral: Keeping a child safe means giving him room to grow, too.

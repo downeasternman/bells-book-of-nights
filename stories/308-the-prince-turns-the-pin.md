@@ -42,4 +42,4 @@ The lamp was lit. The ebony horse was gone from the courtyard, and the prince wi
 
 If you listen at the end of this story, you will not hear a landing. You will hear only the wind, and the prince’s steady breath, and the soft creak of a wooden saddle far above the world. That is enough for tonight. The pin was turned. The horse flew. The prince went out of sight, brave and awake, into a sky that still had room for wonder.
 
-Moral: Turn the pin, and the horse flies. Some flights go on past sight, with only the wind and the creak of the saddle.
+Moral: Before you fly up into the clouds, ask how to get back down!

@@ -40,4 +40,4 @@ He rested his cheek on the rough wood and breathed. The island that had sunk was
 
 When he opened them, the branch was still in his hand. The tub still floated. The shore waited, quiet and green. He would climb up when his strength returned. For now it was enough to cling, to breathe, and to know that the sea had not taken him.
 
-Moral: Cling to the simple mercy. Not every green shore is land, and a wooden tub can keep you afloat.
+Moral: Never laugh at a plain wooden tub. On the day an island swims away, it might be the most precious thing you own.

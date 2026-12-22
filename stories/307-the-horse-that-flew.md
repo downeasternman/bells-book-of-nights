@@ -42,4 +42,4 @@ The page looked. The horse looked back with carved eyes. Somewhere above the pal
 
 In the morning the story would be told again in kitchens and courtyards: how a wooden horse left the ground, how a sage rode the air, and how both came home. For tonight, the telling could wait. The horse stood still. The palace slept. And the sky, which had held a wonder at noon, held only stars.
 
-Moral: A wooden horse can leave the ground and still come home. The gifts were real, and the sky held a wonder at noon.
+Moral: Before you say, “It’s only wood,” give the horse a chance to fly.

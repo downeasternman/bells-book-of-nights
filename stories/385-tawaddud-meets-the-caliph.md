@@ -68,4 +68,4 @@ They slept. In the morning the court would gather again. For now the learned gir
 
 Before sleep, Tawaddud read a page of poetry by the lamp, not to show off, but because reading calmed her. Abu al-Husn sat nearby and thought of the empty house they had left that morning. He had walked to the palace with little hope. Now a Caliph had listened, and scholars had been sent for, and a girl from his household had spoken like a teacher. He thanked her. She said the thanks belonged to the years of study, and to the chance to use them. Then she closed the book. The palace night watch passed in the corridor. Tomorrow would bring more questions. Tonight, meeting the Caliph was enough, and the learned girl slept without fear.
 
-Moral: Learning spoken clearly can open a palace door. A Caliph can listen, and a young scholar can rest after the first meeting.
+Moral: When you’ve worked hard to learn something, stand tall and say what you know.

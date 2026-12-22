@@ -46,4 +46,4 @@ Badr al-Din stopped. He understood. He had followed too far. He bowed, and watch
 
 That evening he opened his shop again and sold sweets to ordinary customers. A woman bought a pot for her children. A porter bought a spoonful and ate it standing in the doorway. Badr al-Din served them kindly, but his thoughts kept walking the western road after the boy. He did not know that the boy he had fed was his own son. Ajib did not know that the cook who followed him through the city was his own father. The knowing went only one way, and even that knowing was only a feeling, warm and unexplained, like the taste of pomegranate and sugar on a long road. The shop grew quiet. Badr al-Din wiped the counter and kept the boy’s face in his mind until the lamps were put out.
 
-Moral: Follow a dear face only so far. Some roads belong to the child, and the cook must turn back to his shop.
+Moral: Even when you’d love a little more company, it’s kind to stop when someone asks you to.

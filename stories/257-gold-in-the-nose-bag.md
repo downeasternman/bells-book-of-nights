@@ -48,4 +48,4 @@ And in the palace, Harun al-Rashid remembered the judge who had come without fus
 
 The next evening the Caliph told the story to a small circle of friends. He did not tell it to boast of gold. He told it because the picture pleased him: a sleepy judge, a waiting mule, and a nose-bag that had gone out holding supper and come home holding thanks. Ja’afar laughed, and the laugh was easy, because the knot was gone. In Baghdad, that is how a good night ends: with friends at peace, a clever answer remembered, and a plain bag folded away until the next ordinary morning.
 
-Moral: A quiet judge can solve the knot and carry thanks home in the humblest bag. Gold need not travel in a proud purse.
+Moral: A plain old bag can carry a mule’s supper one minute and a fortune the next. Plain things are worth keeping.

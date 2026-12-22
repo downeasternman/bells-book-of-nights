@@ -48,4 +48,4 @@ Sometimes he looked up when a bird crossed the street. Sometimes he touched his 
 
 That was the day fortune visited the rope-maker, and the day a kite carried the visit away.
 
-Moral: Fortune can visit without asking, and a kite can carry the visit away. Go back to the rope, turn after turn.
+Moral: The bird took Hasan’s gold, but it couldn’t take what he knew. He could still make rope.

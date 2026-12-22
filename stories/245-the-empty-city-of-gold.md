@@ -32,4 +32,4 @@ He rode home through the cool evening. In his pouch the pearls clicked softly, a
 
 On the road he met the shepherd again. The shepherd asked if he had found the camel. Abdullah said he had not found her, and that he still hoped she had found her own way home. Then he showed one pearl, not to boast, but because the shepherd had been kind enough to answer a question in the morning. The shepherd turned the pearl in the firelight and said, “The desert keeps more secrets than lost animals.” Abdullah nodded. He did not tell the whole city that night. Some wonders need a quiet evening first, and a cup of water, and sleep.
 
-Moral: Take one pearl from a wonder, not a boast. Still hope the lost camel found her own way home.
+Moral: You can enjoy a whole city of treasures without filling your bags.

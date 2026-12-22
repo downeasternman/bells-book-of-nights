@@ -58,4 +58,4 @@ Ali the Persian finished speaking. The Caliph Harun al-Rashid laughed until he l
 
 And that is how a stolen bag, two wild lists, and one wise order from the Kazi ended with bread, a lemon, cheese, and olives.
 
-Moral: Open the bag. Wild boasts cannot put treasure where only bread, cheese, and olives sit.
+Moral: Two tall tales and one little bag. Want the truth? Open the bag!

@@ -32,4 +32,4 @@ Fitnah looked again. The camel shifted. The young man woke, found himself on the
 
 Ghanim was set down at the hospital gate. Later a kind syndic of the market found him, took him home, and asked his wife to nurse him. She washed his hands and face, gave him clean clothes, and set broth beside the bed. In the village mosque, the last crumbs of the shared bread lay on the mat. Three people who belonged to one another had met, eaten, and parted, each thinking the others were strangers. The bread had been given freely, and for that one night they had not been alone. Somewhere on the road, the mother and Fitnah still walked towards Baghdad, not knowing that the thin young man on the camel was the one they sought.
 
-Moral: Shared bread can lead a lost son back to care. Kindness on the road can still find him a bed and a bowl of broth.
+Moral: You don’t have to know someone’s name to share your bread.

@@ -52,4 +52,4 @@ Outside, the palace went about its ordinary day. Cooks in other rooms chopped on
 
 For that evening, though, the wonder was enough. The fish had answered. The figure had heard them. And everyone in the kitchen had seen, with their own eyes, that a pan of supper could speak. The Sultan sat down, still listening, and the kitchen grew quiet around the cooling pan.
 
-Moral: Even a pan of supper can speak if you listen. The fish kept their promise, and the kitchen saw it.
+Moral: When someone tells you something hard to believe, listen first. Then go and see for yourself.

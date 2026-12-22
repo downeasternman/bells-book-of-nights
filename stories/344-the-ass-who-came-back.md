@@ -58,4 +58,4 @@ The simple man smiled. He hung the old halter on its peg. The stall was still em
 
 That night he slept, and in his dream a grey donkey stood in the market and waited, while a simple man leaned close and kept his promise, softly, with a finger to his lips.
 
-Moral: Keep a promise, even a whispered one. Tomorrow ask plain questions, and do not buy a donkey on a tale alone.
+Moral: When a story sounds funny, it’s all right to ask, “Is that really true?”

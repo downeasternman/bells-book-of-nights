@@ -56,4 +56,4 @@ The Caliph watched the small court: the jar, the olives, the tasting, the earnes
 
 For now the game went on under the moon. The boys tasted the olives. The jar stood open. And the night kept the secret of a Caliph in the shadows, listening while children found the truth by flavour.
 
-Moral: A child at play may ask the question the grown court never asked. Taste the olives, and the fresh fruit can tell the truth.
+Moral: Even a little judge can ask a big question. If these olives are so old, why do they taste so fresh?

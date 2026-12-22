@@ -76,4 +76,4 @@ Khalifah stayed awake a little while, listening to the quiet. The chest that had
 
 He closed his eyes. Outside, Baghdad slept. Inside, the lamp burned low, and the two of them rested until morning.
 
-Moral: A stirring chest may hide a sleeping guest, not a monster. A broken lock can still end in a simple kindness.
+Moral: You bought a chance to help. That is a better bargain.

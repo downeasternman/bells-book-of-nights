@@ -82,4 +82,4 @@ Hasan lay down to sleep with the wonder still warm in his mind. He did not know 
 
 In the morning the shop would open again. The crucible would wait on its stand. For now the story rested where the gold had rested: bright, finished, and enough.
 
-Moral: Wonder is enough for one night. Gold that is real can rest until morning, even if the powder’s secret is not yet known.
+Moral: You can be amazed by something wonderful and still ask how it works.

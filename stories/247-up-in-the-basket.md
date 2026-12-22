@@ -64,4 +64,4 @@ After he woke, Isaac sat by his own window and looked towards the lane. In dayli
 
 He did not tell the Caliph. He did not boast in the market. He only remembered a night when music had made him merry, a basket had lifted him like a guest, and a house of lamps had welcomed a stranger without unkindness. When he woke, Baghdad was ordinary again: carts, calls, and sunlight on the walls. But Isaac smiled, because some nights are gifts, and a hanging basket can be a door.
 
-Moral: A night of unexpected kindness is worth remembering without boasting. Baghdad can be ordinary again in the morning.
+Moral: Sometimes it’s sweeter to listen to someone sing your song than to tell them you made up the tune.

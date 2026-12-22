@@ -58,4 +58,4 @@ In the morning the rich man heard the tale and smiled. “Keep your gifts for to
 
 The Fakir nodded. He touched his still-sticky beard and laughed again. Then he sat in the sun with his staff across his knees, and he did not swing it at the air.
 
-Moral: Grand plans built on unsold butter can smash the real jar. Keep today’s gift for today.
+Moral: Dream your big dreams, but watch where you wave that stick! That jar of butter is still there.

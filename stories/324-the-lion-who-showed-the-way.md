@@ -40,4 +40,4 @@ That night, if he looked back in memory, he saw not a frightening beast, but a g
 
 When he woke, the mountain was nearer. He could see pale cliffs and a line of trees. The fisherman pointed and said the castle stood higher up, hidden from the beach. Uns al-Wujud thanked him again. He thought of the lion one more time, not as a danger in the desert, but as the friend who had sat, and listened, and shown the way. Without that meeting, he might still be wandering on the empty sand. With it, he had found the caravan track, the shore, and now the crossing. The boat bumped the far beach. Uns al-Wujud stepped onto the new land, rested, and looked up the mountain path. The lion’s work was done. His own road continued, quieter now, under a clear sky.
 
-Moral: A feared beast can be the guide who sets you on the true path. Remember the lion as a shower of the way, not only as a danger.
+Moral: The lion he feared became the guide he needed. First impressions can be wrong.

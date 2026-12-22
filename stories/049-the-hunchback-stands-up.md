@@ -38,4 +38,4 @@ That night the tailor and his wife sat quietly at home. The hunchback sent them 
 
 And so the pardon held, and the hunchback stood alive among them, and the city slept more easily for knowing that a fright can end in a sneeze, a laugh, and a king’s kind word.
 
-Moral: A fright can end in a sneeze, a laugh, and a king’s kind word. The hunchback can stand up alive among them.
+Moral: Even when everyone agrees, it’s worth taking one more careful look.

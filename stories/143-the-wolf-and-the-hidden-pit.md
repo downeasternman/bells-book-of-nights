@@ -68,4 +68,4 @@ The fox tipped his head. “First sit still,” he said. “A pit is a hard teac
 
 And there the wolf stayed, in the hidden pit under the vineyard gap, dusty, cross, and caught by his own hurry, while the careful fox kept his paws on solid ground.
 
-Moral: Hurry can fall into the pit that care walks around. A pit is a hard teacher, and solid ground is the safer path.
+Moral: The fox looked. The wolf rushed. Look before you step!

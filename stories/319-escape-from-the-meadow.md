@@ -42,4 +42,4 @@ Servants brought supper. Lamps were lit. The Prince told the story of the meadow
 
 Shams al-Nahar ate slowly, still remembering the grass of the meadow and the sudden lift of the horse. She thanked the Prince for coming to find her. He said he would have searched every city until he did. Outside, the night wind moved the garden leaves. Inside, the family sat together, and the ebony horse, which had carried them away from watching soldiers, rested at last. The King asked that the horse be kept in a quiet place. The Prince agreed. For this night, flying could wait. Sleep was enough.
 
-Moral: Search until you find the one left behind. Then bring her home, and sit together after the danger.
+Moral: If you leave a friend behind, go back for her. And when she’s safe, stay awhile.

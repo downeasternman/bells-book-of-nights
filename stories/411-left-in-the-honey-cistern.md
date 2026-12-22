@@ -44,4 +44,4 @@ Hasib did not know yet that the cistern held more secrets than honey. He only kn
 
 When he woke, the square of sky was pale gold. His clothes crackled when he moved. He stood, stretched, and called once more, just in case the woodcutters had come back. The cave answered with silence. Hasib sighed, then smiled a little, because the mess was so complete that it had become almost funny. He wiped his face with a corner of cloth that was slightly less sticky than the rest. He was still in the cistern. He was still left behind. But he was awake, unhurt, and ready to look for a way onward when the day grew brighter. For now the honey cistern held him, and the mountain morning began. He listened for donkey hooves on the path, heard none, and settled himself to wait a little longer in the sticky quiet. A bee hummed somewhere above the cave, as if to remind him how the honey had begun.
 
-Moral: Wait bravely when others leave you behind. The sticky pit may hide more than honey.
+Moral: Before you count the jars, count your friends. Make sure everyone gets home.

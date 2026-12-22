@@ -74,4 +74,4 @@ Before sleep, Abdullah sat by the door and looked towards the dark line of the s
 
 Tomorrow he would gather fruit and go back to the shore. He would call the name they now shared. For tonight it was enough to know that the sea had sent him not a monster, but a friend.
 
-Moral: The catch in the net may be a person. The sea can send a friend, not a monster.
+Moral: When good luck comes your way, remember the friend who shared his bread with you.

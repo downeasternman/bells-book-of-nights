@@ -51,4 +51,4 @@ In the morning a servant folded the hat and cloak and put them in a chest. The c
 
 Abu al-Husn asked Tawaddud whether she had been nervous. She said she had been careful, which was better than nervous. They walked in the palace garden before the next lesson. The game was finished. Tawaddud looked at the fountain and thought of quiet moves, one after another, until the pattern was clear. Then she went in to breakfast, and the court remembered the girl who had said checkmate three times.
 
-Moral: Careful moves, one after another, can beat a proud expert. Being careful is better than being nervous.
+Moral: Take your time. Look at the whole board. You might spot a move even the expert missed.

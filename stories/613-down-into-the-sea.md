@@ -70,4 +70,4 @@ Badr Basim looked. He saw a ray glide over the sand like a soft kite. He saw lig
 
 They went on, two figures moving through the clear deep, until the shore was far behind and the sea country opened around them. The dive was done. The visit had begun. And above, on the dry stones, Julnar stood in the sun and waited for her son to come home again, as he had promised.
 
-Moral: Keep the promise to come home. A walk in the deep is a visit, and the shore still waits in the sun.
+Moral: When someone is waiting for you, remember the promise you made to come home.

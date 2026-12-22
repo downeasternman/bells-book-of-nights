@@ -40,4 +40,4 @@ In the evening the ape sat by the door and watched the river light. Abu Mohammed
 
 The ape blinked, as apes do, and stole a grape, as apes do. Then he sat in the doorway and watched the street, a small sailor home from the sea. In Bassorah, children later pointed at the harbour and said, “That is where the ape dived.” Merchants smiled. And Abu Mohammed, who had once been too lazy to leave the sun, learned that help can come from an unexpected friend, and that a handful of jewels can begin with a handful of kindness.
 
-Moral: Ask for a profit from China, and a diver may come home instead. The ape who brought up jewels was not the bargain anyone named.
+Moral: A friend can be worth more than a handful of jewels. Treat him kindly before you know what he can do.

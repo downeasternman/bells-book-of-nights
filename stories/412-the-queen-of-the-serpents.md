@@ -50,4 +50,4 @@ When the Queen paused, she asked if he was comfortable. Hasib said he was. A ser
 
 He looked once more at the golden tray, and at the crystal Queen who had been carried on it. He remembered the first moment of surprise, and how quickly surprise had turned to wonder. The serpents were large, but they were courteous. The hall was strange, but it was kind. Hasib lay down on a folded cloth they brought him, and the Queen wished him a quiet rest. Above, the woodcutters’ mountain slept under ordinary stars. Below, a boy who had been left in a honey cistern slept among serpents, safe, and the golden tray gleamed faintly until morning. When he stirred, the Queen was still there, and the wondrous court had not vanished like a dream. Hasib sat up, greeted her again, and felt glad that the serpents had been gentle hosts in that shining hall. The golden tray still rested by the throne, a quiet sign of the Queen’s arrival.
 
-Moral: Strange hosts can still be courteous. Surprise can turn to wonder when the hall is kind.
+Moral: A good host knows how to put a frightened guest at ease. The Queen began by offering Hasib something to eat.

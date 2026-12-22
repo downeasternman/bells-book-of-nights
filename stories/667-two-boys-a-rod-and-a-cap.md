@@ -66,4 +66,4 @@ Then he was alone again beside the river. The flat stones still showed the scuff
 
 By evening he found a sheltered place to rest. The wild country grew quiet. Hasan lay down under his cloak and remembered the brothers sitting on the stones, telling the secrets of their father’s gifts. The story of that meeting ended there, with the fight over, the treasures named, and the traveller ready for sleep.
 
-Moral: Treasures named in a fight still leave the listener to walk on. Remember the rod and the cap, and keep to your own road.
+Moral: Sometimes the best way to help two brothers stop fighting is to sit with them and give each one a turn to talk.

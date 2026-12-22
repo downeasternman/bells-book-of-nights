@@ -48,4 +48,4 @@ So the porter repeated them, more softly than before. The merchant listened, and
 
 Sindbad the Porter sat among the flowers and the quiet music. His load rested with the doorkeeper. His namesake, Sindbad the Seaman, poured him a cup of cool water. Outside, Baghdad went on with its noise and sun. Inside, two men named Sindbad sat together, and the evening began in peace.
 
-Moral: Two men can share one name. A porter can rest, eat, and hear how a merchant came by a harder road.
+Moral: You can see a man’s fine house from the street. To know what it cost him, sit down and listen to his story.

@@ -68,4 +68,4 @@ That night the house was quiet. Abdullah lay down and remembered the tent of wat
 
 In the morning there would be fruit to gather and a friend to meet. For now the visit was complete: a mild ointment, a first walk under the sea, and a peaceful return to land.
 
-Moral: A friend can lead you under the water and bring you safely back to land. The visit can be a wonder and still end at home.
+Moral: You can trust a friend and still ask, “How will we be safe?”

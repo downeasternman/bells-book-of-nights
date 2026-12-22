@@ -47,4 +47,4 @@ They sat together, the three of them, and told their stories: the bird, the gard
 
 Later they would tell King Armanus the truth, and he would marvel and be glad. That night they did not hurry. Lamps burned in the quiet room. Budur, still in her king’s coat, sat beside Kamar al-Zaman, and he held her hand. The laugh that had given her away still seemed to hang in the air, warm and familiar. Hayat al-Nufus brought fruit and then left them to talk. Outside, the City of Ebony settled into sleep, and the two who had been lost to each other were together again.
 
-Moral: A true laugh can give away the one you thought was lost. Sit together, tell the long road, and hold the hand that found you.
+Moral: You can change your clothes and put on a crown, but someone who loves you may still know your laugh.

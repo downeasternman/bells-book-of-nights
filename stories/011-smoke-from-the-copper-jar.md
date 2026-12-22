@@ -48,4 +48,4 @@ Then the ifrit lifted his arms, and the last of the smoke left the jar and joine
 
 That was how the fourth cast ended: not with fish, and not with gold, but with smoke from a copper jar, rising until it became a giant who startled the fisherman on the shore.
 
-Moral: The fourth cast may bring a sealed jar, not fish. Smoke from copper can rise until it becomes a giant.
+Moral: Even when your voice shakes, you can say what you mean.

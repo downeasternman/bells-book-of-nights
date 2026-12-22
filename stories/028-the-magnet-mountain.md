@@ -34,4 +34,4 @@ At last he reached the top. The dome stood there, yellow and quiet. The brass ho
 
 The voyage had gone wrong. The ships were gone. The mountain had called every nail out of the wood. Yet Ajib had reached the summit, and for that hour the climb was enough. He sat in the lee of the dome, looked out over the water, and waited for what the morning would bring. The brass horseman kept his silent watch. The sea shone. Ajib rested his back against the yellow dome and let the wind dry the last of the spray from his hair.
 
-Moral: Some shores pull every nail from the wood. Climb on, rest by the dome, and wait for what morning brings.
+Moral: When the mountain looks too high, take it one step at a time.

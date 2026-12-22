@@ -48,4 +48,4 @@ Musa agreed. He looked once more along the seamless wall, then returned to the c
 
 No gate opened. No one called from within. The host of travellers rested outside, safe and wondering, and the empty city kept its secret until morning. Musa slept at last with the picture of the twin towers still bright behind his eyes. In the camp a watchman walked softly, and the seamless wall kept its silence, shining a little even in the dark.
 
-Moral: Some cities keep their secret. Rest outside the seamless wall, and wait for morning.
+Moral: You don’t have to solve every riddle tonight. It will still be there in the morning.

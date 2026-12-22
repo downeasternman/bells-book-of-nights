@@ -62,4 +62,4 @@ Queen Jan Shah passed the door once, looked in, and saw him sleeping. She did no
 
 Night came softly over the city of Queen Jan Shah. In the closet the ape slept, dreaming of roads and rivers and a morning when he might stand up tall again. For this evening the story rested on the change itself: a bowl of water, a sprinkle of light, and a king who had become an ape.
 
-Moral: A stubborn guest may learn that a queen’s water can change more than thirst. The king who would not bow slept as an ape.
+Moral: You can stand by what you believe and still speak kindly to someone who believes differently.

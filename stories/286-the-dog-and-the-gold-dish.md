@@ -34,4 +34,4 @@ In his own town he fed stray dogs when he could, and he never passed a hungry tr
 
 On quiet evenings he would set out an extra bowl by his door, not because he expected a golden dog, but because kindness, once received, likes to be practised. The bowl was plain clay, not gold. That did not matter. What mattered was the open hand, and the memory of a hungry man being noticed.
 
-Moral: Kindness once received likes to be practised. Push a loaf, even if the bowl is plain clay and not gold.
+Moral: A dog once shared his supper with a hungry man. Now it’s the man’s turn to share.

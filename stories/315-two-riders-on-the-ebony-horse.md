@@ -50,4 +50,4 @@ That evening the garden filled with lanterns. King Sabur came out with the Queen
 
 Before she slept, Shams al-Nahar stood at a window and looked at the stars. She thought of the roof in Sana’a, of the sash that had held her steady, and of the meadow where they had rested. The journey had been long, but it had been her own choice. In the courtyard below, the ebony horse stood under a cloth, waiting for whatever morning might bring. The Prince passed the door, wished her good night, and went to his own room. The palace was quiet. The sky ride was over, and the two riders were home.
 
-Moral: A long journey can still be a choice freely made. The sash, the meadow, and the stars can all belong to the rider who chose the road.
+Moral: Speak up about the adventure you want. The princess did, and she got to see the world.

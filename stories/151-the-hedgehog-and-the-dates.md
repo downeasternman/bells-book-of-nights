@@ -30,4 +30,4 @@ When the work was done, the palm stood lighter, and the ground was clear. The He
 
 The Hedgehog’s wife tasted one date and smiled. The pigeons cooed softly to each other. The Hedgehog looked up at the tree, then back at his store, and closed his eyes. Night came over the palm, quiet and warm, and all of them rested until morning.
 
-Moral: Soft holy talk can hide a hungry plan. The dates that fall may fill another creature’s den.
+Moral: The hedgehog spoke sweetly. Did he share the dates?

@@ -36,4 +36,4 @@ In the dark he could still see the pale curve of the egg, like a moon that had c
 
 Sindbad the Seaman closed his eyes, not to sleep too deeply, but to rest. Tomorrow he would think about what to do. Tonight it was enough to know the truth of the white dome. He had been left sleeping on the island, and he had found a huge white dome that was a Rukh’s egg. The egg shone faintly under the stars, the great bird slept, and the island held them both in peace. Before he slept, he looked once more at the pale curve and whispered, “Good night, great egg. Good night, great bird.” Then the island grew quiet, and the lost merchant rested in the grass.
 
-Moral: Look closely. A white dome may be an egg, not a hill, and the ship that left you sleeping may already be gone.
+Moral: Take a second look before you decide what something is. Even a hill might hatch!

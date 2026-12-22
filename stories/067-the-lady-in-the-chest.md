@@ -30,4 +30,4 @@ At home he opened the chest again. Kut al-Kulub stepped out, looked at the carpe
 
 Ghanim gave her a quiet room, clean water, and a lamp for the evening. He slept across the courtyard, so that she might feel safe. Outside, Baghdad went about its day. Inside, the young lady who had been hidden and asleep was awake, fed, and unharmed. Ghanim sat by the door and listened to the ordinary sounds of the street, glad that a locked gate and a long night had led him to help her.
 
-Moral: An honest house can keep a hidden guest safe. Give a quiet room, clean water, and a lamp, and sleep across the courtyard.
+Moral: A kind host knows when to bring a lamp and when to give a guest some quiet.

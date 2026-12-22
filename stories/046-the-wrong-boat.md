@@ -40,4 +40,4 @@ He went home by the river, talking to anyone who would listen. “I boarded that
 
 The boatmen on the landing smiled when they saw him coming. A fruit seller offered him a date, as if to make up for the feast he had never found. The barber accepted it with a bow and began the story again from the beginning. They knew the tale already. The barber had boarded the prisoners’ boat, sure that he was going to a feast, and Baghdad had a new joke to tell by the evening lamps. He walked on, still talking, and the river kept its quiet beside him.
 
-Moral: Ask before you board. Not every boat on the river is a feast, and fine manners will not find the guests.
+Moral: Before you hop on a boat, ask where it’s going. You might be the only one dressed for a feast.

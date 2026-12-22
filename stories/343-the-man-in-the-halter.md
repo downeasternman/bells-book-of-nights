@@ -64,4 +64,4 @@ He started back along the road, the empty halter over his arm, already thinking 
 
 The dust settled. And that moment stayed clear: a simple man turning on the road, and a stranger standing where the donkey should have been.
 
-Moral: A simple heart can be fooled by a clever tale. Yesterday he led a donkey; today a man stood in the halter.
+Moral: That’s a clever tale. But wait a minute. Where did the donkey go?

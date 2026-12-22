@@ -42,4 +42,4 @@ Night settled over Baghdad. In the palace, Harun al-Rashid thought of golden tre
 
 Outside, the guards changed watch under battlements that stood straight again. One of them looked up and smiled, remembering the bow. Baghdad slept. The Caliph slept. And the man from Bassorah slept too, no longer the boy who would not leave the sun, but still, and always, Abu Mohammed Lazybones.
 
-Moral: Even a lazy youth can grow into a guest a palace will honour. The roof can bow, and the idle boy can sleep as a man.
+Moral: Laziness is a cosy blanket, but think of all the fun you miss if you never get up!

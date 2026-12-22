@@ -59,4 +59,4 @@ The neighbours promised. The five men walked home by different streets, not beca
 
 The lady and her friend were far away, safe on the road. In the empty sitting-room the tall cupboard stood open, five doors like five surprised mouths. The neighbours closed them gently. The house was quiet again. The five men were out, dressed in their own clothes, fed, and free to laugh at themselves. The comic hiding had ended in a comic rescue, and the night that followed was ordinary, peaceful, and kind.
 
-Moral: A clever escape can leave proud men to a quiet breakfast. The cupboard can stand open, and the city can smile by noon.
+Moral: When the joke is on you, have a laugh, then think about what you’ll do differently next time.

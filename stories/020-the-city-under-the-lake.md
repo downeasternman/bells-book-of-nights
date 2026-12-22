@@ -40,4 +40,4 @@ The Sultan and the prince walked through the restored streets. Shopkeepers bowed
 
 That evening the people lit lamps in every window. The prince sat with the Sultan on the palace steps and watched the city breathe. Fish no longer needed to lift their heads from the water. They were people again, home again, and the city under the lake had come back into the day.
 
-Moral: A hidden wrong can be undone. The fish can become people again, and the city can come back into the day.
+Moral: When the Sultan heard what was wrong, he stayed to help put it right. A whole city was glad he did.

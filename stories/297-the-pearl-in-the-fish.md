@@ -46,4 +46,4 @@ Before sleep, the youngest child asked to hear the market part again: the fish t
 
 In the morning the windows were opened wide, and the last of the fish smell went out into the street. The pearl was gone to the jeweller, but the wonder stayed. The family spun their cotton, ate their bread, and kept the story like a small lamp: useful, bright, and easy to share.
 
-Moral: An unwanted fish can hide a pearl. Keep the wonder like a small lamp, useful, bright, and easy to share.
+Moral: A pearl is a wonderful surprise. Being willing to share it is better still.

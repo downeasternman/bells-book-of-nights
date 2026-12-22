@@ -43,4 +43,4 @@ Evening came slowly on the mountain. Janshah wrapped the cloth around his should
 
 In the morning he woke to wind and light. The bundle was still beside him. The stitches he had cut hung like loose threads. He stood, looked down at the meadow, and saw that the merchant had gone. Janshah was not sorry. He had the cloth, the little knife, and his own two feet. He walked the ridge slowly, looking for a path that led onward rather than down into danger. The great bird did not return. The sky stayed wide and empty. The boy who had been sewn up for the great bird was free of the bundle, safe on the mountain, and ready for the next quiet step of his journey. He tied the cloth more neatly, drank from a rock pool, and set off along the ridge with the morning sun on his face. Behind him the high ledge kept its quiet, and the great bird did not come back.
 
-Moral: Keep your knife and your own two feet. Not every merchant’s plan is yours, and the sewn bundle can be left behind.
+Moral: Someone else may have a plan for you. You still get to ask questions and choose your own next step.
