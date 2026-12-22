@@ -1,0 +1,132 @@
+{
+  "image": 491,
+  "title": "Five Suitors in a Cupboard",
+  "age": "6+",
+  "burton": "491-v06-lady-locks-kazi-chief-police.png",
+  "characters": {
+    "lady": "The clever lady: long brown hair with no headscarf, a long blue dress, and a calm, clever smile.",
+    "kazi": "The Kazi, the judge: a short beard and a tall judge's hat. In the borrowed gown: a plain yellow gown and a kerchief.",
+    "police": "The Chief of Police: a black beard and a dark uniform. In the borrowed gown: a plain red gown and a patched cap.",
+    "wazir": "The Wazir: a grey beard and fine robes. In the borrowed gown: a plain blue gown and a tall red bonnet.",
+    "king": "The King: a gold crown and royal robes. In the borrowed gown: a patched brown gown.",
+    "carpenter": "The carpenter: a brown beard, a work apron, and a dusty cap, carrying tools.",
+    "friend": "The young merchant friend: a young man in a simple tunic.",
+    "cupboard": "The cupboard: a tall toy-block cupboard of red, blue, and yellow blocks, with five compartments one above the other, each with its own door and lock."
+  },
+  "places": {
+    "office": "The office of the Chief of Police, with a desk, cushions, and guards.",
+    "carpenter_shop": "A carpenter's workshop with wood shavings, planks, and tools.",
+    "sitting": "The lady's sitting-room: cushions, a low table set with tea, fruit, and cakes, and the tall cupboard against the wall.",
+    "street": "A quiet city street at evening, with a doorstep."
+  },
+  "slides": [
+    {
+      "slide": 1,
+      "paragraph": 3,
+      "camera": "Medium shot.",
+      "place": "office",
+      "cast": [
+        "lady",
+        "police"
+      ],
+      "state": "",
+      "moment": "The lady asks the Chief of Police to look into her friend's case. He smiles in a way she does not like, and she shakes her head politely.",
+      "caption": "Come to my house later."
+    },
+    {
+      "slide": 2,
+      "paragraph": 8,
+      "camera": "Medium shot.",
+      "place": "carpenter_shop",
+      "cast": [
+        "lady",
+        "carpenter"
+      ],
+      "state": "",
+      "moment": "The lady asks the carpenter to make her a tall cupboard with five compartments, one above the other, each with its own door and lock.",
+      "caption": "Five compartments, one above the other."
+    },
+    {
+      "slide": 3,
+      "paragraph": 13,
+      "camera": "Medium shot.",
+      "place": "sitting",
+      "cast": [
+        "kazi",
+        "lady",
+        "cupboard"
+      ],
+      "state": "The Kazi wears a plain yellow gown and a kerchief.",
+      "moment": "The Kazi, wishing to seem agreeable, has put on the yellow gown and looks more like a man dressed for a picnic. The lady smiles and offers tea, and someone knocks at the door.",
+      "caption": "A man dressed for a picnic."
+    },
+    {
+      "slide": 4,
+      "paragraph": 16,
+      "camera": "Medium shot.",
+      "place": "sitting",
+      "cast": [
+        "kazi",
+        "lady",
+        "cupboard"
+      ],
+      "state": "The Kazi wears a plain yellow gown.",
+      "moment": "The embarrassed Kazi in the yellow gown steps into the lowest compartment of the tall cupboard, and the lady reaches for the lock.",
+      "caption": "Into the lowest compartment."
+    },
+    {
+      "slide": 5,
+      "paragraph": 21,
+      "camera": "Medium shot.",
+      "place": "sitting",
+      "cast": [
+        "king",
+        "lady",
+        "cupboard"
+      ],
+      "state": "The King wears a patched brown gown.",
+      "moment": "The King, amused and curious, has put on the patched gown and looks like a gardener at a palace picnic. The lady bows politely.",
+      "caption": "Like a gardener at a palace picnic."
+    },
+    {
+      "slide": 6,
+      "paragraph": 28,
+      "camera": "Medium shot.",
+      "place": "sitting",
+      "cast": [
+        "carpenter",
+        "lady",
+        "cupboard"
+      ],
+      "state": "",
+      "moment": "The carpenter climbs into the top compartment to prove it is wide enough, while the lady holds the door, ready to lock it.",
+      "caption": "Please step in and see."
+    },
+    {
+      "slide": 7,
+      "paragraph": 29,
+      "camera": "Medium-wide shot.",
+      "place": "sitting",
+      "cast": [
+        "lady",
+        "friend",
+        "cupboard"
+      ],
+      "state": "",
+      "moment": "The lady brings the young merchant home and tells him the comic truth, pointing at the tall closed cupboard where five visitors are waiting.",
+      "caption": "Five visitors were waiting in a cupboard."
+    },
+    {
+      "slide": 8,
+      "paragraph": 33,
+      "camera": "Medium-wide shot.",
+      "place": "street",
+      "cast": [
+        "cupboard"
+      ],
+      "state": "",
+      "moment": "Evening: the tall cupboard stands closed in the quiet sitting-room, the afternoon tea untouched on the table, and a cat from next door sits on the step washing its face.",
+      "caption": "A cat from next door sat on the step."
+    }
+  ]
+}

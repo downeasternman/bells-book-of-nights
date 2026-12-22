@@ -1,0 +1,93 @@
+{
+  "image": 18,
+  "title": "The Fish Who Answered",
+  "age": "5+",
+  "burton": "018-v01-black-slave-bursts-kitchen-wall.png",
+  "characters": {
+    "fisherman": "The fisherman: a white turban, a grey beard, a cream shirt, and a blue vest with red trim and a red sash.",
+    "wazir": "The wazir: a cream turban with a red jewel, a long white beard, and a green robe with gold trim and a red sash.",
+    "sultan": "The Sultan: a red turban with a gold plume, a red robe with gold trim, and a pearl necklace.",
+    "cook": "The cook-maiden: long black hair and a golden yellow gown.",
+    "lady": "The young lady from the wall: a blue kerchief with tassels, gold rings and bracelets, a long blue-and-gold dress, and a long thin cane.",
+    "figure": "The tall figure from the wall: a smooth bald head, a short black beard, a dark grey-blue robe with gold trim and a red sash, and a green leafy branch in one hand.",
+    "fish": "Four bright fish: one white, one red, one blue, and one yellow, like painted toys.",
+    "witnesses": "Three palace witnesses in plain orange, teal, and brown robes with small white caps."
+  },
+  "places": {
+    "lake": "A still blue mountain lake with four round green hills standing around it like chairs round a table.",
+    "throne": "The Sultan's throne room: red and gold cushions, tall arches, and lamps.",
+    "kitchen": "The palace kitchen: grey stone walls, a stone hearth with a fire, hanging copper pots, and a black frying pan on the fire."
+  },
+  "slides": [
+    {
+      "slide": 1,
+      "paragraph": 1,
+      "camera": "Wide shot across the lake.",
+      "place": "lake",
+      "cast": ["fisherman", "fish"],
+      "state": "",
+      "moment": "The fisherman stands at the edge of the still lake and hauls in his net. The four bright fish flap in it. He stares at them in surprise.",
+      "caption": "The fisherman catches four bright fish."
+    },
+    {
+      "slide": 2,
+      "paragraph": 4,
+      "camera": "Medium shot.",
+      "place": "throne",
+      "cast": ["sultan", "fisherman", "fish"],
+      "state": "The four fish swim in a bowl of water.",
+      "moment": "The Sultan leans over the bowl, amazed at the four bright fish. The fisherman bows, holding a bag of gold.",
+      "caption": "The Sultan pays gold for the bright fish."
+    },
+    {
+      "slide": 3,
+      "paragraph": 5,
+      "camera": "Medium-wide shot of the kitchen.",
+      "place": "kitchen",
+      "cast": ["cook", "lady", "fish"],
+      "state": "The four fish sizzle in the frying pan.",
+      "moment": "The kitchen wall splits open like a curtain, and the young lady steps through with her cane. The cook-maiden sits down hard on the floor in surprise.",
+      "caption": "A lady steps out of the kitchen wall!"
+    },
+    {
+      "slide": 4,
+      "paragraph": 7,
+      "camera": "Close shot on the frying pan.",
+      "place": "kitchen",
+      "cast": ["lady", "cook", "fish"],
+      "state": "The four fish are in the frying pan.",
+      "moment": "The young lady taps the frying pan with her cane. The four fish lift their heads from the pan and answer her. The cook-maiden peeks from the floor.",
+      "caption": "The fish lift their heads and answer."
+    },
+    {
+      "slide": 5,
+      "paragraph": 16,
+      "camera": "Wide shot of the kitchen.",
+      "place": "kitchen",
+      "cast": ["sultan", "wazir", "witnesses", "cook", "fish"],
+      "state": "The four fish are in the frying pan.",
+      "moment": "The Sultan leans forward on a stool. The wazir lays four new bright fish in the pan on the fire. The three witnesses and the cook-maiden hold their breath.",
+      "caption": "The Sultan comes to see for himself."
+    },
+    {
+      "slide": 6,
+      "paragraph": 17,
+      "camera": "Low-angle wide shot.",
+      "place": "kitchen",
+      "cast": ["figure", "sultan", "wazir", "witnesses", "cook", "fish"],
+      "state": "The four fish are in the frying pan.",
+      "moment": "The wall splits open, and the tall figure steps out holding the green branch. Everyone jumps. The Sultan sits up straight.",
+      "caption": "A tall figure steps out of the wall."
+    },
+    {
+      "slide": 7,
+      "paragraph": 20,
+      "camera": "Medium shot from just behind the frying pan.",
+      "place": "kitchen",
+      "cast": ["fish", "figure", "sultan", "wazir", "cook"],
+      "state": "The four fish sit up in the frying pan.",
+      "moment": "The four fish answer together. The tall figure listens and nods. The Sultan, the wazir, and the cook-maiden stare with open mouths.",
+      "caption": "The four fish answer, clear as a bell."
+    }
+  ]
+}

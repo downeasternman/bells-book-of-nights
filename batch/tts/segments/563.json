@@ -1,0 +1,426 @@
+{
+  "image": 563,
+  "reviewed": true,
+  "roles": {
+    "gharib": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-5%",
+      "pitch": "-8Hz"
+    },
+    "janshah563": {
+      "voice": "en-GB-SoniaNeural",
+      "rate": "-5%",
+      "pitch": "+2Hz"
+    },
+    "moral": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-15%",
+      "pitch": "-30Hz"
+    },
+    "narrator": {
+      "voice": "en-GB-SoniaNeural",
+      "rate": "-5%",
+      "pitch": "+0Hz"
+    },
+    "warder563": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-5%",
+      "pitch": "+0Hz"
+    }
+  },
+  "segments": [
+    {
+      "role": "narrator",
+      "text": "Gharib was a brave young king who travelled far from his own country. One day, after a long walk through dry hills, he came in sight of a walled city full of trees and little streams. He was tired, and he hoped for water and a kind word at the gate.",
+      "paraIndex": 0,
+      "charStart": 0,
+      "charEnd": 249
+    },
+    {
+      "role": "narrator",
+      "text": "The warders at the gate did not offer him a kind word. They took him by the arms and led him through the streets to the palace. There a queen sat on a high seat. Her name was Queen Jan Shah. She looked at Gharib as if he were a puzzle she meant to solve before supper.",
+      "paraIndex": 1,
+      "charStart": 0,
+      "charEnd": 268
+    },
+    {
+      "role": "janshah563",
+      "text": "What is your name?",
+      "paraIndex": 2,
+      "charStart": 1,
+      "charEnd": 19
+    },
+    {
+      "role": "narrator",
+      "text": "she asked.",
+      "paraIndex": 2,
+      "charStart": 20,
+      "charEnd": 32
+    },
+    {
+      "role": "janshah563",
+      "text": "Where do you come from, and what do you believe?",
+      "paraIndex": 2,
+      "charStart": 33,
+      "charEnd": 81
+    },
+    {
+      "role": "gharib",
+      "text": "My name is Gharib,",
+      "paraIndex": 3,
+      "charStart": 1,
+      "charEnd": 19
+    },
+    {
+      "role": "narrator",
+      "text": "he said.",
+      "paraIndex": 3,
+      "charStart": 20,
+      "charEnd": 30
+    },
+    {
+      "role": "gharib",
+      "text": "I am king of Irak, and I worship God.",
+      "paraIndex": 3,
+      "charStart": 31,
+      "charEnd": 68
+    },
+    {
+      "role": "narrator",
+      "text": "Queen Jan Shah pointed to a shrine beside the palace.",
+      "paraIndex": 4,
+      "charStart": 0,
+      "charEnd": 54
+    },
+    {
+      "role": "janshah563",
+      "text": "In that shrine stands my idol,",
+      "paraIndex": 4,
+      "charStart": 55,
+      "charEnd": 85
+    },
+    {
+      "role": "narrator",
+      "text": "she said.",
+      "paraIndex": 4,
+      "charStart": 86,
+      "charEnd": 97
+    },
+    {
+      "role": "janshah563",
+      "text": "It is made of red carnelian, and it wears pearls. Honour it, and you may stay in my city as a guest.",
+      "paraIndex": 4,
+      "charStart": 98,
+      "charEnd": 198
+    },
+    {
+      "role": "narrator",
+      "text": "Gharib shook his head.",
+      "paraIndex": 5,
+      "charStart": 0,
+      "charEnd": 23
+    },
+    {
+      "role": "gharib",
+      "text": "I will not honour a stone,",
+      "paraIndex": 5,
+      "charStart": 24,
+      "charEnd": 50
+    },
+    {
+      "role": "narrator",
+      "text": "he said.",
+      "paraIndex": 5,
+      "charStart": 51,
+      "charEnd": 61
+    },
+    {
+      "role": "gharib",
+      "text": "A stone cannot hear you, and it cannot help you.",
+      "paraIndex": 5,
+      "charStart": 62,
+      "charEnd": 110
+    },
+    {
+      "role": "narrator",
+      "text": "The queen frowned. She was not used to guests who refused her.",
+      "paraIndex": 6,
+      "charStart": 0,
+      "charEnd": 63
+    },
+    {
+      "role": "janshah563",
+      "text": "Then you will spend the night in the shrine,",
+      "paraIndex": 6,
+      "charStart": 64,
+      "charEnd": 108
+    },
+    {
+      "role": "narrator",
+      "text": "she said.",
+      "paraIndex": 6,
+      "charStart": 109,
+      "charEnd": 120
+    },
+    {
+      "role": "janshah563",
+      "text": "Perhaps the quiet will change your mind.",
+      "paraIndex": 6,
+      "charStart": 121,
+      "charEnd": 161
+    },
+    {
+      "role": "narrator",
+      "text": "The warders shut Gharib in the domed shrine and locked the doors. The idol stood on a stand, red and shiny, with pearl collars around its neck. Lamplight made the pearls wink. Gharib sat down on the floor, far from the idol, and said his prayers. He asked God to keep him safe and to show him a way home.",
+      "paraIndex": 7,
+      "charStart": 0,
+      "charEnd": 304
+    },
+    {
+      "role": "narrator",
+      "text": "In the night the shrine was very still. A wind came under the door. The stand of the idol was old, and one leg was shorter than the others. While Gharib slept, the stand tipped. The idol slid, bumped the floor, and cracked into several pieces. The pearls rolled into corners. Gharib woke at the noise, saw the broken stone, and sat very still until morning.",
+      "paraIndex": 8,
+      "charStart": 0,
+      "charEnd": 357
+    },
+    {
+      "role": "narrator",
+      "text": "When morning came, Queen Jan Shah sent for the prisoner. The warders opened the doors and found the idol in bits. They ran back to the queen, waving their arms and talking all at once.",
+      "paraIndex": 9,
+      "charStart": 0,
+      "charEnd": 184
+    },
+    {
+      "role": "warder563",
+      "text": "The prisoner has broken your idol!",
+      "paraIndex": 10,
+      "charStart": 1,
+      "charEnd": 35
+    },
+    {
+      "role": "narrator",
+      "text": "they cried.",
+      "paraIndex": 10,
+      "charStart": 36,
+      "charEnd": 48
+    },
+    {
+      "role": "narrator",
+      "text": "Queen Jan Shah came to the shrine herself. She looked at the cracked carnelian, and at Gharib, who stood with empty hands.",
+      "paraIndex": 11,
+      "charStart": 0,
+      "charEnd": 122
+    },
+    {
+      "role": "janshah563",
+      "text": "Did you do this?",
+      "paraIndex": 12,
+      "charStart": 1,
+      "charEnd": 17
+    },
+    {
+      "role": "narrator",
+      "text": "she asked.",
+      "paraIndex": 12,
+      "charStart": 18,
+      "charEnd": 29
+    },
+    {
+      "role": "gharib",
+      "text": "The stand was weak,",
+      "paraIndex": 13,
+      "charStart": 1,
+      "charEnd": 20
+    },
+    {
+      "role": "narrator",
+      "text": "said Gharib.",
+      "paraIndex": 13,
+      "charStart": 21,
+      "charEnd": 35
+    },
+    {
+      "role": "gharib",
+      "text": "I did not bow to your stone, and I did not lift a hammer. If it was a god, it should have kept its balance.",
+      "paraIndex": 13,
+      "charStart": 36,
+      "charEnd": 143
+    },
+    {
+      "role": "narrator",
+      "text": "The queen’s face went red, then thoughtful. She had liked the look of this stranger from the first, and she did not like being answered so plainly. She called her people back and told them to leave the two of them alone in the palace hall.",
+      "paraIndex": 14,
+      "charStart": 0,
+      "charEnd": 239
+    },
+    {
+      "role": "narrator",
+      "text": "When the doors were shut, she said,",
+      "paraIndex": 15,
+      "charStart": 0,
+      "charEnd": 36
+    },
+    {
+      "role": "janshah563",
+      "text": "You have spoiled my shrine, and you have refused my welcome. I will not argue with you all day. I have another way to teach manners.",
+      "paraIndex": 15,
+      "charStart": 37,
+      "charEnd": 169
+    },
+    {
+      "role": "narrator",
+      "text": "She took a bowl of clear water. She held it in both hands and spoke words that Gharib did not understand. The water trembled. Tiny lights ran across it, like sparks on a pond at night. Then Queen Jan Shah stepped forward and sprinkled the enchanted water over Gharib’s head and shoulders.",
+      "paraIndex": 16,
+      "charStart": 0,
+      "charEnd": 288
+    },
+    {
+      "role": "narrator",
+      "text": "The drops were cool. For a moment nothing happened. Then Gharib felt his arms grow shorter. His fine clothes seemed to hang wrongly. Brown hair ran along his wrists. His ears tickled. He opened his mouth to protest, and the sound that came out was not a king’s voice. It was a small, surprised chatter.",
+      "paraIndex": 17,
+      "charStart": 0,
+      "charEnd": 302
+    },
+    {
+      "role": "narrator",
+      "text": "He looked down. His hands had become the hands of an ape. His feet had become the feet of an ape. He hopped once, because his new legs wanted to hop, and he nearly sat down on his own tail.",
+      "paraIndex": 18,
+      "charStart": 0,
+      "charEnd": 189
+    },
+    {
+      "role": "narrator",
+      "text": "Queen Jan Shah set the bowl aside and folded her arms. She did not look frightened. She looked as if she had turned a stubborn guest into a lesson, and the lesson had worked.",
+      "paraIndex": 19,
+      "charStart": 0,
+      "charEnd": 174
+    },
+    {
+      "role": "narrator",
+      "text": "Gharib tried to speak again.",
+      "paraIndex": 20,
+      "charStart": 0,
+      "charEnd": 29
+    },
+    {
+      "role": "gharib",
+      "text": "I am still Gharib,",
+      "paraIndex": 20,
+      "charStart": 30,
+      "charEnd": 48
+    },
+    {
+      "role": "narrator",
+      "text": "he meant to say. What came out was another chatter, and then a sneeze, because ape noses are busy noses.",
+      "paraIndex": 20,
+      "charStart": 49,
+      "charEnd": 154
+    },
+    {
+      "role": "narrator",
+      "text": "A servant peeped in, saw the ape, and clapped a hand over a laugh. The queen sent for fruit and a dish of water. She set them on the floor.",
+      "paraIndex": 21,
+      "charStart": 0,
+      "charEnd": 139
+    },
+    {
+      "role": "janshah563",
+      "text": "You may stay in that shape until you learn courtesy,",
+      "paraIndex": 22,
+      "charStart": 1,
+      "charEnd": 53
+    },
+    {
+      "role": "narrator",
+      "text": "she said.",
+      "paraIndex": 22,
+      "charStart": 54,
+      "charEnd": 65
+    },
+    {
+      "role": "janshah563",
+      "text": "Eat. Drink. Think about stone idols, if an ape can think.",
+      "paraIndex": 22,
+      "charStart": 66,
+      "charEnd": 123
+    },
+    {
+      "role": "narrator",
+      "text": "Gharib picked up a date with careful fingers. The date tasted the same as it had when he was a man. That was a comfort. He ate it, and then another, and he looked at the queen with round ape eyes. He was cross, and he was also a little amazed. One sprinkle of water, and a king had become a creature who could sit on a cushion and scratch his ear with his foot.",
+      "paraIndex": 23,
+      "charStart": 0,
+      "charEnd": 361
+    },
+    {
+      "role": "narrator",
+      "text": "The queen watched him. After a while her frown loosened. An ape eating dates in a palace hall is a funny sight, even for a queen who likes her own way. She told a servant to prepare a quiet closet with a mat and a bowl, and to keep the ape fed and watered.",
+      "paraIndex": 24,
+      "charStart": 0,
+      "charEnd": 257
+    },
+    {
+      "role": "janshah563",
+      "text": "No one is to tease him,",
+      "paraIndex": 24,
+      "charStart": 258,
+      "charEnd": 281
+    },
+    {
+      "role": "narrator",
+      "text": "she said.",
+      "paraIndex": 24,
+      "charStart": 282,
+      "charEnd": 293
+    },
+    {
+      "role": "janshah563",
+      "text": "He is still a guest, even if he is a furry one.",
+      "paraIndex": 24,
+      "charStart": 294,
+      "charEnd": 341
+    },
+    {
+      "role": "narrator",
+      "text": "Gharib followed the servant, walking sometimes on two feet and sometimes on four, because he had not yet decided which way an enchanted king ought to walk. In the closet there was a window with bars of carved wood. Sunlight lay on the mat. A dish of water shone.",
+      "paraIndex": 25,
+      "charStart": 0,
+      "charEnd": 262
+    },
+    {
+      "role": "narrator",
+      "text": "He sat by the window and looked at his hands. They were small and clever. He could still remember his own name. He could still remember God. The change felt strange, and comic, and not forever. Enchantments that begin with a sprinkle of water often end when the right word is spoken, and Gharib meant to wait for that word.",
+      "paraIndex": 26,
+      "charStart": 0,
+      "charEnd": 323
+    },
+    {
+      "role": "narrator",
+      "text": "Outside, the city went about its day. Inside, the ape who had been Gharib finished the last date, drank from the bowl, and curled up on the mat. His tail wrapped around his feet. His eyes grew heavy.",
+      "paraIndex": 27,
+      "charStart": 0,
+      "charEnd": 199
+    },
+    {
+      "role": "narrator",
+      "text": "Queen Jan Shah passed the door once, looked in, and saw him sleeping. She did not wake him. The cracked idol could wait. The stubborn guest was quiet now, and the palace was quiet too.",
+      "paraIndex": 28,
+      "charStart": 0,
+      "charEnd": 184
+    },
+    {
+      "role": "narrator",
+      "text": "Night came softly over the city of Queen Jan Shah. In the closet the ape slept, dreaming of roads and rivers and a morning when he might stand up tall again. For this evening the story rested on the change itself: a bowl of water, a sprinkle of light, and a king who had become an ape.",
+      "paraIndex": 29,
+      "charStart": 0,
+      "charEnd": 285
+    },
+    {
+      "role": "moral",
+      "text": "A stubborn guest may learn that a queen’s water can change more than thirst. The king who would not bow slept as an ape.",
+      "paraIndex": 30,
+      "charStart": 0,
+      "charEnd": 120
+    }
+  ],
+  "flags": []
+}

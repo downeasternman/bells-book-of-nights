@@ -1,0 +1,7072 @@
+{
+  "image": 356,
+  "voice": "multi",
+  "rate": "-5%",
+  "durationMs": 465190,
+  "speakText": "The Caliph Al-Maamun, son of Harun al-Rashid, came one year to the city of Cairo. He had heard many tales of Egypt, but nothing filled his mind so much as the Pyramids. People said they were among the wonders of the world. They stood on the edge of the desert, huge and quiet, older than any palace he knew. Travellers spoke of hidden chambers, of old records, and of builders whose names had been forgotten. Al-Maamun rode out to see them. The morning was clear. As he came nearer, the three great shapes rose against the sky, each built of enormous stones, each sloping up to a point. Workers and travellers stood small at the base. The Caliph sat still on his horse and looked for a long time. Heat shimmered on the sand. A hawk circled once and flew away. Who built these? he asked. His companions could only tell him old stories. Some said the stones had been fitted with iron rods and sealed with lead. Some said hidden chambers lay inside, full of records and rare things. Al-Maamun loved learning. He wanted to know what the builders had left behind. He asked how high the Pyramids were, and how long each side ran. The answers only made him more curious. At first he thought the quickest way would be to pull the stones apart. He ordered workmen to begin. They brought ropes, levers, and carts. They spent many days, and a great deal of money, and still the Pyramids stood almost as they had stood before. The blocks were too large. The work was too slow. Dust rose, and the desert wind blew it away, and the Pyramids did not yield. The Caliph watched the effort and began to doubt his first plan. The Caliph walked around the base with his chief builder. They counted the courses of stone. They laid a hand on the warm rock. We cannot take them down, the builder said. And perhaps we should not. They have stood longer than any of us can count. Al-Maamun nodded. He was not ready to give up the search, but he was ready to try a smaller plan. Open a little way in, he said. Not a road for an army. A tunnel, small enough for a man to pass, so that we may see what lies within. The workmen chose one Pyramid and began again, more carefully. They cut and cleared, stone by stone, until a narrow passage opened in the side. Lamps were lit. The air inside was cool and still. The Caliph waited outside while the first men went in, then he followed, bending a little, one hand on the wall. The tunnel smelled of old dust and stone. Their footsteps sounded small. The tunnel was short. At the end it opened into a chamber. The lamplight moved across the floor and caught on metal and polished stone. There lay treasure: gold and silver, carefully stored, enough to make the workmen catch their breath. No one shouted. They stood quietly, as people do when a long search suddenly ends. They carried it out into the daylight and counted it. Scribes wrote the numbers. When the counting was done, Al-Maamun looked at the tally and then at the pile of coins he had spent on the work. The treasure came to the exact amount he had used, neither more nor less. He marvelled. He took what he had found, paid the workmen fairly, and said that the digging would stop. The Pyramids have given back what we spent, he said. That is wonder enough. Let them stand. After that he walked once more around the three great shapes. He thought of the builders who had set stone upon stone, and of the years that had passed since then. He thought of the small tunnel, dark and quiet, and of the chamber where the treasure had waited. The desert wind moved his cloak. The Pyramids did not move at all. His companions asked whether he still wished to pull the Pyramids down. No, said Al-Maamun. I came to learn. I have learnt that some things are stronger than a king’s first plan. We opened a little way, and we found what we needed. The rest can keep its secrets. That evening he returned to Cairo. The city lamps were being lit. He told the story at supper: the long work, the small tunnel, the counted gold, and the decision to leave the Pyramids in peace. Those who heard him were glad, for they loved the old stones and did not wish to see them broken. A poet at the table said the Pyramids were like mountains that men had made, and that mountains should be visited, not unmade. Later, people still pointed to the place where the tunnel had been opened. They said the Caliph had spent a mint of money, and had found treasure to the same amount, and had gone home wiser than he came. The Pyramids remained on the desert edge, four-sided and high, one of the wonders of the world. Al-Maamun did not forget them. When travellers asked what he had seen in Egypt, he spoke of the Nile, and of the markets, and then of the morning he stood before the Pyramids and chose a small tunnel instead of a great ruin. He had wanted treasure, and treasure he found. He had also found a reason to stop, and that, he said, was the better part of the story. The desert cooled after sunset. Far off, the Pyramids held the last light on their slopes. The little opening in the stone was closed again, and the night came quietly over Cairo. In the palace, Al-Maamun slept, and in his sleep the three great shapes still stood, patient and whole, under the stars. In the morning he walked by the Nile and thought again of the counted gold. A child asked him if the Pyramids were magic. Al-Maamun said they were skill, and patience, and stone laid with care. He said a king could spend a fortune trying to break them, and still learn more by opening a small tunnel and then stopping. The child nodded, not understanding all of it, and ran off to play. The Caliph smiled. The lesson was simple enough for a bedtime telling: look carefully, take what is given, and leave the wonder standing. Cairo woke around him. Boats moved on the river. Far away, the Pyramids kept their silence, and the tunnel in the stone remained a small door into a large story. The Caliph walked on, content to leave the old stones in peace. Skill, patience, and stone laid with care built the pyramids. A king can spend a fortune trying to break them and still learn more by opening with care.",
+  "roles": {
+    "builder356": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-5%",
+      "pitch": "+0Hz"
+    },
+    "maamun": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-5%",
+      "pitch": "-8Hz"
+    },
+    "moral": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-15%",
+      "pitch": "-30Hz"
+    },
+    "narrator": {
+      "voice": "en-GB-SoniaNeural",
+      "rate": "-5%",
+      "pitch": "+0Hz"
+    }
+  },
+  "paragraphs": [
+    {
+      "text": "The Caliph Al-Maamun, son of Harun al-Rashid, came one year to the city of Cairo. He had heard many tales of Egypt, but nothing filled his mind so much as the Pyramids. People said they were among the wonders of the world. They stood on the edge of the desert, huge and quiet, older than any palace he knew. Travellers spoke of hidden chambers, of old records, and of builders whose names had been forgotten.",
+      "startChar": 0,
+      "endChar": 408,
+      "startMs": 102,
+      "endMs": 28244,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 102,
+          "endMs": 247,
+          "role": "narrator"
+        },
+        {
+          "text": "Caliph",
+          "startMs": 260,
+          "endMs": 669,
+          "role": "narrator"
+        },
+        {
+          "text": "Al-Maamun",
+          "startMs": 682,
+          "endMs": 1300,
+          "role": "narrator"
+        },
+        {
+          "text": "son",
+          "startMs": 1537,
+          "endMs": 1774,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 1787,
+          "endMs": 1906,
+          "role": "narrator"
+        },
+        {
+          "text": "Harun",
+          "startMs": 1919,
+          "endMs": 2367,
+          "role": "narrator"
+        },
+        {
+          "text": "al-Rashid",
+          "startMs": 2380,
+          "endMs": 3130,
+          "role": "narrator"
+        },
+        {
+          "text": "came",
+          "startMs": 3355,
+          "endMs": 3631,
+          "role": "narrator"
+        },
+        {
+          "text": "one",
+          "startMs": 3645,
+          "endMs": 3895,
+          "role": "narrator"
+        },
+        {
+          "text": "year",
+          "startMs": 3908,
+          "endMs": 4197,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 4210,
+          "endMs": 4329,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 4342,
+          "endMs": 4460,
+          "role": "narrator"
+        },
+        {
+          "text": "city",
+          "startMs": 4474,
+          "endMs": 4817,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 4830,
+          "endMs": 4935,
+          "role": "narrator"
+        },
+        {
+          "text": "Cairo",
+          "startMs": 4948,
+          "endMs": 5554,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 6478,
+          "endMs": 6649,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 6662,
+          "endMs": 6807,
+          "role": "narrator"
+        },
+        {
+          "text": "heard",
+          "startMs": 6820,
+          "endMs": 7136,
+          "role": "narrator"
+        },
+        {
+          "text": "many",
+          "startMs": 7149,
+          "endMs": 7453,
+          "role": "narrator"
+        },
+        {
+          "text": "tales",
+          "startMs": 7466,
+          "endMs": 7834,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 7848,
+          "endMs": 7966,
+          "role": "narrator"
+        },
+        {
+          "text": "Egypt",
+          "startMs": 7979,
+          "endMs": 8545,
+          "role": "narrator"
+        },
+        {
+          "text": "but",
+          "startMs": 8770,
+          "endMs": 8928,
+          "role": "narrator"
+        },
+        {
+          "text": "nothing",
+          "startMs": 8941,
+          "endMs": 9428,
+          "role": "narrator"
+        },
+        {
+          "text": "filled",
+          "startMs": 9441,
+          "endMs": 9730,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 9743,
+          "endMs": 9914,
+          "role": "narrator"
+        },
+        {
+          "text": "mind",
+          "startMs": 9928,
+          "endMs": 10284,
+          "role": "narrator"
+        },
+        {
+          "text": "so",
+          "startMs": 10297,
+          "endMs": 10586,
+          "role": "narrator"
+        },
+        {
+          "text": "much",
+          "startMs": 10600,
+          "endMs": 10902,
+          "role": "narrator"
+        },
+        {
+          "text": "as",
+          "startMs": 10915,
+          "endMs": 11021,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 11034,
+          "endMs": 11139,
+          "role": "narrator"
+        },
+        {
+          "text": "Pyramids",
+          "startMs": 11152,
+          "endMs": 11916,
+          "role": "narrator"
+        },
+        {
+          "text": "People",
+          "startMs": 12825,
+          "endMs": 13299,
+          "role": "narrator"
+        },
+        {
+          "text": "said",
+          "startMs": 13312,
+          "endMs": 13549,
+          "role": "narrator"
+        },
+        {
+          "text": "they",
+          "startMs": 13562,
+          "endMs": 13654,
+          "role": "narrator"
+        },
+        {
+          "text": "were",
+          "startMs": 13667,
+          "endMs": 13812,
+          "role": "narrator"
+        },
+        {
+          "text": "among",
+          "startMs": 13825,
+          "endMs": 14155,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 14168,
+          "endMs": 14261,
+          "role": "narrator"
+        },
+        {
+          "text": "wonders",
+          "startMs": 14274,
+          "endMs": 14721,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 14734,
+          "endMs": 14853,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 14866,
+          "endMs": 14945,
+          "role": "narrator"
+        },
+        {
+          "text": "world",
+          "startMs": 14958,
+          "endMs": 15538,
+          "role": "narrator"
+        },
+        {
+          "text": "They",
+          "startMs": 16459,
+          "endMs": 16605,
+          "role": "narrator"
+        },
+        {
+          "text": "stood",
+          "startMs": 16618,
+          "endMs": 16934,
+          "role": "narrator"
+        },
+        {
+          "text": "on",
+          "startMs": 16947,
+          "endMs": 17078,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 17091,
+          "endMs": 17210,
+          "role": "narrator"
+        },
+        {
+          "text": "edge",
+          "startMs": 17223,
+          "endMs": 17394,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 17407,
+          "endMs": 17499,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 17513,
+          "endMs": 17618,
+          "role": "narrator"
+        },
+        {
+          "text": "desert",
+          "startMs": 17631,
+          "endMs": 18119,
+          "role": "narrator"
+        },
+        {
+          "text": "huge",
+          "startMs": 18369,
+          "endMs": 18711,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 18724,
+          "endMs": 18829,
+          "role": "narrator"
+        },
+        {
+          "text": "quiet",
+          "startMs": 18842,
+          "endMs": 19409,
+          "role": "narrator"
+        },
+        {
+          "text": "older",
+          "startMs": 19699,
+          "endMs": 20041,
+          "role": "narrator"
+        },
+        {
+          "text": "than",
+          "startMs": 20054,
+          "endMs": 20251,
+          "role": "narrator"
+        },
+        {
+          "text": "any",
+          "startMs": 20265,
+          "endMs": 20501,
+          "role": "narrator"
+        },
+        {
+          "text": "palace",
+          "startMs": 20515,
+          "endMs": 20923,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 20937,
+          "endMs": 21094,
+          "role": "narrator"
+        },
+        {
+          "text": "knew",
+          "startMs": 21108,
+          "endMs": 21568,
+          "role": "narrator"
+        },
+        {
+          "text": "Travellers",
+          "startMs": 22477,
+          "endMs": 22977,
+          "role": "narrator"
+        },
+        {
+          "text": "spoke",
+          "startMs": 22990,
+          "endMs": 23346,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 23360,
+          "endMs": 23478,
+          "role": "narrator"
+        },
+        {
+          "text": "hidden",
+          "startMs": 23491,
+          "endMs": 23820,
+          "role": "narrator"
+        },
+        {
+          "text": "chambers",
+          "startMs": 23833,
+          "endMs": 24504,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 24637,
+          "endMs": 24742,
+          "role": "narrator"
+        },
+        {
+          "text": "old",
+          "startMs": 24755,
+          "endMs": 25018,
+          "role": "narrator"
+        },
+        {
+          "text": "records",
+          "startMs": 25032,
+          "endMs": 25624,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 25861,
+          "endMs": 26006,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 26020,
+          "endMs": 26164,
+          "role": "narrator"
+        },
+        {
+          "text": "builders",
+          "startMs": 26177,
+          "endMs": 26638,
+          "role": "narrator"
+        },
+        {
+          "text": "whose",
+          "startMs": 26651,
+          "endMs": 26875,
+          "role": "narrator"
+        },
+        {
+          "text": "names",
+          "startMs": 26888,
+          "endMs": 27257,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 27271,
+          "endMs": 27415,
+          "role": "narrator"
+        },
+        {
+          "text": "been",
+          "startMs": 27428,
+          "endMs": 27586,
+          "role": "narrator"
+        },
+        {
+          "text": "forgotten",
+          "startMs": 27599,
+          "endMs": 28244,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "Al-Maamun rode out to see them. The morning was clear. As he came nearer, the three great shapes rose against the sky, each built of enormous stones, each sloping up to a point. Workers and travellers stood small at the base. The Caliph sat still on his horse and looked for a long time. Heat shimmered on the sand. A hawk circled once and flew away.",
+      "startChar": 409,
+      "endChar": 759,
+      "startMs": 29284,
+      "endMs": 55874,
+      "words": [
+        {
+          "text": "Al-Maamun",
+          "startMs": 29284,
+          "endMs": 29864,
+          "role": "narrator"
+        },
+        {
+          "text": "rode",
+          "startMs": 29877,
+          "endMs": 30180,
+          "role": "narrator"
+        },
+        {
+          "text": "out",
+          "startMs": 30193,
+          "endMs": 30404,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 30417,
+          "endMs": 30535,
+          "role": "narrator"
+        },
+        {
+          "text": "see",
+          "startMs": 30548,
+          "endMs": 30785,
+          "role": "narrator"
+        },
+        {
+          "text": "them",
+          "startMs": 30798,
+          "endMs": 31128,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 32052,
+          "endMs": 32183,
+          "role": "narrator"
+        },
+        {
+          "text": "morning",
+          "startMs": 32197,
+          "endMs": 32632,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 32645,
+          "endMs": 32816,
+          "role": "narrator"
+        },
+        {
+          "text": "clear",
+          "startMs": 32829,
+          "endMs": 33356,
+          "role": "narrator"
+        },
+        {
+          "text": "As",
+          "startMs": 34264,
+          "endMs": 34475,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 34488,
+          "endMs": 34607,
+          "role": "narrator"
+        },
+        {
+          "text": "came",
+          "startMs": 34620,
+          "endMs": 34923,
+          "role": "narrator"
+        },
+        {
+          "text": "nearer",
+          "startMs": 34937,
+          "endMs": 35358,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 35594,
+          "endMs": 35726,
+          "role": "narrator"
+        },
+        {
+          "text": "three",
+          "startMs": 35739,
+          "endMs": 36122,
+          "role": "narrator"
+        },
+        {
+          "text": "great",
+          "startMs": 36135,
+          "endMs": 36451,
+          "role": "narrator"
+        },
+        {
+          "text": "shapes",
+          "startMs": 36464,
+          "endMs": 36872,
+          "role": "narrator"
+        },
+        {
+          "text": "rose",
+          "startMs": 36885,
+          "endMs": 37201,
+          "role": "narrator"
+        },
+        {
+          "text": "against",
+          "startMs": 37214,
+          "endMs": 37636,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 37649,
+          "endMs": 37741,
+          "role": "narrator"
+        },
+        {
+          "text": "sky",
+          "startMs": 37754,
+          "endMs": 38202,
+          "role": "narrator"
+        },
+        {
+          "text": "each",
+          "startMs": 38491,
+          "endMs": 38755,
+          "role": "narrator"
+        },
+        {
+          "text": "built",
+          "startMs": 38768,
+          "endMs": 39058,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 39071,
+          "endMs": 39189,
+          "role": "narrator"
+        },
+        {
+          "text": "enormous",
+          "startMs": 39203,
+          "endMs": 39742,
+          "role": "narrator"
+        },
+        {
+          "text": "stones",
+          "startMs": 39755,
+          "endMs": 40296,
+          "role": "narrator"
+        },
+        {
+          "text": "each",
+          "startMs": 40533,
+          "endMs": 40796,
+          "role": "narrator"
+        },
+        {
+          "text": "sloping",
+          "startMs": 40809,
+          "endMs": 41297,
+          "role": "narrator"
+        },
+        {
+          "text": "up",
+          "startMs": 41310,
+          "endMs": 41455,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 41468,
+          "endMs": 41599,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 41613,
+          "endMs": 41691,
+          "role": "narrator"
+        },
+        {
+          "text": "point",
+          "startMs": 41705,
+          "endMs": 42244,
+          "role": "narrator"
+        },
+        {
+          "text": "Workers",
+          "startMs": 43153,
+          "endMs": 43680,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 43694,
+          "endMs": 43812,
+          "role": "narrator"
+        },
+        {
+          "text": "travellers",
+          "startMs": 43825,
+          "endMs": 44351,
+          "role": "narrator"
+        },
+        {
+          "text": "stood",
+          "startMs": 44365,
+          "endMs": 44693,
+          "role": "narrator"
+        },
+        {
+          "text": "small",
+          "startMs": 44707,
+          "endMs": 45168,
+          "role": "narrator"
+        },
+        {
+          "text": "at",
+          "startMs": 45181,
+          "endMs": 45273,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 45287,
+          "endMs": 45379,
+          "role": "narrator"
+        },
+        {
+          "text": "base",
+          "startMs": 45392,
+          "endMs": 45945,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 46867,
+          "endMs": 47011,
+          "role": "narrator"
+        },
+        {
+          "text": "Caliph",
+          "startMs": 47024,
+          "endMs": 47407,
+          "role": "narrator"
+        },
+        {
+          "text": "sat",
+          "startMs": 47420,
+          "endMs": 47723,
+          "role": "narrator"
+        },
+        {
+          "text": "still",
+          "startMs": 47736,
+          "endMs": 48052,
+          "role": "narrator"
+        },
+        {
+          "text": "on",
+          "startMs": 48065,
+          "endMs": 48170,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 48183,
+          "endMs": 48354,
+          "role": "narrator"
+        },
+        {
+          "text": "horse",
+          "startMs": 48368,
+          "endMs": 48763,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 48776,
+          "endMs": 48882,
+          "role": "narrator"
+        },
+        {
+          "text": "looked",
+          "startMs": 48895,
+          "endMs": 49237,
+          "role": "narrator"
+        },
+        {
+          "text": "for",
+          "startMs": 49250,
+          "endMs": 49408,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 49421,
+          "endMs": 49487,
+          "role": "narrator"
+        },
+        {
+          "text": "long",
+          "startMs": 49500,
+          "endMs": 49763,
+          "role": "narrator"
+        },
+        {
+          "text": "time",
+          "startMs": 49776,
+          "endMs": 50291,
+          "role": "narrator"
+        },
+        {
+          "text": "Heat",
+          "startMs": 51200,
+          "endMs": 51502,
+          "role": "narrator"
+        },
+        {
+          "text": "shimmered",
+          "startMs": 51515,
+          "endMs": 51897,
+          "role": "narrator"
+        },
+        {
+          "text": "on",
+          "startMs": 51910,
+          "endMs": 52028,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 52042,
+          "endMs": 52134,
+          "role": "narrator"
+        },
+        {
+          "text": "sand",
+          "startMs": 52147,
+          "endMs": 52687,
+          "role": "narrator"
+        },
+        {
+          "text": "A",
+          "startMs": 53595,
+          "endMs": 53688,
+          "role": "narrator"
+        },
+        {
+          "text": "hawk",
+          "startMs": 53702,
+          "endMs": 54030,
+          "role": "narrator"
+        },
+        {
+          "text": "circled",
+          "startMs": 54044,
+          "endMs": 54530,
+          "role": "narrator"
+        },
+        {
+          "text": "once",
+          "startMs": 54544,
+          "endMs": 54912,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 54926,
+          "endMs": 55045,
+          "role": "narrator"
+        },
+        {
+          "text": "flew",
+          "startMs": 55058,
+          "endMs": 55334,
+          "role": "narrator"
+        },
+        {
+          "text": "away",
+          "startMs": 55347,
+          "endMs": 55874,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "“Who built these?” he asked.",
+      "startChar": 760,
+      "endChar": 786,
+      "startMs": 56907,
+      "endMs": 59717,
+      "words": [
+        {
+          "text": "Who",
+          "startMs": 56907,
+          "endMs": 57067,
+          "role": "maamun"
+        },
+        {
+          "text": "built",
+          "startMs": 57080,
+          "endMs": 57346,
+          "role": "maamun"
+        },
+        {
+          "text": "these",
+          "startMs": 57360,
+          "endMs": 57892,
+          "role": "maamun"
+        },
+        {
+          "text": "he",
+          "startMs": 58945,
+          "endMs": 59131,
+          "role": "narrator"
+        },
+        {
+          "text": "asked",
+          "startMs": 59146,
+          "endMs": 59717,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "His companions could only tell him old stories. Some said the stones had been fitted with iron rods and sealed with lead. Some said hidden chambers lay inside, full of records and rare things. Al-Maamun loved learning. He wanted to know what the builders had left behind. He asked how high the Pyramids were, and how long each side ran. The answers only made him more curious.",
+      "startChar": 787,
+      "endChar": 1163,
+      "startMs": 60838,
+      "endMs": 88888,
+      "words": [
+        {
+          "text": "His",
+          "startMs": 60838,
+          "endMs": 61009,
+          "role": "narrator"
+        },
+        {
+          "text": "companions",
+          "startMs": 61022,
+          "endMs": 61786,
+          "role": "narrator"
+        },
+        {
+          "text": "could",
+          "startMs": 61800,
+          "endMs": 61984,
+          "role": "narrator"
+        },
+        {
+          "text": "only",
+          "startMs": 61997,
+          "endMs": 62300,
+          "role": "narrator"
+        },
+        {
+          "text": "tell",
+          "startMs": 62313,
+          "endMs": 62615,
+          "role": "narrator"
+        },
+        {
+          "text": "him",
+          "startMs": 62629,
+          "endMs": 62774,
+          "role": "narrator"
+        },
+        {
+          "text": "old",
+          "startMs": 62788,
+          "endMs": 63077,
+          "role": "narrator"
+        },
+        {
+          "text": "stories",
+          "startMs": 63090,
+          "endMs": 63748,
+          "role": "narrator"
+        },
+        {
+          "text": "Some",
+          "startMs": 64673,
+          "endMs": 65081,
+          "role": "narrator"
+        },
+        {
+          "text": "said",
+          "startMs": 65094,
+          "endMs": 65344,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 65357,
+          "endMs": 65463,
+          "role": "narrator"
+        },
+        {
+          "text": "stones",
+          "startMs": 65476,
+          "endMs": 65963,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 65976,
+          "endMs": 66108,
+          "role": "narrator"
+        },
+        {
+          "text": "been",
+          "startMs": 66121,
+          "endMs": 66305,
+          "role": "narrator"
+        },
+        {
+          "text": "fitted",
+          "startMs": 66318,
+          "endMs": 66714,
+          "role": "narrator"
+        },
+        {
+          "text": "with",
+          "startMs": 66727,
+          "endMs": 66885,
+          "role": "narrator"
+        },
+        {
+          "text": "iron",
+          "startMs": 66898,
+          "endMs": 67148,
+          "role": "narrator"
+        },
+        {
+          "text": "rods",
+          "startMs": 67162,
+          "endMs": 67596,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 67609,
+          "endMs": 67740,
+          "role": "narrator"
+        },
+        {
+          "text": "sealed",
+          "startMs": 67754,
+          "endMs": 68149,
+          "role": "narrator"
+        },
+        {
+          "text": "with",
+          "startMs": 68163,
+          "endMs": 68307,
+          "role": "narrator"
+        },
+        {
+          "text": "lead",
+          "startMs": 68320,
+          "endMs": 68781,
+          "role": "narrator"
+        },
+        {
+          "text": "Some",
+          "startMs": 69703,
+          "endMs": 70098,
+          "role": "narrator"
+        },
+        {
+          "text": "said",
+          "startMs": 70111,
+          "endMs": 70374,
+          "role": "narrator"
+        },
+        {
+          "text": "hidden",
+          "startMs": 70387,
+          "endMs": 70730,
+          "role": "narrator"
+        },
+        {
+          "text": "chambers",
+          "startMs": 70744,
+          "endMs": 71257,
+          "role": "narrator"
+        },
+        {
+          "text": "lay",
+          "startMs": 71270,
+          "endMs": 71507,
+          "role": "narrator"
+        },
+        {
+          "text": "inside",
+          "startMs": 71520,
+          "endMs": 72126,
+          "role": "narrator"
+        },
+        {
+          "text": "full",
+          "startMs": 72337,
+          "endMs": 72560,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 72573,
+          "endMs": 72692,
+          "role": "narrator"
+        },
+        {
+          "text": "records",
+          "startMs": 72705,
+          "endMs": 73231,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 73245,
+          "endMs": 73403,
+          "role": "narrator"
+        },
+        {
+          "text": "rare",
+          "startMs": 73417,
+          "endMs": 73667,
+          "role": "narrator"
+        },
+        {
+          "text": "things",
+          "startMs": 73680,
+          "endMs": 74259,
+          "role": "narrator"
+        },
+        {
+          "text": "Al-Maamun",
+          "startMs": 75181,
+          "endMs": 75812,
+          "role": "narrator"
+        },
+        {
+          "text": "loved",
+          "startMs": 75825,
+          "endMs": 76221,
+          "role": "narrator"
+        },
+        {
+          "text": "learning",
+          "startMs": 76234,
+          "endMs": 76840,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 77749,
+          "endMs": 77893,
+          "role": "narrator"
+        },
+        {
+          "text": "wanted",
+          "startMs": 77906,
+          "endMs": 78209,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 78222,
+          "endMs": 78341,
+          "role": "narrator"
+        },
+        {
+          "text": "know",
+          "startMs": 78354,
+          "endMs": 78564,
+          "role": "narrator"
+        },
+        {
+          "text": "what",
+          "startMs": 78578,
+          "endMs": 78749,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 78763,
+          "endMs": 78881,
+          "role": "narrator"
+        },
+        {
+          "text": "builders",
+          "startMs": 78894,
+          "endMs": 79342,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 79355,
+          "endMs": 79513,
+          "role": "narrator"
+        },
+        {
+          "text": "left",
+          "startMs": 79526,
+          "endMs": 79828,
+          "role": "narrator"
+        },
+        {
+          "text": "behind",
+          "startMs": 79842,
+          "endMs": 80448,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 81357,
+          "endMs": 81554,
+          "role": "narrator"
+        },
+        {
+          "text": "asked",
+          "startMs": 81567,
+          "endMs": 81923,
+          "role": "narrator"
+        },
+        {
+          "text": "how",
+          "startMs": 81936,
+          "endMs": 82107,
+          "role": "narrator"
+        },
+        {
+          "text": "high",
+          "startMs": 82120,
+          "endMs": 82344,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 82357,
+          "endMs": 82502,
+          "role": "narrator"
+        },
+        {
+          "text": "Pyramids",
+          "startMs": 82515,
+          "endMs": 83081,
+          "role": "narrator"
+        },
+        {
+          "text": "were",
+          "startMs": 83095,
+          "endMs": 83463,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 83726,
+          "endMs": 83872,
+          "role": "narrator"
+        },
+        {
+          "text": "how",
+          "startMs": 83885,
+          "endMs": 84109,
+          "role": "narrator"
+        },
+        {
+          "text": "long",
+          "startMs": 84122,
+          "endMs": 84425,
+          "role": "narrator"
+        },
+        {
+          "text": "each",
+          "startMs": 84438,
+          "endMs": 84714,
+          "role": "narrator"
+        },
+        {
+          "text": "side",
+          "startMs": 84727,
+          "endMs": 85030,
+          "role": "narrator"
+        },
+        {
+          "text": "ran",
+          "startMs": 85043,
+          "endMs": 85465,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 86373,
+          "endMs": 86532,
+          "role": "narrator"
+        },
+        {
+          "text": "answers",
+          "startMs": 86545,
+          "endMs": 87032,
+          "role": "narrator"
+        },
+        {
+          "text": "only",
+          "startMs": 87045,
+          "endMs": 87348,
+          "role": "narrator"
+        },
+        {
+          "text": "made",
+          "startMs": 87361,
+          "endMs": 87624,
+          "role": "narrator"
+        },
+        {
+          "text": "him",
+          "startMs": 87637,
+          "endMs": 87808,
+          "role": "narrator"
+        },
+        {
+          "text": "more",
+          "startMs": 87822,
+          "endMs": 88059,
+          "role": "narrator"
+        },
+        {
+          "text": "curious",
+          "startMs": 88072,
+          "endMs": 88888,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "At first he thought the quickest way would be to pull the stones apart. He ordered workmen to begin. They brought ropes, levers, and carts. They spent many days, and a great deal of money, and still the Pyramids stood almost as they had stood before. The blocks were too large. The work was too slow. Dust rose, and the desert wind blew it away, and the Pyramids did not yield. The Caliph watched the effort and began to doubt his first plan.",
+      "startChar": 1164,
+      "endChar": 1606,
+      "startMs": 89899,
+      "endMs": 122976,
+      "words": [
+        {
+          "text": "At",
+          "startMs": 89899,
+          "endMs": 90084,
+          "role": "narrator"
+        },
+        {
+          "text": "first",
+          "startMs": 90097,
+          "endMs": 90518,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 90531,
+          "endMs": 90650,
+          "role": "narrator"
+        },
+        {
+          "text": "thought",
+          "startMs": 90664,
+          "endMs": 90940,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 90953,
+          "endMs": 91045,
+          "role": "narrator"
+        },
+        {
+          "text": "quickest",
+          "startMs": 91058,
+          "endMs": 91545,
+          "role": "narrator"
+        },
+        {
+          "text": "way",
+          "startMs": 91558,
+          "endMs": 91769,
+          "role": "narrator"
+        },
+        {
+          "text": "would",
+          "startMs": 91782,
+          "endMs": 91940,
+          "role": "narrator"
+        },
+        {
+          "text": "be",
+          "startMs": 91953,
+          "endMs": 92072,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 92085,
+          "endMs": 92217,
+          "role": "narrator"
+        },
+        {
+          "text": "pull",
+          "startMs": 92230,
+          "endMs": 92467,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 92480,
+          "endMs": 92586,
+          "role": "narrator"
+        },
+        {
+          "text": "stones",
+          "startMs": 92599,
+          "endMs": 92994,
+          "role": "narrator"
+        },
+        {
+          "text": "apart",
+          "startMs": 93007,
+          "endMs": 93586,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 94498,
+          "endMs": 94708,
+          "role": "narrator"
+        },
+        {
+          "text": "ordered",
+          "startMs": 94722,
+          "endMs": 95077,
+          "role": "narrator"
+        },
+        {
+          "text": "workmen",
+          "startMs": 95090,
+          "endMs": 95657,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 95670,
+          "endMs": 95801,
+          "role": "narrator"
+        },
+        {
+          "text": "begin",
+          "startMs": 95815,
+          "endMs": 96354,
+          "role": "narrator"
+        },
+        {
+          "text": "They",
+          "startMs": 97276,
+          "endMs": 97434,
+          "role": "narrator"
+        },
+        {
+          "text": "brought",
+          "startMs": 97447,
+          "endMs": 97776,
+          "role": "narrator"
+        },
+        {
+          "text": "ropes",
+          "startMs": 97789,
+          "endMs": 98302,
+          "role": "narrator"
+        },
+        {
+          "text": "levers",
+          "startMs": 98475,
+          "endMs": 99080,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 99330,
+          "endMs": 99475,
+          "role": "narrator"
+        },
+        {
+          "text": "carts",
+          "startMs": 99488,
+          "endMs": 100094,
+          "role": "narrator"
+        },
+        {
+          "text": "They",
+          "startMs": 101015,
+          "endMs": 101160,
+          "role": "narrator"
+        },
+        {
+          "text": "spent",
+          "startMs": 101173,
+          "endMs": 101608,
+          "role": "narrator"
+        },
+        {
+          "text": "many",
+          "startMs": 101621,
+          "endMs": 101884,
+          "role": "narrator"
+        },
+        {
+          "text": "days",
+          "startMs": 101898,
+          "endMs": 102384,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 102582,
+          "endMs": 102727,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 102740,
+          "endMs": 102819,
+          "role": "narrator"
+        },
+        {
+          "text": "great",
+          "startMs": 102832,
+          "endMs": 103175,
+          "role": "narrator"
+        },
+        {
+          "text": "deal",
+          "startMs": 103188,
+          "endMs": 103425,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 103438,
+          "endMs": 103556,
+          "role": "narrator"
+        },
+        {
+          "text": "money",
+          "startMs": 103570,
+          "endMs": 103991,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 104280,
+          "endMs": 104425,
+          "role": "narrator"
+        },
+        {
+          "text": "still",
+          "startMs": 104438,
+          "endMs": 104768,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 104781,
+          "endMs": 104886,
+          "role": "narrator"
+        },
+        {
+          "text": "Pyramids",
+          "startMs": 104900,
+          "endMs": 105452,
+          "role": "narrator"
+        },
+        {
+          "text": "stood",
+          "startMs": 105465,
+          "endMs": 105768,
+          "role": "narrator"
+        },
+        {
+          "text": "almost",
+          "startMs": 105781,
+          "endMs": 106295,
+          "role": "narrator"
+        },
+        {
+          "text": "as",
+          "startMs": 106309,
+          "endMs": 106440,
+          "role": "narrator"
+        },
+        {
+          "text": "they",
+          "startMs": 106453,
+          "endMs": 106572,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 106585,
+          "endMs": 106782,
+          "role": "narrator"
+        },
+        {
+          "text": "stood",
+          "startMs": 106795,
+          "endMs": 107151,
+          "role": "narrator"
+        },
+        {
+          "text": "before",
+          "startMs": 107164,
+          "endMs": 107744,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 108665,
+          "endMs": 108810,
+          "role": "narrator"
+        },
+        {
+          "text": "blocks",
+          "startMs": 108823,
+          "endMs": 109205,
+          "role": "narrator"
+        },
+        {
+          "text": "were",
+          "startMs": 109218,
+          "endMs": 109324,
+          "role": "narrator"
+        },
+        {
+          "text": "too",
+          "startMs": 109337,
+          "endMs": 109600,
+          "role": "narrator"
+        },
+        {
+          "text": "large",
+          "startMs": 109613,
+          "endMs": 110153,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 111062,
+          "endMs": 111180,
+          "role": "narrator"
+        },
+        {
+          "text": "work",
+          "startMs": 111193,
+          "endMs": 111548,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 111562,
+          "endMs": 111746,
+          "role": "narrator"
+        },
+        {
+          "text": "too",
+          "startMs": 111759,
+          "endMs": 112009,
+          "role": "narrator"
+        },
+        {
+          "text": "slow",
+          "startMs": 112022,
+          "endMs": 112549,
+          "role": "narrator"
+        },
+        {
+          "text": "Dust",
+          "startMs": 113457,
+          "endMs": 113760,
+          "role": "narrator"
+        },
+        {
+          "text": "rose",
+          "startMs": 113773,
+          "endMs": 114261,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 114511,
+          "endMs": 114642,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 114656,
+          "endMs": 114774,
+          "role": "narrator"
+        },
+        {
+          "text": "desert",
+          "startMs": 114787,
+          "endMs": 115195,
+          "role": "narrator"
+        },
+        {
+          "text": "wind",
+          "startMs": 115208,
+          "endMs": 115512,
+          "role": "narrator"
+        },
+        {
+          "text": "blew",
+          "startMs": 115525,
+          "endMs": 115736,
+          "role": "narrator"
+        },
+        {
+          "text": "it",
+          "startMs": 115749,
+          "endMs": 115880,
+          "role": "narrator"
+        },
+        {
+          "text": "away",
+          "startMs": 115893,
+          "endMs": 116341,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 116670,
+          "endMs": 116788,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 116801,
+          "endMs": 116920,
+          "role": "narrator"
+        },
+        {
+          "text": "Pyramids",
+          "startMs": 116934,
+          "endMs": 117579,
+          "role": "narrator"
+        },
+        {
+          "text": "did",
+          "startMs": 117592,
+          "endMs": 117789,
+          "role": "narrator"
+        },
+        {
+          "text": "not",
+          "startMs": 117802,
+          "endMs": 118065,
+          "role": "narrator"
+        },
+        {
+          "text": "yield",
+          "startMs": 118079,
+          "endMs": 118566,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 119488,
+          "endMs": 119619,
+          "role": "narrator"
+        },
+        {
+          "text": "Caliph",
+          "startMs": 119632,
+          "endMs": 120054,
+          "role": "narrator"
+        },
+        {
+          "text": "watched",
+          "startMs": 120068,
+          "endMs": 120396,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 120410,
+          "endMs": 120528,
+          "role": "narrator"
+        },
+        {
+          "text": "effort",
+          "startMs": 120541,
+          "endMs": 120962,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 120975,
+          "endMs": 121054,
+          "role": "narrator"
+        },
+        {
+          "text": "began",
+          "startMs": 121068,
+          "endMs": 121410,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 121423,
+          "endMs": 121528,
+          "role": "narrator"
+        },
+        {
+          "text": "doubt",
+          "startMs": 121541,
+          "endMs": 121858,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 121871,
+          "endMs": 122042,
+          "role": "narrator"
+        },
+        {
+          "text": "first",
+          "startMs": 122055,
+          "endMs": 122450,
+          "role": "narrator"
+        },
+        {
+          "text": "plan",
+          "startMs": 122463,
+          "endMs": 122976,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "The Caliph walked around the base with his chief builder. They counted the courses of stone. They laid a hand on the warm rock.",
+      "startChar": 1607,
+      "endChar": 1734,
+      "startMs": 124002,
+      "endMs": 132735,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 124002,
+          "endMs": 124148,
+          "role": "narrator"
+        },
+        {
+          "text": "Caliph",
+          "startMs": 124161,
+          "endMs": 124596,
+          "role": "narrator"
+        },
+        {
+          "text": "walked",
+          "startMs": 124609,
+          "endMs": 124938,
+          "role": "narrator"
+        },
+        {
+          "text": "around",
+          "startMs": 124952,
+          "endMs": 125281,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 125295,
+          "endMs": 125374,
+          "role": "narrator"
+        },
+        {
+          "text": "base",
+          "startMs": 125387,
+          "endMs": 125782,
+          "role": "narrator"
+        },
+        {
+          "text": "with",
+          "startMs": 125796,
+          "endMs": 125915,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 125928,
+          "endMs": 126086,
+          "role": "narrator"
+        },
+        {
+          "text": "chief",
+          "startMs": 126099,
+          "endMs": 126456,
+          "role": "narrator"
+        },
+        {
+          "text": "builder",
+          "startMs": 126469,
+          "endMs": 127022,
+          "role": "narrator"
+        },
+        {
+          "text": "They",
+          "startMs": 127935,
+          "endMs": 128080,
+          "role": "narrator"
+        },
+        {
+          "text": "counted",
+          "startMs": 128093,
+          "endMs": 128608,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 128621,
+          "endMs": 128713,
+          "role": "narrator"
+        },
+        {
+          "text": "courses",
+          "startMs": 128726,
+          "endMs": 129175,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 129188,
+          "endMs": 129280,
+          "role": "narrator"
+        },
+        {
+          "text": "stone",
+          "startMs": 129293,
+          "endMs": 129820,
+          "role": "narrator"
+        },
+        {
+          "text": "They",
+          "startMs": 130730,
+          "endMs": 130902,
+          "role": "narrator"
+        },
+        {
+          "text": "laid",
+          "startMs": 130916,
+          "endMs": 131166,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 131179,
+          "endMs": 131245,
+          "role": "narrator"
+        },
+        {
+          "text": "hand",
+          "startMs": 131259,
+          "endMs": 131640,
+          "role": "narrator"
+        },
+        {
+          "text": "on",
+          "startMs": 131653,
+          "endMs": 131773,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 131786,
+          "endMs": 131865,
+          "role": "narrator"
+        },
+        {
+          "text": "warm",
+          "startMs": 131878,
+          "endMs": 132247,
+          "role": "narrator"
+        },
+        {
+          "text": "rock",
+          "startMs": 132261,
+          "endMs": 132735,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "“We cannot take them down,” the builder said. “And perhaps we should not. They have stood longer than any of us can count.”",
+      "startChar": 1735,
+      "endChar": 1854,
+      "startMs": 133769,
+      "endMs": 142801,
+      "words": [
+        {
+          "text": "We",
+          "startMs": 133769,
+          "endMs": 133941,
+          "role": "builder356"
+        },
+        {
+          "text": "cannot",
+          "startMs": 133955,
+          "endMs": 134314,
+          "role": "builder356"
+        },
+        {
+          "text": "take",
+          "startMs": 134327,
+          "endMs": 134552,
+          "role": "builder356"
+        },
+        {
+          "text": "them",
+          "startMs": 134566,
+          "endMs": 134725,
+          "role": "builder356"
+        },
+        {
+          "text": "down",
+          "startMs": 134739,
+          "endMs": 135216,
+          "role": "builder356"
+        },
+        {
+          "text": "the",
+          "startMs": 136239,
+          "endMs": 136386,
+          "role": "narrator"
+        },
+        {
+          "text": "builder",
+          "startMs": 136399,
+          "endMs": 136771,
+          "role": "narrator"
+        },
+        {
+          "text": "said",
+          "startMs": 136785,
+          "endMs": 137198,
+          "role": "narrator"
+        },
+        {
+          "text": "And",
+          "startMs": 138228,
+          "endMs": 138400,
+          "role": "builder356"
+        },
+        {
+          "text": "perhaps",
+          "startMs": 138413,
+          "endMs": 138850,
+          "role": "builder356"
+        },
+        {
+          "text": "we",
+          "startMs": 138863,
+          "endMs": 138968,
+          "role": "builder356"
+        },
+        {
+          "text": "should",
+          "startMs": 138981,
+          "endMs": 139206,
+          "role": "builder356"
+        },
+        {
+          "text": "not",
+          "startMs": 139219,
+          "endMs": 139589,
+          "role": "builder356"
+        },
+        {
+          "text": "They",
+          "startMs": 140503,
+          "endMs": 140635,
+          "role": "builder356"
+        },
+        {
+          "text": "have",
+          "startMs": 140649,
+          "endMs": 140808,
+          "role": "builder356"
+        },
+        {
+          "text": "stood",
+          "startMs": 140821,
+          "endMs": 141072,
+          "role": "builder356"
+        },
+        {
+          "text": "longer",
+          "startMs": 141085,
+          "endMs": 141428,
+          "role": "builder356"
+        },
+        {
+          "text": "than",
+          "startMs": 141441,
+          "endMs": 141613,
+          "role": "builder356"
+        },
+        {
+          "text": "any",
+          "startMs": 141626,
+          "endMs": 141864,
+          "role": "builder356"
+        },
+        {
+          "text": "of",
+          "startMs": 141877,
+          "endMs": 141969,
+          "role": "builder356"
+        },
+        {
+          "text": "us",
+          "startMs": 141983,
+          "endMs": 142089,
+          "role": "builder356"
+        },
+        {
+          "text": "can",
+          "startMs": 142102,
+          "endMs": 142273,
+          "role": "builder356"
+        },
+        {
+          "text": "count",
+          "startMs": 142286,
+          "endMs": 142801,
+          "role": "builder356"
+        }
+      ]
+    },
+    {
+      "text": "Al-Maamun nodded. He was not ready to give up the search, but he was ready to try a smaller plan.",
+      "startChar": 1855,
+      "endChar": 1952,
+      "startMs": 143842,
+      "endMs": 150693,
+      "words": [
+        {
+          "text": "Al-Maamun",
+          "startMs": 143842,
+          "endMs": 144476,
+          "role": "narrator"
+        },
+        {
+          "text": "nodded",
+          "startMs": 144489,
+          "endMs": 145004,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 145917,
+          "endMs": 146075,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 146089,
+          "endMs": 146286,
+          "role": "narrator"
+        },
+        {
+          "text": "not",
+          "startMs": 146299,
+          "endMs": 146603,
+          "role": "narrator"
+        },
+        {
+          "text": "ready",
+          "startMs": 146616,
+          "endMs": 146880,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 146893,
+          "endMs": 147025,
+          "role": "narrator"
+        },
+        {
+          "text": "give",
+          "startMs": 147038,
+          "endMs": 147223,
+          "role": "narrator"
+        },
+        {
+          "text": "up",
+          "startMs": 147236,
+          "endMs": 147407,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 147421,
+          "endMs": 147527,
+          "role": "narrator"
+        },
+        {
+          "text": "search",
+          "startMs": 147540,
+          "endMs": 148080,
+          "role": "narrator"
+        },
+        {
+          "text": "but",
+          "startMs": 148371,
+          "endMs": 148555,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 148568,
+          "endMs": 148648,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 148661,
+          "endMs": 148819,
+          "role": "narrator"
+        },
+        {
+          "text": "ready",
+          "startMs": 148832,
+          "endMs": 149136,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 149149,
+          "endMs": 149281,
+          "role": "narrator"
+        },
+        {
+          "text": "try",
+          "startMs": 149294,
+          "endMs": 149558,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 149571,
+          "endMs": 149650,
+          "role": "narrator"
+        },
+        {
+          "text": "smaller",
+          "startMs": 149664,
+          "endMs": 150192,
+          "role": "narrator"
+        },
+        {
+          "text": "plan",
+          "startMs": 150205,
+          "endMs": 150693,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "“Open a little way in,” he said. “Not a road for an army. A tunnel, small enough for a man to pass, so that we may see what lies within.”",
+      "startChar": 1953,
+      "endChar": 2086,
+      "startMs": 151737,
+      "endMs": 162842,
+      "words": [
+        {
+          "text": "Open",
+          "startMs": 151737,
+          "endMs": 152056,
+          "role": "maamun"
+        },
+        {
+          "text": "a",
+          "startMs": 152069,
+          "endMs": 152109,
+          "role": "maamun"
+        },
+        {
+          "text": "little",
+          "startMs": 152123,
+          "endMs": 152455,
+          "role": "maamun"
+        },
+        {
+          "text": "way",
+          "startMs": 152468,
+          "endMs": 152720,
+          "role": "maamun"
+        },
+        {
+          "text": "in",
+          "startMs": 152733,
+          "endMs": 153078,
+          "role": "maamun"
+        },
+        {
+          "text": "he",
+          "startMs": 154111,
+          "endMs": 154271,
+          "role": "narrator"
+        },
+        {
+          "text": "said",
+          "startMs": 154284,
+          "endMs": 154710,
+          "role": "narrator"
+        },
+        {
+          "text": "Not",
+          "startMs": 156004,
+          "endMs": 156255,
+          "role": "maamun"
+        },
+        {
+          "text": "a",
+          "startMs": 156268,
+          "endMs": 156334,
+          "role": "maamun"
+        },
+        {
+          "text": "road",
+          "startMs": 156347,
+          "endMs": 156690,
+          "role": "maamun"
+        },
+        {
+          "text": "for",
+          "startMs": 156704,
+          "endMs": 156862,
+          "role": "maamun"
+        },
+        {
+          "text": "an",
+          "startMs": 156876,
+          "endMs": 156994,
+          "role": "maamun"
+        },
+        {
+          "text": "army",
+          "startMs": 157007,
+          "endMs": 157429,
+          "role": "maamun"
+        },
+        {
+          "text": "A",
+          "startMs": 158343,
+          "endMs": 158435,
+          "role": "maamun"
+        },
+        {
+          "text": "tunnel",
+          "startMs": 158448,
+          "endMs": 158817,
+          "role": "maamun"
+        },
+        {
+          "text": "small",
+          "startMs": 158989,
+          "endMs": 159333,
+          "role": "maamun"
+        },
+        {
+          "text": "enough",
+          "startMs": 159346,
+          "endMs": 159635,
+          "role": "maamun"
+        },
+        {
+          "text": "for",
+          "startMs": 159649,
+          "endMs": 159820,
+          "role": "maamun"
+        },
+        {
+          "text": "a",
+          "startMs": 159834,
+          "endMs": 159886,
+          "role": "maamun"
+        },
+        {
+          "text": "man",
+          "startMs": 159899,
+          "endMs": 160163,
+          "role": "maamun"
+        },
+        {
+          "text": "to",
+          "startMs": 160177,
+          "endMs": 160282,
+          "role": "maamun"
+        },
+        {
+          "text": "pass",
+          "startMs": 160295,
+          "endMs": 160704,
+          "role": "maamun"
+        },
+        {
+          "text": "so",
+          "startMs": 161008,
+          "endMs": 161127,
+          "role": "maamun"
+        },
+        {
+          "text": "that",
+          "startMs": 161140,
+          "endMs": 161298,
+          "role": "maamun"
+        },
+        {
+          "text": "we",
+          "startMs": 161311,
+          "endMs": 161417,
+          "role": "maamun"
+        },
+        {
+          "text": "may",
+          "startMs": 161431,
+          "endMs": 161641,
+          "role": "maamun"
+        },
+        {
+          "text": "see",
+          "startMs": 161654,
+          "endMs": 161879,
+          "role": "maamun"
+        },
+        {
+          "text": "what",
+          "startMs": 161892,
+          "endMs": 162076,
+          "role": "maamun"
+        },
+        {
+          "text": "lies",
+          "startMs": 162090,
+          "endMs": 162380,
+          "role": "maamun"
+        },
+        {
+          "text": "within",
+          "startMs": 162393,
+          "endMs": 162842,
+          "role": "maamun"
+        }
+      ]
+    },
+    {
+      "text": "The workmen chose one Pyramid and began again, more carefully. They cut and cleared, stone by stone, until a narrow passage opened in the side. Lamps were lit. The air inside was cool and still. The Caliph waited outside while the first men went in, then he followed, bending a little, one hand on the wall. The tunnel smelled of old dust and stone. Their footsteps sounded small.",
+      "startChar": 2087,
+      "endChar": 2467,
+      "startMs": 163850,
+      "endMs": 192979,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 163850,
+          "endMs": 163969,
+          "role": "narrator"
+        },
+        {
+          "text": "workmen",
+          "startMs": 163982,
+          "endMs": 164562,
+          "role": "narrator"
+        },
+        {
+          "text": "chose",
+          "startMs": 164575,
+          "endMs": 164917,
+          "role": "narrator"
+        },
+        {
+          "text": "one",
+          "startMs": 164930,
+          "endMs": 165206,
+          "role": "narrator"
+        },
+        {
+          "text": "Pyramid",
+          "startMs": 165220,
+          "endMs": 165813,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 165826,
+          "endMs": 165918,
+          "role": "narrator"
+        },
+        {
+          "text": "began",
+          "startMs": 165931,
+          "endMs": 166273,
+          "role": "narrator"
+        },
+        {
+          "text": "again",
+          "startMs": 166286,
+          "endMs": 166747,
+          "role": "narrator"
+        },
+        {
+          "text": "more",
+          "startMs": 166971,
+          "endMs": 167195,
+          "role": "narrator"
+        },
+        {
+          "text": "carefully",
+          "startMs": 167208,
+          "endMs": 167879,
+          "role": "narrator"
+        },
+        {
+          "text": "They",
+          "startMs": 168791,
+          "endMs": 168936,
+          "role": "narrator"
+        },
+        {
+          "text": "cut",
+          "startMs": 168949,
+          "endMs": 169252,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 169265,
+          "endMs": 169357,
+          "role": "narrator"
+        },
+        {
+          "text": "cleared",
+          "startMs": 169370,
+          "endMs": 169804,
+          "role": "narrator"
+        },
+        {
+          "text": "stone",
+          "startMs": 170003,
+          "endMs": 170410,
+          "role": "narrator"
+        },
+        {
+          "text": "by",
+          "startMs": 170424,
+          "endMs": 170568,
+          "role": "narrator"
+        },
+        {
+          "text": "stone",
+          "startMs": 170581,
+          "endMs": 171081,
+          "role": "narrator"
+        },
+        {
+          "text": "until",
+          "startMs": 171319,
+          "endMs": 171648,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 171661,
+          "endMs": 171714,
+          "role": "narrator"
+        },
+        {
+          "text": "narrow",
+          "startMs": 171727,
+          "endMs": 172109,
+          "role": "narrator"
+        },
+        {
+          "text": "passage",
+          "startMs": 172122,
+          "endMs": 172569,
+          "role": "narrator"
+        },
+        {
+          "text": "opened",
+          "startMs": 172582,
+          "endMs": 173004,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 173018,
+          "endMs": 173136,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 173149,
+          "endMs": 173241,
+          "role": "narrator"
+        },
+        {
+          "text": "side",
+          "startMs": 173255,
+          "endMs": 173794,
+          "role": "narrator"
+        },
+        {
+          "text": "Lamps",
+          "startMs": 174716,
+          "endMs": 175150,
+          "role": "narrator"
+        },
+        {
+          "text": "were",
+          "startMs": 175163,
+          "endMs": 175256,
+          "role": "narrator"
+        },
+        {
+          "text": "lit",
+          "startMs": 175269,
+          "endMs": 175717,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 176625,
+          "endMs": 176784,
+          "role": "narrator"
+        },
+        {
+          "text": "air",
+          "startMs": 176797,
+          "endMs": 176994,
+          "role": "narrator"
+        },
+        {
+          "text": "inside",
+          "startMs": 177008,
+          "endMs": 177573,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 177586,
+          "endMs": 177757,
+          "role": "narrator"
+        },
+        {
+          "text": "cool",
+          "startMs": 177771,
+          "endMs": 178100,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 178113,
+          "endMs": 178245,
+          "role": "narrator"
+        },
+        {
+          "text": "still",
+          "startMs": 178259,
+          "endMs": 178759,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 179667,
+          "endMs": 179812,
+          "role": "narrator"
+        },
+        {
+          "text": "Caliph",
+          "startMs": 179825,
+          "endMs": 180233,
+          "role": "narrator"
+        },
+        {
+          "text": "waited",
+          "startMs": 180246,
+          "endMs": 180667,
+          "role": "narrator"
+        },
+        {
+          "text": "outside",
+          "startMs": 180681,
+          "endMs": 181234,
+          "role": "narrator"
+        },
+        {
+          "text": "while",
+          "startMs": 181247,
+          "endMs": 181471,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 181484,
+          "endMs": 181576,
+          "role": "narrator"
+        },
+        {
+          "text": "first",
+          "startMs": 181589,
+          "endMs": 182063,
+          "role": "narrator"
+        },
+        {
+          "text": "men",
+          "startMs": 182076,
+          "endMs": 182367,
+          "role": "narrator"
+        },
+        {
+          "text": "went",
+          "startMs": 182380,
+          "endMs": 182669,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 182683,
+          "endMs": 182919,
+          "role": "narrator"
+        },
+        {
+          "text": "then",
+          "startMs": 183143,
+          "endMs": 183301,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 183314,
+          "endMs": 183446,
+          "role": "narrator"
+        },
+        {
+          "text": "followed",
+          "startMs": 183459,
+          "endMs": 183960,
+          "role": "narrator"
+        },
+        {
+          "text": "bending",
+          "startMs": 184210,
+          "endMs": 184631,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 184644,
+          "endMs": 184697,
+          "role": "narrator"
+        },
+        {
+          "text": "little",
+          "startMs": 184710,
+          "endMs": 185171,
+          "role": "narrator"
+        },
+        {
+          "text": "one",
+          "startMs": 185382,
+          "endMs": 185592,
+          "role": "narrator"
+        },
+        {
+          "text": "hand",
+          "startMs": 185606,
+          "endMs": 186000,
+          "role": "narrator"
+        },
+        {
+          "text": "on",
+          "startMs": 186014,
+          "endMs": 186145,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 186158,
+          "endMs": 186224,
+          "role": "narrator"
+        },
+        {
+          "text": "wall",
+          "startMs": 186237,
+          "endMs": 186725,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 187633,
+          "endMs": 187779,
+          "role": "narrator"
+        },
+        {
+          "text": "tunnel",
+          "startMs": 187792,
+          "endMs": 188187,
+          "role": "narrator"
+        },
+        {
+          "text": "smelled",
+          "startMs": 188200,
+          "endMs": 188621,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 188634,
+          "endMs": 188752,
+          "role": "narrator"
+        },
+        {
+          "text": "old",
+          "startMs": 188766,
+          "endMs": 189094,
+          "role": "narrator"
+        },
+        {
+          "text": "dust",
+          "startMs": 189109,
+          "endMs": 189517,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 189530,
+          "endMs": 189648,
+          "role": "narrator"
+        },
+        {
+          "text": "stone",
+          "startMs": 189661,
+          "endMs": 190214,
+          "role": "narrator"
+        },
+        {
+          "text": "Their",
+          "startMs": 191123,
+          "endMs": 191294,
+          "role": "narrator"
+        },
+        {
+          "text": "footsteps",
+          "startMs": 191307,
+          "endMs": 191979,
+          "role": "narrator"
+        },
+        {
+          "text": "sounded",
+          "startMs": 191992,
+          "endMs": 192466,
+          "role": "narrator"
+        },
+        {
+          "text": "small",
+          "startMs": 192479,
+          "endMs": 192979,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "The tunnel was short. At the end it opened into a chamber. The lamplight moved across the floor and caught on metal and polished stone. There lay treasure: gold and silver, carefully stored, enough to make the workmen catch their breath. No one shouted. They stood quietly, as people do when a long search suddenly ends.",
+      "startChar": 2468,
+      "endChar": 2788,
+      "startMs": 193992,
+      "endMs": 218121,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 193992,
+          "endMs": 194137,
+          "role": "narrator"
+        },
+        {
+          "text": "tunnel",
+          "startMs": 194150,
+          "endMs": 194572,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 194585,
+          "endMs": 194730,
+          "role": "narrator"
+        },
+        {
+          "text": "short",
+          "startMs": 194743,
+          "endMs": 195322,
+          "role": "narrator"
+        },
+        {
+          "text": "At",
+          "startMs": 196234,
+          "endMs": 196431,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 196444,
+          "endMs": 196589,
+          "role": "narrator"
+        },
+        {
+          "text": "end",
+          "startMs": 196602,
+          "endMs": 196814,
+          "role": "narrator"
+        },
+        {
+          "text": "it",
+          "startMs": 196827,
+          "endMs": 196958,
+          "role": "narrator"
+        },
+        {
+          "text": "opened",
+          "startMs": 196971,
+          "endMs": 197353,
+          "role": "narrator"
+        },
+        {
+          "text": "into",
+          "startMs": 197366,
+          "endMs": 197669,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 197682,
+          "endMs": 197748,
+          "role": "narrator"
+        },
+        {
+          "text": "chamber",
+          "startMs": 197761,
+          "endMs": 198380,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 199289,
+          "endMs": 199408,
+          "role": "narrator"
+        },
+        {
+          "text": "lamplight",
+          "startMs": 199421,
+          "endMs": 200000,
+          "role": "narrator"
+        },
+        {
+          "text": "moved",
+          "startMs": 200013,
+          "endMs": 200330,
+          "role": "narrator"
+        },
+        {
+          "text": "across",
+          "startMs": 200343,
+          "endMs": 200685,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 200698,
+          "endMs": 200817,
+          "role": "narrator"
+        },
+        {
+          "text": "floor",
+          "startMs": 200830,
+          "endMs": 201185,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 201198,
+          "endMs": 201357,
+          "role": "narrator"
+        },
+        {
+          "text": "caught",
+          "startMs": 201370,
+          "endMs": 201712,
+          "role": "narrator"
+        },
+        {
+          "text": "on",
+          "startMs": 201725,
+          "endMs": 201883,
+          "role": "narrator"
+        },
+        {
+          "text": "metal",
+          "startMs": 201897,
+          "endMs": 202304,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 202318,
+          "endMs": 202423,
+          "role": "narrator"
+        },
+        {
+          "text": "polished",
+          "startMs": 202436,
+          "endMs": 202911,
+          "role": "narrator"
+        },
+        {
+          "text": "stone",
+          "startMs": 202924,
+          "endMs": 203437,
+          "role": "narrator"
+        },
+        {
+          "text": "There",
+          "startMs": 204346,
+          "endMs": 204530,
+          "role": "narrator"
+        },
+        {
+          "text": "lay",
+          "startMs": 204543,
+          "endMs": 204794,
+          "role": "narrator"
+        },
+        {
+          "text": "treasure",
+          "startMs": 204807,
+          "endMs": 205321,
+          "role": "narrator"
+        },
+        {
+          "text": "gold",
+          "startMs": 205610,
+          "endMs": 205979,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 205993,
+          "endMs": 206111,
+          "role": "narrator"
+        },
+        {
+          "text": "silver",
+          "startMs": 206124,
+          "endMs": 206650,
+          "role": "narrator"
+        },
+        {
+          "text": "carefully",
+          "startMs": 206901,
+          "endMs": 207415,
+          "role": "narrator"
+        },
+        {
+          "text": "stored",
+          "startMs": 207428,
+          "endMs": 207915,
+          "role": "narrator"
+        },
+        {
+          "text": "enough",
+          "startMs": 208138,
+          "endMs": 208508,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 208521,
+          "endMs": 208652,
+          "role": "narrator"
+        },
+        {
+          "text": "make",
+          "startMs": 208666,
+          "endMs": 208902,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 208916,
+          "endMs": 209008,
+          "role": "narrator"
+        },
+        {
+          "text": "workmen",
+          "startMs": 209021,
+          "endMs": 209627,
+          "role": "narrator"
+        },
+        {
+          "text": "catch",
+          "startMs": 209640,
+          "endMs": 209982,
+          "role": "narrator"
+        },
+        {
+          "text": "their",
+          "startMs": 209996,
+          "endMs": 210127,
+          "role": "narrator"
+        },
+        {
+          "text": "breath",
+          "startMs": 210140,
+          "endMs": 210707,
+          "role": "narrator"
+        },
+        {
+          "text": "No",
+          "startMs": 211616,
+          "endMs": 211879,
+          "role": "narrator"
+        },
+        {
+          "text": "one",
+          "startMs": 211892,
+          "endMs": 212195,
+          "role": "narrator"
+        },
+        {
+          "text": "shouted",
+          "startMs": 212208,
+          "endMs": 212814,
+          "role": "narrator"
+        },
+        {
+          "text": "They",
+          "startMs": 213722,
+          "endMs": 213880,
+          "role": "narrator"
+        },
+        {
+          "text": "stood",
+          "startMs": 213893,
+          "endMs": 214250,
+          "role": "narrator"
+        },
+        {
+          "text": "quietly",
+          "startMs": 214263,
+          "endMs": 214934,
+          "role": "narrator"
+        },
+        {
+          "text": "as",
+          "startMs": 215198,
+          "endMs": 215369,
+          "role": "narrator"
+        },
+        {
+          "text": "people",
+          "startMs": 215382,
+          "endMs": 215764,
+          "role": "narrator"
+        },
+        {
+          "text": "do",
+          "startMs": 215777,
+          "endMs": 216093,
+          "role": "narrator"
+        },
+        {
+          "text": "when",
+          "startMs": 216106,
+          "endMs": 216291,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 216304,
+          "endMs": 216370,
+          "role": "narrator"
+        },
+        {
+          "text": "long",
+          "startMs": 216383,
+          "endMs": 216699,
+          "role": "narrator"
+        },
+        {
+          "text": "search",
+          "startMs": 216712,
+          "endMs": 217120,
+          "role": "narrator"
+        },
+        {
+          "text": "suddenly",
+          "startMs": 217133,
+          "endMs": 217608,
+          "role": "narrator"
+        },
+        {
+          "text": "ends",
+          "startMs": 217621,
+          "endMs": 218121,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "They carried it out into the daylight and counted it. Scribes wrote the numbers. When the counting was done, Al-Maamun looked at the tally and then at the pile of coins he had spent on the work. The treasure came to the exact amount he had used, neither more nor less.",
+      "startChar": 2789,
+      "endChar": 3057,
+      "startMs": 219142,
+      "endMs": 237297,
+      "words": [
+        {
+          "text": "They",
+          "startMs": 219142,
+          "endMs": 219300,
+          "role": "narrator"
+        },
+        {
+          "text": "carried",
+          "startMs": 219313,
+          "endMs": 219722,
+          "role": "narrator"
+        },
+        {
+          "text": "it",
+          "startMs": 219735,
+          "endMs": 219880,
+          "role": "narrator"
+        },
+        {
+          "text": "out",
+          "startMs": 219893,
+          "endMs": 220091,
+          "role": "narrator"
+        },
+        {
+          "text": "into",
+          "startMs": 220104,
+          "endMs": 220368,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 220381,
+          "endMs": 220499,
+          "role": "narrator"
+        },
+        {
+          "text": "daylight",
+          "startMs": 220513,
+          "endMs": 221026,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 221039,
+          "endMs": 221144,
+          "role": "narrator"
+        },
+        {
+          "text": "counted",
+          "startMs": 221157,
+          "endMs": 221619,
+          "role": "narrator"
+        },
+        {
+          "text": "it",
+          "startMs": 221632,
+          "endMs": 221974,
+          "role": "narrator"
+        },
+        {
+          "text": "Scribes",
+          "startMs": 222886,
+          "endMs": 223492,
+          "role": "narrator"
+        },
+        {
+          "text": "wrote",
+          "startMs": 223505,
+          "endMs": 223794,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 223808,
+          "endMs": 223914,
+          "role": "narrator"
+        },
+        {
+          "text": "numbers",
+          "startMs": 223927,
+          "endMs": 224611,
+          "role": "narrator"
+        },
+        {
+          "text": "When",
+          "startMs": 225520,
+          "endMs": 225745,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 225758,
+          "endMs": 225850,
+          "role": "narrator"
+        },
+        {
+          "text": "counting",
+          "startMs": 225863,
+          "endMs": 226350,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 226363,
+          "endMs": 226535,
+          "role": "narrator"
+        },
+        {
+          "text": "done",
+          "startMs": 226549,
+          "endMs": 226943,
+          "role": "narrator"
+        },
+        {
+          "text": "Al-Maamun",
+          "startMs": 227154,
+          "endMs": 227681,
+          "role": "narrator"
+        },
+        {
+          "text": "looked",
+          "startMs": 227694,
+          "endMs": 228010,
+          "role": "narrator"
+        },
+        {
+          "text": "at",
+          "startMs": 228023,
+          "endMs": 228102,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 228115,
+          "endMs": 228222,
+          "role": "narrator"
+        },
+        {
+          "text": "tally",
+          "startMs": 228235,
+          "endMs": 228682,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 228695,
+          "endMs": 228840,
+          "role": "narrator"
+        },
+        {
+          "text": "then",
+          "startMs": 228853,
+          "endMs": 229130,
+          "role": "narrator"
+        },
+        {
+          "text": "at",
+          "startMs": 229144,
+          "endMs": 229328,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 229341,
+          "endMs": 229446,
+          "role": "narrator"
+        },
+        {
+          "text": "pile",
+          "startMs": 229459,
+          "endMs": 229815,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 229828,
+          "endMs": 229947,
+          "role": "narrator"
+        },
+        {
+          "text": "coins",
+          "startMs": 229960,
+          "endMs": 230368,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 230381,
+          "endMs": 230513,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 230526,
+          "endMs": 230684,
+          "role": "narrator"
+        },
+        {
+          "text": "spent",
+          "startMs": 230697,
+          "endMs": 231119,
+          "role": "narrator"
+        },
+        {
+          "text": "on",
+          "startMs": 231132,
+          "endMs": 231264,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 231277,
+          "endMs": 231343,
+          "role": "narrator"
+        },
+        {
+          "text": "work",
+          "startMs": 231356,
+          "endMs": 231923,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 232832,
+          "endMs": 232950,
+          "role": "narrator"
+        },
+        {
+          "text": "treasure",
+          "startMs": 232963,
+          "endMs": 233358,
+          "role": "narrator"
+        },
+        {
+          "text": "came",
+          "startMs": 233371,
+          "endMs": 233609,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 233622,
+          "endMs": 233728,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 233741,
+          "endMs": 233859,
+          "role": "narrator"
+        },
+        {
+          "text": "exact",
+          "startMs": 233872,
+          "endMs": 234373,
+          "role": "narrator"
+        },
+        {
+          "text": "amount",
+          "startMs": 234386,
+          "endMs": 234768,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 234781,
+          "endMs": 234926,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 234939,
+          "endMs": 235097,
+          "role": "narrator"
+        },
+        {
+          "text": "used",
+          "startMs": 235110,
+          "endMs": 235572,
+          "role": "narrator"
+        },
+        {
+          "text": "neither",
+          "startMs": 235835,
+          "endMs": 236204,
+          "role": "narrator"
+        },
+        {
+          "text": "more",
+          "startMs": 236217,
+          "endMs": 236481,
+          "role": "narrator"
+        },
+        {
+          "text": "nor",
+          "startMs": 236494,
+          "endMs": 236744,
+          "role": "narrator"
+        },
+        {
+          "text": "less",
+          "startMs": 236757,
+          "endMs": 237297,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "He marvelled. He took what he had found, paid the workmen fairly, and said that the digging would stop.",
+      "startChar": 3058,
+      "endChar": 3161,
+      "startMs": 238316,
+      "endMs": 245351,
+      "words": [
+        {
+          "text": "He",
+          "startMs": 238316,
+          "endMs": 238501,
+          "role": "narrator"
+        },
+        {
+          "text": "marvelled",
+          "startMs": 238515,
+          "endMs": 239188,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 240100,
+          "endMs": 240285,
+          "role": "narrator"
+        },
+        {
+          "text": "took",
+          "startMs": 240298,
+          "endMs": 240496,
+          "role": "narrator"
+        },
+        {
+          "text": "what",
+          "startMs": 240509,
+          "endMs": 240694,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 240707,
+          "endMs": 240852,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 240865,
+          "endMs": 241011,
+          "role": "narrator"
+        },
+        {
+          "text": "found",
+          "startMs": 241024,
+          "endMs": 241538,
+          "role": "narrator"
+        },
+        {
+          "text": "paid",
+          "startMs": 241750,
+          "endMs": 242000,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 242013,
+          "endMs": 242093,
+          "role": "narrator"
+        },
+        {
+          "text": "workmen",
+          "startMs": 242106,
+          "endMs": 242647,
+          "role": "narrator"
+        },
+        {
+          "text": "fairly",
+          "startMs": 242660,
+          "endMs": 243188,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 243504,
+          "endMs": 243636,
+          "role": "narrator"
+        },
+        {
+          "text": "said",
+          "startMs": 243650,
+          "endMs": 243966,
+          "role": "narrator"
+        },
+        {
+          "text": "that",
+          "startMs": 243980,
+          "endMs": 244124,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 244137,
+          "endMs": 244256,
+          "role": "narrator"
+        },
+        {
+          "text": "digging",
+          "startMs": 244270,
+          "endMs": 244666,
+          "role": "narrator"
+        },
+        {
+          "text": "would",
+          "startMs": 244679,
+          "endMs": 244863,
+          "role": "narrator"
+        },
+        {
+          "text": "stop",
+          "startMs": 244876,
+          "endMs": 245351,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "“The Pyramids have given back what we spent,” he said. “That is wonder enough. Let them stand.”",
+      "startChar": 3162,
+      "endChar": 3253,
+      "startMs": 246379,
+      "endMs": 254629,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 246379,
+          "endMs": 246512,
+          "role": "maamun"
+        },
+        {
+          "text": "Pyramids",
+          "startMs": 246525,
+          "endMs": 247015,
+          "role": "maamun"
+        },
+        {
+          "text": "have",
+          "startMs": 247028,
+          "endMs": 247147,
+          "role": "maamun"
+        },
+        {
+          "text": "given",
+          "startMs": 247160,
+          "endMs": 247439,
+          "role": "maamun"
+        },
+        {
+          "text": "back",
+          "startMs": 247452,
+          "endMs": 247704,
+          "role": "maamun"
+        },
+        {
+          "text": "what",
+          "startMs": 247717,
+          "endMs": 247902,
+          "role": "maamun"
+        },
+        {
+          "text": "we",
+          "startMs": 247915,
+          "endMs": 248009,
+          "role": "maamun"
+        },
+        {
+          "text": "spent",
+          "startMs": 248022,
+          "endMs": 248513,
+          "role": "maamun"
+        },
+        {
+          "text": "he",
+          "startMs": 249545,
+          "endMs": 249705,
+          "role": "narrator"
+        },
+        {
+          "text": "said",
+          "startMs": 249718,
+          "endMs": 250144,
+          "role": "narrator"
+        },
+        {
+          "text": "That",
+          "startMs": 251439,
+          "endMs": 251677,
+          "role": "maamun"
+        },
+        {
+          "text": "is",
+          "startMs": 251690,
+          "endMs": 251809,
+          "role": "maamun"
+        },
+        {
+          "text": "wonder",
+          "startMs": 251823,
+          "endMs": 252192,
+          "role": "maamun"
+        },
+        {
+          "text": "enough",
+          "startMs": 252206,
+          "endMs": 252682,
+          "role": "maamun"
+        },
+        {
+          "text": "Let",
+          "startMs": 253598,
+          "endMs": 253822,
+          "role": "maamun"
+        },
+        {
+          "text": "them",
+          "startMs": 253835,
+          "endMs": 254007,
+          "role": "maamun"
+        },
+        {
+          "text": "stand",
+          "startMs": 254021,
+          "endMs": 254629,
+          "role": "maamun"
+        }
+      ]
+    },
+    {
+      "text": "After that he walked once more around the three great shapes. He thought of the builders who had set stone upon stone, and of the years that had passed since then. He thought of the small tunnel, dark and quiet, and of the chamber where the treasure had waited. The desert wind moved his cloak. The Pyramids did not move at all.",
+      "startChar": 3254,
+      "endChar": 3582,
+      "startMs": 255636,
+      "endMs": 277647,
+      "words": [
+        {
+          "text": "After",
+          "startMs": 255636,
+          "endMs": 256005,
+          "role": "narrator"
+        },
+        {
+          "text": "that",
+          "startMs": 256018,
+          "endMs": 256190,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 256203,
+          "endMs": 256321,
+          "role": "narrator"
+        },
+        {
+          "text": "walked",
+          "startMs": 256335,
+          "endMs": 256690,
+          "role": "narrator"
+        },
+        {
+          "text": "once",
+          "startMs": 256703,
+          "endMs": 257045,
+          "role": "narrator"
+        },
+        {
+          "text": "more",
+          "startMs": 257058,
+          "endMs": 257283,
+          "role": "narrator"
+        },
+        {
+          "text": "around",
+          "startMs": 257296,
+          "endMs": 257664,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 257678,
+          "endMs": 257783,
+          "role": "narrator"
+        },
+        {
+          "text": "three",
+          "startMs": 257796,
+          "endMs": 258192,
+          "role": "narrator"
+        },
+        {
+          "text": "great",
+          "startMs": 258205,
+          "endMs": 258547,
+          "role": "narrator"
+        },
+        {
+          "text": "shapes",
+          "startMs": 258560,
+          "endMs": 259165,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 260077,
+          "endMs": 260222,
+          "role": "narrator"
+        },
+        {
+          "text": "thought",
+          "startMs": 260235,
+          "endMs": 260499,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 260512,
+          "endMs": 260617,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 260631,
+          "endMs": 260736,
+          "role": "narrator"
+        },
+        {
+          "text": "builders",
+          "startMs": 260749,
+          "endMs": 261210,
+          "role": "narrator"
+        },
+        {
+          "text": "who",
+          "startMs": 261223,
+          "endMs": 261342,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 261355,
+          "endMs": 261513,
+          "role": "narrator"
+        },
+        {
+          "text": "set",
+          "startMs": 261526,
+          "endMs": 261789,
+          "role": "narrator"
+        },
+        {
+          "text": "stone",
+          "startMs": 261803,
+          "endMs": 262158,
+          "role": "narrator"
+        },
+        {
+          "text": "upon",
+          "startMs": 262171,
+          "endMs": 262475,
+          "role": "narrator"
+        },
+        {
+          "text": "stone",
+          "startMs": 262488,
+          "endMs": 263001,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 263185,
+          "endMs": 263317,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 263330,
+          "endMs": 263436,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 263449,
+          "endMs": 263528,
+          "role": "narrator"
+        },
+        {
+          "text": "years",
+          "startMs": 263542,
+          "endMs": 263949,
+          "role": "narrator"
+        },
+        {
+          "text": "that",
+          "startMs": 263963,
+          "endMs": 264107,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 264120,
+          "endMs": 264278,
+          "role": "narrator"
+        },
+        {
+          "text": "passed",
+          "startMs": 264292,
+          "endMs": 264779,
+          "role": "narrator"
+        },
+        {
+          "text": "since",
+          "startMs": 264793,
+          "endMs": 265108,
+          "role": "narrator"
+        },
+        {
+          "text": "then",
+          "startMs": 265121,
+          "endMs": 265504,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 266412,
+          "endMs": 266558,
+          "role": "narrator"
+        },
+        {
+          "text": "thought",
+          "startMs": 266571,
+          "endMs": 266834,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 266847,
+          "endMs": 266952,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 266966,
+          "endMs": 267084,
+          "role": "narrator"
+        },
+        {
+          "text": "small",
+          "startMs": 267097,
+          "endMs": 267452,
+          "role": "narrator"
+        },
+        {
+          "text": "tunnel",
+          "startMs": 267466,
+          "endMs": 267927,
+          "role": "narrator"
+        },
+        {
+          "text": "dark",
+          "startMs": 268098,
+          "endMs": 268427,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 268440,
+          "endMs": 268532,
+          "role": "narrator"
+        },
+        {
+          "text": "quiet",
+          "startMs": 268546,
+          "endMs": 269178,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 269402,
+          "endMs": 269547,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 269560,
+          "endMs": 269665,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 269679,
+          "endMs": 269784,
+          "role": "narrator"
+        },
+        {
+          "text": "chamber",
+          "startMs": 269798,
+          "endMs": 270232,
+          "role": "narrator"
+        },
+        {
+          "text": "where",
+          "startMs": 270245,
+          "endMs": 270429,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 270442,
+          "endMs": 270574,
+          "role": "narrator"
+        },
+        {
+          "text": "treasure",
+          "startMs": 270587,
+          "endMs": 270983,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 270996,
+          "endMs": 271180,
+          "role": "narrator"
+        },
+        {
+          "text": "waited",
+          "startMs": 271193,
+          "endMs": 271759,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 272681,
+          "endMs": 272840,
+          "role": "narrator"
+        },
+        {
+          "text": "desert",
+          "startMs": 272853,
+          "endMs": 273235,
+          "role": "narrator"
+        },
+        {
+          "text": "wind",
+          "startMs": 273248,
+          "endMs": 273603,
+          "role": "narrator"
+        },
+        {
+          "text": "moved",
+          "startMs": 273616,
+          "endMs": 273933,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 273946,
+          "endMs": 274104,
+          "role": "narrator"
+        },
+        {
+          "text": "cloak",
+          "startMs": 274117,
+          "endMs": 274644,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 275553,
+          "endMs": 275684,
+          "role": "narrator"
+        },
+        {
+          "text": "Pyramids",
+          "startMs": 275697,
+          "endMs": 276290,
+          "role": "narrator"
+        },
+        {
+          "text": "did",
+          "startMs": 276304,
+          "endMs": 276488,
+          "role": "narrator"
+        },
+        {
+          "text": "not",
+          "startMs": 276501,
+          "endMs": 276751,
+          "role": "narrator"
+        },
+        {
+          "text": "move",
+          "startMs": 276764,
+          "endMs": 277068,
+          "role": "narrator"
+        },
+        {
+          "text": "at",
+          "startMs": 277081,
+          "endMs": 277252,
+          "role": "narrator"
+        },
+        {
+          "text": "all",
+          "startMs": 277265,
+          "endMs": 277647,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "His companions asked whether he still wished to pull the Pyramids down.",
+      "startChar": 3583,
+      "endChar": 3654,
+      "startMs": 278674,
+      "endMs": 282811,
+      "words": [
+        {
+          "text": "His",
+          "startMs": 278674,
+          "endMs": 278846,
+          "role": "narrator"
+        },
+        {
+          "text": "companions",
+          "startMs": 278859,
+          "endMs": 279612,
+          "role": "narrator"
+        },
+        {
+          "text": "asked",
+          "startMs": 279626,
+          "endMs": 280062,
+          "role": "narrator"
+        },
+        {
+          "text": "whether",
+          "startMs": 280075,
+          "endMs": 280340,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 280353,
+          "endMs": 280498,
+          "role": "narrator"
+        },
+        {
+          "text": "still",
+          "startMs": 280511,
+          "endMs": 280868,
+          "role": "narrator"
+        },
+        {
+          "text": "wished",
+          "startMs": 280882,
+          "endMs": 281185,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 281198,
+          "endMs": 281305,
+          "role": "narrator"
+        },
+        {
+          "text": "pull",
+          "startMs": 281318,
+          "endMs": 281582,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 281595,
+          "endMs": 281713,
+          "role": "narrator"
+        },
+        {
+          "text": "Pyramids",
+          "startMs": 281727,
+          "endMs": 282309,
+          "role": "narrator"
+        },
+        {
+          "text": "down",
+          "startMs": 282322,
+          "endMs": 282811,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "“No,” said Al-Maamun. “I came to learn. I have learnt that some things are stronger than a king’s first plan. We opened a little way, and we found what we needed. The rest can keep its secrets.”",
+      "startChar": 3655,
+      "endChar": 3845,
+      "startMs": 283833,
+      "endMs": 299598,
+      "words": [
+        {
+          "text": "No",
+          "startMs": 283833,
+          "endMs": 284192,
+          "role": "maamun"
+        },
+        {
+          "text": "said",
+          "startMs": 285727,
+          "endMs": 286046,
+          "role": "narrator"
+        },
+        {
+          "text": "Al-Maamun",
+          "startMs": 286060,
+          "endMs": 286778,
+          "role": "narrator"
+        },
+        {
+          "text": "I",
+          "startMs": 287812,
+          "endMs": 287944,
+          "role": "maamun"
+        },
+        {
+          "text": "came",
+          "startMs": 287957,
+          "endMs": 288247,
+          "role": "maamun"
+        },
+        {
+          "text": "to",
+          "startMs": 288261,
+          "endMs": 288366,
+          "role": "maamun"
+        },
+        {
+          "text": "learn",
+          "startMs": 288379,
+          "endMs": 288840,
+          "role": "maamun"
+        },
+        {
+          "text": "I",
+          "startMs": 289753,
+          "endMs": 289898,
+          "role": "maamun"
+        },
+        {
+          "text": "have",
+          "startMs": 289911,
+          "endMs": 290069,
+          "role": "maamun"
+        },
+        {
+          "text": "learnt",
+          "startMs": 290082,
+          "endMs": 290346,
+          "role": "maamun"
+        },
+        {
+          "text": "that",
+          "startMs": 290359,
+          "endMs": 290491,
+          "role": "maamun"
+        },
+        {
+          "text": "some",
+          "startMs": 290504,
+          "endMs": 290728,
+          "role": "maamun"
+        },
+        {
+          "text": "things",
+          "startMs": 290741,
+          "endMs": 291044,
+          "role": "maamun"
+        },
+        {
+          "text": "are",
+          "startMs": 291058,
+          "endMs": 291123,
+          "role": "maamun"
+        },
+        {
+          "text": "stronger",
+          "startMs": 291137,
+          "endMs": 291611,
+          "role": "maamun"
+        },
+        {
+          "text": "than",
+          "startMs": 291624,
+          "endMs": 291769,
+          "role": "maamun"
+        },
+        {
+          "text": "a",
+          "startMs": 291782,
+          "endMs": 291835,
+          "role": "maamun"
+        },
+        {
+          "text": "king’s",
+          "startMs": 291848,
+          "endMs": 292191,
+          "role": "maamun"
+        },
+        {
+          "text": "first",
+          "startMs": 292204,
+          "endMs": 292586,
+          "role": "maamun"
+        },
+        {
+          "text": "plan",
+          "startMs": 292599,
+          "endMs": 293074,
+          "role": "maamun"
+        },
+        {
+          "text": "We",
+          "startMs": 293984,
+          "endMs": 294194,
+          "role": "maamun"
+        },
+        {
+          "text": "opened",
+          "startMs": 294207,
+          "endMs": 294498,
+          "role": "maamun"
+        },
+        {
+          "text": "a",
+          "startMs": 294511,
+          "endMs": 294550,
+          "role": "maamun"
+        },
+        {
+          "text": "little",
+          "startMs": 294564,
+          "endMs": 294893,
+          "role": "maamun"
+        },
+        {
+          "text": "way",
+          "startMs": 294906,
+          "endMs": 295222,
+          "role": "maamun"
+        },
+        {
+          "text": "and",
+          "startMs": 295446,
+          "endMs": 295538,
+          "role": "maamun"
+        },
+        {
+          "text": "we",
+          "startMs": 295551,
+          "endMs": 295684,
+          "role": "maamun"
+        },
+        {
+          "text": "found",
+          "startMs": 295697,
+          "endMs": 296092,
+          "role": "maamun"
+        },
+        {
+          "text": "what",
+          "startMs": 296105,
+          "endMs": 296264,
+          "role": "maamun"
+        },
+        {
+          "text": "we",
+          "startMs": 296277,
+          "endMs": 296396,
+          "role": "maamun"
+        },
+        {
+          "text": "needed",
+          "startMs": 296409,
+          "endMs": 296870,
+          "role": "maamun"
+        },
+        {
+          "text": "The",
+          "startMs": 297779,
+          "endMs": 297912,
+          "role": "maamun"
+        },
+        {
+          "text": "rest",
+          "startMs": 297925,
+          "endMs": 298254,
+          "role": "maamun"
+        },
+        {
+          "text": "can",
+          "startMs": 298267,
+          "endMs": 298425,
+          "role": "maamun"
+        },
+        {
+          "text": "keep",
+          "startMs": 298438,
+          "endMs": 298715,
+          "role": "maamun"
+        },
+        {
+          "text": "its",
+          "startMs": 298729,
+          "endMs": 298900,
+          "role": "maamun"
+        },
+        {
+          "text": "secrets",
+          "startMs": 298913,
+          "endMs": 299598,
+          "role": "maamun"
+        }
+      ]
+    },
+    {
+      "text": "That evening he returned to Cairo. The city lamps were being lit. He told the story at supper: the long work, the small tunnel, the counted gold, and the decision to leave the Pyramids in peace. Those who heard him were glad, for they loved the old stones and did not wish to see them broken. A poet at the table said the Pyramids were like mountains that men had made, and that mountains should be visited, not unmade.",
+      "startChar": 3846,
+      "endChar": 4265,
+      "startMs": 300626,
+      "endMs": 328926,
+      "words": [
+        {
+          "text": "That",
+          "startMs": 300626,
+          "endMs": 300889,
+          "role": "narrator"
+        },
+        {
+          "text": "evening",
+          "startMs": 300902,
+          "endMs": 301298,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 301311,
+          "endMs": 301430,
+          "role": "narrator"
+        },
+        {
+          "text": "returned",
+          "startMs": 301443,
+          "endMs": 301956,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 301969,
+          "endMs": 302061,
+          "role": "narrator"
+        },
+        {
+          "text": "Cairo",
+          "startMs": 302075,
+          "endMs": 302707,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 303618,
+          "endMs": 303749,
+          "role": "narrator"
+        },
+        {
+          "text": "city",
+          "startMs": 303762,
+          "endMs": 304119,
+          "role": "narrator"
+        },
+        {
+          "text": "lamps",
+          "startMs": 304132,
+          "endMs": 304513,
+          "role": "narrator"
+        },
+        {
+          "text": "were",
+          "startMs": 304527,
+          "endMs": 304619,
+          "role": "narrator"
+        },
+        {
+          "text": "being",
+          "startMs": 304632,
+          "endMs": 304921,
+          "role": "narrator"
+        },
+        {
+          "text": "lit",
+          "startMs": 304934,
+          "endMs": 305356,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 306264,
+          "endMs": 306462,
+          "role": "narrator"
+        },
+        {
+          "text": "told",
+          "startMs": 306475,
+          "endMs": 306752,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 306765,
+          "endMs": 306857,
+          "role": "narrator"
+        },
+        {
+          "text": "story",
+          "startMs": 306871,
+          "endMs": 307305,
+          "role": "narrator"
+        },
+        {
+          "text": "at",
+          "startMs": 307318,
+          "endMs": 307436,
+          "role": "narrator"
+        },
+        {
+          "text": "supper",
+          "startMs": 307450,
+          "endMs": 307911,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 308227,
+          "endMs": 308358,
+          "role": "narrator"
+        },
+        {
+          "text": "long",
+          "startMs": 308372,
+          "endMs": 308661,
+          "role": "narrator"
+        },
+        {
+          "text": "work",
+          "startMs": 308674,
+          "endMs": 309108,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 309267,
+          "endMs": 309386,
+          "role": "narrator"
+        },
+        {
+          "text": "small",
+          "startMs": 309399,
+          "endMs": 309741,
+          "role": "narrator"
+        },
+        {
+          "text": "tunnel",
+          "startMs": 309754,
+          "endMs": 310202,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 310373,
+          "endMs": 310504,
+          "role": "narrator"
+        },
+        {
+          "text": "counted",
+          "startMs": 310517,
+          "endMs": 311005,
+          "role": "narrator"
+        },
+        {
+          "text": "gold",
+          "startMs": 311018,
+          "endMs": 311453,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 311729,
+          "endMs": 311875,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 311888,
+          "endMs": 311993,
+          "role": "narrator"
+        },
+        {
+          "text": "decision",
+          "startMs": 312006,
+          "endMs": 312559,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 312572,
+          "endMs": 312717,
+          "role": "narrator"
+        },
+        {
+          "text": "leave",
+          "startMs": 312730,
+          "endMs": 312967,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 312980,
+          "endMs": 313085,
+          "role": "narrator"
+        },
+        {
+          "text": "Pyramids",
+          "startMs": 313098,
+          "endMs": 313678,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 313691,
+          "endMs": 313810,
+          "role": "narrator"
+        },
+        {
+          "text": "peace",
+          "startMs": 313823,
+          "endMs": 314415,
+          "role": "narrator"
+        },
+        {
+          "text": "Those",
+          "startMs": 315324,
+          "endMs": 315627,
+          "role": "narrator"
+        },
+        {
+          "text": "who",
+          "startMs": 315640,
+          "endMs": 315758,
+          "role": "narrator"
+        },
+        {
+          "text": "heard",
+          "startMs": 315771,
+          "endMs": 316022,
+          "role": "narrator"
+        },
+        {
+          "text": "him",
+          "startMs": 316036,
+          "endMs": 316180,
+          "role": "narrator"
+        },
+        {
+          "text": "were",
+          "startMs": 316193,
+          "endMs": 316299,
+          "role": "narrator"
+        },
+        {
+          "text": "glad",
+          "startMs": 316312,
+          "endMs": 316746,
+          "role": "narrator"
+        },
+        {
+          "text": "for",
+          "startMs": 316930,
+          "endMs": 317036,
+          "role": "narrator"
+        },
+        {
+          "text": "they",
+          "startMs": 317049,
+          "endMs": 317180,
+          "role": "narrator"
+        },
+        {
+          "text": "loved",
+          "startMs": 317194,
+          "endMs": 317510,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 317523,
+          "endMs": 317642,
+          "role": "narrator"
+        },
+        {
+          "text": "old",
+          "startMs": 317655,
+          "endMs": 317892,
+          "role": "narrator"
+        },
+        {
+          "text": "stones",
+          "startMs": 317905,
+          "endMs": 318405,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 318418,
+          "endMs": 318497,
+          "role": "narrator"
+        },
+        {
+          "text": "did",
+          "startMs": 318510,
+          "endMs": 318669,
+          "role": "narrator"
+        },
+        {
+          "text": "not",
+          "startMs": 318682,
+          "endMs": 318932,
+          "role": "narrator"
+        },
+        {
+          "text": "wish",
+          "startMs": 318945,
+          "endMs": 319209,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 319222,
+          "endMs": 319340,
+          "role": "narrator"
+        },
+        {
+          "text": "see",
+          "startMs": 319353,
+          "endMs": 319564,
+          "role": "narrator"
+        },
+        {
+          "text": "them",
+          "startMs": 319577,
+          "endMs": 319748,
+          "role": "narrator"
+        },
+        {
+          "text": "broken",
+          "startMs": 319761,
+          "endMs": 320354,
+          "role": "narrator"
+        },
+        {
+          "text": "A",
+          "startMs": 321276,
+          "endMs": 321395,
+          "role": "narrator"
+        },
+        {
+          "text": "poet",
+          "startMs": 321408,
+          "endMs": 321816,
+          "role": "narrator"
+        },
+        {
+          "text": "at",
+          "startMs": 321829,
+          "endMs": 321921,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 321934,
+          "endMs": 322040,
+          "role": "narrator"
+        },
+        {
+          "text": "table",
+          "startMs": 322053,
+          "endMs": 322527,
+          "role": "narrator"
+        },
+        {
+          "text": "said",
+          "startMs": 322541,
+          "endMs": 322764,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 322777,
+          "endMs": 322869,
+          "role": "narrator"
+        },
+        {
+          "text": "Pyramids",
+          "startMs": 322883,
+          "endMs": 323475,
+          "role": "narrator"
+        },
+        {
+          "text": "were",
+          "startMs": 323488,
+          "endMs": 323580,
+          "role": "narrator"
+        },
+        {
+          "text": "like",
+          "startMs": 323593,
+          "endMs": 323870,
+          "role": "narrator"
+        },
+        {
+          "text": "mountains",
+          "startMs": 323884,
+          "endMs": 324528,
+          "role": "narrator"
+        },
+        {
+          "text": "that",
+          "startMs": 324542,
+          "endMs": 324699,
+          "role": "narrator"
+        },
+        {
+          "text": "men",
+          "startMs": 324713,
+          "endMs": 324989,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 325002,
+          "endMs": 325187,
+          "role": "narrator"
+        },
+        {
+          "text": "made",
+          "startMs": 325200,
+          "endMs": 325595,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 325911,
+          "endMs": 326056,
+          "role": "narrator"
+        },
+        {
+          "text": "that",
+          "startMs": 326069,
+          "endMs": 326240,
+          "role": "narrator"
+        },
+        {
+          "text": "mountains",
+          "startMs": 326253,
+          "endMs": 326846,
+          "role": "narrator"
+        },
+        {
+          "text": "should",
+          "startMs": 326859,
+          "endMs": 327070,
+          "role": "narrator"
+        },
+        {
+          "text": "be",
+          "startMs": 327083,
+          "endMs": 327201,
+          "role": "narrator"
+        },
+        {
+          "text": "visited",
+          "startMs": 327215,
+          "endMs": 327780,
+          "role": "narrator"
+        },
+        {
+          "text": "not",
+          "startMs": 328031,
+          "endMs": 328294,
+          "role": "narrator"
+        },
+        {
+          "text": "unmade",
+          "startMs": 328308,
+          "endMs": 328926,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "Later, people still pointed to the place where the tunnel had been opened. They said the Caliph had spent a mint of money, and had found treasure to the same amount, and had gone home wiser than he came. The Pyramids remained on the desert edge, four-sided and high, one of the wonders of the world.",
+      "startChar": 4266,
+      "endChar": 4565,
+      "startMs": 329952,
+      "endMs": 348976,
+      "words": [
+        {
+          "text": "Later",
+          "startMs": 329952,
+          "endMs": 330479,
+          "role": "narrator"
+        },
+        {
+          "text": "people",
+          "startMs": 330716,
+          "endMs": 331085,
+          "role": "narrator"
+        },
+        {
+          "text": "still",
+          "startMs": 331098,
+          "endMs": 331415,
+          "role": "narrator"
+        },
+        {
+          "text": "pointed",
+          "startMs": 331428,
+          "endMs": 331849,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 331862,
+          "endMs": 331941,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 331954,
+          "endMs": 332086,
+          "role": "narrator"
+        },
+        {
+          "text": "place",
+          "startMs": 332099,
+          "endMs": 332481,
+          "role": "narrator"
+        },
+        {
+          "text": "where",
+          "startMs": 332495,
+          "endMs": 332639,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 332653,
+          "endMs": 332797,
+          "role": "narrator"
+        },
+        {
+          "text": "tunnel",
+          "startMs": 332810,
+          "endMs": 333232,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 333246,
+          "endMs": 333404,
+          "role": "narrator"
+        },
+        {
+          "text": "been",
+          "startMs": 333417,
+          "endMs": 333575,
+          "role": "narrator"
+        },
+        {
+          "text": "opened",
+          "startMs": 333588,
+          "endMs": 334115,
+          "role": "narrator"
+        },
+        {
+          "text": "They",
+          "startMs": 335027,
+          "endMs": 335184,
+          "role": "narrator"
+        },
+        {
+          "text": "said",
+          "startMs": 335198,
+          "endMs": 335461,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 335474,
+          "endMs": 335579,
+          "role": "narrator"
+        },
+        {
+          "text": "Caliph",
+          "startMs": 335592,
+          "endMs": 336028,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 336041,
+          "endMs": 336185,
+          "role": "narrator"
+        },
+        {
+          "text": "spent",
+          "startMs": 336199,
+          "endMs": 336567,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 336580,
+          "endMs": 336633,
+          "role": "narrator"
+        },
+        {
+          "text": "mint",
+          "startMs": 336646,
+          "endMs": 336897,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 336910,
+          "endMs": 337029,
+          "role": "narrator"
+        },
+        {
+          "text": "money",
+          "startMs": 337042,
+          "endMs": 337463,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 337793,
+          "endMs": 337924,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 337937,
+          "endMs": 338095,
+          "role": "narrator"
+        },
+        {
+          "text": "found",
+          "startMs": 338109,
+          "endMs": 338503,
+          "role": "narrator"
+        },
+        {
+          "text": "treasure",
+          "startMs": 338517,
+          "endMs": 338886,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 338899,
+          "endMs": 339004,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 339017,
+          "endMs": 339149,
+          "role": "narrator"
+        },
+        {
+          "text": "same",
+          "startMs": 339162,
+          "endMs": 339479,
+          "role": "narrator"
+        },
+        {
+          "text": "amount",
+          "startMs": 339492,
+          "endMs": 339979,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 340203,
+          "endMs": 340321,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 340334,
+          "endMs": 340506,
+          "role": "narrator"
+        },
+        {
+          "text": "gone",
+          "startMs": 340519,
+          "endMs": 340743,
+          "role": "narrator"
+        },
+        {
+          "text": "home",
+          "startMs": 340756,
+          "endMs": 341072,
+          "role": "narrator"
+        },
+        {
+          "text": "wiser",
+          "startMs": 341085,
+          "endMs": 341455,
+          "role": "narrator"
+        },
+        {
+          "text": "than",
+          "startMs": 341468,
+          "endMs": 341626,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 341639,
+          "endMs": 341770,
+          "role": "narrator"
+        },
+        {
+          "text": "came",
+          "startMs": 341784,
+          "endMs": 342271,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 343180,
+          "endMs": 343312,
+          "role": "narrator"
+        },
+        {
+          "text": "Pyramids",
+          "startMs": 343325,
+          "endMs": 343917,
+          "role": "narrator"
+        },
+        {
+          "text": "remained",
+          "startMs": 343930,
+          "endMs": 344431,
+          "role": "narrator"
+        },
+        {
+          "text": "on",
+          "startMs": 344444,
+          "endMs": 344550,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 344563,
+          "endMs": 344681,
+          "role": "narrator"
+        },
+        {
+          "text": "desert",
+          "startMs": 344694,
+          "endMs": 345077,
+          "role": "narrator"
+        },
+        {
+          "text": "edge",
+          "startMs": 345090,
+          "endMs": 345445,
+          "role": "narrator"
+        },
+        {
+          "text": "four-sided",
+          "startMs": 345630,
+          "endMs": 346407,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 346512,
+          "endMs": 346631,
+          "role": "narrator"
+        },
+        {
+          "text": "high",
+          "startMs": 346644,
+          "endMs": 347026,
+          "role": "narrator"
+        },
+        {
+          "text": "one",
+          "startMs": 347355,
+          "endMs": 347526,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 347540,
+          "endMs": 347633,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 347646,
+          "endMs": 347738,
+          "role": "narrator"
+        },
+        {
+          "text": "wonders",
+          "startMs": 347751,
+          "endMs": 348172,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 348185,
+          "endMs": 348304,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 348317,
+          "endMs": 348396,
+          "role": "narrator"
+        },
+        {
+          "text": "world",
+          "startMs": 348409,
+          "endMs": 348976,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "Al-Maamun did not forget them. When travellers asked what he had seen in Egypt, he spoke of the Nile, and of the markets, and then of the morning he stood before the Pyramids and chose a small tunnel instead of a great ruin. He had wanted treasure, and treasure he found. He had also found a reason to stop, and that, he said, was the better part of the story.",
+      "startChar": 4566,
+      "endChar": 4926,
+      "startMs": 350014,
+      "endMs": 374419,
+      "words": [
+        {
+          "text": "Al-Maamun",
+          "startMs": 350014,
+          "endMs": 350673,
+          "role": "narrator"
+        },
+        {
+          "text": "did",
+          "startMs": 350686,
+          "endMs": 350870,
+          "role": "narrator"
+        },
+        {
+          "text": "not",
+          "startMs": 350884,
+          "endMs": 351186,
+          "role": "narrator"
+        },
+        {
+          "text": "forget",
+          "startMs": 351199,
+          "endMs": 351568,
+          "role": "narrator"
+        },
+        {
+          "text": "them",
+          "startMs": 351581,
+          "endMs": 351911,
+          "role": "narrator"
+        },
+        {
+          "text": "When",
+          "startMs": 352836,
+          "endMs": 353072,
+          "role": "narrator"
+        },
+        {
+          "text": "travellers",
+          "startMs": 353086,
+          "endMs": 353586,
+          "role": "narrator"
+        },
+        {
+          "text": "asked",
+          "startMs": 353599,
+          "endMs": 354060,
+          "role": "narrator"
+        },
+        {
+          "text": "what",
+          "startMs": 354073,
+          "endMs": 354244,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 354258,
+          "endMs": 354402,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 354416,
+          "endMs": 354573,
+          "role": "narrator"
+        },
+        {
+          "text": "seen",
+          "startMs": 354587,
+          "endMs": 354863,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 354876,
+          "endMs": 354981,
+          "role": "narrator"
+        },
+        {
+          "text": "Egypt",
+          "startMs": 354994,
+          "endMs": 355548,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 355864,
+          "endMs": 355969,
+          "role": "narrator"
+        },
+        {
+          "text": "spoke",
+          "startMs": 355982,
+          "endMs": 356352,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 356365,
+          "endMs": 356483,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 356496,
+          "endMs": 356589,
+          "role": "narrator"
+        },
+        {
+          "text": "Nile",
+          "startMs": 356602,
+          "endMs": 357049,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 357286,
+          "endMs": 357432,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 357445,
+          "endMs": 357537,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 357550,
+          "endMs": 357629,
+          "role": "narrator"
+        },
+        {
+          "text": "markets",
+          "startMs": 357642,
+          "endMs": 358274,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 358576,
+          "endMs": 358709,
+          "role": "narrator"
+        },
+        {
+          "text": "then",
+          "startMs": 358722,
+          "endMs": 358893,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 358906,
+          "endMs": 359025,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 359038,
+          "endMs": 359130,
+          "role": "narrator"
+        },
+        {
+          "text": "morning",
+          "startMs": 359143,
+          "endMs": 359564,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 359577,
+          "endMs": 359722,
+          "role": "narrator"
+        },
+        {
+          "text": "stood",
+          "startMs": 359735,
+          "endMs": 360065,
+          "role": "narrator"
+        },
+        {
+          "text": "before",
+          "startMs": 360078,
+          "endMs": 360407,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 360421,
+          "endMs": 360539,
+          "role": "narrator"
+        },
+        {
+          "text": "Pyramids",
+          "startMs": 360552,
+          "endMs": 361158,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 361172,
+          "endMs": 361277,
+          "role": "narrator"
+        },
+        {
+          "text": "chose",
+          "startMs": 361290,
+          "endMs": 361632,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 361645,
+          "endMs": 361711,
+          "role": "narrator"
+        },
+        {
+          "text": "small",
+          "startMs": 361724,
+          "endMs": 362120,
+          "role": "narrator"
+        },
+        {
+          "text": "tunnel",
+          "startMs": 362133,
+          "endMs": 362488,
+          "role": "narrator"
+        },
+        {
+          "text": "instead",
+          "startMs": 362501,
+          "endMs": 362949,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 362962,
+          "endMs": 363067,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 363080,
+          "endMs": 363159,
+          "role": "narrator"
+        },
+        {
+          "text": "great",
+          "startMs": 363173,
+          "endMs": 363555,
+          "role": "narrator"
+        },
+        {
+          "text": "ruin",
+          "startMs": 363568,
+          "endMs": 364055,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 364964,
+          "endMs": 365122,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 365135,
+          "endMs": 365293,
+          "role": "narrator"
+        },
+        {
+          "text": "wanted",
+          "startMs": 365306,
+          "endMs": 365689,
+          "role": "narrator"
+        },
+        {
+          "text": "treasure",
+          "startMs": 365702,
+          "endMs": 366189,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 366491,
+          "endMs": 366636,
+          "role": "narrator"
+        },
+        {
+          "text": "treasure",
+          "startMs": 366649,
+          "endMs": 367045,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 367058,
+          "endMs": 367216,
+          "role": "narrator"
+        },
+        {
+          "text": "found",
+          "startMs": 367229,
+          "endMs": 367808,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 368717,
+          "endMs": 368888,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 368901,
+          "endMs": 369060,
+          "role": "narrator"
+        },
+        {
+          "text": "also",
+          "startMs": 369073,
+          "endMs": 369429,
+          "role": "narrator"
+        },
+        {
+          "text": "found",
+          "startMs": 369442,
+          "endMs": 369810,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 369823,
+          "endMs": 369889,
+          "role": "narrator"
+        },
+        {
+          "text": "reason",
+          "startMs": 369902,
+          "endMs": 370311,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 370324,
+          "endMs": 370456,
+          "role": "narrator"
+        },
+        {
+          "text": "stop",
+          "startMs": 370469,
+          "endMs": 370916,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 371140,
+          "endMs": 371325,
+          "role": "narrator"
+        },
+        {
+          "text": "that",
+          "startMs": 371338,
+          "endMs": 371641,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 371944,
+          "endMs": 372062,
+          "role": "narrator"
+        },
+        {
+          "text": "said",
+          "startMs": 372075,
+          "endMs": 372417,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 372682,
+          "endMs": 372826,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 372839,
+          "endMs": 372971,
+          "role": "narrator"
+        },
+        {
+          "text": "better",
+          "startMs": 372984,
+          "endMs": 373326,
+          "role": "narrator"
+        },
+        {
+          "text": "part",
+          "startMs": 373339,
+          "endMs": 373643,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 373656,
+          "endMs": 373748,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 373761,
+          "endMs": 373880,
+          "role": "narrator"
+        },
+        {
+          "text": "story",
+          "startMs": 373893,
+          "endMs": 374419,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "The desert cooled after sunset. Far off, the Pyramids held the last light on their slopes. The little opening in the stone was closed again, and the night came quietly over Cairo. In the palace, Al-Maamun slept, and in his sleep the three great shapes still stood, patient and whole, under the stars.",
+      "startChar": 4927,
+      "endChar": 5227,
+      "startMs": 375452,
+      "endMs": 396949,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 375452,
+          "endMs": 375610,
+          "role": "narrator"
+        },
+        {
+          "text": "desert",
+          "startMs": 375623,
+          "endMs": 376019,
+          "role": "narrator"
+        },
+        {
+          "text": "cooled",
+          "startMs": 376032,
+          "endMs": 376400,
+          "role": "narrator"
+        },
+        {
+          "text": "after",
+          "startMs": 376414,
+          "endMs": 376716,
+          "role": "narrator"
+        },
+        {
+          "text": "sunset",
+          "startMs": 376729,
+          "endMs": 377428,
+          "role": "narrator"
+        },
+        {
+          "text": "Far",
+          "startMs": 378339,
+          "endMs": 378655,
+          "role": "narrator"
+        },
+        {
+          "text": "off",
+          "startMs": 378668,
+          "endMs": 379025,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 379169,
+          "endMs": 379288,
+          "role": "narrator"
+        },
+        {
+          "text": "Pyramids",
+          "startMs": 379301,
+          "endMs": 379867,
+          "role": "narrator"
+        },
+        {
+          "text": "held",
+          "startMs": 379880,
+          "endMs": 380144,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 380157,
+          "endMs": 380262,
+          "role": "narrator"
+        },
+        {
+          "text": "last",
+          "startMs": 380276,
+          "endMs": 380683,
+          "role": "narrator"
+        },
+        {
+          "text": "light",
+          "startMs": 380697,
+          "endMs": 381013,
+          "role": "narrator"
+        },
+        {
+          "text": "on",
+          "startMs": 381027,
+          "endMs": 381132,
+          "role": "narrator"
+        },
+        {
+          "text": "their",
+          "startMs": 381145,
+          "endMs": 381263,
+          "role": "narrator"
+        },
+        {
+          "text": "slopes",
+          "startMs": 381277,
+          "endMs": 381895,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 382804,
+          "endMs": 382949,
+          "role": "narrator"
+        },
+        {
+          "text": "little",
+          "startMs": 382962,
+          "endMs": 383318,
+          "role": "narrator"
+        },
+        {
+          "text": "opening",
+          "startMs": 383331,
+          "endMs": 383779,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 383792,
+          "endMs": 383884,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 383897,
+          "endMs": 384002,
+          "role": "narrator"
+        },
+        {
+          "text": "stone",
+          "startMs": 384015,
+          "endMs": 384424,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 384437,
+          "endMs": 384595,
+          "role": "narrator"
+        },
+        {
+          "text": "closed",
+          "startMs": 384609,
+          "endMs": 385056,
+          "role": "narrator"
+        },
+        {
+          "text": "again",
+          "startMs": 385069,
+          "endMs": 385491,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 385794,
+          "endMs": 385925,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 385938,
+          "endMs": 386044,
+          "role": "narrator"
+        },
+        {
+          "text": "night",
+          "startMs": 386057,
+          "endMs": 386400,
+          "role": "narrator"
+        },
+        {
+          "text": "came",
+          "startMs": 386413,
+          "endMs": 386703,
+          "role": "narrator"
+        },
+        {
+          "text": "quietly",
+          "startMs": 386716,
+          "endMs": 387296,
+          "role": "narrator"
+        },
+        {
+          "text": "over",
+          "startMs": 387309,
+          "endMs": 387546,
+          "role": "narrator"
+        },
+        {
+          "text": "Cairo",
+          "startMs": 387559,
+          "endMs": 388178,
+          "role": "narrator"
+        },
+        {
+          "text": "In",
+          "startMs": 389099,
+          "endMs": 389258,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 389271,
+          "endMs": 389377,
+          "role": "narrator"
+        },
+        {
+          "text": "palace",
+          "startMs": 389390,
+          "endMs": 389929,
+          "role": "narrator"
+        },
+        {
+          "text": "Al-Maamun",
+          "startMs": 390127,
+          "endMs": 390614,
+          "role": "narrator"
+        },
+        {
+          "text": "slept",
+          "startMs": 390628,
+          "endMs": 391154,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 391418,
+          "endMs": 391589,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 391602,
+          "endMs": 391721,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 391734,
+          "endMs": 391892,
+          "role": "narrator"
+        },
+        {
+          "text": "sleep",
+          "startMs": 391905,
+          "endMs": 392261,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 392274,
+          "endMs": 392380,
+          "role": "narrator"
+        },
+        {
+          "text": "three",
+          "startMs": 392393,
+          "endMs": 392761,
+          "role": "narrator"
+        },
+        {
+          "text": "great",
+          "startMs": 392774,
+          "endMs": 393090,
+          "role": "narrator"
+        },
+        {
+          "text": "shapes",
+          "startMs": 393103,
+          "endMs": 393552,
+          "role": "narrator"
+        },
+        {
+          "text": "still",
+          "startMs": 393565,
+          "endMs": 393881,
+          "role": "narrator"
+        },
+        {
+          "text": "stood",
+          "startMs": 393894,
+          "endMs": 394275,
+          "role": "narrator"
+        },
+        {
+          "text": "patient",
+          "startMs": 394566,
+          "endMs": 395079,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 395092,
+          "endMs": 395184,
+          "role": "narrator"
+        },
+        {
+          "text": "whole",
+          "startMs": 395197,
+          "endMs": 395606,
+          "role": "narrator"
+        },
+        {
+          "text": "under",
+          "startMs": 395909,
+          "endMs": 396198,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 396212,
+          "endMs": 396331,
+          "role": "narrator"
+        },
+        {
+          "text": "stars",
+          "startMs": 396344,
+          "endMs": 396949,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "In the morning he walked by the Nile and thought again of the counted gold. A child asked him if the Pyramids were magic. Al-Maamun said they were skill, and patience, and stone laid with care. He said a king could spend a fortune trying to break them, and still learn more by opening a small tunnel and then stopping. The child nodded, not understanding all of it, and ran off to play. The Caliph smiled. The lesson was simple enough for a bedtime telling: look carefully, take what is given, and leave the wonder standing. Cairo woke around him. Boats moved on the river. Far away, the Pyramids kept their silence, and the tunnel in the stone remained a small door into a large story. The Caliph walked on, content to leave the old stones in peace.",
+      "startChar": 5228,
+      "endChar": 5978,
+      "startMs": 397962,
+      "endMs": 452276,
+      "words": [
+        {
+          "text": "In",
+          "startMs": 397962,
+          "endMs": 398133,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 398146,
+          "endMs": 398238,
+          "role": "narrator"
+        },
+        {
+          "text": "morning",
+          "startMs": 398252,
+          "endMs": 398673,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 398686,
+          "endMs": 398817,
+          "role": "narrator"
+        },
+        {
+          "text": "walked",
+          "startMs": 398831,
+          "endMs": 399239,
+          "role": "narrator"
+        },
+        {
+          "text": "by",
+          "startMs": 399253,
+          "endMs": 399371,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 399384,
+          "endMs": 399503,
+          "role": "narrator"
+        },
+        {
+          "text": "Nile",
+          "startMs": 399516,
+          "endMs": 399924,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 399937,
+          "endMs": 400068,
+          "role": "narrator"
+        },
+        {
+          "text": "thought",
+          "startMs": 400082,
+          "endMs": 400424,
+          "role": "narrator"
+        },
+        {
+          "text": "again",
+          "startMs": 400437,
+          "endMs": 400766,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 400779,
+          "endMs": 400871,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 400884,
+          "endMs": 400989,
+          "role": "narrator"
+        },
+        {
+          "text": "counted",
+          "startMs": 401003,
+          "endMs": 401503,
+          "role": "narrator"
+        },
+        {
+          "text": "gold",
+          "startMs": 401516,
+          "endMs": 402030,
+          "role": "narrator"
+        },
+        {
+          "text": "A",
+          "startMs": 402954,
+          "endMs": 403059,
+          "role": "narrator"
+        },
+        {
+          "text": "child",
+          "startMs": 403072,
+          "endMs": 403533,
+          "role": "narrator"
+        },
+        {
+          "text": "asked",
+          "startMs": 403546,
+          "endMs": 403888,
+          "role": "narrator"
+        },
+        {
+          "text": "him",
+          "startMs": 403901,
+          "endMs": 404033,
+          "role": "narrator"
+        },
+        {
+          "text": "if",
+          "startMs": 404046,
+          "endMs": 404178,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 404191,
+          "endMs": 404297,
+          "role": "narrator"
+        },
+        {
+          "text": "Pyramids",
+          "startMs": 404310,
+          "endMs": 404889,
+          "role": "narrator"
+        },
+        {
+          "text": "were",
+          "startMs": 404902,
+          "endMs": 405007,
+          "role": "narrator"
+        },
+        {
+          "text": "magic",
+          "startMs": 405020,
+          "endMs": 405652,
+          "role": "narrator"
+        },
+        {
+          "text": "Al-Maamun",
+          "startMs": 406573,
+          "endMs": 407271,
+          "role": "narrator"
+        },
+        {
+          "text": "said",
+          "startMs": 407285,
+          "endMs": 407535,
+          "role": "narrator"
+        },
+        {
+          "text": "they",
+          "startMs": 407548,
+          "endMs": 407640,
+          "role": "narrator"
+        },
+        {
+          "text": "were",
+          "startMs": 407653,
+          "endMs": 407758,
+          "role": "narrator"
+        },
+        {
+          "text": "skill",
+          "startMs": 407771,
+          "endMs": 408271,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 408627,
+          "endMs": 408758,
+          "role": "narrator"
+        },
+        {
+          "text": "patience",
+          "startMs": 408771,
+          "endMs": 409443,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 409628,
+          "endMs": 409786,
+          "role": "narrator"
+        },
+        {
+          "text": "stone",
+          "startMs": 409799,
+          "endMs": 410220,
+          "role": "narrator"
+        },
+        {
+          "text": "laid",
+          "startMs": 410233,
+          "endMs": 410509,
+          "role": "narrator"
+        },
+        {
+          "text": "with",
+          "startMs": 410522,
+          "endMs": 410667,
+          "role": "narrator"
+        },
+        {
+          "text": "care",
+          "startMs": 410680,
+          "endMs": 411154,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 412076,
+          "endMs": 412234,
+          "role": "narrator"
+        },
+        {
+          "text": "said",
+          "startMs": 412247,
+          "endMs": 412471,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 412484,
+          "endMs": 412550,
+          "role": "narrator"
+        },
+        {
+          "text": "king",
+          "startMs": 412563,
+          "endMs": 412866,
+          "role": "narrator"
+        },
+        {
+          "text": "could",
+          "startMs": 412879,
+          "endMs": 413076,
+          "role": "narrator"
+        },
+        {
+          "text": "spend",
+          "startMs": 413089,
+          "endMs": 413418,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 413431,
+          "endMs": 413497,
+          "role": "narrator"
+        },
+        {
+          "text": "fortune",
+          "startMs": 413510,
+          "endMs": 414050,
+          "role": "narrator"
+        },
+        {
+          "text": "trying",
+          "startMs": 414063,
+          "endMs": 414340,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 414353,
+          "endMs": 414472,
+          "role": "narrator"
+        },
+        {
+          "text": "break",
+          "startMs": 414485,
+          "endMs": 414788,
+          "role": "narrator"
+        },
+        {
+          "text": "them",
+          "startMs": 414801,
+          "endMs": 415051,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 415353,
+          "endMs": 415459,
+          "role": "narrator"
+        },
+        {
+          "text": "still",
+          "startMs": 415472,
+          "endMs": 415814,
+          "role": "narrator"
+        },
+        {
+          "text": "learn",
+          "startMs": 415827,
+          "endMs": 416103,
+          "role": "narrator"
+        },
+        {
+          "text": "more",
+          "startMs": 416117,
+          "endMs": 416327,
+          "role": "narrator"
+        },
+        {
+          "text": "by",
+          "startMs": 416340,
+          "endMs": 416538,
+          "role": "narrator"
+        },
+        {
+          "text": "opening",
+          "startMs": 416551,
+          "endMs": 417052,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 417065,
+          "endMs": 417131,
+          "role": "narrator"
+        },
+        {
+          "text": "small",
+          "startMs": 417144,
+          "endMs": 417539,
+          "role": "narrator"
+        },
+        {
+          "text": "tunnel",
+          "startMs": 417552,
+          "endMs": 417986,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 417999,
+          "endMs": 418117,
+          "role": "narrator"
+        },
+        {
+          "text": "then",
+          "startMs": 418131,
+          "endMs": 418315,
+          "role": "narrator"
+        },
+        {
+          "text": "stopping",
+          "startMs": 418328,
+          "endMs": 418933,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 419855,
+          "endMs": 420000,
+          "role": "narrator"
+        },
+        {
+          "text": "child",
+          "startMs": 420013,
+          "endMs": 420447,
+          "role": "narrator"
+        },
+        {
+          "text": "nodded",
+          "startMs": 420461,
+          "endMs": 420934,
+          "role": "narrator"
+        },
+        {
+          "text": "not",
+          "startMs": 421132,
+          "endMs": 421368,
+          "role": "narrator"
+        },
+        {
+          "text": "understanding",
+          "startMs": 421382,
+          "endMs": 422146,
+          "role": "narrator"
+        },
+        {
+          "text": "all",
+          "startMs": 422159,
+          "endMs": 422356,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 422370,
+          "endMs": 422475,
+          "role": "narrator"
+        },
+        {
+          "text": "it",
+          "startMs": 422488,
+          "endMs": 422764,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 423080,
+          "endMs": 423238,
+          "role": "narrator"
+        },
+        {
+          "text": "ran",
+          "startMs": 423251,
+          "endMs": 423541,
+          "role": "narrator"
+        },
+        {
+          "text": "off",
+          "startMs": 423554,
+          "endMs": 423725,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 423738,
+          "endMs": 423856,
+          "role": "narrator"
+        },
+        {
+          "text": "play",
+          "startMs": 423870,
+          "endMs": 424371,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 425278,
+          "endMs": 425423,
+          "role": "narrator"
+        },
+        {
+          "text": "Caliph",
+          "startMs": 425436,
+          "endMs": 425884,
+          "role": "narrator"
+        },
+        {
+          "text": "smiled",
+          "startMs": 425897,
+          "endMs": 426528,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 427437,
+          "endMs": 427595,
+          "role": "narrator"
+        },
+        {
+          "text": "lesson",
+          "startMs": 427608,
+          "endMs": 428029,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 428043,
+          "endMs": 428187,
+          "role": "narrator"
+        },
+        {
+          "text": "simple",
+          "startMs": 428200,
+          "endMs": 428621,
+          "role": "narrator"
+        },
+        {
+          "text": "enough",
+          "startMs": 428635,
+          "endMs": 428990,
+          "role": "narrator"
+        },
+        {
+          "text": "for",
+          "startMs": 429003,
+          "endMs": 429148,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 429161,
+          "endMs": 429240,
+          "role": "narrator"
+        },
+        {
+          "text": "bedtime",
+          "startMs": 429253,
+          "endMs": 429741,
+          "role": "narrator"
+        },
+        {
+          "text": "telling",
+          "startMs": 429754,
+          "endMs": 430215,
+          "role": "narrator"
+        },
+        {
+          "text": "look",
+          "startMs": 430544,
+          "endMs": 430780,
+          "role": "narrator"
+        },
+        {
+          "text": "carefully",
+          "startMs": 430794,
+          "endMs": 431425,
+          "role": "narrator"
+        },
+        {
+          "text": "take",
+          "startMs": 431662,
+          "endMs": 431926,
+          "role": "narrator"
+        },
+        {
+          "text": "what",
+          "startMs": 431939,
+          "endMs": 432123,
+          "role": "narrator"
+        },
+        {
+          "text": "is",
+          "startMs": 432137,
+          "endMs": 432268,
+          "role": "narrator"
+        },
+        {
+          "text": "given",
+          "startMs": 432281,
+          "endMs": 432729,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 433018,
+          "endMs": 433176,
+          "role": "narrator"
+        },
+        {
+          "text": "leave",
+          "startMs": 433189,
+          "endMs": 433479,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 433492,
+          "endMs": 433584,
+          "role": "narrator"
+        },
+        {
+          "text": "wonder",
+          "startMs": 433597,
+          "endMs": 433966,
+          "role": "narrator"
+        },
+        {
+          "text": "standing",
+          "startMs": 433979,
+          "endMs": 434651,
+          "role": "narrator"
+        },
+        {
+          "text": "Cairo",
+          "startMs": 435559,
+          "endMs": 435980,
+          "role": "narrator"
+        },
+        {
+          "text": "woke",
+          "startMs": 435993,
+          "endMs": 436282,
+          "role": "narrator"
+        },
+        {
+          "text": "around",
+          "startMs": 436296,
+          "endMs": 436651,
+          "role": "narrator"
+        },
+        {
+          "text": "him",
+          "startMs": 436664,
+          "endMs": 437033,
+          "role": "narrator"
+        },
+        {
+          "text": "Boats",
+          "startMs": 437954,
+          "endMs": 438323,
+          "role": "narrator"
+        },
+        {
+          "text": "moved",
+          "startMs": 438336,
+          "endMs": 438731,
+          "role": "narrator"
+        },
+        {
+          "text": "on",
+          "startMs": 438744,
+          "endMs": 438862,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 438876,
+          "endMs": 438968,
+          "role": "narrator"
+        },
+        {
+          "text": "river",
+          "startMs": 438981,
+          "endMs": 439442,
+          "role": "narrator"
+        },
+        {
+          "text": "Far",
+          "startMs": 440350,
+          "endMs": 440653,
+          "role": "narrator"
+        },
+        {
+          "text": "away",
+          "startMs": 440666,
+          "endMs": 441113,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 441403,
+          "endMs": 441521,
+          "role": "narrator"
+        },
+        {
+          "text": "Pyramids",
+          "startMs": 441534,
+          "endMs": 442167,
+          "role": "narrator"
+        },
+        {
+          "text": "kept",
+          "startMs": 442180,
+          "endMs": 442470,
+          "role": "narrator"
+        },
+        {
+          "text": "their",
+          "startMs": 442483,
+          "endMs": 442614,
+          "role": "narrator"
+        },
+        {
+          "text": "silence",
+          "startMs": 442628,
+          "endMs": 443285,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 443470,
+          "endMs": 443588,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 443601,
+          "endMs": 443720,
+          "role": "narrator"
+        },
+        {
+          "text": "tunnel",
+          "startMs": 443733,
+          "endMs": 444167,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 444180,
+          "endMs": 444299,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 444312,
+          "endMs": 444431,
+          "role": "narrator"
+        },
+        {
+          "text": "stone",
+          "startMs": 444444,
+          "endMs": 444852,
+          "role": "narrator"
+        },
+        {
+          "text": "remained",
+          "startMs": 444865,
+          "endMs": 445286,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 445300,
+          "endMs": 445365,
+          "role": "narrator"
+        },
+        {
+          "text": "small",
+          "startMs": 445379,
+          "endMs": 445839,
+          "role": "narrator"
+        },
+        {
+          "text": "door",
+          "startMs": 445852,
+          "endMs": 446155,
+          "role": "narrator"
+        },
+        {
+          "text": "into",
+          "startMs": 446168,
+          "endMs": 446550,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 446563,
+          "endMs": 446628,
+          "role": "narrator"
+        },
+        {
+          "text": "large",
+          "startMs": 446642,
+          "endMs": 447037,
+          "role": "narrator"
+        },
+        {
+          "text": "story",
+          "startMs": 447051,
+          "endMs": 447551,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 448458,
+          "endMs": 448590,
+          "role": "narrator"
+        },
+        {
+          "text": "Caliph",
+          "startMs": 448603,
+          "endMs": 449011,
+          "role": "narrator"
+        },
+        {
+          "text": "walked",
+          "startMs": 449024,
+          "endMs": 449380,
+          "role": "narrator"
+        },
+        {
+          "text": "on",
+          "startMs": 449393,
+          "endMs": 449709,
+          "role": "narrator"
+        },
+        {
+          "text": "content",
+          "startMs": 449920,
+          "endMs": 450394,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 450407,
+          "endMs": 450512,
+          "role": "narrator"
+        },
+        {
+          "text": "leave",
+          "startMs": 450525,
+          "endMs": 450749,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 450762,
+          "endMs": 450880,
+          "role": "narrator"
+        },
+        {
+          "text": "old",
+          "startMs": 450894,
+          "endMs": 451144,
+          "role": "narrator"
+        },
+        {
+          "text": "stones",
+          "startMs": 451157,
+          "endMs": 451591,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 451604,
+          "endMs": 451723,
+          "role": "narrator"
+        },
+        {
+          "text": "peace",
+          "startMs": 451736,
+          "endMs": 452276,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "Skill, patience, and stone laid with care built the pyramids. A king can spend a fortune trying to break them and still learn more by opening with care.",
+      "startChar": 5979,
+      "endChar": 6131,
+      "startMs": 453310,
+      "endMs": 463354,
+      "words": [
+        {
+          "text": "Skill",
+          "startMs": 453310,
+          "endMs": 453841,
+          "role": "moral"
+        },
+        {
+          "text": "patience",
+          "startMs": 454018,
+          "endMs": 454607,
+          "role": "moral"
+        },
+        {
+          "text": "and",
+          "startMs": 454710,
+          "endMs": 454828,
+          "role": "moral"
+        },
+        {
+          "text": "stone",
+          "startMs": 454843,
+          "endMs": 455270,
+          "role": "moral"
+        },
+        {
+          "text": "laid",
+          "startMs": 455285,
+          "endMs": 455595,
+          "role": "moral"
+        },
+        {
+          "text": "with",
+          "startMs": 455609,
+          "endMs": 455756,
+          "role": "moral"
+        },
+        {
+          "text": "care",
+          "startMs": 455771,
+          "endMs": 456066,
+          "role": "moral"
+        },
+        {
+          "text": "built",
+          "startMs": 456081,
+          "endMs": 456405,
+          "role": "moral"
+        },
+        {
+          "text": "the",
+          "startMs": 456419,
+          "endMs": 456523,
+          "role": "moral"
+        },
+        {
+          "text": "pyramids",
+          "startMs": 456538,
+          "endMs": 457259,
+          "role": "moral"
+        },
+        {
+          "text": "A",
+          "startMs": 458285,
+          "endMs": 458373,
+          "role": "moral"
+        },
+        {
+          "text": "king",
+          "startMs": 458388,
+          "endMs": 458639,
+          "role": "moral"
+        },
+        {
+          "text": "can",
+          "startMs": 458654,
+          "endMs": 458845,
+          "role": "moral"
+        },
+        {
+          "text": "spend",
+          "startMs": 458860,
+          "endMs": 459184,
+          "role": "moral"
+        },
+        {
+          "text": "a",
+          "startMs": 459199,
+          "endMs": 459258,
+          "role": "moral"
+        },
+        {
+          "text": "fortune",
+          "startMs": 459272,
+          "endMs": 459832,
+          "role": "moral"
+        },
+        {
+          "text": "trying",
+          "startMs": 459847,
+          "endMs": 460201,
+          "role": "moral"
+        },
+        {
+          "text": "to",
+          "startMs": 460216,
+          "endMs": 460318,
+          "role": "moral"
+        },
+        {
+          "text": "break",
+          "startMs": 460333,
+          "endMs": 460643,
+          "role": "moral"
+        },
+        {
+          "text": "them",
+          "startMs": 460658,
+          "endMs": 460864,
+          "role": "moral"
+        },
+        {
+          "text": "and",
+          "startMs": 460878,
+          "endMs": 461025,
+          "role": "moral"
+        },
+        {
+          "text": "still",
+          "startMs": 461040,
+          "endMs": 461423,
+          "role": "moral"
+        },
+        {
+          "text": "learn",
+          "startMs": 461438,
+          "endMs": 461733,
+          "role": "moral"
+        },
+        {
+          "text": "more",
+          "startMs": 461748,
+          "endMs": 461954,
+          "role": "moral"
+        },
+        {
+          "text": "by",
+          "startMs": 461969,
+          "endMs": 462190,
+          "role": "moral"
+        },
+        {
+          "text": "opening",
+          "startMs": 462205,
+          "endMs": 462662,
+          "role": "moral"
+        },
+        {
+          "text": "with",
+          "startMs": 462676,
+          "endMs": 462853,
+          "role": "moral"
+        },
+        {
+          "text": "care",
+          "startMs": 462868,
+          "endMs": 463354,
+          "role": "moral"
+        }
+      ]
+    }
+  ]
+}

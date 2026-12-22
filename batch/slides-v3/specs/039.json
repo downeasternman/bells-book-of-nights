@@ -1,0 +1,89 @@
+{
+  "image": 39,
+  "title": "The Cook Who Knew the Boy",
+  "age": "5+",
+  "burton": "039-v01-ajib-eats-cookshop-followed-cook.png",
+  "characters": {
+    "cook": "Badr al-Din the cook: a tan turban, a kind face, a long dark beard down to his chest, a white shirt with rolled sleeves, a tan apron, and a brown belt.",
+    "ajib": "Ajib: a boy with black hair, a maroon turban with gold trim, and a maroon-and-gold robe with a brown sash.",
+    "attendant": "The attendant: tall, with a black turban, a grey beard, and a dark grey robe. He carries a tall wooden staff upright like a walking stick, never raised at anyone.",
+    "children": "Two small children in blue and green tunics."
+  },
+  "places": {
+    "shop": "The cook's small shop in Damascus: a wooden counter, a copper pan of red pomegranate conserve with almonds, little pots on shelves, and lanterns.",
+    "street": "A busy Damascus market street: sandstone arches, colourful hanging lanterns, sacks of grain, spice stalls, and a domed mosque behind.",
+    "plain": "The open plain outside Damascus at sunset, with travellers' tents and the city gate behind."
+  },
+  "slides": [
+    {
+      "slide": 1,
+      "paragraph": 1,
+      "camera": "Medium shot.",
+      "place": "shop",
+      "cast": ["cook", "children"],
+      "state": "",
+      "moment": "The cook stirs a pan of red pomegranate conserve in his shop. Two children stop at the door and sniff the sweet smell.",
+      "caption": "The cook makes his famous pomegranate sweets."
+    },
+    {
+      "slide": 2,
+      "paragraph": 3,
+      "camera": "Wide shot of the street.",
+      "place": "street",
+      "cast": ["ajib", "attendant"],
+      "state": "",
+      "moment": "Ajib walks through the market with the tall attendant behind him. People turn to look at the boy.",
+      "caption": "Ajib comes into Damascus with his attendant."
+    },
+    {
+      "slide": 3,
+      "paragraph": 5,
+      "camera": "Close shot on the cook, with Ajib at the counter.",
+      "place": "shop",
+      "cast": ["cook", "ajib", "attendant"],
+      "state": "",
+      "moment": "The cook looks up from his pan and sees Ajib. His eyes fill with happy tears, and he holds out a dish of conserve.",
+      "caption": "The cook sees the boy, and his heart jumps."
+    },
+    {
+      "slide": 4,
+      "paragraph": 8,
+      "camera": "Medium shot at the shop doorway.",
+      "place": "shop",
+      "cast": ["attendant", "ajib", "cook"],
+      "state": "",
+      "moment": "The attendant frowns in the doorway with his staff held upright. Ajib says please. The cook bows politely to the attendant.",
+      "caption": "The attendant does not want to go in."
+    },
+    {
+      "slide": 5,
+      "paragraph": 10,
+      "camera": "Medium-wide shot inside the shop.",
+      "place": "shop",
+      "cast": ["cook", "ajib", "attendant"],
+      "state": "",
+      "moment": "All three sit at the counter eating pomegranate conserve. The cook and Ajib wipe tears. The attendant looks down at his dish.",
+      "caption": "They eat the sweet pomegranate dish together."
+    },
+    {
+      "slide": 6,
+      "paragraph": 18,
+      "camera": "Wide shot from behind.",
+      "place": "street",
+      "cast": ["ajib", "attendant", "cook"],
+      "state": "",
+      "moment": "Ajib walks in front, the attendant behind him, and the cook a little way after, peeking around a stall to keep them in sight.",
+      "caption": "The cook follows the boy through the market."
+    },
+    {
+      "slide": 7,
+      "paragraph": 20,
+      "camera": "Wide shot of the plain.",
+      "place": "plain",
+      "cast": ["ajib", "attendant", "cook"],
+      "state": "",
+      "moment": "On the plain by the tents, Ajib turns and lifts his hand to say go back. The cook stops on the road and bows.",
+      "caption": "Ajib asks the cook to go back to his shop."
+    }
+  ]
+}

@@ -69,3 +69,5 @@ Under the sea, Badr Basim kept close to Salih. He was not lost. He was visiting.
 Badr Basim looked. He saw a ray glide over the sand like a soft kite. He saw light catch on the ring. He felt the strangeness of walking where ships sailed, and he felt safe because his uncle was beside him.
 
 They went on, two figures moving through the clear deep, until the shore was far behind and the sea country opened around them. The dive was done. The visit had begun. And above, on the dry stones, Julnar stood in the sun and waited for her son to come home again, as he had promised.
+
+Moral: Keep the promise to come home. A walk in the deep is a visit, and the shore still waits in the sun.

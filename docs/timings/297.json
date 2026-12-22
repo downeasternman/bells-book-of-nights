@@ -1,0 +1,6415 @@
+{
+  "image": 297,
+  "voice": "multi",
+  "rate": "-5%",
+  "durationMs": 430582,
+  "speakText": "There was once a devout man who lived with his family in a small house. The family spun cotton thread. Each day the man sold the yarn, bought fresh cotton, and used the profit to buy bread and oil and whatever else the household needed. It was a plain life, but it was steady, and they were grateful for it. One morning he sold the yarn as usual. On the way home he met a friend who was in need. The friend did not beg loudly. He only said that the cupboard was empty and the children were hungry. The devout man put the yarn money into his friend’s hand. Take it, he said. We will manage. When he reached home, his family asked, Where is the cotton? Where is the food? He told them the truth. They were not angry, but they were worried. How shall we eat? they said. We have nothing left to sell. They looked around the house. There was a cracked trencher, a wooden plate, and a jar. The man took them to the market. No one wanted a cracked plate or an old jar. He stood there a long time, holding the unsaleable things, while buyers passed him by. Then a man came through the market carrying a fish. The fish was swollen and smelled so strongly that people pinched their noses and stepped aside. A boy said, That fish could walk home by itself. A woman said, I would not cook that if you paid me. The fish-seller looked discouraged. He saw the devout man with the plate and jar and said, Will you swap your unsaleable goods for mine? The devout man almost laughed. Yes, he said. He gave the trencher and the jar, took the smelly fish, and carried it home at arm’s length. His family met him at the door and stepped back. What shall we do with this? they asked, waving the air. We will broil it, he said, and eat it, until a better meal comes. Hunger is a strong spice. They opened the windows. They held their noses. Someone fetched a pan. Someone else fetched a knife. The children giggled, because the fish looked offended, as if it knew it was not a prize. One child said, If we cook it, the whole street will know our supper. Another said, Then the street will also know we are brave. Their mother tied a cloth over her nose and laughed in spite of herself. The devout man rolled up his sleeves. A gift that smells bad is still a gift, he said. Let us see what it is willing to become. Then they cut it open. Inside the fish lay a great pearl. The laughter stopped. The smell was forgotten for a moment. The pearl shone, round and pale, as if the sea had hidden a moon in the most unlikely parcel. The family stared at the pearl, and the man came closer and looked. See if it is pierced, he said. If it has a hole, it may belong to someone who lost it. If it has no hole, it may be a gift meant for us. They examined it carefully. It was not pierced. No string had ever run through it. It was whole. The next day the man took the pearl to a friend who knew a little about jewels. The friend said it was worth a good sum, but advised him to take it to a more skilful jeweller. The jeweller weighed it with his eyes, named a high price, and paid it. The man hired porters to carry the money home, because there was too much for one pair of arms. At the door a beggar met him and asked for help. The devout man remembered the empty cupboard, and the friend he had helped, and the fish no one wanted. Yesterday we were as you are, he said. Take half. He divided the money. The beggar took his half, then smiled and gave it back. I was sent to try you, he said. You have been generous when you had little, and generous when you had much. Keep what you have been given. The devout man praised the gift and went inside. The family ate a proper meal that night, with windows open for a different reason: not to let a smell out, but to let the evening in. They bought cotton. They spun again. They lived with enough, and they did not become proud. Sometimes, when a fisherman passed with a basket, the children would wrinkle their noses and then grin. You never know, they would say. The worst fish may hold the best surprise. Their father would nod. And the best surprise, he would add, is not only the pearl. It is that we helped a friend when we had little, and that we were ready to share when we had more. The cracked trencher was gone. The smelly fish was gone. The pearl had become bread, cotton, and peace. In the small house the lamps burned quietly, and the family slept, glad of a day that had begun with worry and ended with wonder. Before sleep, the youngest child asked to hear the market part again: the fish that nobody wanted, the swap, the smell, and the sudden shine. The father told it softly, and the child laughed at the smell and grew quiet at the pearl. Tomorrow, the child said, if I see something ugly, I will look twice. Look twice, said the father, and be kind the first time. That is the better half of the story. Then the lamp was turned low, and the house rested. In the morning the windows were opened wide, and the last of the fish smell went out into the street. The pearl was gone to the jeweller, but the wonder stayed. The family spun their cotton, ate their bread, and kept the story like a small lamp: useful, bright, and easy to share. An unwanted fish can hide a pearl. Keep the wonder like a small lamp, useful, bright, and easy to share.",
+  "roles": {
+    "beggar297": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-5%",
+      "pitch": "-4Hz"
+    },
+    "boy297": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-5%",
+      "pitch": "+12Hz"
+    },
+    "child": {
+      "voice": "en-GB-SoniaNeural",
+      "rate": "-5%",
+      "pitch": "+14Hz"
+    },
+    "devoutman297": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-5%",
+      "pitch": "+0Hz"
+    },
+    "fishseller297": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-5%",
+      "pitch": "+2Hz"
+    },
+    "moral": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-15%",
+      "pitch": "-30Hz"
+    },
+    "narrator": {
+      "voice": "en-GB-SoniaNeural",
+      "rate": "-5%",
+      "pitch": "+0Hz"
+    },
+    "son297": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-5%",
+      "pitch": "+14Hz"
+    },
+    "wife": {
+      "voice": "en-GB-SoniaNeural",
+      "rate": "-5%",
+      "pitch": "+4Hz"
+    },
+    "woman297": {
+      "voice": "en-GB-SoniaNeural",
+      "rate": "-5%",
+      "pitch": "+6Hz"
+    }
+  },
+  "paragraphs": [
+    {
+      "text": "There was once a devout man who lived with his family in a small house. The family spun cotton thread. Each day the man sold the yarn, bought fresh cotton, and used the profit to buy bread and oil and whatever else the household needed. It was a plain life, but it was steady, and they were grateful for it.",
+      "startChar": 0,
+      "endChar": 307,
+      "startMs": 102,
+      "endMs": 20823,
+      "words": [
+        {
+          "text": "There",
+          "startMs": 102,
+          "endMs": 260,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 273,
+          "endMs": 457,
+          "role": "narrator"
+        },
+        {
+          "text": "once",
+          "startMs": 471,
+          "endMs": 774,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 787,
+          "endMs": 840,
+          "role": "narrator"
+        },
+        {
+          "text": "devout",
+          "startMs": 853,
+          "endMs": 1301,
+          "role": "narrator"
+        },
+        {
+          "text": "man",
+          "startMs": 1314,
+          "endMs": 1617,
+          "role": "narrator"
+        },
+        {
+          "text": "who",
+          "startMs": 1630,
+          "endMs": 1762,
+          "role": "narrator"
+        },
+        {
+          "text": "lived",
+          "startMs": 1775,
+          "endMs": 2051,
+          "role": "narrator"
+        },
+        {
+          "text": "with",
+          "startMs": 2065,
+          "endMs": 2183,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 2196,
+          "endMs": 2367,
+          "role": "narrator"
+        },
+        {
+          "text": "family",
+          "startMs": 2380,
+          "endMs": 2881,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 2895,
+          "endMs": 3026,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 3039,
+          "endMs": 3105,
+          "role": "narrator"
+        },
+        {
+          "text": "small",
+          "startMs": 3118,
+          "endMs": 3514,
+          "role": "narrator"
+        },
+        {
+          "text": "house",
+          "startMs": 3527,
+          "endMs": 4067,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 4991,
+          "endMs": 5136,
+          "role": "narrator"
+        },
+        {
+          "text": "family",
+          "startMs": 5149,
+          "endMs": 5624,
+          "role": "narrator"
+        },
+        {
+          "text": "spun",
+          "startMs": 5637,
+          "endMs": 6005,
+          "role": "narrator"
+        },
+        {
+          "text": "cotton",
+          "startMs": 6019,
+          "endMs": 6428,
+          "role": "narrator"
+        },
+        {
+          "text": "thread",
+          "startMs": 6441,
+          "endMs": 6888,
+          "role": "narrator"
+        },
+        {
+          "text": "Each",
+          "startMs": 7797,
+          "endMs": 8100,
+          "role": "narrator"
+        },
+        {
+          "text": "day",
+          "startMs": 8113,
+          "endMs": 8323,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 8336,
+          "endMs": 8456,
+          "role": "narrator"
+        },
+        {
+          "text": "man",
+          "startMs": 8469,
+          "endMs": 8811,
+          "role": "narrator"
+        },
+        {
+          "text": "sold",
+          "startMs": 8824,
+          "endMs": 9166,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 9180,
+          "endMs": 9258,
+          "role": "narrator"
+        },
+        {
+          "text": "yarn",
+          "startMs": 9272,
+          "endMs": 9733,
+          "role": "narrator"
+        },
+        {
+          "text": "bought",
+          "startMs": 9996,
+          "endMs": 10246,
+          "role": "narrator"
+        },
+        {
+          "text": "fresh",
+          "startMs": 10260,
+          "endMs": 10603,
+          "role": "narrator"
+        },
+        {
+          "text": "cotton",
+          "startMs": 10616,
+          "endMs": 11129,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 11353,
+          "endMs": 11498,
+          "role": "narrator"
+        },
+        {
+          "text": "used",
+          "startMs": 11512,
+          "endMs": 11840,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 11854,
+          "endMs": 11946,
+          "role": "narrator"
+        },
+        {
+          "text": "profit",
+          "startMs": 11959,
+          "endMs": 12394,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 12407,
+          "endMs": 12499,
+          "role": "narrator"
+        },
+        {
+          "text": "buy",
+          "startMs": 12513,
+          "endMs": 12697,
+          "role": "narrator"
+        },
+        {
+          "text": "bread",
+          "startMs": 12710,
+          "endMs": 13052,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 13065,
+          "endMs": 13223,
+          "role": "narrator"
+        },
+        {
+          "text": "oil",
+          "startMs": 13236,
+          "endMs": 13553,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 13566,
+          "endMs": 13658,
+          "role": "narrator"
+        },
+        {
+          "text": "whatever",
+          "startMs": 13671,
+          "endMs": 14132,
+          "role": "narrator"
+        },
+        {
+          "text": "else",
+          "startMs": 14145,
+          "endMs": 14422,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 14436,
+          "endMs": 14528,
+          "role": "narrator"
+        },
+        {
+          "text": "household",
+          "startMs": 14541,
+          "endMs": 15120,
+          "role": "narrator"
+        },
+        {
+          "text": "needed",
+          "startMs": 15133,
+          "endMs": 15608,
+          "role": "narrator"
+        },
+        {
+          "text": "It",
+          "startMs": 16517,
+          "endMs": 16688,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 16701,
+          "endMs": 16845,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 16859,
+          "endMs": 16938,
+          "role": "narrator"
+        },
+        {
+          "text": "plain",
+          "startMs": 16951,
+          "endMs": 17333,
+          "role": "narrator"
+        },
+        {
+          "text": "life",
+          "startMs": 17346,
+          "endMs": 17846,
+          "role": "narrator"
+        },
+        {
+          "text": "but",
+          "startMs": 18123,
+          "endMs": 18281,
+          "role": "narrator"
+        },
+        {
+          "text": "it",
+          "startMs": 18295,
+          "endMs": 18387,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 18400,
+          "endMs": 18532,
+          "role": "narrator"
+        },
+        {
+          "text": "steady",
+          "startMs": 18545,
+          "endMs": 19018,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 19388,
+          "endMs": 19519,
+          "role": "narrator"
+        },
+        {
+          "text": "they",
+          "startMs": 19533,
+          "endMs": 19638,
+          "role": "narrator"
+        },
+        {
+          "text": "were",
+          "startMs": 19651,
+          "endMs": 19769,
+          "role": "narrator"
+        },
+        {
+          "text": "grateful",
+          "startMs": 19783,
+          "endMs": 20310,
+          "role": "narrator"
+        },
+        {
+          "text": "for",
+          "startMs": 20323,
+          "endMs": 20481,
+          "role": "narrator"
+        },
+        {
+          "text": "it",
+          "startMs": 20494,
+          "endMs": 20823,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "One morning he sold the yarn as usual. On the way home he met a friend who was in need. The friend did not beg loudly. He only said that the cupboard was empty and the children were hungry. The devout man put the yarn money into his friend’s hand. “Take it,” he said. “We will manage.”",
+      "startChar": 308,
+      "endChar": 589,
+      "startMs": 21844,
+      "endMs": 45088,
+      "words": [
+        {
+          "text": "One",
+          "startMs": 21844,
+          "endMs": 22134,
+          "role": "narrator"
+        },
+        {
+          "text": "morning",
+          "startMs": 22147,
+          "endMs": 22582,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 22595,
+          "endMs": 22740,
+          "role": "narrator"
+        },
+        {
+          "text": "sold",
+          "startMs": 22753,
+          "endMs": 23122,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 23136,
+          "endMs": 23228,
+          "role": "narrator"
+        },
+        {
+          "text": "yarn",
+          "startMs": 23241,
+          "endMs": 23609,
+          "role": "narrator"
+        },
+        {
+          "text": "as",
+          "startMs": 23622,
+          "endMs": 23754,
+          "role": "narrator"
+        },
+        {
+          "text": "usual",
+          "startMs": 23767,
+          "endMs": 24360,
+          "role": "narrator"
+        },
+        {
+          "text": "On",
+          "startMs": 25272,
+          "endMs": 25456,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 25469,
+          "endMs": 25562,
+          "role": "narrator"
+        },
+        {
+          "text": "way",
+          "startMs": 25575,
+          "endMs": 25825,
+          "role": "narrator"
+        },
+        {
+          "text": "home",
+          "startMs": 25839,
+          "endMs": 26102,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 26115,
+          "endMs": 26246,
+          "role": "narrator"
+        },
+        {
+          "text": "met",
+          "startMs": 26260,
+          "endMs": 26471,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 26484,
+          "endMs": 26550,
+          "role": "narrator"
+        },
+        {
+          "text": "friend",
+          "startMs": 26563,
+          "endMs": 26971,
+          "role": "narrator"
+        },
+        {
+          "text": "who",
+          "startMs": 26984,
+          "endMs": 27116,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 27129,
+          "endMs": 27275,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 27288,
+          "endMs": 27420,
+          "role": "narrator"
+        },
+        {
+          "text": "need",
+          "startMs": 27433,
+          "endMs": 27906,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 28815,
+          "endMs": 28961,
+          "role": "narrator"
+        },
+        {
+          "text": "friend",
+          "startMs": 28974,
+          "endMs": 29382,
+          "role": "narrator"
+        },
+        {
+          "text": "did",
+          "startMs": 29395,
+          "endMs": 29566,
+          "role": "narrator"
+        },
+        {
+          "text": "not",
+          "startMs": 29579,
+          "endMs": 29883,
+          "role": "narrator"
+        },
+        {
+          "text": "beg",
+          "startMs": 29896,
+          "endMs": 30173,
+          "role": "narrator"
+        },
+        {
+          "text": "loudly",
+          "startMs": 30186,
+          "endMs": 30805,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 31714,
+          "endMs": 31925,
+          "role": "narrator"
+        },
+        {
+          "text": "only",
+          "startMs": 31938,
+          "endMs": 32267,
+          "role": "narrator"
+        },
+        {
+          "text": "said",
+          "startMs": 32280,
+          "endMs": 32570,
+          "role": "narrator"
+        },
+        {
+          "text": "that",
+          "startMs": 32583,
+          "endMs": 32728,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 32741,
+          "endMs": 32847,
+          "role": "narrator"
+        },
+        {
+          "text": "cupboard",
+          "startMs": 32860,
+          "endMs": 33256,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 33269,
+          "endMs": 33427,
+          "role": "narrator"
+        },
+        {
+          "text": "empty",
+          "startMs": 33440,
+          "endMs": 33861,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 33874,
+          "endMs": 33980,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 33993,
+          "endMs": 34112,
+          "role": "narrator"
+        },
+        {
+          "text": "children",
+          "startMs": 34125,
+          "endMs": 34625,
+          "role": "narrator"
+        },
+        {
+          "text": "were",
+          "startMs": 34638,
+          "endMs": 34743,
+          "role": "narrator"
+        },
+        {
+          "text": "hungry",
+          "startMs": 34757,
+          "endMs": 35323,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 36232,
+          "endMs": 36351,
+          "role": "narrator"
+        },
+        {
+          "text": "devout",
+          "startMs": 36364,
+          "endMs": 36799,
+          "role": "narrator"
+        },
+        {
+          "text": "man",
+          "startMs": 36812,
+          "endMs": 37075,
+          "role": "narrator"
+        },
+        {
+          "text": "put",
+          "startMs": 37088,
+          "endMs": 37286,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 37299,
+          "endMs": 37392,
+          "role": "narrator"
+        },
+        {
+          "text": "yarn",
+          "startMs": 37405,
+          "endMs": 37761,
+          "role": "narrator"
+        },
+        {
+          "text": "money",
+          "startMs": 37774,
+          "endMs": 38063,
+          "role": "narrator"
+        },
+        {
+          "text": "into",
+          "startMs": 38076,
+          "endMs": 38354,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 38367,
+          "endMs": 38538,
+          "role": "narrator"
+        },
+        {
+          "text": "friend’s",
+          "startMs": 38551,
+          "endMs": 38880,
+          "role": "narrator"
+        },
+        {
+          "text": "hand",
+          "startMs": 38893,
+          "endMs": 39381,
+          "role": "narrator"
+        },
+        {
+          "text": "Take",
+          "startMs": 40395,
+          "endMs": 40674,
+          "role": "devoutman297"
+        },
+        {
+          "text": "it",
+          "startMs": 40689,
+          "endMs": 40968,
+          "role": "devoutman297"
+        },
+        {
+          "text": "he",
+          "startMs": 42289,
+          "endMs": 42449,
+          "role": "narrator"
+        },
+        {
+          "text": "said",
+          "startMs": 42462,
+          "endMs": 42888,
+          "role": "narrator"
+        },
+        {
+          "text": "We",
+          "startMs": 44183,
+          "endMs": 44343,
+          "role": "devoutman297"
+        },
+        {
+          "text": "will",
+          "startMs": 44356,
+          "endMs": 44556,
+          "role": "devoutman297"
+        },
+        {
+          "text": "manage",
+          "startMs": 44570,
+          "endMs": 45088,
+          "role": "devoutman297"
+        }
+      ]
+    },
+    {
+      "text": "When he reached home, his family asked, “Where is the cotton? Where is the food?”",
+      "startChar": 590,
+      "endChar": 669,
+      "startMs": 46125,
+      "endMs": 52835,
+      "words": [
+        {
+          "text": "When",
+          "startMs": 46125,
+          "endMs": 46337,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 46350,
+          "endMs": 46482,
+          "role": "narrator"
+        },
+        {
+          "text": "reached",
+          "startMs": 46496,
+          "endMs": 46853,
+          "role": "narrator"
+        },
+        {
+          "text": "home",
+          "startMs": 46866,
+          "endMs": 47276,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 47502,
+          "endMs": 47687,
+          "role": "narrator"
+        },
+        {
+          "text": "family",
+          "startMs": 47700,
+          "endMs": 48163,
+          "role": "narrator"
+        },
+        {
+          "text": "asked",
+          "startMs": 48177,
+          "endMs": 48825,
+          "role": "narrator"
+        },
+        {
+          "text": "Where",
+          "startMs": 49843,
+          "endMs": 50028,
+          "role": "wife"
+        },
+        {
+          "text": "is",
+          "startMs": 50042,
+          "endMs": 50214,
+          "role": "wife"
+        },
+        {
+          "text": "the",
+          "startMs": 50227,
+          "endMs": 50332,
+          "role": "wife"
+        },
+        {
+          "text": "cotton",
+          "startMs": 50345,
+          "endMs": 50901,
+          "role": "wife"
+        },
+        {
+          "text": "Where",
+          "startMs": 51816,
+          "endMs": 52001,
+          "role": "wife"
+        },
+        {
+          "text": "is",
+          "startMs": 52015,
+          "endMs": 52187,
+          "role": "wife"
+        },
+        {
+          "text": "the",
+          "startMs": 52201,
+          "endMs": 52319,
+          "role": "wife"
+        },
+        {
+          "text": "food",
+          "startMs": 52332,
+          "endMs": 52835,
+          "role": "wife"
+        }
+      ]
+    },
+    {
+      "text": "He told them the truth. They were not angry, but they were worried. “How shall we eat?” they said. “We have nothing left to sell.”",
+      "startChar": 670,
+      "endChar": 796,
+      "startMs": 53848,
+      "endMs": 65253,
+      "words": [
+        {
+          "text": "He",
+          "startMs": 53848,
+          "endMs": 54033,
+          "role": "narrator"
+        },
+        {
+          "text": "told",
+          "startMs": 54047,
+          "endMs": 54363,
+          "role": "narrator"
+        },
+        {
+          "text": "them",
+          "startMs": 54376,
+          "endMs": 54548,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 54562,
+          "endMs": 54668,
+          "role": "narrator"
+        },
+        {
+          "text": "truth",
+          "startMs": 54681,
+          "endMs": 55236,
+          "role": "narrator"
+        },
+        {
+          "text": "They",
+          "startMs": 56149,
+          "endMs": 56282,
+          "role": "narrator"
+        },
+        {
+          "text": "were",
+          "startMs": 56295,
+          "endMs": 56413,
+          "role": "narrator"
+        },
+        {
+          "text": "not",
+          "startMs": 56427,
+          "endMs": 56730,
+          "role": "narrator"
+        },
+        {
+          "text": "angry",
+          "startMs": 56744,
+          "endMs": 57245,
+          "role": "narrator"
+        },
+        {
+          "text": "but",
+          "startMs": 57550,
+          "endMs": 57695,
+          "role": "narrator"
+        },
+        {
+          "text": "they",
+          "startMs": 57708,
+          "endMs": 57827,
+          "role": "narrator"
+        },
+        {
+          "text": "were",
+          "startMs": 57840,
+          "endMs": 57959,
+          "role": "narrator"
+        },
+        {
+          "text": "worried",
+          "startMs": 57972,
+          "endMs": 58540,
+          "role": "narrator"
+        },
+        {
+          "text": "How",
+          "startMs": 59559,
+          "endMs": 59759,
+          "role": "wife"
+        },
+        {
+          "text": "shall",
+          "startMs": 59772,
+          "endMs": 60025,
+          "role": "wife"
+        },
+        {
+          "text": "we",
+          "startMs": 60038,
+          "endMs": 60185,
+          "role": "wife"
+        },
+        {
+          "text": "eat",
+          "startMs": 60198,
+          "endMs": 60596,
+          "role": "wife"
+        },
+        {
+          "text": "they",
+          "startMs": 61621,
+          "endMs": 61807,
+          "role": "narrator"
+        },
+        {
+          "text": "said",
+          "startMs": 61822,
+          "endMs": 62274,
+          "role": "narrator"
+        },
+        {
+          "text": "We",
+          "startMs": 63515,
+          "endMs": 63674,
+          "role": "wife"
+        },
+        {
+          "text": "have",
+          "startMs": 63687,
+          "endMs": 63887,
+          "role": "wife"
+        },
+        {
+          "text": "nothing",
+          "startMs": 63900,
+          "endMs": 64337,
+          "role": "wife"
+        },
+        {
+          "text": "left",
+          "startMs": 64350,
+          "endMs": 64643,
+          "role": "wife"
+        },
+        {
+          "text": "to",
+          "startMs": 64656,
+          "endMs": 64762,
+          "role": "wife"
+        },
+        {
+          "text": "sell",
+          "startMs": 64775,
+          "endMs": 65253,
+          "role": "wife"
+        }
+      ]
+    },
+    {
+      "text": "They looked around the house. There was a cracked trencher, a wooden plate, and a jar. The man took them to the market. No one wanted a cracked plate or an old jar. He stood there a long time, holding the unsaleable things, while buyers passed him by.",
+      "startChar": 797,
+      "endChar": 1048,
+      "startMs": 66272,
+      "endMs": 84954,
+      "words": [
+        {
+          "text": "They",
+          "startMs": 66272,
+          "endMs": 66443,
+          "role": "narrator"
+        },
+        {
+          "text": "looked",
+          "startMs": 66456,
+          "endMs": 66747,
+          "role": "narrator"
+        },
+        {
+          "text": "around",
+          "startMs": 66760,
+          "endMs": 67128,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 67142,
+          "endMs": 67220,
+          "role": "narrator"
+        },
+        {
+          "text": "house",
+          "startMs": 67234,
+          "endMs": 67827,
+          "role": "narrator"
+        },
+        {
+          "text": "There",
+          "startMs": 68751,
+          "endMs": 68883,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 68896,
+          "endMs": 69054,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 69067,
+          "endMs": 69133,
+          "role": "narrator"
+        },
+        {
+          "text": "cracked",
+          "startMs": 69146,
+          "endMs": 69516,
+          "role": "narrator"
+        },
+        {
+          "text": "trencher",
+          "startMs": 69529,
+          "endMs": 70042,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 70332,
+          "endMs": 70385,
+          "role": "narrator"
+        },
+        {
+          "text": "wooden",
+          "startMs": 70398,
+          "endMs": 70753,
+          "role": "narrator"
+        },
+        {
+          "text": "plate",
+          "startMs": 70767,
+          "endMs": 71281,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 71544,
+          "endMs": 71675,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 71689,
+          "endMs": 71768,
+          "role": "narrator"
+        },
+        {
+          "text": "jar",
+          "startMs": 71781,
+          "endMs": 72269,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 73178,
+          "endMs": 73296,
+          "role": "narrator"
+        },
+        {
+          "text": "man",
+          "startMs": 73309,
+          "endMs": 73651,
+          "role": "narrator"
+        },
+        {
+          "text": "took",
+          "startMs": 73664,
+          "endMs": 73928,
+          "role": "narrator"
+        },
+        {
+          "text": "them",
+          "startMs": 73942,
+          "endMs": 74100,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 74113,
+          "endMs": 74231,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 74244,
+          "endMs": 74336,
+          "role": "narrator"
+        },
+        {
+          "text": "market",
+          "startMs": 74350,
+          "endMs": 74995,
+          "role": "narrator"
+        },
+        {
+          "text": "No",
+          "startMs": 75904,
+          "endMs": 76167,
+          "role": "narrator"
+        },
+        {
+          "text": "one",
+          "startMs": 76181,
+          "endMs": 76457,
+          "role": "narrator"
+        },
+        {
+          "text": "wanted",
+          "startMs": 76470,
+          "endMs": 76787,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 76800,
+          "endMs": 76866,
+          "role": "narrator"
+        },
+        {
+          "text": "cracked",
+          "startMs": 76879,
+          "endMs": 77313,
+          "role": "narrator"
+        },
+        {
+          "text": "plate",
+          "startMs": 77326,
+          "endMs": 77722,
+          "role": "narrator"
+        },
+        {
+          "text": "or",
+          "startMs": 77735,
+          "endMs": 77880,
+          "role": "narrator"
+        },
+        {
+          "text": "an",
+          "startMs": 77893,
+          "endMs": 78025,
+          "role": "narrator"
+        },
+        {
+          "text": "old",
+          "startMs": 78038,
+          "endMs": 78289,
+          "role": "narrator"
+        },
+        {
+          "text": "jar",
+          "startMs": 78302,
+          "endMs": 78749,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 79658,
+          "endMs": 79803,
+          "role": "narrator"
+        },
+        {
+          "text": "stood",
+          "startMs": 79816,
+          "endMs": 80107,
+          "role": "narrator"
+        },
+        {
+          "text": "there",
+          "startMs": 80120,
+          "endMs": 80238,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 80251,
+          "endMs": 80370,
+          "role": "narrator"
+        },
+        {
+          "text": "long",
+          "startMs": 80383,
+          "endMs": 80659,
+          "role": "narrator"
+        },
+        {
+          "text": "time",
+          "startMs": 80672,
+          "endMs": 81108,
+          "role": "narrator"
+        },
+        {
+          "text": "holding",
+          "startMs": 81384,
+          "endMs": 81739,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 81752,
+          "endMs": 81872,
+          "role": "narrator"
+        },
+        {
+          "text": "unsaleable",
+          "startMs": 81885,
+          "endMs": 82556,
+          "role": "narrator"
+        },
+        {
+          "text": "things",
+          "startMs": 82569,
+          "endMs": 83057,
+          "role": "narrator"
+        },
+        {
+          "text": "while",
+          "startMs": 83294,
+          "endMs": 83491,
+          "role": "narrator"
+        },
+        {
+          "text": "buyers",
+          "startMs": 83504,
+          "endMs": 83939,
+          "role": "narrator"
+        },
+        {
+          "text": "passed",
+          "startMs": 83953,
+          "endMs": 84334,
+          "role": "narrator"
+        },
+        {
+          "text": "him",
+          "startMs": 84347,
+          "endMs": 84492,
+          "role": "narrator"
+        },
+        {
+          "text": "by",
+          "startMs": 84505,
+          "endMs": 84954,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "Then a man came through the market carrying a fish. The fish was swollen and smelled so strongly that people pinched their noses and stepped aside. A boy said, “That fish could walk home by itself.” A woman said, “I would not cook that if you paid me.” The fish-seller looked discouraged. He saw the devout man with the plate and jar and said, “Will you swap your unsaleable goods for mine?”",
+      "startChar": 1049,
+      "endChar": 1434,
+      "startMs": 85998,
+      "endMs": 115085,
+      "words": [
+        {
+          "text": "Then",
+          "startMs": 85998,
+          "endMs": 86210,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 86223,
+          "endMs": 86302,
+          "role": "narrator"
+        },
+        {
+          "text": "man",
+          "startMs": 86315,
+          "endMs": 86657,
+          "role": "narrator"
+        },
+        {
+          "text": "came",
+          "startMs": 86670,
+          "endMs": 86961,
+          "role": "narrator"
+        },
+        {
+          "text": "through",
+          "startMs": 86974,
+          "endMs": 87224,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 87237,
+          "endMs": 87330,
+          "role": "narrator"
+        },
+        {
+          "text": "market",
+          "startMs": 87343,
+          "endMs": 87804,
+          "role": "narrator"
+        },
+        {
+          "text": "carrying",
+          "startMs": 87817,
+          "endMs": 88305,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 88318,
+          "endMs": 88371,
+          "role": "narrator"
+        },
+        {
+          "text": "fish",
+          "startMs": 88384,
+          "endMs": 88924,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 89837,
+          "endMs": 89968,
+          "role": "narrator"
+        },
+        {
+          "text": "fish",
+          "startMs": 89981,
+          "endMs": 90298,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 90311,
+          "endMs": 90469,
+          "role": "narrator"
+        },
+        {
+          "text": "swollen",
+          "startMs": 90482,
+          "endMs": 91036,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 91049,
+          "endMs": 91221,
+          "role": "narrator"
+        },
+        {
+          "text": "smelled",
+          "startMs": 91234,
+          "endMs": 91749,
+          "role": "narrator"
+        },
+        {
+          "text": "so",
+          "startMs": 91762,
+          "endMs": 92025,
+          "role": "narrator"
+        },
+        {
+          "text": "strongly",
+          "startMs": 92038,
+          "endMs": 92592,
+          "role": "narrator"
+        },
+        {
+          "text": "that",
+          "startMs": 92605,
+          "endMs": 92763,
+          "role": "narrator"
+        },
+        {
+          "text": "people",
+          "startMs": 92776,
+          "endMs": 93158,
+          "role": "narrator"
+        },
+        {
+          "text": "pinched",
+          "startMs": 93172,
+          "endMs": 93528,
+          "role": "narrator"
+        },
+        {
+          "text": "their",
+          "startMs": 93541,
+          "endMs": 93659,
+          "role": "narrator"
+        },
+        {
+          "text": "noses",
+          "startMs": 93673,
+          "endMs": 94239,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 94253,
+          "endMs": 94397,
+          "role": "narrator"
+        },
+        {
+          "text": "stepped",
+          "startMs": 94411,
+          "endMs": 94806,
+          "role": "narrator"
+        },
+        {
+          "text": "aside",
+          "startMs": 94819,
+          "endMs": 95413,
+          "role": "narrator"
+        },
+        {
+          "text": "A",
+          "startMs": 96336,
+          "endMs": 96467,
+          "role": "narrator"
+        },
+        {
+          "text": "boy",
+          "startMs": 96480,
+          "endMs": 96731,
+          "role": "narrator"
+        },
+        {
+          "text": "said",
+          "startMs": 96744,
+          "endMs": 97165,
+          "role": "narrator"
+        },
+        {
+          "text": "That",
+          "startMs": 98189,
+          "endMs": 98401,
+          "role": "boy297"
+        },
+        {
+          "text": "fish",
+          "startMs": 98414,
+          "endMs": 98639,
+          "role": "boy297"
+        },
+        {
+          "text": "could",
+          "startMs": 98653,
+          "endMs": 98825,
+          "role": "boy297"
+        },
+        {
+          "text": "walk",
+          "startMs": 98838,
+          "endMs": 99116,
+          "role": "boy297"
+        },
+        {
+          "text": "home",
+          "startMs": 99129,
+          "endMs": 99434,
+          "role": "boy297"
+        },
+        {
+          "text": "by",
+          "startMs": 99447,
+          "endMs": 99633,
+          "role": "boy297"
+        },
+        {
+          "text": "itself",
+          "startMs": 99647,
+          "endMs": 100308,
+          "role": "boy297"
+        },
+        {
+          "text": "A",
+          "startMs": 101354,
+          "endMs": 101461,
+          "role": "narrator"
+        },
+        {
+          "text": "woman",
+          "startMs": 101475,
+          "endMs": 101834,
+          "role": "narrator"
+        },
+        {
+          "text": "said",
+          "startMs": 101847,
+          "endMs": 102273,
+          "role": "narrator"
+        },
+        {
+          "text": "I",
+          "startMs": 103297,
+          "endMs": 103417,
+          "role": "woman297"
+        },
+        {
+          "text": "would",
+          "startMs": 103430,
+          "endMs": 103575,
+          "role": "woman297"
+        },
+        {
+          "text": "not",
+          "startMs": 103589,
+          "endMs": 103814,
+          "role": "woman297"
+        },
+        {
+          "text": "cook",
+          "startMs": 103827,
+          "endMs": 104093,
+          "role": "woman297"
+        },
+        {
+          "text": "that",
+          "startMs": 104106,
+          "endMs": 104238,
+          "role": "woman297"
+        },
+        {
+          "text": "if",
+          "startMs": 104252,
+          "endMs": 104371,
+          "role": "woman297"
+        },
+        {
+          "text": "you",
+          "startMs": 104384,
+          "endMs": 104477,
+          "role": "woman297"
+        },
+        {
+          "text": "paid",
+          "startMs": 104490,
+          "endMs": 104769,
+          "role": "woman297"
+        },
+        {
+          "text": "me",
+          "startMs": 104782,
+          "endMs": 105048,
+          "role": "woman297"
+        },
+        {
+          "text": "The",
+          "startMs": 106102,
+          "endMs": 106235,
+          "role": "narrator"
+        },
+        {
+          "text": "fish-seller",
+          "startMs": 106248,
+          "endMs": 106855,
+          "role": "narrator"
+        },
+        {
+          "text": "looked",
+          "startMs": 106868,
+          "endMs": 107146,
+          "role": "narrator"
+        },
+        {
+          "text": "discouraged",
+          "startMs": 107159,
+          "endMs": 107951,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 108865,
+          "endMs": 109010,
+          "role": "narrator"
+        },
+        {
+          "text": "saw",
+          "startMs": 109023,
+          "endMs": 109247,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 109261,
+          "endMs": 109379,
+          "role": "narrator"
+        },
+        {
+          "text": "devout",
+          "startMs": 109392,
+          "endMs": 109789,
+          "role": "narrator"
+        },
+        {
+          "text": "man",
+          "startMs": 109802,
+          "endMs": 110053,
+          "role": "narrator"
+        },
+        {
+          "text": "with",
+          "startMs": 110066,
+          "endMs": 110198,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 110211,
+          "endMs": 110316,
+          "role": "narrator"
+        },
+        {
+          "text": "plate",
+          "startMs": 110329,
+          "endMs": 110713,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 110726,
+          "endMs": 110844,
+          "role": "narrator"
+        },
+        {
+          "text": "jar",
+          "startMs": 110858,
+          "endMs": 111122,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 111135,
+          "endMs": 111254,
+          "role": "narrator"
+        },
+        {
+          "text": "said",
+          "startMs": 111268,
+          "endMs": 111676,
+          "role": "narrator"
+        },
+        {
+          "text": "Will",
+          "startMs": 112701,
+          "endMs": 112860,
+          "role": "fishseller297"
+        },
+        {
+          "text": "you",
+          "startMs": 112873,
+          "endMs": 113006,
+          "role": "fishseller297"
+        },
+        {
+          "text": "swap",
+          "startMs": 113019,
+          "endMs": 113310,
+          "role": "fishseller297"
+        },
+        {
+          "text": "your",
+          "startMs": 113324,
+          "endMs": 113469,
+          "role": "fishseller297"
+        },
+        {
+          "text": "unsaleable",
+          "startMs": 113482,
+          "endMs": 114131,
+          "role": "fishseller297"
+        },
+        {
+          "text": "goods",
+          "startMs": 114144,
+          "endMs": 114449,
+          "role": "fishseller297"
+        },
+        {
+          "text": "for",
+          "startMs": 114462,
+          "endMs": 114568,
+          "role": "fishseller297"
+        },
+        {
+          "text": "mine",
+          "startMs": 114582,
+          "endMs": 115085,
+          "role": "fishseller297"
+        }
+      ]
+    },
+    {
+      "text": "The devout man almost laughed. “Yes,” he said. He gave the trencher and the jar, took the smelly fish, and carried it home at arm’s length.",
+      "startChar": 1435,
+      "endChar": 1572,
+      "startMs": 116107,
+      "endMs": 127833,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 116107,
+          "endMs": 116253,
+          "role": "narrator"
+        },
+        {
+          "text": "devout",
+          "startMs": 116266,
+          "endMs": 116730,
+          "role": "narrator"
+        },
+        {
+          "text": "man",
+          "startMs": 116743,
+          "endMs": 117061,
+          "role": "narrator"
+        },
+        {
+          "text": "almost",
+          "startMs": 117075,
+          "endMs": 117525,
+          "role": "narrator"
+        },
+        {
+          "text": "laughed",
+          "startMs": 117538,
+          "endMs": 118095,
+          "role": "narrator"
+        },
+        {
+          "text": "Yes",
+          "startMs": 119129,
+          "endMs": 119555,
+          "role": "devoutman297"
+        },
+        {
+          "text": "he",
+          "startMs": 121022,
+          "endMs": 121181,
+          "role": "narrator"
+        },
+        {
+          "text": "said",
+          "startMs": 121194,
+          "endMs": 121616,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 122530,
+          "endMs": 122688,
+          "role": "narrator"
+        },
+        {
+          "text": "gave",
+          "startMs": 122701,
+          "endMs": 122952,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 122965,
+          "endMs": 123070,
+          "role": "narrator"
+        },
+        {
+          "text": "trencher",
+          "startMs": 123083,
+          "endMs": 123545,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 123558,
+          "endMs": 123651,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 123664,
+          "endMs": 123756,
+          "role": "narrator"
+        },
+        {
+          "text": "jar",
+          "startMs": 123770,
+          "endMs": 124152,
+          "role": "narrator"
+        },
+        {
+          "text": "took",
+          "startMs": 124403,
+          "endMs": 124614,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 124627,
+          "endMs": 124733,
+          "role": "narrator"
+        },
+        {
+          "text": "smelly",
+          "startMs": 124746,
+          "endMs": 125142,
+          "role": "narrator"
+        },
+        {
+          "text": "fish",
+          "startMs": 125155,
+          "endMs": 125590,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 125868,
+          "endMs": 125999,
+          "role": "narrator"
+        },
+        {
+          "text": "carried",
+          "startMs": 126012,
+          "endMs": 126408,
+          "role": "narrator"
+        },
+        {
+          "text": "it",
+          "startMs": 126421,
+          "endMs": 126528,
+          "role": "narrator"
+        },
+        {
+          "text": "home",
+          "startMs": 126541,
+          "endMs": 126858,
+          "role": "narrator"
+        },
+        {
+          "text": "at",
+          "startMs": 126871,
+          "endMs": 126989,
+          "role": "narrator"
+        },
+        {
+          "text": "arm’s",
+          "startMs": 127002,
+          "endMs": 127332,
+          "role": "narrator"
+        },
+        {
+          "text": "length",
+          "startMs": 127345,
+          "endMs": 127833,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "His family met him at the door and stepped back. “What shall we do with this?” they asked, waving the air.",
+      "startChar": 1573,
+      "endChar": 1677,
+      "startMs": 128869,
+      "endMs": 137123,
+      "words": [
+        {
+          "text": "His",
+          "startMs": 128869,
+          "endMs": 129081,
+          "role": "narrator"
+        },
+        {
+          "text": "family",
+          "startMs": 129094,
+          "endMs": 129531,
+          "role": "narrator"
+        },
+        {
+          "text": "met",
+          "startMs": 129544,
+          "endMs": 129756,
+          "role": "narrator"
+        },
+        {
+          "text": "him",
+          "startMs": 129769,
+          "endMs": 129888,
+          "role": "narrator"
+        },
+        {
+          "text": "at",
+          "startMs": 129901,
+          "endMs": 130007,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 130020,
+          "endMs": 130139,
+          "role": "narrator"
+        },
+        {
+          "text": "door",
+          "startMs": 130152,
+          "endMs": 130483,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 130497,
+          "endMs": 130629,
+          "role": "narrator"
+        },
+        {
+          "text": "stepped",
+          "startMs": 130642,
+          "endMs": 131066,
+          "role": "narrator"
+        },
+        {
+          "text": "back",
+          "startMs": 131080,
+          "endMs": 131529,
+          "role": "narrator"
+        },
+        {
+          "text": "What",
+          "startMs": 132563,
+          "endMs": 132815,
+          "role": "wife"
+        },
+        {
+          "text": "shall",
+          "startMs": 132828,
+          "endMs": 133107,
+          "role": "wife"
+        },
+        {
+          "text": "we",
+          "startMs": 133121,
+          "endMs": 133253,
+          "role": "wife"
+        },
+        {
+          "text": "do",
+          "startMs": 133267,
+          "endMs": 133478,
+          "role": "wife"
+        },
+        {
+          "text": "with",
+          "startMs": 133492,
+          "endMs": 133677,
+          "role": "wife"
+        },
+        {
+          "text": "this",
+          "startMs": 133691,
+          "endMs": 134155,
+          "role": "wife"
+        },
+        {
+          "text": "they",
+          "startMs": 135201,
+          "endMs": 135400,
+          "role": "narrator"
+        },
+        {
+          "text": "asked",
+          "startMs": 135413,
+          "endMs": 135917,
+          "role": "narrator"
+        },
+        {
+          "text": "waving",
+          "startMs": 136142,
+          "endMs": 136606,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 136619,
+          "endMs": 136765,
+          "role": "narrator"
+        },
+        {
+          "text": "air",
+          "startMs": 136779,
+          "endMs": 137123,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "“We will broil it,” he said, “and eat it, until a better meal comes. Hunger is a strong spice.”",
+      "startChar": 1678,
+      "endChar": 1769,
+      "startMs": 138151,
+      "endMs": 146930,
+      "words": [
+        {
+          "text": "We",
+          "startMs": 138151,
+          "endMs": 138324,
+          "role": "devoutman297"
+        },
+        {
+          "text": "will",
+          "startMs": 138337,
+          "endMs": 138537,
+          "role": "devoutman297"
+        },
+        {
+          "text": "broil",
+          "startMs": 138550,
+          "endMs": 138909,
+          "role": "devoutman297"
+        },
+        {
+          "text": "it",
+          "startMs": 138922,
+          "endMs": 139188,
+          "role": "devoutman297"
+        },
+        {
+          "text": "he",
+          "startMs": 140213,
+          "endMs": 140373,
+          "role": "narrator"
+        },
+        {
+          "text": "said",
+          "startMs": 140386,
+          "endMs": 140812,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 142106,
+          "endMs": 142252,
+          "role": "devoutman297"
+        },
+        {
+          "text": "eat",
+          "startMs": 142265,
+          "endMs": 142463,
+          "role": "devoutman297"
+        },
+        {
+          "text": "it",
+          "startMs": 142477,
+          "endMs": 142648,
+          "role": "devoutman297"
+        },
+        {
+          "text": "until",
+          "startMs": 142820,
+          "endMs": 143097,
+          "role": "devoutman297"
+        },
+        {
+          "text": "a",
+          "startMs": 143110,
+          "endMs": 143163,
+          "role": "devoutman297"
+        },
+        {
+          "text": "better",
+          "startMs": 143176,
+          "endMs": 143466,
+          "role": "devoutman297"
+        },
+        {
+          "text": "meal",
+          "startMs": 143481,
+          "endMs": 143771,
+          "role": "devoutman297"
+        },
+        {
+          "text": "comes",
+          "startMs": 143784,
+          "endMs": 144312,
+          "role": "devoutman297"
+        },
+        {
+          "text": "Hunger",
+          "startMs": 145226,
+          "endMs": 145636,
+          "role": "devoutman297"
+        },
+        {
+          "text": "is",
+          "startMs": 145649,
+          "endMs": 145781,
+          "role": "devoutman297"
+        },
+        {
+          "text": "a",
+          "startMs": 145794,
+          "endMs": 145860,
+          "role": "devoutman297"
+        },
+        {
+          "text": "strong",
+          "startMs": 145874,
+          "endMs": 146283,
+          "role": "devoutman297"
+        },
+        {
+          "text": "spice",
+          "startMs": 146296,
+          "endMs": 146930,
+          "role": "devoutman297"
+        }
+      ]
+    },
+    {
+      "text": "They opened the windows. They held their noses. Someone fetched a pan. Someone else fetched a knife. The children giggled, because the fish looked offended, as if it knew it was not a prize. One child said, “If we cook it, the whole street will know our supper.” Another said, “Then the street will also know we are brave.” Their mother tied a cloth over her nose and laughed in spite of herself. The devout man rolled up his sleeves. “A gift that smells bad is still a gift,” he said. “Let us see what it is willing to become.” Then they cut it open.",
+      "startChar": 1770,
+      "endChar": 2313,
+      "startMs": 147960,
+      "endMs": 192988,
+      "words": [
+        {
+          "text": "They",
+          "startMs": 147960,
+          "endMs": 148158,
+          "role": "narrator"
+        },
+        {
+          "text": "opened",
+          "startMs": 148171,
+          "endMs": 148553,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 148566,
+          "endMs": 148645,
+          "role": "narrator"
+        },
+        {
+          "text": "windows",
+          "startMs": 148659,
+          "endMs": 149344,
+          "role": "narrator"
+        },
+        {
+          "text": "They",
+          "startMs": 150255,
+          "endMs": 150413,
+          "role": "narrator"
+        },
+        {
+          "text": "held",
+          "startMs": 150426,
+          "endMs": 150743,
+          "role": "narrator"
+        },
+        {
+          "text": "their",
+          "startMs": 150756,
+          "endMs": 150901,
+          "role": "narrator"
+        },
+        {
+          "text": "noses",
+          "startMs": 150914,
+          "endMs": 151613,
+          "role": "narrator"
+        },
+        {
+          "text": "Someone",
+          "startMs": 152521,
+          "endMs": 153008,
+          "role": "narrator"
+        },
+        {
+          "text": "fetched",
+          "startMs": 153021,
+          "endMs": 153391,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 153404,
+          "endMs": 153457,
+          "role": "narrator"
+        },
+        {
+          "text": "pan",
+          "startMs": 153470,
+          "endMs": 153943,
+          "role": "narrator"
+        },
+        {
+          "text": "Someone",
+          "startMs": 154853,
+          "endMs": 155314,
+          "role": "narrator"
+        },
+        {
+          "text": "else",
+          "startMs": 155327,
+          "endMs": 155617,
+          "role": "narrator"
+        },
+        {
+          "text": "fetched",
+          "startMs": 155631,
+          "endMs": 155973,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 155986,
+          "endMs": 156052,
+          "role": "narrator"
+        },
+        {
+          "text": "knife",
+          "startMs": 156065,
+          "endMs": 156619,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 157527,
+          "endMs": 157659,
+          "role": "narrator"
+        },
+        {
+          "text": "children",
+          "startMs": 157672,
+          "endMs": 158121,
+          "role": "narrator"
+        },
+        {
+          "text": "giggled",
+          "startMs": 158134,
+          "endMs": 158647,
+          "role": "narrator"
+        },
+        {
+          "text": "because",
+          "startMs": 158818,
+          "endMs": 159122,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 159135,
+          "endMs": 159253,
+          "role": "narrator"
+        },
+        {
+          "text": "fish",
+          "startMs": 159266,
+          "endMs": 159569,
+          "role": "narrator"
+        },
+        {
+          "text": "looked",
+          "startMs": 159582,
+          "endMs": 159833,
+          "role": "narrator"
+        },
+        {
+          "text": "offended",
+          "startMs": 159846,
+          "endMs": 160425,
+          "role": "narrator"
+        },
+        {
+          "text": "as",
+          "startMs": 160676,
+          "endMs": 160821,
+          "role": "narrator"
+        },
+        {
+          "text": "if",
+          "startMs": 160834,
+          "endMs": 160979,
+          "role": "narrator"
+        },
+        {
+          "text": "it",
+          "startMs": 160992,
+          "endMs": 161110,
+          "role": "narrator"
+        },
+        {
+          "text": "knew",
+          "startMs": 161124,
+          "endMs": 161375,
+          "role": "narrator"
+        },
+        {
+          "text": "it",
+          "startMs": 161388,
+          "endMs": 161519,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 161532,
+          "endMs": 161690,
+          "role": "narrator"
+        },
+        {
+          "text": "not",
+          "startMs": 161703,
+          "endMs": 161993,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 162006,
+          "endMs": 162072,
+          "role": "narrator"
+        },
+        {
+          "text": "prize",
+          "startMs": 162085,
+          "endMs": 162718,
+          "role": "narrator"
+        },
+        {
+          "text": "One",
+          "startMs": 163627,
+          "endMs": 163956,
+          "role": "narrator"
+        },
+        {
+          "text": "child",
+          "startMs": 163970,
+          "endMs": 164417,
+          "role": "narrator"
+        },
+        {
+          "text": "said",
+          "startMs": 164430,
+          "endMs": 164865,
+          "role": "narrator"
+        },
+        {
+          "text": "If",
+          "startMs": 165887,
+          "endMs": 166086,
+          "role": "child"
+        },
+        {
+          "text": "we",
+          "startMs": 166099,
+          "endMs": 166217,
+          "role": "child"
+        },
+        {
+          "text": "cook",
+          "startMs": 166230,
+          "endMs": 166443,
+          "role": "child"
+        },
+        {
+          "text": "it",
+          "startMs": 166456,
+          "endMs": 166707,
+          "role": "child"
+        },
+        {
+          "text": "the",
+          "startMs": 166866,
+          "endMs": 166959,
+          "role": "child"
+        },
+        {
+          "text": "whole",
+          "startMs": 166972,
+          "endMs": 167263,
+          "role": "child"
+        },
+        {
+          "text": "street",
+          "startMs": 167276,
+          "endMs": 167726,
+          "role": "child"
+        },
+        {
+          "text": "will",
+          "startMs": 167739,
+          "endMs": 167885,
+          "role": "child"
+        },
+        {
+          "text": "know",
+          "startMs": 167898,
+          "endMs": 168110,
+          "role": "child"
+        },
+        {
+          "text": "our",
+          "startMs": 168123,
+          "endMs": 168269,
+          "role": "child"
+        },
+        {
+          "text": "supper",
+          "startMs": 168282,
+          "endMs": 168798,
+          "role": "child"
+        },
+        {
+          "text": "Another",
+          "startMs": 169821,
+          "endMs": 170234,
+          "role": "narrator"
+        },
+        {
+          "text": "said",
+          "startMs": 170247,
+          "endMs": 170673,
+          "role": "narrator"
+        },
+        {
+          "text": "Then",
+          "startMs": 171715,
+          "endMs": 171914,
+          "role": "son297"
+        },
+        {
+          "text": "the",
+          "startMs": 171927,
+          "endMs": 172046,
+          "role": "son297"
+        },
+        {
+          "text": "street",
+          "startMs": 172059,
+          "endMs": 172417,
+          "role": "son297"
+        },
+        {
+          "text": "will",
+          "startMs": 172430,
+          "endMs": 172602,
+          "role": "son297"
+        },
+        {
+          "text": "also",
+          "startMs": 172616,
+          "endMs": 172921,
+          "role": "son297"
+        },
+        {
+          "text": "know",
+          "startMs": 172934,
+          "endMs": 173132,
+          "role": "son297"
+        },
+        {
+          "text": "we",
+          "startMs": 173145,
+          "endMs": 173317,
+          "role": "son297"
+        },
+        {
+          "text": "are",
+          "startMs": 173330,
+          "endMs": 173410,
+          "role": "son297"
+        },
+        {
+          "text": "brave",
+          "startMs": 173424,
+          "endMs": 174059,
+          "role": "son297"
+        },
+        {
+          "text": "Their",
+          "startMs": 175096,
+          "endMs": 175229,
+          "role": "narrator"
+        },
+        {
+          "text": "mother",
+          "startMs": 175242,
+          "endMs": 175585,
+          "role": "narrator"
+        },
+        {
+          "text": "tied",
+          "startMs": 175598,
+          "endMs": 175901,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 175914,
+          "endMs": 175981,
+          "role": "narrator"
+        },
+        {
+          "text": "cloth",
+          "startMs": 175994,
+          "endMs": 176376,
+          "role": "narrator"
+        },
+        {
+          "text": "over",
+          "startMs": 176390,
+          "endMs": 176587,
+          "role": "narrator"
+        },
+        {
+          "text": "her",
+          "startMs": 176600,
+          "endMs": 176746,
+          "role": "narrator"
+        },
+        {
+          "text": "nose",
+          "startMs": 176759,
+          "endMs": 177142,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 177155,
+          "endMs": 177273,
+          "role": "narrator"
+        },
+        {
+          "text": "laughed",
+          "startMs": 177286,
+          "endMs": 177669,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 177682,
+          "endMs": 177815,
+          "role": "narrator"
+        },
+        {
+          "text": "spite",
+          "startMs": 177828,
+          "endMs": 178237,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 178250,
+          "endMs": 178355,
+          "role": "narrator"
+        },
+        {
+          "text": "herself",
+          "startMs": 178368,
+          "endMs": 179054,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 179967,
+          "endMs": 180100,
+          "role": "narrator"
+        },
+        {
+          "text": "devout",
+          "startMs": 180113,
+          "endMs": 180601,
+          "role": "narrator"
+        },
+        {
+          "text": "man",
+          "startMs": 180614,
+          "endMs": 180917,
+          "role": "narrator"
+        },
+        {
+          "text": "rolled",
+          "startMs": 180931,
+          "endMs": 181287,
+          "role": "narrator"
+        },
+        {
+          "text": "up",
+          "startMs": 181300,
+          "endMs": 181458,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 181471,
+          "endMs": 181656,
+          "role": "narrator"
+        },
+        {
+          "text": "sleeves",
+          "startMs": 181669,
+          "endMs": 182277,
+          "role": "narrator"
+        },
+        {
+          "text": "A",
+          "startMs": 183303,
+          "endMs": 183408,
+          "role": "devoutman297"
+        },
+        {
+          "text": "gift",
+          "startMs": 183422,
+          "endMs": 183700,
+          "role": "devoutman297"
+        },
+        {
+          "text": "that",
+          "startMs": 183713,
+          "endMs": 183872,
+          "role": "devoutman297"
+        },
+        {
+          "text": "smells",
+          "startMs": 183886,
+          "endMs": 184283,
+          "role": "devoutman297"
+        },
+        {
+          "text": "bad",
+          "startMs": 184296,
+          "endMs": 184627,
+          "role": "devoutman297"
+        },
+        {
+          "text": "is",
+          "startMs": 184641,
+          "endMs": 184746,
+          "role": "devoutman297"
+        },
+        {
+          "text": "still",
+          "startMs": 184760,
+          "endMs": 185025,
+          "role": "devoutman297"
+        },
+        {
+          "text": "a",
+          "startMs": 185038,
+          "endMs": 185105,
+          "role": "devoutman297"
+        },
+        {
+          "text": "gift",
+          "startMs": 185118,
+          "endMs": 185608,
+          "role": "devoutman297"
+        },
+        {
+          "text": "he",
+          "startMs": 186637,
+          "endMs": 186797,
+          "role": "narrator"
+        },
+        {
+          "text": "said",
+          "startMs": 186810,
+          "endMs": 187236,
+          "role": "narrator"
+        },
+        {
+          "text": "Let",
+          "startMs": 188531,
+          "endMs": 188809,
+          "role": "devoutman297"
+        },
+        {
+          "text": "us",
+          "startMs": 188823,
+          "endMs": 188942,
+          "role": "devoutman297"
+        },
+        {
+          "text": "see",
+          "startMs": 188955,
+          "endMs": 189180,
+          "role": "devoutman297"
+        },
+        {
+          "text": "what",
+          "startMs": 189193,
+          "endMs": 189445,
+          "role": "devoutman297"
+        },
+        {
+          "text": "it",
+          "startMs": 189458,
+          "endMs": 189551,
+          "role": "devoutman297"
+        },
+        {
+          "text": "is",
+          "startMs": 189564,
+          "endMs": 189671,
+          "role": "devoutman297"
+        },
+        {
+          "text": "willing",
+          "startMs": 189684,
+          "endMs": 190028,
+          "role": "devoutman297"
+        },
+        {
+          "text": "to",
+          "startMs": 190041,
+          "endMs": 190121,
+          "role": "devoutman297"
+        },
+        {
+          "text": "become",
+          "startMs": 190134,
+          "endMs": 190624,
+          "role": "devoutman297"
+        },
+        {
+          "text": "Then",
+          "startMs": 191673,
+          "endMs": 191899,
+          "role": "narrator"
+        },
+        {
+          "text": "they",
+          "startMs": 191912,
+          "endMs": 192045,
+          "role": "narrator"
+        },
+        {
+          "text": "cut",
+          "startMs": 192059,
+          "endMs": 192337,
+          "role": "narrator"
+        },
+        {
+          "text": "it",
+          "startMs": 192350,
+          "endMs": 192484,
+          "role": "narrator"
+        },
+        {
+          "text": "open",
+          "startMs": 192497,
+          "endMs": 192988,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "Inside the fish lay a great pearl.",
+      "startChar": 2314,
+      "endChar": 2348,
+      "startMs": 194023,
+      "endMs": 196129,
+      "words": [
+        {
+          "text": "Inside",
+          "startMs": 194023,
+          "endMs": 194593,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 194606,
+          "endMs": 194712,
+          "role": "narrator"
+        },
+        {
+          "text": "fish",
+          "startMs": 194726,
+          "endMs": 195030,
+          "role": "narrator"
+        },
+        {
+          "text": "lay",
+          "startMs": 195043,
+          "endMs": 195242,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 195255,
+          "endMs": 195322,
+          "role": "narrator"
+        },
+        {
+          "text": "great",
+          "startMs": 195335,
+          "endMs": 195679,
+          "role": "narrator"
+        },
+        {
+          "text": "pearl",
+          "startMs": 195692,
+          "endMs": 196129,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "The laughter stopped. The smell was forgotten for a moment. The pearl shone, round and pale, as if the sea had hidden a moon in the most unlikely parcel. The family stared at the pearl, and the man came closer and looked.",
+      "startChar": 2349,
+      "endChar": 2570,
+      "startMs": 197164,
+      "endMs": 213267,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 197164,
+          "endMs": 197309,
+          "role": "narrator"
+        },
+        {
+          "text": "laughter",
+          "startMs": 197322,
+          "endMs": 197757,
+          "role": "narrator"
+        },
+        {
+          "text": "stopped",
+          "startMs": 197770,
+          "endMs": 198350,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 199262,
+          "endMs": 199393,
+          "role": "narrator"
+        },
+        {
+          "text": "smell",
+          "startMs": 199407,
+          "endMs": 199842,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 199855,
+          "endMs": 200052,
+          "role": "narrator"
+        },
+        {
+          "text": "forgotten",
+          "startMs": 200066,
+          "endMs": 200566,
+          "role": "narrator"
+        },
+        {
+          "text": "for",
+          "startMs": 200580,
+          "endMs": 200724,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 200738,
+          "endMs": 200803,
+          "role": "narrator"
+        },
+        {
+          "text": "moment",
+          "startMs": 200817,
+          "endMs": 201462,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 202371,
+          "endMs": 202503,
+          "role": "narrator"
+        },
+        {
+          "text": "pearl",
+          "startMs": 202516,
+          "endMs": 202819,
+          "role": "narrator"
+        },
+        {
+          "text": "shone",
+          "startMs": 202832,
+          "endMs": 203241,
+          "role": "narrator"
+        },
+        {
+          "text": "round",
+          "startMs": 203451,
+          "endMs": 203860,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 203965,
+          "endMs": 204110,
+          "role": "narrator"
+        },
+        {
+          "text": "pale",
+          "startMs": 204123,
+          "endMs": 204598,
+          "role": "narrator"
+        },
+        {
+          "text": "as",
+          "startMs": 204874,
+          "endMs": 205032,
+          "role": "narrator"
+        },
+        {
+          "text": "if",
+          "startMs": 205045,
+          "endMs": 205190,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 205203,
+          "endMs": 205309,
+          "role": "narrator"
+        },
+        {
+          "text": "sea",
+          "startMs": 205323,
+          "endMs": 205586,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 205599,
+          "endMs": 205757,
+          "role": "narrator"
+        },
+        {
+          "text": "hidden",
+          "startMs": 205770,
+          "endMs": 206087,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 206100,
+          "endMs": 206166,
+          "role": "narrator"
+        },
+        {
+          "text": "moon",
+          "startMs": 206179,
+          "endMs": 206560,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 206574,
+          "endMs": 206692,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 206705,
+          "endMs": 206784,
+          "role": "narrator"
+        },
+        {
+          "text": "most",
+          "startMs": 206798,
+          "endMs": 207167,
+          "role": "narrator"
+        },
+        {
+          "text": "unlikely",
+          "startMs": 207180,
+          "endMs": 207760,
+          "role": "narrator"
+        },
+        {
+          "text": "parcel",
+          "startMs": 207773,
+          "endMs": 208379,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 209288,
+          "endMs": 209433,
+          "role": "narrator"
+        },
+        {
+          "text": "family",
+          "startMs": 209446,
+          "endMs": 209921,
+          "role": "narrator"
+        },
+        {
+          "text": "stared",
+          "startMs": 209934,
+          "endMs": 210355,
+          "role": "narrator"
+        },
+        {
+          "text": "at",
+          "startMs": 210368,
+          "endMs": 210460,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 210473,
+          "endMs": 210565,
+          "role": "narrator"
+        },
+        {
+          "text": "pearl",
+          "startMs": 210579,
+          "endMs": 210987,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 211303,
+          "endMs": 211422,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 211435,
+          "endMs": 211541,
+          "role": "narrator"
+        },
+        {
+          "text": "man",
+          "startMs": 211554,
+          "endMs": 211883,
+          "role": "narrator"
+        },
+        {
+          "text": "came",
+          "startMs": 211896,
+          "endMs": 212173,
+          "role": "narrator"
+        },
+        {
+          "text": "closer",
+          "startMs": 212186,
+          "endMs": 212634,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 212647,
+          "endMs": 212753,
+          "role": "narrator"
+        },
+        {
+          "text": "looked",
+          "startMs": 212766,
+          "endMs": 213267,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "“See if it is pierced,” he said. “If it has a hole, it may belong to someone who lost it. If it has no hole, it may be a gift meant for us.”",
+      "startChar": 2571,
+      "endChar": 2707,
+      "startMs": 214299,
+      "endMs": 225128,
+      "words": [
+        {
+          "text": "See",
+          "startMs": 214299,
+          "endMs": 214538,
+          "role": "devoutman297"
+        },
+        {
+          "text": "if",
+          "startMs": 214552,
+          "endMs": 214672,
+          "role": "devoutman297"
+        },
+        {
+          "text": "it",
+          "startMs": 214685,
+          "endMs": 214778,
+          "role": "devoutman297"
+        },
+        {
+          "text": "is",
+          "startMs": 214791,
+          "endMs": 214910,
+          "role": "devoutman297"
+        },
+        {
+          "text": "pierced",
+          "startMs": 214924,
+          "endMs": 215495,
+          "role": "devoutman297"
+        },
+        {
+          "text": "he",
+          "startMs": 216529,
+          "endMs": 216689,
+          "role": "narrator"
+        },
+        {
+          "text": "said",
+          "startMs": 216702,
+          "endMs": 217128,
+          "role": "narrator"
+        },
+        {
+          "text": "If",
+          "startMs": 218422,
+          "endMs": 218568,
+          "role": "devoutman297"
+        },
+        {
+          "text": "it",
+          "startMs": 218581,
+          "endMs": 218660,
+          "role": "devoutman297"
+        },
+        {
+          "text": "has",
+          "startMs": 218673,
+          "endMs": 218818,
+          "role": "devoutman297"
+        },
+        {
+          "text": "a",
+          "startMs": 218831,
+          "endMs": 218885,
+          "role": "devoutman297"
+        },
+        {
+          "text": "hole",
+          "startMs": 218898,
+          "endMs": 219254,
+          "role": "devoutman297"
+        },
+        {
+          "text": "it",
+          "startMs": 219478,
+          "endMs": 219571,
+          "role": "devoutman297"
+        },
+        {
+          "text": "may",
+          "startMs": 219584,
+          "endMs": 219742,
+          "role": "devoutman297"
+        },
+        {
+          "text": "belong",
+          "startMs": 219755,
+          "endMs": 220072,
+          "role": "devoutman297"
+        },
+        {
+          "text": "to",
+          "startMs": 220085,
+          "endMs": 220177,
+          "role": "devoutman297"
+        },
+        {
+          "text": "someone",
+          "startMs": 220190,
+          "endMs": 220533,
+          "role": "devoutman297"
+        },
+        {
+          "text": "who",
+          "startMs": 220547,
+          "endMs": 220692,
+          "role": "devoutman297"
+        },
+        {
+          "text": "lost",
+          "startMs": 220705,
+          "endMs": 221049,
+          "role": "devoutman297"
+        },
+        {
+          "text": "it",
+          "startMs": 221062,
+          "endMs": 221285,
+          "role": "devoutman297"
+        },
+        {
+          "text": "If",
+          "startMs": 222212,
+          "endMs": 222357,
+          "role": "devoutman297"
+        },
+        {
+          "text": "it",
+          "startMs": 222370,
+          "endMs": 222450,
+          "role": "devoutman297"
+        },
+        {
+          "text": "has",
+          "startMs": 222463,
+          "endMs": 222634,
+          "role": "devoutman297"
+        },
+        {
+          "text": "no",
+          "startMs": 222647,
+          "endMs": 222832,
+          "role": "devoutman297"
+        },
+        {
+          "text": "hole",
+          "startMs": 222846,
+          "endMs": 223189,
+          "role": "devoutman297"
+        },
+        {
+          "text": "it",
+          "startMs": 223440,
+          "endMs": 223532,
+          "role": "devoutman297"
+        },
+        {
+          "text": "may",
+          "startMs": 223545,
+          "endMs": 223703,
+          "role": "devoutman297"
+        },
+        {
+          "text": "be",
+          "startMs": 223716,
+          "endMs": 223875,
+          "role": "devoutman297"
+        },
+        {
+          "text": "a",
+          "startMs": 223888,
+          "endMs": 223954,
+          "role": "devoutman297"
+        },
+        {
+          "text": "gift",
+          "startMs": 223967,
+          "endMs": 224284,
+          "role": "devoutman297"
+        },
+        {
+          "text": "meant",
+          "startMs": 224297,
+          "endMs": 224561,
+          "role": "devoutman297"
+        },
+        {
+          "text": "for",
+          "startMs": 224574,
+          "endMs": 224759,
+          "role": "devoutman297"
+        },
+        {
+          "text": "us",
+          "startMs": 224772,
+          "endMs": 225128,
+          "role": "devoutman297"
+        }
+      ]
+    },
+    {
+      "text": "They examined it carefully. It was not pierced. No string had ever run through it. It was whole.",
+      "startChar": 2708,
+      "endChar": 2804,
+      "startMs": 226172,
+      "endMs": 234563,
+      "words": [
+        {
+          "text": "They",
+          "startMs": 226172,
+          "endMs": 226331,
+          "role": "narrator"
+        },
+        {
+          "text": "examined",
+          "startMs": 226344,
+          "endMs": 226898,
+          "role": "narrator"
+        },
+        {
+          "text": "it",
+          "startMs": 226911,
+          "endMs": 227016,
+          "role": "narrator"
+        },
+        {
+          "text": "carefully",
+          "startMs": 227029,
+          "endMs": 227689,
+          "role": "narrator"
+        },
+        {
+          "text": "It",
+          "startMs": 228602,
+          "endMs": 228773,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 228786,
+          "endMs": 228971,
+          "role": "narrator"
+        },
+        {
+          "text": "not",
+          "startMs": 228984,
+          "endMs": 229248,
+          "role": "narrator"
+        },
+        {
+          "text": "pierced",
+          "startMs": 229261,
+          "endMs": 229842,
+          "role": "narrator"
+        },
+        {
+          "text": "No",
+          "startMs": 230752,
+          "endMs": 231042,
+          "role": "narrator"
+        },
+        {
+          "text": "string",
+          "startMs": 231055,
+          "endMs": 231477,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 231490,
+          "endMs": 231661,
+          "role": "narrator"
+        },
+        {
+          "text": "ever",
+          "startMs": 231675,
+          "endMs": 231899,
+          "role": "narrator"
+        },
+        {
+          "text": "run",
+          "startMs": 231912,
+          "endMs": 232202,
+          "role": "narrator"
+        },
+        {
+          "text": "through",
+          "startMs": 232215,
+          "endMs": 232466,
+          "role": "narrator"
+        },
+        {
+          "text": "it",
+          "startMs": 232479,
+          "endMs": 232796,
+          "role": "narrator"
+        },
+        {
+          "text": "It",
+          "startMs": 233706,
+          "endMs": 233903,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 233916,
+          "endMs": 234075,
+          "role": "narrator"
+        },
+        {
+          "text": "whole",
+          "startMs": 234089,
+          "endMs": 234563,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "The next day the man took the pearl to a friend who knew a little about jewels. The friend said it was worth a good sum, but advised him to take it to a more skilful jeweller. The jeweller weighed it with his eyes, named a high price, and paid it. The man hired porters to carry the money home, because there was too much for one pair of arms.",
+      "startChar": 2805,
+      "endChar": 3148,
+      "startMs": 235602,
+      "endMs": 258152,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 235602,
+          "endMs": 235734,
+          "role": "narrator"
+        },
+        {
+          "text": "next",
+          "startMs": 235747,
+          "endMs": 236077,
+          "role": "narrator"
+        },
+        {
+          "text": "day",
+          "startMs": 236090,
+          "endMs": 236287,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 236301,
+          "endMs": 236419,
+          "role": "narrator"
+        },
+        {
+          "text": "man",
+          "startMs": 236432,
+          "endMs": 236748,
+          "role": "narrator"
+        },
+        {
+          "text": "took",
+          "startMs": 236761,
+          "endMs": 236998,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 237011,
+          "endMs": 237117,
+          "role": "narrator"
+        },
+        {
+          "text": "pearl",
+          "startMs": 237130,
+          "endMs": 237459,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 237473,
+          "endMs": 237604,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 237617,
+          "endMs": 237683,
+          "role": "narrator"
+        },
+        {
+          "text": "friend",
+          "startMs": 237696,
+          "endMs": 238104,
+          "role": "narrator"
+        },
+        {
+          "text": "who",
+          "startMs": 238117,
+          "endMs": 238289,
+          "role": "narrator"
+        },
+        {
+          "text": "knew",
+          "startMs": 238303,
+          "endMs": 238553,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 238566,
+          "endMs": 238645,
+          "role": "narrator"
+        },
+        {
+          "text": "little",
+          "startMs": 238658,
+          "endMs": 239013,
+          "role": "narrator"
+        },
+        {
+          "text": "about",
+          "startMs": 239026,
+          "endMs": 239356,
+          "role": "narrator"
+        },
+        {
+          "text": "jewels",
+          "startMs": 239369,
+          "endMs": 239988,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 240912,
+          "endMs": 241057,
+          "role": "narrator"
+        },
+        {
+          "text": "friend",
+          "startMs": 241070,
+          "endMs": 241505,
+          "role": "narrator"
+        },
+        {
+          "text": "said",
+          "startMs": 241519,
+          "endMs": 241716,
+          "role": "narrator"
+        },
+        {
+          "text": "it",
+          "startMs": 241729,
+          "endMs": 241808,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 241821,
+          "endMs": 241966,
+          "role": "narrator"
+        },
+        {
+          "text": "worth",
+          "startMs": 241979,
+          "endMs": 242295,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 242308,
+          "endMs": 242374,
+          "role": "narrator"
+        },
+        {
+          "text": "good",
+          "startMs": 242387,
+          "endMs": 242612,
+          "role": "narrator"
+        },
+        {
+          "text": "sum",
+          "startMs": 242625,
+          "endMs": 243059,
+          "role": "narrator"
+        },
+        {
+          "text": "but",
+          "startMs": 243322,
+          "endMs": 243493,
+          "role": "narrator"
+        },
+        {
+          "text": "advised",
+          "startMs": 243507,
+          "endMs": 243968,
+          "role": "narrator"
+        },
+        {
+          "text": "him",
+          "startMs": 243981,
+          "endMs": 244126,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 244139,
+          "endMs": 244257,
+          "role": "narrator"
+        },
+        {
+          "text": "take",
+          "startMs": 244271,
+          "endMs": 244534,
+          "role": "narrator"
+        },
+        {
+          "text": "it",
+          "startMs": 244547,
+          "endMs": 244680,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 244693,
+          "endMs": 244837,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 244851,
+          "endMs": 244903,
+          "role": "narrator"
+        },
+        {
+          "text": "more",
+          "startMs": 244916,
+          "endMs": 245140,
+          "role": "narrator"
+        },
+        {
+          "text": "skilful",
+          "startMs": 245153,
+          "endMs": 245694,
+          "role": "narrator"
+        },
+        {
+          "text": "jeweller",
+          "startMs": 245707,
+          "endMs": 246233,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 247155,
+          "endMs": 247300,
+          "role": "narrator"
+        },
+        {
+          "text": "jeweller",
+          "startMs": 247313,
+          "endMs": 247708,
+          "role": "narrator"
+        },
+        {
+          "text": "weighed",
+          "startMs": 247721,
+          "endMs": 248025,
+          "role": "narrator"
+        },
+        {
+          "text": "it",
+          "startMs": 248038,
+          "endMs": 248143,
+          "role": "narrator"
+        },
+        {
+          "text": "with",
+          "startMs": 248156,
+          "endMs": 248288,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 248301,
+          "endMs": 248472,
+          "role": "narrator"
+        },
+        {
+          "text": "eyes",
+          "startMs": 248485,
+          "endMs": 248973,
+          "role": "narrator"
+        },
+        {
+          "text": "named",
+          "startMs": 249170,
+          "endMs": 249473,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 249486,
+          "endMs": 249526,
+          "role": "narrator"
+        },
+        {
+          "text": "high",
+          "startMs": 249539,
+          "endMs": 249828,
+          "role": "narrator"
+        },
+        {
+          "text": "price",
+          "startMs": 249841,
+          "endMs": 250435,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 250645,
+          "endMs": 250777,
+          "role": "narrator"
+        },
+        {
+          "text": "paid",
+          "startMs": 250790,
+          "endMs": 251093,
+          "role": "narrator"
+        },
+        {
+          "text": "it",
+          "startMs": 251107,
+          "endMs": 251422,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 252331,
+          "endMs": 252463,
+          "role": "narrator"
+        },
+        {
+          "text": "man",
+          "startMs": 252476,
+          "endMs": 252792,
+          "role": "narrator"
+        },
+        {
+          "text": "hired",
+          "startMs": 252805,
+          "endMs": 253214,
+          "role": "narrator"
+        },
+        {
+          "text": "porters",
+          "startMs": 253227,
+          "endMs": 253714,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 253727,
+          "endMs": 253872,
+          "role": "narrator"
+        },
+        {
+          "text": "carry",
+          "startMs": 253885,
+          "endMs": 254227,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 254240,
+          "endMs": 254346,
+          "role": "narrator"
+        },
+        {
+          "text": "money",
+          "startMs": 254360,
+          "endMs": 254649,
+          "role": "narrator"
+        },
+        {
+          "text": "home",
+          "startMs": 254662,
+          "endMs": 255096,
+          "role": "narrator"
+        },
+        {
+          "text": "because",
+          "startMs": 255374,
+          "endMs": 255690,
+          "role": "narrator"
+        },
+        {
+          "text": "there",
+          "startMs": 255703,
+          "endMs": 255834,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 255847,
+          "endMs": 256058,
+          "role": "narrator"
+        },
+        {
+          "text": "too",
+          "startMs": 256071,
+          "endMs": 256321,
+          "role": "narrator"
+        },
+        {
+          "text": "much",
+          "startMs": 256334,
+          "endMs": 256677,
+          "role": "narrator"
+        },
+        {
+          "text": "for",
+          "startMs": 256691,
+          "endMs": 256809,
+          "role": "narrator"
+        },
+        {
+          "text": "one",
+          "startMs": 256822,
+          "endMs": 257125,
+          "role": "narrator"
+        },
+        {
+          "text": "pair",
+          "startMs": 257138,
+          "endMs": 257388,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 257401,
+          "endMs": 257586,
+          "role": "narrator"
+        },
+        {
+          "text": "arms",
+          "startMs": 257599,
+          "endMs": 258152,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "At the door a beggar met him and asked for help. The devout man remembered the empty cupboard, and the friend he had helped, and the fish no one wanted. “Yesterday we were as you are,” he said. “Take half.”",
+      "startChar": 3149,
+      "endChar": 3351,
+      "startMs": 259192,
+      "endMs": 274941,
+      "words": [
+        {
+          "text": "At",
+          "startMs": 259192,
+          "endMs": 259391,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 259404,
+          "endMs": 259522,
+          "role": "narrator"
+        },
+        {
+          "text": "door",
+          "startMs": 259535,
+          "endMs": 259746,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 259759,
+          "endMs": 259865,
+          "role": "narrator"
+        },
+        {
+          "text": "beggar",
+          "startMs": 259878,
+          "endMs": 260194,
+          "role": "narrator"
+        },
+        {
+          "text": "met",
+          "startMs": 260207,
+          "endMs": 260419,
+          "role": "narrator"
+        },
+        {
+          "text": "him",
+          "startMs": 260432,
+          "endMs": 260564,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 260577,
+          "endMs": 260695,
+          "role": "narrator"
+        },
+        {
+          "text": "asked",
+          "startMs": 260708,
+          "endMs": 261196,
+          "role": "narrator"
+        },
+        {
+          "text": "for",
+          "startMs": 261209,
+          "endMs": 261316,
+          "role": "narrator"
+        },
+        {
+          "text": "help",
+          "startMs": 261329,
+          "endMs": 261803,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 262716,
+          "endMs": 262821,
+          "role": "narrator"
+        },
+        {
+          "text": "devout",
+          "startMs": 262834,
+          "endMs": 263296,
+          "role": "narrator"
+        },
+        {
+          "text": "man",
+          "startMs": 263309,
+          "endMs": 263585,
+          "role": "narrator"
+        },
+        {
+          "text": "remembered",
+          "startMs": 263599,
+          "endMs": 264100,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 264113,
+          "endMs": 264232,
+          "role": "narrator"
+        },
+        {
+          "text": "empty",
+          "startMs": 264245,
+          "endMs": 264574,
+          "role": "narrator"
+        },
+        {
+          "text": "cupboard",
+          "startMs": 264587,
+          "endMs": 265049,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 265287,
+          "endMs": 265405,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 265418,
+          "endMs": 265537,
+          "role": "narrator"
+        },
+        {
+          "text": "friend",
+          "startMs": 265550,
+          "endMs": 265919,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 265932,
+          "endMs": 266078,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 266091,
+          "endMs": 266249,
+          "role": "narrator"
+        },
+        {
+          "text": "helped",
+          "startMs": 266262,
+          "endMs": 266724,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 267028,
+          "endMs": 267159,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 267172,
+          "endMs": 267278,
+          "role": "narrator"
+        },
+        {
+          "text": "fish",
+          "startMs": 267291,
+          "endMs": 267634,
+          "role": "narrator"
+        },
+        {
+          "text": "no",
+          "startMs": 267647,
+          "endMs": 267857,
+          "role": "narrator"
+        },
+        {
+          "text": "one",
+          "startMs": 267871,
+          "endMs": 268135,
+          "role": "narrator"
+        },
+        {
+          "text": "wanted",
+          "startMs": 268148,
+          "endMs": 268715,
+          "role": "narrator"
+        },
+        {
+          "text": "Yesterday",
+          "startMs": 269727,
+          "endMs": 270244,
+          "role": "devoutman297"
+        },
+        {
+          "text": "we",
+          "startMs": 270258,
+          "endMs": 270417,
+          "role": "devoutman297"
+        },
+        {
+          "text": "were",
+          "startMs": 270431,
+          "endMs": 270604,
+          "role": "devoutman297"
+        },
+        {
+          "text": "as",
+          "startMs": 270617,
+          "endMs": 270710,
+          "role": "devoutman297"
+        },
+        {
+          "text": "you",
+          "startMs": 270723,
+          "endMs": 270921,
+          "role": "devoutman297"
+        },
+        {
+          "text": "are",
+          "startMs": 270936,
+          "endMs": 271188,
+          "role": "devoutman297"
+        },
+        {
+          "text": "he",
+          "startMs": 272221,
+          "endMs": 272381,
+          "role": "narrator"
+        },
+        {
+          "text": "said",
+          "startMs": 272394,
+          "endMs": 272820,
+          "role": "narrator"
+        },
+        {
+          "text": "Take",
+          "startMs": 274115,
+          "endMs": 274381,
+          "role": "devoutman297"
+        },
+        {
+          "text": "half",
+          "startMs": 274394,
+          "endMs": 274941,
+          "role": "devoutman297"
+        }
+      ]
+    },
+    {
+      "text": "He divided the money. The beggar took his half, then smiled and gave it back. “I was sent to try you,” he said. “You have been generous when you had little, and generous when you had much. Keep what you have been given.”",
+      "startChar": 3352,
+      "endChar": 3568,
+      "startMs": 276008,
+      "endMs": 292714,
+      "words": [
+        {
+          "text": "He",
+          "startMs": 276008,
+          "endMs": 276193,
+          "role": "narrator"
+        },
+        {
+          "text": "divided",
+          "startMs": 276207,
+          "endMs": 276774,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 276787,
+          "endMs": 276893,
+          "role": "narrator"
+        },
+        {
+          "text": "money",
+          "startMs": 276906,
+          "endMs": 277355,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 278269,
+          "endMs": 278440,
+          "role": "narrator"
+        },
+        {
+          "text": "beggar",
+          "startMs": 278453,
+          "endMs": 278757,
+          "role": "narrator"
+        },
+        {
+          "text": "took",
+          "startMs": 278770,
+          "endMs": 279008,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 279021,
+          "endMs": 279167,
+          "role": "narrator"
+        },
+        {
+          "text": "half",
+          "startMs": 279180,
+          "endMs": 279654,
+          "role": "narrator"
+        },
+        {
+          "text": "then",
+          "startMs": 279866,
+          "endMs": 280064,
+          "role": "narrator"
+        },
+        {
+          "text": "smiled",
+          "startMs": 280077,
+          "endMs": 280632,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 280645,
+          "endMs": 280764,
+          "role": "narrator"
+        },
+        {
+          "text": "gave",
+          "startMs": 280777,
+          "endMs": 281041,
+          "role": "narrator"
+        },
+        {
+          "text": "it",
+          "startMs": 281054,
+          "endMs": 281186,
+          "role": "narrator"
+        },
+        {
+          "text": "back",
+          "startMs": 281199,
+          "endMs": 281674,
+          "role": "narrator"
+        },
+        {
+          "text": "I",
+          "startMs": 282703,
+          "endMs": 282796,
+          "role": "beggar297"
+        },
+        {
+          "text": "was",
+          "startMs": 282809,
+          "endMs": 282982,
+          "role": "beggar297"
+        },
+        {
+          "text": "sent",
+          "startMs": 282996,
+          "endMs": 283208,
+          "role": "beggar297"
+        },
+        {
+          "text": "to",
+          "startMs": 283221,
+          "endMs": 283301,
+          "role": "beggar297"
+        },
+        {
+          "text": "try",
+          "startMs": 283314,
+          "endMs": 283566,
+          "role": "beggar297"
+        },
+        {
+          "text": "you",
+          "startMs": 283581,
+          "endMs": 283926,
+          "role": "beggar297"
+        },
+        {
+          "text": "he",
+          "startMs": 284957,
+          "endMs": 285117,
+          "role": "narrator"
+        },
+        {
+          "text": "said",
+          "startMs": 285130,
+          "endMs": 285556,
+          "role": "narrator"
+        },
+        {
+          "text": "You",
+          "startMs": 286850,
+          "endMs": 286996,
+          "role": "beggar297"
+        },
+        {
+          "text": "have",
+          "startMs": 287009,
+          "endMs": 287114,
+          "role": "beggar297"
+        },
+        {
+          "text": "been",
+          "startMs": 287127,
+          "endMs": 287299,
+          "role": "beggar297"
+        },
+        {
+          "text": "generous",
+          "startMs": 287313,
+          "endMs": 287787,
+          "role": "beggar297"
+        },
+        {
+          "text": "when",
+          "startMs": 287801,
+          "endMs": 287959,
+          "role": "beggar297"
+        },
+        {
+          "text": "you",
+          "startMs": 287973,
+          "endMs": 288091,
+          "role": "beggar297"
+        },
+        {
+          "text": "had",
+          "startMs": 288104,
+          "endMs": 288303,
+          "role": "beggar297"
+        },
+        {
+          "text": "little",
+          "startMs": 288316,
+          "endMs": 288672,
+          "role": "beggar297"
+        },
+        {
+          "text": "and",
+          "startMs": 288831,
+          "endMs": 288910,
+          "role": "beggar297"
+        },
+        {
+          "text": "generous",
+          "startMs": 288923,
+          "endMs": 289411,
+          "role": "beggar297"
+        },
+        {
+          "text": "when",
+          "startMs": 289425,
+          "endMs": 289596,
+          "role": "beggar297"
+        },
+        {
+          "text": "you",
+          "startMs": 289609,
+          "endMs": 289742,
+          "role": "beggar297"
+        },
+        {
+          "text": "had",
+          "startMs": 289755,
+          "endMs": 289952,
+          "role": "beggar297"
+        },
+        {
+          "text": "much",
+          "startMs": 289965,
+          "endMs": 290415,
+          "role": "beggar297"
+        },
+        {
+          "text": "Keep",
+          "startMs": 291341,
+          "endMs": 291565,
+          "role": "beggar297"
+        },
+        {
+          "text": "what",
+          "startMs": 291578,
+          "endMs": 291763,
+          "role": "beggar297"
+        },
+        {
+          "text": "you",
+          "startMs": 291777,
+          "endMs": 291908,
+          "role": "beggar297"
+        },
+        {
+          "text": "have",
+          "startMs": 291921,
+          "endMs": 292054,
+          "role": "beggar297"
+        },
+        {
+          "text": "been",
+          "startMs": 292067,
+          "endMs": 292212,
+          "role": "beggar297"
+        },
+        {
+          "text": "given",
+          "startMs": 292225,
+          "endMs": 292714,
+          "role": "beggar297"
+        }
+      ]
+    },
+    {
+      "text": "The devout man praised the gift and went inside. The family ate a proper meal that night, with windows open for a different reason: not to let a smell out, but to let the evening in. They bought cotton. They spun again. They lived with enough, and they did not become proud.",
+      "startChar": 3569,
+      "endChar": 3843,
+      "startMs": 293760,
+      "endMs": 313850,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 293760,
+          "endMs": 293892,
+          "role": "narrator"
+        },
+        {
+          "text": "devout",
+          "startMs": 293905,
+          "endMs": 294340,
+          "role": "narrator"
+        },
+        {
+          "text": "man",
+          "startMs": 294353,
+          "endMs": 294643,
+          "role": "narrator"
+        },
+        {
+          "text": "praised",
+          "startMs": 294656,
+          "endMs": 295117,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 295131,
+          "endMs": 295236,
+          "role": "narrator"
+        },
+        {
+          "text": "gift",
+          "startMs": 295249,
+          "endMs": 295657,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 295670,
+          "endMs": 295788,
+          "role": "narrator"
+        },
+        {
+          "text": "went",
+          "startMs": 295802,
+          "endMs": 296092,
+          "role": "narrator"
+        },
+        {
+          "text": "inside",
+          "startMs": 296105,
+          "endMs": 296763,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 297675,
+          "endMs": 297819,
+          "role": "narrator"
+        },
+        {
+          "text": "family",
+          "startMs": 297833,
+          "endMs": 298334,
+          "role": "narrator"
+        },
+        {
+          "text": "ate",
+          "startMs": 298347,
+          "endMs": 298557,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 298570,
+          "endMs": 298649,
+          "role": "narrator"
+        },
+        {
+          "text": "proper",
+          "startMs": 298663,
+          "endMs": 298992,
+          "role": "narrator"
+        },
+        {
+          "text": "meal",
+          "startMs": 299006,
+          "endMs": 299242,
+          "role": "narrator"
+        },
+        {
+          "text": "that",
+          "startMs": 299256,
+          "endMs": 299440,
+          "role": "narrator"
+        },
+        {
+          "text": "night",
+          "startMs": 299453,
+          "endMs": 299901,
+          "role": "narrator"
+        },
+        {
+          "text": "with",
+          "startMs": 300099,
+          "endMs": 300283,
+          "role": "narrator"
+        },
+        {
+          "text": "windows",
+          "startMs": 300296,
+          "endMs": 300809,
+          "role": "narrator"
+        },
+        {
+          "text": "open",
+          "startMs": 300822,
+          "endMs": 301258,
+          "role": "narrator"
+        },
+        {
+          "text": "for",
+          "startMs": 301271,
+          "endMs": 301429,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 301442,
+          "endMs": 301534,
+          "role": "narrator"
+        },
+        {
+          "text": "different",
+          "startMs": 301547,
+          "endMs": 301916,
+          "role": "narrator"
+        },
+        {
+          "text": "reason",
+          "startMs": 301930,
+          "endMs": 302430,
+          "role": "narrator"
+        },
+        {
+          "text": "not",
+          "startMs": 302759,
+          "endMs": 303023,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 303036,
+          "endMs": 303141,
+          "role": "narrator"
+        },
+        {
+          "text": "let",
+          "startMs": 303154,
+          "endMs": 303378,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 303391,
+          "endMs": 303457,
+          "role": "narrator"
+        },
+        {
+          "text": "smell",
+          "startMs": 303470,
+          "endMs": 303853,
+          "role": "narrator"
+        },
+        {
+          "text": "out",
+          "startMs": 303866,
+          "endMs": 304221,
+          "role": "narrator"
+        },
+        {
+          "text": "but",
+          "startMs": 304458,
+          "endMs": 304642,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 304655,
+          "endMs": 304775,
+          "role": "narrator"
+        },
+        {
+          "text": "let",
+          "startMs": 304788,
+          "endMs": 305012,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 305025,
+          "endMs": 305130,
+          "role": "narrator"
+        },
+        {
+          "text": "evening",
+          "startMs": 305143,
+          "endMs": 305564,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 305577,
+          "endMs": 305855,
+          "role": "narrator"
+        },
+        {
+          "text": "They",
+          "startMs": 306764,
+          "endMs": 306935,
+          "role": "narrator"
+        },
+        {
+          "text": "bought",
+          "startMs": 306948,
+          "endMs": 307264,
+          "role": "narrator"
+        },
+        {
+          "text": "cotton",
+          "startMs": 307277,
+          "endMs": 307830,
+          "role": "narrator"
+        },
+        {
+          "text": "They",
+          "startMs": 308739,
+          "endMs": 308884,
+          "role": "narrator"
+        },
+        {
+          "text": "spun",
+          "startMs": 308897,
+          "endMs": 309252,
+          "role": "narrator"
+        },
+        {
+          "text": "again",
+          "startMs": 309266,
+          "endMs": 309767,
+          "role": "narrator"
+        },
+        {
+          "text": "They",
+          "startMs": 310676,
+          "endMs": 310833,
+          "role": "narrator"
+        },
+        {
+          "text": "lived",
+          "startMs": 310847,
+          "endMs": 311162,
+          "role": "narrator"
+        },
+        {
+          "text": "with",
+          "startMs": 311176,
+          "endMs": 311294,
+          "role": "narrator"
+        },
+        {
+          "text": "enough",
+          "startMs": 311307,
+          "endMs": 311821,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 312137,
+          "endMs": 312269,
+          "role": "narrator"
+        },
+        {
+          "text": "they",
+          "startMs": 312282,
+          "endMs": 312414,
+          "role": "narrator"
+        },
+        {
+          "text": "did",
+          "startMs": 312428,
+          "endMs": 312638,
+          "role": "narrator"
+        },
+        {
+          "text": "not",
+          "startMs": 312651,
+          "endMs": 312927,
+          "role": "narrator"
+        },
+        {
+          "text": "become",
+          "startMs": 312941,
+          "endMs": 313283,
+          "role": "narrator"
+        },
+        {
+          "text": "proud",
+          "startMs": 313296,
+          "endMs": 313850,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "Sometimes, when a fisherman passed with a basket, the children would wrinkle their noses and then grin. “You never know,” they would say. “The worst fish may hold the best surprise.”",
+      "startChar": 3844,
+      "endChar": 4022,
+      "startMs": 314878,
+      "endMs": 328544,
+      "words": [
+        {
+          "text": "Sometimes",
+          "startMs": 314878,
+          "endMs": 315671,
+          "role": "narrator"
+        },
+        {
+          "text": "when",
+          "startMs": 315842,
+          "endMs": 316040,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 316053,
+          "endMs": 316119,
+          "role": "narrator"
+        },
+        {
+          "text": "fisherman",
+          "startMs": 316132,
+          "endMs": 316634,
+          "role": "narrator"
+        },
+        {
+          "text": "passed",
+          "startMs": 316647,
+          "endMs": 317069,
+          "role": "narrator"
+        },
+        {
+          "text": "with",
+          "startMs": 317083,
+          "endMs": 317215,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 317228,
+          "endMs": 317294,
+          "role": "narrator"
+        },
+        {
+          "text": "basket",
+          "startMs": 317307,
+          "endMs": 317914,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 318165,
+          "endMs": 318284,
+          "role": "narrator"
+        },
+        {
+          "text": "children",
+          "startMs": 318297,
+          "endMs": 318772,
+          "role": "narrator"
+        },
+        {
+          "text": "would",
+          "startMs": 318786,
+          "endMs": 318931,
+          "role": "narrator"
+        },
+        {
+          "text": "wrinkle",
+          "startMs": 318944,
+          "endMs": 319353,
+          "role": "narrator"
+        },
+        {
+          "text": "their",
+          "startMs": 319366,
+          "endMs": 319498,
+          "role": "narrator"
+        },
+        {
+          "text": "noses",
+          "startMs": 319512,
+          "endMs": 320092,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 320106,
+          "endMs": 320237,
+          "role": "narrator"
+        },
+        {
+          "text": "then",
+          "startMs": 320250,
+          "endMs": 320436,
+          "role": "narrator"
+        },
+        {
+          "text": "grin",
+          "startMs": 320449,
+          "endMs": 320897,
+          "role": "narrator"
+        },
+        {
+          "text": "You",
+          "startMs": 321933,
+          "endMs": 322106,
+          "role": "child"
+        },
+        {
+          "text": "never",
+          "startMs": 322119,
+          "endMs": 322439,
+          "role": "child"
+        },
+        {
+          "text": "know",
+          "startMs": 322452,
+          "endMs": 322891,
+          "role": "child"
+        },
+        {
+          "text": "they",
+          "startMs": 323923,
+          "endMs": 324096,
+          "role": "narrator"
+        },
+        {
+          "text": "would",
+          "startMs": 324109,
+          "endMs": 324282,
+          "role": "narrator"
+        },
+        {
+          "text": "say",
+          "startMs": 324297,
+          "endMs": 324788,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 325817,
+          "endMs": 325922,
+          "role": "child"
+        },
+        {
+          "text": "worst",
+          "startMs": 325936,
+          "endMs": 326386,
+          "role": "child"
+        },
+        {
+          "text": "fish",
+          "startMs": 326399,
+          "endMs": 326691,
+          "role": "child"
+        },
+        {
+          "text": "may",
+          "startMs": 326704,
+          "endMs": 326928,
+          "role": "child"
+        },
+        {
+          "text": "hold",
+          "startMs": 326942,
+          "endMs": 327286,
+          "role": "child"
+        },
+        {
+          "text": "the",
+          "startMs": 327299,
+          "endMs": 327418,
+          "role": "child"
+        },
+        {
+          "text": "best",
+          "startMs": 327431,
+          "endMs": 327828,
+          "role": "child"
+        },
+        {
+          "text": "surprise",
+          "startMs": 327842,
+          "endMs": 328544,
+          "role": "child"
+        }
+      ]
+    },
+    {
+      "text": "Their father would nod. “And the best surprise,” he would add, “is not only the pearl. It is that we helped a friend when we had little, and that we were ready to share when we had more.”",
+      "startChar": 4023,
+      "endChar": 4206,
+      "startMs": 329559,
+      "endMs": 342921,
+      "words": [
+        {
+          "text": "Their",
+          "startMs": 329559,
+          "endMs": 329745,
+          "role": "narrator"
+        },
+        {
+          "text": "father",
+          "startMs": 329759,
+          "endMs": 330223,
+          "role": "narrator"
+        },
+        {
+          "text": "would",
+          "startMs": 330236,
+          "endMs": 330449,
+          "role": "narrator"
+        },
+        {
+          "text": "nod",
+          "startMs": 330462,
+          "endMs": 330914,
+          "role": "narrator"
+        },
+        {
+          "text": "And",
+          "startMs": 331933,
+          "endMs": 332079,
+          "role": "devoutman297"
+        },
+        {
+          "text": "the",
+          "startMs": 332092,
+          "endMs": 332198,
+          "role": "devoutman297"
+        },
+        {
+          "text": "best",
+          "startMs": 332212,
+          "endMs": 332504,
+          "role": "devoutman297"
+        },
+        {
+          "text": "surprise",
+          "startMs": 332517,
+          "endMs": 333261,
+          "role": "devoutman297"
+        },
+        {
+          "text": "he",
+          "startMs": 334283,
+          "endMs": 334456,
+          "role": "narrator"
+        },
+        {
+          "text": "would",
+          "startMs": 334469,
+          "endMs": 334642,
+          "role": "narrator"
+        },
+        {
+          "text": "add",
+          "startMs": 334657,
+          "endMs": 335029,
+          "role": "narrator"
+        },
+        {
+          "text": "is",
+          "startMs": 336176,
+          "endMs": 336361,
+          "role": "devoutman297"
+        },
+        {
+          "text": "not",
+          "startMs": 336375,
+          "endMs": 336652,
+          "role": "devoutman297"
+        },
+        {
+          "text": "only",
+          "startMs": 336665,
+          "endMs": 336928,
+          "role": "devoutman297"
+        },
+        {
+          "text": "the",
+          "startMs": 336941,
+          "endMs": 337048,
+          "role": "devoutman297"
+        },
+        {
+          "text": "pearl",
+          "startMs": 337061,
+          "endMs": 337562,
+          "role": "devoutman297"
+        },
+        {
+          "text": "It",
+          "startMs": 338475,
+          "endMs": 338607,
+          "role": "devoutman297"
+        },
+        {
+          "text": "is",
+          "startMs": 338620,
+          "endMs": 338726,
+          "role": "devoutman297"
+        },
+        {
+          "text": "that",
+          "startMs": 338739,
+          "endMs": 338871,
+          "role": "devoutman297"
+        },
+        {
+          "text": "we",
+          "startMs": 338884,
+          "endMs": 338963,
+          "role": "devoutman297"
+        },
+        {
+          "text": "helped",
+          "startMs": 338976,
+          "endMs": 339280,
+          "role": "devoutman297"
+        },
+        {
+          "text": "a",
+          "startMs": 339293,
+          "endMs": 339346,
+          "role": "devoutman297"
+        },
+        {
+          "text": "friend",
+          "startMs": 339359,
+          "endMs": 339715,
+          "role": "devoutman297"
+        },
+        {
+          "text": "when",
+          "startMs": 339728,
+          "endMs": 339887,
+          "role": "devoutman297"
+        },
+        {
+          "text": "we",
+          "startMs": 339900,
+          "endMs": 340006,
+          "role": "devoutman297"
+        },
+        {
+          "text": "had",
+          "startMs": 340019,
+          "endMs": 340230,
+          "role": "devoutman297"
+        },
+        {
+          "text": "little",
+          "startMs": 340243,
+          "endMs": 340587,
+          "role": "devoutman297"
+        },
+        {
+          "text": "and",
+          "startMs": 340758,
+          "endMs": 340836,
+          "role": "devoutman297"
+        },
+        {
+          "text": "that",
+          "startMs": 340851,
+          "endMs": 341009,
+          "role": "devoutman297"
+        },
+        {
+          "text": "we",
+          "startMs": 341022,
+          "endMs": 341127,
+          "role": "devoutman297"
+        },
+        {
+          "text": "were",
+          "startMs": 341140,
+          "endMs": 341233,
+          "role": "devoutman297"
+        },
+        {
+          "text": "ready",
+          "startMs": 341246,
+          "endMs": 341470,
+          "role": "devoutman297"
+        },
+        {
+          "text": "to",
+          "startMs": 341483,
+          "endMs": 341590,
+          "role": "devoutman297"
+        },
+        {
+          "text": "share",
+          "startMs": 341603,
+          "endMs": 341879,
+          "role": "devoutman297"
+        },
+        {
+          "text": "when",
+          "startMs": 341892,
+          "endMs": 342104,
+          "role": "devoutman297"
+        },
+        {
+          "text": "we",
+          "startMs": 342117,
+          "endMs": 342222,
+          "role": "devoutman297"
+        },
+        {
+          "text": "had",
+          "startMs": 342235,
+          "endMs": 342460,
+          "role": "devoutman297"
+        },
+        {
+          "text": "more",
+          "startMs": 342473,
+          "endMs": 342921,
+          "role": "devoutman297"
+        }
+      ]
+    },
+    {
+      "text": "The cracked trencher was gone. The smelly fish was gone. The pearl had become bread, cotton, and peace. In the small house the lamps burned quietly, and the family slept, glad of a day that had begun with worry and ended with wonder.",
+      "startChar": 4207,
+      "endChar": 4440,
+      "startMs": 343950,
+      "endMs": 361171,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 343950,
+          "endMs": 344095,
+          "role": "narrator"
+        },
+        {
+          "text": "cracked",
+          "startMs": 344108,
+          "endMs": 344530,
+          "role": "narrator"
+        },
+        {
+          "text": "trencher",
+          "startMs": 344543,
+          "endMs": 344991,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 345004,
+          "endMs": 345189,
+          "role": "narrator"
+        },
+        {
+          "text": "gone",
+          "startMs": 345202,
+          "endMs": 345676,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 346601,
+          "endMs": 346732,
+          "role": "narrator"
+        },
+        {
+          "text": "smelly",
+          "startMs": 346745,
+          "endMs": 347180,
+          "role": "narrator"
+        },
+        {
+          "text": "fish",
+          "startMs": 347194,
+          "endMs": 347523,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 347536,
+          "endMs": 347708,
+          "role": "narrator"
+        },
+        {
+          "text": "gone",
+          "startMs": 347721,
+          "endMs": 348181,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 349090,
+          "endMs": 349235,
+          "role": "narrator"
+        },
+        {
+          "text": "pearl",
+          "startMs": 349249,
+          "endMs": 349591,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 349605,
+          "endMs": 349762,
+          "role": "narrator"
+        },
+        {
+          "text": "become",
+          "startMs": 349776,
+          "endMs": 350092,
+          "role": "narrator"
+        },
+        {
+          "text": "bread",
+          "startMs": 350106,
+          "endMs": 350513,
+          "role": "narrator"
+        },
+        {
+          "text": "cotton",
+          "startMs": 350777,
+          "endMs": 351304,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 351475,
+          "endMs": 351633,
+          "role": "narrator"
+        },
+        {
+          "text": "peace",
+          "startMs": 351646,
+          "endMs": 352252,
+          "role": "narrator"
+        },
+        {
+          "text": "In",
+          "startMs": 353161,
+          "endMs": 353319,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 353332,
+          "endMs": 353452,
+          "role": "narrator"
+        },
+        {
+          "text": "small",
+          "startMs": 353465,
+          "endMs": 353846,
+          "role": "narrator"
+        },
+        {
+          "text": "house",
+          "startMs": 353860,
+          "endMs": 354202,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 354215,
+          "endMs": 354334,
+          "role": "narrator"
+        },
+        {
+          "text": "lamps",
+          "startMs": 354347,
+          "endMs": 354729,
+          "role": "narrator"
+        },
+        {
+          "text": "burned",
+          "startMs": 354742,
+          "endMs": 355085,
+          "role": "narrator"
+        },
+        {
+          "text": "quietly",
+          "startMs": 355098,
+          "endMs": 355730,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 356060,
+          "endMs": 356178,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 356191,
+          "endMs": 356297,
+          "role": "narrator"
+        },
+        {
+          "text": "family",
+          "startMs": 356310,
+          "endMs": 356798,
+          "role": "narrator"
+        },
+        {
+          "text": "slept",
+          "startMs": 356811,
+          "endMs": 357324,
+          "role": "narrator"
+        },
+        {
+          "text": "glad",
+          "startMs": 357667,
+          "endMs": 357996,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 358009,
+          "endMs": 358115,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 358128,
+          "endMs": 358207,
+          "role": "narrator"
+        },
+        {
+          "text": "day",
+          "startMs": 358220,
+          "endMs": 358497,
+          "role": "narrator"
+        },
+        {
+          "text": "that",
+          "startMs": 358510,
+          "endMs": 358694,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 358708,
+          "endMs": 358852,
+          "role": "narrator"
+        },
+        {
+          "text": "begun",
+          "startMs": 358866,
+          "endMs": 359248,
+          "role": "narrator"
+        },
+        {
+          "text": "with",
+          "startMs": 359261,
+          "endMs": 359419,
+          "role": "narrator"
+        },
+        {
+          "text": "worry",
+          "startMs": 359432,
+          "endMs": 359827,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 359840,
+          "endMs": 359998,
+          "role": "narrator"
+        },
+        {
+          "text": "ended",
+          "startMs": 360011,
+          "endMs": 360420,
+          "role": "narrator"
+        },
+        {
+          "text": "with",
+          "startMs": 360433,
+          "endMs": 360578,
+          "role": "narrator"
+        },
+        {
+          "text": "wonder",
+          "startMs": 360591,
+          "endMs": 361171,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "Before sleep, the youngest child asked to hear the market part again: the fish that nobody wanted, the swap, the smell, and the sudden shine. The father told it softly, and the child laughed at the smell and grew quiet at the pearl. “Tomorrow,” the child said, “if I see something ugly, I will look twice.” “Look twice,” said the father, “and be kind the first time. That is the better half of the story.” Then the lamp was turned low, and the house rested.",
+      "startChar": 4441,
+      "endChar": 4890,
+      "startMs": 362212,
+      "endMs": 398913,
+      "words": [
+        {
+          "text": "Before",
+          "startMs": 362212,
+          "endMs": 362608,
+          "role": "narrator"
+        },
+        {
+          "text": "sleep",
+          "startMs": 362621,
+          "endMs": 363082,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 363240,
+          "endMs": 363346,
+          "role": "narrator"
+        },
+        {
+          "text": "youngest",
+          "startMs": 363359,
+          "endMs": 363872,
+          "role": "narrator"
+        },
+        {
+          "text": "child",
+          "startMs": 363885,
+          "endMs": 364268,
+          "role": "narrator"
+        },
+        {
+          "text": "asked",
+          "startMs": 364281,
+          "endMs": 364662,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 364676,
+          "endMs": 364769,
+          "role": "narrator"
+        },
+        {
+          "text": "hear",
+          "startMs": 364782,
+          "endMs": 364979,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 364992,
+          "endMs": 365085,
+          "role": "narrator"
+        },
+        {
+          "text": "market",
+          "startMs": 365098,
+          "endMs": 365559,
+          "role": "narrator"
+        },
+        {
+          "text": "part",
+          "startMs": 365572,
+          "endMs": 365862,
+          "role": "narrator"
+        },
+        {
+          "text": "again",
+          "startMs": 365875,
+          "endMs": 366323,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 366600,
+          "endMs": 366731,
+          "role": "narrator"
+        },
+        {
+          "text": "fish",
+          "startMs": 366744,
+          "endMs": 367035,
+          "role": "narrator"
+        },
+        {
+          "text": "that",
+          "startMs": 367048,
+          "endMs": 367219,
+          "role": "narrator"
+        },
+        {
+          "text": "nobody",
+          "startMs": 367232,
+          "endMs": 367707,
+          "role": "narrator"
+        },
+        {
+          "text": "wanted",
+          "startMs": 367720,
+          "endMs": 368207,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 368431,
+          "endMs": 368537,
+          "role": "narrator"
+        },
+        {
+          "text": "swap",
+          "startMs": 368550,
+          "endMs": 369011,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 369196,
+          "endMs": 369327,
+          "role": "narrator"
+        },
+        {
+          "text": "smell",
+          "startMs": 369341,
+          "endMs": 369867,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 370131,
+          "endMs": 370249,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 370263,
+          "endMs": 370368,
+          "role": "narrator"
+        },
+        {
+          "text": "sudden",
+          "startMs": 370381,
+          "endMs": 370790,
+          "role": "narrator"
+        },
+        {
+          "text": "shine",
+          "startMs": 370803,
+          "endMs": 371316,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 372229,
+          "endMs": 372374,
+          "role": "narrator"
+        },
+        {
+          "text": "father",
+          "startMs": 372387,
+          "endMs": 372821,
+          "role": "narrator"
+        },
+        {
+          "text": "told",
+          "startMs": 372834,
+          "endMs": 373151,
+          "role": "narrator"
+        },
+        {
+          "text": "it",
+          "startMs": 373164,
+          "endMs": 373296,
+          "role": "narrator"
+        },
+        {
+          "text": "softly",
+          "startMs": 373309,
+          "endMs": 373902,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 374204,
+          "endMs": 374323,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 374336,
+          "endMs": 374442,
+          "role": "narrator"
+        },
+        {
+          "text": "child",
+          "startMs": 374455,
+          "endMs": 374850,
+          "role": "narrator"
+        },
+        {
+          "text": "laughed",
+          "startMs": 374863,
+          "endMs": 375246,
+          "role": "narrator"
+        },
+        {
+          "text": "at",
+          "startMs": 375259,
+          "endMs": 375338,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 375351,
+          "endMs": 375456,
+          "role": "narrator"
+        },
+        {
+          "text": "smell",
+          "startMs": 375470,
+          "endMs": 375918,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 375931,
+          "endMs": 376050,
+          "role": "narrator"
+        },
+        {
+          "text": "grew",
+          "startMs": 376063,
+          "endMs": 376339,
+          "role": "narrator"
+        },
+        {
+          "text": "quiet",
+          "startMs": 376352,
+          "endMs": 376840,
+          "role": "narrator"
+        },
+        {
+          "text": "at",
+          "startMs": 376853,
+          "endMs": 376932,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 376945,
+          "endMs": 377037,
+          "role": "narrator"
+        },
+        {
+          "text": "pearl",
+          "startMs": 377051,
+          "endMs": 377552,
+          "role": "narrator"
+        },
+        {
+          "text": "Tomorrow",
+          "startMs": 378579,
+          "endMs": 379219,
+          "role": "child"
+        },
+        {
+          "text": "the",
+          "startMs": 380473,
+          "endMs": 380620,
+          "role": "narrator"
+        },
+        {
+          "text": "child",
+          "startMs": 380633,
+          "endMs": 381084,
+          "role": "narrator"
+        },
+        {
+          "text": "said",
+          "startMs": 381099,
+          "endMs": 381550,
+          "role": "narrator"
+        },
+        {
+          "text": "if",
+          "startMs": 382583,
+          "endMs": 382782,
+          "role": "child"
+        },
+        {
+          "text": "I",
+          "startMs": 382795,
+          "endMs": 382887,
+          "role": "child"
+        },
+        {
+          "text": "see",
+          "startMs": 382900,
+          "endMs": 383165,
+          "role": "child"
+        },
+        {
+          "text": "something",
+          "startMs": 383178,
+          "endMs": 383589,
+          "role": "child"
+        },
+        {
+          "text": "ugly",
+          "startMs": 383602,
+          "endMs": 383973,
+          "role": "child"
+        },
+        {
+          "text": "I",
+          "startMs": 384184,
+          "endMs": 384250,
+          "role": "child"
+        },
+        {
+          "text": "will",
+          "startMs": 384263,
+          "endMs": 384435,
+          "role": "child"
+        },
+        {
+          "text": "look",
+          "startMs": 384449,
+          "endMs": 384687,
+          "role": "child"
+        },
+        {
+          "text": "twice",
+          "startMs": 384700,
+          "endMs": 385297,
+          "role": "child"
+        },
+        {
+          "text": "Look",
+          "startMs": 386325,
+          "endMs": 386591,
+          "role": "devoutman297"
+        },
+        {
+          "text": "twice",
+          "startMs": 386604,
+          "endMs": 387164,
+          "role": "devoutman297"
+        },
+        {
+          "text": "said",
+          "startMs": 388219,
+          "endMs": 388498,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 388512,
+          "endMs": 388605,
+          "role": "narrator"
+        },
+        {
+          "text": "father",
+          "startMs": 388619,
+          "endMs": 389178,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 390208,
+          "endMs": 390341,
+          "role": "devoutman297"
+        },
+        {
+          "text": "be",
+          "startMs": 390354,
+          "endMs": 390472,
+          "role": "devoutman297"
+        },
+        {
+          "text": "kind",
+          "startMs": 390486,
+          "endMs": 390816,
+          "role": "devoutman297"
+        },
+        {
+          "text": "the",
+          "startMs": 390830,
+          "endMs": 390895,
+          "role": "devoutman297"
+        },
+        {
+          "text": "first",
+          "startMs": 390909,
+          "endMs": 391292,
+          "role": "devoutman297"
+        },
+        {
+          "text": "time",
+          "startMs": 391305,
+          "endMs": 391820,
+          "role": "devoutman297"
+        },
+        {
+          "text": "That",
+          "startMs": 392735,
+          "endMs": 392973,
+          "role": "devoutman297"
+        },
+        {
+          "text": "is",
+          "startMs": 392986,
+          "endMs": 393078,
+          "role": "devoutman297"
+        },
+        {
+          "text": "the",
+          "startMs": 393091,
+          "endMs": 393211,
+          "role": "devoutman297"
+        },
+        {
+          "text": "better",
+          "startMs": 393224,
+          "endMs": 393488,
+          "role": "devoutman297"
+        },
+        {
+          "text": "half",
+          "startMs": 393501,
+          "endMs": 393857,
+          "role": "devoutman297"
+        },
+        {
+          "text": "of",
+          "startMs": 393871,
+          "endMs": 393950,
+          "role": "devoutman297"
+        },
+        {
+          "text": "the",
+          "startMs": 393964,
+          "endMs": 394069,
+          "role": "devoutman297"
+        },
+        {
+          "text": "story",
+          "startMs": 394082,
+          "endMs": 394558,
+          "role": "devoutman297"
+        },
+        {
+          "text": "Then",
+          "startMs": 395607,
+          "endMs": 395819,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 395832,
+          "endMs": 395937,
+          "role": "narrator"
+        },
+        {
+          "text": "lamp",
+          "startMs": 395950,
+          "endMs": 396321,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 396334,
+          "endMs": 396493,
+          "role": "narrator"
+        },
+        {
+          "text": "turned",
+          "startMs": 396506,
+          "endMs": 396876,
+          "role": "narrator"
+        },
+        {
+          "text": "low",
+          "startMs": 396889,
+          "endMs": 397339,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 397657,
+          "endMs": 397802,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 397816,
+          "endMs": 397894,
+          "role": "narrator"
+        },
+        {
+          "text": "house",
+          "startMs": 397908,
+          "endMs": 398291,
+          "role": "narrator"
+        },
+        {
+          "text": "rested",
+          "startMs": 398304,
+          "endMs": 398913,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "In the morning the windows were opened wide, and the last of the fish smell went out into the street. The pearl was gone to the jeweller, but the wonder stayed. The family spun their cotton, ate their bread, and kept the story like a small lamp: useful, bright, and easy to share.",
+      "startChar": 4891,
+      "endChar": 5171,
+      "startMs": 399948,
+      "endMs": 418656,
+      "words": [
+        {
+          "text": "In",
+          "startMs": 399948,
+          "endMs": 400119,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 400132,
+          "endMs": 400224,
+          "role": "narrator"
+        },
+        {
+          "text": "morning",
+          "startMs": 400238,
+          "endMs": 400594,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 400607,
+          "endMs": 400686,
+          "role": "narrator"
+        },
+        {
+          "text": "windows",
+          "startMs": 400699,
+          "endMs": 401213,
+          "role": "narrator"
+        },
+        {
+          "text": "were",
+          "startMs": 401226,
+          "endMs": 401358,
+          "role": "narrator"
+        },
+        {
+          "text": "opened",
+          "startMs": 401371,
+          "endMs": 401792,
+          "role": "narrator"
+        },
+        {
+          "text": "wide",
+          "startMs": 401805,
+          "endMs": 402214,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 402504,
+          "endMs": 402635,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 402649,
+          "endMs": 402754,
+          "role": "narrator"
+        },
+        {
+          "text": "last",
+          "startMs": 402767,
+          "endMs": 403163,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 403176,
+          "endMs": 403268,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 403281,
+          "endMs": 403386,
+          "role": "narrator"
+        },
+        {
+          "text": "fish",
+          "startMs": 403400,
+          "endMs": 403728,
+          "role": "narrator"
+        },
+        {
+          "text": "smell",
+          "startMs": 403742,
+          "endMs": 404203,
+          "role": "narrator"
+        },
+        {
+          "text": "went",
+          "startMs": 404216,
+          "endMs": 404493,
+          "role": "narrator"
+        },
+        {
+          "text": "out",
+          "startMs": 404506,
+          "endMs": 404716,
+          "role": "narrator"
+        },
+        {
+          "text": "into",
+          "startMs": 404729,
+          "endMs": 404980,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 404994,
+          "endMs": 405112,
+          "role": "narrator"
+        },
+        {
+          "text": "street",
+          "startMs": 405125,
+          "endMs": 405665,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 406590,
+          "endMs": 406735,
+          "role": "narrator"
+        },
+        {
+          "text": "pearl",
+          "startMs": 406748,
+          "endMs": 407090,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 407104,
+          "endMs": 407275,
+          "role": "narrator"
+        },
+        {
+          "text": "gone",
+          "startMs": 407288,
+          "endMs": 407499,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 407512,
+          "endMs": 407605,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 407618,
+          "endMs": 407723,
+          "role": "narrator"
+        },
+        {
+          "text": "jeweller",
+          "startMs": 407736,
+          "endMs": 408223,
+          "role": "narrator"
+        },
+        {
+          "text": "but",
+          "startMs": 408487,
+          "endMs": 408645,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 408658,
+          "endMs": 408750,
+          "role": "narrator"
+        },
+        {
+          "text": "wonder",
+          "startMs": 408763,
+          "endMs": 409158,
+          "role": "narrator"
+        },
+        {
+          "text": "stayed",
+          "startMs": 409171,
+          "endMs": 409725,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 410647,
+          "endMs": 410792,
+          "role": "narrator"
+        },
+        {
+          "text": "family",
+          "startMs": 410805,
+          "endMs": 411280,
+          "role": "narrator"
+        },
+        {
+          "text": "spun",
+          "startMs": 411293,
+          "endMs": 411622,
+          "role": "narrator"
+        },
+        {
+          "text": "their",
+          "startMs": 411635,
+          "endMs": 411766,
+          "role": "narrator"
+        },
+        {
+          "text": "cotton",
+          "startMs": 411780,
+          "endMs": 412320,
+          "role": "narrator"
+        },
+        {
+          "text": "ate",
+          "startMs": 412491,
+          "endMs": 412688,
+          "role": "narrator"
+        },
+        {
+          "text": "their",
+          "startMs": 412702,
+          "endMs": 412833,
+          "role": "narrator"
+        },
+        {
+          "text": "bread",
+          "startMs": 412846,
+          "endMs": 413255,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 413518,
+          "endMs": 413676,
+          "role": "narrator"
+        },
+        {
+          "text": "kept",
+          "startMs": 413689,
+          "endMs": 413980,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 413993,
+          "endMs": 414085,
+          "role": "narrator"
+        },
+        {
+          "text": "story",
+          "startMs": 414098,
+          "endMs": 414519,
+          "role": "narrator"
+        },
+        {
+          "text": "like",
+          "startMs": 414533,
+          "endMs": 414757,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 414770,
+          "endMs": 414849,
+          "role": "narrator"
+        },
+        {
+          "text": "small",
+          "startMs": 414863,
+          "endMs": 415244,
+          "role": "narrator"
+        },
+        {
+          "text": "lamp",
+          "startMs": 415257,
+          "endMs": 415653,
+          "role": "narrator"
+        },
+        {
+          "text": "useful",
+          "startMs": 415903,
+          "endMs": 416496,
+          "role": "narrator"
+        },
+        {
+          "text": "bright",
+          "startMs": 416772,
+          "endMs": 417246,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 417523,
+          "endMs": 417655,
+          "role": "narrator"
+        },
+        {
+          "text": "easy",
+          "startMs": 417668,
+          "endMs": 417997,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 418010,
+          "endMs": 418129,
+          "role": "narrator"
+        },
+        {
+          "text": "share",
+          "startMs": 418142,
+          "endMs": 418656,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "An unwanted fish can hide a pearl. Keep the wonder like a small lamp, useful, bright, and easy to share.",
+      "startChar": 5172,
+      "endChar": 5276,
+      "startMs": 419680,
+      "endMs": 427739,
+      "words": [
+        {
+          "text": "An",
+          "startMs": 419680,
+          "endMs": 419858,
+          "role": "moral"
+        },
+        {
+          "text": "unwanted",
+          "startMs": 419873,
+          "endMs": 420447,
+          "role": "moral"
+        },
+        {
+          "text": "fish",
+          "startMs": 420462,
+          "endMs": 420786,
+          "role": "moral"
+        },
+        {
+          "text": "can",
+          "startMs": 420801,
+          "endMs": 420963,
+          "role": "moral"
+        },
+        {
+          "text": "hide",
+          "startMs": 420977,
+          "endMs": 421287,
+          "role": "moral"
+        },
+        {
+          "text": "a",
+          "startMs": 421302,
+          "endMs": 421375,
+          "role": "moral"
+        },
+        {
+          "text": "pearl",
+          "startMs": 421390,
+          "endMs": 421922,
+          "role": "moral"
+        },
+        {
+          "text": "Keep",
+          "startMs": 422947,
+          "endMs": 423242,
+          "role": "moral"
+        },
+        {
+          "text": "the",
+          "startMs": 423257,
+          "endMs": 423345,
+          "role": "moral"
+        },
+        {
+          "text": "wonder",
+          "startMs": 423360,
+          "endMs": 423729,
+          "role": "moral"
+        },
+        {
+          "text": "like",
+          "startMs": 423743,
+          "endMs": 423994,
+          "role": "moral"
+        },
+        {
+          "text": "a",
+          "startMs": 424009,
+          "endMs": 424068,
+          "role": "moral"
+        },
+        {
+          "text": "small",
+          "startMs": 424083,
+          "endMs": 424510,
+          "role": "moral"
+        },
+        {
+          "text": "lamp",
+          "startMs": 424525,
+          "endMs": 424908,
+          "role": "moral"
+        },
+        {
+          "text": "useful",
+          "startMs": 425129,
+          "endMs": 425660,
+          "role": "moral"
+        },
+        {
+          "text": "bright",
+          "startMs": 425939,
+          "endMs": 426367,
+          "role": "moral"
+        },
+        {
+          "text": "and",
+          "startMs": 426633,
+          "endMs": 426765,
+          "role": "moral"
+        },
+        {
+          "text": "easy",
+          "startMs": 426780,
+          "endMs": 427075,
+          "role": "moral"
+        },
+        {
+          "text": "to",
+          "startMs": 427090,
+          "endMs": 427207,
+          "role": "moral"
+        },
+        {
+          "text": "share",
+          "startMs": 427222,
+          "endMs": 427739,
+          "role": "moral"
+        }
+      ]
+    }
+  ]
+}

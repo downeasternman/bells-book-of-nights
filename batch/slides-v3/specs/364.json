@@ -1,0 +1,106 @@
+{
+  "image": 364,
+  "title": "The Rukh and the Falling Rock",
+  "age": "6+",
+  "burton": "364-v05-rukh-flies-ship-like-vast.png",
+  "characters": {
+    "abd": "Abd al-Rahman: a West African traveller with dark brown skin, a short black beard, a white turban, and a long blue-and-white robe.",
+    "captain": "The ship's captain: a big black moustache, a red headscarf, and a blue vest.",
+    "sailors": "Sailors and merchants in bright purple, green, yellow, and blue tunics and headscarves.",
+    "listeners": "Townsfolk and children at home in colourful robes and headscarves.",
+    "rukh": "The Rukh: a gigantic blocky grey eagle-like bird with huge spread wings, a yellow hooked beak, and yellow talons.",
+    "rock": "The rock: a huge round grey boulder.",
+    "egg": "The Rukh egg: a gigantic smooth white egg, as long as a hall, like a white dome.",
+    "chick": "The Rukh chick: a gigantic fluffy grey baby bird with big blinking eyes and soft half-grown feathers.",
+    "quill": "The quill: one gigantic grey wing-feather, taller than a man, with a hollow quill end."
+  },
+  "places": {
+    "home": "A courtyard at home in warm lamplight, with a long wooden table.",
+    "sea": "The bright blue China sea with a wooden sailing ship with cream sails, and a large green island ahead.",
+    "island": "A green island with tall trees and a stream of fresh water.",
+    "ship": "The deck of the wooden sailing ship at sea: cream sails, ropes, water casks, and a bright sky.",
+    "sea_wide": "The open blue sea behind the speeding sailing ship, with white waves."
+  },
+  "slides": [
+    {
+      "slide": 1,
+      "paragraph": 1,
+      "camera": "Medium shot.",
+      "place": "home",
+      "cast": ["abd", "quill", "listeners"],
+      "state": "",
+      "moment": "Abd al-Rahman holds up the gigantic feather, taller than he is. Townsfolk and children crowd around, gasping.",
+      "caption": "A feather from a young Rukh!"
+    },
+    {
+      "slide": 2,
+      "paragraph": 3,
+      "camera": "Wide shot.",
+      "place": "sea",
+      "cast": ["sailors"],
+      "state": "",
+      "moment": "The ship sails toward the big green island with its sails full, and a lookout points from the mast.",
+      "caption": "An island ahead!"
+    },
+    {
+      "slide": 3,
+      "paragraph": 5,
+      "camera": "Wide shot.",
+      "place": "island",
+      "cast": ["abd", "sailors", "egg"],
+      "state": "",
+      "moment": "The sailors stand tiny beside a gigantic white egg like a dome among the trees, staring up at it with their mouths open.",
+      "caption": "It was an egg!"
+    },
+    {
+      "slide": 4,
+      "paragraph": 8,
+      "camera": "Medium-wide shot.",
+      "place": "island",
+      "cast": ["chick", "egg", "sailors", "quill", "abd"],
+      "state": "The egg is cracked open.",
+      "moment": "The huge fluffy chick blinks out of the cracked egg. Excited sailors carry the gigantic feather away, while Abd al-Rahman looks back at the chick, worried.",
+      "caption": "Let us leave the rest."
+    },
+    {
+      "slide": 5,
+      "paragraph": 10,
+      "camera": "Wide shot.",
+      "place": "sea_wide",
+      "cast": ["rukh", "rock", "sailors"],
+      "state": "",
+      "moment": "The gigantic Rukh flies after the ship holding a huge boulder in its talons. Its shadow spreads across the water, and the sailors point back in alarm.",
+      "caption": "The Rukh is coming!"
+    },
+    {
+      "slide": 6,
+      "paragraph": 12,
+      "camera": "Wide shot.",
+      "place": "sea_wide",
+      "cast": ["rock", "rukh", "sailors", "captain"],
+      "state": "",
+      "moment": "The boulder crashes into the sea just behind the ship with a huge splash, missing it. The ship races ahead and the sailors cling to the ropes.",
+      "caption": "The rock missed!"
+    },
+    {
+      "slide": 7,
+      "paragraph": 14,
+      "camera": "Medium shot.",
+      "place": "ship",
+      "cast": ["captain", "abd", "sailors"],
+      "state": "",
+      "moment": "The captain laughs a shaky laugh and Abd al-Rahman lets out a long breath. A sailor picks up rolling cups and another coils a rope.",
+      "caption": "A fast ship and a fair wind."
+    },
+    {
+      "slide": 8,
+      "paragraph": 17,
+      "camera": "Medium shot.",
+      "place": "home",
+      "cast": ["abd", "quill", "listeners"],
+      "state": "It is night.",
+      "moment": "The gigantic feather lies across the table in the lamplight. Abd al-Rahman wishes the sleepy children good night, and one child touches the quill gently.",
+      "caption": "Wonders should be watched with care."
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "image": 245,
+  "title": "The Empty City of Gold",
+  "age": "5+",
+  "burton": "245-v04-abdullah-bin-abi-kilabah-enters.png",
+  "characters": {
+    "abdullah": "Abdullah: a wide-brimmed tan hat, a friendly smile, a tan tunic, a brown backpack and water skin, and brown boots.",
+    "dromedary": "Abdullah's dromedary: a tan one-humped camel with a calm face.",
+    "shepherd": "The shepherd: a long white beard, a brown cloak, and a few sheep."
+  },
+  "places": {
+    "desert": "The dry desert of Al-Yaman: wide sand dunes, rocks, and faded hoofprints.",
+    "far_city": "The desert at late afternoon with golden walls, domes, and palaces rising far ahead.",
+    "gates": "Two enormous castle gates inlaid with sparkling white, red, yellow, and green jewels.",
+    "pavilion": "Inside a golden pavilion: a floor strewn with big pearls and little brown balls of musk, and a golden lamp on a silver chain.",
+    "city": "The empty golden city seen from a balcony: streets of gold and silver bricks, gold domes, fruit trees and palms, and clear rivers under the buildings.",
+    "campfire": "A small campfire in the desert at evening."
+  },
+  "slides": [
+    {
+      "slide": 1,
+      "paragraph": 1,
+      "camera": "Wide shot.",
+      "place": "desert",
+      "cast": ["abdullah", "dromedary"],
+      "state": "",
+      "moment": "Abdullah rides his dromedary into the desert, shading his eyes with his hand and calling for his lost camel.",
+      "caption": "Abdullah looks for his lost camel."
+    },
+    {
+      "slide": 2,
+      "paragraph": 2,
+      "camera": "Medium shot.",
+      "place": "desert",
+      "cast": ["abdullah", "dromedary", "shepherd"],
+      "state": "",
+      "moment": "Abdullah asks the shepherd about his camel. The shepherd shakes his head while his sheep look on.",
+      "caption": "Have you seen a pale camel?"
+    },
+    {
+      "slide": 3,
+      "paragraph": 3,
+      "camera": "Wide shot from behind Abdullah.",
+      "place": "far_city",
+      "cast": ["abdullah", "dromedary"],
+      "state": "",
+      "moment": "Abdullah points in amazement at golden walls and palaces rising far ahead in the desert.",
+      "caption": "A city in the middle of the desert!"
+    },
+    {
+      "slide": 4,
+      "paragraph": 6,
+      "camera": "Low angle looking up.",
+      "place": "gates",
+      "cast": ["abdullah"],
+      "state": "",
+      "moment": "Tiny Abdullah stands before the giant jewelled gates and shades his eyes from the sparkle.",
+      "caption": "Gates covered in jewels."
+    },
+    {
+      "slide": 5,
+      "paragraph": 8,
+      "camera": "Medium shot.",
+      "place": "pavilion",
+      "cast": ["abdullah"],
+      "state": "",
+      "moment": "Abdullah tiptoes across a floor covered in big pearls. The pearls roll under his boots, and he wobbles with his arms out.",
+      "caption": "A floor of pearls!"
+    },
+    {
+      "slide": 6,
+      "paragraph": 9,
+      "camera": "Wide shot from a balcony.",
+      "place": "city",
+      "cast": ["abdullah"],
+      "state": "",
+      "moment": "Abdullah leans on a balcony and gazes down at the shining gold-and-silver streets, the palms, and the clear rivers. Not one person is in sight.",
+      "caption": "One brick of gold, one brick of silver."
+    },
+    {
+      "slide": 7,
+      "paragraph": 16,
+      "camera": "Medium shot.",
+      "place": "campfire",
+      "cast": ["abdullah", "shepherd", "dromedary"],
+      "state": "It is evening.",
+      "moment": "By the campfire Abdullah shows the shepherd one shining pearl. The shepherd turns it in the firelight, amazed.",
+      "caption": "The desert keeps many secrets."
+    }
+  ]
+}

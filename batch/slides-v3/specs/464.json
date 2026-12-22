@@ -1,0 +1,138 @@
+{
+  "image": 464,
+  "title": "The Brass Horseman Points the Way",
+  "age": "6+",
+  "burton": "464-v06-musa-rubs-brass-horsemans-hand.png",
+  "characters": {
+    "musa": "The Emir Musa bin Nusayr: a yellow face, a cream turban with a red top, a long red robe with gold trim, and yellow gloves.",
+    "talib": "Talib bin Sahl: a yellow face, a small cream turban, a grey tunic, and brown boots.",
+    "abd": "The Shaykh Abd al-Samad: an old guide with a white beard, a cream turban, and a brown robe, carrying a staff.",
+    "horseman": "The brass horseman: a life-sized shining brass statue of a rider in a brass helmet and armour on a brass horse, holding a lance with a broad bright head, standing on a stone pedestal.",
+    "soldiers": "Travellers and soldiers in silver helmets and chain mail, riding brown horses.",
+    "boy": "A boy of the company in a grey tunic and a small turban."
+  },
+  "places": {
+    "desert": "Dry desert country with pale sand, low hills, and camels.",
+    "castle": "A high castle of black stone, empty and silent, with a shining door, on the desert plain.",
+    "hill": "A high hill in green and sandy country, with a stone pedestal on top.",
+    "track": "A beaten track running between the hills, with old marker stones and a dry well.",
+    "camp": "The company's camp at night under clear stars, with tents, camels, and a small fire."
+  },
+  "slides": [
+    {
+      "slide": 1,
+      "paragraph": 1,
+      "camera": "Wide shot.",
+      "place": "desert",
+      "cast": [
+        "musa",
+        "talib",
+        "abd",
+        "soldiers"
+      ],
+      "state": "",
+      "moment": "The company sets out across the dry country with camels and horses: Musa in front, Talib carrying letters, and old Abd al-Samad with his staff.",
+      "caption": "Seeking the wonders of old roads."
+    },
+    {
+      "slide": 2,
+      "paragraph": 4,
+      "camera": "Wide shot.",
+      "place": "castle",
+      "cast": [
+        "musa",
+        "abd",
+        "talib"
+      ],
+      "state": "",
+      "moment": "The travellers see a high castle of black stone with a shining door, empty and silent. Abd al-Samad points to it with his staff.",
+      "caption": "A high castle of black stone."
+    },
+    {
+      "slide": 3,
+      "paragraph": 6,
+      "camera": "Wide shot.",
+      "place": "hill",
+      "cast": [
+        "horseman",
+        "musa",
+        "talib",
+        "abd",
+        "soldiers"
+      ],
+      "state": "",
+      "moment": "On the high hill stands the shining brass horseman, lance in hand, while the company looks up from below, shading their eyes.",
+      "caption": "On the hill stood a horseman of brass."
+    },
+    {
+      "slide": 4,
+      "paragraph": 10,
+      "camera": "Medium shot.",
+      "place": "hill",
+      "cast": [
+        "abd",
+        "musa",
+        "talib",
+        "horseman"
+      ],
+      "state": "",
+      "moment": "Abd al-Samad reads aloud the letters cut on the lance, while Musa and Talib look at the brass rider's open hand.",
+      "caption": "Rub the hand of this rider."
+    },
+    {
+      "slide": 5,
+      "paragraph": 15,
+      "camera": "Medium-wide shot.",
+      "place": "hill",
+      "cast": [
+        "musa",
+        "horseman"
+      ],
+      "state": "",
+      "moment": "Musa rubs the rider's brass hand, and the horseman begins to turn smoothly on his pedestal, with a swirl of dust around the horse's feet.",
+      "caption": "At once the horseman turned."
+    },
+    {
+      "slide": 6,
+      "paragraph": 16,
+      "camera": "Wide shot.",
+      "place": "hill",
+      "cast": [
+        "horseman",
+        "soldiers",
+        "musa"
+      ],
+      "state": "",
+      "moment": "The brass horseman has stopped, facing a new direction, his lance pointing down a long slope towards a track none of them had noticed. The company below cries out in surprise.",
+      "caption": "The lance pointed down a long slope."
+    },
+    {
+      "slide": 7,
+      "paragraph": 20,
+      "camera": "Wide shot.",
+      "place": "track",
+      "cast": [
+        "musa",
+        "abd",
+        "boy",
+        "soldiers"
+      ],
+      "state": "",
+      "moment": "The company follows the beaten track between the hills. A boy runs ahead and calls back, and the men rest at the first well while the brass still shines on the hill behind.",
+      "caption": "We are on a made road."
+    },
+    {
+      "slide": 8,
+      "paragraph": 26,
+      "camera": "Wide shot.",
+      "place": "camp",
+      "cast": [
+        "musa",
+        "abd"
+      ],
+      "state": "",
+      "moment": "Night camp under clear stars: Abd al-Samad names the stars for the younger men, and Musa looks back towards the far hill where the brass horseman keeps pointing the way.",
+      "caption": "Pointing the way, even in the dark."
+    }
+  ]
+}

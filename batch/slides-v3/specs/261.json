@@ -1,0 +1,95 @@
+{
+  "image": 261,
+  "title": "The Ape Who Brought Up Jewels",
+  "age": "5+",
+  "burton": "261-v04-plucked-ape-looses-himself-dives.png",
+  "characters": {
+    "ape": "The ape: a brown chimpanzee with a tan face, big round ears, a wide grin, and rainbow-striped shorts.",
+    "abu": "Abu Mohammed Lazybones: a sleepy young man with a plain cream turban and a plain patched brown tunic.",
+    "mother": "Abu Mohammed's mother: a brown headscarf and an orange dress.",
+    "shaykh": "Shaykh Abu al-Muzaffar: a kind old man with a long white beard, a white turban, and a green robe.",
+    "merchants": "Merchants with black beards in blue, yellow, and red turbans and bright red and pink robes.",
+    "divers": "Pearl divers in purple-and-black hooded swimsuits, one with a blue snorkel mask.",
+    "owner": "The ape owner: a grumpy man in a red vest and a brown headscarf."
+  },
+  "places": {
+    "home": "Abu Mohammed's small Bassorah home: a sleeping mat, cushions, and a doorway onto the river street.",
+    "river": "The Bassorah riverbank with a wooden sailing ship tied up and palm trees.",
+    "island_market": "A sandy island shore with palm trees and a little market stall.",
+    "ship": "The wooden ship's deck at sea: rope rigging, cream sails, and a rail.",
+    "sea": "The bright blue sea beside the ship and a rocky island with a sandstone fort and palms.",
+    "doorway": "Abu Mohammed's doorway at evening, looking out on the river with boats coming home."
+  },
+  "slides": [
+    {
+      "slide": 1,
+      "paragraph": 1,
+      "camera": "Medium shot.",
+      "place": "home",
+      "cast": ["abu", "mother"],
+      "state": "",
+      "moment": "Abu Mohammed lies sprawled on his mat, too lazy to sit up. His mother holds up five little silver coins, trying to coax him.",
+      "caption": "Five silver coins for a trip to China."
+    },
+    {
+      "slide": 2,
+      "paragraph": 2,
+      "camera": "Medium-wide shot.",
+      "place": "river",
+      "cast": ["abu", "mother", "shaykh"],
+      "state": "",
+      "moment": "Leaning on his mother, sleepy Abu Mohammed hands the five coins to the kind Shaykh beside his ship. The Shaykh smiles and promises to buy something good.",
+      "caption": "The Shaykh takes the five coins."
+    },
+    {
+      "slide": 3,
+      "paragraph": 4,
+      "camera": "Medium shot.",
+      "place": "island_market",
+      "cast": ["shaykh", "owner", "ape"],
+      "state": "The ape looks thin and sad.",
+      "moment": "The Shaykh kneels kindly beside the sad, lonely ape and pays the owner five little coins. Other apes in the background ignore him.",
+      "caption": "The Shaykh buys a lonely ape."
+    },
+    {
+      "slide": 4,
+      "paragraph": 6,
+      "camera": "Wide shot.",
+      "place": "sea",
+      "cast": ["ape", "merchants", "divers", "shaykh"],
+      "state": "",
+      "moment": "The ape leaps off the ship's rail and dives into the sea beside the pearl divers. One merchant drops his cup in surprise. The Shaykh grips the rail.",
+      "caption": "The ape dives in!"
+    },
+    {
+      "slide": 5,
+      "paragraph": 8,
+      "camera": "Medium-wide shot.",
+      "place": "sea",
+      "cast": ["ape", "divers", "merchants"],
+      "state": "",
+      "moment": "The ape bursts up out of the water grinning, holding sparkling jewels and pearls in both fists. The divers pop up around him, amazed, and the merchants cheer from the ship.",
+      "caption": "Up comes the ape with both hands full!"
+    },
+    {
+      "slide": 6,
+      "paragraph": 11,
+      "camera": "Medium shot.",
+      "place": "ship",
+      "cast": ["ape", "shaykh", "merchants"],
+      "state": "The ape is dripping wet.",
+      "moment": "On deck the dripping ape lays the jewels at the Shaykh's feet, then sits and neatly eats a sweet date the Shaykh gives him. The merchants stare.",
+      "caption": "There is much mystery in this ape."
+    },
+    {
+      "slide": 7,
+      "paragraph": 18,
+      "camera": "Medium shot.",
+      "place": "doorway",
+      "cast": ["ape", "abu", "mother"],
+      "state": "",
+      "moment": "At evening the ape sits in the doorway with Abu Mohammed and his mother, sneakily stealing a grape from her bowl as they watch the boats come home.",
+      "caption": "The profit had hands and a wet tail."
+    }
+  ]
+}

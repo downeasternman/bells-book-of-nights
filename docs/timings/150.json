@@ -1,0 +1,6402 @@
+{
+  "image": 150,
+  "voice": "multi",
+  "rate": "-5%",
+  "durationMs": 402670,
+  "speakText": "Once there was a sparrow who lived near a sheepfold at the edge of a wide field. He was small, quick, and very sure of himself. In the mornings he hopped along the fence, picked up seeds, and sang as if the whole farm belonged to him. The sheep knew him and paid him no mind. The shepherd knew him too, and sometimes left a few crumbs by the water trough. At dusk the sparrow told the other small birds that he was the cleverest creature in the fold. They listened politely and went back to their own nests. One bright day the sparrow was flitting over the fold when a shadow crossed the grass. He looked up. A great eagle dropped from the sky, seized a young lamb in its claws, and flew away over the hill. The lamb bleated, the ewes called, and the shepherd ran after the bird, waving his staff. Far off, the eagle set the lamb down on a rocky ledge and flew on. The shepherd climbed, found the lamb frightened but unhurt, and carried it home in his arms. The sparrow watched all this from a post. His heart beat fast. Then a proud thought came into his small head. If that eagle can lift a lamb, he said, surely I can do as much. I am a bird too. I have wings. I have claws. Why should I live on seeds when I might be grand? He puffed out his chest. He practised a fierce look, which on a sparrow was not very fierce at all. A hen by the fence clucked, as if to say he should think again. The sparrow ignored her. He flew in a wide circle, the way he imagined an eagle would fly, and looked down for something large enough to prove his courage. In the fold stood a fat ram with a thick fleece. The ram had been lying in the dust and the grass, and his wool was tangled and matted, almost like a felt mat. He chewed slowly and blinked in the sun. To the sparrow he looked like a mountain that could be conquered. That one will do, said the sparrow. If I can lift him, everyone will know I am as mighty as the eagle. He folded his wings and dropped. He landed on the ram’s back with a small thump. The ram stopped chewing, surprised, but he did not run. He was used to birds landing on him to pick at seeds in his wool. A lamb nearby bleated, as if asking what the fuss was about. The sparrow dug in his feet, flapped hard, and tried to rise, certain that the ram would soon be swinging through the air. His claws caught in the matted fleece. He flapped again. The wool held him. He tugged with one foot, then the other. The more he struggled, the tighter the tangle became. His wings beat the air. His tail jerked. The ram turned his head, looked at the fuss on his back, and went on chewing, as calm as a hill. The shepherd had seen the eagle, and now he saw the sparrow. He came across the fold, not with a shout of anger, but with a puzzled frown. He had watched the little bird copy a hunter many times his size, and he knew how the morning would end. Well, said the shepherd, here is a sparrow who thinks he is an eagle. He shook his head, more amused than angry. He reached out and seized the bird. His hand was large and warm. The sparrow cheeped and wriggled, but the shepherd held him gently, the way he held a lamb that had wandered. With careful fingers he untangled the tiny claws from the wool. A few tufts of fleece came away. The sparrow was rumpled and cross, but he was not hurt. The shepherd did not throw him to anyone. He carried him to the fence where his children were watching. The children leaned close. What is this? asked one. This is a bird who copied a greater bird and got stuck, said the shepherd. Look at his feet. They are made for twigs and seeds, not for carrying rams. The children laughed, not unkindly. The sparrow hid his face under his wing. One child asked if they might keep him. The shepherd shook his head. A sparrow belongs in the hedge, not in a pocket, he said. He opened his hand. For a moment the sparrow stayed there, ashamed. Then he hopped to the fence, shook his feathers straight, and looked at the ram, who was still chewing. The ram flicked an ear, as if the whole adventure had been a fly. The eagle’s shadow did not return. The lamb slept by its mother. The sparrow sat on the post and thought about size, and about pride, and about the difference between a grand idea and a sensible breakfast. A breeze moved the grass. The ram lay down in the shade. When the children went in, the shepherd left a few crumbs by the trough, as he always did. The sparrow ate them. They tasted better than any dream of being an eagle. He flew to his nest in the hedge, tucked his feet under him, and listened to the evening sounds of the fold: the sheep settling, the gate clicking, the wind in the dry grass. He did not try to lift a ram again. Sometimes he still looked at the sky when a large bird passed, but then he looked at his own small feet and remembered the wool. The next morning he sang a quieter song. The hen by the fence clucked, and this time the sparrow nodded back. The shepherd, counting his flock at dusk, saw the sparrow and nodded. The ram dozed. The fold grew quiet, and the little bird who had tried to be huge slept safely in his ordinary nest, with the crumbs of an ordinary day still sweet in his memory. A small bird is safest with small feet. Do not try to lift a ram, and do not borrow an eagle’s dream.",
+  "roles": {
+    "child": {
+      "voice": "en-GB-SoniaNeural",
+      "rate": "-5%",
+      "pitch": "+14Hz"
+    },
+    "moral": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-15%",
+      "pitch": "-30Hz"
+    },
+    "narrator": {
+      "voice": "en-GB-SoniaNeural",
+      "rate": "-5%",
+      "pitch": "+0Hz"
+    },
+    "shepherd150": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-5%",
+      "pitch": "+0Hz"
+    },
+    "sparrow150": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-5%",
+      "pitch": "+8Hz"
+    }
+  },
+  "paragraphs": [
+    {
+      "text": "Once there was a sparrow who lived near a sheepfold at the edge of a wide field. He was small, quick, and very sure of himself. In the mornings he hopped along the fence, picked up seeds, and sang as if the whole farm belonged to him. The sheep knew him and paid him no mind. The shepherd knew him too, and sometimes left a few crumbs by the water trough. At dusk the sparrow told the other small birds that he was the cleverest creature in the fold. They listened politely and went back to their own nests.",
+      "startChar": 0,
+      "endChar": 507,
+      "startMs": 102,
+      "endMs": 34849,
+      "words": [
+        {
+          "text": "Once",
+          "startMs": 102,
+          "endMs": 444,
+          "role": "narrator"
+        },
+        {
+          "text": "there",
+          "startMs": 457,
+          "endMs": 576,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 589,
+          "endMs": 747,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 760,
+          "endMs": 827,
+          "role": "narrator"
+        },
+        {
+          "text": "sparrow",
+          "startMs": 840,
+          "endMs": 1353,
+          "role": "narrator"
+        },
+        {
+          "text": "who",
+          "startMs": 1366,
+          "endMs": 1537,
+          "role": "narrator"
+        },
+        {
+          "text": "lived",
+          "startMs": 1551,
+          "endMs": 1801,
+          "role": "narrator"
+        },
+        {
+          "text": "near",
+          "startMs": 1814,
+          "endMs": 1998,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 2011,
+          "endMs": 2064,
+          "role": "narrator"
+        },
+        {
+          "text": "sheepfold",
+          "startMs": 2077,
+          "endMs": 2801,
+          "role": "narrator"
+        },
+        {
+          "text": "at",
+          "startMs": 2815,
+          "endMs": 2946,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 2959,
+          "endMs": 3078,
+          "role": "narrator"
+        },
+        {
+          "text": "edge",
+          "startMs": 3091,
+          "endMs": 3275,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 3288,
+          "endMs": 3394,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 3407,
+          "endMs": 3473,
+          "role": "narrator"
+        },
+        {
+          "text": "wide",
+          "startMs": 3486,
+          "endMs": 3907,
+          "role": "narrator"
+        },
+        {
+          "text": "field",
+          "startMs": 3920,
+          "endMs": 4434,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 5358,
+          "endMs": 5503,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 5516,
+          "endMs": 5701,
+          "role": "narrator"
+        },
+        {
+          "text": "small",
+          "startMs": 5714,
+          "endMs": 6240,
+          "role": "narrator"
+        },
+        {
+          "text": "quick",
+          "startMs": 6438,
+          "endMs": 6859,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 7161,
+          "endMs": 7306,
+          "role": "narrator"
+        },
+        {
+          "text": "very",
+          "startMs": 7320,
+          "endMs": 7689,
+          "role": "narrator"
+        },
+        {
+          "text": "sure",
+          "startMs": 7702,
+          "endMs": 8005,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 8018,
+          "endMs": 8136,
+          "role": "narrator"
+        },
+        {
+          "text": "himself",
+          "startMs": 8149,
+          "endMs": 8833,
+          "role": "narrator"
+        },
+        {
+          "text": "In",
+          "startMs": 9742,
+          "endMs": 9913,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 9927,
+          "endMs": 10019,
+          "role": "narrator"
+        },
+        {
+          "text": "mornings",
+          "startMs": 10032,
+          "endMs": 10558,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 10572,
+          "endMs": 10704,
+          "role": "narrator"
+        },
+        {
+          "text": "hopped",
+          "startMs": 10717,
+          "endMs": 11033,
+          "role": "narrator"
+        },
+        {
+          "text": "along",
+          "startMs": 11046,
+          "endMs": 11283,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 11296,
+          "endMs": 11375,
+          "role": "narrator"
+        },
+        {
+          "text": "fence",
+          "startMs": 11388,
+          "endMs": 11928,
+          "role": "narrator"
+        },
+        {
+          "text": "picked",
+          "startMs": 12072,
+          "endMs": 12376,
+          "role": "narrator"
+        },
+        {
+          "text": "up",
+          "startMs": 12389,
+          "endMs": 12534,
+          "role": "narrator"
+        },
+        {
+          "text": "seeds",
+          "startMs": 12547,
+          "endMs": 13060,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 13310,
+          "endMs": 13468,
+          "role": "narrator"
+        },
+        {
+          "text": "sang",
+          "startMs": 13481,
+          "endMs": 13824,
+          "role": "narrator"
+        },
+        {
+          "text": "as",
+          "startMs": 13837,
+          "endMs": 13930,
+          "role": "narrator"
+        },
+        {
+          "text": "if",
+          "startMs": 13943,
+          "endMs": 14087,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 14101,
+          "endMs": 14206,
+          "role": "narrator"
+        },
+        {
+          "text": "whole",
+          "startMs": 14219,
+          "endMs": 14535,
+          "role": "narrator"
+        },
+        {
+          "text": "farm",
+          "startMs": 14548,
+          "endMs": 14943,
+          "role": "narrator"
+        },
+        {
+          "text": "belonged",
+          "startMs": 14956,
+          "endMs": 15377,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 15390,
+          "endMs": 15496,
+          "role": "narrator"
+        },
+        {
+          "text": "him",
+          "startMs": 15510,
+          "endMs": 15865,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 16773,
+          "endMs": 16891,
+          "role": "narrator"
+        },
+        {
+          "text": "sheep",
+          "startMs": 16904,
+          "endMs": 17261,
+          "role": "narrator"
+        },
+        {
+          "text": "knew",
+          "startMs": 17274,
+          "endMs": 17484,
+          "role": "narrator"
+        },
+        {
+          "text": "him",
+          "startMs": 17497,
+          "endMs": 17708,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 17721,
+          "endMs": 17839,
+          "role": "narrator"
+        },
+        {
+          "text": "paid",
+          "startMs": 17853,
+          "endMs": 18155,
+          "role": "narrator"
+        },
+        {
+          "text": "him",
+          "startMs": 18168,
+          "endMs": 18326,
+          "role": "narrator"
+        },
+        {
+          "text": "no",
+          "startMs": 18339,
+          "endMs": 18550,
+          "role": "narrator"
+        },
+        {
+          "text": "mind",
+          "startMs": 18563,
+          "endMs": 19090,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 19998,
+          "endMs": 20130,
+          "role": "narrator"
+        },
+        {
+          "text": "shepherd",
+          "startMs": 20143,
+          "endMs": 20578,
+          "role": "narrator"
+        },
+        {
+          "text": "knew",
+          "startMs": 20591,
+          "endMs": 20815,
+          "role": "narrator"
+        },
+        {
+          "text": "him",
+          "startMs": 20828,
+          "endMs": 21039,
+          "role": "narrator"
+        },
+        {
+          "text": "too",
+          "startMs": 21052,
+          "endMs": 21447,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 21697,
+          "endMs": 21855,
+          "role": "narrator"
+        },
+        {
+          "text": "sometimes",
+          "startMs": 21868,
+          "endMs": 22461,
+          "role": "narrator"
+        },
+        {
+          "text": "left",
+          "startMs": 22474,
+          "endMs": 22777,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 22790,
+          "endMs": 22856,
+          "role": "narrator"
+        },
+        {
+          "text": "few",
+          "startMs": 22869,
+          "endMs": 23158,
+          "role": "narrator"
+        },
+        {
+          "text": "crumbs",
+          "startMs": 23171,
+          "endMs": 23607,
+          "role": "narrator"
+        },
+        {
+          "text": "by",
+          "startMs": 23620,
+          "endMs": 23765,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 23778,
+          "endMs": 23896,
+          "role": "narrator"
+        },
+        {
+          "text": "water",
+          "startMs": 23909,
+          "endMs": 24265,
+          "role": "narrator"
+        },
+        {
+          "text": "trough",
+          "startMs": 24278,
+          "endMs": 24778,
+          "role": "narrator"
+        },
+        {
+          "text": "At",
+          "startMs": 25700,
+          "endMs": 25910,
+          "role": "narrator"
+        },
+        {
+          "text": "dusk",
+          "startMs": 25923,
+          "endMs": 26239,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 26252,
+          "endMs": 26358,
+          "role": "narrator"
+        },
+        {
+          "text": "sparrow",
+          "startMs": 26371,
+          "endMs": 26872,
+          "role": "narrator"
+        },
+        {
+          "text": "told",
+          "startMs": 26885,
+          "endMs": 27201,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 27214,
+          "endMs": 27332,
+          "role": "narrator"
+        },
+        {
+          "text": "other",
+          "startMs": 27345,
+          "endMs": 27582,
+          "role": "narrator"
+        },
+        {
+          "text": "small",
+          "startMs": 27595,
+          "endMs": 27951,
+          "role": "narrator"
+        },
+        {
+          "text": "birds",
+          "startMs": 27964,
+          "endMs": 28398,
+          "role": "narrator"
+        },
+        {
+          "text": "that",
+          "startMs": 28411,
+          "endMs": 28583,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 28596,
+          "endMs": 28702,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 28715,
+          "endMs": 28873,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 28886,
+          "endMs": 28991,
+          "role": "narrator"
+        },
+        {
+          "text": "cleverest",
+          "startMs": 29004,
+          "endMs": 29610,
+          "role": "narrator"
+        },
+        {
+          "text": "creature",
+          "startMs": 29623,
+          "endMs": 30071,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 30084,
+          "endMs": 30203,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 30216,
+          "endMs": 30295,
+          "role": "narrator"
+        },
+        {
+          "text": "fold",
+          "startMs": 30308,
+          "endMs": 30887,
+          "role": "narrator"
+        },
+        {
+          "text": "They",
+          "startMs": 31796,
+          "endMs": 31927,
+          "role": "narrator"
+        },
+        {
+          "text": "listened",
+          "startMs": 31941,
+          "endMs": 32348,
+          "role": "narrator"
+        },
+        {
+          "text": "politely",
+          "startMs": 32362,
+          "endMs": 32901,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 32914,
+          "endMs": 33046,
+          "role": "narrator"
+        },
+        {
+          "text": "went",
+          "startMs": 33059,
+          "endMs": 33323,
+          "role": "narrator"
+        },
+        {
+          "text": "back",
+          "startMs": 33336,
+          "endMs": 33599,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 33613,
+          "endMs": 33718,
+          "role": "narrator"
+        },
+        {
+          "text": "their",
+          "startMs": 33731,
+          "endMs": 33889,
+          "role": "narrator"
+        },
+        {
+          "text": "own",
+          "startMs": 33902,
+          "endMs": 34165,
+          "role": "narrator"
+        },
+        {
+          "text": "nests",
+          "startMs": 34178,
+          "endMs": 34849,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "One bright day the sparrow was flitting over the fold when a shadow crossed the grass. He looked up. A great eagle dropped from the sky, seized a young lamb in its claws, and flew away over the hill. The lamb bleated, the ewes called, and the shepherd ran after the bird, waving his staff. Far off, the eagle set the lamb down on a rocky ledge and flew on. The shepherd climbed, found the lamb frightened but unhurt, and carried it home in his arms.",
+      "startChar": 508,
+      "endChar": 957,
+      "startMs": 35860,
+      "endMs": 67015,
+      "words": [
+        {
+          "text": "One",
+          "startMs": 35860,
+          "endMs": 36150,
+          "role": "narrator"
+        },
+        {
+          "text": "bright",
+          "startMs": 36163,
+          "endMs": 36506,
+          "role": "narrator"
+        },
+        {
+          "text": "day",
+          "startMs": 36519,
+          "endMs": 36703,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 36716,
+          "endMs": 36835,
+          "role": "narrator"
+        },
+        {
+          "text": "sparrow",
+          "startMs": 36848,
+          "endMs": 37348,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 37361,
+          "endMs": 37585,
+          "role": "narrator"
+        },
+        {
+          "text": "flitting",
+          "startMs": 37598,
+          "endMs": 38073,
+          "role": "narrator"
+        },
+        {
+          "text": "over",
+          "startMs": 38086,
+          "endMs": 38283,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 38296,
+          "endMs": 38402,
+          "role": "narrator"
+        },
+        {
+          "text": "fold",
+          "startMs": 38415,
+          "endMs": 38849,
+          "role": "narrator"
+        },
+        {
+          "text": "when",
+          "startMs": 38862,
+          "endMs": 39020,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 39033,
+          "endMs": 39086,
+          "role": "narrator"
+        },
+        {
+          "text": "shadow",
+          "startMs": 39099,
+          "endMs": 39534,
+          "role": "narrator"
+        },
+        {
+          "text": "crossed",
+          "startMs": 39547,
+          "endMs": 39916,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 39929,
+          "endMs": 40008,
+          "role": "narrator"
+        },
+        {
+          "text": "grass",
+          "startMs": 40021,
+          "endMs": 40613,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 41538,
+          "endMs": 41709,
+          "role": "narrator"
+        },
+        {
+          "text": "looked",
+          "startMs": 41722,
+          "endMs": 41985,
+          "role": "narrator"
+        },
+        {
+          "text": "up",
+          "startMs": 41998,
+          "endMs": 42327,
+          "role": "narrator"
+        },
+        {
+          "text": "A",
+          "startMs": 43236,
+          "endMs": 43355,
+          "role": "narrator"
+        },
+        {
+          "text": "great",
+          "startMs": 43368,
+          "endMs": 43736,
+          "role": "narrator"
+        },
+        {
+          "text": "eagle",
+          "startMs": 43749,
+          "endMs": 44092,
+          "role": "narrator"
+        },
+        {
+          "text": "dropped",
+          "startMs": 44106,
+          "endMs": 44395,
+          "role": "narrator"
+        },
+        {
+          "text": "from",
+          "startMs": 44408,
+          "endMs": 44579,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 44592,
+          "endMs": 44685,
+          "role": "narrator"
+        },
+        {
+          "text": "sky",
+          "startMs": 44698,
+          "endMs": 45132,
+          "role": "narrator"
+        },
+        {
+          "text": "seized",
+          "startMs": 45422,
+          "endMs": 45778,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 45791,
+          "endMs": 45843,
+          "role": "narrator"
+        },
+        {
+          "text": "young",
+          "startMs": 45857,
+          "endMs": 46146,
+          "role": "narrator"
+        },
+        {
+          "text": "lamb",
+          "startMs": 46159,
+          "endMs": 46409,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 46422,
+          "endMs": 46515,
+          "role": "narrator"
+        },
+        {
+          "text": "its",
+          "startMs": 46528,
+          "endMs": 46672,
+          "role": "narrator"
+        },
+        {
+          "text": "claws",
+          "startMs": 46686,
+          "endMs": 47187,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 47410,
+          "endMs": 47568,
+          "role": "narrator"
+        },
+        {
+          "text": "flew",
+          "startMs": 47581,
+          "endMs": 47884,
+          "role": "narrator"
+        },
+        {
+          "text": "away",
+          "startMs": 47897,
+          "endMs": 48201,
+          "role": "narrator"
+        },
+        {
+          "text": "over",
+          "startMs": 48214,
+          "endMs": 48464,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 48477,
+          "endMs": 48556,
+          "role": "narrator"
+        },
+        {
+          "text": "hill",
+          "startMs": 48569,
+          "endMs": 49003,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 49912,
+          "endMs": 50057,
+          "role": "narrator"
+        },
+        {
+          "text": "lamb",
+          "startMs": 50070,
+          "endMs": 50386,
+          "role": "narrator"
+        },
+        {
+          "text": "bleated",
+          "startMs": 50399,
+          "endMs": 50939,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 51137,
+          "endMs": 51242,
+          "role": "narrator"
+        },
+        {
+          "text": "ewes",
+          "startMs": 51255,
+          "endMs": 51558,
+          "role": "narrator"
+        },
+        {
+          "text": "called",
+          "startMs": 51571,
+          "endMs": 52019,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 52255,
+          "endMs": 52400,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 52413,
+          "endMs": 52505,
+          "role": "narrator"
+        },
+        {
+          "text": "shepherd",
+          "startMs": 52519,
+          "endMs": 52941,
+          "role": "narrator"
+        },
+        {
+          "text": "ran",
+          "startMs": 52954,
+          "endMs": 53269,
+          "role": "narrator"
+        },
+        {
+          "text": "after",
+          "startMs": 53283,
+          "endMs": 53612,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 53625,
+          "endMs": 53730,
+          "role": "narrator"
+        },
+        {
+          "text": "bird",
+          "startMs": 53743,
+          "endMs": 54178,
+          "role": "narrator"
+        },
+        {
+          "text": "waving",
+          "startMs": 54363,
+          "endMs": 54784,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 54797,
+          "endMs": 54968,
+          "role": "narrator"
+        },
+        {
+          "text": "staff",
+          "startMs": 54981,
+          "endMs": 55574,
+          "role": "narrator"
+        },
+        {
+          "text": "Far",
+          "startMs": 56469,
+          "endMs": 56798,
+          "role": "narrator"
+        },
+        {
+          "text": "off",
+          "startMs": 56811,
+          "endMs": 57167,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 57338,
+          "endMs": 57457,
+          "role": "narrator"
+        },
+        {
+          "text": "eagle",
+          "startMs": 57470,
+          "endMs": 57838,
+          "role": "narrator"
+        },
+        {
+          "text": "set",
+          "startMs": 57851,
+          "endMs": 58115,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 58128,
+          "endMs": 58233,
+          "role": "narrator"
+        },
+        {
+          "text": "lamb",
+          "startMs": 58246,
+          "endMs": 58563,
+          "role": "narrator"
+        },
+        {
+          "text": "down",
+          "startMs": 58576,
+          "endMs": 58866,
+          "role": "narrator"
+        },
+        {
+          "text": "on",
+          "startMs": 58879,
+          "endMs": 58997,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 59010,
+          "endMs": 59076,
+          "role": "narrator"
+        },
+        {
+          "text": "rocky",
+          "startMs": 59089,
+          "endMs": 59431,
+          "role": "narrator"
+        },
+        {
+          "text": "ledge",
+          "startMs": 59445,
+          "endMs": 59708,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 59721,
+          "endMs": 59826,
+          "role": "narrator"
+        },
+        {
+          "text": "flew",
+          "startMs": 59839,
+          "endMs": 60130,
+          "role": "narrator"
+        },
+        {
+          "text": "on",
+          "startMs": 60143,
+          "endMs": 60511,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 61420,
+          "endMs": 61552,
+          "role": "narrator"
+        },
+        {
+          "text": "shepherd",
+          "startMs": 61565,
+          "endMs": 61999,
+          "role": "narrator"
+        },
+        {
+          "text": "climbed",
+          "startMs": 62012,
+          "endMs": 62512,
+          "role": "narrator"
+        },
+        {
+          "text": "found",
+          "startMs": 62683,
+          "endMs": 63040,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 63053,
+          "endMs": 63132,
+          "role": "narrator"
+        },
+        {
+          "text": "lamb",
+          "startMs": 63145,
+          "endMs": 63448,
+          "role": "narrator"
+        },
+        {
+          "text": "frightened",
+          "startMs": 63461,
+          "endMs": 64040,
+          "role": "narrator"
+        },
+        {
+          "text": "but",
+          "startMs": 64053,
+          "endMs": 64263,
+          "role": "narrator"
+        },
+        {
+          "text": "unhurt",
+          "startMs": 64277,
+          "endMs": 64896,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 65159,
+          "endMs": 65291,
+          "role": "narrator"
+        },
+        {
+          "text": "carried",
+          "startMs": 65304,
+          "endMs": 65685,
+          "role": "narrator"
+        },
+        {
+          "text": "it",
+          "startMs": 65699,
+          "endMs": 65818,
+          "role": "narrator"
+        },
+        {
+          "text": "home",
+          "startMs": 65831,
+          "endMs": 66134,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 66147,
+          "endMs": 66252,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 66265,
+          "endMs": 66450,
+          "role": "narrator"
+        },
+        {
+          "text": "arms",
+          "startMs": 66463,
+          "endMs": 67015,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "The sparrow watched all this from a post. His heart beat fast. Then a proud thought came into his small head.",
+      "startChar": 958,
+      "endChar": 1067,
+      "startMs": 68042,
+      "endMs": 76394,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 68042,
+          "endMs": 68175,
+          "role": "narrator"
+        },
+        {
+          "text": "sparrow",
+          "startMs": 68188,
+          "endMs": 68702,
+          "role": "narrator"
+        },
+        {
+          "text": "watched",
+          "startMs": 68715,
+          "endMs": 69098,
+          "role": "narrator"
+        },
+        {
+          "text": "all",
+          "startMs": 69111,
+          "endMs": 69335,
+          "role": "narrator"
+        },
+        {
+          "text": "this",
+          "startMs": 69348,
+          "endMs": 69638,
+          "role": "narrator"
+        },
+        {
+          "text": "from",
+          "startMs": 69651,
+          "endMs": 69822,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 69836,
+          "endMs": 69902,
+          "role": "narrator"
+        },
+        {
+          "text": "post",
+          "startMs": 69916,
+          "endMs": 70495,
+          "role": "narrator"
+        },
+        {
+          "text": "His",
+          "startMs": 71408,
+          "endMs": 71620,
+          "role": "narrator"
+        },
+        {
+          "text": "heart",
+          "startMs": 71633,
+          "endMs": 71988,
+          "role": "narrator"
+        },
+        {
+          "text": "beat",
+          "startMs": 72002,
+          "endMs": 72239,
+          "role": "narrator"
+        },
+        {
+          "text": "fast",
+          "startMs": 72252,
+          "endMs": 72873,
+          "role": "narrator"
+        },
+        {
+          "text": "Then",
+          "startMs": 73782,
+          "endMs": 73993,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 74006,
+          "endMs": 74072,
+          "role": "narrator"
+        },
+        {
+          "text": "proud",
+          "startMs": 74085,
+          "endMs": 74468,
+          "role": "narrator"
+        },
+        {
+          "text": "thought",
+          "startMs": 74481,
+          "endMs": 74824,
+          "role": "narrator"
+        },
+        {
+          "text": "came",
+          "startMs": 74837,
+          "endMs": 75114,
+          "role": "narrator"
+        },
+        {
+          "text": "into",
+          "startMs": 75128,
+          "endMs": 75364,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 75378,
+          "endMs": 75563,
+          "role": "narrator"
+        },
+        {
+          "text": "small",
+          "startMs": 75576,
+          "endMs": 75972,
+          "role": "narrator"
+        },
+        {
+          "text": "head",
+          "startMs": 75985,
+          "endMs": 76394,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "“If that eagle can lift a lamb,” he said, “surely I can do as much. I am a bird too. I have wings. I have claws. Why should I live on seeds when I might be grand?”",
+      "startChar": 1068,
+      "endChar": 1227,
+      "startMs": 77425,
+      "endMs": 92921,
+      "words": [
+        {
+          "text": "If",
+          "startMs": 77425,
+          "endMs": 77610,
+          "role": "sparrow150"
+        },
+        {
+          "text": "that",
+          "startMs": 77624,
+          "endMs": 77836,
+          "role": "sparrow150"
+        },
+        {
+          "text": "eagle",
+          "startMs": 77849,
+          "endMs": 78141,
+          "role": "sparrow150"
+        },
+        {
+          "text": "can",
+          "startMs": 78154,
+          "endMs": 78327,
+          "role": "sparrow150"
+        },
+        {
+          "text": "lift",
+          "startMs": 78340,
+          "endMs": 78618,
+          "role": "sparrow150"
+        },
+        {
+          "text": "a",
+          "startMs": 78632,
+          "endMs": 78698,
+          "role": "sparrow150"
+        },
+        {
+          "text": "lamb",
+          "startMs": 78711,
+          "endMs": 79215,
+          "role": "sparrow150"
+        },
+        {
+          "text": "he",
+          "startMs": 80255,
+          "endMs": 80415,
+          "role": "narrator"
+        },
+        {
+          "text": "said",
+          "startMs": 80428,
+          "endMs": 80854,
+          "role": "narrator"
+        },
+        {
+          "text": "surely",
+          "startMs": 82148,
+          "endMs": 82570,
+          "role": "sparrow150"
+        },
+        {
+          "text": "I",
+          "startMs": 82583,
+          "endMs": 82689,
+          "role": "sparrow150"
+        },
+        {
+          "text": "can",
+          "startMs": 82702,
+          "endMs": 82887,
+          "role": "sparrow150"
+        },
+        {
+          "text": "do",
+          "startMs": 82900,
+          "endMs": 83084,
+          "role": "sparrow150"
+        },
+        {
+          "text": "as",
+          "startMs": 83098,
+          "endMs": 83216,
+          "role": "sparrow150"
+        },
+        {
+          "text": "much",
+          "startMs": 83229,
+          "endMs": 83651,
+          "role": "sparrow150"
+        },
+        {
+          "text": "I",
+          "startMs": 84564,
+          "endMs": 84722,
+          "role": "sparrow150"
+        },
+        {
+          "text": "am",
+          "startMs": 84735,
+          "endMs": 84866,
+          "role": "sparrow150"
+        },
+        {
+          "text": "a",
+          "startMs": 84879,
+          "endMs": 84945,
+          "role": "sparrow150"
+        },
+        {
+          "text": "bird",
+          "startMs": 84958,
+          "endMs": 85288,
+          "role": "sparrow150"
+        },
+        {
+          "text": "too",
+          "startMs": 85302,
+          "endMs": 85724,
+          "role": "sparrow150"
+        },
+        {
+          "text": "I",
+          "startMs": 86633,
+          "endMs": 86739,
+          "role": "sparrow150"
+        },
+        {
+          "text": "have",
+          "startMs": 86752,
+          "endMs": 86962,
+          "role": "sparrow150"
+        },
+        {
+          "text": "wings",
+          "startMs": 86976,
+          "endMs": 87490,
+          "role": "sparrow150"
+        },
+        {
+          "text": "I",
+          "startMs": 88400,
+          "endMs": 88518,
+          "role": "sparrow150"
+        },
+        {
+          "text": "have",
+          "startMs": 88531,
+          "endMs": 88729,
+          "role": "sparrow150"
+        },
+        {
+          "text": "claws",
+          "startMs": 88743,
+          "endMs": 89336,
+          "role": "sparrow150"
+        },
+        {
+          "text": "Why",
+          "startMs": 90245,
+          "endMs": 90509,
+          "role": "sparrow150"
+        },
+        {
+          "text": "should",
+          "startMs": 90522,
+          "endMs": 90706,
+          "role": "sparrow150"
+        },
+        {
+          "text": "I",
+          "startMs": 90719,
+          "endMs": 90838,
+          "role": "sparrow150"
+        },
+        {
+          "text": "live",
+          "startMs": 90851,
+          "endMs": 91089,
+          "role": "sparrow150"
+        },
+        {
+          "text": "on",
+          "startMs": 91102,
+          "endMs": 91247,
+          "role": "sparrow150"
+        },
+        {
+          "text": "seeds",
+          "startMs": 91260,
+          "endMs": 91669,
+          "role": "sparrow150"
+        },
+        {
+          "text": "when",
+          "startMs": 91682,
+          "endMs": 91813,
+          "role": "sparrow150"
+        },
+        {
+          "text": "I",
+          "startMs": 91827,
+          "endMs": 91892,
+          "role": "sparrow150"
+        },
+        {
+          "text": "might",
+          "startMs": 91906,
+          "endMs": 92196,
+          "role": "sparrow150"
+        },
+        {
+          "text": "be",
+          "startMs": 92209,
+          "endMs": 92301,
+          "role": "sparrow150"
+        },
+        {
+          "text": "grand",
+          "startMs": 92315,
+          "endMs": 92921,
+          "role": "sparrow150"
+        }
+      ]
+    },
+    {
+      "text": "He puffed out his chest. He practised a fierce look, which on a sparrow was not very fierce at all. A hen by the fence clucked, as if to say he should think again. The sparrow ignored her. He flew in a wide circle, the way he imagined an eagle would fly, and looked down for something large enough to prove his courage.",
+      "startChar": 1228,
+      "endChar": 1547,
+      "startMs": 93930,
+      "endMs": 115967,
+      "words": [
+        {
+          "text": "He",
+          "startMs": 93930,
+          "endMs": 94088,
+          "role": "narrator"
+        },
+        {
+          "text": "puffed",
+          "startMs": 94101,
+          "endMs": 94471,
+          "role": "narrator"
+        },
+        {
+          "text": "out",
+          "startMs": 94484,
+          "endMs": 94694,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 94707,
+          "endMs": 94865,
+          "role": "narrator"
+        },
+        {
+          "text": "chest",
+          "startMs": 94879,
+          "endMs": 95445,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 96356,
+          "endMs": 96502,
+          "role": "narrator"
+        },
+        {
+          "text": "practised",
+          "startMs": 96515,
+          "endMs": 97094,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 97107,
+          "endMs": 97173,
+          "role": "narrator"
+        },
+        {
+          "text": "fierce",
+          "startMs": 97186,
+          "endMs": 97555,
+          "role": "narrator"
+        },
+        {
+          "text": "look",
+          "startMs": 97568,
+          "endMs": 97910,
+          "role": "narrator"
+        },
+        {
+          "text": "which",
+          "startMs": 98121,
+          "endMs": 98331,
+          "role": "narrator"
+        },
+        {
+          "text": "on",
+          "startMs": 98345,
+          "endMs": 98463,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 98476,
+          "endMs": 98542,
+          "role": "narrator"
+        },
+        {
+          "text": "sparrow",
+          "startMs": 98556,
+          "endMs": 99096,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 99109,
+          "endMs": 99319,
+          "role": "narrator"
+        },
+        {
+          "text": "not",
+          "startMs": 99333,
+          "endMs": 99583,
+          "role": "narrator"
+        },
+        {
+          "text": "very",
+          "startMs": 99597,
+          "endMs": 99912,
+          "role": "narrator"
+        },
+        {
+          "text": "fierce",
+          "startMs": 99926,
+          "endMs": 100307,
+          "role": "narrator"
+        },
+        {
+          "text": "at",
+          "startMs": 100320,
+          "endMs": 100452,
+          "role": "narrator"
+        },
+        {
+          "text": "all",
+          "startMs": 100465,
+          "endMs": 100848,
+          "role": "narrator"
+        },
+        {
+          "text": "A",
+          "startMs": 101757,
+          "endMs": 101849,
+          "role": "narrator"
+        },
+        {
+          "text": "hen",
+          "startMs": 101862,
+          "endMs": 102151,
+          "role": "narrator"
+        },
+        {
+          "text": "by",
+          "startMs": 102164,
+          "endMs": 102309,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 102322,
+          "endMs": 102441,
+          "role": "narrator"
+        },
+        {
+          "text": "fence",
+          "startMs": 102454,
+          "endMs": 102784,
+          "role": "narrator"
+        },
+        {
+          "text": "clucked",
+          "startMs": 102797,
+          "endMs": 103271,
+          "role": "narrator"
+        },
+        {
+          "text": "as",
+          "startMs": 103468,
+          "endMs": 103600,
+          "role": "narrator"
+        },
+        {
+          "text": "if",
+          "startMs": 103613,
+          "endMs": 103744,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 103758,
+          "endMs": 103877,
+          "role": "narrator"
+        },
+        {
+          "text": "say",
+          "startMs": 103890,
+          "endMs": 104166,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 104180,
+          "endMs": 104324,
+          "role": "narrator"
+        },
+        {
+          "text": "should",
+          "startMs": 104338,
+          "endMs": 104548,
+          "role": "narrator"
+        },
+        {
+          "text": "think",
+          "startMs": 104561,
+          "endMs": 104824,
+          "role": "narrator"
+        },
+        {
+          "text": "again",
+          "startMs": 104839,
+          "endMs": 105325,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 106234,
+          "endMs": 106366,
+          "role": "narrator"
+        },
+        {
+          "text": "sparrow",
+          "startMs": 106379,
+          "endMs": 106905,
+          "role": "narrator"
+        },
+        {
+          "text": "ignored",
+          "startMs": 106918,
+          "endMs": 107380,
+          "role": "narrator"
+        },
+        {
+          "text": "her",
+          "startMs": 107393,
+          "endMs": 107775,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 108684,
+          "endMs": 108855,
+          "role": "narrator"
+        },
+        {
+          "text": "flew",
+          "startMs": 108868,
+          "endMs": 109145,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 109158,
+          "endMs": 109264,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 109277,
+          "endMs": 109342,
+          "role": "narrator"
+        },
+        {
+          "text": "wide",
+          "startMs": 109356,
+          "endMs": 109737,
+          "role": "narrator"
+        },
+        {
+          "text": "circle",
+          "startMs": 109750,
+          "endMs": 110291,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 110475,
+          "endMs": 110580,
+          "role": "narrator"
+        },
+        {
+          "text": "way",
+          "startMs": 110594,
+          "endMs": 110830,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 110844,
+          "endMs": 111015,
+          "role": "narrator"
+        },
+        {
+          "text": "imagined",
+          "startMs": 111028,
+          "endMs": 111542,
+          "role": "narrator"
+        },
+        {
+          "text": "an",
+          "startMs": 111555,
+          "endMs": 111673,
+          "role": "narrator"
+        },
+        {
+          "text": "eagle",
+          "startMs": 111687,
+          "endMs": 112029,
+          "role": "narrator"
+        },
+        {
+          "text": "would",
+          "startMs": 112042,
+          "endMs": 112201,
+          "role": "narrator"
+        },
+        {
+          "text": "fly",
+          "startMs": 112214,
+          "endMs": 112622,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 112898,
+          "endMs": 113017,
+          "role": "narrator"
+        },
+        {
+          "text": "looked",
+          "startMs": 113030,
+          "endMs": 113281,
+          "role": "narrator"
+        },
+        {
+          "text": "down",
+          "startMs": 113294,
+          "endMs": 113570,
+          "role": "narrator"
+        },
+        {
+          "text": "for",
+          "startMs": 113583,
+          "endMs": 113689,
+          "role": "narrator"
+        },
+        {
+          "text": "something",
+          "startMs": 113702,
+          "endMs": 114136,
+          "role": "narrator"
+        },
+        {
+          "text": "large",
+          "startMs": 114149,
+          "endMs": 114453,
+          "role": "narrator"
+        },
+        {
+          "text": "enough",
+          "startMs": 114466,
+          "endMs": 114742,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 114755,
+          "endMs": 114874,
+          "role": "narrator"
+        },
+        {
+          "text": "prove",
+          "startMs": 114887,
+          "endMs": 115203,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 115216,
+          "endMs": 115375,
+          "role": "narrator"
+        },
+        {
+          "text": "courage",
+          "startMs": 115388,
+          "endMs": 115967,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "In the fold stood a fat ram with a thick fleece. The ram had been lying in the dust and the grass, and his wool was tangled and matted, almost like a felt mat. He chewed slowly and blinked in the sun. To the sparrow he looked like a mountain that could be conquered.",
+      "startChar": 1548,
+      "endChar": 1814,
+      "startMs": 116992,
+      "endMs": 134437,
+      "words": [
+        {
+          "text": "In",
+          "startMs": 116992,
+          "endMs": 117137,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 117150,
+          "endMs": 117255,
+          "role": "narrator"
+        },
+        {
+          "text": "fold",
+          "startMs": 117268,
+          "endMs": 117664,
+          "role": "narrator"
+        },
+        {
+          "text": "stood",
+          "startMs": 117677,
+          "endMs": 117940,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 117954,
+          "endMs": 118019,
+          "role": "narrator"
+        },
+        {
+          "text": "fat",
+          "startMs": 118033,
+          "endMs": 118376,
+          "role": "narrator"
+        },
+        {
+          "text": "ram",
+          "startMs": 118389,
+          "endMs": 118692,
+          "role": "narrator"
+        },
+        {
+          "text": "with",
+          "startMs": 118705,
+          "endMs": 118836,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 118849,
+          "endMs": 118928,
+          "role": "narrator"
+        },
+        {
+          "text": "thick",
+          "startMs": 118942,
+          "endMs": 119271,
+          "role": "narrator"
+        },
+        {
+          "text": "fleece",
+          "startMs": 119285,
+          "endMs": 119851,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 120776,
+          "endMs": 120921,
+          "role": "narrator"
+        },
+        {
+          "text": "ram",
+          "startMs": 120934,
+          "endMs": 121237,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 121250,
+          "endMs": 121395,
+          "role": "narrator"
+        },
+        {
+          "text": "been",
+          "startMs": 121408,
+          "endMs": 121567,
+          "role": "narrator"
+        },
+        {
+          "text": "lying",
+          "startMs": 121580,
+          "endMs": 121974,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 121988,
+          "endMs": 122067,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 122080,
+          "endMs": 122172,
+          "role": "narrator"
+        },
+        {
+          "text": "dust",
+          "startMs": 122185,
+          "endMs": 122541,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 122554,
+          "endMs": 122647,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 122660,
+          "endMs": 122739,
+          "role": "narrator"
+        },
+        {
+          "text": "grass",
+          "startMs": 122752,
+          "endMs": 123292,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 123542,
+          "endMs": 123674,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 123687,
+          "endMs": 123858,
+          "role": "narrator"
+        },
+        {
+          "text": "wool",
+          "startMs": 123871,
+          "endMs": 124043,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 124056,
+          "endMs": 124227,
+          "role": "narrator"
+        },
+        {
+          "text": "tangled",
+          "startMs": 124241,
+          "endMs": 124727,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 124741,
+          "endMs": 124859,
+          "role": "narrator"
+        },
+        {
+          "text": "matted",
+          "startMs": 124873,
+          "endMs": 125360,
+          "role": "narrator"
+        },
+        {
+          "text": "almost",
+          "startMs": 125650,
+          "endMs": 126111,
+          "role": "narrator"
+        },
+        {
+          "text": "like",
+          "startMs": 126124,
+          "endMs": 126308,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 126322,
+          "endMs": 126387,
+          "role": "narrator"
+        },
+        {
+          "text": "felt",
+          "startMs": 126401,
+          "endMs": 126717,
+          "role": "narrator"
+        },
+        {
+          "text": "mat",
+          "startMs": 126730,
+          "endMs": 127178,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 128100,
+          "endMs": 128259,
+          "role": "narrator"
+        },
+        {
+          "text": "chewed",
+          "startMs": 128272,
+          "endMs": 128588,
+          "role": "narrator"
+        },
+        {
+          "text": "slowly",
+          "startMs": 128601,
+          "endMs": 129102,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 129115,
+          "endMs": 129273,
+          "role": "narrator"
+        },
+        {
+          "text": "blinked",
+          "startMs": 129286,
+          "endMs": 129694,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 129707,
+          "endMs": 129826,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 129839,
+          "endMs": 129919,
+          "role": "narrator"
+        },
+        {
+          "text": "sun",
+          "startMs": 129932,
+          "endMs": 130419,
+          "role": "narrator"
+        },
+        {
+          "text": "To",
+          "startMs": 131328,
+          "endMs": 131446,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 131459,
+          "endMs": 131578,
+          "role": "narrator"
+        },
+        {
+          "text": "sparrow",
+          "startMs": 131592,
+          "endMs": 132092,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 132105,
+          "endMs": 132250,
+          "role": "narrator"
+        },
+        {
+          "text": "looked",
+          "startMs": 132263,
+          "endMs": 132514,
+          "role": "narrator"
+        },
+        {
+          "text": "like",
+          "startMs": 132527,
+          "endMs": 132698,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 132711,
+          "endMs": 132777,
+          "role": "narrator"
+        },
+        {
+          "text": "mountain",
+          "startMs": 132790,
+          "endMs": 133357,
+          "role": "narrator"
+        },
+        {
+          "text": "that",
+          "startMs": 133370,
+          "endMs": 133515,
+          "role": "narrator"
+        },
+        {
+          "text": "could",
+          "startMs": 133528,
+          "endMs": 133712,
+          "role": "narrator"
+        },
+        {
+          "text": "be",
+          "startMs": 133725,
+          "endMs": 133844,
+          "role": "narrator"
+        },
+        {
+          "text": "conquered",
+          "startMs": 133857,
+          "endMs": 134437,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "“That one will do,” said the sparrow. “If I can lift him, everyone will know I am as mighty as the eagle.”",
+      "startChar": 1815,
+      "endChar": 1917,
+      "startMs": 135471,
+      "endMs": 143215,
+      "words": [
+        {
+          "text": "That",
+          "startMs": 135471,
+          "endMs": 135671,
+          "role": "sparrow150"
+        },
+        {
+          "text": "one",
+          "startMs": 135684,
+          "endMs": 135910,
+          "role": "sparrow150"
+        },
+        {
+          "text": "will",
+          "startMs": 135924,
+          "endMs": 136123,
+          "role": "sparrow150"
+        },
+        {
+          "text": "do",
+          "startMs": 136136,
+          "endMs": 136522,
+          "role": "sparrow150"
+        },
+        {
+          "text": "said",
+          "startMs": 137557,
+          "endMs": 137863,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 137877,
+          "endMs": 137970,
+          "role": "narrator"
+        },
+        {
+          "text": "sparrow",
+          "startMs": 137983,
+          "endMs": 138594,
+          "role": "narrator"
+        },
+        {
+          "text": "If",
+          "startMs": 139618,
+          "endMs": 139803,
+          "role": "sparrow150"
+        },
+        {
+          "text": "I",
+          "startMs": 139817,
+          "endMs": 139923,
+          "role": "sparrow150"
+        },
+        {
+          "text": "can",
+          "startMs": 139936,
+          "endMs": 140121,
+          "role": "sparrow150"
+        },
+        {
+          "text": "lift",
+          "startMs": 140134,
+          "endMs": 140425,
+          "role": "sparrow150"
+        },
+        {
+          "text": "him",
+          "startMs": 140438,
+          "endMs": 140623,
+          "role": "sparrow150"
+        },
+        {
+          "text": "everyone",
+          "startMs": 140716,
+          "endMs": 141166,
+          "role": "sparrow150"
+        },
+        {
+          "text": "will",
+          "startMs": 141179,
+          "endMs": 141338,
+          "role": "sparrow150"
+        },
+        {
+          "text": "know",
+          "startMs": 141351,
+          "endMs": 141562,
+          "role": "sparrow150"
+        },
+        {
+          "text": "I",
+          "startMs": 141576,
+          "endMs": 141748,
+          "role": "sparrow150"
+        },
+        {
+          "text": "am",
+          "startMs": 141761,
+          "endMs": 141985,
+          "role": "sparrow150"
+        },
+        {
+          "text": "as",
+          "startMs": 141999,
+          "endMs": 142117,
+          "role": "sparrow150"
+        },
+        {
+          "text": "mighty",
+          "startMs": 142130,
+          "endMs": 142527,
+          "role": "sparrow150"
+        },
+        {
+          "text": "as",
+          "startMs": 142540,
+          "endMs": 142633,
+          "role": "sparrow150"
+        },
+        {
+          "text": "the",
+          "startMs": 142646,
+          "endMs": 142765,
+          "role": "sparrow150"
+        },
+        {
+          "text": "eagle",
+          "startMs": 142779,
+          "endMs": 143215,
+          "role": "sparrow150"
+        }
+      ]
+    },
+    {
+      "text": "He folded his wings and dropped. He landed on the ram’s back with a small thump. The ram stopped chewing, surprised, but he did not run. He was used to birds landing on him to pick at seeds in his wool. A lamb nearby bleated, as if asking what the fuss was about. The sparrow dug in his feet, flapped hard, and tried to rise, certain that the ram would soon be swinging through the air.",
+      "startChar": 1918,
+      "endChar": 2304,
+      "startMs": 144248,
+      "endMs": 171745,
+      "words": [
+        {
+          "text": "He",
+          "startMs": 144248,
+          "endMs": 144419,
+          "role": "narrator"
+        },
+        {
+          "text": "folded",
+          "startMs": 144432,
+          "endMs": 144894,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 144907,
+          "endMs": 145091,
+          "role": "narrator"
+        },
+        {
+          "text": "wings",
+          "startMs": 145104,
+          "endMs": 145473,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 145486,
+          "endMs": 145591,
+          "role": "narrator"
+        },
+        {
+          "text": "dropped",
+          "startMs": 145604,
+          "endMs": 146237,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 147148,
+          "endMs": 147319,
+          "role": "narrator"
+        },
+        {
+          "text": "landed",
+          "startMs": 147332,
+          "endMs": 147754,
+          "role": "narrator"
+        },
+        {
+          "text": "on",
+          "startMs": 147767,
+          "endMs": 147898,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 147912,
+          "endMs": 148004,
+          "role": "narrator"
+        },
+        {
+          "text": "ram’s",
+          "startMs": 148017,
+          "endMs": 148412,
+          "role": "narrator"
+        },
+        {
+          "text": "back",
+          "startMs": 148425,
+          "endMs": 148728,
+          "role": "narrator"
+        },
+        {
+          "text": "with",
+          "startMs": 148742,
+          "endMs": 148886,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 148900,
+          "endMs": 148965,
+          "role": "narrator"
+        },
+        {
+          "text": "small",
+          "startMs": 148978,
+          "endMs": 149399,
+          "role": "narrator"
+        },
+        {
+          "text": "thump",
+          "startMs": 149413,
+          "endMs": 149886,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 150795,
+          "endMs": 150927,
+          "role": "narrator"
+        },
+        {
+          "text": "ram",
+          "startMs": 150940,
+          "endMs": 151256,
+          "role": "narrator"
+        },
+        {
+          "text": "stopped",
+          "startMs": 151269,
+          "endMs": 151625,
+          "role": "narrator"
+        },
+        {
+          "text": "chewing",
+          "startMs": 151638,
+          "endMs": 152073,
+          "role": "narrator"
+        },
+        {
+          "text": "surprised",
+          "startMs": 152296,
+          "endMs": 153021,
+          "role": "narrator"
+        },
+        {
+          "text": "but",
+          "startMs": 153218,
+          "endMs": 153389,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 153403,
+          "endMs": 153521,
+          "role": "narrator"
+        },
+        {
+          "text": "did",
+          "startMs": 153534,
+          "endMs": 153731,
+          "role": "narrator"
+        },
+        {
+          "text": "not",
+          "startMs": 153745,
+          "endMs": 154048,
+          "role": "narrator"
+        },
+        {
+          "text": "run",
+          "startMs": 154061,
+          "endMs": 154509,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 155418,
+          "endMs": 155562,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 155576,
+          "endMs": 155760,
+          "role": "narrator"
+        },
+        {
+          "text": "used",
+          "startMs": 155773,
+          "endMs": 156076,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 156089,
+          "endMs": 156181,
+          "role": "narrator"
+        },
+        {
+          "text": "birds",
+          "startMs": 156194,
+          "endMs": 156590,
+          "role": "narrator"
+        },
+        {
+          "text": "landing",
+          "startMs": 156603,
+          "endMs": 157037,
+          "role": "narrator"
+        },
+        {
+          "text": "on",
+          "startMs": 157050,
+          "endMs": 157156,
+          "role": "narrator"
+        },
+        {
+          "text": "him",
+          "startMs": 157169,
+          "endMs": 157340,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 157353,
+          "endMs": 157484,
+          "role": "narrator"
+        },
+        {
+          "text": "pick",
+          "startMs": 157498,
+          "endMs": 157775,
+          "role": "narrator"
+        },
+        {
+          "text": "at",
+          "startMs": 157788,
+          "endMs": 157880,
+          "role": "narrator"
+        },
+        {
+          "text": "seeds",
+          "startMs": 157893,
+          "endMs": 158262,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 158275,
+          "endMs": 158380,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 158393,
+          "endMs": 158578,
+          "role": "narrator"
+        },
+        {
+          "text": "wool",
+          "startMs": 158591,
+          "endMs": 159065,
+          "role": "narrator"
+        },
+        {
+          "text": "A",
+          "startMs": 159973,
+          "endMs": 160092,
+          "role": "narrator"
+        },
+        {
+          "text": "lamb",
+          "startMs": 160105,
+          "endMs": 160422,
+          "role": "narrator"
+        },
+        {
+          "text": "nearby",
+          "startMs": 160435,
+          "endMs": 160830,
+          "role": "narrator"
+        },
+        {
+          "text": "bleated",
+          "startMs": 160843,
+          "endMs": 161395,
+          "role": "narrator"
+        },
+        {
+          "text": "as",
+          "startMs": 161619,
+          "endMs": 161765,
+          "role": "narrator"
+        },
+        {
+          "text": "if",
+          "startMs": 161778,
+          "endMs": 161936,
+          "role": "narrator"
+        },
+        {
+          "text": "asking",
+          "startMs": 161949,
+          "endMs": 162409,
+          "role": "narrator"
+        },
+        {
+          "text": "what",
+          "startMs": 162423,
+          "endMs": 162581,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 162594,
+          "endMs": 162686,
+          "role": "narrator"
+        },
+        {
+          "text": "fuss",
+          "startMs": 162699,
+          "endMs": 163029,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 163042,
+          "endMs": 163174,
+          "role": "narrator"
+        },
+        {
+          "text": "about",
+          "startMs": 163187,
+          "endMs": 163753,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 164675,
+          "endMs": 164793,
+          "role": "narrator"
+        },
+        {
+          "text": "sparrow",
+          "startMs": 164806,
+          "endMs": 165306,
+          "role": "narrator"
+        },
+        {
+          "text": "dug",
+          "startMs": 165319,
+          "endMs": 165570,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 165584,
+          "endMs": 165676,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 165689,
+          "endMs": 165860,
+          "role": "narrator"
+        },
+        {
+          "text": "feet",
+          "startMs": 165873,
+          "endMs": 166268,
+          "role": "narrator"
+        },
+        {
+          "text": "flapped",
+          "startMs": 166439,
+          "endMs": 166820,
+          "role": "narrator"
+        },
+        {
+          "text": "hard",
+          "startMs": 166835,
+          "endMs": 167216,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 167440,
+          "endMs": 167585,
+          "role": "narrator"
+        },
+        {
+          "text": "tried",
+          "startMs": 167598,
+          "endMs": 167913,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 167927,
+          "endMs": 168032,
+          "role": "narrator"
+        },
+        {
+          "text": "rise",
+          "startMs": 168045,
+          "endMs": 168572,
+          "role": "narrator"
+        },
+        {
+          "text": "certain",
+          "startMs": 168836,
+          "endMs": 169309,
+          "role": "narrator"
+        },
+        {
+          "text": "that",
+          "startMs": 169322,
+          "endMs": 169481,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 169494,
+          "endMs": 169600,
+          "role": "narrator"
+        },
+        {
+          "text": "ram",
+          "startMs": 169613,
+          "endMs": 169929,
+          "role": "narrator"
+        },
+        {
+          "text": "would",
+          "startMs": 169942,
+          "endMs": 170087,
+          "role": "narrator"
+        },
+        {
+          "text": "soon",
+          "startMs": 170100,
+          "endMs": 170389,
+          "role": "narrator"
+        },
+        {
+          "text": "be",
+          "startMs": 170402,
+          "endMs": 170534,
+          "role": "narrator"
+        },
+        {
+          "text": "swinging",
+          "startMs": 170547,
+          "endMs": 171022,
+          "role": "narrator"
+        },
+        {
+          "text": "through",
+          "startMs": 171035,
+          "endMs": 171232,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 171245,
+          "endMs": 171403,
+          "role": "narrator"
+        },
+        {
+          "text": "air",
+          "startMs": 171417,
+          "endMs": 171745,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "His claws caught in the matted fleece. He flapped again. The wool held him. He tugged with one foot, then the other. The more he struggled, the tighter the tangle became. His wings beat the air. His tail jerked. The ram turned his head, looked at the fuss on his back, and went on chewing, as calm as a hill.",
+      "startChar": 2305,
+      "endChar": 2613,
+      "startMs": 172758,
+      "endMs": 197453,
+      "words": [
+        {
+          "text": "His",
+          "startMs": 172758,
+          "endMs": 172942,
+          "role": "narrator"
+        },
+        {
+          "text": "claws",
+          "startMs": 172956,
+          "endMs": 173338,
+          "role": "narrator"
+        },
+        {
+          "text": "caught",
+          "startMs": 173351,
+          "endMs": 173654,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 173667,
+          "endMs": 173759,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 173772,
+          "endMs": 173864,
+          "role": "narrator"
+        },
+        {
+          "text": "matted",
+          "startMs": 173878,
+          "endMs": 174312,
+          "role": "narrator"
+        },
+        {
+          "text": "fleece",
+          "startMs": 174325,
+          "endMs": 174892,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 175816,
+          "endMs": 175974,
+          "role": "narrator"
+        },
+        {
+          "text": "flapped",
+          "startMs": 175987,
+          "endMs": 176382,
+          "role": "narrator"
+        },
+        {
+          "text": "again",
+          "startMs": 176395,
+          "endMs": 176896,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 177804,
+          "endMs": 177950,
+          "role": "narrator"
+        },
+        {
+          "text": "wool",
+          "startMs": 177963,
+          "endMs": 178161,
+          "role": "narrator"
+        },
+        {
+          "text": "held",
+          "startMs": 178174,
+          "endMs": 178503,
+          "role": "narrator"
+        },
+        {
+          "text": "him",
+          "startMs": 178516,
+          "endMs": 178897,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 179819,
+          "endMs": 179990,
+          "role": "narrator"
+        },
+        {
+          "text": "tugged",
+          "startMs": 180004,
+          "endMs": 180320,
+          "role": "narrator"
+        },
+        {
+          "text": "with",
+          "startMs": 180334,
+          "endMs": 180478,
+          "role": "narrator"
+        },
+        {
+          "text": "one",
+          "startMs": 180491,
+          "endMs": 180781,
+          "role": "narrator"
+        },
+        {
+          "text": "foot",
+          "startMs": 180794,
+          "endMs": 181176,
+          "role": "narrator"
+        },
+        {
+          "text": "then",
+          "startMs": 181453,
+          "endMs": 181650,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 181664,
+          "endMs": 181782,
+          "role": "narrator"
+        },
+        {
+          "text": "other",
+          "startMs": 181795,
+          "endMs": 182177,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 183086,
+          "endMs": 183217,
+          "role": "narrator"
+        },
+        {
+          "text": "more",
+          "startMs": 183230,
+          "endMs": 183480,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 183493,
+          "endMs": 183664,
+          "role": "narrator"
+        },
+        {
+          "text": "struggled",
+          "startMs": 183678,
+          "endMs": 184310,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 184481,
+          "endMs": 184600,
+          "role": "narrator"
+        },
+        {
+          "text": "tighter",
+          "startMs": 184613,
+          "endMs": 185061,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 185074,
+          "endMs": 185193,
+          "role": "narrator"
+        },
+        {
+          "text": "tangle",
+          "startMs": 185206,
+          "endMs": 185666,
+          "role": "narrator"
+        },
+        {
+          "text": "became",
+          "startMs": 185680,
+          "endMs": 186246,
+          "role": "narrator"
+        },
+        {
+          "text": "His",
+          "startMs": 187168,
+          "endMs": 187405,
+          "role": "narrator"
+        },
+        {
+          "text": "wings",
+          "startMs": 187419,
+          "endMs": 187787,
+          "role": "narrator"
+        },
+        {
+          "text": "beat",
+          "startMs": 187800,
+          "endMs": 188037,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 188050,
+          "endMs": 188208,
+          "role": "narrator"
+        },
+        {
+          "text": "air",
+          "startMs": 188221,
+          "endMs": 188551,
+          "role": "narrator"
+        },
+        {
+          "text": "His",
+          "startMs": 189459,
+          "endMs": 189710,
+          "role": "narrator"
+        },
+        {
+          "text": "tail",
+          "startMs": 189723,
+          "endMs": 190118,
+          "role": "narrator"
+        },
+        {
+          "text": "jerked",
+          "startMs": 190131,
+          "endMs": 190723,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 191632,
+          "endMs": 191777,
+          "role": "narrator"
+        },
+        {
+          "text": "ram",
+          "startMs": 191790,
+          "endMs": 192107,
+          "role": "narrator"
+        },
+        {
+          "text": "turned",
+          "startMs": 192120,
+          "endMs": 192449,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 192462,
+          "endMs": 192620,
+          "role": "narrator"
+        },
+        {
+          "text": "head",
+          "startMs": 192633,
+          "endMs": 192949,
+          "role": "narrator"
+        },
+        {
+          "text": "looked",
+          "startMs": 193252,
+          "endMs": 193542,
+          "role": "narrator"
+        },
+        {
+          "text": "at",
+          "startMs": 193555,
+          "endMs": 193621,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 193634,
+          "endMs": 193739,
+          "role": "narrator"
+        },
+        {
+          "text": "fuss",
+          "startMs": 193752,
+          "endMs": 194095,
+          "role": "narrator"
+        },
+        {
+          "text": "on",
+          "startMs": 194108,
+          "endMs": 194213,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 194226,
+          "endMs": 194411,
+          "role": "narrator"
+        },
+        {
+          "text": "back",
+          "startMs": 194425,
+          "endMs": 194806,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 195109,
+          "endMs": 195227,
+          "role": "narrator"
+        },
+        {
+          "text": "went",
+          "startMs": 195240,
+          "endMs": 195518,
+          "role": "narrator"
+        },
+        {
+          "text": "on",
+          "startMs": 195531,
+          "endMs": 195662,
+          "role": "narrator"
+        },
+        {
+          "text": "chewing",
+          "startMs": 195676,
+          "endMs": 196110,
+          "role": "narrator"
+        },
+        {
+          "text": "as",
+          "startMs": 196320,
+          "endMs": 196478,
+          "role": "narrator"
+        },
+        {
+          "text": "calm",
+          "startMs": 196491,
+          "endMs": 196821,
+          "role": "narrator"
+        },
+        {
+          "text": "as",
+          "startMs": 196834,
+          "endMs": 196940,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 196953,
+          "endMs": 197005,
+          "role": "narrator"
+        },
+        {
+          "text": "hill",
+          "startMs": 197019,
+          "endMs": 197453,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "The shepherd had seen the eagle, and now he saw the sparrow. He came across the fold, not with a shout of anger, but with a puzzled frown. He had watched the little bird copy a hunter many times his size, and he knew how the morning would end.",
+      "startChar": 2614,
+      "endChar": 2857,
+      "startMs": 198484,
+      "endMs": 214705,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 198484,
+          "endMs": 198603,
+          "role": "narrator"
+        },
+        {
+          "text": "shepherd",
+          "startMs": 198616,
+          "endMs": 199025,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 199038,
+          "endMs": 199183,
+          "role": "narrator"
+        },
+        {
+          "text": "seen",
+          "startMs": 199196,
+          "endMs": 199472,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 199485,
+          "endMs": 199578,
+          "role": "narrator"
+        },
+        {
+          "text": "eagle",
+          "startMs": 199591,
+          "endMs": 200026,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 200315,
+          "endMs": 200461,
+          "role": "narrator"
+        },
+        {
+          "text": "now",
+          "startMs": 200474,
+          "endMs": 200724,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 200737,
+          "endMs": 200895,
+          "role": "narrator"
+        },
+        {
+          "text": "saw",
+          "startMs": 200908,
+          "endMs": 201159,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 201172,
+          "endMs": 201304,
+          "role": "narrator"
+        },
+        {
+          "text": "sparrow",
+          "startMs": 201317,
+          "endMs": 201963,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 202888,
+          "endMs": 203072,
+          "role": "narrator"
+        },
+        {
+          "text": "came",
+          "startMs": 203085,
+          "endMs": 203335,
+          "role": "narrator"
+        },
+        {
+          "text": "across",
+          "startMs": 203348,
+          "endMs": 203678,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 203691,
+          "endMs": 203796,
+          "role": "narrator"
+        },
+        {
+          "text": "fold",
+          "startMs": 203810,
+          "endMs": 204284,
+          "role": "narrator"
+        },
+        {
+          "text": "not",
+          "startMs": 204495,
+          "endMs": 204718,
+          "role": "narrator"
+        },
+        {
+          "text": "with",
+          "startMs": 204732,
+          "endMs": 204863,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 204876,
+          "endMs": 204929,
+          "role": "narrator"
+        },
+        {
+          "text": "shout",
+          "startMs": 204942,
+          "endMs": 205285,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 205298,
+          "endMs": 205417,
+          "role": "narrator"
+        },
+        {
+          "text": "anger",
+          "startMs": 205430,
+          "endMs": 205891,
+          "role": "narrator"
+        },
+        {
+          "text": "but",
+          "startMs": 206247,
+          "endMs": 206392,
+          "role": "narrator"
+        },
+        {
+          "text": "with",
+          "startMs": 206405,
+          "endMs": 206549,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 206563,
+          "endMs": 206642,
+          "role": "narrator"
+        },
+        {
+          "text": "puzzled",
+          "startMs": 206656,
+          "endMs": 207103,
+          "role": "narrator"
+        },
+        {
+          "text": "frown",
+          "startMs": 207116,
+          "endMs": 207643,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 208552,
+          "endMs": 208723,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 208737,
+          "endMs": 208895,
+          "role": "narrator"
+        },
+        {
+          "text": "watched",
+          "startMs": 208908,
+          "endMs": 209277,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 209290,
+          "endMs": 209396,
+          "role": "narrator"
+        },
+        {
+          "text": "little",
+          "startMs": 209409,
+          "endMs": 209778,
+          "role": "narrator"
+        },
+        {
+          "text": "bird",
+          "startMs": 209791,
+          "endMs": 210094,
+          "role": "narrator"
+        },
+        {
+          "text": "copy",
+          "startMs": 210107,
+          "endMs": 210489,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 210502,
+          "endMs": 210569,
+          "role": "narrator"
+        },
+        {
+          "text": "hunter",
+          "startMs": 210582,
+          "endMs": 210976,
+          "role": "narrator"
+        },
+        {
+          "text": "many",
+          "startMs": 210990,
+          "endMs": 211266,
+          "role": "narrator"
+        },
+        {
+          "text": "times",
+          "startMs": 211279,
+          "endMs": 211662,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 211675,
+          "endMs": 211846,
+          "role": "narrator"
+        },
+        {
+          "text": "size",
+          "startMs": 211859,
+          "endMs": 212399,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 212702,
+          "endMs": 212834,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 212847,
+          "endMs": 212993,
+          "role": "narrator"
+        },
+        {
+          "text": "knew",
+          "startMs": 213006,
+          "endMs": 213308,
+          "role": "narrator"
+        },
+        {
+          "text": "how",
+          "startMs": 213322,
+          "endMs": 213519,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 213532,
+          "endMs": 213650,
+          "role": "narrator"
+        },
+        {
+          "text": "morning",
+          "startMs": 213665,
+          "endMs": 214112,
+          "role": "narrator"
+        },
+        {
+          "text": "would",
+          "startMs": 214125,
+          "endMs": 214283,
+          "role": "narrator"
+        },
+        {
+          "text": "end",
+          "startMs": 214296,
+          "endMs": 214705,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "“Well,” said the shepherd, “here is a sparrow who thinks he is an eagle.” He shook his head, more amused than angry.",
+      "startChar": 2858,
+      "endChar": 2970,
+      "startMs": 215715,
+      "endMs": 225591,
+      "words": [
+        {
+          "text": "Well",
+          "startMs": 215715,
+          "endMs": 216154,
+          "role": "shepherd150"
+        },
+        {
+          "text": "said",
+          "startMs": 217609,
+          "endMs": 217888,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 217902,
+          "endMs": 217982,
+          "role": "narrator"
+        },
+        {
+          "text": "shepherd",
+          "startMs": 217995,
+          "endMs": 218554,
+          "role": "narrator"
+        },
+        {
+          "text": "here",
+          "startMs": 219575,
+          "endMs": 219867,
+          "role": "shepherd150"
+        },
+        {
+          "text": "is",
+          "startMs": 219880,
+          "endMs": 219998,
+          "role": "shepherd150"
+        },
+        {
+          "text": "a",
+          "startMs": 220012,
+          "endMs": 220078,
+          "role": "shepherd150"
+        },
+        {
+          "text": "sparrow",
+          "startMs": 220091,
+          "endMs": 220528,
+          "role": "shepherd150"
+        },
+        {
+          "text": "who",
+          "startMs": 220542,
+          "endMs": 220740,
+          "role": "shepherd150"
+        },
+        {
+          "text": "thinks",
+          "startMs": 220753,
+          "endMs": 221098,
+          "role": "shepherd150"
+        },
+        {
+          "text": "he",
+          "startMs": 221111,
+          "endMs": 221244,
+          "role": "shepherd150"
+        },
+        {
+          "text": "is",
+          "startMs": 221257,
+          "endMs": 221362,
+          "role": "shepherd150"
+        },
+        {
+          "text": "an",
+          "startMs": 221376,
+          "endMs": 221482,
+          "role": "shepherd150"
+        },
+        {
+          "text": "eagle",
+          "startMs": 221495,
+          "endMs": 221919,
+          "role": "shepherd150"
+        },
+        {
+          "text": "He",
+          "startMs": 222957,
+          "endMs": 223116,
+          "role": "narrator"
+        },
+        {
+          "text": "shook",
+          "startMs": 223129,
+          "endMs": 223406,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 223420,
+          "endMs": 223565,
+          "role": "narrator"
+        },
+        {
+          "text": "head",
+          "startMs": 223579,
+          "endMs": 223923,
+          "role": "narrator"
+        },
+        {
+          "text": "more",
+          "startMs": 224201,
+          "endMs": 224426,
+          "role": "narrator"
+        },
+        {
+          "text": "amused",
+          "startMs": 224440,
+          "endMs": 224915,
+          "role": "narrator"
+        },
+        {
+          "text": "than",
+          "startMs": 224929,
+          "endMs": 225074,
+          "role": "narrator"
+        },
+        {
+          "text": "angry",
+          "startMs": 225088,
+          "endMs": 225591,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "He reached out and seized the bird. His hand was large and warm. The sparrow cheeped and wriggled, but the shepherd held him gently, the way he held a lamb that had wandered. With careful fingers he untangled the tiny claws from the wool. A few tufts of fleece came away. The sparrow was rumpled and cross, but he was not hurt.",
+      "startChar": 2971,
+      "endChar": 3298,
+      "startMs": 226626,
+      "endMs": 250084,
+      "words": [
+        {
+          "text": "He",
+          "startMs": 226626,
+          "endMs": 226797,
+          "role": "narrator"
+        },
+        {
+          "text": "reached",
+          "startMs": 226810,
+          "endMs": 227167,
+          "role": "narrator"
+        },
+        {
+          "text": "out",
+          "startMs": 227180,
+          "endMs": 227430,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 227443,
+          "endMs": 227548,
+          "role": "narrator"
+        },
+        {
+          "text": "seized",
+          "startMs": 227561,
+          "endMs": 227943,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 227956,
+          "endMs": 228048,
+          "role": "narrator"
+        },
+        {
+          "text": "bird",
+          "startMs": 228061,
+          "endMs": 228523,
+          "role": "narrator"
+        },
+        {
+          "text": "His",
+          "startMs": 229434,
+          "endMs": 229632,
+          "role": "narrator"
+        },
+        {
+          "text": "hand",
+          "startMs": 229645,
+          "endMs": 229961,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 229974,
+          "endMs": 230132,
+          "role": "narrator"
+        },
+        {
+          "text": "large",
+          "startMs": 230145,
+          "endMs": 230527,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 230541,
+          "endMs": 230659,
+          "role": "narrator"
+        },
+        {
+          "text": "warm",
+          "startMs": 230672,
+          "endMs": 231199,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 232107,
+          "endMs": 232226,
+          "role": "narrator"
+        },
+        {
+          "text": "sparrow",
+          "startMs": 232239,
+          "endMs": 232727,
+          "role": "narrator"
+        },
+        {
+          "text": "cheeped",
+          "startMs": 232740,
+          "endMs": 233148,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 233161,
+          "endMs": 233266,
+          "role": "narrator"
+        },
+        {
+          "text": "wriggled",
+          "startMs": 233280,
+          "endMs": 233781,
+          "role": "narrator"
+        },
+        {
+          "text": "but",
+          "startMs": 233952,
+          "endMs": 234096,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 234109,
+          "endMs": 234202,
+          "role": "narrator"
+        },
+        {
+          "text": "shepherd",
+          "startMs": 234215,
+          "endMs": 234623,
+          "role": "narrator"
+        },
+        {
+          "text": "held",
+          "startMs": 234636,
+          "endMs": 234900,
+          "role": "narrator"
+        },
+        {
+          "text": "him",
+          "startMs": 234913,
+          "endMs": 235071,
+          "role": "narrator"
+        },
+        {
+          "text": "gently",
+          "startMs": 235084,
+          "endMs": 235571,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 235782,
+          "endMs": 235900,
+          "role": "narrator"
+        },
+        {
+          "text": "way",
+          "startMs": 235913,
+          "endMs": 236151,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 236164,
+          "endMs": 236309,
+          "role": "narrator"
+        },
+        {
+          "text": "held",
+          "startMs": 236322,
+          "endMs": 236598,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 236611,
+          "endMs": 236677,
+          "role": "narrator"
+        },
+        {
+          "text": "lamb",
+          "startMs": 236690,
+          "endMs": 236980,
+          "role": "narrator"
+        },
+        {
+          "text": "that",
+          "startMs": 236993,
+          "endMs": 237139,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 237152,
+          "endMs": 237297,
+          "role": "narrator"
+        },
+        {
+          "text": "wandered",
+          "startMs": 237310,
+          "endMs": 237862,
+          "role": "narrator"
+        },
+        {
+          "text": "With",
+          "startMs": 238771,
+          "endMs": 238969,
+          "role": "narrator"
+        },
+        {
+          "text": "careful",
+          "startMs": 238982,
+          "endMs": 239457,
+          "role": "narrator"
+        },
+        {
+          "text": "fingers",
+          "startMs": 239470,
+          "endMs": 239943,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 239957,
+          "endMs": 240101,
+          "role": "narrator"
+        },
+        {
+          "text": "untangled",
+          "startMs": 240114,
+          "endMs": 240747,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 240760,
+          "endMs": 240865,
+          "role": "narrator"
+        },
+        {
+          "text": "tiny",
+          "startMs": 240879,
+          "endMs": 241326,
+          "role": "narrator"
+        },
+        {
+          "text": "claws",
+          "startMs": 241339,
+          "endMs": 241774,
+          "role": "narrator"
+        },
+        {
+          "text": "from",
+          "startMs": 241788,
+          "endMs": 241972,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 241985,
+          "endMs": 242064,
+          "role": "narrator"
+        },
+        {
+          "text": "wool",
+          "startMs": 242077,
+          "endMs": 242524,
+          "role": "narrator"
+        },
+        {
+          "text": "A",
+          "startMs": 243433,
+          "endMs": 243512,
+          "role": "narrator"
+        },
+        {
+          "text": "few",
+          "startMs": 243525,
+          "endMs": 243816,
+          "role": "narrator"
+        },
+        {
+          "text": "tufts",
+          "startMs": 243829,
+          "endMs": 244211,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 244224,
+          "endMs": 244342,
+          "role": "narrator"
+        },
+        {
+          "text": "fleece",
+          "startMs": 244355,
+          "endMs": 244803,
+          "role": "narrator"
+        },
+        {
+          "text": "came",
+          "startMs": 244816,
+          "endMs": 245093,
+          "role": "narrator"
+        },
+        {
+          "text": "away",
+          "startMs": 245106,
+          "endMs": 245619,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 246528,
+          "endMs": 246660,
+          "role": "narrator"
+        },
+        {
+          "text": "sparrow",
+          "startMs": 246673,
+          "endMs": 247187,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 247200,
+          "endMs": 247358,
+          "role": "narrator"
+        },
+        {
+          "text": "rumpled",
+          "startMs": 247371,
+          "endMs": 247885,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 247898,
+          "endMs": 248003,
+          "role": "narrator"
+        },
+        {
+          "text": "cross",
+          "startMs": 248016,
+          "endMs": 248543,
+          "role": "narrator"
+        },
+        {
+          "text": "but",
+          "startMs": 248859,
+          "endMs": 249017,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 249030,
+          "endMs": 249109,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 249122,
+          "endMs": 249293,
+          "role": "narrator"
+        },
+        {
+          "text": "not",
+          "startMs": 249307,
+          "endMs": 249558,
+          "role": "narrator"
+        },
+        {
+          "text": "hurt",
+          "startMs": 249571,
+          "endMs": 250084,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "The shepherd did not throw him to anyone. He carried him to the fence where his children were watching. The children leaned close.",
+      "startChar": 3299,
+      "endChar": 3429,
+      "startMs": 251128,
+      "endMs": 259835,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 251128,
+          "endMs": 251248,
+          "role": "narrator"
+        },
+        {
+          "text": "shepherd",
+          "startMs": 251261,
+          "endMs": 251682,
+          "role": "narrator"
+        },
+        {
+          "text": "did",
+          "startMs": 251696,
+          "endMs": 251854,
+          "role": "narrator"
+        },
+        {
+          "text": "not",
+          "startMs": 251867,
+          "endMs": 252117,
+          "role": "narrator"
+        },
+        {
+          "text": "throw",
+          "startMs": 252130,
+          "endMs": 252407,
+          "role": "narrator"
+        },
+        {
+          "text": "him",
+          "startMs": 252421,
+          "endMs": 252606,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 252619,
+          "endMs": 252737,
+          "role": "narrator"
+        },
+        {
+          "text": "anyone",
+          "startMs": 252751,
+          "endMs": 253317,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 254230,
+          "endMs": 254389,
+          "role": "narrator"
+        },
+        {
+          "text": "carried",
+          "startMs": 254402,
+          "endMs": 254798,
+          "role": "narrator"
+        },
+        {
+          "text": "him",
+          "startMs": 254811,
+          "endMs": 254956,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 254969,
+          "endMs": 255074,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 255087,
+          "endMs": 255206,
+          "role": "narrator"
+        },
+        {
+          "text": "fence",
+          "startMs": 255219,
+          "endMs": 255614,
+          "role": "narrator"
+        },
+        {
+          "text": "where",
+          "startMs": 255628,
+          "endMs": 255826,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 255839,
+          "endMs": 256023,
+          "role": "narrator"
+        },
+        {
+          "text": "children",
+          "startMs": 256037,
+          "endMs": 256524,
+          "role": "narrator"
+        },
+        {
+          "text": "were",
+          "startMs": 256538,
+          "endMs": 256657,
+          "role": "narrator"
+        },
+        {
+          "text": "watching",
+          "startMs": 256670,
+          "endMs": 257329,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 258239,
+          "endMs": 258371,
+          "role": "narrator"
+        },
+        {
+          "text": "children",
+          "startMs": 258385,
+          "endMs": 258886,
+          "role": "narrator"
+        },
+        {
+          "text": "leaned",
+          "startMs": 258899,
+          "endMs": 259255,
+          "role": "narrator"
+        },
+        {
+          "text": "close",
+          "startMs": 259268,
+          "endMs": 259835,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "“What is this?” asked one.",
+      "startChar": 3430,
+      "endChar": 3454,
+      "startMs": 260871,
+      "endMs": 263668,
+      "words": [
+        {
+          "text": "What",
+          "startMs": 260871,
+          "endMs": 261137,
+          "role": "child"
+        },
+        {
+          "text": "is",
+          "startMs": 261150,
+          "endMs": 261297,
+          "role": "child"
+        },
+        {
+          "text": "this",
+          "startMs": 261310,
+          "endMs": 261763,
+          "role": "child"
+        },
+        {
+          "text": "asked",
+          "startMs": 262789,
+          "endMs": 263202,
+          "role": "narrator"
+        },
+        {
+          "text": "one",
+          "startMs": 263215,
+          "endMs": 263668,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "“This is a bird who copied a greater bird and got stuck,” said the shepherd. “Look at his feet. They are made for twigs and seeds, not for carrying rams.”",
+      "startChar": 3455,
+      "endChar": 3605,
+      "startMs": 264707,
+      "endMs": 275928,
+      "words": [
+        {
+          "text": "This",
+          "startMs": 264707,
+          "endMs": 264906,
+          "role": "shepherd150"
+        },
+        {
+          "text": "is",
+          "startMs": 264919,
+          "endMs": 265011,
+          "role": "shepherd150"
+        },
+        {
+          "text": "a",
+          "startMs": 265024,
+          "endMs": 265104,
+          "role": "shepherd150"
+        },
+        {
+          "text": "bird",
+          "startMs": 265117,
+          "endMs": 265461,
+          "role": "shepherd150"
+        },
+        {
+          "text": "who",
+          "startMs": 265474,
+          "endMs": 265620,
+          "role": "shepherd150"
+        },
+        {
+          "text": "copied",
+          "startMs": 265633,
+          "endMs": 265951,
+          "role": "shepherd150"
+        },
+        {
+          "text": "a",
+          "startMs": 265964,
+          "endMs": 266030,
+          "role": "shepherd150"
+        },
+        {
+          "text": "greater",
+          "startMs": 266043,
+          "endMs": 266427,
+          "role": "shepherd150"
+        },
+        {
+          "text": "bird",
+          "startMs": 266440,
+          "endMs": 266797,
+          "role": "shepherd150"
+        },
+        {
+          "text": "and",
+          "startMs": 266810,
+          "endMs": 266890,
+          "role": "shepherd150"
+        },
+        {
+          "text": "got",
+          "startMs": 266903,
+          "endMs": 267102,
+          "role": "shepherd150"
+        },
+        {
+          "text": "stuck",
+          "startMs": 267115,
+          "endMs": 267578,
+          "role": "shepherd150"
+        },
+        {
+          "text": "said",
+          "startMs": 268617,
+          "endMs": 268923,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 268937,
+          "endMs": 269030,
+          "role": "narrator"
+        },
+        {
+          "text": "shepherd",
+          "startMs": 269043,
+          "endMs": 269589,
+          "role": "narrator"
+        },
+        {
+          "text": "Look",
+          "startMs": 270630,
+          "endMs": 270894,
+          "role": "shepherd150"
+        },
+        {
+          "text": "at",
+          "startMs": 270907,
+          "endMs": 271014,
+          "role": "shepherd150"
+        },
+        {
+          "text": "his",
+          "startMs": 271027,
+          "endMs": 271224,
+          "role": "shepherd150"
+        },
+        {
+          "text": "feet",
+          "startMs": 271237,
+          "endMs": 271674,
+          "role": "shepherd150"
+        },
+        {
+          "text": "They",
+          "startMs": 272587,
+          "endMs": 272759,
+          "role": "shepherd150"
+        },
+        {
+          "text": "are",
+          "startMs": 272772,
+          "endMs": 272891,
+          "role": "shepherd150"
+        },
+        {
+          "text": "made",
+          "startMs": 272904,
+          "endMs": 273181,
+          "role": "shepherd150"
+        },
+        {
+          "text": "for",
+          "startMs": 273194,
+          "endMs": 273301,
+          "role": "shepherd150"
+        },
+        {
+          "text": "twigs",
+          "startMs": 273314,
+          "endMs": 273736,
+          "role": "shepherd150"
+        },
+        {
+          "text": "and",
+          "startMs": 273749,
+          "endMs": 273855,
+          "role": "shepherd150"
+        },
+        {
+          "text": "seeds",
+          "startMs": 273868,
+          "endMs": 274330,
+          "role": "shepherd150"
+        },
+        {
+          "text": "not",
+          "startMs": 274528,
+          "endMs": 274740,
+          "role": "shepherd150"
+        },
+        {
+          "text": "for",
+          "startMs": 274753,
+          "endMs": 274858,
+          "role": "shepherd150"
+        },
+        {
+          "text": "carrying",
+          "startMs": 274871,
+          "endMs": 275321,
+          "role": "shepherd150"
+        },
+        {
+          "text": "rams",
+          "startMs": 275334,
+          "endMs": 275928,
+          "role": "shepherd150"
+        }
+      ]
+    },
+    {
+      "text": "The children laughed, not unkindly. The sparrow hid his face under his wing. One child asked if they might keep him. The shepherd shook his head. “A sparrow belongs in the hedge, not in a pocket,” he said. He opened his hand. For a moment the sparrow stayed there, ashamed. Then he hopped to the fence, shook his feathers straight, and looked at the ram, who was still chewing. The ram flicked an ear, as if the whole adventure had been a fly.",
+      "startChar": 3606,
+      "endChar": 4047,
+      "startMs": 276940,
+      "endMs": 310825,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 276940,
+          "endMs": 277072,
+          "role": "narrator"
+        },
+        {
+          "text": "children",
+          "startMs": 277085,
+          "endMs": 277520,
+          "role": "narrator"
+        },
+        {
+          "text": "laughed",
+          "startMs": 277533,
+          "endMs": 278047,
+          "role": "narrator"
+        },
+        {
+          "text": "not",
+          "startMs": 278285,
+          "endMs": 278522,
+          "role": "narrator"
+        },
+        {
+          "text": "unkindly",
+          "startMs": 278535,
+          "endMs": 279326,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 280251,
+          "endMs": 280383,
+          "role": "narrator"
+        },
+        {
+          "text": "sparrow",
+          "startMs": 280396,
+          "endMs": 280910,
+          "role": "narrator"
+        },
+        {
+          "text": "hid",
+          "startMs": 280923,
+          "endMs": 281135,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 281148,
+          "endMs": 281319,
+          "role": "narrator"
+        },
+        {
+          "text": "face",
+          "startMs": 281332,
+          "endMs": 281689,
+          "role": "narrator"
+        },
+        {
+          "text": "under",
+          "startMs": 281702,
+          "endMs": 281925,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 281939,
+          "endMs": 282137,
+          "role": "narrator"
+        },
+        {
+          "text": "wing",
+          "startMs": 282150,
+          "endMs": 282571,
+          "role": "narrator"
+        },
+        {
+          "text": "One",
+          "startMs": 283481,
+          "endMs": 283797,
+          "role": "narrator"
+        },
+        {
+          "text": "child",
+          "startMs": 283811,
+          "endMs": 284245,
+          "role": "narrator"
+        },
+        {
+          "text": "asked",
+          "startMs": 284258,
+          "endMs": 284602,
+          "role": "narrator"
+        },
+        {
+          "text": "if",
+          "startMs": 284615,
+          "endMs": 284720,
+          "role": "narrator"
+        },
+        {
+          "text": "they",
+          "startMs": 284733,
+          "endMs": 284851,
+          "role": "narrator"
+        },
+        {
+          "text": "might",
+          "startMs": 284865,
+          "endMs": 285168,
+          "role": "narrator"
+        },
+        {
+          "text": "keep",
+          "startMs": 285181,
+          "endMs": 285458,
+          "role": "narrator"
+        },
+        {
+          "text": "him",
+          "startMs": 285471,
+          "endMs": 285788,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 286698,
+          "endMs": 286829,
+          "role": "narrator"
+        },
+        {
+          "text": "shepherd",
+          "startMs": 286842,
+          "endMs": 287264,
+          "role": "narrator"
+        },
+        {
+          "text": "shook",
+          "startMs": 287278,
+          "endMs": 287580,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 287593,
+          "endMs": 287739,
+          "role": "narrator"
+        },
+        {
+          "text": "head",
+          "startMs": 287752,
+          "endMs": 288173,
+          "role": "narrator"
+        },
+        {
+          "text": "A",
+          "startMs": 289203,
+          "endMs": 289282,
+          "role": "shepherd150"
+        },
+        {
+          "text": "sparrow",
+          "startMs": 289295,
+          "endMs": 289719,
+          "role": "shepherd150"
+        },
+        {
+          "text": "belongs",
+          "startMs": 289732,
+          "endMs": 290182,
+          "role": "shepherd150"
+        },
+        {
+          "text": "in",
+          "startMs": 290195,
+          "endMs": 290275,
+          "role": "shepherd150"
+        },
+        {
+          "text": "the",
+          "startMs": 290288,
+          "endMs": 290381,
+          "role": "shepherd150"
+        },
+        {
+          "text": "hedge",
+          "startMs": 290394,
+          "endMs": 290804,
+          "role": "shepherd150"
+        },
+        {
+          "text": "not",
+          "startMs": 290976,
+          "endMs": 291201,
+          "role": "shepherd150"
+        },
+        {
+          "text": "in",
+          "startMs": 291215,
+          "endMs": 291294,
+          "role": "shepherd150"
+        },
+        {
+          "text": "a",
+          "startMs": 291307,
+          "endMs": 291360,
+          "role": "shepherd150"
+        },
+        {
+          "text": "pocket",
+          "startMs": 291373,
+          "endMs": 291890,
+          "role": "shepherd150"
+        },
+        {
+          "text": "he",
+          "startMs": 292920,
+          "endMs": 293078,
+          "role": "narrator"
+        },
+        {
+          "text": "said",
+          "startMs": 293091,
+          "endMs": 293513,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 294425,
+          "endMs": 294635,
+          "role": "narrator"
+        },
+        {
+          "text": "opened",
+          "startMs": 294648,
+          "endMs": 295044,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 295057,
+          "endMs": 295215,
+          "role": "narrator"
+        },
+        {
+          "text": "hand",
+          "startMs": 295228,
+          "endMs": 295742,
+          "role": "narrator"
+        },
+        {
+          "text": "For",
+          "startMs": 296650,
+          "endMs": 296849,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 296862,
+          "endMs": 296928,
+          "role": "narrator"
+        },
+        {
+          "text": "moment",
+          "startMs": 296941,
+          "endMs": 297388,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 297401,
+          "endMs": 297507,
+          "role": "narrator"
+        },
+        {
+          "text": "sparrow",
+          "startMs": 297520,
+          "endMs": 298008,
+          "role": "narrator"
+        },
+        {
+          "text": "stayed",
+          "startMs": 298021,
+          "endMs": 298430,
+          "role": "narrator"
+        },
+        {
+          "text": "there",
+          "startMs": 298443,
+          "endMs": 298719,
+          "role": "narrator"
+        },
+        {
+          "text": "ashamed",
+          "startMs": 298982,
+          "endMs": 299615,
+          "role": "narrator"
+        },
+        {
+          "text": "Then",
+          "startMs": 300524,
+          "endMs": 300748,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 300761,
+          "endMs": 300919,
+          "role": "narrator"
+        },
+        {
+          "text": "hopped",
+          "startMs": 300932,
+          "endMs": 301196,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 301209,
+          "endMs": 301288,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 301301,
+          "endMs": 301420,
+          "role": "narrator"
+        },
+        {
+          "text": "fence",
+          "startMs": 301433,
+          "endMs": 301960,
+          "role": "narrator"
+        },
+        {
+          "text": "shook",
+          "startMs": 302157,
+          "endMs": 302434,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 302447,
+          "endMs": 302618,
+          "role": "narrator"
+        },
+        {
+          "text": "feathers",
+          "startMs": 302631,
+          "endMs": 302961,
+          "role": "narrator"
+        },
+        {
+          "text": "straight",
+          "startMs": 302974,
+          "endMs": 303461,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 303699,
+          "endMs": 303817,
+          "role": "narrator"
+        },
+        {
+          "text": "looked",
+          "startMs": 303831,
+          "endMs": 304120,
+          "role": "narrator"
+        },
+        {
+          "text": "at",
+          "startMs": 304133,
+          "endMs": 304225,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 304238,
+          "endMs": 304344,
+          "role": "narrator"
+        },
+        {
+          "text": "ram",
+          "startMs": 304357,
+          "endMs": 304792,
+          "role": "narrator"
+        },
+        {
+          "text": "who",
+          "startMs": 305016,
+          "endMs": 305121,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 305134,
+          "endMs": 305292,
+          "role": "narrator"
+        },
+        {
+          "text": "still",
+          "startMs": 305306,
+          "endMs": 305622,
+          "role": "narrator"
+        },
+        {
+          "text": "chewing",
+          "startMs": 305635,
+          "endMs": 306135,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 307045,
+          "endMs": 307190,
+          "role": "narrator"
+        },
+        {
+          "text": "ram",
+          "startMs": 307203,
+          "endMs": 307506,
+          "role": "narrator"
+        },
+        {
+          "text": "flicked",
+          "startMs": 307519,
+          "endMs": 307888,
+          "role": "narrator"
+        },
+        {
+          "text": "an",
+          "startMs": 307901,
+          "endMs": 308033,
+          "role": "narrator"
+        },
+        {
+          "text": "ear",
+          "startMs": 308046,
+          "endMs": 308362,
+          "role": "narrator"
+        },
+        {
+          "text": "as",
+          "startMs": 308612,
+          "endMs": 308771,
+          "role": "narrator"
+        },
+        {
+          "text": "if",
+          "startMs": 308784,
+          "endMs": 308929,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 308942,
+          "endMs": 309021,
+          "role": "narrator"
+        },
+        {
+          "text": "whole",
+          "startMs": 309034,
+          "endMs": 309337,
+          "role": "narrator"
+        },
+        {
+          "text": "adventure",
+          "startMs": 309350,
+          "endMs": 309877,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 309890,
+          "endMs": 310048,
+          "role": "narrator"
+        },
+        {
+          "text": "been",
+          "startMs": 310061,
+          "endMs": 310219,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 310232,
+          "endMs": 310285,
+          "role": "narrator"
+        },
+        {
+          "text": "fly",
+          "startMs": 310298,
+          "endMs": 310825,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "The eagle’s shadow did not return. The lamb slept by its mother. The sparrow sat on the post and thought about size, and about pride, and about the difference between a grand idea and a sensible breakfast. A breeze moved the grass. The ram lay down in the shade.",
+      "startChar": 4048,
+      "endChar": 4310,
+      "startMs": 311854,
+      "endMs": 331391,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 311854,
+          "endMs": 311986,
+          "role": "narrator"
+        },
+        {
+          "text": "eagle’s",
+          "startMs": 311999,
+          "endMs": 312434,
+          "role": "narrator"
+        },
+        {
+          "text": "shadow",
+          "startMs": 312447,
+          "endMs": 312868,
+          "role": "narrator"
+        },
+        {
+          "text": "did",
+          "startMs": 312881,
+          "endMs": 313079,
+          "role": "narrator"
+        },
+        {
+          "text": "not",
+          "startMs": 313092,
+          "endMs": 313343,
+          "role": "narrator"
+        },
+        {
+          "text": "return",
+          "startMs": 313356,
+          "endMs": 313961,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 314873,
+          "endMs": 315018,
+          "role": "narrator"
+        },
+        {
+          "text": "lamb",
+          "startMs": 315032,
+          "endMs": 315361,
+          "role": "narrator"
+        },
+        {
+          "text": "slept",
+          "startMs": 315374,
+          "endMs": 315834,
+          "role": "narrator"
+        },
+        {
+          "text": "by",
+          "startMs": 315848,
+          "endMs": 316007,
+          "role": "narrator"
+        },
+        {
+          "text": "its",
+          "startMs": 316020,
+          "endMs": 316204,
+          "role": "narrator"
+        },
+        {
+          "text": "mother",
+          "startMs": 316217,
+          "endMs": 316704,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 317626,
+          "endMs": 317744,
+          "role": "narrator"
+        },
+        {
+          "text": "sparrow",
+          "startMs": 317758,
+          "endMs": 318272,
+          "role": "narrator"
+        },
+        {
+          "text": "sat",
+          "startMs": 318285,
+          "endMs": 318601,
+          "role": "narrator"
+        },
+        {
+          "text": "on",
+          "startMs": 318614,
+          "endMs": 318706,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 318719,
+          "endMs": 318812,
+          "role": "narrator"
+        },
+        {
+          "text": "post",
+          "startMs": 318825,
+          "endMs": 319259,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 319273,
+          "endMs": 319378,
+          "role": "narrator"
+        },
+        {
+          "text": "thought",
+          "startMs": 319391,
+          "endMs": 319708,
+          "role": "narrator"
+        },
+        {
+          "text": "about",
+          "startMs": 319721,
+          "endMs": 320024,
+          "role": "narrator"
+        },
+        {
+          "text": "size",
+          "startMs": 320037,
+          "endMs": 320576,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 320867,
+          "endMs": 320998,
+          "role": "narrator"
+        },
+        {
+          "text": "about",
+          "startMs": 321012,
+          "endMs": 321314,
+          "role": "narrator"
+        },
+        {
+          "text": "pride",
+          "startMs": 321327,
+          "endMs": 321815,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 322118,
+          "endMs": 322249,
+          "role": "narrator"
+        },
+        {
+          "text": "about",
+          "startMs": 322263,
+          "endMs": 322553,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 322566,
+          "endMs": 322685,
+          "role": "narrator"
+        },
+        {
+          "text": "difference",
+          "startMs": 322698,
+          "endMs": 323211,
+          "role": "narrator"
+        },
+        {
+          "text": "between",
+          "startMs": 323224,
+          "endMs": 323580,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 323593,
+          "endMs": 323659,
+          "role": "narrator"
+        },
+        {
+          "text": "grand",
+          "startMs": 323672,
+          "endMs": 324041,
+          "role": "narrator"
+        },
+        {
+          "text": "idea",
+          "startMs": 324054,
+          "endMs": 324568,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 324581,
+          "endMs": 324739,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 324752,
+          "endMs": 324805,
+          "role": "narrator"
+        },
+        {
+          "text": "sensible",
+          "startMs": 324818,
+          "endMs": 325424,
+          "role": "narrator"
+        },
+        {
+          "text": "breakfast",
+          "startMs": 325438,
+          "endMs": 326135,
+          "role": "narrator"
+        },
+        {
+          "text": "A",
+          "startMs": 327057,
+          "endMs": 327190,
+          "role": "narrator"
+        },
+        {
+          "text": "breeze",
+          "startMs": 327203,
+          "endMs": 327637,
+          "role": "narrator"
+        },
+        {
+          "text": "moved",
+          "startMs": 327650,
+          "endMs": 327966,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 327979,
+          "endMs": 328071,
+          "role": "narrator"
+        },
+        {
+          "text": "grass",
+          "startMs": 328084,
+          "endMs": 328664,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 329573,
+          "endMs": 329718,
+          "role": "narrator"
+        },
+        {
+          "text": "ram",
+          "startMs": 329731,
+          "endMs": 330048,
+          "role": "narrator"
+        },
+        {
+          "text": "lay",
+          "startMs": 330061,
+          "endMs": 330298,
+          "role": "narrator"
+        },
+        {
+          "text": "down",
+          "startMs": 330311,
+          "endMs": 330640,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 330653,
+          "endMs": 330758,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 330772,
+          "endMs": 330850,
+          "role": "narrator"
+        },
+        {
+          "text": "shade",
+          "startMs": 330864,
+          "endMs": 331391,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "When the children went in, the shepherd left a few crumbs by the trough, as he always did. The sparrow ate them. They tasted better than any dream of being an eagle. He flew to his nest in the hedge, tucked his feet under him, and listened to the evening sounds of the fold: the sheep settling, the gate clicking, the wind in the dry grass.",
+      "startChar": 4311,
+      "endChar": 4651,
+      "startMs": 332420,
+      "endMs": 354878,
+      "words": [
+        {
+          "text": "When",
+          "startMs": 332420,
+          "endMs": 332644,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 332657,
+          "endMs": 332762,
+          "role": "narrator"
+        },
+        {
+          "text": "children",
+          "startMs": 332775,
+          "endMs": 333224,
+          "role": "narrator"
+        },
+        {
+          "text": "went",
+          "startMs": 333237,
+          "endMs": 333526,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 333540,
+          "endMs": 333776,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 334014,
+          "endMs": 334120,
+          "role": "narrator"
+        },
+        {
+          "text": "shepherd",
+          "startMs": 334133,
+          "endMs": 334554,
+          "role": "narrator"
+        },
+        {
+          "text": "left",
+          "startMs": 334567,
+          "endMs": 334817,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 334830,
+          "endMs": 334896,
+          "role": "narrator"
+        },
+        {
+          "text": "few",
+          "startMs": 334909,
+          "endMs": 335173,
+          "role": "narrator"
+        },
+        {
+          "text": "crumbs",
+          "startMs": 335186,
+          "endMs": 335620,
+          "role": "narrator"
+        },
+        {
+          "text": "by",
+          "startMs": 335634,
+          "endMs": 335752,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 335765,
+          "endMs": 335884,
+          "role": "narrator"
+        },
+        {
+          "text": "trough",
+          "startMs": 335897,
+          "endMs": 336371,
+          "role": "narrator"
+        },
+        {
+          "text": "as",
+          "startMs": 336569,
+          "endMs": 336740,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 336753,
+          "endMs": 336898,
+          "role": "narrator"
+        },
+        {
+          "text": "always",
+          "startMs": 336911,
+          "endMs": 337333,
+          "role": "narrator"
+        },
+        {
+          "text": "did",
+          "startMs": 337346,
+          "endMs": 337715,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 338626,
+          "endMs": 338758,
+          "role": "narrator"
+        },
+        {
+          "text": "sparrow",
+          "startMs": 338771,
+          "endMs": 339258,
+          "role": "narrator"
+        },
+        {
+          "text": "ate",
+          "startMs": 339272,
+          "endMs": 339509,
+          "role": "narrator"
+        },
+        {
+          "text": "them",
+          "startMs": 339522,
+          "endMs": 339851,
+          "role": "narrator"
+        },
+        {
+          "text": "They",
+          "startMs": 340773,
+          "endMs": 340944,
+          "role": "narrator"
+        },
+        {
+          "text": "tasted",
+          "startMs": 340957,
+          "endMs": 341498,
+          "role": "narrator"
+        },
+        {
+          "text": "better",
+          "startMs": 341511,
+          "endMs": 341866,
+          "role": "narrator"
+        },
+        {
+          "text": "than",
+          "startMs": 341879,
+          "endMs": 342063,
+          "role": "narrator"
+        },
+        {
+          "text": "any",
+          "startMs": 342077,
+          "endMs": 342300,
+          "role": "narrator"
+        },
+        {
+          "text": "dream",
+          "startMs": 342313,
+          "endMs": 342670,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 342683,
+          "endMs": 342814,
+          "role": "narrator"
+        },
+        {
+          "text": "being",
+          "startMs": 342828,
+          "endMs": 343051,
+          "role": "narrator"
+        },
+        {
+          "text": "an",
+          "startMs": 343064,
+          "endMs": 343170,
+          "role": "narrator"
+        },
+        {
+          "text": "eagle",
+          "startMs": 343183,
+          "endMs": 343710,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 344619,
+          "endMs": 344790,
+          "role": "narrator"
+        },
+        {
+          "text": "flew",
+          "startMs": 344803,
+          "endMs": 345093,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 345106,
+          "endMs": 345224,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 345237,
+          "endMs": 345422,
+          "role": "narrator"
+        },
+        {
+          "text": "nest",
+          "startMs": 345435,
+          "endMs": 345752,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 345765,
+          "endMs": 345857,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 345870,
+          "endMs": 345936,
+          "role": "narrator"
+        },
+        {
+          "text": "hedge",
+          "startMs": 345949,
+          "endMs": 346423,
+          "role": "narrator"
+        },
+        {
+          "text": "tucked",
+          "startMs": 346620,
+          "endMs": 346924,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 346937,
+          "endMs": 347095,
+          "role": "narrator"
+        },
+        {
+          "text": "feet",
+          "startMs": 347108,
+          "endMs": 347384,
+          "role": "narrator"
+        },
+        {
+          "text": "under",
+          "startMs": 347397,
+          "endMs": 347621,
+          "role": "narrator"
+        },
+        {
+          "text": "him",
+          "startMs": 347634,
+          "endMs": 347951,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 348280,
+          "endMs": 348411,
+          "role": "narrator"
+        },
+        {
+          "text": "listened",
+          "startMs": 348425,
+          "endMs": 348846,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 348859,
+          "endMs": 348952,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 348965,
+          "endMs": 349097,
+          "role": "narrator"
+        },
+        {
+          "text": "evening",
+          "startMs": 349110,
+          "endMs": 349518,
+          "role": "narrator"
+        },
+        {
+          "text": "sounds",
+          "startMs": 349531,
+          "endMs": 349899,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 349912,
+          "endMs": 350019,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 350032,
+          "endMs": 350124,
+          "role": "narrator"
+        },
+        {
+          "text": "fold",
+          "startMs": 350137,
+          "endMs": 350611,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 350874,
+          "endMs": 350979,
+          "role": "narrator"
+        },
+        {
+          "text": "sheep",
+          "startMs": 350992,
+          "endMs": 351336,
+          "role": "narrator"
+        },
+        {
+          "text": "settling",
+          "startMs": 351349,
+          "endMs": 351941,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 352100,
+          "endMs": 352218,
+          "role": "narrator"
+        },
+        {
+          "text": "gate",
+          "startMs": 352231,
+          "endMs": 352534,
+          "role": "narrator"
+        },
+        {
+          "text": "clicking",
+          "startMs": 352547,
+          "endMs": 353073,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 353272,
+          "endMs": 353390,
+          "role": "narrator"
+        },
+        {
+          "text": "wind",
+          "startMs": 353403,
+          "endMs": 353732,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 353745,
+          "endMs": 353864,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 353877,
+          "endMs": 353982,
+          "role": "narrator"
+        },
+        {
+          "text": "dry",
+          "startMs": 353995,
+          "endMs": 354299,
+          "role": "narrator"
+        },
+        {
+          "text": "grass",
+          "startMs": 354312,
+          "endMs": 354878,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "He did not try to lift a ram again. Sometimes he still looked at the sky when a large bird passed, but then he looked at his own small feet and remembered the wool. The next morning he sang a quieter song. The hen by the fence clucked, and this time the sparrow nodded back. The shepherd, counting his flock at dusk, saw the sparrow and nodded. The ram dozed. The fold grew quiet, and the little bird who had tried to be huge slept safely in his ordinary nest, with the crumbs of an ordinary day still sweet in his memory.",
+      "startChar": 4652,
+      "endChar": 5174,
+      "startMs": 355914,
+      "endMs": 391819,
+      "words": [
+        {
+          "text": "He",
+          "startMs": 355914,
+          "endMs": 356046,
+          "role": "narrator"
+        },
+        {
+          "text": "did",
+          "startMs": 356059,
+          "endMs": 356217,
+          "role": "narrator"
+        },
+        {
+          "text": "not",
+          "startMs": 356230,
+          "endMs": 356454,
+          "role": "narrator"
+        },
+        {
+          "text": "try",
+          "startMs": 356467,
+          "endMs": 356718,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 356731,
+          "endMs": 356862,
+          "role": "narrator"
+        },
+        {
+          "text": "lift",
+          "startMs": 356876,
+          "endMs": 357139,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 357152,
+          "endMs": 357205,
+          "role": "narrator"
+        },
+        {
+          "text": "ram",
+          "startMs": 357218,
+          "endMs": 357507,
+          "role": "narrator"
+        },
+        {
+          "text": "again",
+          "startMs": 357520,
+          "endMs": 358020,
+          "role": "narrator"
+        },
+        {
+          "text": "Sometimes",
+          "startMs": 358932,
+          "endMs": 359563,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 359577,
+          "endMs": 359682,
+          "role": "narrator"
+        },
+        {
+          "text": "still",
+          "startMs": 359695,
+          "endMs": 359998,
+          "role": "narrator"
+        },
+        {
+          "text": "looked",
+          "startMs": 360012,
+          "endMs": 360301,
+          "role": "narrator"
+        },
+        {
+          "text": "at",
+          "startMs": 360315,
+          "endMs": 360393,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 360407,
+          "endMs": 360512,
+          "role": "narrator"
+        },
+        {
+          "text": "sky",
+          "startMs": 360525,
+          "endMs": 360920,
+          "role": "narrator"
+        },
+        {
+          "text": "when",
+          "startMs": 360933,
+          "endMs": 361143,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 361157,
+          "endMs": 361209,
+          "role": "narrator"
+        },
+        {
+          "text": "large",
+          "startMs": 361222,
+          "endMs": 361565,
+          "role": "narrator"
+        },
+        {
+          "text": "bird",
+          "startMs": 361578,
+          "endMs": 361855,
+          "role": "narrator"
+        },
+        {
+          "text": "passed",
+          "startMs": 361868,
+          "endMs": 362434,
+          "role": "narrator"
+        },
+        {
+          "text": "but",
+          "startMs": 362737,
+          "endMs": 362868,
+          "role": "narrator"
+        },
+        {
+          "text": "then",
+          "startMs": 362881,
+          "endMs": 363052,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 363066,
+          "endMs": 363210,
+          "role": "narrator"
+        },
+        {
+          "text": "looked",
+          "startMs": 363223,
+          "endMs": 363527,
+          "role": "narrator"
+        },
+        {
+          "text": "at",
+          "startMs": 363540,
+          "endMs": 363632,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 363645,
+          "endMs": 363790,
+          "role": "narrator"
+        },
+        {
+          "text": "own",
+          "startMs": 363803,
+          "endMs": 364014,
+          "role": "narrator"
+        },
+        {
+          "text": "small",
+          "startMs": 364027,
+          "endMs": 364422,
+          "role": "narrator"
+        },
+        {
+          "text": "feet",
+          "startMs": 364435,
+          "endMs": 364764,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 364777,
+          "endMs": 364856,
+          "role": "narrator"
+        },
+        {
+          "text": "remembered",
+          "startMs": 364869,
+          "endMs": 365370,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 365383,
+          "endMs": 365475,
+          "role": "narrator"
+        },
+        {
+          "text": "wool",
+          "startMs": 365489,
+          "endMs": 365975,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 366884,
+          "endMs": 367016,
+          "role": "narrator"
+        },
+        {
+          "text": "next",
+          "startMs": 367029,
+          "endMs": 367411,
+          "role": "narrator"
+        },
+        {
+          "text": "morning",
+          "startMs": 367424,
+          "endMs": 367845,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 367858,
+          "endMs": 367990,
+          "role": "narrator"
+        },
+        {
+          "text": "sang",
+          "startMs": 368003,
+          "endMs": 368292,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 368305,
+          "endMs": 368371,
+          "role": "narrator"
+        },
+        {
+          "text": "quieter",
+          "startMs": 368384,
+          "endMs": 368885,
+          "role": "narrator"
+        },
+        {
+          "text": "song",
+          "startMs": 368898,
+          "endMs": 369385,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 370294,
+          "endMs": 370399,
+          "role": "narrator"
+        },
+        {
+          "text": "hen",
+          "startMs": 370413,
+          "endMs": 370702,
+          "role": "narrator"
+        },
+        {
+          "text": "by",
+          "startMs": 370715,
+          "endMs": 370873,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 370886,
+          "endMs": 371005,
+          "role": "narrator"
+        },
+        {
+          "text": "fence",
+          "startMs": 371018,
+          "endMs": 371347,
+          "role": "narrator"
+        },
+        {
+          "text": "clucked",
+          "startMs": 371360,
+          "endMs": 371835,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 372111,
+          "endMs": 372256,
+          "role": "narrator"
+        },
+        {
+          "text": "this",
+          "startMs": 372269,
+          "endMs": 372466,
+          "role": "narrator"
+        },
+        {
+          "text": "time",
+          "startMs": 372479,
+          "endMs": 372782,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 372795,
+          "endMs": 372887,
+          "role": "narrator"
+        },
+        {
+          "text": "sparrow",
+          "startMs": 372900,
+          "endMs": 373387,
+          "role": "narrator"
+        },
+        {
+          "text": "nodded",
+          "startMs": 373400,
+          "endMs": 373783,
+          "role": "narrator"
+        },
+        {
+          "text": "back",
+          "startMs": 373796,
+          "endMs": 374270,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 375192,
+          "endMs": 375310,
+          "role": "narrator"
+        },
+        {
+          "text": "shepherd",
+          "startMs": 375324,
+          "endMs": 375850,
+          "role": "narrator"
+        },
+        {
+          "text": "counting",
+          "startMs": 376034,
+          "endMs": 376481,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 376495,
+          "endMs": 376652,
+          "role": "narrator"
+        },
+        {
+          "text": "flock",
+          "startMs": 376666,
+          "endMs": 376969,
+          "role": "narrator"
+        },
+        {
+          "text": "at",
+          "startMs": 376982,
+          "endMs": 377127,
+          "role": "narrator"
+        },
+        {
+          "text": "dusk",
+          "startMs": 377140,
+          "endMs": 377601,
+          "role": "narrator"
+        },
+        {
+          "text": "saw",
+          "startMs": 377798,
+          "endMs": 378035,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 378048,
+          "endMs": 378180,
+          "role": "narrator"
+        },
+        {
+          "text": "sparrow",
+          "startMs": 378193,
+          "endMs": 378720,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 378733,
+          "endMs": 378891,
+          "role": "narrator"
+        },
+        {
+          "text": "nodded",
+          "startMs": 378904,
+          "endMs": 379391,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 380300,
+          "endMs": 380445,
+          "role": "narrator"
+        },
+        {
+          "text": "ram",
+          "startMs": 380458,
+          "endMs": 380787,
+          "role": "narrator"
+        },
+        {
+          "text": "dozed",
+          "startMs": 380800,
+          "endMs": 381366,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 382275,
+          "endMs": 382420,
+          "role": "narrator"
+        },
+        {
+          "text": "fold",
+          "startMs": 382433,
+          "endMs": 382801,
+          "role": "narrator"
+        },
+        {
+          "text": "grew",
+          "startMs": 382814,
+          "endMs": 383038,
+          "role": "narrator"
+        },
+        {
+          "text": "quiet",
+          "startMs": 383051,
+          "endMs": 383657,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 383934,
+          "endMs": 384065,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 384079,
+          "endMs": 384184,
+          "role": "narrator"
+        },
+        {
+          "text": "little",
+          "startMs": 384197,
+          "endMs": 384552,
+          "role": "narrator"
+        },
+        {
+          "text": "bird",
+          "startMs": 384565,
+          "endMs": 384894,
+          "role": "narrator"
+        },
+        {
+          "text": "who",
+          "startMs": 384907,
+          "endMs": 385039,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 385052,
+          "endMs": 385198,
+          "role": "narrator"
+        },
+        {
+          "text": "tried",
+          "startMs": 385211,
+          "endMs": 385527,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 385540,
+          "endMs": 385632,
+          "role": "narrator"
+        },
+        {
+          "text": "be",
+          "startMs": 385645,
+          "endMs": 385764,
+          "role": "narrator"
+        },
+        {
+          "text": "huge",
+          "startMs": 385777,
+          "endMs": 386224,
+          "role": "narrator"
+        },
+        {
+          "text": "slept",
+          "startMs": 386237,
+          "endMs": 386619,
+          "role": "narrator"
+        },
+        {
+          "text": "safely",
+          "startMs": 386632,
+          "endMs": 387120,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 387133,
+          "endMs": 387225,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 387238,
+          "endMs": 387396,
+          "role": "narrator"
+        },
+        {
+          "text": "ordinary",
+          "startMs": 387409,
+          "endMs": 387883,
+          "role": "narrator"
+        },
+        {
+          "text": "nest",
+          "startMs": 387896,
+          "endMs": 388357,
+          "role": "narrator"
+        },
+        {
+          "text": "with",
+          "startMs": 388595,
+          "endMs": 388726,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 388739,
+          "endMs": 388832,
+          "role": "narrator"
+        },
+        {
+          "text": "crumbs",
+          "startMs": 388845,
+          "endMs": 389187,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 389200,
+          "endMs": 389305,
+          "role": "narrator"
+        },
+        {
+          "text": "an",
+          "startMs": 389318,
+          "endMs": 389450,
+          "role": "narrator"
+        },
+        {
+          "text": "ordinary",
+          "startMs": 389463,
+          "endMs": 389976,
+          "role": "narrator"
+        },
+        {
+          "text": "day",
+          "startMs": 389989,
+          "endMs": 390213,
+          "role": "narrator"
+        },
+        {
+          "text": "still",
+          "startMs": 390226,
+          "endMs": 390556,
+          "role": "narrator"
+        },
+        {
+          "text": "sweet",
+          "startMs": 390569,
+          "endMs": 390964,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 390977,
+          "endMs": 391083,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 391096,
+          "endMs": 391280,
+          "role": "narrator"
+        },
+        {
+          "text": "memory",
+          "startMs": 391293,
+          "endMs": 391819,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "A small bird is safest with small feet. Do not try to lift a ram, and do not borrow an eagle’s dream.",
+      "startChar": 5175,
+      "endChar": 5276,
+      "startMs": 392854,
+      "endMs": 400823,
+      "words": [
+        {
+          "text": "A",
+          "startMs": 392854,
+          "endMs": 392943,
+          "role": "moral"
+        },
+        {
+          "text": "small",
+          "startMs": 392958,
+          "endMs": 393430,
+          "role": "moral"
+        },
+        {
+          "text": "bird",
+          "startMs": 393445,
+          "endMs": 393768,
+          "role": "moral"
+        },
+        {
+          "text": "is",
+          "startMs": 393784,
+          "endMs": 393990,
+          "role": "moral"
+        },
+        {
+          "text": "safest",
+          "startMs": 394004,
+          "endMs": 394564,
+          "role": "moral"
+        },
+        {
+          "text": "with",
+          "startMs": 394579,
+          "endMs": 394756,
+          "role": "moral"
+        },
+        {
+          "text": "small",
+          "startMs": 394771,
+          "endMs": 395213,
+          "role": "moral"
+        },
+        {
+          "text": "feet",
+          "startMs": 395228,
+          "endMs": 395729,
+          "role": "moral"
+        },
+        {
+          "text": "Do",
+          "startMs": 396756,
+          "endMs": 396917,
+          "role": "moral"
+        },
+        {
+          "text": "not",
+          "startMs": 396932,
+          "endMs": 397198,
+          "role": "moral"
+        },
+        {
+          "text": "try",
+          "startMs": 397212,
+          "endMs": 397477,
+          "role": "moral"
+        },
+        {
+          "text": "to",
+          "startMs": 397492,
+          "endMs": 397610,
+          "role": "moral"
+        },
+        {
+          "text": "lift",
+          "startMs": 397625,
+          "endMs": 397935,
+          "role": "moral"
+        },
+        {
+          "text": "a",
+          "startMs": 397950,
+          "endMs": 398023,
+          "role": "moral"
+        },
+        {
+          "text": "ram",
+          "startMs": 398038,
+          "endMs": 398451,
+          "role": "moral"
+        },
+        {
+          "text": "and",
+          "startMs": 398730,
+          "endMs": 398834,
+          "role": "moral"
+        },
+        {
+          "text": "do",
+          "startMs": 398849,
+          "endMs": 399025,
+          "role": "moral"
+        },
+        {
+          "text": "not",
+          "startMs": 399040,
+          "endMs": 399335,
+          "role": "moral"
+        },
+        {
+          "text": "borrow",
+          "startMs": 399350,
+          "endMs": 399689,
+          "role": "moral"
+        },
+        {
+          "text": "an",
+          "startMs": 399704,
+          "endMs": 399821,
+          "role": "moral"
+        },
+        {
+          "text": "eagle’s",
+          "startMs": 399836,
+          "endMs": 400278,
+          "role": "moral"
+        },
+        {
+          "text": "dream",
+          "startMs": 400293,
+          "endMs": 400823,
+          "role": "moral"
+        }
+      ]
+    }
+  ]
+}

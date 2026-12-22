@@ -12,6 +12,11 @@
       "rate": "-5%",
       "pitch": "-6Hz"
     },
+    "moral": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-15%",
+      "pitch": "-30Hz"
+    },
     "narrator": {
       "voice": "en-GB-SoniaNeural",
       "rate": "-5%",
@@ -459,6 +464,13 @@
       "paraIndex": 32,
       "charStart": 0,
       "charEnd": 175
+    },
+    {
+      "role": "moral",
+      "text": "A friend can lead you under the water and bring you safely back to land. The visit can be a wonder and still end at home.",
+      "paraIndex": 33,
+      "charStart": 0,
+      "charEnd": 121
     }
   ],
   "flags": []

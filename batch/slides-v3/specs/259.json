@@ -1,0 +1,94 @@
+{
+  "image": 259,
+  "title": "The Bean-Seller's Basket",
+  "age": "5+",
+  "burton": "259-v04-jaafars-people-fill-poor-bean.png",
+  "characters": {
+    "seller": "The bean-seller: messy brown hair, big round eyes, a thin face, a torn grey-green tunic, and a rope belt.",
+    "basket": "The bean basket: a big round wooden basket full of steaming brown beans, with a small wooden measuring cup.",
+    "jafar": "Ja'afar: a white beard, a white turban with a purple feather, and a blue-and-gold robe.",
+    "lady": "A lady of Ja'afar's house: long black hair, a gold tiara, and a pink-and-gold gown.",
+    "servant": "Ja'afar's servant: a black beard, a cream-and-black headcloth, and a long brown robe.",
+    "household": "Ja'afar's household in bright robes and turbans: purple, green, and teal.",
+    "townsfolk": "Baghdad workers and children in simple robes."
+  },
+  "places": {
+    "street": "A Baghdad street by day: sandstone houses, domes, and minarets.",
+    "rain_street": "The same Baghdad street on a grey rainy day, with puddles.",
+    "window": "Ja'afar's upper room: a big arched window over the street, red curtains, and lanterns.",
+    "room": "Ja'afar's fine upper room: a green-and-yellow sofa, red curtains, lanterns, blue rugs, and a rainy arched window.",
+    "merchant_home": "The bean-seller's comfortable home years later: a cooking pot, a door, and the old basket hanging beside it."
+  },
+  "slides": [
+    {
+      "slide": 1,
+      "paragraph": 1,
+      "camera": "Medium shot.",
+      "place": "street",
+      "cast": ["seller", "basket", "townsfolk"],
+      "state": "",
+      "moment": "The bean-seller carries his basket of steaming beans through the street, calling out. A child and a worker hold out small coins.",
+      "caption": "Hot beans! Hot beans!"
+    },
+    {
+      "slide": 2,
+      "paragraph": 2,
+      "camera": "Wide shot.",
+      "place": "rain_street",
+      "cast": ["seller", "basket", "townsfolk"],
+      "state": "The bean-seller is soaking wet and shivering.",
+      "moment": "The bean-seller shivers in the rain, slipping in a puddle while hugging his basket. People hurry past with their heads down.",
+      "caption": "A cold, rainy day."
+    },
+    {
+      "slide": 3,
+      "paragraph": 3,
+      "camera": "Medium shot from inside the room.",
+      "place": "window",
+      "cast": ["jafar", "servant"],
+      "state": "",
+      "moment": "Ja'afar looks down from his window at the wet bean-seller far below and points, asking his servant to bring him up kindly.",
+      "caption": "Bring that man up, and be kind."
+    },
+    {
+      "slide": 4,
+      "paragraph": 6,
+      "camera": "Medium-wide shot.",
+      "place": "room",
+      "cast": ["seller", "basket", "jafar", "lady", "servant", "household"],
+      "state": "The bean-seller is still a little wet.",
+      "moment": "The bean-seller kneels by his basket, eyes huge, as the household fills his little measuring cup with gold coins instead of paying a small coin. A pile of gold grows beside him.",
+      "caption": "Each measure of beans is paid in gold!"
+    },
+    {
+      "slide": 5,
+      "paragraph": 11,
+      "camera": "Close shot.",
+      "place": "room",
+      "cast": ["jafar", "lady", "seller"],
+      "state": "The basket is now empty.",
+      "moment": "Ja'afar holds up one single bean, split in two. He gives half to the lady, who smiles. The bean-seller looks on, puzzled.",
+      "caption": "The very last bean."
+    },
+    {
+      "slide": 6,
+      "paragraph": 14,
+      "camera": "Wide shot.",
+      "place": "rain_street",
+      "cast": ["seller", "basket"],
+      "state": "The basket is full to the brim with gold coins.",
+      "moment": "The bean-seller walks out into the rain beaming, hugging his basket full of gold. He hardly notices the rain.",
+      "caption": "Down the stairs with a basket of gold."
+    },
+    {
+      "slide": 7,
+      "paragraph": 18,
+      "camera": "Medium shot.",
+      "place": "merchant_home",
+      "cast": ["seller", "townsfolk"],
+      "state": "Years later he is a merchant: same face and messy hair, but a clean blue robe and a neat cream turban. The old empty basket hangs by the door.",
+      "caption": "He never forgot the rainy day.",
+      "moment": "The merchant smiles and hands a warm bowl of beans to a neighbour child at his door, with the old basket hanging beside it."
+    }
+  ]
+}

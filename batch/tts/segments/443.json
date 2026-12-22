@@ -2,6 +2,11 @@
   "image": 443,
   "reviewed": true,
   "roles": {
+    "moral": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-15%",
+      "pitch": "-30Hz"
+    },
     "narrator": {
       "voice": "en-GB-SoniaNeural",
       "rate": "-5%",
@@ -153,6 +158,13 @@
       "paraIndex": 13,
       "charStart": 0,
       "charEnd": 534
+    },
+    {
+      "role": "moral",
+      "text": "Bind yourself to a chance of escape, then thank the bird and trouble it no more.",
+      "paraIndex": 14,
+      "charStart": 0,
+      "charEnd": 80
     }
   ],
   "flags": []

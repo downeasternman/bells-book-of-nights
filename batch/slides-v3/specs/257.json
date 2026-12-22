@@ -1,0 +1,93 @@
+{
+  "image": 257,
+  "title": "Gold in the Nose-Bag",
+  "age": "5+",
+  "burton": "257-v04-abu-yusuf-sends-mules-nose.png",
+  "characters": {
+    "judge": "Abu Yusuf the judge: a long white beard, a big cream turban with a red jewel, and a dark blue-green patterned robe with gold.",
+    "caliph": "Caliph Harun al-Rashid: a black beard, a cream turban with a yellow feather and a red jewel, a gold necklace, and a purple robe with gold trim.",
+    "jafar": "Ja'afar: a black beard, a green turban, and a green robe.",
+    "servant": "Abu Yusuf's servant: a black beard, a cream turban, and an orange coat over a green robe.",
+    "mule": "The she-mule: a brown mule with big ears, round eyes, and a leather halter.",
+    "nosebag": "The nose-bag: a plain sackcloth bag with a strap.",
+    "palace_servants": "Palace servants and a small page in tan and white robes."
+  },
+  "places": {
+    "court": "Abu Yusuf's room of judgement: a low desk, scrolls, and cushions, with sunlight through arches.",
+    "palace": "A palace room at night: sandstone arches, carved wooden doors, glowing lanterns, and the moon in the window.",
+    "door": "Abu Yusuf's front door at night, with a lantern.",
+    "yard": "The palace yard at night: sandstone arches, lanterns, and a starry sky."
+  },
+  "slides": [
+    {
+      "slide": 1,
+      "paragraph": 1,
+      "camera": "Medium shot.",
+      "place": "court",
+      "cast": ["judge"],
+      "state": "",
+      "moment": "Abu Yusuf sits at his low desk with his finger raised, kindly helping two neighbours who are arguing over a goat.",
+      "caption": "Abu Yusuf, the wise judge."
+    },
+    {
+      "slide": 2,
+      "paragraph": 2,
+      "camera": "Medium shot.",
+      "place": "palace",
+      "cast": ["caliph", "jafar"],
+      "state": "",
+      "moment": "Late at night the Caliph and Ja'afar sit facing each other with their chins in their hands, sorry and stuck. A thought bubble between them shows a tangled knot.",
+      "caption": "Two friends, stuck on a promise."
+    },
+    {
+      "slide": 3,
+      "paragraph": 4,
+      "camera": "Medium shot.",
+      "place": "door",
+      "cast": ["judge", "servant", "mule", "nosebag"],
+      "state": "Abu Yusuf is sleepy and still tying his turban.",
+      "moment": "Sleepy Abu Yusuf hurries out of his door. The servant leads out the mule, holding up the nose-bag of leftover barley.",
+      "caption": "Bring the nose-bag too!"
+    },
+    {
+      "slide": 4,
+      "paragraph": 9,
+      "camera": "Medium shot.",
+      "place": "palace",
+      "cast": ["judge", "caliph", "jafar"],
+      "state": "",
+      "moment": "Abu Yusuf explains with a gentle smile. The Caliph and Ja'afar shake hands, happy again.",
+      "caption": "The knot comes undone."
+    },
+    {
+      "slide": 5,
+      "paragraph": 11,
+      "camera": "Medium shot.",
+      "place": "palace",
+      "cast": ["caliph", "judge", "palace_servants"],
+      "state": "",
+      "moment": "Palace servants tip trays of gold coins into a shining heap in front of Abu Yusuf. The Caliph beams.",
+      "caption": "Trays of gold for the judge!"
+    },
+    {
+      "slide": 6,
+      "paragraph": 15,
+      "camera": "Medium shot.",
+      "place": "yard",
+      "cast": ["servant", "mule", "nosebag", "judge"],
+      "state": "",
+      "moment": "In the yard the servant holds the nose-bag open, expecting barley, and stares as gold coins pour in. The mule's eyes go huge.",
+      "caption": "Gold in the nose-bag!"
+    },
+    {
+      "slide": 7,
+      "paragraph": 17,
+      "camera": "Medium shot.",
+      "place": "door",
+      "cast": ["servant", "judge", "mule", "nosebag"],
+      "state": "The nose-bag is heavy and round with gold.",
+      "moment": "At home the servant lifts down the heavy, bulging nose-bag with both hands and laughs. Abu Yusuf chuckles, and the mule munches barley from a bucket.",
+      "caption": "I thought I was carrying supper for a mule!"
+    }
+  ]
+}

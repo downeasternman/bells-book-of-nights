@@ -12,6 +12,11 @@
       "rate": "-5%",
       "pitch": "+8Hz"
     },
+    "moral": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-15%",
+      "pitch": "-30Hz"
+    },
     "narrator": {
       "voice": "en-GB-SoniaNeural",
       "rate": "-5%",
@@ -193,6 +198,13 @@
       "paraIndex": 13,
       "charStart": 0,
       "charEnd": 271
+    },
+    {
+      "role": "moral",
+      "text": "Friends who warn each other can send danger away. The Crow called the dogs, and the meadow grew quiet again.",
+      "paraIndex": 14,
+      "charStart": 0,
+      "charEnd": 108
     }
   ],
   "flags": []

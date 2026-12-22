@@ -53,3 +53,5 @@ In the shop, Ni’amah waited. Every footstep on the street made him look up. Th
 That evening Naomi sat by the window and looked towards the city lights. She did not know yet how they would meet, or how they would go home. She only knew that she was not forgotten. Somewhere nearby, Ni’amah was waiting, and a little box had carried his promise across the streets of Damascus.
 
 She folded the note again, tucked it into her sleeve, and slept. For the first time since she had left Cufa, her dreams were quiet, and morning felt like a door that might open.
+
+Moral: A hidden note can tell a lost friend she is not forgotten. Morning can feel like a door that might open.

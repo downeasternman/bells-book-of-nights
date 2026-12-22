@@ -1,0 +1,92 @@
+{
+  "image": 150,
+  "title": "The Sparrow and the Ram",
+  "age": "5+",
+  "burton": "150-v03-sparrow-pounces-fat-ram-feet.png",
+  "characters": {
+    "sparrow": "The sparrow: a small brown sparrow with a white chest, black cheek marks, big round eyes, and thin orange legs.",
+    "ram": "The ram: a fat ram with thick cream curly fleece, big brown curled horns, and a calm white face.",
+    "shepherd": "The shepherd: brown hair, a full brown beard, a striped green, red, and blue robe, and a brown belt. He carries a wooden staff.",
+    "girl": "The shepherd's daughter: long dark hair and a pink-and-green striped dress.",
+    "boy": "The shepherd's son: short brown hair and a blue tunic.",
+    "eagle": "A big brown eagle with a white head and wide wings.",
+    "lamb": "A small fluffy white lamb.",
+    "hen": "A plump red-brown hen."
+  },
+  "places": {
+    "fold": "A sunny sheepfold: green grass, a wooden fence and posts, a water trough, straw piles, sheep, and a cream barn.",
+    "hill": "A green hill beside the sheepfold, with a rocky ledge on top."
+  },
+  "slides": [
+    {
+      "slide": 1,
+      "paragraph": 1,
+      "camera": "Medium shot.",
+      "place": "fold",
+      "cast": ["sparrow", "shepherd"],
+      "state": "",
+      "moment": "The sparrow hops along the fence singing proudly, with music notes floating up. The shepherd leaves a few crumbs by the water trough.",
+      "caption": "A sparrow who thinks he is very clever."
+    },
+    {
+      "slide": 2,
+      "paragraph": 2,
+      "camera": "Wide shot.",
+      "place": "hill",
+      "cast": ["eagle", "lamb", "shepherd", "sparrow"],
+      "state": "The lamb is surprised but not hurt.",
+      "moment": "The eagle flies off over the hill holding the surprised lamb by its fluffy wool. The shepherd runs after it, waving his staff in the air. The sparrow watches from a fence post with his beak open.",
+      "caption": "An eagle carries off a lamb!"
+    },
+    {
+      "slide": 3,
+      "paragraph": 5,
+      "camera": "Close shot.",
+      "place": "fold",
+      "cast": ["sparrow", "hen"],
+      "state": "",
+      "moment": "The sparrow puffs out his chest and practises a fierce eagle face on the fence. The hen beside him tilts her head as if to say, think again.",
+      "caption": "If an eagle can do it, so can I!"
+    },
+    {
+      "slide": 4,
+      "paragraph": 8,
+      "camera": "Medium shot.",
+      "place": "fold",
+      "cast": ["sparrow", "ram", "lamb"],
+      "state": "",
+      "moment": "The sparrow lands with a thump on the fat ram's back and flaps hard to lift him. The ram keeps chewing grass. The lamb nearby stares.",
+      "caption": "The sparrow tries to lift the ram."
+    },
+    {
+      "slide": 5,
+      "paragraph": 9,
+      "camera": "Close shot.",
+      "place": "fold",
+      "cast": ["sparrow", "ram"],
+      "state": "The sparrow's feet are tangled in the thick wool.",
+      "moment": "The sparrow tugs and flaps with tiny feathers flying, his feet stuck tight in the curly fleece. The ram turns his head and keeps chewing, as calm as a hill.",
+      "caption": "Stuck in the wool!"
+    },
+    {
+      "slide": 6,
+      "paragraph": 12,
+      "camera": "Close shot.",
+      "place": "fold",
+      "cast": ["shepherd", "sparrow", "ram"],
+      "state": "The sparrow is rumpled and cross but not hurt.",
+      "moment": "The shepherd gently untangles the sparrow's tiny feet from the ram's wool with careful fingers, smiling. A few tufts of fleece float away.",
+      "caption": "The shepherd gently sets him free."
+    },
+    {
+      "slide": 7,
+      "paragraph": 16,
+      "camera": "Medium shot.",
+      "place": "fold",
+      "cast": ["shepherd", "sparrow", "girl", "boy", "ram"],
+      "state": "",
+      "moment": "At the fence the two children laugh. On the shepherd's open hand, the sparrow hides his face under his wing. The ram lies chewing in the background.",
+      "caption": "A sparrow who thought he was an eagle."
+    }
+  ]
+}

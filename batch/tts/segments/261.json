@@ -1,0 +1,362 @@
+{
+  "image": 261,
+  "reviewed": true,
+  "roles": {
+    "child": {
+      "voice": "en-GB-SoniaNeural",
+      "rate": "-5%",
+      "pitch": "+14Hz"
+    },
+    "diver261": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-5%",
+      "pitch": "+4Hz"
+    },
+    "lazybones": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-5%",
+      "pitch": "+2Hz"
+    },
+    "merchant": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-5%",
+      "pitch": "+0Hz"
+    },
+    "moral": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-15%",
+      "pitch": "-30Hz"
+    },
+    "mother": {
+      "voice": "en-GB-SoniaNeural",
+      "rate": "-5%",
+      "pitch": "-2Hz"
+    },
+    "muzaffar": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-5%",
+      "pitch": "-4Hz"
+    },
+    "narrator": {
+      "voice": "en-GB-SoniaNeural",
+      "rate": "-5%",
+      "pitch": "+0Hz"
+    },
+    "otherdiver261": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-5%",
+      "pitch": "+6Hz"
+    }
+  },
+  "segments": [
+    {
+      "role": "narrator",
+      "text": "Abu Mohammed Lazybones was once so idle that his mother had to coax him even to sit up. One day she came home with five silver dirhams and said,",
+      "paraIndex": 0,
+      "charStart": 0,
+      "charEnd": 145
+    },
+    {
+      "role": "mother",
+      "text": "Shaykh Abu al-Muzaffar is sailing to China. Let us take him these coins and ask him to buy you something there. Perhaps you can make a little profit.",
+      "paraIndex": 0,
+      "charStart": 146,
+      "charEnd": 295
+    },
+    {
+      "role": "narrator",
+      "text": "Abu Mohammed did not want to move. His mother said she would bring him no food unless he came. So he asked her to help him stand, and they walked slowly to the river. The Shaykh was a good man who loved the poor. He took the five dirhams, promised to buy something useful, and sailed away with a company of merchants.",
+      "paraIndex": 1,
+      "charStart": 0,
+      "charEnd": 317
+    },
+    {
+      "role": "narrator",
+      "text": "In China they bought and sold. On the way home the Shaykh suddenly remembered the orphan’s coins. He wanted to turn back. The merchants begged him not to, because the sea had already been long. They offered extra money instead, and he agreed, so that Abu Mohammed would not lose by the forgetting.",
+      "paraIndex": 2,
+      "charStart": 0,
+      "charEnd": 297
+    },
+    {
+      "role": "narrator",
+      "text": "They came to an island and went ashore to trade. There the Shaykh saw a man with several apes. One ape was thin and sad, and the others were unkind to him whenever the owner looked away. Abu al-Muzaffar felt sorry for the lonely ape. He asked the price. The owner said he would sell. The Shaykh bought the ape with the five dirhams that belonged to Abu Mohammed, thinking,",
+      "paraIndex": 3,
+      "charStart": 0,
+      "charEnd": 373
+    },
+    {
+      "role": "muzaffar",
+      "text": "This poor creature needs a kinder ship.",
+      "paraIndex": 3,
+      "charStart": 374,
+      "charEnd": 413
+    },
+    {
+      "role": "narrator",
+      "text": "The ape was brought aboard. He was quiet, watchful, and clever with his hands. The merchants laughed a little, but they did not tease him. The Shaykh gave him fruit and a corner out of the wind.",
+      "paraIndex": 4,
+      "charStart": 0,
+      "charEnd": 194
+    },
+    {
+      "role": "narrator",
+      "text": "Soon they reached another island. Divers came down to the shore and plunged into the sea for pearls and precious stones. The merchants hired them to dive. The divers went down, came up, breathed, and went down again. The ape watched from the rail. He tilted his head. He watched the divers fill their lungs. He watched them vanish and return. Then, before anyone could stop him, he slipped free, jumped into the water, and dived with them. The splash was small. The surprise was large. One merchant dropped a cup. Another shouted,",
+      "paraIndex": 5,
+      "charStart": 0,
+      "charEnd": 531
+    },
+    {
+      "role": "merchant",
+      "text": "The ape has gone mad!",
+      "paraIndex": 5,
+      "charStart": 532,
+      "charEnd": 553
+    },
+    {
+      "role": "narrator",
+      "text": "The Shaykh only gripped the rail and prayed that kindness had not been thrown into the sea.",
+      "paraIndex": 5,
+      "charStart": 554,
+      "charEnd": 646
+    },
+    {
+      "role": "narrator",
+      "text": "Abu al-Muzaffar cried out. He thought the ape was lost, and with him the luck of the poor young man in Bassorah. The merchants leaned over the side. The sea closed. Bubbles rose. For a long minute nothing else happened.",
+      "paraIndex": 6,
+      "charStart": 0,
+      "charEnd": 219
+    },
+    {
+      "role": "narrator",
+      "text": "Then the divers came up, one after another, shaking water from their hair. Among them came the ape. In both hands he held jewels of price, wet and flashing. He climbed to the ship, walked to Abu al-Muzaffar, and threw the jewels down in front of him, as a child might show a treasure found in a garden.",
+      "paraIndex": 7,
+      "charStart": 0,
+      "charEnd": 302
+    },
+    {
+      "role": "narrator",
+      "text": "The Shaykh stared.",
+      "paraIndex": 8,
+      "charStart": 0,
+      "charEnd": 19
+    },
+    {
+      "role": "muzaffar",
+      "text": "There is much mystery in this ape,",
+      "paraIndex": 8,
+      "charStart": 20,
+      "charEnd": 54
+    },
+    {
+      "role": "narrator",
+      "text": "he said.",
+      "paraIndex": 8,
+      "charStart": 55,
+      "charEnd": 64
+    },
+    {
+      "role": "narrator",
+      "text": "The divers laughed in amazement. One of them said,",
+      "paraIndex": 9,
+      "charStart": 0,
+      "charEnd": 51
+    },
+    {
+      "role": "diver261",
+      "text": "He went deeper than we did, and he came up richer.",
+      "paraIndex": 9,
+      "charStart": 52,
+      "charEnd": 102
+    },
+    {
+      "role": "narrator",
+      "text": "Another said,",
+      "paraIndex": 9,
+      "charStart": 103,
+      "charEnd": 118
+    },
+    {
+      "role": "otherdiver261",
+      "text": "He did not keep a single stone for himself.",
+      "paraIndex": 9,
+      "charStart": 119,
+      "charEnd": 162
+    },
+    {
+      "role": "narrator",
+      "text": "The ape shook the water from his fur and sat down, as if diving for jewels were an ordinary afternoon’s work. The Shaykh wrapped the stones in cloth and put them in a safe box. He gave the ape a sweet date, and the ape ate it neatly.",
+      "paraIndex": 10,
+      "charStart": 0,
+      "charEnd": 233
+    },
+    {
+      "role": "narrator",
+      "text": "They sailed on. The later part of the voyage held other troubles, but this story stays with the water and the jewels. The ape had been bought with five small coins. He had been lonely on his first island. On the second island he had chosen to help. He had not been asked. He had simply seen the divers, understood the work, and done it better than anyone expected.",
+      "paraIndex": 11,
+      "charStart": 0,
+      "charEnd": 364
+    },
+    {
+      "role": "narrator",
+      "text": "When the ship at last reached Bassorah, friends came to the shore. News ran to Abu Mohammed’s mother, and she woke her son. He walked to the river, still slow, still surprised by the world. The Shaykh greeted him warmly.",
+      "paraIndex": 12,
+      "charStart": 0,
+      "charEnd": 220
+    },
+    {
+      "role": "muzaffar",
+      "text": "Take this ape,",
+      "paraIndex": 13,
+      "charStart": 1,
+      "charEnd": 15
+    },
+    {
+      "role": "narrator",
+      "text": "he said.",
+      "paraIndex": 13,
+      "charStart": 16,
+      "charEnd": 26
+    },
+    {
+      "role": "muzaffar",
+      "text": "I bought him with your money. Carry him home, and wait until I come to you.",
+      "paraIndex": 13,
+      "charStart": 27,
+      "charEnd": 102
+    },
+    {
+      "role": "narrator",
+      "text": "Abu Mohammed looked at the ape. The ape looked back, calm and bright-eyed. Abu Mohammed led him home and told his mother,",
+      "paraIndex": 14,
+      "charStart": 0,
+      "charEnd": 122
+    },
+    {
+      "role": "lazybones",
+      "text": "You said I should trade. See what trade has brought.",
+      "paraIndex": 14,
+      "charStart": 123,
+      "charEnd": 175
+    },
+    {
+      "role": "narrator",
+      "text": "His mother was not impressed by an ape, not yet. She wanted to know about profit. Abu Mohammed said they must wait for the Shaykh.",
+      "paraIndex": 14,
+      "charStart": 176,
+      "charEnd": 307
+    },
+    {
+      "role": "narrator",
+      "text": "They did not have to wait in puzzlement for long. The Shaykh came, and with him came the truth of the jewels, and more besides. But the picture that stayed in the city’s talk was simpler: an ape diving beside the pearl-divers, rising with both fists full of stones, and laying them at the feet of the man who had been kind.",
+      "paraIndex": 15,
+      "charStart": 0,
+      "charEnd": 323
+    },
+    {
+      "role": "narrator",
+      "text": "Abu Mohammed fed the ape, gave him a dry mat, and never treated him as a joke.",
+      "paraIndex": 16,
+      "charStart": 0,
+      "charEnd": 79
+    },
+    {
+      "role": "lazybones",
+      "text": "You were bought with my five coins,",
+      "paraIndex": 16,
+      "charStart": 80,
+      "charEnd": 115
+    },
+    {
+      "role": "narrator",
+      "text": "he said,",
+      "paraIndex": 16,
+      "charStart": 116,
+      "charEnd": 126
+    },
+    {
+      "role": "lazybones",
+      "text": "and you paid them back in wonders.",
+      "paraIndex": 16,
+      "charStart": 127,
+      "charEnd": 161
+    },
+    {
+      "role": "narrator",
+      "text": "In the evening the ape sat by the door and watched the river light. Abu Mohammed’s mother brought fruit and, after a while, sat down too.",
+      "paraIndex": 17,
+      "charStart": 0,
+      "charEnd": 138
+    },
+    {
+      "role": "mother",
+      "text": "I asked for a profit from China,",
+      "paraIndex": 17,
+      "charStart": 139,
+      "charEnd": 171
+    },
+    {
+      "role": "narrator",
+      "text": "she said.",
+      "paraIndex": 17,
+      "charStart": 172,
+      "charEnd": 183
+    },
+    {
+      "role": "mother",
+      "text": "I did not ask for a diver.",
+      "paraIndex": 17,
+      "charStart": 184,
+      "charEnd": 210
+    },
+    {
+      "role": "narrator",
+      "text": "Abu Mohammed smiled.",
+      "paraIndex": 17,
+      "charStart": 211,
+      "charEnd": 233
+    },
+    {
+      "role": "lazybones",
+      "text": "Sometimes the profit has hands, and a wet tail, and a better heart than the market.",
+      "paraIndex": 17,
+      "charStart": 234,
+      "charEnd": 317
+    },
+    {
+      "role": "narrator",
+      "text": "The ape stole another grape, and the three of them watched the boats come home.",
+      "paraIndex": 17,
+      "charStart": 318,
+      "charEnd": 398
+    },
+    {
+      "role": "narrator",
+      "text": "The ape blinked, as apes do, and stole a grape, as apes do. Then he sat in the doorway and watched the street, a small sailor home from the sea. In Bassorah, children later pointed at the harbour and said,",
+      "paraIndex": 18,
+      "charStart": 0,
+      "charEnd": 206
+    },
+    {
+      "role": "child",
+      "text": "That is where the ape dived.",
+      "paraIndex": 18,
+      "charStart": 207,
+      "charEnd": 235
+    },
+    {
+      "role": "narrator",
+      "text": "Merchants smiled. And Abu Mohammed, who had once been too lazy to leave the sun, learned that help can come from an unexpected friend, and that a handful of jewels can begin with a handful of kindness.",
+      "paraIndex": 18,
+      "charStart": 236,
+      "charEnd": 438
+    },
+    {
+      "role": "moral",
+      "text": "Ask for a profit from China, and a diver may come home instead. The ape who brought up jewels was not the bargain anyone named.",
+      "paraIndex": 19,
+      "charStart": 0,
+      "charEnd": 127
+    }
+  ],
+  "flags": []
+}

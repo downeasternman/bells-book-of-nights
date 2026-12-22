@@ -39,3 +39,5 @@ The sorceress, seeing what she had done, and seeing that the man she had obeyed 
 The Sultan and the prince walked through the restored streets. Shopkeepers bowed. Children ran ahead. A baker gave them warm bread, because a city that has been fish for a long time is glad to feed its guests. The lake was a lake again, and the city stood beside it in sunlight, with washing on the lines and cats on the walls. The four islands sat green in the water, and boats began to move between them as they had in the old days.
 
 That evening the people lit lamps in every window. The prince sat with the Sultan on the palace steps and watched the city breathe. Fish no longer needed to lift their heads from the water. They were people again, home again, and the city under the lake had come back into the day.
+
+Moral: A hidden wrong can be undone. The fish can become people again, and the city can come back into the day.

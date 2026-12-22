@@ -1,0 +1,404 @@
+{
+  "image": 492,
+  "reviewed": true,
+  "roles": {
+    "carpenter491": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-5%",
+      "pitch": "+2Hz"
+    },
+    "chief491": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-5%",
+      "pitch": "+0Hz"
+    },
+    "kazi491": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-5%",
+      "pitch": "-2Hz"
+    },
+    "king": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-5%",
+      "pitch": "-8Hz"
+    },
+    "moral": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-15%",
+      "pitch": "-30Hz"
+    },
+    "narrator": {
+      "voice": "en-GB-SoniaNeural",
+      "rate": "-5%",
+      "pitch": "+0Hz"
+    },
+    "neighbour492": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-5%",
+      "pitch": "+4Hz"
+    },
+    "wazir": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-5%",
+      "pitch": "-4Hz"
+    },
+    "woman492": {
+      "voice": "en-GB-SoniaNeural",
+      "rate": "-5%",
+      "pitch": "+4Hz"
+    }
+  },
+  "segments": [
+    {
+      "role": "narrator",
+      "text": "In a certain city a clever lady found herself with too many visitors and too little patience. A young friend of her household had been shut in prison after a street quarrel. She went to the Chief of Police, the Kazi, the Wazir, and the King, asking each of them to help. Each important man agreed to visit her house that same afternoon. Each one thought he would be the only guest.",
+      "paraIndex": 0,
+      "charStart": 0,
+      "charEnd": 381
+    },
+    {
+      "role": "narrator",
+      "text": "The lady ordered a tall cupboard from a carpenter: five compartments, one above the other, each with a lock. She dyed five plain gowns in different colours. She set out tea and cakes. Then she waited.",
+      "paraIndex": 1,
+      "charStart": 0,
+      "charEnd": 200
+    },
+    {
+      "role": "narrator",
+      "text": "The Kazi came first. She asked him to borrow a yellow gown so his heavy robes could rest. When the next knock came, she asked him to step into the lowest compartment, and she locked the door. The Chief of Police came next, borrowed a red gown, and went into the second compartment when another knock sounded. The Wazir borrowed a blue gown and a tall bonnet, and went into the third. The King borrowed a patched gown, looking more like a gardener than a king, and went into the fourth. Last came the carpenter, asking for his pay. The lady said the top compartment seemed narrow. He climbed in to prove it was wide enough, and she locked the fifth door.",
+      "paraIndex": 2,
+      "charStart": 0,
+      "charEnd": 653
+    },
+    {
+      "role": "narrator",
+      "text": "Then she took the release paper, freed her friend, and left the city with him, because five offended visitors would make a noisy week. The tea sat untouched. The cupboard stood shut.",
+      "paraIndex": 3,
+      "charStart": 0,
+      "charEnd": 182
+    },
+    {
+      "role": "narrator",
+      "text": "Inside, the five men waited. At first each thought he was alone. Then the carpenter sneezed. Voices answered voices. They discovered, to their great surprise, that the judge, the Chief of Police, the Wazir, the King, and the carpenter were stacked in one cupboard, each in borrowed clothes. They were cramped. They were hungry. They were also, after the first shock, rather ridiculous, and they knew it.",
+      "paraIndex": 4,
+      "charStart": 0,
+      "charEnd": 403
+    },
+    {
+      "role": "wazir",
+      "text": "This is a fine kettle of fish,",
+      "paraIndex": 5,
+      "charStart": 1,
+      "charEnd": 31
+    },
+    {
+      "role": "narrator",
+      "text": "said the Wazir.",
+      "paraIndex": 5,
+      "charStart": 32,
+      "charEnd": 48
+    },
+    {
+      "role": "carpenter491",
+      "text": "A fine cupboard of fish,",
+      "paraIndex": 6,
+      "charStart": 1,
+      "charEnd": 25
+    },
+    {
+      "role": "narrator",
+      "text": "said the carpenter.",
+      "paraIndex": 6,
+      "charStart": 26,
+      "charEnd": 47
+    },
+    {
+      "role": "carpenter491",
+      "text": "I built it. I did not plan to live in it.",
+      "paraIndex": 6,
+      "charStart": 48,
+      "charEnd": 89
+    },
+    {
+      "role": "narrator",
+      "text": "The King, in the patched gown, said,",
+      "paraIndex": 7,
+      "charStart": 0,
+      "charEnd": 37
+    },
+    {
+      "role": "king",
+      "text": "If we shout, someone may hear. If we quarrel, we will only grow warmer. Let us wait.",
+      "paraIndex": 7,
+      "charStart": 38,
+      "charEnd": 122
+    },
+    {
+      "role": "narrator",
+      "text": "They waited through the evening and the night. The house stayed silent. In the morning the neighbours noticed that no one came to the door, and no smoke rose from the kitchen.",
+      "paraIndex": 8,
+      "charStart": 0,
+      "charEnd": 175
+    },
+    {
+      "role": "neighbour492",
+      "text": "Yesterday the lady was at home,",
+      "paraIndex": 9,
+      "charStart": 1,
+      "charEnd": 32
+    },
+    {
+      "role": "narrator",
+      "text": "said one neighbour.",
+      "paraIndex": 9,
+      "charStart": 33,
+      "charEnd": 54
+    },
+    {
+      "role": "neighbour492",
+      "text": "Today the house is quiet. Let us look in, in case someone needs help.",
+      "paraIndex": 9,
+      "charStart": 55,
+      "charEnd": 124
+    },
+    {
+      "role": "narrator",
+      "text": "They knocked. No one answered. They opened the door, which the lady had left unbarred, and went into the sitting-room. The tea things stood ready. The tall cupboard stood against the wall. From inside it came a muffled cough.",
+      "paraIndex": 10,
+      "charStart": 0,
+      "charEnd": 225
+    },
+    {
+      "role": "neighbour492",
+      "text": "Is someone in there?",
+      "paraIndex": 11,
+      "charStart": 1,
+      "charEnd": 21
+    },
+    {
+      "role": "narrator",
+      "text": "asked a neighbour.",
+      "paraIndex": 11,
+      "charStart": 22,
+      "charEnd": 41
+    },
+    {
+      "role": "kazi491",
+      "text": "Yes!",
+      "paraIndex": 12,
+      "charStart": 1,
+      "charEnd": 5
+    },
+    {
+      "role": "narrator",
+      "text": "called the Kazi.",
+      "paraIndex": 12,
+      "charStart": 6,
+      "charEnd": 24
+    },
+    {
+      "role": "kazi491",
+      "text": "Please open the doors. We are people, not jinn.",
+      "paraIndex": 12,
+      "charStart": 25,
+      "charEnd": 72
+    },
+    {
+      "role": "narrator",
+      "text": "The neighbours jumped. One of them said,",
+      "paraIndex": 13,
+      "charStart": 0,
+      "charEnd": 41
+    },
+    {
+      "role": "neighbour492",
+      "text": "Perhaps it is a trick.",
+      "paraIndex": 13,
+      "charStart": 42,
+      "charEnd": 64
+    },
+    {
+      "role": "narrator",
+      "text": "Another said,",
+      "paraIndex": 13,
+      "charStart": 65,
+      "charEnd": 80
+    },
+    {
+      "role": "woman492",
+      "text": "Jinn do not usually ask for help in the Kazi’s voice.",
+      "paraIndex": 13,
+      "charStart": 81,
+      "charEnd": 134
+    },
+    {
+      "role": "narrator",
+      "text": "They fetched a spare carpenter from the next street. He worked the locks, one by one, from the bottom to the top.",
+      "paraIndex": 14,
+      "charStart": 0,
+      "charEnd": 113
+    },
+    {
+      "role": "narrator",
+      "text": "The lowest door opened. Out stepped the Kazi in a yellow gown and a kerchief, blinking at the light. The neighbours stared. The second door opened. Out stepped the Chief of Police in a red gown and a patched cap. The third door opened. Out stepped the Wazir in a blue gown and a tall red bonnet. The fourth door opened. Out stepped the King in a patched gown that had seen better days. The top door opened. Out stepped the carpenter who had built the cupboard, dusty and cross, and then suddenly laughing.",
+      "paraIndex": 15,
+      "charStart": 0,
+      "charEnd": 505
+    },
+    {
+      "role": "narrator",
+      "text": "The five men looked at one another. The yellow gown, the red gown, the blue gown, the patched gown, and the carpenter’s dusty work clothes made a picture no painter would have believed. The King looked at the Kazi. The Kazi looked at the Chief of Police. The Wazir looked at the King. Then all five began to laugh, because the borrowed clothes told the whole comic story without a speech.",
+      "paraIndex": 16,
+      "charStart": 0,
+      "charEnd": 388
+    },
+    {
+      "role": "narrator",
+      "text": "The neighbours laughed too, though they tried to be polite. Children peeped from the doorway and hid their smiles behind their hands. One neighbour fetched a stool, because the Kazi’s knees were stiff from the cramped shelf. Another brought a jug of water. The five men drank, sat, and looked at the open cupboard as if it were a joke that had finally told its punchline.",
+      "paraIndex": 17,
+      "charStart": 0,
+      "charEnd": 371
+    },
+    {
+      "role": "chief491",
+      "text": "Where is the lady?",
+      "paraIndex": 18,
+      "charStart": 1,
+      "charEnd": 19
+    },
+    {
+      "role": "narrator",
+      "text": "asked the Chief of Police.",
+      "paraIndex": 18,
+      "charStart": 20,
+      "charEnd": 47
+    },
+    {
+      "role": "neighbour492",
+      "text": "Gone,",
+      "paraIndex": 19,
+      "charStart": 1,
+      "charEnd": 6
+    },
+    {
+      "role": "narrator",
+      "text": "said a neighbour.",
+      "paraIndex": 19,
+      "charStart": 7,
+      "charEnd": 26
+    },
+    {
+      "role": "neighbour492",
+      "text": "The house is empty, except for you.",
+      "paraIndex": 19,
+      "charStart": 27,
+      "charEnd": 62
+    },
+    {
+      "role": "narrator",
+      "text": "The King rubbed his forehead.",
+      "paraIndex": 20,
+      "charStart": 0,
+      "charEnd": 30
+    },
+    {
+      "role": "king",
+      "text": "She invited us all to the same tea,",
+      "paraIndex": 20,
+      "charStart": 31,
+      "charEnd": 66
+    },
+    {
+      "role": "narrator",
+      "text": "he said.",
+      "paraIndex": 20,
+      "charStart": 67,
+      "charEnd": 77
+    },
+    {
+      "role": "king",
+      "text": "We came. She lent us clothes. She put us away like spare plates. It was a trick, and we walked into it.",
+      "paraIndex": 20,
+      "charStart": 78,
+      "charEnd": 181
+    },
+    {
+      "role": "narrator",
+      "text": "The Kazi sighed.",
+      "paraIndex": 21,
+      "charStart": 0,
+      "charEnd": 17
+    },
+    {
+      "role": "kazi491",
+      "text": "We should have helped her friend without asking for visits. That would have been simpler.",
+      "paraIndex": 21,
+      "charStart": 18,
+      "charEnd": 107
+    },
+    {
+      "role": "narrator",
+      "text": "The carpenter who had built the cupboard said,",
+      "paraIndex": 22,
+      "charStart": 0,
+      "charEnd": 47
+    },
+    {
+      "role": "carpenter491",
+      "text": "I only wanted my pay. Next time I will take coins and go home.",
+      "paraIndex": 22,
+      "charStart": 48,
+      "charEnd": 110
+    },
+    {
+      "role": "narrator",
+      "text": "The neighbours sent for proper clothes from each man’s house. While they waited, the five sat on the lady’s cushions and drank the tea that had been meant for the afternoon before. It was cold, but it was welcome. They shared the cakes. The King broke a cake in half and gave a piece to the carpenter, which made the carpenter bow so low that his dusty cap fell off.",
+      "paraIndex": 23,
+      "charStart": 0,
+      "charEnd": 366
+    },
+    {
+      "role": "narrator",
+      "text": "When fresh clothes arrived, each man changed in a side room and folded the borrowed gown neatly on a chair. They left the gowns in a pile, yellow, red, blue, patched, and grey, like a rainbow that had given up.",
+      "paraIndex": 24,
+      "charStart": 0,
+      "charEnd": 210
+    },
+    {
+      "role": "narrator",
+      "text": "The King said to the neighbours,",
+      "paraIndex": 25,
+      "charStart": 0,
+      "charEnd": 33
+    },
+    {
+      "role": "king",
+      "text": "Thank you for opening the cupboard. You have done a kindness. Let the tale be told lightly. We were foolish, and we are free.",
+      "paraIndex": 25,
+      "charStart": 34,
+      "charEnd": 159
+    },
+    {
+      "role": "narrator",
+      "text": "The neighbours promised. The five men walked home by different streets, not because they were ashamed of being seen together, but because each wanted a quiet breakfast. By noon the city was smiling. By evening the story of the cupboard was already a fireside joke.",
+      "paraIndex": 26,
+      "charStart": 0,
+      "charEnd": 264
+    },
+    {
+      "role": "narrator",
+      "text": "The lady and her friend were far away, safe on the road. In the empty sitting-room the tall cupboard stood open, five doors like five surprised mouths. The neighbours closed them gently. The house was quiet again. The five men were out, dressed in their own clothes, fed, and free to laugh at themselves. The comic hiding had ended in a comic rescue, and the night that followed was ordinary, peaceful, and kind.",
+      "paraIndex": 27,
+      "charStart": 0,
+      "charEnd": 412
+    },
+    {
+      "role": "moral",
+      "text": "A clever escape can leave proud men to a quiet breakfast. The cupboard can stand open, and the city can smile by noon.",
+      "paraIndex": 28,
+      "charStart": 0,
+      "charEnd": 118
+    }
+  ],
+  "flags": []
+}

@@ -1,0 +1,102 @@
+{
+  "image": 411,
+  "title": "Left in the Honey Cistern",
+  "age": "6+",
+  "burton": "411-v05-hasib-finds-cistern-full-bees.png",
+  "characters": {
+    "hasib": "Hasib: a boy with a tan wrapped turban, an orange-brown tunic over a cream shirt, and brown trousers.",
+    "mother": "Hasib's mother: a blue headscarf and a long brown dress.",
+    "woodcutter1": "The first woodcutter: a brown headband and a long brown robe.",
+    "woodcutter2": "The second woodcutter: a green headband and a long green robe.",
+    "donkeys": "Grey donkeys with big ears, carrying wood bundles or jars on their backs.",
+    "jars": "Honey jars: round orange-brown pots full of golden honey."
+  },
+  "places": {
+    "home": "The doorway of Hasib's small house on a busy town street.",
+    "mountain": "A green wooded mountainside with tall trees and a path.",
+    "cave": "A big rocky cave with a bright opening looking out at mountains.",
+    "cistern": "Inside the round stone cistern, looking up at a square of daylight high above."
+  },
+  "slides": [
+    {
+      "slide": 1,
+      "paragraph": 1,
+      "camera": "Medium shot.",
+      "place": "home",
+      "cast": ["woodcutter1", "woodcutter2", "mother", "hasib"],
+      "state": "",
+      "moment": "The two woodcutters stand at the door talking to Hasib's mother. Hasib peeks out eagerly from behind her.",
+      "caption": "A donkey and an axe, and some work."
+    },
+    {
+      "slide": 2,
+      "paragraph": 2,
+      "camera": "Medium-wide shot.",
+      "place": "mountain",
+      "cast": ["hasib", "woodcutter1", "woodcutter2", "donkeys"],
+      "state": "",
+      "moment": "Hasib happily ties a bundle of sticks onto his grey donkey while the woodcutters stack more wood nearby.",
+      "caption": "Hasib liked the mountain."
+    },
+    {
+      "slide": 3,
+      "paragraph": 3,
+      "camera": "Medium-wide shot.",
+      "place": "cave",
+      "cast": ["hasib", "woodcutter1", "woodcutter2", "donkeys"],
+      "state": "The cave floor is flat packed earth. Rain pours outside the cave opening.",
+      "moment": "Rain pours outside. The woodcutters and donkeys shelter by the cave mouth, while Hasib taps the floor in a corner with the back of his axe. It sounds hollow!",
+      "caption": "The floor sounded hollow."
+    },
+    {
+      "slide": 4,
+      "paragraph": 4,
+      "camera": "Medium shot.",
+      "place": "cave",
+      "cast": ["hasib", "woodcutter1", "woodcutter2"],
+      "state": "",
+      "moment": "Together they heave up a round stone by its iron ring. Underneath, a cistern full of golden honey glows in the light.",
+      "caption": "A cistern full of honey!"
+    },
+    {
+      "slide": 5,
+      "paragraph": 7,
+      "camera": "Medium-wide shot.",
+      "place": "cave",
+      "cast": ["hasib", "woodcutter1", "woodcutter2", "jars", "donkeys"],
+      "state": "The round stone cistern is open in the cave floor, its honey lower. Hasib's sleeves are sticky with honey.",
+      "moment": "The woodcutters fill jars and load the donkeys. Hasib keeps watch on a rock, licking honey off his sticky sleeve.",
+      "caption": "Hasib kept watch."
+    },
+    {
+      "slide": 6,
+      "paragraph": 11,
+      "camera": "Medium shot.",
+      "place": "cave",
+      "cast": ["hasib", "jars", "woodcutter1"],
+      "state": "Hasib stands down inside the nearly empty round stone cistern in the cave floor, honey on his shoes, sleeves, and knees.",
+      "moment": "Down in the cistern, Hasib passes up the last full jar. The woodcutter reaches down to grab it.",
+      "caption": "Pull me up. There is nothing left."
+    },
+    {
+      "slide": 7,
+      "paragraph": 14,
+      "camera": "Wide shot.",
+      "place": "cave",
+      "cast": ["woodcutter1", "woodcutter2", "donkeys", "jars", "hasib"],
+      "state": "Hasib is down inside the empty round stone cistern in the cave floor; only his sticky hand waving and the top of his turban show above the rim.",
+      "moment": "The woodcutters lead the loaded donkeys out of the cave, laughing and chatting, while Hasib's hand waves from the cistern behind them.",
+      "caption": "No one answered."
+    },
+    {
+      "slide": 8,
+      "paragraph": 17,
+      "camera": "Medium shot.",
+      "place": "cistern",
+      "cast": ["hasib"],
+      "state": "Hasib is sticky with honey from head to foot, and the cistern is empty of honey.",
+      "moment": "Hasib sits on a sticky ledge, laughing in spite of himself. A drip of honey hangs off his nose, and a fly buzzes away.",
+      "caption": "Like a bun fallen in the syrup."
+    }
+  ]
+}

@@ -43,3 +43,5 @@ Nur al-Din laughed. “Does her singing please you, fisherman?”
 “It does,” said the Caliph, and his eyes shone.
 
 Outside, the river moved softly. Ja’afar waited under the trees. Inside the pavilion the lamps burned steady, the empty dish sat on the low table, and the company rested, warm and full. The Caliph, still in Karim’s coat, sat among them like a guest who had earned his place by a pan of fried fish, and the night grew quiet around the garden.
+
+Moral: A guest who shares the work may earn a place at the table. The Caliph fried the fish and sat among them as one who had earned his supper.

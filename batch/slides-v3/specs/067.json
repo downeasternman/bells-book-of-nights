@@ -1,0 +1,91 @@
+{
+  "image": 67,
+  "title": "The Lady in the Chest",
+  "age": "5+",
+  "burton": "067-v02-dawn-ghanim-breaks-lock-buried.png",
+  "characters": {
+    "ghanim": "Ghanim: a cream turban wrapped with a cream scarf, a tan robe, a brown sash, and sandals.",
+    "lady": "Kut al-Kulub: long dark hair, a small jewelled tiara, and a blue gown with gold trim.",
+    "servants": "Three palace servants in matching orange tunics and small red caps.",
+    "traders": "Two market traders in green and purple robes."
+  },
+  "places": {
+    "market": "A busy Baghdad cloth market by day: stalls of bright silk bales, awnings, and sandstone arches.",
+    "gate": "Baghdad's big city gate at midnight, shut tight, under a starry sky.",
+    "garden": "A small walled enclosure at night: four sandstone walls, a tall date palm in the middle, a stone gateway, and a wall lantern.",
+    "garden_morning": "The same walled enclosure at dawn: four sandstone walls, the tall date palm, a stone gateway, and soft morning light.",
+    "house": "Ghanim's house in Baghdad: carpets, cushions, stacked silk bales, and a lamp."
+  },
+  "slides": [
+    {
+      "slide": 1,
+      "paragraph": 1,
+      "camera": "Medium shot.",
+      "place": "market",
+      "cast": ["ghanim", "traders"],
+      "state": "",
+      "moment": "Ghanim shows his bright silk samples to two smiling traders in the Baghdad market.",
+      "caption": "Ghanim sells his silk in Baghdad."
+    },
+    {
+      "slide": 2,
+      "paragraph": 3,
+      "camera": "Wide shot.",
+      "place": "gate",
+      "cast": ["ghanim"],
+      "state": "",
+      "moment": "Ghanim stands alone outside the shut city gate at midnight, under the stars, with his hands on his head.",
+      "caption": "Midnight, and the city gate is locked."
+    },
+    {
+      "slide": 3,
+      "paragraph": 4,
+      "camera": "Low angle looking up the palm.",
+      "place": "garden",
+      "cast": ["ghanim"],
+      "state": "",
+      "moment": "Ghanim hides high in the date palm among the leaves, peeking out as a lantern light comes along the road beyond the wall.",
+      "caption": "Ghanim hides up in the date palm."
+    },
+    {
+      "slide": 4,
+      "paragraph": 5,
+      "camera": "Wide shot from the treetop looking down.",
+      "place": "garden",
+      "cast": ["servants", "ghanim"],
+      "state": "",
+      "moment": "Below the palm, the three servants rest beside a heavy wooden chest. One holds up the lantern, one leans on a spade held upright, and one points up at the tree. Ghanim holds his breath among the leaves.",
+      "caption": "Three servants come with a heavy chest."
+    },
+    {
+      "slide": 5,
+      "paragraph": 7,
+      "camera": "Medium shot.",
+      "place": "garden_morning",
+      "cast": ["ghanim", "lady"],
+      "state": "The lady is fast asleep inside the chest, tucked under a rose-and-blue blanket.",
+      "moment": "At dawn Ghanim lifts the lid of the dug-up chest. A broken lock lies on the ground. Inside, the lady sleeps peacefully.",
+      "caption": "Ghanim opens the chest at dawn."
+    },
+    {
+      "slide": 6,
+      "paragraph": 9,
+      "camera": "Close shot.",
+      "place": "garden_morning",
+      "cast": ["lady", "ghanim"],
+      "state": "The lady is awake, sitting up in the open chest.",
+      "moment": "The lady sneezes and opens her eyes, puzzled. Ghanim stands a little way off with his hand on his heart, speaking kindly.",
+      "caption": "The lady wakes up with a sneeze."
+    },
+    {
+      "slide": 7,
+      "paragraph": 13,
+      "camera": "Medium-wide shot.",
+      "place": "house",
+      "cast": ["lady", "ghanim"],
+      "state": "The lady is awake and smiling.",
+      "moment": "In Ghanim's house the lady sits on a cushion eating bread and fruit. Ghanim brings a plate of sweetmeats. Silk bales are stacked behind them.",
+      "caption": "Safe at Ghanim's house, the lady eats."
+    }
+  ]
+}

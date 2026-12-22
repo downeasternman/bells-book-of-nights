@@ -12,6 +12,11 @@
       "rate": "-5%",
       "pitch": "+2Hz"
     },
+    "moral": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-15%",
+      "pitch": "-30Hz"
+    },
     "narrator": {
       "voice": "en-GB-SoniaNeural",
       "rate": "-5%",
@@ -380,6 +385,13 @@
       "paraIndex": 26,
       "charStart": 122,
       "charEnd": 474
+    },
+    {
+      "role": "moral",
+      "text": "A jewel, a flying couch, and friends can find a way out without force. Tonight they flew; tomorrow they can walk.",
+      "paraIndex": 27,
+      "charStart": 0,
+      "charEnd": 113
     }
   ],
   "flags": []

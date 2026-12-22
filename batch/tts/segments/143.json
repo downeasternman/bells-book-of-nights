@@ -7,6 +7,11 @@
       "rate": "-5%",
       "pitch": "+4Hz"
     },
+    "moral": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-15%",
+      "pitch": "-30Hz"
+    },
     "narrator": {
       "voice": "en-GB-SoniaNeural",
       "rate": "-5%",
@@ -473,6 +478,13 @@
       "paraIndex": 32,
       "charStart": 0,
       "charEnd": 164
+    },
+    {
+      "role": "moral",
+      "text": "Hurry can fall into the pit that care walks around. A pit is a hard teacher, and solid ground is the safer path.",
+      "paraIndex": 33,
+      "charStart": 0,
+      "charEnd": 112
     }
   ],
   "flags": []

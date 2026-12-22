@@ -29,3 +29,5 @@ He sat down on a warm rock and ate a fruit he had tucked into his sash before th
 “Thank you, Rukh,” he said to the empty sky. “You did not know you had a passenger, and I will not trouble you again.”
 
 The hill was quiet. Birds of ordinary size sang in the scrub. The sun stood high. Sindbad the Seaman rested, safe on solid ground, with the memory of the island, the egg, and the great wings already becoming a tale he could tell. He had bound himself to the Rukh, and the bird had carried him from the island. Now the ground held him, the sky was clear, and the next road could wait until he had rested. He laid the crumpled turban across his knees, smoothed it with his hands, and watched a small cloud drift where the Rukh had gone.
+
+Moral: Bind yourself to a chance of escape, then thank the bird and trouble it no more.

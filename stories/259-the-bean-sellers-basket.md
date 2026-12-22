@@ -39,3 +39,5 @@ The traveller went home with enough for his family. The merchant went back to hi
 On rainy evenings, the merchant still cooked a pot of beans, not because he needed to sell them, but because he liked the smell. He would fill a measure, look at it, and smile. Then he would send bowls to neighbours who were having a hard week. The gold had changed his life. The beans reminded him where he had started. And somewhere in the memory of the city, Ja’afar’s household still stood at a table, filling a poor man’s measure until the basket was empty and the seller’s eyes were wide with wonder.
 
 If a child asked him why he still kept the old basket, he would lift it and say, “Because it was empty once, and then it was full, and both of those days taught me something. The empty basket taught me to keep walking. The full basket taught me not to forget the people still walking in the rain.” Then he would hang the basket by the door, where it could dry, and the house would smell of supper, and the story would rest until someone asked for it again.
+
+Moral: An empty basket teaches you to keep walking. A full basket teaches you not to forget the people still walking.

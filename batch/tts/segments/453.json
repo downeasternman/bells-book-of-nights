@@ -1,0 +1,337 @@
+{
+  "image": 453,
+  "reviewed": true,
+  "roles": {
+    "moral": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-15%",
+      "pitch": "-30Hz"
+    },
+    "narrator": {
+      "voice": "en-GB-SoniaNeural",
+      "rate": "-5%",
+      "pitch": "+0Hz"
+    },
+    "sailor453": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-5%",
+      "pitch": "+0Hz"
+    },
+    "sindbad": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-5%",
+      "pitch": "-2Hz"
+    }
+  },
+  "segments": [
+    {
+      "role": "narrator",
+      "text": "Sindbad the Seaman, in his fifth voyage, came to a green island after a hard time at sea. He ate fruit, drank from a stream, and slept on the beach until morning. When he walked inland, he found a well fed by running water. Beside the well sat an old man of mild face, dressed in a cloth of palm fibre. He looked tired and quiet.",
+      "paraIndex": 0,
+      "charStart": 0,
+      "charEnd": 329
+    },
+    {
+      "role": "narrator",
+      "text": "Sindbad thought,",
+      "paraIndex": 1,
+      "charStart": 0,
+      "charEnd": 17
+    },
+    {
+      "role": "sindbad",
+      "text": "Perhaps this old man was wrecked, as I was.",
+      "paraIndex": 1,
+      "charStart": 18,
+      "charEnd": 61
+    },
+    {
+      "role": "narrator",
+      "text": "He greeted him kindly. The old man answered only with signs. He shook his head, pointed across the little channel of the well, and made a motion as if he wished to be carried.",
+      "paraIndex": 1,
+      "charStart": 62,
+      "charEnd": 238
+    },
+    {
+      "role": "sindbad",
+      "text": "He may be lame,",
+      "paraIndex": 2,
+      "charStart": 1,
+      "charEnd": 16
+    },
+    {
+      "role": "narrator",
+      "text": "Sindbad said to himself.",
+      "paraIndex": 2,
+      "charStart": 17,
+      "charEnd": 43
+    },
+    {
+      "role": "sindbad",
+      "text": "I will help him. It is a small kindness.",
+      "paraIndex": 2,
+      "charStart": 44,
+      "charEnd": 84
+    },
+    {
+      "role": "narrator",
+      "text": "He lifted the old man onto his shoulders and carried him to the place he had pointed out.",
+      "paraIndex": 3,
+      "charStart": 0,
+      "charEnd": 90
+    },
+    {
+      "role": "sindbad",
+      "text": "Dismount at your leisure,",
+      "paraIndex": 3,
+      "charStart": 91,
+      "charEnd": 116
+    },
+    {
+      "role": "narrator",
+      "text": "said Sindbad.",
+      "paraIndex": 3,
+      "charStart": 117,
+      "charEnd": 131
+    },
+    {
+      "role": "narrator",
+      "text": "The old man did not dismount. He settled himself more firmly, as if Sindbad’s shoulders were a comfortable chair. Sindbad waited. The old man waited too, and he seemed in no hurry at all.",
+      "paraIndex": 4,
+      "charStart": 0,
+      "charEnd": 187
+    },
+    {
+      "role": "sindbad",
+      "text": "Please get down now,",
+      "paraIndex": 5,
+      "charStart": 1,
+      "charEnd": 21
+    },
+    {
+      "role": "narrator",
+      "text": "said Sindbad.",
+      "paraIndex": 5,
+      "charStart": 22,
+      "charEnd": 37
+    },
+    {
+      "role": "sindbad",
+      "text": "I have carried you across.",
+      "paraIndex": 5,
+      "charStart": 38,
+      "charEnd": 64
+    },
+    {
+      "role": "narrator",
+      "text": "The old man patted Sindbad’s head, the way one pats a donkey, and pointed further on, towards a tree with ripe fruit.",
+      "paraIndex": 6,
+      "charStart": 0,
+      "charEnd": 117
+    },
+    {
+      "role": "narrator",
+      "text": "Sindbad laughed, a little uncertainly, and walked to the tree.",
+      "paraIndex": 7,
+      "charStart": 0,
+      "charEnd": 63
+    },
+    {
+      "role": "sindbad",
+      "text": "Very well. One more ride.",
+      "paraIndex": 7,
+      "charStart": 64,
+      "charEnd": 89
+    },
+    {
+      "role": "narrator",
+      "text": "The old man picked fruit, ate it, and pointed to another tree. Then another. Then a shady spot. Then a sunny spot. Whenever Sindbad stopped, the old man drummed his heels lightly against Sindbad’s sides, not cruelly, but firmly, as a rider tells a horse to go on. Sindbad tried to set him down. The old man held on with surprising strength. He was small, but he was determined.",
+      "paraIndex": 8,
+      "charStart": 0,
+      "charEnd": 377
+    },
+    {
+      "role": "narrator",
+      "text": "By afternoon Sindbad understood. This was no lost sailor. This was a passenger who meant to stay. He tried asking in a louder voice. He tried asking in a softer voice. He tried standing very still, like a post, in the hope that a rider would grow bored. The old man only settled more comfortably and pointed at a pear. Sindbad fetched the pear. The old man ate it and pointed at another.",
+      "paraIndex": 9,
+      "charStart": 0,
+      "charEnd": 387
+    },
+    {
+      "role": "sindbad",
+      "text": "I cannot carry you all day,",
+      "paraIndex": 10,
+      "charStart": 1,
+      "charEnd": 28
+    },
+    {
+      "role": "narrator",
+      "text": "Sindbad said.",
+      "paraIndex": 10,
+      "charStart": 29,
+      "charEnd": 44
+    },
+    {
+      "role": "sindbad",
+      "text": "I am a merchant, not a camel.",
+      "paraIndex": 10,
+      "charStart": 45,
+      "charEnd": 74
+    },
+    {
+      "role": "narrator",
+      "text": "The old man only pointed at a bunch of bananas and smiled.",
+      "paraIndex": 11,
+      "charStart": 0,
+      "charEnd": 58
+    },
+    {
+      "role": "narrator",
+      "text": "Sindbad carried him, because he did not wish to drop an old man on the stones. He carried him through the grove, along the stream, and back to the well. His neck ached. His temper grew thin. The old man hummed a little tune and seemed perfectly content.",
+      "paraIndex": 12,
+      "charStart": 0,
+      "charEnd": 253
+    },
+    {
+      "role": "narrator",
+      "text": "That night the old man slept on Sindbad’s shoulders, still holding on. Sindbad slept sitting up against a tree, which is not a good way to sleep. In the morning the heels drummed again. Breakfast was fruit, gathered by Sindbad, eaten by both.",
+      "paraIndex": 13,
+      "charStart": 0,
+      "charEnd": 242
+    },
+    {
+      "role": "narrator",
+      "text": "Days passed in this comic trouble. Sindbad became a walking chair. The old man became a very pleased rider. Birds watched them and seemed to laugh. Once Sindbad tried to walk under a low branch, hoping the rider would duck and loosen his hold. The old man simply leaned flat, as clever as a cat, and the branch brushed Sindbad’s own hair instead. Once Sindbad sat down suddenly. The old man sat with him, still perched, and pointed at a mango as if sitting were part of the ride. Sindbad began to think, not of anger, but of a trick. A rider who will not climb down must be invited to climb down by his own wish.",
+      "paraIndex": 14,
+      "charStart": 0,
+      "charEnd": 612
+    },
+    {
+      "role": "narrator",
+      "text": "Near the well he found a dry gourd, large and hollow. He cleaned it, filled it with sweet grape juice from a vine, and set it in the sun. He did this whenever the old man napped. After some days the juice smelled rich and fizzy, like a festival drink.",
+      "paraIndex": 15,
+      "charStart": 0,
+      "charEnd": 251
+    },
+    {
+      "role": "narrator",
+      "text": "One afternoon Sindbad took a sip and danced a little under the trees. The old man watched, curious. He pointed at the gourd.",
+      "paraIndex": 16,
+      "charStart": 0,
+      "charEnd": 124
+    },
+    {
+      "role": "sindbad",
+      "text": "This is a cheerful drink,",
+      "paraIndex": 17,
+      "charStart": 1,
+      "charEnd": 26
+    },
+    {
+      "role": "narrator",
+      "text": "said Sindbad.",
+      "paraIndex": 17,
+      "charStart": 27,
+      "charEnd": 42
+    },
+    {
+      "role": "sindbad",
+      "text": "It makes a person merry. Would you like some?",
+      "paraIndex": 17,
+      "charStart": 43,
+      "charEnd": 88
+    },
+    {
+      "role": "narrator",
+      "text": "The old man nodded eagerly. Sindbad handed up the gourd. The old man drank with great enjoyment. He clapped his hands. He jigged on Sindbad’s shoulders. He sang a wordless song. Sindbad danced too, slowly, so the rider would feel merry and safe. Then the drink made the old man sleepy and loose. His grip softened. He swayed, hummed, and began to snore, a small comfortable snore, like a kettle that has finished boiling. Sindbad stood still and listened, hardly daring to hope.",
+      "paraIndex": 18,
+      "charStart": 0,
+      "charEnd": 478
+    },
+    {
+      "role": "narrator",
+      "text": "Sindbad waited until the snoring was steady. Then he gently unhooked the old man’s legs, bent down, and slid him off onto a soft bed of leaves beside the well. The old man did not wake. He curled up, smiled in his sleep, and went on snoring.",
+      "paraIndex": 19,
+      "charStart": 0,
+      "charEnd": 241
+    },
+    {
+      "role": "narrator",
+      "text": "Sindbad stood straight for the first time in many days. His back popped. He stretched his arms to the sky and laughed until tears came, the happy kind. He walked in a circle just to feel his shoulders empty. He hopped once, then twice, like a boy let out of school. A bird on the well-rim tilted its head, as if to say that this was a much better dance than the one with a passenger.",
+      "paraIndex": 20,
+      "charStart": 0,
+      "charEnd": 383
+    },
+    {
+      "role": "sindbad",
+      "text": "You may keep the grove,",
+      "paraIndex": 21,
+      "charStart": 1,
+      "charEnd": 24
+    },
+    {
+      "role": "narrator",
+      "text": "he told the sleeping rider.",
+      "paraIndex": 21,
+      "charStart": 25,
+      "charEnd": 54
+    },
+    {
+      "role": "sindbad",
+      "text": "I will keep my own two feet.",
+      "paraIndex": 21,
+      "charStart": 55,
+      "charEnd": 83
+    },
+    {
+      "role": "narrator",
+      "text": "He left the rest of the gourd within easy reach, and a pile of fruit beside it, so the old man would wake to comfort and not to harm. Then he walked to the shore, light as a boy, and sat on the sand.",
+      "paraIndex": 22,
+      "charStart": 0,
+      "charEnd": 199
+    },
+    {
+      "role": "narrator",
+      "text": "In time a ship came. Sailors landed, heard his tale, and marvelled.",
+      "paraIndex": 23,
+      "charStart": 0,
+      "charEnd": 68
+    },
+    {
+      "role": "sailor453",
+      "text": "The one who rode your shoulders is called the Old Man of the Sea,",
+      "paraIndex": 23,
+      "charStart": 69,
+      "charEnd": 134
+    },
+    {
+      "role": "narrator",
+      "text": "they said.",
+      "paraIndex": 23,
+      "charStart": 135,
+      "charEnd": 147
+    },
+    {
+      "role": "sailor453",
+      "text": "Few people get him to climb down. You did it with a gourd and a nap. That is a clever escape.",
+      "paraIndex": 23,
+      "charStart": 148,
+      "charEnd": 241
+    },
+    {
+      "role": "narrator",
+      "text": "They gave Sindbad food and a place on the ship. He ate slowly, sitting on a coil of rope, and told the tale again for a sailor who had missed the first telling. Everyone laughed at the low branch, the sudden sit-down, and the gourd. As they sailed away, Sindbad looked back. On the island, a small figure sat by the well, awake now, sipping from the gourd and waving, quite unhurt. Sindbad waved too. The Old Man of the Sea had ridden his shoulders and would not dismount, until a comic trick set them both free. The ship moved on, the island grew small, and Sindbad rested at last with no one sitting on his neck. The sea was kind that evening, and the merchant slept without being drummed awake.",
+      "paraIndex": 24,
+      "charStart": 0,
+      "charEnd": 697
+    },
+    {
+      "role": "moral",
+      "text": "A rider on your shoulders may not climb down until wit unseats him. A gourd and a nap can do what strength cannot.",
+      "paraIndex": 25,
+      "charStart": 0,
+      "charEnd": 114
+    }
+  ],
+  "flags": []
+}

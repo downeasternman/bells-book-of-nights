@@ -1,0 +1,92 @@
+{
+  "image": 217,
+  "title": "The Boy Behind the Trap-Door",
+  "age": "5+",
+  "burton": "217-v04-slave-leaves-trap-door-open.png",
+  "characters": {
+    "boy": "Ala al-Din: short black hair, a teal-and-tan turban with a gold jewel, a royal blue tunic with gold trim, and a red sash.",
+    "mother": "Ala al-Din's mother: a white headscarf and a red gown with gold patterns.",
+    "father": "Shams al-Din: a black beard, a white turban, and a brown-and-gold merchant robe.",
+    "teacher": "The teacher: a white beard, a small grey turban, and a grey robe. He carries a book.",
+    "servant": "The servant: a brown cap and a tan tunic.",
+    "ladies": "Five visiting ladies in headscarves and gowns: purple with pink, blue with blue, pink with pink, yellow with a blue-and-yellow gown, and green with green.",
+    "cat": "A ginger-and-white cat."
+  },
+  "places": {
+    "nursery": "A bedroom in Cairo: a carved crib, soft lamps, and cushions.",
+    "quiet_room": "A clean, bright room under the house: a rug with little stars, a shelf of books, a lamp, a high window showing a square of sky, and wooden steps up to a trap-door in the ceiling.",
+    "sitting_room": "A bright sitting room: sandstone arches, colourful toy-block walls, a long cushioned bench, a little table with a gold teapot, patterned floor tiles, and a wooden trap-door in the floor."
+  },
+  "slides": [
+    {
+      "slide": 1,
+      "paragraph": 1,
+      "camera": "Medium shot.",
+      "place": "nursery",
+      "cast": ["father", "mother"],
+      "state": "Ala al-Din is a tiny newborn baby wrapped in a blue blanket.",
+      "moment": "Shams al-Din and his wife smile down at their newborn baby boy in the crib, very happy and a little worried.",
+      "caption": "A baby boy at last!"
+    },
+    {
+      "slide": 2,
+      "paragraph": 3,
+      "camera": "Medium shot.",
+      "place": "quiet_room",
+      "cast": ["boy", "teacher"],
+      "state": "",
+      "moment": "In the quiet room under the house, the teacher points at a book while Ala al-Din reads aloud. A square of sky shines through the high window.",
+      "caption": "Ala al-Din grows up in the quiet room."
+    },
+    {
+      "slide": 3,
+      "paragraph": 4,
+      "camera": "Medium shot.",
+      "place": "quiet_room",
+      "cast": ["boy"],
+      "state": "",
+      "moment": "Ala al-Din stands on the top step and presses his ear to the closed trap-door, listening to footsteps and laughter above. Music notes drift down through the cracks.",
+      "caption": "Who has come to visit?"
+    },
+    {
+      "slide": 4,
+      "paragraph": 6,
+      "camera": "Low angle looking up the steps.",
+      "place": "quiet_room",
+      "cast": ["boy", "servant"],
+      "state": "",
+      "moment": "The servant hurries up the steps and away. Behind him the trap-door is left wide open, and a square of daylight falls into the room. Ala al-Din looks up at it.",
+      "caption": "The trap-door is left open!"
+    },
+    {
+      "slide": 5,
+      "paragraph": 9,
+      "camera": "Wide shot.",
+      "place": "sitting_room",
+      "cast": ["boy", "ladies", "mother", "cat"],
+      "state": "",
+      "moment": "Ala al-Din pops up through the trap-door and blinks at the light. The visiting ladies jump in surprise and pull their scarves close. The cat leaps.",
+      "caption": "Who is this young man?"
+    },
+    {
+      "slide": 6,
+      "paragraph": 12,
+      "camera": "Medium shot.",
+      "place": "sitting_room",
+      "cast": ["mother", "boy", "ladies"],
+      "state": "",
+      "moment": "Ala al-Din's mother stands and puts her hand on his shoulder, smiling proudly. The ladies' surprise turns to laughter.",
+      "caption": "This is my son, Ala al-Din."
+    },
+    {
+      "slide": 7,
+      "paragraph": 18,
+      "camera": "Medium shot.",
+      "place": "sitting_room",
+      "cast": ["boy", "ladies", "mother", "cat"],
+      "state": "",
+      "moment": "Ala al-Din stands tall and recites a poem with one hand raised. The ladies listen, charmed, and his mother's eyes shine. The cat sits at his feet.",
+      "caption": "The ladies are charmed."
+    }
+  ]
+}

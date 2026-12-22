@@ -1,0 +1,92 @@
+{
+  "image": 208,
+  "title": "The Note in the Medicine Box",
+  "age": "5+",
+  "burton": "208-v04-naomi-drinks-potion-laughing.png",
+  "characters": {
+    "naomi": "Naomi: long wavy brown hair and a long blue-and-cream patterned gown with gold trim.",
+    "niamah": "Ni'amah: short black hair, a kind face, a neat white turban, and a green tunic with a brown sash.",
+    "nurse": "The old nurse: a wrinkled kind face, a cream hooded shawl over a grey headband, and a tan striped robe with patterned edges.",
+    "physician": "The Persian physician: a neat grey beard, a tall black hat, and a long purple robe.",
+    "customers": "Shop customers in bright robes and turbans.",
+    "box": "The medicine box: a small wooden box with gold corners and a lid."
+  },
+  "places": {
+    "courtyard": "A family courtyard garden in Cufa: a fountain, orange trees, a low wall where birds sit, and lamps.",
+    "gate": "The courtyard gate in Cufa, opening onto a street where camels wait.",
+    "damascus_room": "A grand room in Damascus: carved arches, hanging lanterns, blue windows, a red sofa with blue cushions, and patterned rugs.",
+    "shop": "A small Damascus medicine shop: shelves of glass bottles with silver lids, jars of coloured syrups, and a wooden counter."
+  },
+  "slides": [
+    {
+      "slide": 1,
+      "paragraph": 1,
+      "camera": "Medium shot.",
+      "place": "courtyard",
+      "cast": ["naomi", "niamah"],
+      "state": "",
+      "moment": "Naomi and Ni'amah sit side by side on the garden path, laughing over a lesson book.",
+      "caption": "Naomi and Ni'amah grow up side by side."
+    },
+    {
+      "slide": 2,
+      "paragraph": 2,
+      "camera": "Medium shot.",
+      "place": "courtyard",
+      "cast": ["naomi", "niamah"],
+      "state": "It is evening, and the lamps glow.",
+      "moment": "Naomi plays the lute and sings, with music notes floating up. Ni'amah listens happily, and birds on the wall lean in to listen too.",
+      "caption": "Sing one more, Naomi!"
+    },
+    {
+      "slide": 3,
+      "paragraph": 3,
+      "camera": "Wide shot.",
+      "place": "gate",
+      "cast": ["naomi", "niamah"],
+      "state": "",
+      "moment": "Naomi waves goodbye from the back of a camel as the caravan turns the corner. Ni'amah waves back from the gate.",
+      "caption": "Goodbye, just for a few weeks..."
+    },
+    {
+      "slide": 4,
+      "paragraph": 4,
+      "camera": "Medium shot.",
+      "place": "damascus_room",
+      "cast": ["naomi", "nurse"],
+      "state": "Naomi looks pale and sad.",
+      "moment": "Naomi sits quietly on the red sofa and shakes her head at a plate of food. The old nurse holds the plate out, worried.",
+      "caption": "Naomi will not eat, and she will not sing."
+    },
+    {
+      "slide": 5,
+      "paragraph": 7,
+      "camera": "Medium shot.",
+      "place": "shop",
+      "cast": ["physician", "niamah", "customers"],
+      "state": "",
+      "moment": "The Persian physician sits at the counter of the little medicine shop. Ni'amah stands beside him as his helper, pouring syrup into a bottle. Customers wait in line.",
+      "caption": "A new medicine shop in Damascus."
+    },
+    {
+      "slide": 6,
+      "paragraph": 14,
+      "camera": "Close shot.",
+      "place": "shop",
+      "cast": ["niamah", "box"],
+      "state": "",
+      "moment": "Ni'amah smiles and tucks a small folded note under the lid of the medicine box, beside a little bottle of honey drink.",
+      "caption": "A secret note in the medicine box."
+    },
+    {
+      "slide": 7,
+      "paragraph": 21,
+      "camera": "Medium shot.",
+      "place": "damascus_room",
+      "cast": ["naomi", "nurse", "box"],
+      "state": "Naomi has rosy cheeks now.",
+      "moment": "Naomi laughs as she reads the note from the open medicine box. The old nurse stares with her mouth open and her hands up in surprise.",
+      "caption": "Ni'amah has found her!"
+    }
+  ]
+}

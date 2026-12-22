@@ -724,6 +724,36 @@ body.theme-day .pic-caption { color: #c45b00; }
 
 .story-para strong { font-weight: 800; }
 
+.story-moral {
+  margin: 18px 0 8px;
+  padding: 16px 18px 14px;
+  border-radius: 18px;
+  background: #ffe9a8;
+  color: #2a1848;
+  border: 4px solid var(--outline);
+  box-shadow: 0 5px 0 rgba(42, 24, 72, 0.45);
+}
+
+.story-moral-label {
+  margin: 0 0 8px;
+  font-size: 0.95rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.story-moral-text {
+  margin: 0;
+  font-size: 1.25rem;
+  line-height: 1.55;
+  font-weight: 700;
+}
+
+body.theme-night .story-moral {
+  background: #3a2f78;
+  color: #fff9ed;
+}
+
 .note {
   margin: 18px 0;
   padding: 14px 16px;
@@ -895,6 +925,7 @@ body.theme-day .pic-caption { color: #c45b00; }
 
 .lock-actions {
   display: flex;
+  flex-wrap: wrap;
   gap: 10px;
   margin-top: 16px;
 }
@@ -917,10 +948,13 @@ body.theme-day .pic-caption { color: #c45b00; }
   flex: 1;
 }
 
+#lock-preview,
 #lock-cancel {
   background: #e8e0ff;
   flex: 1;
 }
+
+#lock-preview[hidden] { display: none; }
 
 .picker-card { text-align: center; }
 

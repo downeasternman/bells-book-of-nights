@@ -1,0 +1,93 @@
+{
+  "image": 71,
+  "title": "Bread for Two Strangers",
+  "age": "5+",
+  "burton": "071-v02-starved-wasted-village-mosque-ghanim.png",
+  "characters": {
+    "ghanim": "Ghanim: messy brown hair, light stubble, a plain brown robe over a tan shirt, and brown sandals.",
+    "lady": "Kut al-Kulub: long dark hair, a small jewelled tiara, and a blue gown with gold trim.",
+    "mother": "Ghanim's mother: long dark hair, a dark grey-brown patched robe, and sandals. She carries a small cloth bag.",
+    "fitnah": "Fitnah, Ghanim's sister: long dark hair, a light brown patched dress with a cloth sash, and sandals.",
+    "guards": "Palace guards in silver toy helmets and red tunics. Their spears always point straight up.",
+    "villagers": "Kind village folk in simple green, blue, and tan robes and headscarves."
+  },
+  "places": {
+    "house": "Ghanim's house in Baghdad: a window over the street, carpets, cushions, and a lamp.",
+    "street": "A Baghdad street outside Ghanim's house by day: sandstone houses, a wooden door, and palm trees.",
+    "mosque": "A small village mosque: sandstone arches, warm wall lanterns, and a woven straw mat on the floor.",
+    "road": "A long dusty road through dry hills, with Damascus far behind.",
+    "village": "A dusty village square outside the little mosque at morning, with sandstone arches."
+  },
+  "slides": [
+    {
+      "slide": 1,
+      "paragraph": 1,
+      "camera": "Medium shot.",
+      "place": "house",
+      "cast": ["ghanim", "lady"],
+      "state": "Ghanim still wears his fine merchant clothes: a cream turban, a tan robe, and a brown sash.",
+      "moment": "Ghanim comes home with a basket of food. Kut al-Kulub turns from the window, worried, pointing down at guards gathering in the street.",
+      "caption": "Trouble comes to Ghanim's door."
+    },
+    {
+      "slide": 2,
+      "paragraph": 2,
+      "camera": "Medium shot.",
+      "place": "house",
+      "cast": ["lady", "ghanim"],
+      "state": "Ghanim now wears the plain brown robe as a disguise. A basket of bread sits on his head.",
+      "moment": "Kut al-Kulub settles a bread basket on Ghanim's head and shoos him towards the door. Ghanim looks worried.",
+      "caption": "Walk out like a kitchen boy!"
+    },
+    {
+      "slide": 3,
+      "paragraph": 4,
+      "camera": "Wide shot.",
+      "place": "street",
+      "cast": ["ghanim", "guards"],
+      "state": "Ghanim carries the bread basket on his head.",
+      "moment": "Ghanim walks right past the guards with the basket on his head. The guards don't even look at him.",
+      "caption": "No one stops a boy with a basket."
+    },
+    {
+      "slide": 4,
+      "paragraph": 5,
+      "camera": "Medium shot.",
+      "place": "mosque",
+      "cast": ["ghanim", "villagers"],
+      "state": "Ghanim looks tired and pale.",
+      "moment": "Ghanim sits on the straw mat with his back to the wall. Kind villagers bring him a pot of honey, two barley loaves, and a jug of water.",
+      "caption": "Kind villagers bring Ghanim honey and bread."
+    },
+    {
+      "slide": 5,
+      "paragraph": 6,
+      "camera": "Wide shot.",
+      "place": "road",
+      "cast": ["mother", "fitnah"],
+      "state": "",
+      "moment": "Ghanim's mother and Fitnah set out along the long dusty road with a little bread and a water skin, holding hands.",
+      "caption": "Mother and Fitnah set out to find Ghanim."
+    },
+    {
+      "slide": 6,
+      "paragraph": 8,
+      "camera": "Medium shot.",
+      "place": "mosque",
+      "cast": ["ghanim", "mother", "fitnah"],
+      "state": "Ghanim looks tired and pale. Nobody knows each other yet.",
+      "moment": "Ghanim sits on his mat and holds out a round loaf of bread to the two tired women. He smiles as well as he can.",
+      "caption": "Ghanim shares his bread with two strangers."
+    },
+    {
+      "slide": 7,
+      "paragraph": 12,
+      "camera": "Wide shot.",
+      "place": "village",
+      "cast": ["ghanim", "mother", "fitnah", "villagers"],
+      "state": "Ghanim is half asleep, tied gently onto a mat on a camel's back.",
+      "moment": "The camel sets off towards Baghdad. The villagers wave goodbye. The mother and Fitnah stand in the crowd, looking at the young man and wondering.",
+      "caption": "He looks like our Ghanim."
+    }
+  ]
+}

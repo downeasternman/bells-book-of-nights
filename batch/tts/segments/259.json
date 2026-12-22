@@ -1,0 +1,295 @@
+{
+  "image": 259,
+  "reviewed": true,
+  "roles": {
+    "beanseller259": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-5%",
+      "pitch": "+0Hz"
+    },
+    "jaafar": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-5%",
+      "pitch": "-4Hz"
+    },
+    "moral": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-15%",
+      "pitch": "-30Hz"
+    },
+    "narrator": {
+      "voice": "en-GB-SoniaNeural",
+      "rate": "-5%",
+      "pitch": "+0Hz"
+    }
+  },
+  "segments": [
+    {
+      "role": "narrator",
+      "text": "There was once a poor man in Baghdad who sold hot beans in the streets. He cooked them, carried them in a basket, and called out as he walked, so that workers and children could buy a warm measure for a small coin. It was not a grand trade, but it kept him alive. On good days he went home with enough for bread. On bad days he went home with the basket still half full and his feet wet from the gutters.",
+      "paraIndex": 0,
+      "charStart": 0,
+      "charEnd": 404
+    },
+    {
+      "role": "narrator",
+      "text": "One raw, rainy day he went out with hardly enough clothing to keep off the cold. He shivered. He slipped in puddles. He called his beans, and people hurried past with their heads down. The rain tapped on the basket lid. The beans stayed hot for a while, then began to cool. The seller thought,",
+      "paraIndex": 1,
+      "charStart": 0,
+      "charEnd": 294
+    },
+    {
+      "role": "beanseller259",
+      "text": "If I sell nothing, I eat nothing.",
+      "paraIndex": 1,
+      "charStart": 295,
+      "charEnd": 328
+    },
+    {
+      "role": "narrator",
+      "text": "That same day Ja’afar the Barmecide sat in an upper room with the people of his household. The window looked over the street. Ja’afar saw the bean-seller below, wet and thin and still trying to work. He felt pity, and pity in Ja’afar was never only a feeling. He sent a servant down.",
+      "paraIndex": 2,
+      "charStart": 0,
+      "charEnd": 283
+    },
+    {
+      "role": "jaafar",
+      "text": "Bring that man up,",
+      "paraIndex": 3,
+      "charStart": 1,
+      "charEnd": 19
+    },
+    {
+      "role": "narrator",
+      "text": "he said.",
+      "paraIndex": 3,
+      "charStart": 20,
+      "charEnd": 30
+    },
+    {
+      "role": "jaafar",
+      "text": "And be kind.",
+      "paraIndex": 3,
+      "charStart": 31,
+      "charEnd": 43
+    },
+    {
+      "role": "narrator",
+      "text": "The bean-seller climbed the stairs with his basket, dripping a little on the steps, and stood shyly in the fine room. Ja’afar welcomed him, seated him, and said,",
+      "paraIndex": 4,
+      "charStart": 0,
+      "charEnd": 162
+    },
+    {
+      "role": "jaafar",
+      "text": "Sell your beans to my people.",
+      "paraIndex": 4,
+      "charStart": 163,
+      "charEnd": 192
+    },
+    {
+      "role": "narrator",
+      "text": "The seller took out his measure. One by one, the household came forward. Each person took a measure of beans. Then, instead of paying the usual small coin, each person filled the measure with gold. The seller stared. He poured the gold aside and measured again. More beans went out. More gold came in. The basket grew lighter. The pile of coins grew brighter. Rain still tapped the window, but the room felt warm.",
+      "paraIndex": 5,
+      "charStart": 0,
+      "charEnd": 413
+    },
+    {
+      "role": "narrator",
+      "text": "A servant brought him a dry cloth for his hair. Another brought a cup of warm water. Ja’afar told him to sit between sales, because a cold man should not have to stand the whole time. The bean-seller kept saying,",
+      "paraIndex": 6,
+      "charStart": 0,
+      "charEnd": 213
+    },
+    {
+      "role": "beanseller259",
+      "text": "This is too much,",
+      "paraIndex": 6,
+      "charStart": 214,
+      "charEnd": 231
+    },
+    {
+      "role": "narrator",
+      "text": "and Ja’afar kept saying,",
+      "paraIndex": 6,
+      "charStart": 232,
+      "charEnd": 258
+    },
+    {
+      "role": "jaafar",
+      "text": "Measure again.",
+      "paraIndex": 6,
+      "charStart": 259,
+      "charEnd": 273
+    },
+    {
+      "role": "narrator",
+      "text": "The beans smelled of salt and steam. The gold smelled of nothing at all, except perhaps of luck. Outside, the street went on being wet and ordinary. Inside, a poor man’s work was being turned into a new life, one measure at a time.",
+      "paraIndex": 6,
+      "charStart": 274,
+      "charEnd": 506
+    },
+    {
+      "role": "narrator",
+      "text": "At last the basket was empty. The household had filled the measure with gold until there were no beans left to sell. The seller gathered the gold with shaking hands. He had never seen so much money in one place, and he had never been treated so gently while he worked.",
+      "paraIndex": 7,
+      "charStart": 0,
+      "charEnd": 268
+    },
+    {
+      "role": "narrator",
+      "text": "Ja’afar asked,",
+      "paraIndex": 8,
+      "charStart": 0,
+      "charEnd": 15
+    },
+    {
+      "role": "jaafar",
+      "text": "Have you any beans left?",
+      "paraIndex": 8,
+      "charStart": 16,
+      "charEnd": 40
+    },
+    {
+      "role": "beanseller259",
+      "text": "I do not know,",
+      "paraIndex": 9,
+      "charStart": 1,
+      "charEnd": 15
+    },
+    {
+      "role": "narrator",
+      "text": "said the seller. He searched the basket and found one bean, forgotten in a corner.",
+      "paraIndex": 9,
+      "charStart": 16,
+      "charEnd": 99
+    },
+    {
+      "role": "narrator",
+      "text": "Ja’afar took the bean, split it in two, kept one half, and gave the other half to a lady of the household.",
+      "paraIndex": 10,
+      "charStart": 0,
+      "charEnd": 107
+    },
+    {
+      "role": "jaafar",
+      "text": "For how much will you buy this half bean?",
+      "paraIndex": 10,
+      "charStart": 108,
+      "charEnd": 149
+    },
+    {
+      "role": "narrator",
+      "text": "he asked.",
+      "paraIndex": 10,
+      "charStart": 150,
+      "charEnd": 160
+    },
+    {
+      "role": "narrator",
+      "text": "She said she would buy it for twice all the gold already given. The seller thought this must be a joke, but it was not. The lady sent for the gold, and the sum was paid. Then Ja’afar said he would buy his half for double the whole amount again. Servants gathered all the money and laid it in the empty basket. The basket, which had come upstairs full of beans, went downstairs full of gold.",
+      "paraIndex": 11,
+      "charStart": 0,
+      "charEnd": 390
+    },
+    {
+      "role": "narrator",
+      "text": "Ja’afar said,",
+      "paraIndex": 12,
+      "charStart": 0,
+      "charEnd": 14
+    },
+    {
+      "role": "jaafar",
+      "text": "Go, and use this well.",
+      "paraIndex": 12,
+      "charStart": 15,
+      "charEnd": 37
+    },
+    {
+      "role": "narrator",
+      "text": "The bean-seller thanked him with a full heart. He went out into the rain, but he hardly felt it. He bought dry clothes. He bought food. He took the gold to Bassorah, traded carefully, and prospered. Years later he was a merchant, with a house and a good name, and he never forgot the rainy day.",
+      "paraIndex": 13,
+      "charStart": 0,
+      "charEnd": 294
+    },
+    {
+      "role": "narrator",
+      "text": "There is a second part to the story, quieter and later. A traveller from the desert used to bring Ja’afar a poem each year, and Ja’afar used to reward him. One year the traveller came and found that Ja’afar was gone from Baghdad, and the city was sad. The traveller sat and wept, then slept. In a dream Ja’afar told him to go to Bassorah, find a certain merchant, and ask for help by the token of the bean.",
+      "paraIndex": 14,
+      "charStart": 0,
+      "charEnd": 406
+    },
+    {
+      "role": "narrator",
+      "text": "The traveller went. The merchant was the old bean-seller. When he heard Ja’afar’s name, he welcomed the traveller, kept him three days, and gave him more than he asked. Then he told the story of the basket, the measure, and the last bean.",
+      "paraIndex": 15,
+      "charStart": 0,
+      "charEnd": 239
+    },
+    {
+      "role": "beanseller259",
+      "text": "Every year,",
+      "paraIndex": 15,
+      "charStart": 240,
+      "charEnd": 251
+    },
+    {
+      "role": "narrator",
+      "text": "he said,",
+      "paraIndex": 15,
+      "charStart": 252,
+      "charEnd": 262
+    },
+    {
+      "role": "beanseller259",
+      "text": "I can give because Ja’afar once filled my measure with gold. His kindness did not end when the beans were gone.",
+      "paraIndex": 15,
+      "charStart": 263,
+      "charEnd": 374
+    },
+    {
+      "role": "narrator",
+      "text": "The traveller went home with enough for his family. The merchant went back to his work. And in Baghdad, people who heard the tale remembered a simple lesson: a basket of beans can become a basket of gold when someone in a high window chooses to see a cold man in the street.",
+      "paraIndex": 16,
+      "charStart": 0,
+      "charEnd": 274
+    },
+    {
+      "role": "narrator",
+      "text": "On rainy evenings, the merchant still cooked a pot of beans, not because he needed to sell them, but because he liked the smell. He would fill a measure, look at it, and smile. Then he would send bowls to neighbours who were having a hard week. The gold had changed his life. The beans reminded him where he had started. And somewhere in the memory of the city, Ja’afar’s household still stood at a table, filling a poor man’s measure until the basket was empty and the seller’s eyes were wide with wonder.",
+      "paraIndex": 17,
+      "charStart": 0,
+      "charEnd": 506
+    },
+    {
+      "role": "narrator",
+      "text": "If a child asked him why he still kept the old basket, he would lift it and say,",
+      "paraIndex": 18,
+      "charStart": 0,
+      "charEnd": 81
+    },
+    {
+      "role": "beanseller259",
+      "text": "Because it was empty once, and then it was full, and both of those days taught me something. The empty basket taught me to keep walking. The full basket taught me not to forget the people still walking in the rain.",
+      "paraIndex": 18,
+      "charStart": 82,
+      "charEnd": 296
+    },
+    {
+      "role": "narrator",
+      "text": "Then he would hang the basket by the door, where it could dry, and the house would smell of supper, and the story would rest until someone asked for it again.",
+      "paraIndex": 18,
+      "charStart": 297,
+      "charEnd": 456
+    },
+    {
+      "role": "moral",
+      "text": "An empty basket teaches you to keep walking. A full basket teaches you not to forget the people still walking.",
+      "paraIndex": 19,
+      "charStart": 0,
+      "charEnd": 110
+    }
+  ],
+  "flags": []
+}

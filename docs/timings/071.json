@@ -1,0 +1,6401 @@
+{
+  "image": 71,
+  "voice": "multi",
+  "rate": "-5%",
+  "durationMs": 410254,
+  "speakText": "Ghanim bin Ayyub was a young merchant from Damascus. He had come to Baghdad with his father’s silks, sold them fairly, and made a quiet home. In that house he had once helped a lady named Kut al-Kulub, who had been hidden away while she slept. For a time they lived as careful friends. He treated her with honour, and she trusted him. Then trouble came to the door. One afternoon Ghanim brought home food, and Kut al-Kulub looked from the window. She saw guards gathering in the street. Word had reached the palace that she was in Ghanim’s house, and the Caliph, who did not yet know the truth, had sent men to search. Kut al-Kulub knew Ghanim would be blamed. She dressed him in plain old clothes, put bread and a little meat in a basket, and set the basket on his head. Walk out as if you were a kitchen boy, she said. Do not look back. I will speak for myself. Ghanim went out among the guards. No one stopped a servant with a basket. He walked until the city fell behind him. Then he understood that his house, his goods, and his friend were all beyond his reach. He wept as he walked. The road was long, and he had no money left in the old clothes. By evening hunger and tiredness weighed on him. He came to a village, entered the mosque, and sat on a mat with his back to the wall. Soon he lay down, too weak to go farther. Night insects sang outside. He slept in fits, waking thirsty, then sleeping again. In the morning the villagers found him. They saw that he had once been well dressed, and that now he was thin and ill. They gave him a worn robe, honey, and two barley loaves. He ate a little. They sat with him until he had eaten a little, then went to their work. Ghanim stayed in the mosque for many days. The villagers brought him food and water. He grew no stronger. They began to plan how to send him to the hospital in Baghdad. Far away in Damascus, Ghanim’s mother and his sister Fitnah had waited a year for news. They had even built a small memorial in the courtyard, fearing he might be lost. Then officers came to their house with a letter from Baghdad. The house was searched and shut. The two women were taken before the governor, who asked where Ghanim was. They said they had heard nothing for a year. He let them go, but their home was no longer theirs, and the neighbours were afraid to help openly. With almost nothing left, the mother and Fitnah set out on the road, hoping to find Ghanim or at least to learn if he lived. They carried a little bread, a water skin, and the hope that a son and brother might still be found. They walked from town to town. Their clothes grew dusty. People who once knew them as a merchant’s family now passed them as two poor travellers. Kind strangers sometimes gave them water. At last they reached the same village where Ghanim lay. They came into the mosque to rest, as poor women often did. Ghanim saw them from his mat. He did not know them. Illness and hunger had changed his face, and their faces were thin and sunburnt, not as he remembered them in the bright rooms of Damascus. He had a little bread by his head, left from the villagers’ kindness. He held it out. Please take this, he said. I have eaten today. You look more tired than I am. He smiled as well as he could. The older woman thanked him. The younger one took the bread and broke it in two. They sat near him and ate slowly. None of the three spoke their names. Ghanim thought they were strangers in need. His mother thought the thin young man was a sick traveller. Fitnah thought he had a kind voice, and that was all. That night they slept in the mosque, the two women on one side and Ghanim on the other. In the dark his mother whispered, That poor boy shared his bread. May he find his people. Fitnah said, He looks as our Ghanim might look if the road had been hard. Then she shook her head. Our Ghanim is lost. This is someone else. In the morning the villagers brought a camel. They told the driver to carry the sick man to Baghdad and set him down at the hospital door. They lifted Ghanim, still half asleep, onto the mat and tied it gently so he would not fall. A small crowd came to see him off. His mother and sister stood among them. They watched the camel, and something in the young man’s face tugged at them. He looks like our Ghanim, the mother said softly. Could this sick man be he? Fitnah looked again. The camel shifted. The young man woke, found himself on the animal’s back, and began to cry from weakness and surprise. The two women wept too, though they still did not know him. The driver led the camel away towards Baghdad. The mother and sister followed on foot for a while, then lost the road in the dust. Ghanim was set down at the hospital gate. Later a kind syndic of the market found him, took him home, and asked his wife to nurse him. She washed his hands and face, gave him clean clothes, and set broth beside the bed. In the village mosque, the last crumbs of the shared bread lay on the mat. Three people who belonged to one another had met, eaten, and parted, each thinking the others were strangers. The bread had been given freely, and for that one night they had not been alone. Somewhere on the road, the mother and Fitnah still walked towards Baghdad, not knowing that the thin young man on the camel was the one they sought. Shared bread can lead a lost son back to care. Kindness on the road can still find him a bed and a bowl of broth.",
+  "roles": {
+    "fitnah": {
+      "voice": "en-GB-SoniaNeural",
+      "rate": "-5%",
+      "pitch": "+6Hz"
+    },
+    "ghanim": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-5%",
+      "pitch": "+2Hz"
+    },
+    "kutalkulub": {
+      "voice": "en-GB-SoniaNeural",
+      "rate": "-5%",
+      "pitch": "+4Hz"
+    },
+    "moral": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-15%",
+      "pitch": "-30Hz"
+    },
+    "mother": {
+      "voice": "en-GB-SoniaNeural",
+      "rate": "-5%",
+      "pitch": "-2Hz"
+    },
+    "narrator": {
+      "voice": "en-GB-SoniaNeural",
+      "rate": "-5%",
+      "pitch": "+0Hz"
+    }
+  },
+  "paragraphs": [
+    {
+      "text": "Ghanim bin Ayyub was a young merchant from Damascus. He had come to Baghdad with his father’s silks, sold them fairly, and made a quiet home. In that house he had once helped a lady named Kut al-Kulub, who had been hidden away while she slept. For a time they lived as careful friends. He treated her with honour, and she trusted him. Then trouble came to the door.",
+      "startChar": 0,
+      "endChar": 365,
+      "startMs": 102,
+      "endMs": 25810,
+      "words": [
+        {
+          "text": "Ghanim",
+          "startMs": 102,
+          "endMs": 563,
+          "role": "narrator"
+        },
+        {
+          "text": "bin",
+          "startMs": 576,
+          "endMs": 761,
+          "role": "narrator"
+        },
+        {
+          "text": "Ayyub",
+          "startMs": 774,
+          "endMs": 1129,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 1143,
+          "endMs": 1314,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 1327,
+          "endMs": 1379,
+          "role": "narrator"
+        },
+        {
+          "text": "young",
+          "startMs": 1393,
+          "endMs": 1695,
+          "role": "narrator"
+        },
+        {
+          "text": "merchant",
+          "startMs": 1708,
+          "endMs": 2236,
+          "role": "narrator"
+        },
+        {
+          "text": "from",
+          "startMs": 2249,
+          "endMs": 2446,
+          "role": "narrator"
+        },
+        {
+          "text": "Damascus",
+          "startMs": 2459,
+          "endMs": 3276,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 4200,
+          "endMs": 4372,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 4385,
+          "endMs": 4530,
+          "role": "narrator"
+        },
+        {
+          "text": "come",
+          "startMs": 4543,
+          "endMs": 4767,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 4780,
+          "endMs": 4911,
+          "role": "narrator"
+        },
+        {
+          "text": "Baghdad",
+          "startMs": 4925,
+          "endMs": 5464,
+          "role": "narrator"
+        },
+        {
+          "text": "with",
+          "startMs": 5478,
+          "endMs": 5623,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 5636,
+          "endMs": 5794,
+          "role": "narrator"
+        },
+        {
+          "text": "father’s",
+          "startMs": 5807,
+          "endMs": 6228,
+          "role": "narrator"
+        },
+        {
+          "text": "silks",
+          "startMs": 6241,
+          "endMs": 6755,
+          "role": "narrator"
+        },
+        {
+          "text": "sold",
+          "startMs": 6940,
+          "endMs": 7255,
+          "role": "narrator"
+        },
+        {
+          "text": "them",
+          "startMs": 7269,
+          "endMs": 7427,
+          "role": "narrator"
+        },
+        {
+          "text": "fairly",
+          "startMs": 7440,
+          "endMs": 8006,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 8191,
+          "endMs": 8322,
+          "role": "narrator"
+        },
+        {
+          "text": "made",
+          "startMs": 8335,
+          "endMs": 8572,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 8585,
+          "endMs": 8651,
+          "role": "narrator"
+        },
+        {
+          "text": "quiet",
+          "startMs": 8664,
+          "endMs": 9099,
+          "role": "narrator"
+        },
+        {
+          "text": "home",
+          "startMs": 9112,
+          "endMs": 9560,
+          "role": "narrator"
+        },
+        {
+          "text": "In",
+          "startMs": 10469,
+          "endMs": 10653,
+          "role": "narrator"
+        },
+        {
+          "text": "that",
+          "startMs": 10666,
+          "endMs": 10824,
+          "role": "narrator"
+        },
+        {
+          "text": "house",
+          "startMs": 10837,
+          "endMs": 11180,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 11193,
+          "endMs": 11351,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 11364,
+          "endMs": 11509,
+          "role": "narrator"
+        },
+        {
+          "text": "once",
+          "startMs": 11522,
+          "endMs": 11838,
+          "role": "narrator"
+        },
+        {
+          "text": "helped",
+          "startMs": 11852,
+          "endMs": 12154,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 12167,
+          "endMs": 12233,
+          "role": "narrator"
+        },
+        {
+          "text": "lady",
+          "startMs": 12246,
+          "endMs": 12667,
+          "role": "narrator"
+        },
+        {
+          "text": "named",
+          "startMs": 12681,
+          "endMs": 12997,
+          "role": "narrator"
+        },
+        {
+          "text": "Kut",
+          "startMs": 13011,
+          "endMs": 13274,
+          "role": "narrator"
+        },
+        {
+          "text": "al-Kulub",
+          "startMs": 13287,
+          "endMs": 13945,
+          "role": "narrator"
+        },
+        {
+          "text": "who",
+          "startMs": 14196,
+          "endMs": 14301,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 14314,
+          "endMs": 14446,
+          "role": "narrator"
+        },
+        {
+          "text": "been",
+          "startMs": 14459,
+          "endMs": 14604,
+          "role": "narrator"
+        },
+        {
+          "text": "hidden",
+          "startMs": 14617,
+          "endMs": 14946,
+          "role": "narrator"
+        },
+        {
+          "text": "away",
+          "startMs": 14959,
+          "endMs": 15289,
+          "role": "narrator"
+        },
+        {
+          "text": "while",
+          "startMs": 15302,
+          "endMs": 15526,
+          "role": "narrator"
+        },
+        {
+          "text": "she",
+          "startMs": 15539,
+          "endMs": 15710,
+          "role": "narrator"
+        },
+        {
+          "text": "slept",
+          "startMs": 15723,
+          "endMs": 16289,
+          "role": "narrator"
+        },
+        {
+          "text": "For",
+          "startMs": 17198,
+          "endMs": 17395,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 17408,
+          "endMs": 17487,
+          "role": "narrator"
+        },
+        {
+          "text": "time",
+          "startMs": 17500,
+          "endMs": 17843,
+          "role": "narrator"
+        },
+        {
+          "text": "they",
+          "startMs": 17857,
+          "endMs": 17975,
+          "role": "narrator"
+        },
+        {
+          "text": "lived",
+          "startMs": 17988,
+          "endMs": 18330,
+          "role": "narrator"
+        },
+        {
+          "text": "as",
+          "startMs": 18343,
+          "endMs": 18488,
+          "role": "narrator"
+        },
+        {
+          "text": "careful",
+          "startMs": 18501,
+          "endMs": 19002,
+          "role": "narrator"
+        },
+        {
+          "text": "friends",
+          "startMs": 19016,
+          "endMs": 19608,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 20517,
+          "endMs": 20674,
+          "role": "narrator"
+        },
+        {
+          "text": "treated",
+          "startMs": 20688,
+          "endMs": 21148,
+          "role": "narrator"
+        },
+        {
+          "text": "her",
+          "startMs": 21161,
+          "endMs": 21281,
+          "role": "narrator"
+        },
+        {
+          "text": "with",
+          "startMs": 21294,
+          "endMs": 21478,
+          "role": "narrator"
+        },
+        {
+          "text": "honour",
+          "startMs": 21491,
+          "endMs": 21860,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 22110,
+          "endMs": 22228,
+          "role": "narrator"
+        },
+        {
+          "text": "she",
+          "startMs": 22241,
+          "endMs": 22399,
+          "role": "narrator"
+        },
+        {
+          "text": "trusted",
+          "startMs": 22412,
+          "endMs": 22913,
+          "role": "narrator"
+        },
+        {
+          "text": "him",
+          "startMs": 22926,
+          "endMs": 23269,
+          "role": "narrator"
+        },
+        {
+          "text": "Then",
+          "startMs": 24177,
+          "endMs": 24401,
+          "role": "narrator"
+        },
+        {
+          "text": "trouble",
+          "startMs": 24414,
+          "endMs": 24809,
+          "role": "narrator"
+        },
+        {
+          "text": "came",
+          "startMs": 24822,
+          "endMs": 25086,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 25099,
+          "endMs": 25218,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 25231,
+          "endMs": 25363,
+          "role": "narrator"
+        },
+        {
+          "text": "door",
+          "startMs": 25376,
+          "endMs": 25810,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "One afternoon Ghanim brought home food, and Kut al-Kulub looked from the window. She saw guards gathering in the street. Word had reached the palace that she was in Ghanim’s house, and the Caliph, who did not yet know the truth, had sent men to search. Kut al-Kulub knew Ghanim would be blamed. She dressed him in plain old clothes, put bread and a little meat in a basket, and set the basket on his head.",
+      "startChar": 366,
+      "endChar": 771,
+      "startMs": 26836,
+      "endMs": 54320,
+      "words": [
+        {
+          "text": "One",
+          "startMs": 26836,
+          "endMs": 27139,
+          "role": "narrator"
+        },
+        {
+          "text": "afternoon",
+          "startMs": 27152,
+          "endMs": 27719,
+          "role": "narrator"
+        },
+        {
+          "text": "Ghanim",
+          "startMs": 27732,
+          "endMs": 28166,
+          "role": "narrator"
+        },
+        {
+          "text": "brought",
+          "startMs": 28179,
+          "endMs": 28508,
+          "role": "narrator"
+        },
+        {
+          "text": "home",
+          "startMs": 28521,
+          "endMs": 28825,
+          "role": "narrator"
+        },
+        {
+          "text": "food",
+          "startMs": 28838,
+          "endMs": 29259,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 29509,
+          "endMs": 29667,
+          "role": "narrator"
+        },
+        {
+          "text": "Kut",
+          "startMs": 29680,
+          "endMs": 29970,
+          "role": "narrator"
+        },
+        {
+          "text": "al-Kulub",
+          "startMs": 29984,
+          "endMs": 30589,
+          "role": "narrator"
+        },
+        {
+          "text": "looked",
+          "startMs": 30602,
+          "endMs": 30931,
+          "role": "narrator"
+        },
+        {
+          "text": "from",
+          "startMs": 30944,
+          "endMs": 31142,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 31155,
+          "endMs": 31247,
+          "role": "narrator"
+        },
+        {
+          "text": "window",
+          "startMs": 31260,
+          "endMs": 31827,
+          "role": "narrator"
+        },
+        {
+          "text": "She",
+          "startMs": 32752,
+          "endMs": 32988,
+          "role": "narrator"
+        },
+        {
+          "text": "saw",
+          "startMs": 33002,
+          "endMs": 33238,
+          "role": "narrator"
+        },
+        {
+          "text": "guards",
+          "startMs": 33252,
+          "endMs": 33686,
+          "role": "narrator"
+        },
+        {
+          "text": "gathering",
+          "startMs": 33699,
+          "endMs": 34187,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 34200,
+          "endMs": 34279,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 34292,
+          "endMs": 34397,
+          "role": "narrator"
+        },
+        {
+          "text": "street",
+          "startMs": 34411,
+          "endMs": 34963,
+          "role": "narrator"
+        },
+        {
+          "text": "Word",
+          "startMs": 35872,
+          "endMs": 36214,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 36227,
+          "endMs": 36385,
+          "role": "narrator"
+        },
+        {
+          "text": "reached",
+          "startMs": 36398,
+          "endMs": 36728,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 36742,
+          "endMs": 36834,
+          "role": "narrator"
+        },
+        {
+          "text": "palace",
+          "startMs": 36847,
+          "endMs": 37320,
+          "role": "narrator"
+        },
+        {
+          "text": "that",
+          "startMs": 37334,
+          "endMs": 37452,
+          "role": "narrator"
+        },
+        {
+          "text": "she",
+          "startMs": 37465,
+          "endMs": 37623,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 37636,
+          "endMs": 37795,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 37808,
+          "endMs": 37927,
+          "role": "narrator"
+        },
+        {
+          "text": "Ghanim’s",
+          "startMs": 37940,
+          "endMs": 38414,
+          "role": "narrator"
+        },
+        {
+          "text": "house",
+          "startMs": 38427,
+          "endMs": 38900,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 39151,
+          "endMs": 39270,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 39283,
+          "endMs": 39388,
+          "role": "narrator"
+        },
+        {
+          "text": "Caliph",
+          "startMs": 39401,
+          "endMs": 39941,
+          "role": "narrator"
+        },
+        {
+          "text": "who",
+          "startMs": 40138,
+          "endMs": 40230,
+          "role": "narrator"
+        },
+        {
+          "text": "did",
+          "startMs": 40244,
+          "endMs": 40429,
+          "role": "narrator"
+        },
+        {
+          "text": "not",
+          "startMs": 40442,
+          "endMs": 40692,
+          "role": "narrator"
+        },
+        {
+          "text": "yet",
+          "startMs": 40705,
+          "endMs": 40916,
+          "role": "narrator"
+        },
+        {
+          "text": "know",
+          "startMs": 40929,
+          "endMs": 41100,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 41113,
+          "endMs": 41231,
+          "role": "narrator"
+        },
+        {
+          "text": "truth",
+          "startMs": 41245,
+          "endMs": 41732,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 41930,
+          "endMs": 42088,
+          "role": "narrator"
+        },
+        {
+          "text": "sent",
+          "startMs": 42101,
+          "endMs": 42430,
+          "role": "narrator"
+        },
+        {
+          "text": "men",
+          "startMs": 42443,
+          "endMs": 42693,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 42706,
+          "endMs": 42838,
+          "role": "narrator"
+        },
+        {
+          "text": "search",
+          "startMs": 42851,
+          "endMs": 43404,
+          "role": "narrator"
+        },
+        {
+          "text": "Kut",
+          "startMs": 44313,
+          "endMs": 44590,
+          "role": "narrator"
+        },
+        {
+          "text": "al-Kulub",
+          "startMs": 44603,
+          "endMs": 45182,
+          "role": "narrator"
+        },
+        {
+          "text": "knew",
+          "startMs": 45195,
+          "endMs": 45445,
+          "role": "narrator"
+        },
+        {
+          "text": "Ghanim",
+          "startMs": 45458,
+          "endMs": 45946,
+          "role": "narrator"
+        },
+        {
+          "text": "would",
+          "startMs": 45959,
+          "endMs": 46130,
+          "role": "narrator"
+        },
+        {
+          "text": "be",
+          "startMs": 46143,
+          "endMs": 46262,
+          "role": "narrator"
+        },
+        {
+          "text": "blamed",
+          "startMs": 46275,
+          "endMs": 46801,
+          "role": "narrator"
+        },
+        {
+          "text": "She",
+          "startMs": 47710,
+          "endMs": 47947,
+          "role": "narrator"
+        },
+        {
+          "text": "dressed",
+          "startMs": 47960,
+          "endMs": 48316,
+          "role": "narrator"
+        },
+        {
+          "text": "him",
+          "startMs": 48329,
+          "endMs": 48461,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 48474,
+          "endMs": 48606,
+          "role": "narrator"
+        },
+        {
+          "text": "plain",
+          "startMs": 48619,
+          "endMs": 48987,
+          "role": "narrator"
+        },
+        {
+          "text": "old",
+          "startMs": 49001,
+          "endMs": 49198,
+          "role": "narrator"
+        },
+        {
+          "text": "clothes",
+          "startMs": 49211,
+          "endMs": 49791,
+          "role": "narrator"
+        },
+        {
+          "text": "put",
+          "startMs": 49975,
+          "endMs": 50212,
+          "role": "narrator"
+        },
+        {
+          "text": "bread",
+          "startMs": 50225,
+          "endMs": 50541,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 50646,
+          "endMs": 50766,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 50779,
+          "endMs": 50831,
+          "role": "narrator"
+        },
+        {
+          "text": "little",
+          "startMs": 50845,
+          "endMs": 51200,
+          "role": "narrator"
+        },
+        {
+          "text": "meat",
+          "startMs": 51213,
+          "endMs": 51450,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 51463,
+          "endMs": 51568,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 51581,
+          "endMs": 51634,
+          "role": "narrator"
+        },
+        {
+          "text": "basket",
+          "startMs": 51647,
+          "endMs": 52254,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 52556,
+          "endMs": 52714,
+          "role": "narrator"
+        },
+        {
+          "text": "set",
+          "startMs": 52727,
+          "endMs": 52977,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 52990,
+          "endMs": 53082,
+          "role": "narrator"
+        },
+        {
+          "text": "basket",
+          "startMs": 53096,
+          "endMs": 53610,
+          "role": "narrator"
+        },
+        {
+          "text": "on",
+          "startMs": 53623,
+          "endMs": 53741,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 53755,
+          "endMs": 53912,
+          "role": "narrator"
+        },
+        {
+          "text": "head",
+          "startMs": 53926,
+          "endMs": 54320,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "“Walk out as if you were a kitchen boy,” she said. “Do not look back. I will speak for myself.”",
+      "startChar": 772,
+      "endChar": 863,
+      "startMs": 55347,
+      "endMs": 63967,
+      "words": [
+        {
+          "text": "Walk",
+          "startMs": 55347,
+          "endMs": 55665,
+          "role": "kutalkulub"
+        },
+        {
+          "text": "out",
+          "startMs": 55678,
+          "endMs": 55917,
+          "role": "kutalkulub"
+        },
+        {
+          "text": "as",
+          "startMs": 55930,
+          "endMs": 56023,
+          "role": "kutalkulub"
+        },
+        {
+          "text": "if",
+          "startMs": 56036,
+          "endMs": 56169,
+          "role": "kutalkulub"
+        },
+        {
+          "text": "you",
+          "startMs": 56182,
+          "endMs": 56301,
+          "role": "kutalkulub"
+        },
+        {
+          "text": "were",
+          "startMs": 56315,
+          "endMs": 56460,
+          "role": "kutalkulub"
+        },
+        {
+          "text": "a",
+          "startMs": 56474,
+          "endMs": 56526,
+          "role": "kutalkulub"
+        },
+        {
+          "text": "kitchen",
+          "startMs": 56539,
+          "endMs": 56950,
+          "role": "kutalkulub"
+        },
+        {
+          "text": "boy",
+          "startMs": 56964,
+          "endMs": 57335,
+          "role": "kutalkulub"
+        },
+        {
+          "text": "she",
+          "startMs": 58369,
+          "endMs": 58570,
+          "role": "narrator"
+        },
+        {
+          "text": "said",
+          "startMs": 58583,
+          "endMs": 58968,
+          "role": "narrator"
+        },
+        {
+          "text": "Do",
+          "startMs": 60262,
+          "endMs": 60488,
+          "role": "kutalkulub"
+        },
+        {
+          "text": "not",
+          "startMs": 60501,
+          "endMs": 60739,
+          "role": "kutalkulub"
+        },
+        {
+          "text": "look",
+          "startMs": 60752,
+          "endMs": 60977,
+          "role": "kutalkulub"
+        },
+        {
+          "text": "back",
+          "startMs": 60990,
+          "endMs": 61492,
+          "role": "kutalkulub"
+        },
+        {
+          "text": "I",
+          "startMs": 62406,
+          "endMs": 62539,
+          "role": "kutalkulub"
+        },
+        {
+          "text": "will",
+          "startMs": 62552,
+          "endMs": 62737,
+          "role": "kutalkulub"
+        },
+        {
+          "text": "speak",
+          "startMs": 62750,
+          "endMs": 63108,
+          "role": "kutalkulub"
+        },
+        {
+          "text": "for",
+          "startMs": 63121,
+          "endMs": 63239,
+          "role": "kutalkulub"
+        },
+        {
+          "text": "myself",
+          "startMs": 63252,
+          "endMs": 63967,
+          "role": "kutalkulub"
+        }
+      ]
+    },
+    {
+      "text": "Ghanim went out among the guards. No one stopped a servant with a basket. He walked until the city fell behind him. Then he understood that his house, his goods, and his friend were all beyond his reach. He wept as he walked. The road was long, and he had no money left in the old clothes. By evening hunger and tiredness weighed on him. He came to a village, entered the mosque, and sat on a mat with his back to the wall. Soon he lay down, too weak to go farther. Night insects sang outside. He slept in fits, waking thirsty, then sleeping again.",
+      "startChar": 864,
+      "endChar": 1412,
+      "startMs": 64988,
+      "endMs": 107513,
+      "words": [
+        {
+          "text": "Ghanim",
+          "startMs": 64988,
+          "endMs": 65488,
+          "role": "narrator"
+        },
+        {
+          "text": "went",
+          "startMs": 65501,
+          "endMs": 65778,
+          "role": "narrator"
+        },
+        {
+          "text": "out",
+          "startMs": 65791,
+          "endMs": 66002,
+          "role": "narrator"
+        },
+        {
+          "text": "among",
+          "startMs": 66015,
+          "endMs": 66305,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 66318,
+          "endMs": 66410,
+          "role": "narrator"
+        },
+        {
+          "text": "guards",
+          "startMs": 66423,
+          "endMs": 67055,
+          "role": "narrator"
+        },
+        {
+          "text": "No",
+          "startMs": 67966,
+          "endMs": 68243,
+          "role": "narrator"
+        },
+        {
+          "text": "one",
+          "startMs": 68256,
+          "endMs": 68519,
+          "role": "narrator"
+        },
+        {
+          "text": "stopped",
+          "startMs": 68532,
+          "endMs": 68901,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 68914,
+          "endMs": 68980,
+          "role": "narrator"
+        },
+        {
+          "text": "servant",
+          "startMs": 68993,
+          "endMs": 69506,
+          "role": "narrator"
+        },
+        {
+          "text": "with",
+          "startMs": 69519,
+          "endMs": 69651,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 69664,
+          "endMs": 69730,
+          "role": "narrator"
+        },
+        {
+          "text": "basket",
+          "startMs": 69743,
+          "endMs": 70415,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 71336,
+          "endMs": 71494,
+          "role": "narrator"
+        },
+        {
+          "text": "walked",
+          "startMs": 71507,
+          "endMs": 71903,
+          "role": "narrator"
+        },
+        {
+          "text": "until",
+          "startMs": 71916,
+          "endMs": 72245,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 72258,
+          "endMs": 72363,
+          "role": "narrator"
+        },
+        {
+          "text": "city",
+          "startMs": 72376,
+          "endMs": 72705,
+          "role": "narrator"
+        },
+        {
+          "text": "fell",
+          "startMs": 72718,
+          "endMs": 73034,
+          "role": "narrator"
+        },
+        {
+          "text": "behind",
+          "startMs": 73047,
+          "endMs": 73455,
+          "role": "narrator"
+        },
+        {
+          "text": "him",
+          "startMs": 73468,
+          "endMs": 73812,
+          "role": "narrator"
+        },
+        {
+          "text": "Then",
+          "startMs": 74719,
+          "endMs": 74930,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 74943,
+          "endMs": 75101,
+          "role": "narrator"
+        },
+        {
+          "text": "understood",
+          "startMs": 75114,
+          "endMs": 75693,
+          "role": "narrator"
+        },
+        {
+          "text": "that",
+          "startMs": 75706,
+          "endMs": 75865,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 75878,
+          "endMs": 76023,
+          "role": "narrator"
+        },
+        {
+          "text": "house",
+          "startMs": 76036,
+          "endMs": 76536,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 76720,
+          "endMs": 76891,
+          "role": "narrator"
+        },
+        {
+          "text": "goods",
+          "startMs": 76905,
+          "endMs": 77352,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 77589,
+          "endMs": 77720,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 77734,
+          "endMs": 77919,
+          "role": "narrator"
+        },
+        {
+          "text": "friend",
+          "startMs": 77932,
+          "endMs": 78300,
+          "role": "narrator"
+        },
+        {
+          "text": "were",
+          "startMs": 78314,
+          "endMs": 78458,
+          "role": "narrator"
+        },
+        {
+          "text": "all",
+          "startMs": 78471,
+          "endMs": 78748,
+          "role": "narrator"
+        },
+        {
+          "text": "beyond",
+          "startMs": 78761,
+          "endMs": 79169,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 79182,
+          "endMs": 79353,
+          "role": "narrator"
+        },
+        {
+          "text": "reach",
+          "startMs": 79366,
+          "endMs": 79867,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 80775,
+          "endMs": 80946,
+          "role": "narrator"
+        },
+        {
+          "text": "wept",
+          "startMs": 80959,
+          "endMs": 81301,
+          "role": "narrator"
+        },
+        {
+          "text": "as",
+          "startMs": 81315,
+          "endMs": 81433,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 81446,
+          "endMs": 81565,
+          "role": "narrator"
+        },
+        {
+          "text": "walked",
+          "startMs": 81578,
+          "endMs": 82158,
+          "role": "narrator"
+        },
+        {
+          "text": "The road",
+          "startMs": 83066,
+          "endMs": 83526,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 83539,
+          "endMs": 83711,
+          "role": "narrator"
+        },
+        {
+          "text": "long",
+          "startMs": 83724,
+          "endMs": 84119,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 84369,
+          "endMs": 84514,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 84527,
+          "endMs": 84685,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 84698,
+          "endMs": 84909,
+          "role": "narrator"
+        },
+        {
+          "text": "no",
+          "startMs": 84922,
+          "endMs": 85198,
+          "role": "narrator"
+        },
+        {
+          "text": "money",
+          "startMs": 85211,
+          "endMs": 85527,
+          "role": "narrator"
+        },
+        {
+          "text": "left",
+          "startMs": 85540,
+          "endMs": 85857,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 85870,
+          "endMs": 85975,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 85989,
+          "endMs": 86107,
+          "role": "narrator"
+        },
+        {
+          "text": "old",
+          "startMs": 86120,
+          "endMs": 86370,
+          "role": "narrator"
+        },
+        {
+          "text": "clothes",
+          "startMs": 86383,
+          "endMs": 87015,
+          "role": "narrator"
+        },
+        {
+          "text": "By",
+          "startMs": 87937,
+          "endMs": 88095,
+          "role": "narrator"
+        },
+        {
+          "text": "evening",
+          "startMs": 88108,
+          "endMs": 88503,
+          "role": "narrator"
+        },
+        {
+          "text": "hunger",
+          "startMs": 88516,
+          "endMs": 88897,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 88911,
+          "endMs": 89003,
+          "role": "narrator"
+        },
+        {
+          "text": "tiredness",
+          "startMs": 89016,
+          "endMs": 89675,
+          "role": "narrator"
+        },
+        {
+          "text": "weighed",
+          "startMs": 89688,
+          "endMs": 89991,
+          "role": "narrator"
+        },
+        {
+          "text": "on",
+          "startMs": 90004,
+          "endMs": 90122,
+          "role": "narrator"
+        },
+        {
+          "text": "him",
+          "startMs": 90135,
+          "endMs": 90491,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 91399,
+          "endMs": 91583,
+          "role": "narrator"
+        },
+        {
+          "text": "came",
+          "startMs": 91596,
+          "endMs": 91847,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 91860,
+          "endMs": 91992,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 92005,
+          "endMs": 92057,
+          "role": "narrator"
+        },
+        {
+          "text": "village",
+          "startMs": 92071,
+          "endMs": 92531,
+          "role": "narrator"
+        },
+        {
+          "text": "entered",
+          "startMs": 92755,
+          "endMs": 93097,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 93110,
+          "endMs": 93189,
+          "role": "narrator"
+        },
+        {
+          "text": "mosque",
+          "startMs": 93202,
+          "endMs": 93651,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 93887,
+          "endMs": 94006,
+          "role": "narrator"
+        },
+        {
+          "text": "sat",
+          "startMs": 94019,
+          "endMs": 94348,
+          "role": "narrator"
+        },
+        {
+          "text": "on",
+          "startMs": 94361,
+          "endMs": 94479,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 94493,
+          "endMs": 94558,
+          "role": "narrator"
+        },
+        {
+          "text": "mat",
+          "startMs": 94572,
+          "endMs": 94927,
+          "role": "narrator"
+        },
+        {
+          "text": "with",
+          "startMs": 94940,
+          "endMs": 95072,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 95085,
+          "endMs": 95256,
+          "role": "narrator"
+        },
+        {
+          "text": "back",
+          "startMs": 95269,
+          "endMs": 95558,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 95572,
+          "endMs": 95678,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 95691,
+          "endMs": 95809,
+          "role": "narrator"
+        },
+        {
+          "text": "wall",
+          "startMs": 95823,
+          "endMs": 96323,
+          "role": "narrator"
+        },
+        {
+          "text": "Soon",
+          "startMs": 97230,
+          "endMs": 97574,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 97587,
+          "endMs": 97731,
+          "role": "narrator"
+        },
+        {
+          "text": "lay",
+          "startMs": 97745,
+          "endMs": 97942,
+          "role": "narrator"
+        },
+        {
+          "text": "down",
+          "startMs": 97955,
+          "endMs": 98416,
+          "role": "narrator"
+        },
+        {
+          "text": "too",
+          "startMs": 98600,
+          "endMs": 98824,
+          "role": "narrator"
+        },
+        {
+          "text": "weak",
+          "startMs": 98837,
+          "endMs": 99113,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 99126,
+          "endMs": 99231,
+          "role": "narrator"
+        },
+        {
+          "text": "go",
+          "startMs": 99245,
+          "endMs": 99429,
+          "role": "narrator"
+        },
+        {
+          "text": "farther",
+          "startMs": 99442,
+          "endMs": 100022,
+          "role": "narrator"
+        },
+        {
+          "text": "Night",
+          "startMs": 100930,
+          "endMs": 101259,
+          "role": "narrator"
+        },
+        {
+          "text": "insects",
+          "startMs": 101272,
+          "endMs": 101812,
+          "role": "narrator"
+        },
+        {
+          "text": "sang",
+          "startMs": 101826,
+          "endMs": 102128,
+          "role": "narrator"
+        },
+        {
+          "text": "outside",
+          "startMs": 102141,
+          "endMs": 102760,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 103669,
+          "endMs": 103813,
+          "role": "narrator"
+        },
+        {
+          "text": "slept",
+          "startMs": 103827,
+          "endMs": 104195,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 104208,
+          "endMs": 104353,
+          "role": "narrator"
+        },
+        {
+          "text": "fits",
+          "startMs": 104366,
+          "endMs": 104866,
+          "role": "narrator"
+        },
+        {
+          "text": "waking",
+          "startMs": 105024,
+          "endMs": 105419,
+          "role": "narrator"
+        },
+        {
+          "text": "thirsty",
+          "startMs": 105432,
+          "endMs": 105985,
+          "role": "narrator"
+        },
+        {
+          "text": "then",
+          "startMs": 106275,
+          "endMs": 106472,
+          "role": "narrator"
+        },
+        {
+          "text": "sleeping",
+          "startMs": 106485,
+          "endMs": 106999,
+          "role": "narrator"
+        },
+        {
+          "text": "again",
+          "startMs": 107012,
+          "endMs": 107513,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "In the morning the villagers found him. They saw that he had once been well dressed, and that now he was thin and ill. They gave him a worn robe, honey, and two barley loaves. He ate a little. They sat with him until he had eaten a little, then went to their work. Ghanim stayed in the mosque for many days. The villagers brought him food and water. He grew no stronger. They began to plan how to send him to the hospital in Baghdad.",
+      "startChar": 1413,
+      "endChar": 1846,
+      "startMs": 108546,
+      "endMs": 140754,
+      "words": [
+        {
+          "text": "In",
+          "startMs": 108546,
+          "endMs": 108717,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 108730,
+          "endMs": 108822,
+          "role": "narrator"
+        },
+        {
+          "text": "morning",
+          "startMs": 108836,
+          "endMs": 109258,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 109271,
+          "endMs": 109376,
+          "role": "narrator"
+        },
+        {
+          "text": "villagers",
+          "startMs": 109389,
+          "endMs": 109889,
+          "role": "narrator"
+        },
+        {
+          "text": "found",
+          "startMs": 109902,
+          "endMs": 110258,
+          "role": "narrator"
+        },
+        {
+          "text": "him",
+          "startMs": 110271,
+          "endMs": 110626,
+          "role": "narrator"
+        },
+        {
+          "text": "They",
+          "startMs": 111538,
+          "endMs": 111696,
+          "role": "narrator"
+        },
+        {
+          "text": "saw",
+          "startMs": 111709,
+          "endMs": 111972,
+          "role": "narrator"
+        },
+        {
+          "text": "that",
+          "startMs": 111985,
+          "endMs": 112182,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 112196,
+          "endMs": 112341,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 112354,
+          "endMs": 112499,
+          "role": "narrator"
+        },
+        {
+          "text": "once",
+          "startMs": 112512,
+          "endMs": 112854,
+          "role": "narrator"
+        },
+        {
+          "text": "been",
+          "startMs": 112868,
+          "endMs": 113065,
+          "role": "narrator"
+        },
+        {
+          "text": "well",
+          "startMs": 113078,
+          "endMs": 113354,
+          "role": "narrator"
+        },
+        {
+          "text": "dressed",
+          "startMs": 113368,
+          "endMs": 113869,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 114171,
+          "endMs": 114303,
+          "role": "narrator"
+        },
+        {
+          "text": "that",
+          "startMs": 114316,
+          "endMs": 114513,
+          "role": "narrator"
+        },
+        {
+          "text": "now",
+          "startMs": 114526,
+          "endMs": 114776,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 114790,
+          "endMs": 114934,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 114948,
+          "endMs": 115132,
+          "role": "narrator"
+        },
+        {
+          "text": "thin",
+          "startMs": 115145,
+          "endMs": 115409,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 115422,
+          "endMs": 115541,
+          "role": "narrator"
+        },
+        {
+          "text": "ill",
+          "startMs": 115554,
+          "endMs": 115922,
+          "role": "narrator"
+        },
+        {
+          "text": "They",
+          "startMs": 116831,
+          "endMs": 116989,
+          "role": "narrator"
+        },
+        {
+          "text": "gave",
+          "startMs": 117002,
+          "endMs": 117305,
+          "role": "narrator"
+        },
+        {
+          "text": "him",
+          "startMs": 117318,
+          "endMs": 117476,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 117489,
+          "endMs": 117555,
+          "role": "narrator"
+        },
+        {
+          "text": "worn",
+          "startMs": 117568,
+          "endMs": 117897,
+          "role": "narrator"
+        },
+        {
+          "text": "robe",
+          "startMs": 117910,
+          "endMs": 118332,
+          "role": "narrator"
+        },
+        {
+          "text": "honey",
+          "startMs": 118595,
+          "endMs": 118977,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 119279,
+          "endMs": 119437,
+          "role": "narrator"
+        },
+        {
+          "text": "two",
+          "startMs": 119451,
+          "endMs": 119727,
+          "role": "narrator"
+        },
+        {
+          "text": "barley",
+          "startMs": 119740,
+          "endMs": 120109,
+          "role": "narrator"
+        },
+        {
+          "text": "loaves",
+          "startMs": 120123,
+          "endMs": 120728,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 121650,
+          "endMs": 121874,
+          "role": "narrator"
+        },
+        {
+          "text": "ate",
+          "startMs": 121887,
+          "endMs": 122097,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 122110,
+          "endMs": 122176,
+          "role": "narrator"
+        },
+        {
+          "text": "little",
+          "startMs": 122189,
+          "endMs": 122702,
+          "role": "narrator"
+        },
+        {
+          "text": "They",
+          "startMs": 123611,
+          "endMs": 123756,
+          "role": "narrator"
+        },
+        {
+          "text": "sat",
+          "startMs": 123769,
+          "endMs": 124085,
+          "role": "narrator"
+        },
+        {
+          "text": "with",
+          "startMs": 124098,
+          "endMs": 124230,
+          "role": "narrator"
+        },
+        {
+          "text": "him",
+          "startMs": 124243,
+          "endMs": 124402,
+          "role": "narrator"
+        },
+        {
+          "text": "until",
+          "startMs": 124415,
+          "endMs": 124770,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 124783,
+          "endMs": 124928,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 124941,
+          "endMs": 125086,
+          "role": "narrator"
+        },
+        {
+          "text": "eaten",
+          "startMs": 125099,
+          "endMs": 125428,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 125441,
+          "endMs": 125494,
+          "role": "narrator"
+        },
+        {
+          "text": "little",
+          "startMs": 125507,
+          "endMs": 125982,
+          "role": "narrator"
+        },
+        {
+          "text": "then",
+          "startMs": 126245,
+          "endMs": 126442,
+          "role": "narrator"
+        },
+        {
+          "text": "went",
+          "startMs": 126456,
+          "endMs": 126692,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 126706,
+          "endMs": 126824,
+          "role": "narrator"
+        },
+        {
+          "text": "their",
+          "startMs": 126837,
+          "endMs": 126995,
+          "role": "narrator"
+        },
+        {
+          "text": "work",
+          "startMs": 127008,
+          "endMs": 127549,
+          "role": "narrator"
+        },
+        {
+          "text": "Ghanim",
+          "startMs": 128457,
+          "endMs": 128918,
+          "role": "narrator"
+        },
+        {
+          "text": "stayed",
+          "startMs": 128931,
+          "endMs": 129313,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 129326,
+          "endMs": 129431,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 129444,
+          "endMs": 129536,
+          "role": "narrator"
+        },
+        {
+          "text": "mosque",
+          "startMs": 129550,
+          "endMs": 129931,
+          "role": "narrator"
+        },
+        {
+          "text": "for",
+          "startMs": 129944,
+          "endMs": 130076,
+          "role": "narrator"
+        },
+        {
+          "text": "many",
+          "startMs": 130089,
+          "endMs": 130380,
+          "role": "narrator"
+        },
+        {
+          "text": "days",
+          "startMs": 130393,
+          "endMs": 130919,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 131827,
+          "endMs": 131973,
+          "role": "narrator"
+        },
+        {
+          "text": "villagers",
+          "startMs": 131986,
+          "endMs": 132499,
+          "role": "narrator"
+        },
+        {
+          "text": "brought",
+          "startMs": 132512,
+          "endMs": 132815,
+          "role": "narrator"
+        },
+        {
+          "text": "him",
+          "startMs": 132828,
+          "endMs": 132999,
+          "role": "narrator"
+        },
+        {
+          "text": "food",
+          "startMs": 133012,
+          "endMs": 133408,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 133421,
+          "endMs": 133553,
+          "role": "narrator"
+        },
+        {
+          "text": "water",
+          "startMs": 133566,
+          "endMs": 134118,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 135040,
+          "endMs": 135198,
+          "role": "narrator"
+        },
+        {
+          "text": "grew",
+          "startMs": 135212,
+          "endMs": 135475,
+          "role": "narrator"
+        },
+        {
+          "text": "no",
+          "startMs": 135488,
+          "endMs": 135725,
+          "role": "narrator"
+        },
+        {
+          "text": "stronger",
+          "startMs": 135738,
+          "endMs": 136410,
+          "role": "narrator"
+        },
+        {
+          "text": "They",
+          "startMs": 137318,
+          "endMs": 137463,
+          "role": "narrator"
+        },
+        {
+          "text": "began",
+          "startMs": 137476,
+          "endMs": 137831,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 137844,
+          "endMs": 137977,
+          "role": "narrator"
+        },
+        {
+          "text": "plan",
+          "startMs": 137990,
+          "endMs": 138332,
+          "role": "narrator"
+        },
+        {
+          "text": "how",
+          "startMs": 138345,
+          "endMs": 138516,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 138529,
+          "endMs": 138674,
+          "role": "narrator"
+        },
+        {
+          "text": "send",
+          "startMs": 138687,
+          "endMs": 138977,
+          "role": "narrator"
+        },
+        {
+          "text": "him",
+          "startMs": 138990,
+          "endMs": 139148,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 139161,
+          "endMs": 139279,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 139292,
+          "endMs": 139371,
+          "role": "narrator"
+        },
+        {
+          "text": "hospital",
+          "startMs": 139385,
+          "endMs": 139964,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 139978,
+          "endMs": 140122,
+          "role": "narrator"
+        },
+        {
+          "text": "Baghdad",
+          "startMs": 140136,
+          "endMs": 140754,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "Far away in Damascus, Ghanim’s mother and his sister Fitnah had waited a year for news. They had even built a small memorial in the courtyard, fearing he might be lost. Then officers came to their house with a letter from Baghdad. The house was searched and shut. The two women were taken before the governor, who asked where Ghanim was. They said they had heard nothing for a year. He let them go, but their home was no longer theirs, and the neighbours were afraid to help openly. With almost nothing left, the mother and Fitnah set out on the road, hoping to find Ghanim or at least to learn if he lived. They carried a little bread, a water skin, and the hope that a son and brother might still be found.",
+      "startChar": 1847,
+      "endChar": 2555,
+      "startMs": 141784,
+      "endMs": 189611,
+      "words": [
+        {
+          "text": "Far",
+          "startMs": 141784,
+          "endMs": 142100,
+          "role": "narrator"
+        },
+        {
+          "text": "away",
+          "startMs": 142113,
+          "endMs": 142442,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 142455,
+          "endMs": 142600,
+          "role": "narrator"
+        },
+        {
+          "text": "Damascus",
+          "startMs": 142613,
+          "endMs": 143338,
+          "role": "narrator"
+        },
+        {
+          "text": "Ghanim’s",
+          "startMs": 143509,
+          "endMs": 144022,
+          "role": "narrator"
+        },
+        {
+          "text": "mother",
+          "startMs": 144035,
+          "endMs": 144430,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 144522,
+          "endMs": 144667,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 144680,
+          "endMs": 144851,
+          "role": "narrator"
+        },
+        {
+          "text": "sister",
+          "startMs": 144864,
+          "endMs": 145233,
+          "role": "narrator"
+        },
+        {
+          "text": "Fitnah",
+          "startMs": 145247,
+          "endMs": 145655,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 145668,
+          "endMs": 145878,
+          "role": "narrator"
+        },
+        {
+          "text": "waited",
+          "startMs": 145891,
+          "endMs": 146299,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 146312,
+          "endMs": 146378,
+          "role": "narrator"
+        },
+        {
+          "text": "year",
+          "startMs": 146391,
+          "endMs": 146655,
+          "role": "narrator"
+        },
+        {
+          "text": "for",
+          "startMs": 146668,
+          "endMs": 146786,
+          "role": "narrator"
+        },
+        {
+          "text": "news",
+          "startMs": 146799,
+          "endMs": 147366,
+          "role": "narrator"
+        },
+        {
+          "text": "They",
+          "startMs": 148290,
+          "endMs": 148421,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 148435,
+          "endMs": 148592,
+          "role": "narrator"
+        },
+        {
+          "text": "even",
+          "startMs": 148606,
+          "endMs": 148934,
+          "role": "narrator"
+        },
+        {
+          "text": "built",
+          "startMs": 148948,
+          "endMs": 149211,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 149224,
+          "endMs": 149290,
+          "role": "narrator"
+        },
+        {
+          "text": "small",
+          "startMs": 149303,
+          "endMs": 149672,
+          "role": "narrator"
+        },
+        {
+          "text": "memorial",
+          "startMs": 149686,
+          "endMs": 150251,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 150264,
+          "endMs": 150370,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 150383,
+          "endMs": 150462,
+          "role": "narrator"
+        },
+        {
+          "text": "courtyard",
+          "startMs": 150475,
+          "endMs": 151080,
+          "role": "narrator"
+        },
+        {
+          "text": "fearing",
+          "startMs": 151264,
+          "endMs": 151686,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 151700,
+          "endMs": 151818,
+          "role": "narrator"
+        },
+        {
+          "text": "might",
+          "startMs": 151831,
+          "endMs": 152108,
+          "role": "narrator"
+        },
+        {
+          "text": "be",
+          "startMs": 152121,
+          "endMs": 152239,
+          "role": "narrator"
+        },
+        {
+          "text": "lost",
+          "startMs": 152252,
+          "endMs": 152779,
+          "role": "narrator"
+        },
+        {
+          "text": "Then",
+          "startMs": 153687,
+          "endMs": 153911,
+          "role": "narrator"
+        },
+        {
+          "text": "officers",
+          "startMs": 153924,
+          "endMs": 154424,
+          "role": "narrator"
+        },
+        {
+          "text": "came",
+          "startMs": 154438,
+          "endMs": 154688,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 154701,
+          "endMs": 154819,
+          "role": "narrator"
+        },
+        {
+          "text": "their",
+          "startMs": 154832,
+          "endMs": 154977,
+          "role": "narrator"
+        },
+        {
+          "text": "house",
+          "startMs": 154990,
+          "endMs": 155438,
+          "role": "narrator"
+        },
+        {
+          "text": "with",
+          "startMs": 155451,
+          "endMs": 155609,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 155622,
+          "endMs": 155687,
+          "role": "narrator"
+        },
+        {
+          "text": "letter",
+          "startMs": 155701,
+          "endMs": 156082,
+          "role": "narrator"
+        },
+        {
+          "text": "from",
+          "startMs": 156095,
+          "endMs": 156294,
+          "role": "narrator"
+        },
+        {
+          "text": "Baghdad",
+          "startMs": 156307,
+          "endMs": 156925,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 157833,
+          "endMs": 157952,
+          "role": "narrator"
+        },
+        {
+          "text": "house",
+          "startMs": 157965,
+          "endMs": 158307,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 158320,
+          "endMs": 158479,
+          "role": "narrator"
+        },
+        {
+          "text": "searched",
+          "startMs": 158492,
+          "endMs": 158979,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 158992,
+          "endMs": 159097,
+          "role": "narrator"
+        },
+        {
+          "text": "shut",
+          "startMs": 159111,
+          "endMs": 159676,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 160585,
+          "endMs": 160730,
+          "role": "narrator"
+        },
+        {
+          "text": "two",
+          "startMs": 160743,
+          "endMs": 160993,
+          "role": "narrator"
+        },
+        {
+          "text": "women",
+          "startMs": 161006,
+          "endMs": 161362,
+          "role": "narrator"
+        },
+        {
+          "text": "were",
+          "startMs": 161375,
+          "endMs": 161480,
+          "role": "narrator"
+        },
+        {
+          "text": "taken",
+          "startMs": 161493,
+          "endMs": 161941,
+          "role": "narrator"
+        },
+        {
+          "text": "before",
+          "startMs": 161954,
+          "endMs": 162269,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 162283,
+          "endMs": 162401,
+          "role": "narrator"
+        },
+        {
+          "text": "governor",
+          "startMs": 162414,
+          "endMs": 162863,
+          "role": "narrator"
+        },
+        {
+          "text": "who",
+          "startMs": 163165,
+          "endMs": 163270,
+          "role": "narrator"
+        },
+        {
+          "text": "asked",
+          "startMs": 163284,
+          "endMs": 163678,
+          "role": "narrator"
+        },
+        {
+          "text": "where",
+          "startMs": 163692,
+          "endMs": 163876,
+          "role": "narrator"
+        },
+        {
+          "text": "Ghanim",
+          "startMs": 163889,
+          "endMs": 164336,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 164349,
+          "endMs": 164770,
+          "role": "narrator"
+        },
+        {
+          "text": "They",
+          "startMs": 165679,
+          "endMs": 165824,
+          "role": "narrator"
+        },
+        {
+          "text": "said",
+          "startMs": 165837,
+          "endMs": 166100,
+          "role": "narrator"
+        },
+        {
+          "text": "they",
+          "startMs": 166114,
+          "endMs": 166232,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 166245,
+          "endMs": 166416,
+          "role": "narrator"
+        },
+        {
+          "text": "heard",
+          "startMs": 166429,
+          "endMs": 166745,
+          "role": "narrator"
+        },
+        {
+          "text": "nothing",
+          "startMs": 166758,
+          "endMs": 167219,
+          "role": "narrator"
+        },
+        {
+          "text": "for",
+          "startMs": 167233,
+          "endMs": 167365,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 167378,
+          "endMs": 167443,
+          "role": "narrator"
+        },
+        {
+          "text": "year",
+          "startMs": 167457,
+          "endMs": 167943,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 168851,
+          "endMs": 168996,
+          "role": "narrator"
+        },
+        {
+          "text": "let",
+          "startMs": 169009,
+          "endMs": 169207,
+          "role": "narrator"
+        },
+        {
+          "text": "them",
+          "startMs": 169220,
+          "endMs": 169365,
+          "role": "narrator"
+        },
+        {
+          "text": "go",
+          "startMs": 169378,
+          "endMs": 169721,
+          "role": "narrator"
+        },
+        {
+          "text": "but",
+          "startMs": 169997,
+          "endMs": 170168,
+          "role": "narrator"
+        },
+        {
+          "text": "their",
+          "startMs": 170181,
+          "endMs": 170313,
+          "role": "narrator"
+        },
+        {
+          "text": "home",
+          "startMs": 170326,
+          "endMs": 170642,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 170655,
+          "endMs": 170852,
+          "role": "narrator"
+        },
+        {
+          "text": "no",
+          "startMs": 170866,
+          "endMs": 171102,
+          "role": "narrator"
+        },
+        {
+          "text": "longer",
+          "startMs": 171116,
+          "endMs": 171458,
+          "role": "narrator"
+        },
+        {
+          "text": "theirs",
+          "startMs": 171471,
+          "endMs": 171919,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 172209,
+          "endMs": 172340,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 172353,
+          "endMs": 172446,
+          "role": "narrator"
+        },
+        {
+          "text": "neighbours",
+          "startMs": 172459,
+          "endMs": 172945,
+          "role": "narrator"
+        },
+        {
+          "text": "were",
+          "startMs": 172959,
+          "endMs": 173090,
+          "role": "narrator"
+        },
+        {
+          "text": "afraid",
+          "startMs": 173103,
+          "endMs": 173577,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 173590,
+          "endMs": 173696,
+          "role": "narrator"
+        },
+        {
+          "text": "help",
+          "startMs": 173709,
+          "endMs": 173986,
+          "role": "narrator"
+        },
+        {
+          "text": "openly",
+          "startMs": 173999,
+          "endMs": 174552,
+          "role": "narrator"
+        },
+        {
+          "text": "With",
+          "startMs": 175460,
+          "endMs": 175644,
+          "role": "narrator"
+        },
+        {
+          "text": "almost",
+          "startMs": 175657,
+          "endMs": 176132,
+          "role": "narrator"
+        },
+        {
+          "text": "nothing",
+          "startMs": 176145,
+          "endMs": 176540,
+          "role": "narrator"
+        },
+        {
+          "text": "left",
+          "startMs": 176553,
+          "endMs": 176961,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 177171,
+          "endMs": 177290,
+          "role": "narrator"
+        },
+        {
+          "text": "mother",
+          "startMs": 177303,
+          "endMs": 177658,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 177671,
+          "endMs": 177829,
+          "role": "narrator"
+        },
+        {
+          "text": "Fitnah",
+          "startMs": 177842,
+          "endMs": 178237,
+          "role": "narrator"
+        },
+        {
+          "text": "set",
+          "startMs": 178250,
+          "endMs": 178514,
+          "role": "narrator"
+        },
+        {
+          "text": "out",
+          "startMs": 178527,
+          "endMs": 178738,
+          "role": "narrator"
+        },
+        {
+          "text": "on",
+          "startMs": 178751,
+          "endMs": 178856,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 178870,
+          "endMs": 178948,
+          "role": "narrator"
+        },
+        {
+          "text": "road",
+          "startMs": 178962,
+          "endMs": 179370,
+          "role": "narrator"
+        },
+        {
+          "text": "hoping",
+          "startMs": 179672,
+          "endMs": 179988,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 180001,
+          "endMs": 180120,
+          "role": "narrator"
+        },
+        {
+          "text": "find",
+          "startMs": 180133,
+          "endMs": 180488,
+          "role": "narrator"
+        },
+        {
+          "text": "Ghanim",
+          "startMs": 180501,
+          "endMs": 180950,
+          "role": "narrator"
+        },
+        {
+          "text": "or",
+          "startMs": 180963,
+          "endMs": 181081,
+          "role": "narrator"
+        },
+        {
+          "text": "at",
+          "startMs": 181094,
+          "endMs": 181265,
+          "role": "narrator"
+        },
+        {
+          "text": "least",
+          "startMs": 181278,
+          "endMs": 181634,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 181647,
+          "endMs": 181752,
+          "role": "narrator"
+        },
+        {
+          "text": "learn",
+          "startMs": 181765,
+          "endMs": 182068,
+          "role": "narrator"
+        },
+        {
+          "text": "if",
+          "startMs": 182081,
+          "endMs": 182199,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 182213,
+          "endMs": 182331,
+          "role": "narrator"
+        },
+        {
+          "text": "lived",
+          "startMs": 182344,
+          "endMs": 182765,
+          "role": "narrator"
+        },
+        {
+          "text": "They",
+          "startMs": 183674,
+          "endMs": 183819,
+          "role": "narrator"
+        },
+        {
+          "text": "carried",
+          "startMs": 183832,
+          "endMs": 184227,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 184240,
+          "endMs": 184306,
+          "role": "narrator"
+        },
+        {
+          "text": "little",
+          "startMs": 184319,
+          "endMs": 184687,
+          "role": "narrator"
+        },
+        {
+          "text": "bread",
+          "startMs": 184701,
+          "endMs": 185044,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 185307,
+          "endMs": 185359,
+          "role": "narrator"
+        },
+        {
+          "text": "water",
+          "startMs": 185373,
+          "endMs": 185767,
+          "role": "narrator"
+        },
+        {
+          "text": "skin",
+          "startMs": 185780,
+          "endMs": 186228,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 186491,
+          "endMs": 186609,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 186623,
+          "endMs": 186715,
+          "role": "narrator"
+        },
+        {
+          "text": "hope",
+          "startMs": 186728,
+          "endMs": 187057,
+          "role": "narrator"
+        },
+        {
+          "text": "that",
+          "startMs": 187070,
+          "endMs": 187229,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 187242,
+          "endMs": 187308,
+          "role": "narrator"
+        },
+        {
+          "text": "son",
+          "startMs": 187321,
+          "endMs": 187702,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 187716,
+          "endMs": 187847,
+          "role": "narrator"
+        },
+        {
+          "text": "brother",
+          "startMs": 187860,
+          "endMs": 188176,
+          "role": "narrator"
+        },
+        {
+          "text": "might",
+          "startMs": 188189,
+          "endMs": 188518,
+          "role": "narrator"
+        },
+        {
+          "text": "still",
+          "startMs": 188531,
+          "endMs": 188887,
+          "role": "narrator"
+        },
+        {
+          "text": "be",
+          "startMs": 188900,
+          "endMs": 189031,
+          "role": "narrator"
+        },
+        {
+          "text": "found",
+          "startMs": 189045,
+          "endMs": 189611,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "They walked from town to town. Their clothes grew dusty. People who once knew them as a merchant’s family now passed them as two poor travellers. Kind strangers sometimes gave them water. At last they reached the same village where Ghanim lay. They came into the mosque to rest, as poor women often did.",
+      "startChar": 2556,
+      "endChar": 2859,
+      "startMs": 190646,
+      "endMs": 213104,
+      "words": [
+        {
+          "text": "They",
+          "startMs": 190646,
+          "endMs": 190804,
+          "role": "narrator"
+        },
+        {
+          "text": "walked",
+          "startMs": 190817,
+          "endMs": 191279,
+          "role": "narrator"
+        },
+        {
+          "text": "from",
+          "startMs": 191292,
+          "endMs": 191489,
+          "role": "narrator"
+        },
+        {
+          "text": "town",
+          "startMs": 191502,
+          "endMs": 191818,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 191831,
+          "endMs": 191963,
+          "role": "narrator"
+        },
+        {
+          "text": "town",
+          "startMs": 191976,
+          "endMs": 192503,
+          "role": "narrator"
+        },
+        {
+          "text": "Their",
+          "startMs": 193415,
+          "endMs": 193586,
+          "role": "narrator"
+        },
+        {
+          "text": "clothes",
+          "startMs": 193599,
+          "endMs": 194112,
+          "role": "narrator"
+        },
+        {
+          "text": "grew",
+          "startMs": 194125,
+          "endMs": 194416,
+          "role": "narrator"
+        },
+        {
+          "text": "dusty",
+          "startMs": 194429,
+          "endMs": 194982,
+          "role": "narrator"
+        },
+        {
+          "text": "People",
+          "startMs": 195891,
+          "endMs": 196312,
+          "role": "narrator"
+        },
+        {
+          "text": "who",
+          "startMs": 196325,
+          "endMs": 196457,
+          "role": "narrator"
+        },
+        {
+          "text": "once",
+          "startMs": 196471,
+          "endMs": 196799,
+          "role": "narrator"
+        },
+        {
+          "text": "knew",
+          "startMs": 196813,
+          "endMs": 197023,
+          "role": "narrator"
+        },
+        {
+          "text": "them",
+          "startMs": 197036,
+          "endMs": 197234,
+          "role": "narrator"
+        },
+        {
+          "text": "as",
+          "startMs": 197247,
+          "endMs": 197365,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 197378,
+          "endMs": 197444,
+          "role": "narrator"
+        },
+        {
+          "text": "merchant’s",
+          "startMs": 197457,
+          "endMs": 198051,
+          "role": "narrator"
+        },
+        {
+          "text": "family",
+          "startMs": 198064,
+          "endMs": 198551,
+          "role": "narrator"
+        },
+        {
+          "text": "now",
+          "startMs": 198565,
+          "endMs": 198815,
+          "role": "narrator"
+        },
+        {
+          "text": "passed",
+          "startMs": 198828,
+          "endMs": 199209,
+          "role": "narrator"
+        },
+        {
+          "text": "them",
+          "startMs": 199223,
+          "endMs": 199407,
+          "role": "narrator"
+        },
+        {
+          "text": "as",
+          "startMs": 199420,
+          "endMs": 199591,
+          "role": "narrator"
+        },
+        {
+          "text": "two",
+          "startMs": 199604,
+          "endMs": 199895,
+          "role": "narrator"
+        },
+        {
+          "text": "poor",
+          "startMs": 199908,
+          "endMs": 200145,
+          "role": "narrator"
+        },
+        {
+          "text": "travellers",
+          "startMs": 200158,
+          "endMs": 200935,
+          "role": "narrator"
+        },
+        {
+          "text": "Kind",
+          "startMs": 201844,
+          "endMs": 202212,
+          "role": "narrator"
+        },
+        {
+          "text": "strangers",
+          "startMs": 202226,
+          "endMs": 202804,
+          "role": "narrator"
+        },
+        {
+          "text": "sometimes",
+          "startMs": 202819,
+          "endMs": 203398,
+          "role": "narrator"
+        },
+        {
+          "text": "gave",
+          "startMs": 203411,
+          "endMs": 203727,
+          "role": "narrator"
+        },
+        {
+          "text": "them",
+          "startMs": 203740,
+          "endMs": 203899,
+          "role": "narrator"
+        },
+        {
+          "text": "water",
+          "startMs": 203912,
+          "endMs": 204451,
+          "role": "narrator"
+        },
+        {
+          "text": "At",
+          "startMs": 205373,
+          "endMs": 205544,
+          "role": "narrator"
+        },
+        {
+          "text": "last",
+          "startMs": 205558,
+          "endMs": 205965,
+          "role": "narrator"
+        },
+        {
+          "text": "they",
+          "startMs": 205979,
+          "endMs": 206111,
+          "role": "narrator"
+        },
+        {
+          "text": "reached",
+          "startMs": 206124,
+          "endMs": 206493,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 206506,
+          "endMs": 206611,
+          "role": "narrator"
+        },
+        {
+          "text": "same",
+          "startMs": 206624,
+          "endMs": 206966,
+          "role": "narrator"
+        },
+        {
+          "text": "village",
+          "startMs": 206980,
+          "endMs": 207388,
+          "role": "narrator"
+        },
+        {
+          "text": "where",
+          "startMs": 207402,
+          "endMs": 207599,
+          "role": "narrator"
+        },
+        {
+          "text": "Ghanim",
+          "startMs": 207612,
+          "endMs": 208073,
+          "role": "narrator"
+        },
+        {
+          "text": "lay",
+          "startMs": 208086,
+          "endMs": 208534,
+          "role": "narrator"
+        },
+        {
+          "text": "They",
+          "startMs": 209443,
+          "endMs": 209601,
+          "role": "narrator"
+        },
+        {
+          "text": "came",
+          "startMs": 209614,
+          "endMs": 209930,
+          "role": "narrator"
+        },
+        {
+          "text": "into",
+          "startMs": 209943,
+          "endMs": 210219,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 210233,
+          "endMs": 210352,
+          "role": "narrator"
+        },
+        {
+          "text": "mosque",
+          "startMs": 210365,
+          "endMs": 210694,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 210707,
+          "endMs": 210826,
+          "role": "narrator"
+        },
+        {
+          "text": "rest",
+          "startMs": 210839,
+          "endMs": 211286,
+          "role": "narrator"
+        },
+        {
+          "text": "as",
+          "startMs": 211537,
+          "endMs": 211721,
+          "role": "narrator"
+        },
+        {
+          "text": "poor",
+          "startMs": 211735,
+          "endMs": 212011,
+          "role": "narrator"
+        },
+        {
+          "text": "women",
+          "startMs": 212024,
+          "endMs": 212392,
+          "role": "narrator"
+        },
+        {
+          "text": "often",
+          "startMs": 212406,
+          "endMs": 212709,
+          "role": "narrator"
+        },
+        {
+          "text": "did",
+          "startMs": 212722,
+          "endMs": 213104,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "Ghanim saw them from his mat. He did not know them. Illness and hunger had changed his face, and their faces were thin and sunburnt, not as he remembered them in the bright rooms of Damascus. He had a little bread by his head, left from the villagers’ kindness. He held it out.",
+      "startChar": 2860,
+      "endChar": 3137,
+      "startMs": 214116,
+      "endMs": 233798,
+      "words": [
+        {
+          "text": "Ghanim",
+          "startMs": 214116,
+          "endMs": 214565,
+          "role": "narrator"
+        },
+        {
+          "text": "saw",
+          "startMs": 214578,
+          "endMs": 214828,
+          "role": "narrator"
+        },
+        {
+          "text": "them",
+          "startMs": 214841,
+          "endMs": 215064,
+          "role": "narrator"
+        },
+        {
+          "text": "from",
+          "startMs": 215078,
+          "endMs": 215275,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 215288,
+          "endMs": 215473,
+          "role": "narrator"
+        },
+        {
+          "text": "mat",
+          "startMs": 215487,
+          "endMs": 215987,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 216898,
+          "endMs": 217056,
+          "role": "narrator"
+        },
+        {
+          "text": "did",
+          "startMs": 217069,
+          "endMs": 217267,
+          "role": "narrator"
+        },
+        {
+          "text": "not",
+          "startMs": 217280,
+          "endMs": 217570,
+          "role": "narrator"
+        },
+        {
+          "text": "know",
+          "startMs": 217583,
+          "endMs": 217807,
+          "role": "narrator"
+        },
+        {
+          "text": "them",
+          "startMs": 217820,
+          "endMs": 218175,
+          "role": "narrator"
+        },
+        {
+          "text": "Illness",
+          "startMs": 219084,
+          "endMs": 219585,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 219598,
+          "endMs": 219691,
+          "role": "narrator"
+        },
+        {
+          "text": "hunger",
+          "startMs": 219704,
+          "endMs": 220059,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 220072,
+          "endMs": 220244,
+          "role": "narrator"
+        },
+        {
+          "text": "changed",
+          "startMs": 220257,
+          "endMs": 220678,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 220692,
+          "endMs": 220863,
+          "role": "narrator"
+        },
+        {
+          "text": "face",
+          "startMs": 220876,
+          "endMs": 221350,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 221574,
+          "endMs": 221706,
+          "role": "narrator"
+        },
+        {
+          "text": "their",
+          "startMs": 221719,
+          "endMs": 221850,
+          "role": "narrator"
+        },
+        {
+          "text": "faces",
+          "startMs": 221864,
+          "endMs": 222404,
+          "role": "narrator"
+        },
+        {
+          "text": "were",
+          "startMs": 222417,
+          "endMs": 222523,
+          "role": "narrator"
+        },
+        {
+          "text": "thin",
+          "startMs": 222536,
+          "endMs": 222851,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 222865,
+          "endMs": 222971,
+          "role": "narrator"
+        },
+        {
+          "text": "sunburnt",
+          "startMs": 222984,
+          "endMs": 223668,
+          "role": "narrator"
+        },
+        {
+          "text": "not",
+          "startMs": 223906,
+          "endMs": 224130,
+          "role": "narrator"
+        },
+        {
+          "text": "as",
+          "startMs": 224143,
+          "endMs": 224248,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 224261,
+          "endMs": 224353,
+          "role": "narrator"
+        },
+        {
+          "text": "remembered",
+          "startMs": 224367,
+          "endMs": 224881,
+          "role": "narrator"
+        },
+        {
+          "text": "them",
+          "startMs": 224894,
+          "endMs": 225065,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 225078,
+          "endMs": 225183,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 225197,
+          "endMs": 225315,
+          "role": "narrator"
+        },
+        {
+          "text": "bright",
+          "startMs": 225328,
+          "endMs": 225697,
+          "role": "narrator"
+        },
+        {
+          "text": "rooms",
+          "startMs": 225710,
+          "endMs": 225987,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 226000,
+          "endMs": 226119,
+          "role": "narrator"
+        },
+        {
+          "text": "Damascus",
+          "startMs": 226132,
+          "endMs": 226935,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 227844,
+          "endMs": 228015,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 228029,
+          "endMs": 228200,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 228213,
+          "endMs": 228278,
+          "role": "narrator"
+        },
+        {
+          "text": "little",
+          "startMs": 228292,
+          "endMs": 228648,
+          "role": "narrator"
+        },
+        {
+          "text": "bread",
+          "startMs": 228661,
+          "endMs": 228977,
+          "role": "narrator"
+        },
+        {
+          "text": "by",
+          "startMs": 228990,
+          "endMs": 229148,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 229161,
+          "endMs": 229358,
+          "role": "narrator"
+        },
+        {
+          "text": "head",
+          "startMs": 229372,
+          "endMs": 229715,
+          "role": "narrator"
+        },
+        {
+          "text": "left",
+          "startMs": 229952,
+          "endMs": 230241,
+          "role": "narrator"
+        },
+        {
+          "text": "from",
+          "startMs": 230254,
+          "endMs": 230438,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 230452,
+          "endMs": 230545,
+          "role": "narrator"
+        },
+        {
+          "text": "villagers’",
+          "startMs": 230558,
+          "endMs": 231005,
+          "role": "narrator"
+        },
+        {
+          "text": "kindness",
+          "startMs": 231018,
+          "endMs": 231809,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 232718,
+          "endMs": 232889,
+          "role": "narrator"
+        },
+        {
+          "text": "held",
+          "startMs": 232902,
+          "endMs": 233205,
+          "role": "narrator"
+        },
+        {
+          "text": "it",
+          "startMs": 233218,
+          "endMs": 233350,
+          "role": "narrator"
+        },
+        {
+          "text": "out",
+          "startMs": 233363,
+          "endMs": 233798,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "“Please take this,” he said. “I have eaten today. You look more tired than I am.” He smiled as well as he could.",
+      "startChar": 3138,
+      "endChar": 3246,
+      "startMs": 234827,
+      "endMs": 245289,
+      "words": [
+        {
+          "text": "Please",
+          "startMs": 234827,
+          "endMs": 235120,
+          "role": "ghanim"
+        },
+        {
+          "text": "take",
+          "startMs": 235134,
+          "endMs": 235386,
+          "role": "ghanim"
+        },
+        {
+          "text": "this",
+          "startMs": 235400,
+          "endMs": 235772,
+          "role": "ghanim"
+        },
+        {
+          "text": "he",
+          "startMs": 236793,
+          "endMs": 236953,
+          "role": "narrator"
+        },
+        {
+          "text": "said",
+          "startMs": 236966,
+          "endMs": 237392,
+          "role": "narrator"
+        },
+        {
+          "text": "I",
+          "startMs": 238686,
+          "endMs": 238792,
+          "role": "ghanim"
+        },
+        {
+          "text": "have",
+          "startMs": 238806,
+          "endMs": 238991,
+          "role": "ghanim"
+        },
+        {
+          "text": "eaten",
+          "startMs": 239004,
+          "endMs": 239294,
+          "role": "ghanim"
+        },
+        {
+          "text": "today",
+          "startMs": 239308,
+          "endMs": 239824,
+          "role": "ghanim"
+        },
+        {
+          "text": "You",
+          "startMs": 240751,
+          "endMs": 240910,
+          "role": "ghanim"
+        },
+        {
+          "text": "look",
+          "startMs": 240923,
+          "endMs": 241135,
+          "role": "ghanim"
+        },
+        {
+          "text": "more",
+          "startMs": 241148,
+          "endMs": 241333,
+          "role": "ghanim"
+        },
+        {
+          "text": "tired",
+          "startMs": 241347,
+          "endMs": 241796,
+          "role": "ghanim"
+        },
+        {
+          "text": "than",
+          "startMs": 241809,
+          "endMs": 241941,
+          "role": "ghanim"
+        },
+        {
+          "text": "I",
+          "startMs": 241954,
+          "endMs": 242100,
+          "role": "ghanim"
+        },
+        {
+          "text": "am",
+          "startMs": 242113,
+          "endMs": 242470,
+          "role": "ghanim"
+        },
+        {
+          "text": "He",
+          "startMs": 243485,
+          "endMs": 243657,
+          "role": "narrator"
+        },
+        {
+          "text": "smiled",
+          "startMs": 243670,
+          "endMs": 244174,
+          "role": "narrator"
+        },
+        {
+          "text": "as",
+          "startMs": 244188,
+          "endMs": 244333,
+          "role": "narrator"
+        },
+        {
+          "text": "well",
+          "startMs": 244346,
+          "endMs": 244585,
+          "role": "narrator"
+        },
+        {
+          "text": "as",
+          "startMs": 244598,
+          "endMs": 244718,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 244731,
+          "endMs": 244850,
+          "role": "narrator"
+        },
+        {
+          "text": "could",
+          "startMs": 244865,
+          "endMs": 245289,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "The older woman thanked him. The younger one took the bread and broke it in two. They sat near him and ate slowly. None of the three spoke their names. Ghanim thought they were strangers in need. His mother thought the thin young man was a sick traveller. Fitnah thought he had a kind voice, and that was all.",
+      "startChar": 3247,
+      "endChar": 3556,
+      "startMs": 246314,
+      "endMs": 268890,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 246314,
+          "endMs": 246472,
+          "role": "narrator"
+        },
+        {
+          "text": "older",
+          "startMs": 246485,
+          "endMs": 246789,
+          "role": "narrator"
+        },
+        {
+          "text": "woman",
+          "startMs": 246802,
+          "endMs": 247144,
+          "role": "narrator"
+        },
+        {
+          "text": "thanked",
+          "startMs": 247157,
+          "endMs": 247552,
+          "role": "narrator"
+        },
+        {
+          "text": "him",
+          "startMs": 247565,
+          "endMs": 247935,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 248858,
+          "endMs": 248991,
+          "role": "narrator"
+        },
+        {
+          "text": "younger",
+          "startMs": 249004,
+          "endMs": 249399,
+          "role": "narrator"
+        },
+        {
+          "text": "one",
+          "startMs": 249412,
+          "endMs": 249701,
+          "role": "narrator"
+        },
+        {
+          "text": "took",
+          "startMs": 249715,
+          "endMs": 249938,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 249951,
+          "endMs": 250058,
+          "role": "narrator"
+        },
+        {
+          "text": "bread",
+          "startMs": 250071,
+          "endMs": 250360,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 250373,
+          "endMs": 250505,
+          "role": "narrator"
+        },
+        {
+          "text": "broke",
+          "startMs": 250518,
+          "endMs": 250873,
+          "role": "narrator"
+        },
+        {
+          "text": "it",
+          "startMs": 250887,
+          "endMs": 251018,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 251031,
+          "endMs": 251177,
+          "role": "narrator"
+        },
+        {
+          "text": "two",
+          "startMs": 251190,
+          "endMs": 251677,
+          "role": "narrator"
+        },
+        {
+          "text": "They",
+          "startMs": 252586,
+          "endMs": 252731,
+          "role": "narrator"
+        },
+        {
+          "text": "sat",
+          "startMs": 252744,
+          "endMs": 253060,
+          "role": "narrator"
+        },
+        {
+          "text": "near",
+          "startMs": 253073,
+          "endMs": 253297,
+          "role": "narrator"
+        },
+        {
+          "text": "him",
+          "startMs": 253311,
+          "endMs": 253521,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 253534,
+          "endMs": 253679,
+          "role": "narrator"
+        },
+        {
+          "text": "ate",
+          "startMs": 253692,
+          "endMs": 253890,
+          "role": "narrator"
+        },
+        {
+          "text": "slowly",
+          "startMs": 253903,
+          "endMs": 254469,
+          "role": "narrator"
+        },
+        {
+          "text": "None",
+          "startMs": 255378,
+          "endMs": 255642,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 255655,
+          "endMs": 255773,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 255786,
+          "endMs": 255892,
+          "role": "narrator"
+        },
+        {
+          "text": "three",
+          "startMs": 255905,
+          "endMs": 256194,
+          "role": "narrator"
+        },
+        {
+          "text": "spoke",
+          "startMs": 256207,
+          "endMs": 256577,
+          "role": "narrator"
+        },
+        {
+          "text": "their",
+          "startMs": 256590,
+          "endMs": 256735,
+          "role": "narrator"
+        },
+        {
+          "text": "names",
+          "startMs": 256748,
+          "endMs": 257353,
+          "role": "narrator"
+        },
+        {
+          "text": "Ghanim",
+          "startMs": 258262,
+          "endMs": 258710,
+          "role": "narrator"
+        },
+        {
+          "text": "thought",
+          "startMs": 258724,
+          "endMs": 259052,
+          "role": "narrator"
+        },
+        {
+          "text": "they",
+          "startMs": 259066,
+          "endMs": 259171,
+          "role": "narrator"
+        },
+        {
+          "text": "were",
+          "startMs": 259184,
+          "endMs": 259289,
+          "role": "narrator"
+        },
+        {
+          "text": "strangers",
+          "startMs": 259302,
+          "endMs": 259948,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 259961,
+          "endMs": 260093,
+          "role": "narrator"
+        },
+        {
+          "text": "need",
+          "startMs": 260106,
+          "endMs": 260567,
+          "role": "narrator"
+        },
+        {
+          "text": "His",
+          "startMs": 261489,
+          "endMs": 261686,
+          "role": "narrator"
+        },
+        {
+          "text": "mother",
+          "startMs": 261699,
+          "endMs": 262016,
+          "role": "narrator"
+        },
+        {
+          "text": "thought",
+          "startMs": 262029,
+          "endMs": 262345,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 262358,
+          "endMs": 262476,
+          "role": "narrator"
+        },
+        {
+          "text": "thin",
+          "startMs": 262490,
+          "endMs": 262766,
+          "role": "narrator"
+        },
+        {
+          "text": "young",
+          "startMs": 262779,
+          "endMs": 263070,
+          "role": "narrator"
+        },
+        {
+          "text": "man",
+          "startMs": 263083,
+          "endMs": 263385,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 263399,
+          "endMs": 263556,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 263570,
+          "endMs": 263649,
+          "role": "narrator"
+        },
+        {
+          "text": "sick",
+          "startMs": 263662,
+          "endMs": 264031,
+          "role": "narrator"
+        },
+        {
+          "text": "traveller",
+          "startMs": 264044,
+          "endMs": 264676,
+          "role": "narrator"
+        },
+        {
+          "text": "Fitnah",
+          "startMs": 265585,
+          "endMs": 266059,
+          "role": "narrator"
+        },
+        {
+          "text": "thought",
+          "startMs": 266073,
+          "endMs": 266375,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 266388,
+          "endMs": 266507,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 266520,
+          "endMs": 266678,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 266691,
+          "endMs": 266757,
+          "role": "narrator"
+        },
+        {
+          "text": "kind",
+          "startMs": 266770,
+          "endMs": 267153,
+          "role": "narrator"
+        },
+        {
+          "text": "voice",
+          "startMs": 267166,
+          "endMs": 267692,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 267982,
+          "endMs": 268126,
+          "role": "narrator"
+        },
+        {
+          "text": "that",
+          "startMs": 268139,
+          "endMs": 268325,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 268338,
+          "endMs": 268483,
+          "role": "narrator"
+        },
+        {
+          "text": "all",
+          "startMs": 268496,
+          "endMs": 268890,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "That night they slept in the mosque, the two women on one side and Ghanim on the other. In the dark his mother whispered, “That poor boy shared his bread. May he find his people.” Fitnah said, “He looks as our Ghanim might look if the road had been hard.” Then she shook her head. “Our Ghanim is lost. This is someone else.”",
+      "startChar": 3557,
+      "endChar": 3875,
+      "startMs": 269904,
+      "endMs": 295811,
+      "words": [
+        {
+          "text": "That",
+          "startMs": 269904,
+          "endMs": 270155,
+          "role": "narrator"
+        },
+        {
+          "text": "night",
+          "startMs": 270168,
+          "endMs": 270498,
+          "role": "narrator"
+        },
+        {
+          "text": "they",
+          "startMs": 270511,
+          "endMs": 270630,
+          "role": "narrator"
+        },
+        {
+          "text": "slept",
+          "startMs": 270643,
+          "endMs": 271039,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 271052,
+          "endMs": 271157,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 271171,
+          "endMs": 271250,
+          "role": "narrator"
+        },
+        {
+          "text": "mosque",
+          "startMs": 271263,
+          "endMs": 271712,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 271922,
+          "endMs": 272055,
+          "role": "narrator"
+        },
+        {
+          "text": "two",
+          "startMs": 272068,
+          "endMs": 272332,
+          "role": "narrator"
+        },
+        {
+          "text": "women",
+          "startMs": 272345,
+          "endMs": 272728,
+          "role": "narrator"
+        },
+        {
+          "text": "on",
+          "startMs": 272741,
+          "endMs": 272899,
+          "role": "narrator"
+        },
+        {
+          "text": "one",
+          "startMs": 272912,
+          "endMs": 273150,
+          "role": "narrator"
+        },
+        {
+          "text": "side",
+          "startMs": 273163,
+          "endMs": 273546,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 273559,
+          "endMs": 273664,
+          "role": "narrator"
+        },
+        {
+          "text": "Ghanim",
+          "startMs": 273677,
+          "endMs": 274126,
+          "role": "narrator"
+        },
+        {
+          "text": "on",
+          "startMs": 274139,
+          "endMs": 274271,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 274285,
+          "endMs": 274390,
+          "role": "narrator"
+        },
+        {
+          "text": "other",
+          "startMs": 274403,
+          "endMs": 274786,
+          "role": "narrator"
+        },
+        {
+          "text": "In",
+          "startMs": 275698,
+          "endMs": 275857,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 275870,
+          "endMs": 275989,
+          "role": "narrator"
+        },
+        {
+          "text": "dark",
+          "startMs": 276002,
+          "endMs": 276332,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 276345,
+          "endMs": 276503,
+          "role": "narrator"
+        },
+        {
+          "text": "mother",
+          "startMs": 276516,
+          "endMs": 276833,
+          "role": "narrator"
+        },
+        {
+          "text": "whispered",
+          "startMs": 276846,
+          "endMs": 277427,
+          "role": "narrator"
+        },
+        {
+          "text": "That",
+          "startMs": 278446,
+          "endMs": 278724,
+          "role": "mother"
+        },
+        {
+          "text": "poor",
+          "startMs": 278738,
+          "endMs": 279015,
+          "role": "mother"
+        },
+        {
+          "text": "boy",
+          "startMs": 279028,
+          "endMs": 279279,
+          "role": "mother"
+        },
+        {
+          "text": "shared",
+          "startMs": 279292,
+          "endMs": 279649,
+          "role": "mother"
+        },
+        {
+          "text": "his",
+          "startMs": 279662,
+          "endMs": 279847,
+          "role": "mother"
+        },
+        {
+          "text": "bread",
+          "startMs": 279860,
+          "endMs": 280296,
+          "role": "mother"
+        },
+        {
+          "text": "May",
+          "startMs": 281211,
+          "endMs": 281449,
+          "role": "mother"
+        },
+        {
+          "text": "he",
+          "startMs": 281462,
+          "endMs": 281607,
+          "role": "mother"
+        },
+        {
+          "text": "find",
+          "startMs": 281621,
+          "endMs": 282003,
+          "role": "mother"
+        },
+        {
+          "text": "his",
+          "startMs": 282016,
+          "endMs": 282175,
+          "role": "mother"
+        },
+        {
+          "text": "people",
+          "startMs": 282188,
+          "endMs": 282756,
+          "role": "mother"
+        },
+        {
+          "text": "Fitnah",
+          "startMs": 283773,
+          "endMs": 284199,
+          "role": "narrator"
+        },
+        {
+          "text": "said",
+          "startMs": 284212,
+          "endMs": 284625,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 285667,
+          "endMs": 285838,
+          "role": "fitnah"
+        },
+        {
+          "text": "looks",
+          "startMs": 285852,
+          "endMs": 286130,
+          "role": "fitnah"
+        },
+        {
+          "text": "as",
+          "startMs": 286143,
+          "endMs": 286249,
+          "role": "fitnah"
+        },
+        {
+          "text": "our",
+          "startMs": 286262,
+          "endMs": 286394,
+          "role": "fitnah"
+        },
+        {
+          "text": "Ghanim",
+          "startMs": 286407,
+          "endMs": 286857,
+          "role": "fitnah"
+        },
+        {
+          "text": "might",
+          "startMs": 286871,
+          "endMs": 287161,
+          "role": "fitnah"
+        },
+        {
+          "text": "look",
+          "startMs": 287174,
+          "endMs": 287359,
+          "role": "fitnah"
+        },
+        {
+          "text": "if",
+          "startMs": 287373,
+          "endMs": 287518,
+          "role": "fitnah"
+        },
+        {
+          "text": "the",
+          "startMs": 287531,
+          "endMs": 287625,
+          "role": "fitnah"
+        },
+        {
+          "text": "road",
+          "startMs": 287638,
+          "endMs": 287969,
+          "role": "fitnah"
+        },
+        {
+          "text": "had",
+          "startMs": 287982,
+          "endMs": 288113,
+          "role": "fitnah"
+        },
+        {
+          "text": "been",
+          "startMs": 288127,
+          "endMs": 288272,
+          "role": "fitnah"
+        },
+        {
+          "text": "hard",
+          "startMs": 288285,
+          "endMs": 288815,
+          "role": "fitnah"
+        },
+        {
+          "text": "Then",
+          "startMs": 289865,
+          "endMs": 290130,
+          "role": "narrator"
+        },
+        {
+          "text": "she",
+          "startMs": 290144,
+          "endMs": 290330,
+          "role": "narrator"
+        },
+        {
+          "text": "shook",
+          "startMs": 290343,
+          "endMs": 290662,
+          "role": "narrator"
+        },
+        {
+          "text": "her",
+          "startMs": 290675,
+          "endMs": 290795,
+          "role": "narrator"
+        },
+        {
+          "text": "head",
+          "startMs": 290808,
+          "endMs": 291220,
+          "role": "narrator"
+        },
+        {
+          "text": "Our",
+          "startMs": 292238,
+          "endMs": 292437,
+          "role": "fitnah"
+        },
+        {
+          "text": "Ghanim",
+          "startMs": 292451,
+          "endMs": 292926,
+          "role": "fitnah"
+        },
+        {
+          "text": "is",
+          "startMs": 292940,
+          "endMs": 293085,
+          "role": "fitnah"
+        },
+        {
+          "text": "lost",
+          "startMs": 293098,
+          "endMs": 293640,
+          "role": "fitnah"
+        },
+        {
+          "text": "This",
+          "startMs": 294555,
+          "endMs": 294780,
+          "role": "fitnah"
+        },
+        {
+          "text": "is",
+          "startMs": 294793,
+          "endMs": 294925,
+          "role": "fitnah"
+        },
+        {
+          "text": "someone",
+          "startMs": 294938,
+          "endMs": 295308,
+          "role": "fitnah"
+        },
+        {
+          "text": "else",
+          "startMs": 295322,
+          "endMs": 295811,
+          "role": "fitnah"
+        }
+      ]
+    },
+    {
+      "text": "In the morning the villagers brought a camel. They told the driver to carry the sick man to Baghdad and set him down at the hospital door. They lifted Ghanim, still half asleep, onto the mat and tied it gently so he would not fall. A small crowd came to see him off. His mother and sister stood among them. They watched the camel, and something in the young man’s face tugged at them.",
+      "startChar": 3876,
+      "endChar": 4260,
+      "startMs": 296844,
+      "endMs": 322920,
+      "words": [
+        {
+          "text": "In",
+          "startMs": 296844,
+          "endMs": 297015,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 297028,
+          "endMs": 297120,
+          "role": "narrator"
+        },
+        {
+          "text": "morning",
+          "startMs": 297134,
+          "endMs": 297543,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 297556,
+          "endMs": 297661,
+          "role": "narrator"
+        },
+        {
+          "text": "villagers",
+          "startMs": 297674,
+          "endMs": 298187,
+          "role": "narrator"
+        },
+        {
+          "text": "brought",
+          "startMs": 298200,
+          "endMs": 298516,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 298529,
+          "endMs": 298596,
+          "role": "narrator"
+        },
+        {
+          "text": "camel",
+          "startMs": 298609,
+          "endMs": 299136,
+          "role": "narrator"
+        },
+        {
+          "text": "They",
+          "startMs": 300047,
+          "endMs": 300205,
+          "role": "narrator"
+        },
+        {
+          "text": "told",
+          "startMs": 300218,
+          "endMs": 300534,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 300547,
+          "endMs": 300652,
+          "role": "narrator"
+        },
+        {
+          "text": "driver",
+          "startMs": 300666,
+          "endMs": 301088,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 301101,
+          "endMs": 301232,
+          "role": "narrator"
+        },
+        {
+          "text": "carry",
+          "startMs": 301246,
+          "endMs": 301588,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 301601,
+          "endMs": 301732,
+          "role": "narrator"
+        },
+        {
+          "text": "sick",
+          "startMs": 301746,
+          "endMs": 302074,
+          "role": "narrator"
+        },
+        {
+          "text": "man",
+          "startMs": 302088,
+          "endMs": 302339,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 302352,
+          "endMs": 302483,
+          "role": "narrator"
+        },
+        {
+          "text": "Baghdad",
+          "startMs": 302497,
+          "endMs": 303062,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 303075,
+          "endMs": 303233,
+          "role": "narrator"
+        },
+        {
+          "text": "set",
+          "startMs": 303247,
+          "endMs": 303510,
+          "role": "narrator"
+        },
+        {
+          "text": "him",
+          "startMs": 303524,
+          "endMs": 303669,
+          "role": "narrator"
+        },
+        {
+          "text": "down",
+          "startMs": 303682,
+          "endMs": 304024,
+          "role": "narrator"
+        },
+        {
+          "text": "at",
+          "startMs": 304037,
+          "endMs": 304142,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 304155,
+          "endMs": 304234,
+          "role": "narrator"
+        },
+        {
+          "text": "hospital",
+          "startMs": 304248,
+          "endMs": 304775,
+          "role": "narrator"
+        },
+        {
+          "text": "door",
+          "startMs": 304788,
+          "endMs": 305209,
+          "role": "narrator"
+        },
+        {
+          "text": "They",
+          "startMs": 306118,
+          "endMs": 306249,
+          "role": "narrator"
+        },
+        {
+          "text": "lifted",
+          "startMs": 306263,
+          "endMs": 306697,
+          "role": "narrator"
+        },
+        {
+          "text": "Ghanim",
+          "startMs": 306710,
+          "endMs": 307250,
+          "role": "narrator"
+        },
+        {
+          "text": "still",
+          "startMs": 307487,
+          "endMs": 307829,
+          "role": "narrator"
+        },
+        {
+          "text": "half",
+          "startMs": 307843,
+          "endMs": 308145,
+          "role": "narrator"
+        },
+        {
+          "text": "asleep",
+          "startMs": 308158,
+          "endMs": 308646,
+          "role": "narrator"
+        },
+        {
+          "text": "onto",
+          "startMs": 308817,
+          "endMs": 309080,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 309094,
+          "endMs": 309199,
+          "role": "narrator"
+        },
+        {
+          "text": "mat",
+          "startMs": 309212,
+          "endMs": 309515,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 309528,
+          "endMs": 309620,
+          "role": "narrator"
+        },
+        {
+          "text": "tied",
+          "startMs": 309633,
+          "endMs": 309924,
+          "role": "narrator"
+        },
+        {
+          "text": "it",
+          "startMs": 309937,
+          "endMs": 310055,
+          "role": "narrator"
+        },
+        {
+          "text": "gently",
+          "startMs": 310068,
+          "endMs": 310476,
+          "role": "narrator"
+        },
+        {
+          "text": "so",
+          "startMs": 310489,
+          "endMs": 310739,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 310753,
+          "endMs": 310884,
+          "role": "narrator"
+        },
+        {
+          "text": "would",
+          "startMs": 310897,
+          "endMs": 311069,
+          "role": "narrator"
+        },
+        {
+          "text": "not",
+          "startMs": 311082,
+          "endMs": 311319,
+          "role": "narrator"
+        },
+        {
+          "text": "fall",
+          "startMs": 311332,
+          "endMs": 311859,
+          "role": "narrator"
+        },
+        {
+          "text": "A",
+          "startMs": 312768,
+          "endMs": 312873,
+          "role": "narrator"
+        },
+        {
+          "text": "small",
+          "startMs": 312886,
+          "endMs": 313281,
+          "role": "narrator"
+        },
+        {
+          "text": "crowd",
+          "startMs": 313294,
+          "endMs": 313703,
+          "role": "narrator"
+        },
+        {
+          "text": "came",
+          "startMs": 313716,
+          "endMs": 313953,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 313966,
+          "endMs": 314098,
+          "role": "narrator"
+        },
+        {
+          "text": "see",
+          "startMs": 314111,
+          "endMs": 314361,
+          "role": "narrator"
+        },
+        {
+          "text": "him",
+          "startMs": 314374,
+          "endMs": 314532,
+          "role": "narrator"
+        },
+        {
+          "text": "off",
+          "startMs": 314545,
+          "endMs": 314954,
+          "role": "narrator"
+        },
+        {
+          "text": "His",
+          "startMs": 315863,
+          "endMs": 316073,
+          "role": "narrator"
+        },
+        {
+          "text": "mother",
+          "startMs": 316086,
+          "endMs": 316442,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 316455,
+          "endMs": 316560,
+          "role": "narrator"
+        },
+        {
+          "text": "sister",
+          "startMs": 316573,
+          "endMs": 317073,
+          "role": "narrator"
+        },
+        {
+          "text": "stood",
+          "startMs": 317087,
+          "endMs": 317403,
+          "role": "narrator"
+        },
+        {
+          "text": "among",
+          "startMs": 317416,
+          "endMs": 317745,
+          "role": "narrator"
+        },
+        {
+          "text": "them",
+          "startMs": 317759,
+          "endMs": 318074,
+          "role": "narrator"
+        },
+        {
+          "text": "They",
+          "startMs": 318983,
+          "endMs": 319115,
+          "role": "narrator"
+        },
+        {
+          "text": "watched",
+          "startMs": 319128,
+          "endMs": 319483,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 319496,
+          "endMs": 319589,
+          "role": "narrator"
+        },
+        {
+          "text": "camel",
+          "startMs": 319603,
+          "endMs": 320076,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 320313,
+          "endMs": 320432,
+          "role": "narrator"
+        },
+        {
+          "text": "something",
+          "startMs": 320445,
+          "endMs": 320893,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 320906,
+          "endMs": 320985,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 320998,
+          "endMs": 321090,
+          "role": "narrator"
+        },
+        {
+          "text": "young",
+          "startMs": 321104,
+          "endMs": 321419,
+          "role": "narrator"
+        },
+        {
+          "text": "man’s",
+          "startMs": 321433,
+          "endMs": 321775,
+          "role": "narrator"
+        },
+        {
+          "text": "face",
+          "startMs": 321788,
+          "endMs": 322105,
+          "role": "narrator"
+        },
+        {
+          "text": "tugged",
+          "startMs": 322118,
+          "endMs": 322447,
+          "role": "narrator"
+        },
+        {
+          "text": "at",
+          "startMs": 322460,
+          "endMs": 322578,
+          "role": "narrator"
+        },
+        {
+          "text": "them",
+          "startMs": 322591,
+          "endMs": 322920,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "“He looks like our Ghanim,” the mother said softly. “Could this sick man be he?”",
+      "startChar": 4261,
+      "endChar": 4337,
+      "startMs": 323963,
+      "endMs": 330466,
+      "words": [
+        {
+          "text": "He",
+          "startMs": 323963,
+          "endMs": 324149,
+          "role": "mother"
+        },
+        {
+          "text": "looks",
+          "startMs": 324163,
+          "endMs": 324401,
+          "role": "mother"
+        },
+        {
+          "text": "like",
+          "startMs": 324415,
+          "endMs": 324653,
+          "role": "mother"
+        },
+        {
+          "text": "our",
+          "startMs": 324667,
+          "endMs": 324812,
+          "role": "mother"
+        },
+        {
+          "text": "Ghanim",
+          "startMs": 324826,
+          "endMs": 325424,
+          "role": "mother"
+        },
+        {
+          "text": "the",
+          "startMs": 326457,
+          "endMs": 326590,
+          "role": "narrator"
+        },
+        {
+          "text": "mother",
+          "startMs": 326603,
+          "endMs": 326975,
+          "role": "narrator"
+        },
+        {
+          "text": "said",
+          "startMs": 326988,
+          "endMs": 327254,
+          "role": "narrator"
+        },
+        {
+          "text": "softly",
+          "startMs": 327267,
+          "endMs": 327878,
+          "role": "narrator"
+        },
+        {
+          "text": "Could",
+          "startMs": 328927,
+          "endMs": 329112,
+          "role": "mother"
+        },
+        {
+          "text": "this",
+          "startMs": 329127,
+          "endMs": 329325,
+          "role": "mother"
+        },
+        {
+          "text": "sick",
+          "startMs": 329338,
+          "endMs": 329644,
+          "role": "mother"
+        },
+        {
+          "text": "man",
+          "startMs": 329657,
+          "endMs": 329896,
+          "role": "mother"
+        },
+        {
+          "text": "be",
+          "startMs": 329909,
+          "endMs": 330056,
+          "role": "mother"
+        },
+        {
+          "text": "he",
+          "startMs": 330069,
+          "endMs": 330466,
+          "role": "mother"
+        }
+      ]
+    },
+    {
+      "text": "Fitnah looked again. The camel shifted. The young man woke, found himself on the animal’s back, and began to cry from weakness and surprise. The two women wept too, though they still did not know him. The driver led the camel away towards Baghdad. The mother and sister followed on foot for a while, then lost the road in the dust.",
+      "startChar": 4338,
+      "endChar": 4669,
+      "startMs": 331492,
+      "endMs": 355595,
+      "words": [
+        {
+          "text": "Fitnah",
+          "startMs": 331492,
+          "endMs": 331940,
+          "role": "narrator"
+        },
+        {
+          "text": "looked",
+          "startMs": 331953,
+          "endMs": 332243,
+          "role": "narrator"
+        },
+        {
+          "text": "again",
+          "startMs": 332256,
+          "endMs": 332743,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 333655,
+          "endMs": 333786,
+          "role": "narrator"
+        },
+        {
+          "text": "camel",
+          "startMs": 333799,
+          "endMs": 334194,
+          "role": "narrator"
+        },
+        {
+          "text": "shifted",
+          "startMs": 334207,
+          "endMs": 334800,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 335709,
+          "endMs": 335828,
+          "role": "narrator"
+        },
+        {
+          "text": "young",
+          "startMs": 335841,
+          "endMs": 336130,
+          "role": "narrator"
+        },
+        {
+          "text": "man",
+          "startMs": 336144,
+          "endMs": 336394,
+          "role": "narrator"
+        },
+        {
+          "text": "woke",
+          "startMs": 336407,
+          "endMs": 336802,
+          "role": "narrator"
+        },
+        {
+          "text": "found",
+          "startMs": 337000,
+          "endMs": 337329,
+          "role": "narrator"
+        },
+        {
+          "text": "himself",
+          "startMs": 337342,
+          "endMs": 337830,
+          "role": "narrator"
+        },
+        {
+          "text": "on",
+          "startMs": 337843,
+          "endMs": 337948,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 337961,
+          "endMs": 338080,
+          "role": "narrator"
+        },
+        {
+          "text": "animal’s",
+          "startMs": 338093,
+          "endMs": 338580,
+          "role": "narrator"
+        },
+        {
+          "text": "back",
+          "startMs": 338593,
+          "endMs": 338962,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 339278,
+          "endMs": 339396,
+          "role": "narrator"
+        },
+        {
+          "text": "began",
+          "startMs": 339410,
+          "endMs": 339739,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 339752,
+          "endMs": 339870,
+          "role": "narrator"
+        },
+        {
+          "text": "cry",
+          "startMs": 339883,
+          "endMs": 340200,
+          "role": "narrator"
+        },
+        {
+          "text": "from",
+          "startMs": 340213,
+          "endMs": 340437,
+          "role": "narrator"
+        },
+        {
+          "text": "weakness",
+          "startMs": 340450,
+          "endMs": 341003,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 341016,
+          "endMs": 341135,
+          "role": "narrator"
+        },
+        {
+          "text": "surprise",
+          "startMs": 341149,
+          "endMs": 341899,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 342821,
+          "endMs": 342939,
+          "role": "narrator"
+        },
+        {
+          "text": "two",
+          "startMs": 342952,
+          "endMs": 343189,
+          "role": "narrator"
+        },
+        {
+          "text": "women",
+          "startMs": 343202,
+          "endMs": 343558,
+          "role": "narrator"
+        },
+        {
+          "text": "wept",
+          "startMs": 343572,
+          "endMs": 343887,
+          "role": "narrator"
+        },
+        {
+          "text": "too",
+          "startMs": 343901,
+          "endMs": 344256,
+          "role": "narrator"
+        },
+        {
+          "text": "though",
+          "startMs": 344586,
+          "endMs": 344730,
+          "role": "narrator"
+        },
+        {
+          "text": "they",
+          "startMs": 344744,
+          "endMs": 344888,
+          "role": "narrator"
+        },
+        {
+          "text": "still",
+          "startMs": 344902,
+          "endMs": 345296,
+          "role": "narrator"
+        },
+        {
+          "text": "did",
+          "startMs": 345309,
+          "endMs": 345467,
+          "role": "narrator"
+        },
+        {
+          "text": "not",
+          "startMs": 345480,
+          "endMs": 345784,
+          "role": "narrator"
+        },
+        {
+          "text": "know",
+          "startMs": 345797,
+          "endMs": 346021,
+          "role": "narrator"
+        },
+        {
+          "text": "him",
+          "startMs": 346034,
+          "endMs": 346416,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 347338,
+          "endMs": 347469,
+          "role": "narrator"
+        },
+        {
+          "text": "driver",
+          "startMs": 347482,
+          "endMs": 347930,
+          "role": "narrator"
+        },
+        {
+          "text": "led",
+          "startMs": 347943,
+          "endMs": 348168,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 348181,
+          "endMs": 348286,
+          "role": "narrator"
+        },
+        {
+          "text": "camel",
+          "startMs": 348299,
+          "endMs": 348694,
+          "role": "narrator"
+        },
+        {
+          "text": "away",
+          "startMs": 348707,
+          "endMs": 348970,
+          "role": "narrator"
+        },
+        {
+          "text": "towards",
+          "startMs": 348983,
+          "endMs": 349524,
+          "role": "narrator"
+        },
+        {
+          "text": "Baghdad",
+          "startMs": 349537,
+          "endMs": 350155,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 351064,
+          "endMs": 351183,
+          "role": "narrator"
+        },
+        {
+          "text": "mother",
+          "startMs": 351196,
+          "endMs": 351552,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 351565,
+          "endMs": 351671,
+          "role": "narrator"
+        },
+        {
+          "text": "sister",
+          "startMs": 351684,
+          "endMs": 352105,
+          "role": "narrator"
+        },
+        {
+          "text": "followed",
+          "startMs": 352118,
+          "endMs": 352513,
+          "role": "narrator"
+        },
+        {
+          "text": "on",
+          "startMs": 352527,
+          "endMs": 352672,
+          "role": "narrator"
+        },
+        {
+          "text": "foot",
+          "startMs": 352685,
+          "endMs": 352922,
+          "role": "narrator"
+        },
+        {
+          "text": "for",
+          "startMs": 352935,
+          "endMs": 353080,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 353093,
+          "endMs": 353145,
+          "role": "narrator"
+        },
+        {
+          "text": "while",
+          "startMs": 353159,
+          "endMs": 353632,
+          "role": "narrator"
+        },
+        {
+          "text": "then",
+          "startMs": 353883,
+          "endMs": 354067,
+          "role": "narrator"
+        },
+        {
+          "text": "lost",
+          "startMs": 354081,
+          "endMs": 354396,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 354410,
+          "endMs": 354515,
+          "role": "narrator"
+        },
+        {
+          "text": "road",
+          "startMs": 354528,
+          "endMs": 354845,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 354858,
+          "endMs": 354937,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 354950,
+          "endMs": 355042,
+          "role": "narrator"
+        },
+        {
+          "text": "dust",
+          "startMs": 355055,
+          "endMs": 355595,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "Ghanim was set down at the hospital gate. Later a kind syndic of the market found him, took him home, and asked his wife to nurse him. She washed his hands and face, gave him clean clothes, and set broth beside the bed. In the village mosque, the last crumbs of the shared bread lay on the mat. Three people who belonged to one another had met, eaten, and parted, each thinking the others were strangers. The bread had been given freely, and for that one night they had not been alone. Somewhere on the road, the mother and Fitnah still walked towards Baghdad, not knowing that the thin young man on the camel was the one they sought.",
+      "startChar": 4670,
+      "endChar": 5304,
+      "startMs": 356618,
+      "endMs": 399537,
+      "words": [
+        {
+          "text": "Ghanim",
+          "startMs": 356618,
+          "endMs": 357052,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 357066,
+          "endMs": 357223,
+          "role": "narrator"
+        },
+        {
+          "text": "set",
+          "startMs": 357237,
+          "endMs": 357500,
+          "role": "narrator"
+        },
+        {
+          "text": "down",
+          "startMs": 357513,
+          "endMs": 357843,
+          "role": "narrator"
+        },
+        {
+          "text": "at",
+          "startMs": 357856,
+          "endMs": 357961,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 357974,
+          "endMs": 358053,
+          "role": "narrator"
+        },
+        {
+          "text": "hospital",
+          "startMs": 358067,
+          "endMs": 358606,
+          "role": "narrator"
+        },
+        {
+          "text": "gate",
+          "startMs": 358619,
+          "endMs": 359132,
+          "role": "narrator"
+        },
+        {
+          "text": "Later",
+          "startMs": 360057,
+          "endMs": 360531,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 360544,
+          "endMs": 360610,
+          "role": "narrator"
+        },
+        {
+          "text": "kind",
+          "startMs": 360623,
+          "endMs": 361004,
+          "role": "narrator"
+        },
+        {
+          "text": "syndic",
+          "startMs": 361018,
+          "endMs": 361478,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 361491,
+          "endMs": 361597,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 361611,
+          "endMs": 361690,
+          "role": "narrator"
+        },
+        {
+          "text": "market",
+          "startMs": 361703,
+          "endMs": 362163,
+          "role": "narrator"
+        },
+        {
+          "text": "found",
+          "startMs": 362176,
+          "endMs": 362492,
+          "role": "narrator"
+        },
+        {
+          "text": "him",
+          "startMs": 362505,
+          "endMs": 362782,
+          "role": "narrator"
+        },
+        {
+          "text": "took",
+          "startMs": 363019,
+          "endMs": 363255,
+          "role": "narrator"
+        },
+        {
+          "text": "him",
+          "startMs": 363269,
+          "endMs": 363400,
+          "role": "narrator"
+        },
+        {
+          "text": "home",
+          "startMs": 363413,
+          "endMs": 363848,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 364098,
+          "endMs": 364204,
+          "role": "narrator"
+        },
+        {
+          "text": "asked",
+          "startMs": 364217,
+          "endMs": 364559,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 364572,
+          "endMs": 364730,
+          "role": "narrator"
+        },
+        {
+          "text": "wife",
+          "startMs": 364743,
+          "endMs": 365072,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 365085,
+          "endMs": 365191,
+          "role": "narrator"
+        },
+        {
+          "text": "nurse",
+          "startMs": 365204,
+          "endMs": 365520,
+          "role": "narrator"
+        },
+        {
+          "text": "him",
+          "startMs": 365534,
+          "endMs": 365849,
+          "role": "narrator"
+        },
+        {
+          "text": "She",
+          "startMs": 366744,
+          "endMs": 366994,
+          "role": "narrator"
+        },
+        {
+          "text": "washed",
+          "startMs": 367007,
+          "endMs": 367297,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 367310,
+          "endMs": 367442,
+          "role": "narrator"
+        },
+        {
+          "text": "hands",
+          "startMs": 367455,
+          "endMs": 367811,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 367824,
+          "endMs": 367929,
+          "role": "narrator"
+        },
+        {
+          "text": "face",
+          "startMs": 367943,
+          "endMs": 368495,
+          "role": "narrator"
+        },
+        {
+          "text": "gave",
+          "startMs": 368732,
+          "endMs": 369008,
+          "role": "narrator"
+        },
+        {
+          "text": "him",
+          "startMs": 369022,
+          "endMs": 369166,
+          "role": "narrator"
+        },
+        {
+          "text": "clean",
+          "startMs": 369179,
+          "endMs": 369509,
+          "role": "narrator"
+        },
+        {
+          "text": "clothes",
+          "startMs": 369523,
+          "endMs": 370101,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 370338,
+          "endMs": 370509,
+          "role": "narrator"
+        },
+        {
+          "text": "set",
+          "startMs": 370523,
+          "endMs": 370812,
+          "role": "narrator"
+        },
+        {
+          "text": "broth",
+          "startMs": 370825,
+          "endMs": 371154,
+          "role": "narrator"
+        },
+        {
+          "text": "beside",
+          "startMs": 371167,
+          "endMs": 371629,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 371642,
+          "endMs": 371747,
+          "role": "narrator"
+        },
+        {
+          "text": "bed",
+          "startMs": 371760,
+          "endMs": 372168,
+          "role": "narrator"
+        },
+        {
+          "text": "In",
+          "startMs": 373076,
+          "endMs": 373234,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 373247,
+          "endMs": 373366,
+          "role": "narrator"
+        },
+        {
+          "text": "village",
+          "startMs": 373379,
+          "endMs": 373748,
+          "role": "narrator"
+        },
+        {
+          "text": "mosque",
+          "startMs": 373761,
+          "endMs": 374235,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 374485,
+          "endMs": 374603,
+          "role": "narrator"
+        },
+        {
+          "text": "last",
+          "startMs": 374617,
+          "endMs": 375064,
+          "role": "narrator"
+        },
+        {
+          "text": "crumbs",
+          "startMs": 375077,
+          "endMs": 375406,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 375419,
+          "endMs": 375526,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 375539,
+          "endMs": 375618,
+          "role": "narrator"
+        },
+        {
+          "text": "shared",
+          "startMs": 375631,
+          "endMs": 376026,
+          "role": "narrator"
+        },
+        {
+          "text": "bread",
+          "startMs": 376039,
+          "endMs": 376341,
+          "role": "narrator"
+        },
+        {
+          "text": "lay",
+          "startMs": 376354,
+          "endMs": 376618,
+          "role": "narrator"
+        },
+        {
+          "text": "on",
+          "startMs": 376631,
+          "endMs": 376776,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 376789,
+          "endMs": 376894,
+          "role": "narrator"
+        },
+        {
+          "text": "mat",
+          "startMs": 376907,
+          "endMs": 377407,
+          "role": "narrator"
+        },
+        {
+          "text": "Three",
+          "startMs": 378329,
+          "endMs": 378750,
+          "role": "narrator"
+        },
+        {
+          "text": "people",
+          "startMs": 378763,
+          "endMs": 379224,
+          "role": "narrator"
+        },
+        {
+          "text": "who",
+          "startMs": 379237,
+          "endMs": 379369,
+          "role": "narrator"
+        },
+        {
+          "text": "belonged",
+          "startMs": 379382,
+          "endMs": 379830,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 379843,
+          "endMs": 379949,
+          "role": "narrator"
+        },
+        {
+          "text": "one",
+          "startMs": 379962,
+          "endMs": 380199,
+          "role": "narrator"
+        },
+        {
+          "text": "another",
+          "startMs": 380212,
+          "endMs": 380541,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 380554,
+          "endMs": 380764,
+          "role": "narrator"
+        },
+        {
+          "text": "met",
+          "startMs": 380778,
+          "endMs": 381106,
+          "role": "narrator"
+        },
+        {
+          "text": "eaten",
+          "startMs": 381278,
+          "endMs": 381779,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 381989,
+          "endMs": 382134,
+          "role": "narrator"
+        },
+        {
+          "text": "parted",
+          "startMs": 382147,
+          "endMs": 382713,
+          "role": "narrator"
+        },
+        {
+          "text": "each",
+          "startMs": 382963,
+          "endMs": 383226,
+          "role": "narrator"
+        },
+        {
+          "text": "thinking",
+          "startMs": 383239,
+          "endMs": 383622,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 383635,
+          "endMs": 383740,
+          "role": "narrator"
+        },
+        {
+          "text": "others",
+          "startMs": 383753,
+          "endMs": 384095,
+          "role": "narrator"
+        },
+        {
+          "text": "were",
+          "startMs": 384108,
+          "endMs": 384201,
+          "role": "narrator"
+        },
+        {
+          "text": "strangers",
+          "startMs": 384214,
+          "endMs": 385016,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 385938,
+          "endMs": 386083,
+          "role": "narrator"
+        },
+        {
+          "text": "bread",
+          "startMs": 386096,
+          "endMs": 386399,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 386412,
+          "endMs": 386557,
+          "role": "narrator"
+        },
+        {
+          "text": "been",
+          "startMs": 386570,
+          "endMs": 386715,
+          "role": "narrator"
+        },
+        {
+          "text": "given",
+          "startMs": 386728,
+          "endMs": 387057,
+          "role": "narrator"
+        },
+        {
+          "text": "freely",
+          "startMs": 387070,
+          "endMs": 387584,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 387900,
+          "endMs": 388097,
+          "role": "narrator"
+        },
+        {
+          "text": "for",
+          "startMs": 388110,
+          "endMs": 388216,
+          "role": "narrator"
+        },
+        {
+          "text": "that",
+          "startMs": 388229,
+          "endMs": 388439,
+          "role": "narrator"
+        },
+        {
+          "text": "one",
+          "startMs": 388453,
+          "endMs": 388729,
+          "role": "narrator"
+        },
+        {
+          "text": "night",
+          "startMs": 388742,
+          "endMs": 389084,
+          "role": "narrator"
+        },
+        {
+          "text": "they",
+          "startMs": 389097,
+          "endMs": 389203,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 389216,
+          "endMs": 389413,
+          "role": "narrator"
+        },
+        {
+          "text": "not",
+          "startMs": 389426,
+          "endMs": 389717,
+          "role": "narrator"
+        },
+        {
+          "text": "been",
+          "startMs": 389730,
+          "endMs": 389901,
+          "role": "narrator"
+        },
+        {
+          "text": "alone",
+          "startMs": 389914,
+          "endMs": 390427,
+          "role": "narrator"
+        },
+        {
+          "text": "Somewhere",
+          "startMs": 391335,
+          "endMs": 391823,
+          "role": "narrator"
+        },
+        {
+          "text": "on",
+          "startMs": 391836,
+          "endMs": 391981,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 391994,
+          "endMs": 392086,
+          "role": "narrator"
+        },
+        {
+          "text": "road",
+          "startMs": 392099,
+          "endMs": 392520,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 392744,
+          "endMs": 392862,
+          "role": "narrator"
+        },
+        {
+          "text": "mother",
+          "startMs": 392876,
+          "endMs": 393297,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 393402,
+          "endMs": 393561,
+          "role": "narrator"
+        },
+        {
+          "text": "Fitnah",
+          "startMs": 393574,
+          "endMs": 393956,
+          "role": "narrator"
+        },
+        {
+          "text": "still",
+          "startMs": 393969,
+          "endMs": 394311,
+          "role": "narrator"
+        },
+        {
+          "text": "walked",
+          "startMs": 394324,
+          "endMs": 394653,
+          "role": "narrator"
+        },
+        {
+          "text": "towards",
+          "startMs": 394666,
+          "endMs": 395113,
+          "role": "narrator"
+        },
+        {
+          "text": "Baghdad",
+          "startMs": 395127,
+          "endMs": 395693,
+          "role": "narrator"
+        },
+        {
+          "text": "not",
+          "startMs": 395917,
+          "endMs": 396154,
+          "role": "narrator"
+        },
+        {
+          "text": "knowing",
+          "startMs": 396167,
+          "endMs": 396496,
+          "role": "narrator"
+        },
+        {
+          "text": "that",
+          "startMs": 396509,
+          "endMs": 396654,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 396667,
+          "endMs": 396772,
+          "role": "narrator"
+        },
+        {
+          "text": "thin",
+          "startMs": 396786,
+          "endMs": 397049,
+          "role": "narrator"
+        },
+        {
+          "text": "young",
+          "startMs": 397062,
+          "endMs": 397325,
+          "role": "narrator"
+        },
+        {
+          "text": "man",
+          "startMs": 397338,
+          "endMs": 397589,
+          "role": "narrator"
+        },
+        {
+          "text": "on",
+          "startMs": 397602,
+          "endMs": 397708,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 397721,
+          "endMs": 397813,
+          "role": "narrator"
+        },
+        {
+          "text": "camel",
+          "startMs": 397826,
+          "endMs": 398234,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 398247,
+          "endMs": 398418,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 398431,
+          "endMs": 398537,
+          "role": "narrator"
+        },
+        {
+          "text": "one",
+          "startMs": 398550,
+          "endMs": 398839,
+          "role": "narrator"
+        },
+        {
+          "text": "they",
+          "startMs": 398852,
+          "endMs": 398984,
+          "role": "narrator"
+        },
+        {
+          "text": "sought",
+          "startMs": 398997,
+          "endMs": 399537,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "Shared bread can lead a lost son back to care. Kindness on the road can still find him a bed and a bowl of broth.",
+      "startChar": 5305,
+      "endChar": 5418,
+      "startMs": 400590,
+      "endMs": 408531,
+      "words": [
+        {
+          "text": "Shared",
+          "startMs": 400590,
+          "endMs": 401018,
+          "role": "moral"
+        },
+        {
+          "text": "bread",
+          "startMs": 401033,
+          "endMs": 401342,
+          "role": "moral"
+        },
+        {
+          "text": "can",
+          "startMs": 401357,
+          "endMs": 401564,
+          "role": "moral"
+        },
+        {
+          "text": "lead",
+          "startMs": 401579,
+          "endMs": 401829,
+          "role": "moral"
+        },
+        {
+          "text": "a",
+          "startMs": 401843,
+          "endMs": 401902,
+          "role": "moral"
+        },
+        {
+          "text": "lost",
+          "startMs": 401917,
+          "endMs": 402271,
+          "role": "moral"
+        },
+        {
+          "text": "son",
+          "startMs": 402286,
+          "endMs": 402595,
+          "role": "moral"
+        },
+        {
+          "text": "back",
+          "startMs": 402610,
+          "endMs": 402876,
+          "role": "moral"
+        },
+        {
+          "text": "to",
+          "startMs": 402890,
+          "endMs": 403008,
+          "role": "moral"
+        },
+        {
+          "text": "care",
+          "startMs": 403023,
+          "endMs": 403524,
+          "role": "moral"
+        },
+        {
+          "text": "Kindness",
+          "startMs": 404550,
+          "endMs": 405184,
+          "role": "moral"
+        },
+        {
+          "text": "on",
+          "startMs": 405198,
+          "endMs": 405332,
+          "role": "moral"
+        },
+        {
+          "text": "the",
+          "startMs": 405346,
+          "endMs": 405435,
+          "role": "moral"
+        },
+        {
+          "text": "road",
+          "startMs": 405449,
+          "endMs": 405789,
+          "role": "moral"
+        },
+        {
+          "text": "can",
+          "startMs": 405803,
+          "endMs": 405980,
+          "role": "moral"
+        },
+        {
+          "text": "still",
+          "startMs": 405995,
+          "endMs": 406378,
+          "role": "moral"
+        },
+        {
+          "text": "find",
+          "startMs": 406393,
+          "endMs": 406761,
+          "role": "moral"
+        },
+        {
+          "text": "him",
+          "startMs": 406776,
+          "endMs": 406924,
+          "role": "moral"
+        },
+        {
+          "text": "a",
+          "startMs": 406939,
+          "endMs": 407012,
+          "role": "moral"
+        },
+        {
+          "text": "bed",
+          "startMs": 407027,
+          "endMs": 407351,
+          "role": "moral"
+        },
+        {
+          "text": "and",
+          "startMs": 407366,
+          "endMs": 407469,
+          "role": "moral"
+        },
+        {
+          "text": "a",
+          "startMs": 407484,
+          "endMs": 407557,
+          "role": "moral"
+        },
+        {
+          "text": "bowl",
+          "startMs": 407572,
+          "endMs": 407852,
+          "role": "moral"
+        },
+        {
+          "text": "of",
+          "startMs": 407867,
+          "endMs": 407970,
+          "role": "moral"
+        },
+        {
+          "text": "broth",
+          "startMs": 407985,
+          "endMs": 408531,
+          "role": "moral"
+        }
+      ]
+    }
+  ]
+}

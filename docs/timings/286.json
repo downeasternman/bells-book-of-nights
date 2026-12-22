@@ -1,0 +1,6382 @@
+{
+  "image": 286,
+  "voice": "multi",
+  "rate": "-5%",
+  "durationMs": 390958,
+  "speakText": "There was once a man who had fallen into debt. The more he tried to set things right, the heavier the worry grew, until he left his town and walked away, not because he did not love his family, but because he could not bear to see them go without. He wandered for many days. His shoes wore thin. His bag grew empty. Hunger walked beside him like a second shadow. At last he came to a city with tall walls. He entered, tired and shy, and followed a company of well-dressed people because they seemed to know where they were going. They led him to a house as grand as a palace. Inside, a dignified man sat at the far end of a hall, greeting guests. Servants moved quietly. The poor man felt out of place. He drew back and sat in a far corner, where he hoped no one would notice him. While he sat there, a keeper came in with four fine dogs. They wore collars of gold and leads of silver, and their coats were brushed until they shone. The keeper tied each dog in its own place, went out, and returned with four dishes of gold, each full of good food. He set one dish before each dog, then left them to eat. The hungry man stared at the food. He longed to go nearer, but he was afraid. The dogs looked strong, and the hall looked like a place where a stranger should not touch what was not his. He folded his hands and tried to think of something besides the smell of bread and meat. One of the dogs looked at him. It was not a fierce look. It was a noticing look, the kind a gentle creature gives when it understands that someone is in trouble. The dog drew back from the gold dish. It did not eat. It lifted its head and signed to the man, as clearly as a dog can sign, that he should come. The man hesitated. The dog waited. At last the man crept forward, knelt, and ate. He ate slowly at first, then with the relief of someone who has been empty for too long. The dog sat beside the dish and watched, calm and patient, as if sharing were the most natural thing in the world. When the man had eaten enough, he began to draw back. The dog signed to him again. This time the meaning was different. The dog wanted him to take the dish and the food that remained. To make the meaning plain, the dog pushed the gold dish towards him with its fore-paw. The dish slid across the floor with a soft scrape and stopped at the man’s knees. The man looked at the dog. The dog looked at the man. No servant came. No one shouted. The other dogs went on with their own meals, as if this gift had been agreed among them. The man took the dish. He left the house quietly, and no one followed him. Outside, the city went on with its carts and calls. He sat on a step and ate the remaining food, slowly, because a full stomach after long hunger should not be rushed. Then he wrapped the gold dish in his cloak and walked to another town. There he sold it, bought a small stock of goods, and returned to his own place. He traded, paid his debts, and slowly built a better life. The hunger left him. The worry loosened. He did not forget the dog. At night he sometimes dreamed of the gold dish sliding across the floor. In the dream the dog’s eyes were calm, and the hall was quiet, and help arrived without a speech. He would wake and look at his own table, glad of bread, and he would whisper thanks to a creature he might never see again. Years later he said to himself, I must go back. I must thank the owner, and I must pay the worth of what the dog gave me. He took the price of the dish and a proper present, and he journeyed to that city. When he arrived, he found the grand house changed by time. The owner’s fortunes had turned. The proud hall was no longer proud. The man who had once sat among servants now lived simply, and sadly. The traveller told him the whole story: the hunger, the four dishes, the dog that drew back, the paw that pushed the gold towards a stranger. He offered the money and the gift. The former owner shook his head. Keep it, he said. If my dog chose to be generous, I will not be meaner than my dog. I would not take back the price of a gift that came from kindness, not even if I had nothing else. The traveller thanked him with tears in his eyes. He left the present anyway, not as payment, but as friendship, and he went home. On the road he thought of the gold dish, and of the dog, and of the strange way help sometimes comes: not from a speech, but from a quiet animal that sees a hungry person and makes room. In his own town he fed stray dogs when he could, and he never passed a hungry traveller without offering bread. He would say, Once a dog pushed a dish to me. I can at least push a loaf. People smiled at the story. Children asked to hear it again. And the man, who had once sat in a corner with empty hands, lived the rest of his days remembering a gold dish, a gentle paw, and a kindness that asked for nothing back. On quiet evenings he would set out an extra bowl by his door, not because he expected a golden dog, but because kindness, once received, likes to be practised. The bowl was plain clay, not gold. That did not matter. What mattered was the open hand, and the memory of a hungry man being noticed. Kindness once received likes to be practised. Push a loaf, even if the bowl is plain clay and not gold.",
+  "roles": {
+    "man286": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-5%",
+      "pitch": "+0Hz"
+    },
+    "moral": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-15%",
+      "pitch": "-30Hz"
+    },
+    "narrator": {
+      "voice": "en-GB-SoniaNeural",
+      "rate": "-5%",
+      "pitch": "+0Hz"
+    },
+    "owner286": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-5%",
+      "pitch": "-4Hz"
+    }
+  },
+  "paragraphs": [
+    {
+      "text": "There was once a man who had fallen into debt. The more he tried to set things right, the heavier the worry grew, until he left his town and walked away, not because he did not love his family, but because he could not bear to see them go without. He wandered for many days. His shoes wore thin. His bag grew empty. Hunger walked beside him like a second shadow.",
+      "startChar": 0,
+      "endChar": 362,
+      "startMs": 102,
+      "endMs": 25731,
+      "words": [
+        {
+          "text": "There",
+          "startMs": 102,
+          "endMs": 273,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 286,
+          "endMs": 471,
+          "role": "narrator"
+        },
+        {
+          "text": "once",
+          "startMs": 484,
+          "endMs": 774,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 787,
+          "endMs": 853,
+          "role": "narrator"
+        },
+        {
+          "text": "man",
+          "startMs": 866,
+          "endMs": 1195,
+          "role": "narrator"
+        },
+        {
+          "text": "who",
+          "startMs": 1208,
+          "endMs": 1353,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 1366,
+          "endMs": 1524,
+          "role": "narrator"
+        },
+        {
+          "text": "fallen",
+          "startMs": 1537,
+          "endMs": 1946,
+          "role": "narrator"
+        },
+        {
+          "text": "into",
+          "startMs": 1959,
+          "endMs": 2249,
+          "role": "narrator"
+        },
+        {
+          "text": "debt",
+          "startMs": 2262,
+          "endMs": 2736,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 3647,
+          "endMs": 3804,
+          "role": "narrator"
+        },
+        {
+          "text": "more",
+          "startMs": 3818,
+          "endMs": 4068,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 4081,
+          "endMs": 4253,
+          "role": "narrator"
+        },
+        {
+          "text": "tried",
+          "startMs": 4266,
+          "endMs": 4569,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 4582,
+          "endMs": 4687,
+          "role": "narrator"
+        },
+        {
+          "text": "set",
+          "startMs": 4700,
+          "endMs": 4990,
+          "role": "narrator"
+        },
+        {
+          "text": "things",
+          "startMs": 5003,
+          "endMs": 5279,
+          "role": "narrator"
+        },
+        {
+          "text": "right",
+          "startMs": 5292,
+          "endMs": 5688,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 5885,
+          "endMs": 5978,
+          "role": "narrator"
+        },
+        {
+          "text": "heavier",
+          "startMs": 5991,
+          "endMs": 6399,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 6412,
+          "endMs": 6517,
+          "role": "narrator"
+        },
+        {
+          "text": "worry",
+          "startMs": 6530,
+          "endMs": 6860,
+          "role": "narrator"
+        },
+        {
+          "text": "grew",
+          "startMs": 6873,
+          "endMs": 7255,
+          "role": "narrator"
+        },
+        {
+          "text": "until",
+          "startMs": 7571,
+          "endMs": 7887,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 7901,
+          "endMs": 8032,
+          "role": "narrator"
+        },
+        {
+          "text": "left",
+          "startMs": 8045,
+          "endMs": 8308,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 8322,
+          "endMs": 8480,
+          "role": "narrator"
+        },
+        {
+          "text": "town",
+          "startMs": 8493,
+          "endMs": 8822,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 8835,
+          "endMs": 8940,
+          "role": "narrator"
+        },
+        {
+          "text": "walked",
+          "startMs": 8953,
+          "endMs": 9257,
+          "role": "narrator"
+        },
+        {
+          "text": "away",
+          "startMs": 9270,
+          "endMs": 9678,
+          "role": "narrator"
+        },
+        {
+          "text": "not",
+          "startMs": 9941,
+          "endMs": 10152,
+          "role": "narrator"
+        },
+        {
+          "text": "because",
+          "startMs": 10165,
+          "endMs": 10455,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 10468,
+          "endMs": 10561,
+          "role": "narrator"
+        },
+        {
+          "text": "did",
+          "startMs": 10574,
+          "endMs": 10745,
+          "role": "narrator"
+        },
+        {
+          "text": "not",
+          "startMs": 10758,
+          "endMs": 10942,
+          "role": "narrator"
+        },
+        {
+          "text": "love",
+          "startMs": 10955,
+          "endMs": 11166,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 11179,
+          "endMs": 11350,
+          "role": "narrator"
+        },
+        {
+          "text": "family",
+          "startMs": 11363,
+          "endMs": 11917,
+          "role": "narrator"
+        },
+        {
+          "text": "but",
+          "startMs": 12193,
+          "endMs": 12338,
+          "role": "narrator"
+        },
+        {
+          "text": "because",
+          "startMs": 12351,
+          "endMs": 12680,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 12693,
+          "endMs": 12799,
+          "role": "narrator"
+        },
+        {
+          "text": "could",
+          "startMs": 12812,
+          "endMs": 13049,
+          "role": "narrator"
+        },
+        {
+          "text": "not",
+          "startMs": 13062,
+          "endMs": 13352,
+          "role": "narrator"
+        },
+        {
+          "text": "bear",
+          "startMs": 13365,
+          "endMs": 13576,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 13589,
+          "endMs": 13734,
+          "role": "narrator"
+        },
+        {
+          "text": "see",
+          "startMs": 13747,
+          "endMs": 13971,
+          "role": "narrator"
+        },
+        {
+          "text": "them",
+          "startMs": 13985,
+          "endMs": 14169,
+          "role": "narrator"
+        },
+        {
+          "text": "go",
+          "startMs": 14182,
+          "endMs": 14406,
+          "role": "narrator"
+        },
+        {
+          "text": "without",
+          "startMs": 14419,
+          "endMs": 15077,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 15986,
+          "endMs": 16144,
+          "role": "narrator"
+        },
+        {
+          "text": "wandered",
+          "startMs": 16157,
+          "endMs": 16619,
+          "role": "narrator"
+        },
+        {
+          "text": "for",
+          "startMs": 16632,
+          "endMs": 16763,
+          "role": "narrator"
+        },
+        {
+          "text": "many",
+          "startMs": 16777,
+          "endMs": 17092,
+          "role": "narrator"
+        },
+        {
+          "text": "days",
+          "startMs": 17106,
+          "endMs": 17659,
+          "role": "narrator"
+        },
+        {
+          "text": "His",
+          "startMs": 18567,
+          "endMs": 18792,
+          "role": "narrator"
+        },
+        {
+          "text": "shoes",
+          "startMs": 18805,
+          "endMs": 19121,
+          "role": "narrator"
+        },
+        {
+          "text": "wore",
+          "startMs": 19134,
+          "endMs": 19358,
+          "role": "narrator"
+        },
+        {
+          "text": "thin",
+          "startMs": 19371,
+          "endMs": 19871,
+          "role": "narrator"
+        },
+        {
+          "text": "His",
+          "startMs": 20780,
+          "endMs": 21016,
+          "role": "narrator"
+        },
+        {
+          "text": "bag",
+          "startMs": 21030,
+          "endMs": 21333,
+          "role": "narrator"
+        },
+        {
+          "text": "grew",
+          "startMs": 21346,
+          "endMs": 21596,
+          "role": "narrator"
+        },
+        {
+          "text": "empty",
+          "startMs": 21610,
+          "endMs": 22123,
+          "role": "narrator"
+        },
+        {
+          "text": "Hunger",
+          "startMs": 23032,
+          "endMs": 23413,
+          "role": "narrator"
+        },
+        {
+          "text": "walked",
+          "startMs": 23426,
+          "endMs": 23796,
+          "role": "narrator"
+        },
+        {
+          "text": "beside",
+          "startMs": 23809,
+          "endMs": 24256,
+          "role": "narrator"
+        },
+        {
+          "text": "him",
+          "startMs": 24270,
+          "endMs": 24427,
+          "role": "narrator"
+        },
+        {
+          "text": "like",
+          "startMs": 24441,
+          "endMs": 24625,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 24638,
+          "endMs": 24717,
+          "role": "narrator"
+        },
+        {
+          "text": "second",
+          "startMs": 24730,
+          "endMs": 25178,
+          "role": "narrator"
+        },
+        {
+          "text": "shadow",
+          "startMs": 25192,
+          "endMs": 25731,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "At last he came to a city with tall walls. He entered, tired and shy, and followed a company of well-dressed people because they seemed to know where they were going. They led him to a house as grand as a palace. Inside, a dignified man sat at the far end of a hall, greeting guests. Servants moved quietly. The poor man felt out of place. He drew back and sat in a far corner, where he hoped no one would notice him.",
+      "startChar": 363,
+      "endChar": 780,
+      "startMs": 26764,
+      "endMs": 57275,
+      "words": [
+        {
+          "text": "At",
+          "startMs": 26764,
+          "endMs": 26935,
+          "role": "narrator"
+        },
+        {
+          "text": "last",
+          "startMs": 26948,
+          "endMs": 27317,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 27330,
+          "endMs": 27436,
+          "role": "narrator"
+        },
+        {
+          "text": "came",
+          "startMs": 27449,
+          "endMs": 27712,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 27726,
+          "endMs": 27857,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 27870,
+          "endMs": 27936,
+          "role": "narrator"
+        },
+        {
+          "text": "city",
+          "startMs": 27949,
+          "endMs": 28291,
+          "role": "narrator"
+        },
+        {
+          "text": "with",
+          "startMs": 28305,
+          "endMs": 28502,
+          "role": "narrator"
+        },
+        {
+          "text": "tall",
+          "startMs": 28515,
+          "endMs": 28819,
+          "role": "narrator"
+        },
+        {
+          "text": "walls",
+          "startMs": 28832,
+          "endMs": 29398,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 30322,
+          "endMs": 30533,
+          "role": "narrator"
+        },
+        {
+          "text": "entered",
+          "startMs": 30546,
+          "endMs": 31020,
+          "role": "narrator"
+        },
+        {
+          "text": "tired",
+          "startMs": 31243,
+          "endMs": 31678,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 31692,
+          "endMs": 31784,
+          "role": "narrator"
+        },
+        {
+          "text": "shy",
+          "startMs": 31797,
+          "endMs": 32271,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 32508,
+          "endMs": 32652,
+          "role": "narrator"
+        },
+        {
+          "text": "followed",
+          "startMs": 32666,
+          "endMs": 33008,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 33021,
+          "endMs": 33087,
+          "role": "narrator"
+        },
+        {
+          "text": "company",
+          "startMs": 33100,
+          "endMs": 33561,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 33574,
+          "endMs": 33719,
+          "role": "narrator"
+        },
+        {
+          "text": "well-dressed",
+          "startMs": 33732,
+          "endMs": 34338,
+          "role": "narrator"
+        },
+        {
+          "text": "people",
+          "startMs": 34351,
+          "endMs": 34799,
+          "role": "narrator"
+        },
+        {
+          "text": "because",
+          "startMs": 34812,
+          "endMs": 35115,
+          "role": "narrator"
+        },
+        {
+          "text": "they",
+          "startMs": 35128,
+          "endMs": 35260,
+          "role": "narrator"
+        },
+        {
+          "text": "seemed",
+          "startMs": 35273,
+          "endMs": 35589,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 35602,
+          "endMs": 35707,
+          "role": "narrator"
+        },
+        {
+          "text": "know",
+          "startMs": 35720,
+          "endMs": 35918,
+          "role": "narrator"
+        },
+        {
+          "text": "where",
+          "startMs": 35931,
+          "endMs": 36116,
+          "role": "narrator"
+        },
+        {
+          "text": "they",
+          "startMs": 36129,
+          "endMs": 36261,
+          "role": "narrator"
+        },
+        {
+          "text": "were",
+          "startMs": 36274,
+          "endMs": 36379,
+          "role": "narrator"
+        },
+        {
+          "text": "going",
+          "startMs": 36392,
+          "endMs": 36905,
+          "role": "narrator"
+        },
+        {
+          "text": "They",
+          "startMs": 37814,
+          "endMs": 37959,
+          "role": "narrator"
+        },
+        {
+          "text": "led",
+          "startMs": 37972,
+          "endMs": 38222,
+          "role": "narrator"
+        },
+        {
+          "text": "him",
+          "startMs": 38235,
+          "endMs": 38380,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 38393,
+          "endMs": 38525,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 38538,
+          "endMs": 38591,
+          "role": "narrator"
+        },
+        {
+          "text": "house",
+          "startMs": 38604,
+          "endMs": 38947,
+          "role": "narrator"
+        },
+        {
+          "text": "as",
+          "startMs": 38960,
+          "endMs": 39078,
+          "role": "narrator"
+        },
+        {
+          "text": "grand",
+          "startMs": 39092,
+          "endMs": 39499,
+          "role": "narrator"
+        },
+        {
+          "text": "as",
+          "startMs": 39513,
+          "endMs": 39605,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 39618,
+          "endMs": 39684,
+          "role": "narrator"
+        },
+        {
+          "text": "palace",
+          "startMs": 39697,
+          "endMs": 40343,
+          "role": "narrator"
+        },
+        {
+          "text": "Inside",
+          "startMs": 41264,
+          "endMs": 41923,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 42094,
+          "endMs": 42172,
+          "role": "narrator"
+        },
+        {
+          "text": "dignified",
+          "startMs": 42186,
+          "endMs": 42830,
+          "role": "narrator"
+        },
+        {
+          "text": "man",
+          "startMs": 42844,
+          "endMs": 43120,
+          "role": "narrator"
+        },
+        {
+          "text": "sat",
+          "startMs": 43133,
+          "endMs": 43476,
+          "role": "narrator"
+        },
+        {
+          "text": "at",
+          "startMs": 43489,
+          "endMs": 43581,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 43595,
+          "endMs": 43700,
+          "role": "narrator"
+        },
+        {
+          "text": "far",
+          "startMs": 43713,
+          "endMs": 44081,
+          "role": "narrator"
+        },
+        {
+          "text": "end",
+          "startMs": 44095,
+          "endMs": 44292,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 44305,
+          "endMs": 44384,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 44397,
+          "endMs": 44450,
+          "role": "narrator"
+        },
+        {
+          "text": "hall",
+          "startMs": 44463,
+          "endMs": 44898,
+          "role": "narrator"
+        },
+        {
+          "text": "greeting",
+          "startMs": 45188,
+          "endMs": 45635,
+          "role": "narrator"
+        },
+        {
+          "text": "guests",
+          "startMs": 45648,
+          "endMs": 46294,
+          "role": "narrator"
+        },
+        {
+          "text": "Servants",
+          "startMs": 47202,
+          "endMs": 47848,
+          "role": "narrator"
+        },
+        {
+          "text": "moved",
+          "startMs": 47861,
+          "endMs": 48229,
+          "role": "narrator"
+        },
+        {
+          "text": "quietly",
+          "startMs": 48242,
+          "endMs": 48967,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 49875,
+          "endMs": 50033,
+          "role": "narrator"
+        },
+        {
+          "text": "poor",
+          "startMs": 50046,
+          "endMs": 50309,
+          "role": "narrator"
+        },
+        {
+          "text": "man",
+          "startMs": 50323,
+          "endMs": 50692,
+          "role": "narrator"
+        },
+        {
+          "text": "felt",
+          "startMs": 50705,
+          "endMs": 51007,
+          "role": "narrator"
+        },
+        {
+          "text": "out",
+          "startMs": 51021,
+          "endMs": 51218,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 51231,
+          "endMs": 51350,
+          "role": "narrator"
+        },
+        {
+          "text": "place",
+          "startMs": 51363,
+          "endMs": 51943,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 52864,
+          "endMs": 53022,
+          "role": "narrator"
+        },
+        {
+          "text": "drew",
+          "startMs": 53035,
+          "endMs": 53299,
+          "role": "narrator"
+        },
+        {
+          "text": "back",
+          "startMs": 53312,
+          "endMs": 53575,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 53588,
+          "endMs": 53694,
+          "role": "narrator"
+        },
+        {
+          "text": "sat",
+          "startMs": 53707,
+          "endMs": 53996,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 54009,
+          "endMs": 54102,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 54115,
+          "endMs": 54180,
+          "role": "narrator"
+        },
+        {
+          "text": "far",
+          "startMs": 54194,
+          "endMs": 54483,
+          "role": "narrator"
+        },
+        {
+          "text": "corner",
+          "startMs": 54496,
+          "endMs": 54971,
+          "role": "narrator"
+        },
+        {
+          "text": "where",
+          "startMs": 55234,
+          "endMs": 55379,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 55392,
+          "endMs": 55550,
+          "role": "narrator"
+        },
+        {
+          "text": "hoped",
+          "startMs": 55563,
+          "endMs": 55905,
+          "role": "narrator"
+        },
+        {
+          "text": "no",
+          "startMs": 55918,
+          "endMs": 56117,
+          "role": "narrator"
+        },
+        {
+          "text": "one",
+          "startMs": 56130,
+          "endMs": 56367,
+          "role": "narrator"
+        },
+        {
+          "text": "would",
+          "startMs": 56380,
+          "endMs": 56525,
+          "role": "narrator"
+        },
+        {
+          "text": "notice",
+          "startMs": 56538,
+          "endMs": 56959,
+          "role": "narrator"
+        },
+        {
+          "text": "him",
+          "startMs": 56972,
+          "endMs": 57275,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "While he sat there, a keeper came in with four fine dogs. They wore collars of gold and leads of silver, and their coats were brushed until they shone. The keeper tied each dog in its own place, went out, and returned with four dishes of gold, each full of good food. He set one dish before each dog, then left them to eat.",
+      "startChar": 781,
+      "endChar": 1104,
+      "startMs": 58298,
+      "endMs": 80111,
+      "words": [
+        {
+          "text": "While",
+          "startMs": 58298,
+          "endMs": 58548,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 58561,
+          "endMs": 58693,
+          "role": "narrator"
+        },
+        {
+          "text": "sat",
+          "startMs": 58706,
+          "endMs": 58996,
+          "role": "narrator"
+        },
+        {
+          "text": "there",
+          "startMs": 59010,
+          "endMs": 59312,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 59470,
+          "endMs": 59536,
+          "role": "narrator"
+        },
+        {
+          "text": "keeper",
+          "startMs": 59549,
+          "endMs": 59932,
+          "role": "narrator"
+        },
+        {
+          "text": "came",
+          "startMs": 59945,
+          "endMs": 60221,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 60234,
+          "endMs": 60340,
+          "role": "narrator"
+        },
+        {
+          "text": "with",
+          "startMs": 60353,
+          "endMs": 60498,
+          "role": "narrator"
+        },
+        {
+          "text": "four",
+          "startMs": 60511,
+          "endMs": 60814,
+          "role": "narrator"
+        },
+        {
+          "text": "fine",
+          "startMs": 60827,
+          "endMs": 61196,
+          "role": "narrator"
+        },
+        {
+          "text": "dogs",
+          "startMs": 61209,
+          "endMs": 61762,
+          "role": "narrator"
+        },
+        {
+          "text": "They",
+          "startMs": 62673,
+          "endMs": 62805,
+          "role": "narrator"
+        },
+        {
+          "text": "wore",
+          "startMs": 62818,
+          "endMs": 63069,
+          "role": "narrator"
+        },
+        {
+          "text": "collars",
+          "startMs": 63082,
+          "endMs": 63490,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 63503,
+          "endMs": 63635,
+          "role": "narrator"
+        },
+        {
+          "text": "gold",
+          "startMs": 63648,
+          "endMs": 64030,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 64044,
+          "endMs": 64162,
+          "role": "narrator"
+        },
+        {
+          "text": "leads",
+          "startMs": 64175,
+          "endMs": 64465,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 64478,
+          "endMs": 64583,
+          "role": "narrator"
+        },
+        {
+          "text": "silver",
+          "startMs": 64596,
+          "endMs": 65124,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 65400,
+          "endMs": 65531,
+          "role": "narrator"
+        },
+        {
+          "text": "their",
+          "startMs": 65545,
+          "endMs": 65676,
+          "role": "narrator"
+        },
+        {
+          "text": "coats",
+          "startMs": 65689,
+          "endMs": 66059,
+          "role": "narrator"
+        },
+        {
+          "text": "were",
+          "startMs": 66072,
+          "endMs": 66164,
+          "role": "narrator"
+        },
+        {
+          "text": "brushed",
+          "startMs": 66177,
+          "endMs": 66625,
+          "role": "narrator"
+        },
+        {
+          "text": "until",
+          "startMs": 66638,
+          "endMs": 66967,
+          "role": "narrator"
+        },
+        {
+          "text": "they",
+          "startMs": 66980,
+          "endMs": 67126,
+          "role": "narrator"
+        },
+        {
+          "text": "shone",
+          "startMs": 67139,
+          "endMs": 67652,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 68561,
+          "endMs": 68692,
+          "role": "narrator"
+        },
+        {
+          "text": "keeper",
+          "startMs": 68706,
+          "endMs": 69087,
+          "role": "narrator"
+        },
+        {
+          "text": "tied",
+          "startMs": 69101,
+          "endMs": 69417,
+          "role": "narrator"
+        },
+        {
+          "text": "each",
+          "startMs": 69430,
+          "endMs": 69667,
+          "role": "narrator"
+        },
+        {
+          "text": "dog",
+          "startMs": 69680,
+          "endMs": 69904,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 69917,
+          "endMs": 70022,
+          "role": "narrator"
+        },
+        {
+          "text": "its",
+          "startMs": 70035,
+          "endMs": 70207,
+          "role": "narrator"
+        },
+        {
+          "text": "own",
+          "startMs": 70221,
+          "endMs": 70431,
+          "role": "narrator"
+        },
+        {
+          "text": "place",
+          "startMs": 70444,
+          "endMs": 70971,
+          "role": "narrator"
+        },
+        {
+          "text": "went",
+          "startMs": 71155,
+          "endMs": 71445,
+          "role": "narrator"
+        },
+        {
+          "text": "out",
+          "startMs": 71459,
+          "endMs": 71814,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 72064,
+          "endMs": 72195,
+          "role": "narrator"
+        },
+        {
+          "text": "returned",
+          "startMs": 72210,
+          "endMs": 72710,
+          "role": "narrator"
+        },
+        {
+          "text": "with",
+          "startMs": 72723,
+          "endMs": 72854,
+          "role": "narrator"
+        },
+        {
+          "text": "four",
+          "startMs": 72867,
+          "endMs": 73131,
+          "role": "narrator"
+        },
+        {
+          "text": "dishes",
+          "startMs": 73144,
+          "endMs": 73526,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 73539,
+          "endMs": 73658,
+          "role": "narrator"
+        },
+        {
+          "text": "gold",
+          "startMs": 73671,
+          "endMs": 74066,
+          "role": "narrator"
+        },
+        {
+          "text": "each",
+          "startMs": 74330,
+          "endMs": 74619,
+          "role": "narrator"
+        },
+        {
+          "text": "full",
+          "startMs": 74633,
+          "endMs": 74843,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 74856,
+          "endMs": 74975,
+          "role": "narrator"
+        },
+        {
+          "text": "good",
+          "startMs": 74988,
+          "endMs": 75225,
+          "role": "narrator"
+        },
+        {
+          "text": "food",
+          "startMs": 75238,
+          "endMs": 75726,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 76635,
+          "endMs": 76779,
+          "role": "narrator"
+        },
+        {
+          "text": "set",
+          "startMs": 76792,
+          "endMs": 77056,
+          "role": "narrator"
+        },
+        {
+          "text": "one",
+          "startMs": 77069,
+          "endMs": 77345,
+          "role": "narrator"
+        },
+        {
+          "text": "dish",
+          "startMs": 77358,
+          "endMs": 77675,
+          "role": "narrator"
+        },
+        {
+          "text": "before",
+          "startMs": 77688,
+          "endMs": 78017,
+          "role": "narrator"
+        },
+        {
+          "text": "each",
+          "startMs": 78030,
+          "endMs": 78307,
+          "role": "narrator"
+        },
+        {
+          "text": "dog",
+          "startMs": 78320,
+          "endMs": 78663,
+          "role": "narrator"
+        },
+        {
+          "text": "then",
+          "startMs": 78900,
+          "endMs": 79084,
+          "role": "narrator"
+        },
+        {
+          "text": "left",
+          "startMs": 79097,
+          "endMs": 79387,
+          "role": "narrator"
+        },
+        {
+          "text": "them",
+          "startMs": 79400,
+          "endMs": 79545,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 79559,
+          "endMs": 79677,
+          "role": "narrator"
+        },
+        {
+          "text": "eat",
+          "startMs": 79690,
+          "endMs": 80111,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "The hungry man stared at the food. He longed to go nearer, but he was afraid. The dogs looked strong, and the hall looked like a place where a stranger should not touch what was not his. He folded his hands and tried to think of something besides the smell of bread and meat.",
+      "startChar": 1105,
+      "endChar": 1380,
+      "startMs": 81120,
+      "endMs": 99381,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 81120,
+          "endMs": 81225,
+          "role": "narrator"
+        },
+        {
+          "text": "hungry",
+          "startMs": 81239,
+          "endMs": 81674,
+          "role": "narrator"
+        },
+        {
+          "text": "man",
+          "startMs": 81687,
+          "endMs": 82016,
+          "role": "narrator"
+        },
+        {
+          "text": "stared",
+          "startMs": 82029,
+          "endMs": 82491,
+          "role": "narrator"
+        },
+        {
+          "text": "at",
+          "startMs": 82504,
+          "endMs": 82596,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 82609,
+          "endMs": 82701,
+          "role": "narrator"
+        },
+        {
+          "text": "food",
+          "startMs": 82714,
+          "endMs": 83215,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 84127,
+          "endMs": 84272,
+          "role": "narrator"
+        },
+        {
+          "text": "longed",
+          "startMs": 84285,
+          "endMs": 84548,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 84561,
+          "endMs": 84653,
+          "role": "narrator"
+        },
+        {
+          "text": "go",
+          "startMs": 84666,
+          "endMs": 84850,
+          "role": "narrator"
+        },
+        {
+          "text": "nearer",
+          "startMs": 84864,
+          "endMs": 85325,
+          "role": "narrator"
+        },
+        {
+          "text": "but",
+          "startMs": 85654,
+          "endMs": 85812,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 85825,
+          "endMs": 85931,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 85945,
+          "endMs": 86102,
+          "role": "narrator"
+        },
+        {
+          "text": "afraid",
+          "startMs": 86116,
+          "endMs": 86708,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 87631,
+          "endMs": 87776,
+          "role": "narrator"
+        },
+        {
+          "text": "dogs",
+          "startMs": 87789,
+          "endMs": 88144,
+          "role": "narrator"
+        },
+        {
+          "text": "looked",
+          "startMs": 88157,
+          "endMs": 88420,
+          "role": "narrator"
+        },
+        {
+          "text": "strong",
+          "startMs": 88433,
+          "endMs": 88895,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 89184,
+          "endMs": 89329,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 89342,
+          "endMs": 89422,
+          "role": "narrator"
+        },
+        {
+          "text": "hall",
+          "startMs": 89435,
+          "endMs": 89764,
+          "role": "narrator"
+        },
+        {
+          "text": "looked",
+          "startMs": 89778,
+          "endMs": 90028,
+          "role": "narrator"
+        },
+        {
+          "text": "like",
+          "startMs": 90041,
+          "endMs": 90212,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 90225,
+          "endMs": 90292,
+          "role": "narrator"
+        },
+        {
+          "text": "place",
+          "startMs": 90305,
+          "endMs": 90673,
+          "role": "narrator"
+        },
+        {
+          "text": "where",
+          "startMs": 90686,
+          "endMs": 90831,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 90844,
+          "endMs": 90910,
+          "role": "narrator"
+        },
+        {
+          "text": "stranger",
+          "startMs": 90923,
+          "endMs": 91530,
+          "role": "narrator"
+        },
+        {
+          "text": "should",
+          "startMs": 91543,
+          "endMs": 91779,
+          "role": "narrator"
+        },
+        {
+          "text": "not",
+          "startMs": 91793,
+          "endMs": 92070,
+          "role": "narrator"
+        },
+        {
+          "text": "touch",
+          "startMs": 92083,
+          "endMs": 92399,
+          "role": "narrator"
+        },
+        {
+          "text": "what",
+          "startMs": 92412,
+          "endMs": 92596,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 92609,
+          "endMs": 92780,
+          "role": "narrator"
+        },
+        {
+          "text": "not",
+          "startMs": 92794,
+          "endMs": 93097,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 93110,
+          "endMs": 93558,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 94467,
+          "endMs": 94639,
+          "role": "narrator"
+        },
+        {
+          "text": "folded",
+          "startMs": 94652,
+          "endMs": 95112,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 95126,
+          "endMs": 95297,
+          "role": "narrator"
+        },
+        {
+          "text": "hands",
+          "startMs": 95310,
+          "endMs": 95706,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 95719,
+          "endMs": 95811,
+          "role": "narrator"
+        },
+        {
+          "text": "tried",
+          "startMs": 95824,
+          "endMs": 96153,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 96166,
+          "endMs": 96284,
+          "role": "narrator"
+        },
+        {
+          "text": "think",
+          "startMs": 96298,
+          "endMs": 96562,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 96575,
+          "endMs": 96680,
+          "role": "narrator"
+        },
+        {
+          "text": "something",
+          "startMs": 96693,
+          "endMs": 97141,
+          "role": "narrator"
+        },
+        {
+          "text": "besides",
+          "startMs": 97154,
+          "endMs": 97694,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 97708,
+          "endMs": 97839,
+          "role": "narrator"
+        },
+        {
+          "text": "smell",
+          "startMs": 97852,
+          "endMs": 98248,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 98261,
+          "endMs": 98406,
+          "role": "narrator"
+        },
+        {
+          "text": "bread",
+          "startMs": 98419,
+          "endMs": 98748,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 98761,
+          "endMs": 98893,
+          "role": "narrator"
+        },
+        {
+          "text": "meat",
+          "startMs": 98906,
+          "endMs": 99381,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "One of the dogs looked at him. It was not a fierce look. It was a noticing look, the kind a gentle creature gives when it understands that someone is in trouble. The dog drew back from the gold dish. It did not eat. It lifted its head and signed to the man, as clearly as a dog can sign, that he should come.",
+      "startChar": 1381,
+      "endChar": 1689,
+      "startMs": 100414,
+      "endMs": 122754,
+      "words": [
+        {
+          "text": "One",
+          "startMs": 100414,
+          "endMs": 100638,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 100651,
+          "endMs": 100769,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 100783,
+          "endMs": 100915,
+          "role": "narrator"
+        },
+        {
+          "text": "dogs",
+          "startMs": 100928,
+          "endMs": 101270,
+          "role": "narrator"
+        },
+        {
+          "text": "looked",
+          "startMs": 101284,
+          "endMs": 101599,
+          "role": "narrator"
+        },
+        {
+          "text": "at",
+          "startMs": 101613,
+          "endMs": 101718,
+          "role": "narrator"
+        },
+        {
+          "text": "him",
+          "startMs": 101731,
+          "endMs": 102087,
+          "role": "narrator"
+        },
+        {
+          "text": "It",
+          "startMs": 103012,
+          "endMs": 103183,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 103196,
+          "endMs": 103367,
+          "role": "narrator"
+        },
+        {
+          "text": "not",
+          "startMs": 103380,
+          "endMs": 103643,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 103657,
+          "endMs": 103722,
+          "role": "narrator"
+        },
+        {
+          "text": "fierce",
+          "startMs": 103736,
+          "endMs": 104105,
+          "role": "narrator"
+        },
+        {
+          "text": "look",
+          "startMs": 104118,
+          "endMs": 104526,
+          "role": "narrator"
+        },
+        {
+          "text": "It",
+          "startMs": 105448,
+          "endMs": 105606,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 105619,
+          "endMs": 105764,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 105777,
+          "endMs": 105843,
+          "role": "narrator"
+        },
+        {
+          "text": "noticing",
+          "startMs": 105856,
+          "endMs": 106383,
+          "role": "narrator"
+        },
+        {
+          "text": "look",
+          "startMs": 106396,
+          "endMs": 106739,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 106949,
+          "endMs": 107054,
+          "role": "narrator"
+        },
+        {
+          "text": "kind",
+          "startMs": 107068,
+          "endMs": 107371,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 107384,
+          "endMs": 107450,
+          "role": "narrator"
+        },
+        {
+          "text": "gentle",
+          "startMs": 107463,
+          "endMs": 107911,
+          "role": "narrator"
+        },
+        {
+          "text": "creature",
+          "startMs": 107924,
+          "endMs": 108306,
+          "role": "narrator"
+        },
+        {
+          "text": "gives",
+          "startMs": 108320,
+          "endMs": 108675,
+          "role": "narrator"
+        },
+        {
+          "text": "when",
+          "startMs": 108688,
+          "endMs": 108833,
+          "role": "narrator"
+        },
+        {
+          "text": "it",
+          "startMs": 108846,
+          "endMs": 108951,
+          "role": "narrator"
+        },
+        {
+          "text": "understands",
+          "startMs": 108964,
+          "endMs": 109663,
+          "role": "narrator"
+        },
+        {
+          "text": "that",
+          "startMs": 109676,
+          "endMs": 109847,
+          "role": "narrator"
+        },
+        {
+          "text": "someone",
+          "startMs": 109860,
+          "endMs": 110281,
+          "role": "narrator"
+        },
+        {
+          "text": "is",
+          "startMs": 110294,
+          "endMs": 110427,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 110440,
+          "endMs": 110585,
+          "role": "narrator"
+        },
+        {
+          "text": "trouble",
+          "startMs": 110598,
+          "endMs": 111164,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 112086,
+          "endMs": 112230,
+          "role": "narrator"
+        },
+        {
+          "text": "dog",
+          "startMs": 112244,
+          "endMs": 112521,
+          "role": "narrator"
+        },
+        {
+          "text": "drew",
+          "startMs": 112534,
+          "endMs": 112784,
+          "role": "narrator"
+        },
+        {
+          "text": "back",
+          "startMs": 112797,
+          "endMs": 113100,
+          "role": "narrator"
+        },
+        {
+          "text": "from",
+          "startMs": 113113,
+          "endMs": 113284,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 113297,
+          "endMs": 113389,
+          "role": "narrator"
+        },
+        {
+          "text": "gold",
+          "startMs": 113402,
+          "endMs": 113798,
+          "role": "narrator"
+        },
+        {
+          "text": "dish",
+          "startMs": 113811,
+          "endMs": 114298,
+          "role": "narrator"
+        },
+        {
+          "text": "It",
+          "startMs": 115220,
+          "endMs": 115431,
+          "role": "narrator"
+        },
+        {
+          "text": "did",
+          "startMs": 115444,
+          "endMs": 115628,
+          "role": "narrator"
+        },
+        {
+          "text": "not",
+          "startMs": 115641,
+          "endMs": 115919,
+          "role": "narrator"
+        },
+        {
+          "text": "eat",
+          "startMs": 115932,
+          "endMs": 116313,
+          "role": "narrator"
+        },
+        {
+          "text": "It",
+          "startMs": 117222,
+          "endMs": 117393,
+          "role": "narrator"
+        },
+        {
+          "text": "lifted",
+          "startMs": 117406,
+          "endMs": 117814,
+          "role": "narrator"
+        },
+        {
+          "text": "its",
+          "startMs": 117829,
+          "endMs": 118000,
+          "role": "narrator"
+        },
+        {
+          "text": "head",
+          "startMs": 118013,
+          "endMs": 118289,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 118302,
+          "endMs": 118407,
+          "role": "narrator"
+        },
+        {
+          "text": "signed",
+          "startMs": 118421,
+          "endMs": 118789,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 118802,
+          "endMs": 118895,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 118908,
+          "endMs": 119014,
+          "role": "narrator"
+        },
+        {
+          "text": "man",
+          "startMs": 119027,
+          "endMs": 119435,
+          "role": "narrator"
+        },
+        {
+          "text": "as",
+          "startMs": 119685,
+          "endMs": 119843,
+          "role": "narrator"
+        },
+        {
+          "text": "clearly",
+          "startMs": 119856,
+          "endMs": 120330,
+          "role": "narrator"
+        },
+        {
+          "text": "as",
+          "startMs": 120344,
+          "endMs": 120502,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 120515,
+          "endMs": 120594,
+          "role": "narrator"
+        },
+        {
+          "text": "dog",
+          "startMs": 120607,
+          "endMs": 120896,
+          "role": "narrator"
+        },
+        {
+          "text": "can",
+          "startMs": 120909,
+          "endMs": 121095,
+          "role": "narrator"
+        },
+        {
+          "text": "sign",
+          "startMs": 121108,
+          "endMs": 121568,
+          "role": "narrator"
+        },
+        {
+          "text": "that",
+          "startMs": 121805,
+          "endMs": 121963,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 121976,
+          "endMs": 122109,
+          "role": "narrator"
+        },
+        {
+          "text": "should",
+          "startMs": 122122,
+          "endMs": 122346,
+          "role": "narrator"
+        },
+        {
+          "text": "come",
+          "startMs": 122359,
+          "endMs": 122754,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "The man hesitated. The dog waited. At last the man crept forward, knelt, and ate. He ate slowly at first, then with the relief of someone who has been empty for too long. The dog sat beside the dish and watched, calm and patient, as if sharing were the most natural thing in the world.",
+      "startChar": 1690,
+      "endChar": 1975,
+      "startMs": 123764,
+      "endMs": 144854,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 123764,
+          "endMs": 123909,
+          "role": "narrator"
+        },
+        {
+          "text": "man",
+          "startMs": 123922,
+          "endMs": 124226,
+          "role": "narrator"
+        },
+        {
+          "text": "hesitated",
+          "startMs": 124239,
+          "endMs": 125081,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 125992,
+          "endMs": 126150,
+          "role": "narrator"
+        },
+        {
+          "text": "dog",
+          "startMs": 126164,
+          "endMs": 126454,
+          "role": "narrator"
+        },
+        {
+          "text": "waited",
+          "startMs": 126467,
+          "endMs": 127059,
+          "role": "narrator"
+        },
+        {
+          "text": "At",
+          "startMs": 127968,
+          "endMs": 128152,
+          "role": "narrator"
+        },
+        {
+          "text": "last",
+          "startMs": 128166,
+          "endMs": 128574,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 128588,
+          "endMs": 128693,
+          "role": "narrator"
+        },
+        {
+          "text": "man",
+          "startMs": 128706,
+          "endMs": 129022,
+          "role": "narrator"
+        },
+        {
+          "text": "crept",
+          "startMs": 129035,
+          "endMs": 129404,
+          "role": "narrator"
+        },
+        {
+          "text": "forward",
+          "startMs": 129418,
+          "endMs": 129931,
+          "role": "narrator"
+        },
+        {
+          "text": "knelt",
+          "startMs": 130128,
+          "endMs": 130563,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 130734,
+          "endMs": 130905,
+          "role": "narrator"
+        },
+        {
+          "text": "ate",
+          "startMs": 130919,
+          "endMs": 131393,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 132315,
+          "endMs": 132526,
+          "role": "narrator"
+        },
+        {
+          "text": "ate",
+          "startMs": 132539,
+          "endMs": 132749,
+          "role": "narrator"
+        },
+        {
+          "text": "slowly",
+          "startMs": 132763,
+          "endMs": 133224,
+          "role": "narrator"
+        },
+        {
+          "text": "at",
+          "startMs": 133237,
+          "endMs": 133343,
+          "role": "narrator"
+        },
+        {
+          "text": "first",
+          "startMs": 133356,
+          "endMs": 133935,
+          "role": "narrator"
+        },
+        {
+          "text": "then",
+          "startMs": 134132,
+          "endMs": 134344,
+          "role": "narrator"
+        },
+        {
+          "text": "with",
+          "startMs": 134357,
+          "endMs": 134488,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 134501,
+          "endMs": 134607,
+          "role": "narrator"
+        },
+        {
+          "text": "relief",
+          "startMs": 134620,
+          "endMs": 135001,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 135015,
+          "endMs": 135120,
+          "role": "narrator"
+        },
+        {
+          "text": "someone",
+          "startMs": 135133,
+          "endMs": 135529,
+          "role": "narrator"
+        },
+        {
+          "text": "who",
+          "startMs": 135542,
+          "endMs": 135687,
+          "role": "narrator"
+        },
+        {
+          "text": "has",
+          "startMs": 135700,
+          "endMs": 135845,
+          "role": "narrator"
+        },
+        {
+          "text": "been",
+          "startMs": 135858,
+          "endMs": 136029,
+          "role": "narrator"
+        },
+        {
+          "text": "empty",
+          "startMs": 136042,
+          "endMs": 136438,
+          "role": "narrator"
+        },
+        {
+          "text": "for",
+          "startMs": 136451,
+          "endMs": 136582,
+          "role": "narrator"
+        },
+        {
+          "text": "too",
+          "startMs": 136596,
+          "endMs": 136872,
+          "role": "narrator"
+        },
+        {
+          "text": "long",
+          "startMs": 136885,
+          "endMs": 137320,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 138228,
+          "endMs": 138374,
+          "role": "narrator"
+        },
+        {
+          "text": "dog",
+          "startMs": 138387,
+          "endMs": 138650,
+          "role": "narrator"
+        },
+        {
+          "text": "sat",
+          "startMs": 138663,
+          "endMs": 138966,
+          "role": "narrator"
+        },
+        {
+          "text": "beside",
+          "startMs": 138979,
+          "endMs": 139414,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 139428,
+          "endMs": 139533,
+          "role": "narrator"
+        },
+        {
+          "text": "dish",
+          "startMs": 139546,
+          "endMs": 139835,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 139849,
+          "endMs": 139954,
+          "role": "narrator"
+        },
+        {
+          "text": "watched",
+          "startMs": 139967,
+          "endMs": 140442,
+          "role": "narrator"
+        },
+        {
+          "text": "calm",
+          "startMs": 140613,
+          "endMs": 140942,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 140955,
+          "endMs": 141060,
+          "role": "narrator"
+        },
+        {
+          "text": "patient",
+          "startMs": 141073,
+          "endMs": 141680,
+          "role": "narrator"
+        },
+        {
+          "text": "as",
+          "startMs": 141877,
+          "endMs": 142022,
+          "role": "narrator"
+        },
+        {
+          "text": "if",
+          "startMs": 142035,
+          "endMs": 142153,
+          "role": "narrator"
+        },
+        {
+          "text": "sharing",
+          "startMs": 142166,
+          "endMs": 142654,
+          "role": "narrator"
+        },
+        {
+          "text": "were",
+          "startMs": 142667,
+          "endMs": 142812,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 142825,
+          "endMs": 142944,
+          "role": "narrator"
+        },
+        {
+          "text": "most",
+          "startMs": 142957,
+          "endMs": 143313,
+          "role": "narrator"
+        },
+        {
+          "text": "natural",
+          "startMs": 143326,
+          "endMs": 143774,
+          "role": "narrator"
+        },
+        {
+          "text": "thing",
+          "startMs": 143787,
+          "endMs": 144103,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 144116,
+          "endMs": 144208,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 144221,
+          "endMs": 144288,
+          "role": "narrator"
+        },
+        {
+          "text": "world",
+          "startMs": 144301,
+          "endMs": 144854,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "When the man had eaten enough, he began to draw back. The dog signed to him again. This time the meaning was different. The dog wanted him to take the dish and the food that remained. To make the meaning plain, the dog pushed the gold dish towards him with its fore-paw. The dish slid across the floor with a soft scrape and stopped at the man’s knees.",
+      "startChar": 1976,
+      "endChar": 2328,
+      "startMs": 145890,
+      "endMs": 169848,
+      "words": [
+        {
+          "text": "When",
+          "startMs": 145890,
+          "endMs": 146114,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 146127,
+          "endMs": 146219,
+          "role": "narrator"
+        },
+        {
+          "text": "man",
+          "startMs": 146232,
+          "endMs": 146562,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 146575,
+          "endMs": 146733,
+          "role": "narrator"
+        },
+        {
+          "text": "eaten",
+          "startMs": 146746,
+          "endMs": 147075,
+          "role": "narrator"
+        },
+        {
+          "text": "enough",
+          "startMs": 147089,
+          "endMs": 147563,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 147761,
+          "endMs": 147879,
+          "role": "narrator"
+        },
+        {
+          "text": "began",
+          "startMs": 147892,
+          "endMs": 148247,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 148261,
+          "endMs": 148392,
+          "role": "narrator"
+        },
+        {
+          "text": "draw",
+          "startMs": 148405,
+          "endMs": 148709,
+          "role": "narrator"
+        },
+        {
+          "text": "back",
+          "startMs": 148722,
+          "endMs": 149248,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 150173,
+          "endMs": 150331,
+          "role": "narrator"
+        },
+        {
+          "text": "dog",
+          "startMs": 150344,
+          "endMs": 150620,
+          "role": "narrator"
+        },
+        {
+          "text": "signed",
+          "startMs": 150634,
+          "endMs": 151016,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 151029,
+          "endMs": 151121,
+          "role": "narrator"
+        },
+        {
+          "text": "him",
+          "startMs": 151135,
+          "endMs": 151293,
+          "role": "narrator"
+        },
+        {
+          "text": "again",
+          "startMs": 151306,
+          "endMs": 151806,
+          "role": "narrator"
+        },
+        {
+          "text": "This",
+          "startMs": 152715,
+          "endMs": 152978,
+          "role": "narrator"
+        },
+        {
+          "text": "time",
+          "startMs": 152991,
+          "endMs": 153347,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 153360,
+          "endMs": 153479,
+          "role": "narrator"
+        },
+        {
+          "text": "meaning",
+          "startMs": 153492,
+          "endMs": 153900,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 153913,
+          "endMs": 154084,
+          "role": "narrator"
+        },
+        {
+          "text": "different",
+          "startMs": 154097,
+          "endMs": 154743,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 155652,
+          "endMs": 155797,
+          "role": "narrator"
+        },
+        {
+          "text": "dog",
+          "startMs": 155810,
+          "endMs": 156112,
+          "role": "narrator"
+        },
+        {
+          "text": "wanted",
+          "startMs": 156125,
+          "endMs": 156481,
+          "role": "narrator"
+        },
+        {
+          "text": "him",
+          "startMs": 156494,
+          "endMs": 156653,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 156666,
+          "endMs": 156771,
+          "role": "narrator"
+        },
+        {
+          "text": "take",
+          "startMs": 156784,
+          "endMs": 157061,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 157074,
+          "endMs": 157179,
+          "role": "narrator"
+        },
+        {
+          "text": "dish",
+          "startMs": 157192,
+          "endMs": 157521,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 157534,
+          "endMs": 157613,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 157626,
+          "endMs": 157733,
+          "role": "narrator"
+        },
+        {
+          "text": "food",
+          "startMs": 157746,
+          "endMs": 158101,
+          "role": "narrator"
+        },
+        {
+          "text": "that",
+          "startMs": 158114,
+          "endMs": 158246,
+          "role": "narrator"
+        },
+        {
+          "text": "remained",
+          "startMs": 158259,
+          "endMs": 158918,
+          "role": "narrator"
+        },
+        {
+          "text": "To",
+          "startMs": 159826,
+          "endMs": 159971,
+          "role": "narrator"
+        },
+        {
+          "text": "make",
+          "startMs": 159985,
+          "endMs": 160222,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 160235,
+          "endMs": 160340,
+          "role": "narrator"
+        },
+        {
+          "text": "meaning",
+          "startMs": 160353,
+          "endMs": 160748,
+          "role": "narrator"
+        },
+        {
+          "text": "plain",
+          "startMs": 160761,
+          "endMs": 161209,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 161433,
+          "endMs": 161565,
+          "role": "narrator"
+        },
+        {
+          "text": "dog",
+          "startMs": 161578,
+          "endMs": 161854,
+          "role": "narrator"
+        },
+        {
+          "text": "pushed",
+          "startMs": 161867,
+          "endMs": 162144,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 162157,
+          "endMs": 162263,
+          "role": "narrator"
+        },
+        {
+          "text": "gold",
+          "startMs": 162276,
+          "endMs": 162658,
+          "role": "narrator"
+        },
+        {
+          "text": "dish",
+          "startMs": 162671,
+          "endMs": 162960,
+          "role": "narrator"
+        },
+        {
+          "text": "towards",
+          "startMs": 162974,
+          "endMs": 163422,
+          "role": "narrator"
+        },
+        {
+          "text": "him",
+          "startMs": 163435,
+          "endMs": 163580,
+          "role": "narrator"
+        },
+        {
+          "text": "with",
+          "startMs": 163593,
+          "endMs": 163738,
+          "role": "narrator"
+        },
+        {
+          "text": "its",
+          "startMs": 163751,
+          "endMs": 163935,
+          "role": "narrator"
+        },
+        {
+          "text": "fore-paw",
+          "startMs": 163948,
+          "endMs": 164594,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 165502,
+          "endMs": 165633,
+          "role": "narrator"
+        },
+        {
+          "text": "dish",
+          "startMs": 165647,
+          "endMs": 165911,
+          "role": "narrator"
+        },
+        {
+          "text": "slid",
+          "startMs": 165924,
+          "endMs": 166187,
+          "role": "narrator"
+        },
+        {
+          "text": "across",
+          "startMs": 166200,
+          "endMs": 166542,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 166556,
+          "endMs": 166674,
+          "role": "narrator"
+        },
+        {
+          "text": "floor",
+          "startMs": 166687,
+          "endMs": 167043,
+          "role": "narrator"
+        },
+        {
+          "text": "with",
+          "startMs": 167057,
+          "endMs": 167228,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 167241,
+          "endMs": 167320,
+          "role": "narrator"
+        },
+        {
+          "text": "soft",
+          "startMs": 167333,
+          "endMs": 167675,
+          "role": "narrator"
+        },
+        {
+          "text": "scrape",
+          "startMs": 167688,
+          "endMs": 168150,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 168163,
+          "endMs": 168268,
+          "role": "narrator"
+        },
+        {
+          "text": "stopped",
+          "startMs": 168281,
+          "endMs": 168689,
+          "role": "narrator"
+        },
+        {
+          "text": "at",
+          "startMs": 168702,
+          "endMs": 168781,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 168794,
+          "endMs": 168886,
+          "role": "narrator"
+        },
+        {
+          "text": "man’s",
+          "startMs": 168900,
+          "endMs": 169295,
+          "role": "narrator"
+        },
+        {
+          "text": "knees",
+          "startMs": 169309,
+          "endMs": 169848,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "The man looked at the dog. The dog looked at the man. No servant came. No one shouted. The other dogs went on with their own meals, as if this gift had been agreed among them.",
+      "startChar": 2329,
+      "endChar": 2504,
+      "startMs": 170872,
+      "endMs": 184751,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 170872,
+          "endMs": 171017,
+          "role": "narrator"
+        },
+        {
+          "text": "man",
+          "startMs": 171030,
+          "endMs": 171373,
+          "role": "narrator"
+        },
+        {
+          "text": "looked",
+          "startMs": 171386,
+          "endMs": 171728,
+          "role": "narrator"
+        },
+        {
+          "text": "at",
+          "startMs": 171742,
+          "endMs": 171821,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 171835,
+          "endMs": 171940,
+          "role": "narrator"
+        },
+        {
+          "text": "dog",
+          "startMs": 171953,
+          "endMs": 172387,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 173300,
+          "endMs": 173458,
+          "role": "narrator"
+        },
+        {
+          "text": "dog",
+          "startMs": 173471,
+          "endMs": 173747,
+          "role": "narrator"
+        },
+        {
+          "text": "looked",
+          "startMs": 173760,
+          "endMs": 174077,
+          "role": "narrator"
+        },
+        {
+          "text": "at",
+          "startMs": 174090,
+          "endMs": 174169,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 174182,
+          "endMs": 174275,
+          "role": "narrator"
+        },
+        {
+          "text": "man",
+          "startMs": 174288,
+          "endMs": 174775,
+          "role": "narrator"
+        },
+        {
+          "text": "No",
+          "startMs": 175684,
+          "endMs": 175988,
+          "role": "narrator"
+        },
+        {
+          "text": "servant",
+          "startMs": 176001,
+          "endMs": 176527,
+          "role": "narrator"
+        },
+        {
+          "text": "came",
+          "startMs": 176542,
+          "endMs": 176989,
+          "role": "narrator"
+        },
+        {
+          "text": "No",
+          "startMs": 177899,
+          "endMs": 178162,
+          "role": "narrator"
+        },
+        {
+          "text": "one",
+          "startMs": 178175,
+          "endMs": 178478,
+          "role": "narrator"
+        },
+        {
+          "text": "shouted",
+          "startMs": 178491,
+          "endMs": 179097,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 180007,
+          "endMs": 180152,
+          "role": "narrator"
+        },
+        {
+          "text": "other",
+          "startMs": 180165,
+          "endMs": 180402,
+          "role": "narrator"
+        },
+        {
+          "text": "dogs",
+          "startMs": 180415,
+          "endMs": 180784,
+          "role": "narrator"
+        },
+        {
+          "text": "went",
+          "startMs": 180798,
+          "endMs": 181087,
+          "role": "narrator"
+        },
+        {
+          "text": "on",
+          "startMs": 181100,
+          "endMs": 181232,
+          "role": "narrator"
+        },
+        {
+          "text": "with",
+          "startMs": 181245,
+          "endMs": 181391,
+          "role": "narrator"
+        },
+        {
+          "text": "their",
+          "startMs": 181404,
+          "endMs": 181535,
+          "role": "narrator"
+        },
+        {
+          "text": "own",
+          "startMs": 181549,
+          "endMs": 181799,
+          "role": "narrator"
+        },
+        {
+          "text": "meals",
+          "startMs": 181812,
+          "endMs": 182326,
+          "role": "narrator"
+        },
+        {
+          "text": "as",
+          "startMs": 182523,
+          "endMs": 182682,
+          "role": "narrator"
+        },
+        {
+          "text": "if",
+          "startMs": 182695,
+          "endMs": 182853,
+          "role": "narrator"
+        },
+        {
+          "text": "this",
+          "startMs": 182866,
+          "endMs": 183064,
+          "role": "narrator"
+        },
+        {
+          "text": "gift",
+          "startMs": 183077,
+          "endMs": 183420,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 183433,
+          "endMs": 183565,
+          "role": "narrator"
+        },
+        {
+          "text": "been",
+          "startMs": 183578,
+          "endMs": 183723,
+          "role": "narrator"
+        },
+        {
+          "text": "agreed",
+          "startMs": 183736,
+          "endMs": 184118,
+          "role": "narrator"
+        },
+        {
+          "text": "among",
+          "startMs": 184132,
+          "endMs": 184434,
+          "role": "narrator"
+        },
+        {
+          "text": "them",
+          "startMs": 184447,
+          "endMs": 184751,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "The man took the dish. He left the house quietly, and no one followed him. Outside, the city went on with its carts and calls. He sat on a step and ate the remaining food, slowly, because a full stomach after long hunger should not be rushed. Then he wrapped the gold dish in his cloak and walked to another town. There he sold it, bought a small stock of goods, and returned to his own place. He traded, paid his debts, and slowly built a better life. The hunger left him. The worry loosened. He did not forget the dog.",
+      "startChar": 2505,
+      "endChar": 3025,
+      "startMs": 185774,
+      "endMs": 225536,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 185774,
+          "endMs": 185906,
+          "role": "narrator"
+        },
+        {
+          "text": "man",
+          "startMs": 185919,
+          "endMs": 186261,
+          "role": "narrator"
+        },
+        {
+          "text": "took",
+          "startMs": 186274,
+          "endMs": 186524,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 186537,
+          "endMs": 186644,
+          "role": "narrator"
+        },
+        {
+          "text": "dish",
+          "startMs": 186657,
+          "endMs": 187130,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 188041,
+          "endMs": 188186,
+          "role": "narrator"
+        },
+        {
+          "text": "left",
+          "startMs": 188199,
+          "endMs": 188476,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 188489,
+          "endMs": 188568,
+          "role": "narrator"
+        },
+        {
+          "text": "house",
+          "startMs": 188581,
+          "endMs": 188910,
+          "role": "narrator"
+        },
+        {
+          "text": "quietly",
+          "startMs": 188924,
+          "endMs": 189568,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 189871,
+          "endMs": 190042,
+          "role": "narrator"
+        },
+        {
+          "text": "no",
+          "startMs": 190055,
+          "endMs": 190306,
+          "role": "narrator"
+        },
+        {
+          "text": "one",
+          "startMs": 190319,
+          "endMs": 190648,
+          "role": "narrator"
+        },
+        {
+          "text": "followed",
+          "startMs": 190661,
+          "endMs": 191043,
+          "role": "narrator"
+        },
+        {
+          "text": "him",
+          "startMs": 191056,
+          "endMs": 191411,
+          "role": "narrator"
+        },
+        {
+          "text": "Outside",
+          "startMs": 192333,
+          "endMs": 192912,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 193110,
+          "endMs": 193215,
+          "role": "narrator"
+        },
+        {
+          "text": "city",
+          "startMs": 193228,
+          "endMs": 193570,
+          "role": "narrator"
+        },
+        {
+          "text": "went",
+          "startMs": 193583,
+          "endMs": 193860,
+          "role": "narrator"
+        },
+        {
+          "text": "on",
+          "startMs": 193873,
+          "endMs": 194004,
+          "role": "narrator"
+        },
+        {
+          "text": "with",
+          "startMs": 194019,
+          "endMs": 194163,
+          "role": "narrator"
+        },
+        {
+          "text": "its",
+          "startMs": 194177,
+          "endMs": 194321,
+          "role": "narrator"
+        },
+        {
+          "text": "carts",
+          "startMs": 194334,
+          "endMs": 194742,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 194755,
+          "endMs": 194861,
+          "role": "narrator"
+        },
+        {
+          "text": "calls",
+          "startMs": 194874,
+          "endMs": 195479,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 196401,
+          "endMs": 196546,
+          "role": "narrator"
+        },
+        {
+          "text": "sat",
+          "startMs": 196559,
+          "endMs": 196849,
+          "role": "narrator"
+        },
+        {
+          "text": "on",
+          "startMs": 196862,
+          "endMs": 196967,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 196980,
+          "endMs": 197033,
+          "role": "narrator"
+        },
+        {
+          "text": "step",
+          "startMs": 197046,
+          "endMs": 197388,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 197401,
+          "endMs": 197559,
+          "role": "narrator"
+        },
+        {
+          "text": "ate",
+          "startMs": 197572,
+          "endMs": 197797,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 197810,
+          "endMs": 197902,
+          "role": "narrator"
+        },
+        {
+          "text": "remaining",
+          "startMs": 197915,
+          "endMs": 198442,
+          "role": "narrator"
+        },
+        {
+          "text": "food",
+          "startMs": 198455,
+          "endMs": 198876,
+          "role": "narrator"
+        },
+        {
+          "text": "slowly",
+          "startMs": 199126,
+          "endMs": 199732,
+          "role": "narrator"
+        },
+        {
+          "text": "because",
+          "startMs": 200022,
+          "endMs": 200324,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 200337,
+          "endMs": 200416,
+          "role": "narrator"
+        },
+        {
+          "text": "full",
+          "startMs": 200430,
+          "endMs": 200745,
+          "role": "narrator"
+        },
+        {
+          "text": "stomach",
+          "startMs": 200758,
+          "endMs": 201285,
+          "role": "narrator"
+        },
+        {
+          "text": "after",
+          "startMs": 201298,
+          "endMs": 201602,
+          "role": "narrator"
+        },
+        {
+          "text": "long",
+          "startMs": 201615,
+          "endMs": 201865,
+          "role": "narrator"
+        },
+        {
+          "text": "hunger",
+          "startMs": 201878,
+          "endMs": 202220,
+          "role": "narrator"
+        },
+        {
+          "text": "should",
+          "startMs": 202233,
+          "endMs": 202470,
+          "role": "narrator"
+        },
+        {
+          "text": "not",
+          "startMs": 202483,
+          "endMs": 202812,
+          "role": "narrator"
+        },
+        {
+          "text": "be",
+          "startMs": 202825,
+          "endMs": 202944,
+          "role": "narrator"
+        },
+        {
+          "text": "rushed",
+          "startMs": 202957,
+          "endMs": 203497,
+          "role": "narrator"
+        },
+        {
+          "text": "Then",
+          "startMs": 204418,
+          "endMs": 204603,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 204616,
+          "endMs": 204747,
+          "role": "narrator"
+        },
+        {
+          "text": "wrapped",
+          "startMs": 204760,
+          "endMs": 205063,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 205076,
+          "endMs": 205183,
+          "role": "narrator"
+        },
+        {
+          "text": "gold",
+          "startMs": 205196,
+          "endMs": 205564,
+          "role": "narrator"
+        },
+        {
+          "text": "dish",
+          "startMs": 205577,
+          "endMs": 205827,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 205840,
+          "endMs": 205933,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 205946,
+          "endMs": 206090,
+          "role": "narrator"
+        },
+        {
+          "text": "cloak",
+          "startMs": 206104,
+          "endMs": 206525,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 206538,
+          "endMs": 206656,
+          "role": "narrator"
+        },
+        {
+          "text": "walked",
+          "startMs": 206669,
+          "endMs": 207065,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 207078,
+          "endMs": 207223,
+          "role": "narrator"
+        },
+        {
+          "text": "another",
+          "startMs": 207236,
+          "endMs": 207605,
+          "role": "narrator"
+        },
+        {
+          "text": "town",
+          "startMs": 207618,
+          "endMs": 208131,
+          "role": "narrator"
+        },
+        {
+          "text": "There",
+          "startMs": 209040,
+          "endMs": 209185,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 209198,
+          "endMs": 209356,
+          "role": "narrator"
+        },
+        {
+          "text": "sold",
+          "startMs": 209369,
+          "endMs": 209724,
+          "role": "narrator"
+        },
+        {
+          "text": "it",
+          "startMs": 209737,
+          "endMs": 209974,
+          "role": "narrator"
+        },
+        {
+          "text": "bought",
+          "startMs": 210303,
+          "endMs": 210540,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 210553,
+          "endMs": 210632,
+          "role": "narrator"
+        },
+        {
+          "text": "small",
+          "startMs": 210645,
+          "endMs": 211028,
+          "role": "narrator"
+        },
+        {
+          "text": "stock",
+          "startMs": 211041,
+          "endMs": 211304,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 211317,
+          "endMs": 211449,
+          "role": "narrator"
+        },
+        {
+          "text": "goods",
+          "startMs": 211462,
+          "endMs": 211870,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 212080,
+          "endMs": 212199,
+          "role": "narrator"
+        },
+        {
+          "text": "returned",
+          "startMs": 212212,
+          "endMs": 212726,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 212739,
+          "endMs": 212831,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 212844,
+          "endMs": 212989,
+          "role": "narrator"
+        },
+        {
+          "text": "own",
+          "startMs": 213002,
+          "endMs": 213213,
+          "role": "narrator"
+        },
+        {
+          "text": "place",
+          "startMs": 213226,
+          "endMs": 213831,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 214740,
+          "endMs": 214898,
+          "role": "narrator"
+        },
+        {
+          "text": "traded",
+          "startMs": 214911,
+          "endMs": 215503,
+          "role": "narrator"
+        },
+        {
+          "text": "paid",
+          "startMs": 215727,
+          "endMs": 215964,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 215977,
+          "endMs": 216161,
+          "role": "narrator"
+        },
+        {
+          "text": "debts",
+          "startMs": 216174,
+          "endMs": 216636,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 216820,
+          "endMs": 216952,
+          "role": "narrator"
+        },
+        {
+          "text": "slowly",
+          "startMs": 216965,
+          "endMs": 217465,
+          "role": "narrator"
+        },
+        {
+          "text": "built",
+          "startMs": 217478,
+          "endMs": 217767,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 217781,
+          "endMs": 217873,
+          "role": "narrator"
+        },
+        {
+          "text": "better",
+          "startMs": 217886,
+          "endMs": 218203,
+          "role": "narrator"
+        },
+        {
+          "text": "life",
+          "startMs": 218216,
+          "endMs": 218755,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 219663,
+          "endMs": 219768,
+          "role": "narrator"
+        },
+        {
+          "text": "hunger",
+          "startMs": 219782,
+          "endMs": 220164,
+          "role": "narrator"
+        },
+        {
+          "text": "left",
+          "startMs": 220177,
+          "endMs": 220493,
+          "role": "narrator"
+        },
+        {
+          "text": "him",
+          "startMs": 220506,
+          "endMs": 220875,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 221796,
+          "endMs": 221942,
+          "role": "narrator"
+        },
+        {
+          "text": "worry",
+          "startMs": 221955,
+          "endMs": 222336,
+          "role": "narrator"
+        },
+        {
+          "text": "loosened",
+          "startMs": 222349,
+          "endMs": 223020,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 223929,
+          "endMs": 224087,
+          "role": "narrator"
+        },
+        {
+          "text": "did",
+          "startMs": 224100,
+          "endMs": 224285,
+          "role": "narrator"
+        },
+        {
+          "text": "not",
+          "startMs": 224298,
+          "endMs": 224574,
+          "role": "narrator"
+        },
+        {
+          "text": "forget",
+          "startMs": 224587,
+          "endMs": 224969,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 224982,
+          "endMs": 225087,
+          "role": "narrator"
+        },
+        {
+          "text": "dog",
+          "startMs": 225100,
+          "endMs": 225536,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "At night he sometimes dreamed of the gold dish sliding across the floor. In the dream the dog’s eyes were calm, and the hall was quiet, and help arrived without a speech. He would wake and look at his own table, glad of bread, and he would whisper thanks to a creature he might never see again.",
+      "startChar": 3026,
+      "endChar": 3320,
+      "startMs": 226548,
+      "endMs": 245059,
+      "words": [
+        {
+          "text": "At",
+          "startMs": 226548,
+          "endMs": 226732,
+          "role": "narrator"
+        },
+        {
+          "text": "night",
+          "startMs": 226746,
+          "endMs": 227036,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 227049,
+          "endMs": 227168,
+          "role": "narrator"
+        },
+        {
+          "text": "sometimes",
+          "startMs": 227181,
+          "endMs": 227746,
+          "role": "narrator"
+        },
+        {
+          "text": "dreamed",
+          "startMs": 227760,
+          "endMs": 228142,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 228155,
+          "endMs": 228274,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 228287,
+          "endMs": 228392,
+          "role": "narrator"
+        },
+        {
+          "text": "gold",
+          "startMs": 228405,
+          "endMs": 228788,
+          "role": "narrator"
+        },
+        {
+          "text": "dish",
+          "startMs": 228801,
+          "endMs": 229064,
+          "role": "narrator"
+        },
+        {
+          "text": "sliding",
+          "startMs": 229077,
+          "endMs": 229657,
+          "role": "narrator"
+        },
+        {
+          "text": "across",
+          "startMs": 229671,
+          "endMs": 230013,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 230026,
+          "endMs": 230131,
+          "role": "narrator"
+        },
+        {
+          "text": "floor",
+          "startMs": 230144,
+          "endMs": 230619,
+          "role": "narrator"
+        },
+        {
+          "text": "In",
+          "startMs": 231530,
+          "endMs": 231688,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 231702,
+          "endMs": 231807,
+          "role": "narrator"
+        },
+        {
+          "text": "dream",
+          "startMs": 231820,
+          "endMs": 232175,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 232188,
+          "endMs": 232321,
+          "role": "narrator"
+        },
+        {
+          "text": "dog’s",
+          "startMs": 232334,
+          "endMs": 232689,
+          "role": "narrator"
+        },
+        {
+          "text": "eyes",
+          "startMs": 232703,
+          "endMs": 232953,
+          "role": "narrator"
+        },
+        {
+          "text": "were",
+          "startMs": 232966,
+          "endMs": 233058,
+          "role": "narrator"
+        },
+        {
+          "text": "calm",
+          "startMs": 233071,
+          "endMs": 233559,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 233848,
+          "endMs": 233954,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 233967,
+          "endMs": 234060,
+          "role": "narrator"
+        },
+        {
+          "text": "hall",
+          "startMs": 234073,
+          "endMs": 234362,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 234376,
+          "endMs": 234533,
+          "role": "narrator"
+        },
+        {
+          "text": "quiet",
+          "startMs": 234547,
+          "endMs": 235127,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 235363,
+          "endMs": 235469,
+          "role": "narrator"
+        },
+        {
+          "text": "help",
+          "startMs": 235482,
+          "endMs": 235758,
+          "role": "narrator"
+        },
+        {
+          "text": "arrived",
+          "startMs": 235772,
+          "endMs": 236246,
+          "role": "narrator"
+        },
+        {
+          "text": "without",
+          "startMs": 236259,
+          "endMs": 236668,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 236681,
+          "endMs": 236734,
+          "role": "narrator"
+        },
+        {
+          "text": "speech",
+          "startMs": 236747,
+          "endMs": 237365,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 238274,
+          "endMs": 238432,
+          "role": "narrator"
+        },
+        {
+          "text": "would",
+          "startMs": 238446,
+          "endMs": 238604,
+          "role": "narrator"
+        },
+        {
+          "text": "wake",
+          "startMs": 238617,
+          "endMs": 238907,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 238920,
+          "endMs": 239012,
+          "role": "narrator"
+        },
+        {
+          "text": "look",
+          "startMs": 239025,
+          "endMs": 239223,
+          "role": "narrator"
+        },
+        {
+          "text": "at",
+          "startMs": 239236,
+          "endMs": 239329,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 239342,
+          "endMs": 239487,
+          "role": "narrator"
+        },
+        {
+          "text": "own",
+          "startMs": 239500,
+          "endMs": 239697,
+          "role": "narrator"
+        },
+        {
+          "text": "table",
+          "startMs": 239711,
+          "endMs": 240238,
+          "role": "narrator"
+        },
+        {
+          "text": "glad",
+          "startMs": 240488,
+          "endMs": 240777,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 240790,
+          "endMs": 240935,
+          "role": "narrator"
+        },
+        {
+          "text": "bread",
+          "startMs": 240948,
+          "endMs": 241331,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 241607,
+          "endMs": 241726,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 241739,
+          "endMs": 241870,
+          "role": "narrator"
+        },
+        {
+          "text": "would",
+          "startMs": 241884,
+          "endMs": 242029,
+          "role": "narrator"
+        },
+        {
+          "text": "whisper",
+          "startMs": 242042,
+          "endMs": 242411,
+          "role": "narrator"
+        },
+        {
+          "text": "thanks",
+          "startMs": 242424,
+          "endMs": 242779,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 242792,
+          "endMs": 242925,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 242938,
+          "endMs": 243004,
+          "role": "narrator"
+        },
+        {
+          "text": "creature",
+          "startMs": 243017,
+          "endMs": 243465,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 243478,
+          "endMs": 243609,
+          "role": "narrator"
+        },
+        {
+          "text": "might",
+          "startMs": 243622,
+          "endMs": 243939,
+          "role": "narrator"
+        },
+        {
+          "text": "never",
+          "startMs": 243952,
+          "endMs": 244281,
+          "role": "narrator"
+        },
+        {
+          "text": "see",
+          "startMs": 244294,
+          "endMs": 244544,
+          "role": "narrator"
+        },
+        {
+          "text": "again",
+          "startMs": 244558,
+          "endMs": 245059,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "Years later he said to himself, “I must go back. I must thank the owner, and I must pay the worth of what the dog gave me.” He took the price of the dish and a proper present, and he journeyed to that city. When he arrived, he found the grand house changed by time. The owner’s fortunes had turned. The proud hall was no longer proud. The man who had once sat among servants now lived simply, and sadly.",
+      "startChar": 3321,
+      "endChar": 3722,
+      "startMs": 246083,
+      "endMs": 275454,
+      "words": [
+        {
+          "text": "Years",
+          "startMs": 246083,
+          "endMs": 246401,
+          "role": "narrator"
+        },
+        {
+          "text": "later",
+          "startMs": 246414,
+          "endMs": 246825,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 246838,
+          "endMs": 246984,
+          "role": "narrator"
+        },
+        {
+          "text": "said",
+          "startMs": 246997,
+          "endMs": 247275,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 247289,
+          "endMs": 247382,
+          "role": "narrator"
+        },
+        {
+          "text": "himself",
+          "startMs": 247395,
+          "endMs": 248123,
+          "role": "narrator"
+        },
+        {
+          "text": "I",
+          "startMs": 249152,
+          "endMs": 249258,
+          "role": "man286"
+        },
+        {
+          "text": "must",
+          "startMs": 249272,
+          "endMs": 249509,
+          "role": "man286"
+        },
+        {
+          "text": "go",
+          "startMs": 249523,
+          "endMs": 249733,
+          "role": "man286"
+        },
+        {
+          "text": "back",
+          "startMs": 249746,
+          "endMs": 250182,
+          "role": "man286"
+        },
+        {
+          "text": "I",
+          "startMs": 251096,
+          "endMs": 251214,
+          "role": "man286"
+        },
+        {
+          "text": "must",
+          "startMs": 251228,
+          "endMs": 251479,
+          "role": "man286"
+        },
+        {
+          "text": "thank",
+          "startMs": 251492,
+          "endMs": 251677,
+          "role": "man286"
+        },
+        {
+          "text": "the",
+          "startMs": 251690,
+          "endMs": 251822,
+          "role": "man286"
+        },
+        {
+          "text": "owner",
+          "startMs": 251835,
+          "endMs": 252138,
+          "role": "man286"
+        },
+        {
+          "text": "and",
+          "startMs": 252324,
+          "endMs": 252403,
+          "role": "man286"
+        },
+        {
+          "text": "I",
+          "startMs": 252416,
+          "endMs": 252509,
+          "role": "man286"
+        },
+        {
+          "text": "must",
+          "startMs": 252522,
+          "endMs": 252786,
+          "role": "man286"
+        },
+        {
+          "text": "pay",
+          "startMs": 252799,
+          "endMs": 252984,
+          "role": "man286"
+        },
+        {
+          "text": "the",
+          "startMs": 252997,
+          "endMs": 253103,
+          "role": "man286"
+        },
+        {
+          "text": "worth",
+          "startMs": 253116,
+          "endMs": 253407,
+          "role": "man286"
+        },
+        {
+          "text": "of",
+          "startMs": 253420,
+          "endMs": 253499,
+          "role": "man286"
+        },
+        {
+          "text": "what",
+          "startMs": 253512,
+          "endMs": 253697,
+          "role": "man286"
+        },
+        {
+          "text": "the",
+          "startMs": 253710,
+          "endMs": 253802,
+          "role": "man286"
+        },
+        {
+          "text": "dog",
+          "startMs": 253816,
+          "endMs": 254067,
+          "role": "man286"
+        },
+        {
+          "text": "gave",
+          "startMs": 254080,
+          "endMs": 254370,
+          "role": "man286"
+        },
+        {
+          "text": "me",
+          "startMs": 254383,
+          "endMs": 254621,
+          "role": "man286"
+        },
+        {
+          "text": "He",
+          "startMs": 255654,
+          "endMs": 255825,
+          "role": "narrator"
+        },
+        {
+          "text": "took",
+          "startMs": 255838,
+          "endMs": 256063,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 256076,
+          "endMs": 256181,
+          "role": "narrator"
+        },
+        {
+          "text": "price",
+          "startMs": 256195,
+          "endMs": 256510,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 256524,
+          "endMs": 256629,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 256642,
+          "endMs": 256760,
+          "role": "narrator"
+        },
+        {
+          "text": "dish",
+          "startMs": 256774,
+          "endMs": 257064,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 257077,
+          "endMs": 257169,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 257182,
+          "endMs": 257248,
+          "role": "narrator"
+        },
+        {
+          "text": "proper",
+          "startMs": 257261,
+          "endMs": 257551,
+          "role": "narrator"
+        },
+        {
+          "text": "present",
+          "startMs": 257564,
+          "endMs": 258078,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 258289,
+          "endMs": 258407,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 258420,
+          "endMs": 258552,
+          "role": "narrator"
+        },
+        {
+          "text": "journeyed",
+          "startMs": 258565,
+          "endMs": 258961,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 258974,
+          "endMs": 259079,
+          "role": "narrator"
+        },
+        {
+          "text": "that",
+          "startMs": 259092,
+          "endMs": 259303,
+          "role": "narrator"
+        },
+        {
+          "text": "city",
+          "startMs": 259316,
+          "endMs": 259777,
+          "role": "narrator"
+        },
+        {
+          "text": "When",
+          "startMs": 260701,
+          "endMs": 260926,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 260939,
+          "endMs": 261071,
+          "role": "narrator"
+        },
+        {
+          "text": "arrived",
+          "startMs": 261084,
+          "endMs": 261623,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 261835,
+          "endMs": 261953,
+          "role": "narrator"
+        },
+        {
+          "text": "found",
+          "startMs": 261966,
+          "endMs": 262282,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 262295,
+          "endMs": 262374,
+          "role": "narrator"
+        },
+        {
+          "text": "grand",
+          "startMs": 262387,
+          "endMs": 262744,
+          "role": "narrator"
+        },
+        {
+          "text": "house",
+          "startMs": 262757,
+          "endMs": 263073,
+          "role": "narrator"
+        },
+        {
+          "text": "changed",
+          "startMs": 263086,
+          "endMs": 263546,
+          "role": "narrator"
+        },
+        {
+          "text": "by",
+          "startMs": 263560,
+          "endMs": 263705,
+          "role": "narrator"
+        },
+        {
+          "text": "time",
+          "startMs": 263718,
+          "endMs": 264218,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 265127,
+          "endMs": 265285,
+          "role": "narrator"
+        },
+        {
+          "text": "owner’s",
+          "startMs": 265298,
+          "endMs": 265681,
+          "role": "narrator"
+        },
+        {
+          "text": "fortunes",
+          "startMs": 265694,
+          "endMs": 266286,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 266299,
+          "endMs": 266471,
+          "role": "narrator"
+        },
+        {
+          "text": "turned",
+          "startMs": 266485,
+          "endMs": 267063,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 267972,
+          "endMs": 268104,
+          "role": "narrator"
+        },
+        {
+          "text": "proud",
+          "startMs": 268117,
+          "endMs": 268473,
+          "role": "narrator"
+        },
+        {
+          "text": "hall",
+          "startMs": 268487,
+          "endMs": 268763,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 268776,
+          "endMs": 268987,
+          "role": "narrator"
+        },
+        {
+          "text": "no",
+          "startMs": 269000,
+          "endMs": 269237,
+          "role": "narrator"
+        },
+        {
+          "text": "longer",
+          "startMs": 269250,
+          "endMs": 269593,
+          "role": "narrator"
+        },
+        {
+          "text": "proud",
+          "startMs": 269606,
+          "endMs": 270159,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 271081,
+          "endMs": 271226,
+          "role": "narrator"
+        },
+        {
+          "text": "man",
+          "startMs": 271240,
+          "endMs": 271568,
+          "role": "narrator"
+        },
+        {
+          "text": "who",
+          "startMs": 271582,
+          "endMs": 271740,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 271753,
+          "endMs": 271897,
+          "role": "narrator"
+        },
+        {
+          "text": "once",
+          "startMs": 271911,
+          "endMs": 272254,
+          "role": "narrator"
+        },
+        {
+          "text": "sat",
+          "startMs": 272267,
+          "endMs": 272530,
+          "role": "narrator"
+        },
+        {
+          "text": "among",
+          "startMs": 272543,
+          "endMs": 272833,
+          "role": "narrator"
+        },
+        {
+          "text": "servants",
+          "startMs": 272846,
+          "endMs": 273347,
+          "role": "narrator"
+        },
+        {
+          "text": "now",
+          "startMs": 273360,
+          "endMs": 273610,
+          "role": "narrator"
+        },
+        {
+          "text": "lived",
+          "startMs": 273623,
+          "endMs": 273913,
+          "role": "narrator"
+        },
+        {
+          "text": "simply",
+          "startMs": 273926,
+          "endMs": 274532,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 274677,
+          "endMs": 274835,
+          "role": "narrator"
+        },
+        {
+          "text": "sadly",
+          "startMs": 274848,
+          "endMs": 275454,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "The traveller told him the whole story: the hunger, the four dishes, the dog that drew back, the paw that pushed the gold towards a stranger. He offered the money and the gift.",
+      "startChar": 3723,
+      "endChar": 3899,
+      "startMs": 276484,
+      "endMs": 287980,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 276484,
+          "endMs": 276629,
+          "role": "narrator"
+        },
+        {
+          "text": "traveller",
+          "startMs": 276642,
+          "endMs": 277117,
+          "role": "narrator"
+        },
+        {
+          "text": "told",
+          "startMs": 277130,
+          "endMs": 277434,
+          "role": "narrator"
+        },
+        {
+          "text": "him",
+          "startMs": 277447,
+          "endMs": 277591,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 277605,
+          "endMs": 277697,
+          "role": "narrator"
+        },
+        {
+          "text": "whole",
+          "startMs": 277710,
+          "endMs": 278027,
+          "role": "narrator"
+        },
+        {
+          "text": "story",
+          "startMs": 278040,
+          "endMs": 278554,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 278870,
+          "endMs": 278963,
+          "role": "narrator"
+        },
+        {
+          "text": "hunger",
+          "startMs": 278976,
+          "endMs": 279502,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 279740,
+          "endMs": 279859,
+          "role": "narrator"
+        },
+        {
+          "text": "four",
+          "startMs": 279872,
+          "endMs": 280123,
+          "role": "narrator"
+        },
+        {
+          "text": "dishes",
+          "startMs": 280136,
+          "endMs": 280716,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 280966,
+          "endMs": 281097,
+          "role": "narrator"
+        },
+        {
+          "text": "dog",
+          "startMs": 281111,
+          "endMs": 281375,
+          "role": "narrator"
+        },
+        {
+          "text": "that",
+          "startMs": 281388,
+          "endMs": 281546,
+          "role": "narrator"
+        },
+        {
+          "text": "drew",
+          "startMs": 281559,
+          "endMs": 281797,
+          "role": "narrator"
+        },
+        {
+          "text": "back",
+          "startMs": 281810,
+          "endMs": 282205,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 282456,
+          "endMs": 282587,
+          "role": "narrator"
+        },
+        {
+          "text": "paw",
+          "startMs": 282600,
+          "endMs": 282837,
+          "role": "narrator"
+        },
+        {
+          "text": "that",
+          "startMs": 282850,
+          "endMs": 283062,
+          "role": "narrator"
+        },
+        {
+          "text": "pushed",
+          "startMs": 283075,
+          "endMs": 283391,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 283404,
+          "endMs": 283510,
+          "role": "narrator"
+        },
+        {
+          "text": "gold",
+          "startMs": 283523,
+          "endMs": 283931,
+          "role": "narrator"
+        },
+        {
+          "text": "towards",
+          "startMs": 283945,
+          "endMs": 284432,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 284446,
+          "endMs": 284511,
+          "role": "narrator"
+        },
+        {
+          "text": "stranger",
+          "startMs": 284524,
+          "endMs": 285211,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 286122,
+          "endMs": 286320,
+          "role": "narrator"
+        },
+        {
+          "text": "offered",
+          "startMs": 286333,
+          "endMs": 286689,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 286702,
+          "endMs": 286807,
+          "role": "narrator"
+        },
+        {
+          "text": "money",
+          "startMs": 286821,
+          "endMs": 287177,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 287190,
+          "endMs": 287295,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 287308,
+          "endMs": 287414,
+          "role": "narrator"
+        },
+        {
+          "text": "gift",
+          "startMs": 287427,
+          "endMs": 287980,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "The former owner shook his head. “Keep it,” he said. “If my dog chose to be generous, I will not be meaner than my dog. I would not take back the price of a gift that came from kindness, not even if I had nothing else.”",
+      "startChar": 3900,
+      "endChar": 4115,
+      "startMs": 289011,
+      "endMs": 305249,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 289011,
+          "endMs": 289144,
+          "role": "narrator"
+        },
+        {
+          "text": "former",
+          "startMs": 289157,
+          "endMs": 289594,
+          "role": "narrator"
+        },
+        {
+          "text": "owner",
+          "startMs": 289607,
+          "endMs": 289939,
+          "role": "narrator"
+        },
+        {
+          "text": "shook",
+          "startMs": 289952,
+          "endMs": 290283,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 290297,
+          "endMs": 290443,
+          "role": "narrator"
+        },
+        {
+          "text": "head",
+          "startMs": 290456,
+          "endMs": 290894,
+          "role": "narrator"
+        },
+        {
+          "text": "Keep",
+          "startMs": 291913,
+          "endMs": 292179,
+          "role": "owner286"
+        },
+        {
+          "text": "it",
+          "startMs": 292192,
+          "endMs": 292460,
+          "role": "owner286"
+        },
+        {
+          "text": "he",
+          "startMs": 293807,
+          "endMs": 293967,
+          "role": "narrator"
+        },
+        {
+          "text": "said",
+          "startMs": 293980,
+          "endMs": 294406,
+          "role": "narrator"
+        },
+        {
+          "text": "If",
+          "startMs": 295700,
+          "endMs": 295859,
+          "role": "owner286"
+        },
+        {
+          "text": "my",
+          "startMs": 295872,
+          "endMs": 296070,
+          "role": "owner286"
+        },
+        {
+          "text": "dog",
+          "startMs": 296083,
+          "endMs": 296347,
+          "role": "owner286"
+        },
+        {
+          "text": "chose",
+          "startMs": 296360,
+          "endMs": 296649,
+          "role": "owner286"
+        },
+        {
+          "text": "to",
+          "startMs": 296663,
+          "endMs": 296742,
+          "role": "owner286"
+        },
+        {
+          "text": "be",
+          "startMs": 296755,
+          "endMs": 296874,
+          "role": "owner286"
+        },
+        {
+          "text": "generous",
+          "startMs": 296887,
+          "endMs": 297428,
+          "role": "owner286"
+        },
+        {
+          "text": "I",
+          "startMs": 297652,
+          "endMs": 297717,
+          "role": "owner286"
+        },
+        {
+          "text": "will",
+          "startMs": 297730,
+          "endMs": 297902,
+          "role": "owner286"
+        },
+        {
+          "text": "not",
+          "startMs": 297916,
+          "endMs": 298113,
+          "role": "owner286"
+        },
+        {
+          "text": "be",
+          "startMs": 298126,
+          "endMs": 298218,
+          "role": "owner286"
+        },
+        {
+          "text": "meaner",
+          "startMs": 298231,
+          "endMs": 298509,
+          "role": "owner286"
+        },
+        {
+          "text": "than",
+          "startMs": 298522,
+          "endMs": 298693,
+          "role": "owner286"
+        },
+        {
+          "text": "my",
+          "startMs": 298706,
+          "endMs": 298891,
+          "role": "owner286"
+        },
+        {
+          "text": "dog",
+          "startMs": 298905,
+          "endMs": 299353,
+          "role": "owner286"
+        },
+        {
+          "text": "I",
+          "startMs": 300265,
+          "endMs": 300358,
+          "role": "owner286"
+        },
+        {
+          "text": "would",
+          "startMs": 300371,
+          "endMs": 300529,
+          "role": "owner286"
+        },
+        {
+          "text": "not",
+          "startMs": 300542,
+          "endMs": 300740,
+          "role": "owner286"
+        },
+        {
+          "text": "take",
+          "startMs": 300753,
+          "endMs": 300990,
+          "role": "owner286"
+        },
+        {
+          "text": "back",
+          "startMs": 301003,
+          "endMs": 301202,
+          "role": "owner286"
+        },
+        {
+          "text": "the",
+          "startMs": 301215,
+          "endMs": 301320,
+          "role": "owner286"
+        },
+        {
+          "text": "price",
+          "startMs": 301333,
+          "endMs": 301650,
+          "role": "owner286"
+        },
+        {
+          "text": "of",
+          "startMs": 301663,
+          "endMs": 301742,
+          "role": "owner286"
+        },
+        {
+          "text": "a",
+          "startMs": 301755,
+          "endMs": 301821,
+          "role": "owner286"
+        },
+        {
+          "text": "gift",
+          "startMs": 301834,
+          "endMs": 302111,
+          "role": "owner286"
+        },
+        {
+          "text": "that",
+          "startMs": 302125,
+          "endMs": 302269,
+          "role": "owner286"
+        },
+        {
+          "text": "came",
+          "startMs": 302283,
+          "endMs": 302546,
+          "role": "owner286"
+        },
+        {
+          "text": "from",
+          "startMs": 302559,
+          "endMs": 302718,
+          "role": "owner286"
+        },
+        {
+          "text": "kindness",
+          "startMs": 302731,
+          "endMs": 303337,
+          "role": "owner286"
+        },
+        {
+          "text": "not",
+          "startMs": 303536,
+          "endMs": 303680,
+          "role": "owner286"
+        },
+        {
+          "text": "even",
+          "startMs": 303693,
+          "endMs": 303917,
+          "role": "owner286"
+        },
+        {
+          "text": "if",
+          "startMs": 303930,
+          "endMs": 304076,
+          "role": "owner286"
+        },
+        {
+          "text": "I",
+          "startMs": 304089,
+          "endMs": 304181,
+          "role": "owner286"
+        },
+        {
+          "text": "had",
+          "startMs": 304194,
+          "endMs": 304405,
+          "role": "owner286"
+        },
+        {
+          "text": "nothing",
+          "startMs": 304418,
+          "endMs": 304801,
+          "role": "owner286"
+        },
+        {
+          "text": "else",
+          "startMs": 304814,
+          "endMs": 305249,
+          "role": "owner286"
+        }
+      ]
+    },
+    {
+      "text": "The traveller thanked him with tears in his eyes. He left the present anyway, not as payment, but as friendship, and he went home. On the road he thought of the gold dish, and of the dog, and of the strange way help sometimes comes: not from a speech, but from a quiet animal that sees a hungry person and makes room.",
+      "startChar": 4116,
+      "endChar": 4433,
+      "startMs": 306282,
+      "endMs": 326951,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 306282,
+          "endMs": 306414,
+          "role": "narrator"
+        },
+        {
+          "text": "traveller",
+          "startMs": 306427,
+          "endMs": 306875,
+          "role": "narrator"
+        },
+        {
+          "text": "thanked",
+          "startMs": 306888,
+          "endMs": 307257,
+          "role": "narrator"
+        },
+        {
+          "text": "him",
+          "startMs": 307270,
+          "endMs": 307415,
+          "role": "narrator"
+        },
+        {
+          "text": "with",
+          "startMs": 307428,
+          "endMs": 307612,
+          "role": "narrator"
+        },
+        {
+          "text": "tears",
+          "startMs": 307625,
+          "endMs": 307968,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 307982,
+          "endMs": 308087,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 308100,
+          "endMs": 308271,
+          "role": "narrator"
+        },
+        {
+          "text": "eyes",
+          "startMs": 308284,
+          "endMs": 308811,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 309723,
+          "endMs": 309868,
+          "role": "narrator"
+        },
+        {
+          "text": "left",
+          "startMs": 309881,
+          "endMs": 310144,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 310157,
+          "endMs": 310249,
+          "role": "narrator"
+        },
+        {
+          "text": "present",
+          "startMs": 310262,
+          "endMs": 310645,
+          "role": "narrator"
+        },
+        {
+          "text": "anyway",
+          "startMs": 310658,
+          "endMs": 311132,
+          "role": "narrator"
+        },
+        {
+          "text": "not",
+          "startMs": 311395,
+          "endMs": 311646,
+          "role": "narrator"
+        },
+        {
+          "text": "as",
+          "startMs": 311659,
+          "endMs": 311778,
+          "role": "narrator"
+        },
+        {
+          "text": "payment",
+          "startMs": 311791,
+          "endMs": 312396,
+          "role": "narrator"
+        },
+        {
+          "text": "but",
+          "startMs": 312700,
+          "endMs": 312897,
+          "role": "narrator"
+        },
+        {
+          "text": "as",
+          "startMs": 312910,
+          "endMs": 313042,
+          "role": "narrator"
+        },
+        {
+          "text": "friendship",
+          "startMs": 313055,
+          "endMs": 313701,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 313898,
+          "endMs": 314003,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 314016,
+          "endMs": 314135,
+          "role": "narrator"
+        },
+        {
+          "text": "went",
+          "startMs": 314148,
+          "endMs": 314398,
+          "role": "narrator"
+        },
+        {
+          "text": "home",
+          "startMs": 314411,
+          "endMs": 314833,
+          "role": "narrator"
+        },
+        {
+          "text": "On",
+          "startMs": 315742,
+          "endMs": 315913,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 315926,
+          "endMs": 316018,
+          "role": "narrator"
+        },
+        {
+          "text": "road",
+          "startMs": 316032,
+          "endMs": 316334,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 316347,
+          "endMs": 316466,
+          "role": "narrator"
+        },
+        {
+          "text": "thought",
+          "startMs": 316479,
+          "endMs": 316756,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 316769,
+          "endMs": 316875,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 316888,
+          "endMs": 317006,
+          "role": "narrator"
+        },
+        {
+          "text": "gold",
+          "startMs": 317019,
+          "endMs": 317362,
+          "role": "narrator"
+        },
+        {
+          "text": "dish",
+          "startMs": 317375,
+          "endMs": 317770,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 317994,
+          "endMs": 318152,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 318165,
+          "endMs": 318270,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 318284,
+          "endMs": 318389,
+          "role": "narrator"
+        },
+        {
+          "text": "dog",
+          "startMs": 318402,
+          "endMs": 318798,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 319114,
+          "endMs": 319258,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 319271,
+          "endMs": 319390,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 319403,
+          "endMs": 319509,
+          "role": "narrator"
+        },
+        {
+          "text": "strange",
+          "startMs": 319522,
+          "endMs": 320009,
+          "role": "narrator"
+        },
+        {
+          "text": "way",
+          "startMs": 320022,
+          "endMs": 320167,
+          "role": "narrator"
+        },
+        {
+          "text": "help",
+          "startMs": 320180,
+          "endMs": 320470,
+          "role": "narrator"
+        },
+        {
+          "text": "sometimes",
+          "startMs": 320484,
+          "endMs": 321050,
+          "role": "narrator"
+        },
+        {
+          "text": "comes",
+          "startMs": 321063,
+          "endMs": 321538,
+          "role": "narrator"
+        },
+        {
+          "text": "not",
+          "startMs": 321801,
+          "endMs": 322051,
+          "role": "narrator"
+        },
+        {
+          "text": "from",
+          "startMs": 322064,
+          "endMs": 322235,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 322248,
+          "endMs": 322301,
+          "role": "narrator"
+        },
+        {
+          "text": "speech",
+          "startMs": 322314,
+          "endMs": 322881,
+          "role": "narrator"
+        },
+        {
+          "text": "but",
+          "startMs": 323183,
+          "endMs": 323368,
+          "role": "narrator"
+        },
+        {
+          "text": "from",
+          "startMs": 323381,
+          "endMs": 323553,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 323566,
+          "endMs": 323632,
+          "role": "narrator"
+        },
+        {
+          "text": "quiet",
+          "startMs": 323645,
+          "endMs": 324079,
+          "role": "narrator"
+        },
+        {
+          "text": "animal",
+          "startMs": 324092,
+          "endMs": 324527,
+          "role": "narrator"
+        },
+        {
+          "text": "that",
+          "startMs": 324541,
+          "endMs": 324699,
+          "role": "narrator"
+        },
+        {
+          "text": "sees",
+          "startMs": 324712,
+          "endMs": 324988,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 325001,
+          "endMs": 325041,
+          "role": "narrator"
+        },
+        {
+          "text": "hungry",
+          "startMs": 325054,
+          "endMs": 325463,
+          "role": "narrator"
+        },
+        {
+          "text": "person",
+          "startMs": 325476,
+          "endMs": 326002,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 326015,
+          "endMs": 326173,
+          "role": "narrator"
+        },
+        {
+          "text": "makes",
+          "startMs": 326186,
+          "endMs": 326529,
+          "role": "narrator"
+        },
+        {
+          "text": "room",
+          "startMs": 326543,
+          "endMs": 326951,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "In his own town he fed stray dogs when he could, and he never passed a hungry traveller without offering bread. He would say, “Once a dog pushed a dish to me. I can at least push a loaf.” People smiled at the story. Children asked to hear it again. And the man, who had once sat in a corner with empty hands, lived the rest of his days remembering a gold dish, a gentle paw, and a kindness that asked for nothing back.",
+      "startChar": 4434,
+      "endChar": 4850,
+      "startMs": 327976,
+      "endMs": 358483,
+      "words": [
+        {
+          "text": "In",
+          "startMs": 327976,
+          "endMs": 328135,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 328148,
+          "endMs": 328319,
+          "role": "narrator"
+        },
+        {
+          "text": "own",
+          "startMs": 328332,
+          "endMs": 328544,
+          "role": "narrator"
+        },
+        {
+          "text": "town",
+          "startMs": 328557,
+          "endMs": 328860,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 328873,
+          "endMs": 329005,
+          "role": "narrator"
+        },
+        {
+          "text": "fed",
+          "startMs": 329019,
+          "endMs": 329308,
+          "role": "narrator"
+        },
+        {
+          "text": "stray",
+          "startMs": 329321,
+          "endMs": 329651,
+          "role": "narrator"
+        },
+        {
+          "text": "dogs",
+          "startMs": 329664,
+          "endMs": 330047,
+          "role": "narrator"
+        },
+        {
+          "text": "when",
+          "startMs": 330060,
+          "endMs": 330206,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 330219,
+          "endMs": 330377,
+          "role": "narrator"
+        },
+        {
+          "text": "could",
+          "startMs": 330390,
+          "endMs": 330733,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 331024,
+          "endMs": 331129,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 331142,
+          "endMs": 331274,
+          "role": "narrator"
+        },
+        {
+          "text": "never",
+          "startMs": 331287,
+          "endMs": 331617,
+          "role": "narrator"
+        },
+        {
+          "text": "passed",
+          "startMs": 331630,
+          "endMs": 332065,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 332078,
+          "endMs": 332118,
+          "role": "narrator"
+        },
+        {
+          "text": "hungry",
+          "startMs": 332131,
+          "endMs": 332527,
+          "role": "narrator"
+        },
+        {
+          "text": "traveller",
+          "startMs": 332540,
+          "endMs": 333041,
+          "role": "narrator"
+        },
+        {
+          "text": "without",
+          "startMs": 333054,
+          "endMs": 333489,
+          "role": "narrator"
+        },
+        {
+          "text": "offering",
+          "startMs": 333502,
+          "endMs": 333911,
+          "role": "narrator"
+        },
+        {
+          "text": "bread",
+          "startMs": 333924,
+          "endMs": 334373,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 335286,
+          "endMs": 335457,
+          "role": "narrator"
+        },
+        {
+          "text": "would",
+          "startMs": 335470,
+          "endMs": 335656,
+          "role": "narrator"
+        },
+        {
+          "text": "say",
+          "startMs": 335669,
+          "endMs": 336183,
+          "role": "narrator"
+        },
+        {
+          "text": "Once",
+          "startMs": 337214,
+          "endMs": 337545,
+          "role": "man286"
+        },
+        {
+          "text": "a",
+          "startMs": 337558,
+          "endMs": 337624,
+          "role": "man286"
+        },
+        {
+          "text": "dog",
+          "startMs": 337637,
+          "endMs": 337888,
+          "role": "man286"
+        },
+        {
+          "text": "pushed",
+          "startMs": 337901,
+          "endMs": 338165,
+          "role": "man286"
+        },
+        {
+          "text": "a",
+          "startMs": 338180,
+          "endMs": 338245,
+          "role": "man286"
+        },
+        {
+          "text": "dish",
+          "startMs": 338259,
+          "endMs": 338483,
+          "role": "man286"
+        },
+        {
+          "text": "to",
+          "startMs": 338496,
+          "endMs": 338602,
+          "role": "man286"
+        },
+        {
+          "text": "me",
+          "startMs": 338615,
+          "endMs": 338946,
+          "role": "man286"
+        },
+        {
+          "text": "I",
+          "startMs": 339874,
+          "endMs": 339992,
+          "role": "man286"
+        },
+        {
+          "text": "can",
+          "startMs": 340005,
+          "endMs": 340177,
+          "role": "man286"
+        },
+        {
+          "text": "at",
+          "startMs": 340190,
+          "endMs": 340296,
+          "role": "man286"
+        },
+        {
+          "text": "least",
+          "startMs": 340310,
+          "endMs": 340561,
+          "role": "man286"
+        },
+        {
+          "text": "push",
+          "startMs": 340574,
+          "endMs": 340785,
+          "role": "man286"
+        },
+        {
+          "text": "a",
+          "startMs": 340799,
+          "endMs": 340851,
+          "role": "man286"
+        },
+        {
+          "text": "loaf",
+          "startMs": 340864,
+          "endMs": 341379,
+          "role": "man286"
+        },
+        {
+          "text": "People",
+          "startMs": 342420,
+          "endMs": 342803,
+          "role": "narrator"
+        },
+        {
+          "text": "smiled",
+          "startMs": 342816,
+          "endMs": 343329,
+          "role": "narrator"
+        },
+        {
+          "text": "at",
+          "startMs": 343342,
+          "endMs": 343474,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 343488,
+          "endMs": 343580,
+          "role": "narrator"
+        },
+        {
+          "text": "story",
+          "startMs": 343593,
+          "endMs": 344119,
+          "role": "narrator"
+        },
+        {
+          "text": "Children",
+          "startMs": 345031,
+          "endMs": 345519,
+          "role": "narrator"
+        },
+        {
+          "text": "asked",
+          "startMs": 345532,
+          "endMs": 345954,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 345967,
+          "endMs": 346073,
+          "role": "narrator"
+        },
+        {
+          "text": "hear",
+          "startMs": 346086,
+          "endMs": 346349,
+          "role": "narrator"
+        },
+        {
+          "text": "it",
+          "startMs": 346362,
+          "endMs": 346494,
+          "role": "narrator"
+        },
+        {
+          "text": "again",
+          "startMs": 346507,
+          "endMs": 347021,
+          "role": "narrator"
+        },
+        {
+          "text": "And",
+          "startMs": 347930,
+          "endMs": 348127,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 348140,
+          "endMs": 348233,
+          "role": "narrator"
+        },
+        {
+          "text": "man",
+          "startMs": 348247,
+          "endMs": 348654,
+          "role": "narrator"
+        },
+        {
+          "text": "who",
+          "startMs": 348839,
+          "endMs": 348958,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 348971,
+          "endMs": 349116,
+          "role": "narrator"
+        },
+        {
+          "text": "once",
+          "startMs": 349129,
+          "endMs": 349458,
+          "role": "narrator"
+        },
+        {
+          "text": "sat",
+          "startMs": 349471,
+          "endMs": 349735,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 349749,
+          "endMs": 349854,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 349867,
+          "endMs": 349933,
+          "role": "narrator"
+        },
+        {
+          "text": "corner",
+          "startMs": 349946,
+          "endMs": 350327,
+          "role": "narrator"
+        },
+        {
+          "text": "with",
+          "startMs": 350341,
+          "endMs": 350500,
+          "role": "narrator"
+        },
+        {
+          "text": "empty",
+          "startMs": 350513,
+          "endMs": 350868,
+          "role": "narrator"
+        },
+        {
+          "text": "hands",
+          "startMs": 350881,
+          "endMs": 351435,
+          "role": "narrator"
+        },
+        {
+          "text": "lived",
+          "startMs": 351685,
+          "endMs": 351908,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 351922,
+          "endMs": 352014,
+          "role": "narrator"
+        },
+        {
+          "text": "rest",
+          "startMs": 352028,
+          "endMs": 352331,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 352344,
+          "endMs": 352449,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 352462,
+          "endMs": 352659,
+          "role": "narrator"
+        },
+        {
+          "text": "days",
+          "startMs": 352673,
+          "endMs": 352976,
+          "role": "narrator"
+        },
+        {
+          "text": "remembering",
+          "startMs": 352989,
+          "endMs": 353596,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 353609,
+          "endMs": 353675,
+          "role": "narrator"
+        },
+        {
+          "text": "gold",
+          "startMs": 353688,
+          "endMs": 354056,
+          "role": "narrator"
+        },
+        {
+          "text": "dish",
+          "startMs": 354069,
+          "endMs": 354478,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 354702,
+          "endMs": 354768,
+          "role": "narrator"
+        },
+        {
+          "text": "gentle",
+          "startMs": 354781,
+          "endMs": 355229,
+          "role": "narrator"
+        },
+        {
+          "text": "paw",
+          "startMs": 355242,
+          "endMs": 355650,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 355980,
+          "endMs": 356125,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 356138,
+          "endMs": 356204,
+          "role": "narrator"
+        },
+        {
+          "text": "kindness",
+          "startMs": 356217,
+          "endMs": 356810,
+          "role": "narrator"
+        },
+        {
+          "text": "that",
+          "startMs": 356823,
+          "endMs": 356994,
+          "role": "narrator"
+        },
+        {
+          "text": "asked",
+          "startMs": 357008,
+          "endMs": 357389,
+          "role": "narrator"
+        },
+        {
+          "text": "for",
+          "startMs": 357402,
+          "endMs": 357522,
+          "role": "narrator"
+        },
+        {
+          "text": "nothing",
+          "startMs": 357535,
+          "endMs": 357995,
+          "role": "narrator"
+        },
+        {
+          "text": "back",
+          "startMs": 358009,
+          "endMs": 358483,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "On quiet evenings he would set out an extra bowl by his door, not because he expected a golden dog, but because kindness, once received, likes to be practised. The bowl was plain clay, not gold. That did not matter. What mattered was the open hand, and the memory of a hungry man being noticed.",
+      "startChar": 4851,
+      "endChar": 5145,
+      "startMs": 359506,
+      "endMs": 380359,
+      "words": [
+        {
+          "text": "On",
+          "startMs": 359506,
+          "endMs": 359704,
+          "role": "narrator"
+        },
+        {
+          "text": "quiet",
+          "startMs": 359717,
+          "endMs": 360139,
+          "role": "narrator"
+        },
+        {
+          "text": "evenings",
+          "startMs": 360152,
+          "endMs": 360639,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 360652,
+          "endMs": 360797,
+          "role": "narrator"
+        },
+        {
+          "text": "would",
+          "startMs": 360810,
+          "endMs": 360982,
+          "role": "narrator"
+        },
+        {
+          "text": "set",
+          "startMs": 360995,
+          "endMs": 361219,
+          "role": "narrator"
+        },
+        {
+          "text": "out",
+          "startMs": 361232,
+          "endMs": 361416,
+          "role": "narrator"
+        },
+        {
+          "text": "an",
+          "startMs": 361429,
+          "endMs": 361534,
+          "role": "narrator"
+        },
+        {
+          "text": "extra",
+          "startMs": 361548,
+          "endMs": 361863,
+          "role": "narrator"
+        },
+        {
+          "text": "bowl",
+          "startMs": 361877,
+          "endMs": 362167,
+          "role": "narrator"
+        },
+        {
+          "text": "by",
+          "startMs": 362180,
+          "endMs": 362338,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 362351,
+          "endMs": 362562,
+          "role": "narrator"
+        },
+        {
+          "text": "door",
+          "startMs": 362575,
+          "endMs": 362918,
+          "role": "narrator"
+        },
+        {
+          "text": "not",
+          "startMs": 363168,
+          "endMs": 363392,
+          "role": "narrator"
+        },
+        {
+          "text": "because",
+          "startMs": 363405,
+          "endMs": 363708,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 363721,
+          "endMs": 363852,
+          "role": "narrator"
+        },
+        {
+          "text": "expected",
+          "startMs": 363865,
+          "endMs": 364419,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 364432,
+          "endMs": 364498,
+          "role": "narrator"
+        },
+        {
+          "text": "golden",
+          "startMs": 364511,
+          "endMs": 364960,
+          "role": "narrator"
+        },
+        {
+          "text": "dog",
+          "startMs": 364973,
+          "endMs": 365367,
+          "role": "narrator"
+        },
+        {
+          "text": "but",
+          "startMs": 365591,
+          "endMs": 365749,
+          "role": "narrator"
+        },
+        {
+          "text": "because",
+          "startMs": 365762,
+          "endMs": 366053,
+          "role": "narrator"
+        },
+        {
+          "text": "kindness",
+          "startMs": 366066,
+          "endMs": 366763,
+          "role": "narrator"
+        },
+        {
+          "text": "once",
+          "startMs": 366948,
+          "endMs": 367238,
+          "role": "narrator"
+        },
+        {
+          "text": "received",
+          "startMs": 367251,
+          "endMs": 367830,
+          "role": "narrator"
+        },
+        {
+          "text": "likes",
+          "startMs": 368041,
+          "endMs": 368344,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 368357,
+          "endMs": 368436,
+          "role": "narrator"
+        },
+        {
+          "text": "be",
+          "startMs": 368449,
+          "endMs": 368581,
+          "role": "narrator"
+        },
+        {
+          "text": "practised",
+          "startMs": 368594,
+          "endMs": 369345,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 370257,
+          "endMs": 370388,
+          "role": "narrator"
+        },
+        {
+          "text": "bowl",
+          "startMs": 370401,
+          "endMs": 370691,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 370704,
+          "endMs": 370889,
+          "role": "narrator"
+        },
+        {
+          "text": "plain",
+          "startMs": 370902,
+          "endMs": 371284,
+          "role": "narrator"
+        },
+        {
+          "text": "clay",
+          "startMs": 371297,
+          "endMs": 371718,
+          "role": "narrator"
+        },
+        {
+          "text": "not",
+          "startMs": 371969,
+          "endMs": 372232,
+          "role": "narrator"
+        },
+        {
+          "text": "gold",
+          "startMs": 372245,
+          "endMs": 372759,
+          "role": "narrator"
+        },
+        {
+          "text": "That",
+          "startMs": 373681,
+          "endMs": 373918,
+          "role": "narrator"
+        },
+        {
+          "text": "did",
+          "startMs": 373932,
+          "endMs": 374129,
+          "role": "narrator"
+        },
+        {
+          "text": "not",
+          "startMs": 374142,
+          "endMs": 374432,
+          "role": "narrator"
+        },
+        {
+          "text": "matter",
+          "startMs": 374445,
+          "endMs": 374933,
+          "role": "narrator"
+        },
+        {
+          "text": "What",
+          "startMs": 375842,
+          "endMs": 376078,
+          "role": "narrator"
+        },
+        {
+          "text": "mattered",
+          "startMs": 376092,
+          "endMs": 376499,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 376513,
+          "endMs": 376657,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 376671,
+          "endMs": 376802,
+          "role": "narrator"
+        },
+        {
+          "text": "open",
+          "startMs": 376816,
+          "endMs": 377119,
+          "role": "narrator"
+        },
+        {
+          "text": "hand",
+          "startMs": 377132,
+          "endMs": 377540,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 377764,
+          "endMs": 377896,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 377909,
+          "endMs": 378015,
+          "role": "narrator"
+        },
+        {
+          "text": "memory",
+          "startMs": 378028,
+          "endMs": 378475,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 378488,
+          "endMs": 378607,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 378620,
+          "endMs": 378659,
+          "role": "narrator"
+        },
+        {
+          "text": "hungry",
+          "startMs": 378673,
+          "endMs": 379095,
+          "role": "narrator"
+        },
+        {
+          "text": "man",
+          "startMs": 379108,
+          "endMs": 379410,
+          "role": "narrator"
+        },
+        {
+          "text": "being",
+          "startMs": 379424,
+          "endMs": 379687,
+          "role": "narrator"
+        },
+        {
+          "text": "noticed",
+          "startMs": 379700,
+          "endMs": 380359,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "Kindness once received likes to be practised. Push a loaf, even if the bowl is plain clay and not gold.",
+      "startChar": 5146,
+      "endChar": 5249,
+      "startMs": 381398,
+      "endMs": 389354,
+      "words": [
+        {
+          "text": "Kindness",
+          "startMs": 381398,
+          "endMs": 382047,
+          "role": "moral"
+        },
+        {
+          "text": "once",
+          "startMs": 382062,
+          "endMs": 382416,
+          "role": "moral"
+        },
+        {
+          "text": "received",
+          "startMs": 382431,
+          "endMs": 382961,
+          "role": "moral"
+        },
+        {
+          "text": "likes",
+          "startMs": 382976,
+          "endMs": 383315,
+          "role": "moral"
+        },
+        {
+          "text": "to",
+          "startMs": 383330,
+          "endMs": 383418,
+          "role": "moral"
+        },
+        {
+          "text": "be",
+          "startMs": 383433,
+          "endMs": 383566,
+          "role": "moral"
+        },
+        {
+          "text": "practised",
+          "startMs": 383581,
+          "endMs": 384376,
+          "role": "moral"
+        },
+        {
+          "text": "Push",
+          "startMs": 385417,
+          "endMs": 385653,
+          "role": "moral"
+        },
+        {
+          "text": "a",
+          "startMs": 385668,
+          "endMs": 385742,
+          "role": "moral"
+        },
+        {
+          "text": "loaf",
+          "startMs": 385756,
+          "endMs": 386154,
+          "role": "moral"
+        },
+        {
+          "text": "even",
+          "startMs": 386375,
+          "endMs": 386655,
+          "role": "moral"
+        },
+        {
+          "text": "if",
+          "startMs": 386670,
+          "endMs": 386788,
+          "role": "moral"
+        },
+        {
+          "text": "the",
+          "startMs": 386803,
+          "endMs": 386906,
+          "role": "moral"
+        },
+        {
+          "text": "bowl",
+          "startMs": 386921,
+          "endMs": 387275,
+          "role": "moral"
+        },
+        {
+          "text": "is",
+          "startMs": 387290,
+          "endMs": 387422,
+          "role": "moral"
+        },
+        {
+          "text": "plain",
+          "startMs": 387437,
+          "endMs": 387850,
+          "role": "moral"
+        },
+        {
+          "text": "clay",
+          "startMs": 387864,
+          "endMs": 388292,
+          "role": "moral"
+        },
+        {
+          "text": "and",
+          "startMs": 388307,
+          "endMs": 388468,
+          "role": "moral"
+        },
+        {
+          "text": "not",
+          "startMs": 388483,
+          "endMs": 388749,
+          "role": "moral"
+        },
+        {
+          "text": "gold",
+          "startMs": 388763,
+          "endMs": 389354,
+          "role": "moral"
+        }
+      ]
+    }
+  ]
+}

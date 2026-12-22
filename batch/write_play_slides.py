@@ -26,6 +26,15 @@ SHARED = (
 
 # Each tuple: (paragraph_start, paragraph_end, beat, reuse_existing)
 BEATS: dict[int, list[tuple[int, int, str, bool]]] = {
+    4: [
+        (1, 3, "King Shahryar’s pale palace by the sea; at dawn a bride is sent home with dates while the quiet streets lose their wedding music.", False),
+        (4, 6, "The grey-bearded wazir sits in his courtyard at night, too heavy-hearted to eat, after finding no willing bride.", False),
+        (7, 12, "Shahrazad, calm and chin up, tells her father she will marry the king and keep a story going until dawn.", True),
+        (13, 16, "The wazir refuses, then paces; Shahrazad says fear is a poor lock on a good plan.", False),
+        (17, 19, "Dunyazad comes in with a lamp and offers to go with her sister and ask for the next part of every tale.", False),
+        (20, 22, "The wazir kisses Shahrazad’s forehead and agrees to take her to the palace.", False),
+        (23, 25, "Shahrazad stays by the fountain and looks towards the palace roofs, ready for the first long night of stories.", False),
+    ],
     5: [
         (1, 2, "A merchant’s cow-house: a tired bull in a rough stall beside a donkey in a clean stall with sweet hay.", False),
         (3, 7, "The merchant sits by the cow-house and overhears the bull complaining to the donkey, startled and amused.", True),
@@ -55,7 +64,7 @@ BEATS: dict[int, list[tuple[int, int, str, bool]]] = {
         (13, 14, "The hedgehog sits round and satisfied at his den with a store of dates.", False),
     ],
     908: [
-        (1, 3, "Prince Ali walks through the busy brick market of Shiraz among lamps, cloth, and brokers.", False),
+        (1, 3, "Prince Ali walks through the busy brick market of Shiraz among lamps, cloth, and brokers. His hands are empty. He has not found the ivory tube yet.", False),
         (4, 7, "A broker holds up a small ivory tube and names a huge price while shoppers laugh.", False),
         (8, 11, "The broker calmly offers the ivory tube to Prince Ali on a shady bench.", False),
         (12, 13, "Prince Ali looks through the ivory tube and sees a faraway palace sparkle in the lens.", True),

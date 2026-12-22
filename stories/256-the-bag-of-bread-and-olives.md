@@ -57,3 +57,5 @@ Ali the Persian smiled. “Hearing and obeying,” he said. “Some years ago I 
 Ali the Persian finished speaking. The Caliph Harun al-Rashid laughed until he leaned back on his cushions. The heavy feeling of the night had gone. He gave Ali a handsome present, and the palace felt light again.
 
 And that is how a stolen bag, two wild lists, and one wise order from the Kazi ended with bread, a lemon, cheese, and olives.
+
+Moral: Open the bag. Wild boasts cannot put treasure where only bread, cheese, and olives sit.

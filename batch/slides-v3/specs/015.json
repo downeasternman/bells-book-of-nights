@@ -1,0 +1,93 @@
+{
+  "image": 15,
+  "title": "The Falcon and the Cup",
+  "age": "5+",
+  "burton": "015-v01-falcon-strikes-cup-kings-hand.png",
+  "characters": {
+    "king": "King Sindibad: a rainbow-striped turban in pink, green, yellow, and teal with a red jewel; a blue robe with green and pink panels and yellow trim; magenta sleeves; a red sash; blue trousers; brown boots.",
+    "falcon": "The falcon: brown and cream feathers, a yellow beak and yellow feet.",
+    "horse": "The king's horse: brown with a black mane and a colourful harness with gold bells.",
+    "gazelle": "The gazelle: small and tan with dark curved horns and bright eyes.",
+    "falconer": "The high falconer: a grey beard, a brown leather glove, and a tan robe with a green sash.",
+    "hunters": "Two hunters in green and orange tunics with white turbans.",
+    "snakes": "Three cartoon green toy snakes with sleepy eyes, coiled lazily together on one branch."
+  },
+  "places": {
+    "palace": "The palace courtyard of Fars in the morning: sandstone arches, a blue sky, and horses waiting.",
+    "valley": "A wide sandy valley between orange rock cliffs, with a big circle of hunting nets on poles.",
+    "hills": "Dry pale hills under a high hot sun, with orange rock cliffs and one big leafy tree whose branches drip slow shining drops.",
+    "camp": "The hunters' camp in the valley at golden evening: striped tents, a small campfire, and the cliffs behind."
+  },
+  "slides": [
+    {
+      "slide": 1,
+      "paragraph": 1,
+      "camera": "Medium shot at eye level.",
+      "place": "palace",
+      "cast": ["king", "falcon", "horse"],
+      "state": "A little golden cup hangs at the falcon's neck.",
+      "moment": "King Sindibad stands proudly in the palace courtyard with the falcon on his gloved fist. His horse waits behind him.",
+      "caption": "King Sindibad loves his falcon most of all."
+    },
+    {
+      "slide": 2,
+      "paragraph": 3,
+      "camera": "Wide shot from a hilltop.",
+      "place": "valley",
+      "cast": ["king", "falcon", "horse", "falconer", "hunters", "gazelle"],
+      "state": "The falcon rides on the king's fist with the golden cup at her neck.",
+      "moment": "The hunting company rides into the valley and sets a circle of nets. A gazelle steps into the ring and looks about, curious.",
+      "caption": "A gazelle steps into the circle of nets."
+    },
+    {
+      "slide": 3,
+      "paragraph": 4,
+      "camera": "Medium shot from the side.",
+      "place": "valley",
+      "cast": ["king", "falcon", "horse", "gazelle", "hunters"],
+      "state": "The falcon rides on the king's fist with the golden cup at her neck.",
+      "moment": "The gazelle stands on her hind legs, crosses her forefeet on her chest, and bows to the king. King Sindibad bows back from his horse. The hunters grin.",
+      "caption": "The gazelle bows, and the king bows back."
+    },
+    {
+      "slide": 4,
+      "paragraph": 7,
+      "camera": "Medium-wide shot.",
+      "place": "hills",
+      "cast": ["king", "falcon", "horse"],
+      "state": "The king has taken the little golden cup from the falcon's neck.",
+      "moment": "The thirsty king stands under the big tree and fills the golden cup from the shining drops. He holds it out to the falcon first. His tired horse waits.",
+      "caption": "The thirsty king fills the golden cup."
+    },
+    {
+      "slide": 5,
+      "paragraph": 8,
+      "camera": "Close shot on the cup and the falcon.",
+      "place": "hills",
+      "cast": ["king", "falcon"],
+      "state": "",
+      "moment": "The falcon strikes the golden cup with her feet. The cup tips, and the shining drink splashes onto the dust. The king's mouth falls open.",
+      "caption": "The falcon knocks the cup away!"
+    },
+    {
+      "slide": 6,
+      "paragraph": 12,
+      "camera": "Low angle looking up into the tree.",
+      "place": "hills",
+      "cast": ["king", "falcon", "snakes"],
+      "state": "",
+      "moment": "The falcon sits calmly and points her beak up into the branches. King Sindibad follows her look and sees the sleepy snakes, with the shining drops falling from them. His eyes go wide.",
+      "caption": "The falcon shows the king the snakes in the tree."
+    },
+    {
+      "slide": 7,
+      "paragraph": 20,
+      "camera": "Wide shot of the camp.",
+      "place": "camp",
+      "cast": ["king", "falcon", "falconer", "hunters"],
+      "state": "The golden cup hangs at the falcon's neck again.",
+      "moment": "Back at camp, the high falconer bows to the falcon. A hunter offers her a plain cup of true water from a waterskin, and she drinks. King Sindibad smiles while the hunters laugh with wonder.",
+      "caption": "Back at camp, the falcon drinks true water."
+    }
+  ]
+}

@@ -1,0 +1,253 @@
+{
+  "image": 356,
+  "reviewed": true,
+  "roles": {
+    "builder356": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-5%",
+      "pitch": "+0Hz"
+    },
+    "maamun": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-5%",
+      "pitch": "-8Hz"
+    },
+    "moral": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-15%",
+      "pitch": "-30Hz"
+    },
+    "narrator": {
+      "voice": "en-GB-SoniaNeural",
+      "rate": "-5%",
+      "pitch": "+0Hz"
+    }
+  },
+  "segments": [
+    {
+      "role": "narrator",
+      "text": "The Caliph Al-Maamun, son of Harun al-Rashid, came one year to the city of Cairo. He had heard many tales of Egypt, but nothing filled his mind so much as the Pyramids. People said they were among the wonders of the world. They stood on the edge of the desert, huge and quiet, older than any palace he knew. Travellers spoke of hidden chambers, of old records, and of builders whose names had been forgotten.",
+      "paraIndex": 0,
+      "charStart": 0,
+      "charEnd": 408
+    },
+    {
+      "role": "narrator",
+      "text": "Al-Maamun rode out to see them. The morning was clear. As he came nearer, the three great shapes rose against the sky, each built of enormous stones, each sloping up to a point. Workers and travellers stood small at the base. The Caliph sat still on his horse and looked for a long time. Heat shimmered on the sand. A hawk circled once and flew away.",
+      "paraIndex": 1,
+      "charStart": 0,
+      "charEnd": 350
+    },
+    {
+      "role": "maamun",
+      "text": "Who built these?",
+      "paraIndex": 2,
+      "charStart": 1,
+      "charEnd": 17
+    },
+    {
+      "role": "narrator",
+      "text": "he asked.",
+      "paraIndex": 2,
+      "charStart": 18,
+      "charEnd": 28
+    },
+    {
+      "role": "narrator",
+      "text": "His companions could only tell him old stories. Some said the stones had been fitted with iron rods and sealed with lead. Some said hidden chambers lay inside, full of records and rare things. Al-Maamun loved learning. He wanted to know what the builders had left behind. He asked how high the Pyramids were, and how long each side ran. The answers only made him more curious.",
+      "paraIndex": 3,
+      "charStart": 0,
+      "charEnd": 376
+    },
+    {
+      "role": "narrator",
+      "text": "At first he thought the quickest way would be to pull the stones apart. He ordered workmen to begin. They brought ropes, levers, and carts. They spent many days, and a great deal of money, and still the Pyramids stood almost as they had stood before. The blocks were too large. The work was too slow. Dust rose, and the desert wind blew it away, and the Pyramids did not yield. The Caliph watched the effort and began to doubt his first plan.",
+      "paraIndex": 4,
+      "charStart": 0,
+      "charEnd": 442
+    },
+    {
+      "role": "narrator",
+      "text": "The Caliph walked around the base with his chief builder. They counted the courses of stone. They laid a hand on the warm rock.",
+      "paraIndex": 5,
+      "charStart": 0,
+      "charEnd": 127
+    },
+    {
+      "role": "builder356",
+      "text": "We cannot take them down,",
+      "paraIndex": 6,
+      "charStart": 1,
+      "charEnd": 26
+    },
+    {
+      "role": "narrator",
+      "text": "the builder said.",
+      "paraIndex": 6,
+      "charStart": 27,
+      "charEnd": 46
+    },
+    {
+      "role": "builder356",
+      "text": "And perhaps we should not. They have stood longer than any of us can count.",
+      "paraIndex": 6,
+      "charStart": 47,
+      "charEnd": 122
+    },
+    {
+      "role": "narrator",
+      "text": "Al-Maamun nodded. He was not ready to give up the search, but he was ready to try a smaller plan.",
+      "paraIndex": 7,
+      "charStart": 0,
+      "charEnd": 97
+    },
+    {
+      "role": "maamun",
+      "text": "Open a little way in,",
+      "paraIndex": 8,
+      "charStart": 1,
+      "charEnd": 22
+    },
+    {
+      "role": "narrator",
+      "text": "he said.",
+      "paraIndex": 8,
+      "charStart": 23,
+      "charEnd": 33
+    },
+    {
+      "role": "maamun",
+      "text": "Not a road for an army. A tunnel, small enough for a man to pass, so that we may see what lies within.",
+      "paraIndex": 8,
+      "charStart": 34,
+      "charEnd": 136
+    },
+    {
+      "role": "narrator",
+      "text": "The workmen chose one Pyramid and began again, more carefully. They cut and cleared, stone by stone, until a narrow passage opened in the side. Lamps were lit. The air inside was cool and still. The Caliph waited outside while the first men went in, then he followed, bending a little, one hand on the wall. The tunnel smelled of old dust and stone. Their footsteps sounded small.",
+      "paraIndex": 9,
+      "charStart": 0,
+      "charEnd": 380
+    },
+    {
+      "role": "narrator",
+      "text": "The tunnel was short. At the end it opened into a chamber. The lamplight moved across the floor and caught on metal and polished stone. There lay treasure: gold and silver, carefully stored, enough to make the workmen catch their breath. No one shouted. They stood quietly, as people do when a long search suddenly ends.",
+      "paraIndex": 10,
+      "charStart": 0,
+      "charEnd": 320
+    },
+    {
+      "role": "narrator",
+      "text": "They carried it out into the daylight and counted it. Scribes wrote the numbers. When the counting was done, Al-Maamun looked at the tally and then at the pile of coins he had spent on the work. The treasure came to the exact amount he had used, neither more nor less.",
+      "paraIndex": 11,
+      "charStart": 0,
+      "charEnd": 268
+    },
+    {
+      "role": "narrator",
+      "text": "He marvelled. He took what he had found, paid the workmen fairly, and said that the digging would stop.",
+      "paraIndex": 12,
+      "charStart": 0,
+      "charEnd": 103
+    },
+    {
+      "role": "maamun",
+      "text": "The Pyramids have given back what we spent,",
+      "paraIndex": 13,
+      "charStart": 1,
+      "charEnd": 44
+    },
+    {
+      "role": "narrator",
+      "text": "he said.",
+      "paraIndex": 13,
+      "charStart": 45,
+      "charEnd": 55
+    },
+    {
+      "role": "maamun",
+      "text": "That is wonder enough. Let them stand.",
+      "paraIndex": 13,
+      "charStart": 56,
+      "charEnd": 94
+    },
+    {
+      "role": "narrator",
+      "text": "After that he walked once more around the three great shapes. He thought of the builders who had set stone upon stone, and of the years that had passed since then. He thought of the small tunnel, dark and quiet, and of the chamber where the treasure had waited. The desert wind moved his cloak. The Pyramids did not move at all.",
+      "paraIndex": 14,
+      "charStart": 0,
+      "charEnd": 328
+    },
+    {
+      "role": "narrator",
+      "text": "His companions asked whether he still wished to pull the Pyramids down.",
+      "paraIndex": 15,
+      "charStart": 0,
+      "charEnd": 71
+    },
+    {
+      "role": "maamun",
+      "text": "No,",
+      "paraIndex": 16,
+      "charStart": 1,
+      "charEnd": 4
+    },
+    {
+      "role": "narrator",
+      "text": "said Al-Maamun.",
+      "paraIndex": 16,
+      "charStart": 5,
+      "charEnd": 22
+    },
+    {
+      "role": "maamun",
+      "text": "I came to learn. I have learnt that some things are stronger than a king’s first plan. We opened a little way, and we found what we needed. The rest can keep its secrets.",
+      "paraIndex": 16,
+      "charStart": 23,
+      "charEnd": 193
+    },
+    {
+      "role": "narrator",
+      "text": "That evening he returned to Cairo. The city lamps were being lit. He told the story at supper: the long work, the small tunnel, the counted gold, and the decision to leave the Pyramids in peace. Those who heard him were glad, for they loved the old stones and did not wish to see them broken. A poet at the table said the Pyramids were like mountains that men had made, and that mountains should be visited, not unmade.",
+      "paraIndex": 17,
+      "charStart": 0,
+      "charEnd": 419
+    },
+    {
+      "role": "narrator",
+      "text": "Later, people still pointed to the place where the tunnel had been opened. They said the Caliph had spent a mint of money, and had found treasure to the same amount, and had gone home wiser than he came. The Pyramids remained on the desert edge, four-sided and high, one of the wonders of the world.",
+      "paraIndex": 18,
+      "charStart": 0,
+      "charEnd": 299
+    },
+    {
+      "role": "narrator",
+      "text": "Al-Maamun did not forget them. When travellers asked what he had seen in Egypt, he spoke of the Nile, and of the markets, and then of the morning he stood before the Pyramids and chose a small tunnel instead of a great ruin. He had wanted treasure, and treasure he found. He had also found a reason to stop, and that, he said, was the better part of the story.",
+      "paraIndex": 19,
+      "charStart": 0,
+      "charEnd": 360
+    },
+    {
+      "role": "narrator",
+      "text": "The desert cooled after sunset. Far off, the Pyramids held the last light on their slopes. The little opening in the stone was closed again, and the night came quietly over Cairo. In the palace, Al-Maamun slept, and in his sleep the three great shapes still stood, patient and whole, under the stars.",
+      "paraIndex": 20,
+      "charStart": 0,
+      "charEnd": 300
+    },
+    {
+      "role": "narrator",
+      "text": "In the morning he walked by the Nile and thought again of the counted gold. A child asked him if the Pyramids were magic. Al-Maamun said they were skill, and patience, and stone laid with care. He said a king could spend a fortune trying to break them, and still learn more by opening a small tunnel and then stopping. The child nodded, not understanding all of it, and ran off to play. The Caliph smiled. The lesson was simple enough for a bedtime telling: look carefully, take what is given, and leave the wonder standing. Cairo woke around him. Boats moved on the river. Far away, the Pyramids kept their silence, and the tunnel in the stone remained a small door into a large story. The Caliph walked on, content to leave the old stones in peace.",
+      "paraIndex": 21,
+      "charStart": 0,
+      "charEnd": 750
+    },
+    {
+      "role": "moral",
+      "text": "Skill, patience, and stone laid with care built the pyramids. A king can spend a fortune trying to break them and still learn more by opening with care.",
+      "paraIndex": 22,
+      "charStart": 0,
+      "charEnd": 152
+    }
+  ],
+  "flags": []
+}

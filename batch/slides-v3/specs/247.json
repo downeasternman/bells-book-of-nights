@@ -1,0 +1,91 @@
+{
+  "image": 247,
+  "title": "Up in the Basket",
+  "age": "5+",
+  "burton": "247-v04-isaac-drunk-seats-himself.png",
+  "characters": {
+    "isaac": "Isaac of Mosul: a black beard, a cream turban with a pink jewel, a robe with purple sleeves and a teal-and-orange vest, and sandals. He has no lute with him.",
+    "young_women": "Four young women in headscarves and dresses: blue, pink, green, and orange.",
+    "lady": "The lady of the house: long black hair, a small gold tiara, and a white gown with gold trim.",
+    "attendants": "Attendants in pale robes carrying candles and little smoking censers.",
+    "nurse": "An old nurse with a grey headscarf and a brown robe.",
+    "basket": "The basket: a big woven basket with four handles, draped with red and teal patterned brocade, hanging from ropes."
+  },
+  "places": {
+    "lane": "A narrow Baghdad lane at night: tall leaning stone houses, glowing wall lanterns, a carved wooden door, a balcony high above, and a big smiling moon over the domes.",
+    "balcony": "A high balcony at night with a carved wooden railing, a lantern, and the smiling moon.",
+    "sitting_room": "A grand sitting room: carpets, cushions, lamps with coloured glass, and curtains on one side."
+  },
+  "slides": [
+    {
+      "slide": 1,
+      "paragraph": 1,
+      "camera": "Wide shot.",
+      "place": "lane",
+      "cast": ["isaac"],
+      "state": "",
+      "moment": "Isaac strolls home through the quiet streets, humming happily with music notes floating around his head.",
+      "caption": "Isaac walks home, humming."
+    },
+    {
+      "slide": 2,
+      "paragraph": 2,
+      "camera": "Medium shot.",
+      "place": "lane",
+      "cast": ["isaac", "basket"],
+      "state": "",
+      "moment": "Isaac stops and pokes at a big brocade-covered basket hanging on ropes in the dark lane. He scratches his head, puzzled.",
+      "caption": "A basket hanging in the dark lane?"
+    },
+    {
+      "slide": 3,
+      "paragraph": 4,
+      "camera": "Low angle looking up.",
+      "place": "lane",
+      "cast": ["isaac", "basket"],
+      "state": "Isaac sits inside the basket.",
+      "moment": "Isaac sits in the basket with his feet tucked in and holds the handles as it rises up the wall. He grins, surprised and amused.",
+      "caption": "Up goes the basket!"
+    },
+    {
+      "slide": 4,
+      "paragraph": 5,
+      "camera": "Medium shot.",
+      "place": "balcony",
+      "cast": ["isaac", "young_women", "basket"],
+      "state": "",
+      "moment": "The basket reaches the balcony. Four young women holding the ropes blink in surprise at Isaac, then smile politely.",
+      "caption": "Descend, and welcome!"
+    },
+    {
+      "slide": 5,
+      "paragraph": 8,
+      "camera": "Wide shot.",
+      "place": "sitting_room",
+      "cast": ["isaac", "lady", "attendants"],
+      "state": "",
+      "moment": "Isaac sits on the cushions rubbing his sleepy eyes as the curtains open and the lady walks in with attendants carrying candles.",
+      "caption": "The lady of the house comes in."
+    },
+    {
+      "slide": 6,
+      "paragraph": 17,
+      "camera": "Medium shot.",
+      "place": "sitting_room",
+      "cast": ["isaac", "lady"],
+      "state": "",
+      "moment": "Isaac and the lady sit by a low table of fruit, bread, and sweets, taking turns telling stories. The lady laughs at a funny part.",
+      "caption": "Poems, stories, and sweets."
+    },
+    {
+      "slide": 7,
+      "paragraph": 27,
+      "camera": "Medium shot.",
+      "place": "sitting_room",
+      "cast": ["isaac", "lady"],
+      "state": "The lady holds a lute.",
+      "moment": "The lady finishes a song on the lute. Isaac covers his mouth, trying hard not to laugh, because the song she loves is his own.",
+      "caption": "Has Isaac such talent?"
+    }
+  ]
+}

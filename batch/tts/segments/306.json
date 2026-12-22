@@ -1,0 +1,319 @@
+{
+  "image": 306,
+  "reviewed": true,
+  "roles": {
+    "greek306": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-5%",
+      "pitch": "+0Hz"
+    },
+    "indian306": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-5%",
+      "pitch": "-2Hz"
+    },
+    "king": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-5%",
+      "pitch": "-8Hz"
+    },
+    "moral": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-15%",
+      "pitch": "-30Hz"
+    },
+    "narrator": {
+      "voice": "en-GB-SoniaNeural",
+      "rate": "-5%",
+      "pitch": "+0Hz"
+    },
+    "sage": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-5%",
+      "pitch": "-4Hz"
+    }
+  },
+  "segments": [
+    {
+      "role": "narrator",
+      "text": "Once, in the land of the Persians, there reigned a king named Sabur. He was rich, but he was also wise, and he liked to use his riches well. He welcomed strangers, helped people who were in trouble, and listened when the poor came to his gate. He had a son and daughters, and he kept two festivals each year, one at the new year and one in the autumn. On those days he opened the palace, gave gifts, and received the people of his kingdom.",
+      "paraIndex": 0,
+      "charStart": 0,
+      "charEnd": 439
+    },
+    {
+      "role": "narrator",
+      "text": "King Sabur loved science and clever making. He liked machines, measures, and inventions that made people think. On one festival day, as he sat on his throne, three wise men came in. They were makers and scholars, skilled in rare crafts. They came from three countries and spoke three tongues. The first was an Indian. The second was a Greek. The third was a Persian.",
+      "paraIndex": 1,
+      "charStart": 0,
+      "charEnd": 366
+    },
+    {
+      "role": "narrator",
+      "text": "The hall was full of festival colour. Musicians waited at the side. Servants carried trays of fruit. Courtiers in bright clothes stood in rows. When the three sages entered, the talk softened, because everyone could see that these were not ordinary gift-bringers. They carried their presents carefully, as people carry things that have taken years to make. King Sabur leaned forward, interested before a single word of explanation had been spoken.",
+      "paraIndex": 2,
+      "charStart": 0,
+      "charEnd": 447
+    },
+    {
+      "role": "narrator",
+      "text": "The Indian stepped forward, greeted the king, and wished him joy of the festival. Then he set down a present: a man of gold, set with jewels, holding a golden trumpet.",
+      "paraIndex": 3,
+      "charStart": 0,
+      "charEnd": 167
+    },
+    {
+      "role": "narrator",
+      "text": "King Sabur looked at the shining figure and asked,",
+      "paraIndex": 4,
+      "charStart": 0,
+      "charEnd": 51
+    },
+    {
+      "role": "king",
+      "text": "O sage, what is the virtue of this gift?",
+      "paraIndex": 4,
+      "charStart": 52,
+      "charEnd": 92
+    },
+    {
+      "role": "narrator",
+      "text": "The Indian said,",
+      "paraIndex": 5,
+      "charStart": 0,
+      "charEnd": 17
+    },
+    {
+      "role": "indian306",
+      "text": "My lord, if this figure is set at the gate of your city, it will be a guardian. If an enemy comes in with harm in mind, the golden man will blow the trumpet, and the warning will sound through the streets. People will have time to close the gates and keep the peace.",
+      "paraIndex": 5,
+      "charStart": 18,
+      "charEnd": 284
+    },
+    {
+      "role": "narrator",
+      "text": "The king marvelled.",
+      "paraIndex": 6,
+      "charStart": 0,
+      "charEnd": 20
+    },
+    {
+      "role": "king",
+      "text": "If this is true,",
+      "paraIndex": 6,
+      "charStart": 21,
+      "charEnd": 37
+    },
+    {
+      "role": "narrator",
+      "text": "he said,",
+      "paraIndex": 6,
+      "charStart": 38,
+      "charEnd": 48
+    },
+    {
+      "role": "king",
+      "text": "I will grant you a wish.",
+      "paraIndex": 6,
+      "charStart": 49,
+      "charEnd": 73
+    },
+    {
+      "role": "narrator",
+      "text": "Then the Greek came forward, greeted the king, and presented a silver basin. In the middle stood a peacock of gold, with twenty-four chicks of the same metal around it.",
+      "paraIndex": 7,
+      "charStart": 0,
+      "charEnd": 168
+    },
+    {
+      "role": "narrator",
+      "text": "King Sabur asked,",
+      "paraIndex": 8,
+      "charStart": 0,
+      "charEnd": 18
+    },
+    {
+      "role": "king",
+      "text": "O sage, what is the virtue of this peacock?",
+      "paraIndex": 8,
+      "charStart": 19,
+      "charEnd": 62
+    },
+    {
+      "role": "narrator",
+      "text": "The Greek said,",
+      "paraIndex": 9,
+      "charStart": 0,
+      "charEnd": 16
+    },
+    {
+      "role": "greek306",
+      "text": "My lord, as each hour of the day or night passes, the peacock will peck one of its young, cry out, and flap its wings, until all twenty-four hours are counted. When the month ends, it will open its mouth, and you will see the crescent moon inside.",
+      "paraIndex": 9,
+      "charStart": 17,
+      "charEnd": 264
+    },
+    {
+      "role": "narrator",
+      "text": "The king said,",
+      "paraIndex": 10,
+      "charStart": 0,
+      "charEnd": 15
+    },
+    {
+      "role": "king",
+      "text": "If this is true, I will grant your wish.",
+      "paraIndex": 10,
+      "charStart": 16,
+      "charEnd": 56
+    },
+    {
+      "role": "narrator",
+      "text": "Then the Persian sage came forward. He greeted the king and presented a horse of the blackest ebony wood, inlaid with gold and jewels, with saddle, bridle, and stirrups fit for a king. The horse was so well made that people in the hall leaned closer to see the grain of the wood and the shine of the fittings.",
+      "paraIndex": 11,
+      "charStart": 0,
+      "charEnd": 309
+    },
+    {
+      "role": "narrator",
+      "text": "King Sabur asked,",
+      "paraIndex": 12,
+      "charStart": 0,
+      "charEnd": 18
+    },
+    {
+      "role": "king",
+      "text": "What is the use of this wooden horse? What is its virtue, and how does it move?",
+      "paraIndex": 12,
+      "charStart": 19,
+      "charEnd": 98
+    },
+    {
+      "role": "narrator",
+      "text": "The Persian said,",
+      "paraIndex": 13,
+      "charStart": 0,
+      "charEnd": 18
+    },
+    {
+      "role": "sage",
+      "text": "My lord, if a rider mounts him, the horse will carry that rider wherever he wishes. It will travel through the air, and it can cover the journey of a year in a single day.",
+      "paraIndex": 13,
+      "charStart": 19,
+      "charEnd": 190
+    },
+    {
+      "role": "narrator",
+      "text": "The king was amazed. Three wonders had come to him on one festival morning: a golden watchman, a golden clock, and a horse that claimed the sky. He thanked the sages and said that if their words proved true, he would give them what they asked.",
+      "paraIndex": 14,
+      "charStart": 0,
+      "charEnd": 243
+    },
+    {
+      "role": "narrator",
+      "text": "He did not take the gifts on trust alone. He kept the three wise men as guests for three days, so that the marvels could be tested fairly. On the third day the figures were brought before him. Each maker showed the secret of his work.",
+      "paraIndex": 15,
+      "charStart": 0,
+      "charEnd": 234
+    },
+    {
+      "role": "narrator",
+      "text": "The golden man lifted the trumpet and blew. The sound was clear and bright, and everyone in the court heard it. The peacock pecked a chick, cried, and flapped its wings, marking the hour. Then the Persian sage mounted the ebony horse. The horse rose with him into the air, circled, and came down again, gently, as a bird comes down to a familiar roof.",
+      "paraIndex": 16,
+      "charStart": 0,
+      "charEnd": 351
+    },
+    {
+      "role": "narrator",
+      "text": "King Sabur watched all this and felt joy rise in him like a laugh.",
+      "paraIndex": 17,
+      "charStart": 0,
+      "charEnd": 67
+    },
+    {
+      "role": "king",
+      "text": "Now I know your words are true,",
+      "paraIndex": 17,
+      "charStart": 68,
+      "charEnd": 99
+    },
+    {
+      "role": "narrator",
+      "text": "he said.",
+      "paraIndex": 17,
+      "charStart": 100,
+      "charEnd": 110
+    },
+    {
+      "role": "king",
+      "text": "I must keep my promise. Ask what you will.",
+      "paraIndex": 17,
+      "charStart": 111,
+      "charEnd": 153
+    },
+    {
+      "role": "narrator",
+      "text": "The sages bowed. The court buzzed with talk. Children who had been allowed to watch pointed at the wooden horse and whispered that they wished they could ride it. The golden peacock stood shining in its basin. The golden man held his trumpet, ready for the gate.",
+      "paraIndex": 18,
+      "charStart": 0,
+      "charEnd": 262
+    },
+    {
+      "role": "narrator",
+      "text": "This story stops at the gifts, because the gifts are wonder enough for one night. A king who loved making had been given three proofs that human hands can do astonishing things: metal that warns, gold that keeps time, and wood that flies. The festival lamps burned on. King Sabur sat among the marvels and smiled. Outside, the city kept its holiday. Inside, three sages waited, and three gifts shone, and the ebony horse stood quiet, as if it already knew the sky.",
+      "paraIndex": 19,
+      "charStart": 0,
+      "charEnd": 464
+    },
+    {
+      "role": "narrator",
+      "text": "Before the hall emptied, the king walked from gift to gift. He touched the golden trumpet, then the peacock’s wing, then the horse’s carved mane.",
+      "paraIndex": 20,
+      "charStart": 0,
+      "charEnd": 146
+    },
+    {
+      "role": "king",
+      "text": "Today,",
+      "paraIndex": 20,
+      "charStart": 147,
+      "charEnd": 153
+    },
+    {
+      "role": "narrator",
+      "text": "he said,",
+      "paraIndex": 20,
+      "charStart": 154,
+      "charEnd": 164
+    },
+    {
+      "role": "king",
+      "text": "my kingdom has been given eyes, a clock, and wings.",
+      "paraIndex": 20,
+      "charStart": 165,
+      "charEnd": 216
+    },
+    {
+      "role": "narrator",
+      "text": "The people cheered, not too loudly, because evening was coming and even a festival must end. The sages were led to guest rooms. The gifts were set where they could be guarded kindly. And King Sabur, who had begun the day on a throne, ended it among three wonders, content to let tomorrow ask its own questions.",
+      "paraIndex": 20,
+      "charStart": 217,
+      "charEnd": 528
+    },
+    {
+      "role": "narrator",
+      "text": "A child at the edge of the hall asked his mother which gift she liked best. She said the peacock, because it kept time. The child said the horse, because it flew. The king, overhearing, smiled and said both answers were good. A kingdom needs warning, and hours, and wonder. That night the three gifts stood together, and the festival slept.",
+      "paraIndex": 21,
+      "charStart": 0,
+      "charEnd": 340
+    },
+    {
+      "role": "moral",
+      "text": "A kingdom needs warning, hours, and wonder. Both the peacock and the flying horse can be the right gift.",
+      "paraIndex": 22,
+      "charStart": 0,
+      "charEnd": 104
+    }
+  ],
+  "flags": []
+}

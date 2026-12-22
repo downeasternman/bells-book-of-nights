@@ -55,3 +55,5 @@ That night the sea was smooth. Lamps shone in the palace. Julnar sat by the wind
 King Shahriman slept well. In his dream he saw people walking on the sea, dry-footed and smiling, coming home to a window full of light. When he woke, the dream felt almost ordinary, because he had seen it with his own eyes.
 
 The White City woke to another clear day. Julnar opened the window. Far out, the water shone. Somewhere under that shine lived her family, and they knew the way to her door.
+
+Moral: Family can come walking on the sea, dry-footed, to a window full of light. The White City can welcome visitors from under the water.

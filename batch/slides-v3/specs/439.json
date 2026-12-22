@@ -1,0 +1,125 @@
+{
+  "image": 439,
+  "title": "Sindbad the Porter",
+  "age": "6+",
+  "burton": "439-v06-sindbad-hammal-resting-merchants-watered.png",
+  "characters": {
+    "porter": "Sindbad the Hammal, the porter: a tired middle-aged man with a short dark beard, a grey wrapped turban, a patched brown tunic with a rope belt, brown patched trousers, and sandals. He carries a huge bundle of sacks and boxes roped together.",
+    "seaman": "Sindbad the Seaman: a cheerful man with brown hair and a neat beard, a blue robe with gold trim and a yellow sash, cream trousers, and yellow shoes.",
+    "page": "The little foot-page: a small boy, neatly dressed in a green tunic and a little cap.",
+    "guests": "Nobles and great lords in fine bright robes and turbans, sitting in order of rank.",
+    "musicians": "Musicians playing lutes and stringed instruments."
+  },
+  "places": {
+    "market": "The hot, sunny market street of Baghdad in the morning, with stalls, awnings, and shoppers.",
+    "gate": "The wide carved wooden gate of a merchant's house on a quiet street, with swept watered ground and a broad bench beside the door.",
+    "garden": "The merchant's great flower-garden: trees, flowers, a little water channel, and birds on the branches.",
+    "hall": "A grand sitting-room with tables dressed with flowers, fruit, and dishes, and cushions on the floor."
+  },
+  "slides": [
+    {
+      "slide": 1,
+      "paragraph": 1,
+      "camera": "Medium shot.",
+      "place": "market",
+      "cast": [
+        "porter"
+      ],
+      "state": "",
+      "moment": "Sindbad the Hammal stands in the hot market with a pad on his head, waiting to be hired, while shoppers pass by.",
+      "caption": "A porter named Sindbad."
+    },
+    {
+      "slide": 2,
+      "paragraph": 3,
+      "camera": "Medium shot.",
+      "place": "gate",
+      "cast": [
+        "porter"
+      ],
+      "state": "The load sits on the bench beside him.",
+      "moment": "Sindbad sets his heavy load on the broad bench beside the merchant's gate, sits on the edge, and wipes his face with his sleeve, glad of the cool air.",
+      "caption": "A little shade, a little rest."
+    },
+    {
+      "slide": 3,
+      "paragraph": 5,
+      "camera": "Medium shot.",
+      "place": "gate",
+      "cast": [
+        "porter"
+      ],
+      "state": "",
+      "moment": "Sindbad stands and looks through the open gate at the great flower-garden inside, where pages and servants walk among the trees. He lifts his eyes in wonder.",
+      "caption": "Inside was a great flower-garden."
+    },
+    {
+      "slide": 4,
+      "paragraph": 8,
+      "camera": "Medium shot.",
+      "place": "gate",
+      "cast": [
+        "porter",
+        "page"
+      ],
+      "state": "",
+      "moment": "A little foot-page comes out of the gate, smiling, and catches Sindbad by the hand just as he is about to take up his burden again.",
+      "caption": "Come in and speak with my lord."
+    },
+    {
+      "slide": 5,
+      "paragraph": 12,
+      "camera": "Medium-wide shot.",
+      "place": "garden",
+      "cast": [
+        "porter",
+        "page"
+      ],
+      "state": "",
+      "moment": "The page leads Sindbad along the cool garden path beside a little water channel. Birds hop on the branches, and the bright house waits beyond the garden.",
+      "caption": "The path was cool under his feet."
+    },
+    {
+      "slide": 6,
+      "paragraph": 14,
+      "camera": "Wide shot.",
+      "place": "hall",
+      "cast": [
+        "porter",
+        "seaman",
+        "guests",
+        "musicians"
+      ],
+      "state": "",
+      "moment": "Sindbad stops in the doorway of the grand sitting-room, head bowed, while nobles sit at flower-dressed tables and musicians play. Sindbad the Seaman sits in the highest place, looking at him kindly.",
+      "caption": "This must be a king's palace."
+    },
+    {
+      "slide": 7,
+      "paragraph": 19,
+      "camera": "Medium shot.",
+      "place": "hall",
+      "cast": [
+        "seaman",
+        "porter",
+        "guests"
+      ],
+      "state": "",
+      "moment": "Sindbad the Seaman smiles warmly at the shy porter and tells him that they share the same name. The guests lean in to listen.",
+      "caption": "Your name is the same as mine."
+    },
+    {
+      "slide": 8,
+      "paragraph": 24,
+      "camera": "Medium shot.",
+      "place": "hall",
+      "cast": [
+        "seaman",
+        "porter"
+      ],
+      "state": "",
+      "moment": "The two men named Sindbad sit together among the flowers. Sindbad the Seaman pours the porter a cup of cool water, and the porter smiles, at ease at last.",
+      "caption": "Two men named Sindbad sat together."
+    }
+  ]
+}

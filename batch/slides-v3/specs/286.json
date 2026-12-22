@@ -1,0 +1,93 @@
+{
+  "image": 286,
+  "title": "The Dog and the Gold Dish",
+  "age": "5+",
+  "burton": "286-v04-hungry-debtor-watches-four-dogs.png",
+  "characters": {
+    "man": "The poor man: messy brown hair, a worried face, and a torn brown tunic full of holes.",
+    "dog": "The kind dog: a golden dog with a gold collar and a blue coat with gold swirls.",
+    "dogs": "Three more fine dogs with gold collars: a cream dog, a tan dog, and a golden dog in a red coat.",
+    "host": "The host: a black beard, a white turban with a blue feather and a red jewel, and a blue robe.",
+    "lady": "The host's wife: black hair, a small gold tiara, and a dark blue gown with gold trim.",
+    "keeper": "The dog keeper: brown hair, a green tunic, and a red sash.",
+    "guests": "Well-dressed guests in bright robes and headscarves."
+  },
+  "places": {
+    "road": "A long dusty road through dry hills.",
+    "hall": "A grand hall: cream pillars with gold spots, arches, a red sofa, patterned rugs, and blue vases.",
+    "market": "A small town market stall with cloth and pots.",
+    "home_street": "A friendly town street outside the man's little house, with a plain clay bowl by his door."
+  },
+  "slides": [
+    {
+      "slide": 1,
+      "paragraph": 1,
+      "camera": "Wide shot.",
+      "place": "road",
+      "cast": ["man"],
+      "state": "",
+      "moment": "The poor man trudges along a long dusty road with worn-out shoes and an empty bag. His long shadow walks beside him.",
+      "caption": "A worried man walks a long road."
+    },
+    {
+      "slide": 2,
+      "paragraph": 2,
+      "camera": "Wide shot.",
+      "place": "hall",
+      "cast": ["man", "host", "lady", "guests"],
+      "state": "",
+      "moment": "Guests greet the host and his wife at the far end of the grand hall. The poor man sits shyly in a far corner, hoping no one notices him.",
+      "caption": "He sits in the corner of a grand hall."
+    },
+    {
+      "slide": 3,
+      "paragraph": 3,
+      "camera": "Medium shot.",
+      "place": "hall",
+      "cast": ["keeper", "dog", "dogs", "man"],
+      "state": "",
+      "moment": "The keeper sets a gold dish of food in front of each of the four fine dogs. In the corner, the hungry man stares at the food and his tummy rumbles.",
+      "caption": "Four dogs, four gold dishes."
+    },
+    {
+      "slide": 4,
+      "paragraph": 5,
+      "camera": "Medium shot.",
+      "place": "hall",
+      "cast": ["dog", "man"],
+      "state": "",
+      "moment": "The kind golden dog steps back from its gold dish and tilts its head at the man, as if to say, come and eat.",
+      "caption": "The kind dog steps back."
+    },
+    {
+      "slide": 5,
+      "paragraph": 7,
+      "camera": "Close shot.",
+      "place": "hall",
+      "cast": ["dog", "man", "dogs"],
+      "state": "",
+      "moment": "The golden dog pushes the gold dish across the rug with its paw, right up to the kneeling man's knees. The man looks amazed. The other dogs keep eating.",
+      "caption": "The dog pushes the gold dish to him."
+    },
+    {
+      "slide": 6,
+      "paragraph": 9,
+      "camera": "Medium shot.",
+      "place": "market",
+      "cast": ["man"],
+      "state": "The man now wears a clean brown tunic with no holes.",
+      "moment": "The man smiles behind his own little market stall, selling cloth and pots to a customer.",
+      "caption": "He trades, and pays his debts."
+    },
+    {
+      "slide": 7,
+      "paragraph": 15,
+      "camera": "Medium shot.",
+      "place": "home_street",
+      "cast": ["man"],
+      "state": "The man wears a clean brown tunic with no holes.",
+      "moment": "The man sets down a bowl of food for two happy stray dogs and holds out a loaf to a tired traveller.",
+      "caption": "Once a dog pushed a dish to me."
+    }
+  ]
+}

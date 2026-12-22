@@ -1,0 +1,105 @@
+{
+  "image": 319,
+  "title": "Escape from the Meadow",
+  "age": "6+",
+  "burton": "319-v05-meadow-prince-mounts-ebony-horse.png",
+  "characters": {
+    "prince": "Prince Kamar al-Akmar: a short dark beard, a dark grey turban, a dark brown robe, grey trousers, and brown boots.",
+    "shams": "Princess Shams al-Nahar: long wavy brown hair and a blue gown with gold patterns.",
+    "horse": "The ebony horse: a brown jointed wooden horse with peg joints, a carved mane, a dark brown saddle, and a black bridle.",
+    "sage": "The Persian sage: an old man with a long grey beard, a tall black hat, and a dark purple robe.",
+    "greek_king": "The King of the Greeks: a short grey beard, a gold laurel crown, and a white robe with purple trim.",
+    "court": "Greek courtiers on horseback in white and blue robes.",
+    "doctors": "Two doctors with grey beards in long brown robes, carrying little bottles.",
+    "soldiers": "Small soldiers in silver helmets with round shields and tall spears pointing straight up."
+  },
+  "places": {
+    "garden": "A quiet palace garden with flowers, bees, and a little domed summer-house.",
+    "sky_low": "Up in the blue sky over green hills and fields.",
+    "meadow": "A wide green meadow with streams and trees, broken stone columns and ruins, and purple, red, and blue army tents far off.",
+    "palace_room": "A room in the Greek palace: white pillars, cushions, and a window.",
+    "treasure_room": "A Greek treasure room: chests, gold plates, and lamps on shelves."
+  },
+  "slides": [
+    {
+      "slide": 1,
+      "paragraph": 1,
+      "camera": "Medium-wide shot.",
+      "place": "garden",
+      "cast": ["shams", "prince", "horse"],
+      "state": "",
+      "moment": "Shams al-Nahar waves from the door of the little summer-house as the prince walks off to tell his father. The ebony horse stands still by the door, and bees buzz among the flowers.",
+      "caption": "Wait here. I will tell my father."
+    },
+    {
+      "slide": 2,
+      "paragraph": 2,
+      "camera": "Medium shot.",
+      "place": "sky_low",
+      "cast": ["sage", "shams", "horse"],
+      "state": "The sage rides the horse with Shams al-Nahar sitting behind him.",
+      "moment": "The sly old sage flies off on the horse with Shams al-Nahar behind him. She looks back at the garden, worried, realising it is a trick.",
+      "caption": "The Prince did not send this man!"
+    },
+    {
+      "slide": 3,
+      "paragraph": 4,
+      "camera": "Wide shot.",
+      "place": "meadow",
+      "cast": ["greek_king", "court", "sage", "shams", "horse"],
+      "state": "",
+      "moment": "The King of the Greeks rides up with his court. Shams al-Nahar points firmly at the sage and shakes her head: I do not know him!",
+      "caption": "He carried me away by a trick."
+    },
+    {
+      "slide": 4,
+      "paragraph": 5,
+      "camera": "Medium shot.",
+      "place": "palace_room",
+      "cast": ["shams", "doctors"],
+      "state": "",
+      "moment": "Shams al-Nahar sits sadly on a cushion by the window, refusing to smile, while two doctors hold up little bottles and scratch their heads.",
+      "caption": "No doctor could cheer her."
+    },
+    {
+      "slide": 5,
+      "paragraph": 9,
+      "camera": "Medium shot.",
+      "place": "treasure_room",
+      "cast": ["prince", "horse", "greek_king"],
+      "state": "The prince carries a small leather healer's bag over his shoulder.",
+      "moment": "Dressed as a healer, the prince walks around the ebony horse in the treasure room, quietly checking that both pins are still in place. The King watches, curious.",
+      "caption": "The pins were still in place."
+    },
+    {
+      "slide": 6,
+      "paragraph": 10,
+      "camera": "Medium shot.",
+      "place": "palace_room",
+      "cast": ["prince", "shams"],
+      "state": "The prince carries a small leather healer's bag over his shoulder.",
+      "moment": "The prince leans close and whispers. Shams al-Nahar looks up and knows him, her face lighting up with joy, and he holds a finger to his lips.",
+      "caption": "I am Kamar al-Akmar."
+    },
+    {
+      "slide": 7,
+      "paragraph": 15,
+      "camera": "Wide shot.",
+      "place": "meadow",
+      "cast": ["prince", "shams", "horse", "soldiers", "greek_king"],
+      "state": "The prince and Shams al-Nahar sit on the horse together, with the soldiers and the King small and far away.",
+      "moment": "Far from the watching army, the prince sits in the saddle and ties a strong sash around Shams al-Nahar behind him so she sits safely.",
+      "caption": "Stay where you are until the work is done."
+    },
+    {
+      "slide": 8,
+      "paragraph": 16,
+      "camera": "Low angle looking up.",
+      "place": "meadow",
+      "cast": ["prince", "shams", "horse", "soldiers", "greek_king"],
+      "state": "Both ride the horse together.",
+      "moment": "The horse rises high over the meadow with both riders. The King and his soldiers stand small below, pointing up in surprise.",
+      "caption": "Escape from the meadow!"
+    }
+  ]
+}

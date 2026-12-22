@@ -52,3 +52,5 @@ The wazir’s eyes filled. He kissed her forehead. “Then I will take you to th
 Shahrazad smiled. She was not loud. She was not proud. She was only sure. In the lamplight she looked like a girl who had already begun the first sentence of a very long night, and who meant to finish it in her own good time.
 
 The wazir rose, still worried, still loving, and went to prepare the way. Shahrazad stayed by the fountain and looked towards the palace roofs. Tomorrow there would be a wedding. Tomorrow night there would be a story. And if the king’s rule could be changed by courage and a well-told tale, she was ready to try.
+
+Moral: Courage and a well-told tale can stand up to a harsh rule. Shahrazad is ready to try.

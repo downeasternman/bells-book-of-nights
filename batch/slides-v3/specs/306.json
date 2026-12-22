@@ -1,0 +1,95 @@
+{
+  "image": 306,
+  "title": "Three Gifts for the King",
+  "age": "5+",
+  "burton": "306-v05-festival-day-indian-greek-persian.png",
+  "characters": {
+    "king": "King Sabur: a black beard, a gold crown over a purple-and-gold turban with a feather, a red robe with a white fur collar, and blue trousers.",
+    "indian": "The Indian sage: black hair, a gold necklace, and a brown robe with gold patterns.",
+    "greek": "The Greek sage: brown hair, a short brown beard, a gold headband, and a cream toga.",
+    "persian": "The Persian sage: short black hair and a long brown robe with gold patterns.",
+    "trumpeter": "The golden man: a small shining gold figure set with jewels, holding a gold trumpet.",
+    "peacock": "The peacock gift: a silver basin with a gold peacock in the middle and little gold chicks around it.",
+    "horse": "The ebony horse: a black wooden horse with no wings, gold inlay, and a gold saddle.",
+    "court": "Court ladies and courtiers in bright blue, red, and green robes and headscarves.",
+    "poor": "Poor townsfolk in plain patched robes.",
+    "child": "A small boy in a blue tunic, holding his mother's hand."
+  },
+  "places": {
+    "gate": "The palace gate on a festival day, hung with banners.",
+    "hall": "King Sabur's blue palace hall: tall blue-and-cream arches, glowing lanterns, a golden throne on red steps, and a red carpet.",
+    "hall_evening": "The same blue palace hall at evening, with the lanterns glowing warmly."
+  },
+  "slides": [
+    {
+      "slide": 1,
+      "paragraph": 1,
+      "camera": "Wide shot.",
+      "place": "gate",
+      "cast": ["king", "poor"],
+      "state": "",
+      "moment": "On festival day King Sabur stands at the open palace gate, kindly handing out gifts of bread and cloth to the poor.",
+      "caption": "A kind and clever king."
+    },
+    {
+      "slide": 2,
+      "paragraph": 3,
+      "camera": "Wide shot.",
+      "place": "hall",
+      "cast": ["king", "indian", "greek", "persian", "court"],
+      "state": "The three gifts are hidden under cloths.",
+      "moment": "The three wise men walk carefully into the busy festival hall carrying gifts under cloths. King Sabur leans forward on his throne, curious.",
+      "caption": "Three wise makers arrive."
+    },
+    {
+      "slide": 3,
+      "paragraph": 6,
+      "camera": "Medium shot.",
+      "place": "hall",
+      "cast": ["indian", "trumpeter", "king"],
+      "state": "",
+      "moment": "The Indian sage presents the golden man with the trumpet. A thought bubble shows the golden man standing at a city gate, blowing a warning.",
+      "caption": "A golden watchman for the gate."
+    },
+    {
+      "slide": 4,
+      "paragraph": 10,
+      "camera": "Medium shot.",
+      "place": "hall",
+      "cast": ["greek", "peacock", "king"],
+      "state": "",
+      "moment": "The Greek sage holds up the silver basin. The gold peacock pecks one chick, flaps its wings, and cries out the hour. The king laughs with delight.",
+      "caption": "A peacock that counts the hours."
+    },
+    {
+      "slide": 5,
+      "paragraph": 14,
+      "camera": "Medium shot.",
+      "place": "hall",
+      "cast": ["persian", "horse", "king", "court"],
+      "state": "",
+      "moment": "The Persian sage pats the black ebony horse. A thought bubble shows the horse flying over the clouds. The courtiers lean closer to look.",
+      "caption": "A horse that can fly through the sky."
+    },
+    {
+      "slide": 6,
+      "paragraph": 17,
+      "camera": "Wide shot.",
+      "place": "hall",
+      "cast": ["persian", "horse", "trumpeter", "king", "court"],
+      "state": "The Persian sage rides the ebony horse.",
+      "moment": "The Persian sage rides the ebony horse up into the air under the high arches. The golden man blows his trumpet, and the court gazes up in wonder.",
+      "caption": "All three gifts are true!"
+    },
+    {
+      "slide": 7,
+      "paragraph": 22,
+      "camera": "Medium shot.",
+      "place": "hall_evening",
+      "cast": ["child", "court", "king", "horse", "peacock", "trumpeter"],
+      "state": "",
+      "moment": "A small boy points at the ebony horse, and his mother points at the peacock. King Sabur smiles at them from among the three gifts.",
+      "caption": "Which gift do you like best?"
+    }
+  ]
+}

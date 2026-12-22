@@ -1,0 +1,454 @@
+{
+  "image": 613,
+  "reviewed": true,
+  "roles": {
+    "badrbasim": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-5%",
+      "pitch": "+2Hz"
+    },
+    "julnar": {
+      "voice": "en-GB-SoniaNeural",
+      "rate": "-5%",
+      "pitch": "+2Hz"
+    },
+    "moral": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-15%",
+      "pitch": "-30Hz"
+    },
+    "narrator": {
+      "voice": "en-GB-SoniaNeural",
+      "rate": "-5%",
+      "pitch": "+0Hz"
+    },
+    "salih": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-5%",
+      "pitch": "+0Hz"
+    }
+  },
+  "segments": [
+    {
+      "role": "narrator",
+      "text": "Badr Basim was the son of King Shahriman and Queen Julnar the Sea-Born. He grew up in the White City by the shore, and he loved both the land and the water. From his father he learned the ways of a palace on dry ground. From his mother he learned that the sea was not only a wide blue field. It was a country, with people and houses and roads of its own.",
+      "paraIndex": 0,
+      "charStart": 0,
+      "charEnd": 354
+    },
+    {
+      "role": "narrator",
+      "text": "When Badr Basim was old enough to rule, his father left the kingdom in his care. Badr Basim tried to be a fair king. He listened to the people. He walked in the gardens. He often stood at the window where his mother had once watched the sea, and he wondered what lay under the waves.",
+      "paraIndex": 1,
+      "charStart": 0,
+      "charEnd": 283
+    },
+    {
+      "role": "narrator",
+      "text": "One season his uncle Salih came to visit. Salih was Julnar’s brother, a prince of the sea. He walked up out of the water as easily as another man walks up a beach, and the palace welcomed him. For several days he stayed with his sister and his nephew. They ate together. They talked of old times. Salih told stories of coral halls and fish that shone like lamps.",
+      "paraIndex": 2,
+      "charStart": 0,
+      "charEnd": 362
+    },
+    {
+      "role": "narrator",
+      "text": "On the last morning of the visit, Salih said he must go home.",
+      "paraIndex": 3,
+      "charStart": 0,
+      "charEnd": 62
+    },
+    {
+      "role": "salih",
+      "text": "My mother is waiting,",
+      "paraIndex": 3,
+      "charStart": 63,
+      "charEnd": 84
+    },
+    {
+      "role": "narrator",
+      "text": "he said.",
+      "paraIndex": 3,
+      "charStart": 85,
+      "charEnd": 95
+    },
+    {
+      "role": "salih",
+      "text": "I have been away too long.",
+      "paraIndex": 3,
+      "charStart": 96,
+      "charEnd": 122
+    },
+    {
+      "role": "narrator",
+      "text": "Badr Basim asked him to stay one more day, and Salih agreed. After the morning meal, Badr Basim said,",
+      "paraIndex": 4,
+      "charStart": 0,
+      "charEnd": 102
+    },
+    {
+      "role": "badrbasim",
+      "text": "Come, Uncle, let us walk in the garden.",
+      "paraIndex": 4,
+      "charStart": 103,
+      "charEnd": 142
+    },
+    {
+      "role": "narrator",
+      "text": "They walked among the trees. The air was warm. Birds moved in the leaves. At last Badr Basim lay down in the shade to rest. Salih sat beside him. For a while they were quiet. Then Badr Basim spoke.",
+      "paraIndex": 5,
+      "charStart": 0,
+      "charEnd": 197
+    },
+    {
+      "role": "badrbasim",
+      "text": "Uncle,",
+      "paraIndex": 6,
+      "charStart": 1,
+      "charEnd": 7
+    },
+    {
+      "role": "narrator",
+      "text": "he said,",
+      "paraIndex": 6,
+      "charStart": 8,
+      "charEnd": 18
+    },
+    {
+      "role": "badrbasim",
+      "text": "I have lived all my life with one foot on the land and one foot in stories of the sea. My mother can walk on the water. You can dive and come back smiling. I want to see your country. I want to see my grandmother. I want to know the place my mother came from.",
+      "paraIndex": 6,
+      "charStart": 19,
+      "charEnd": 278
+    },
+    {
+      "role": "narrator",
+      "text": "Salih looked at him kindly.",
+      "paraIndex": 7,
+      "charStart": 0,
+      "charEnd": 28
+    },
+    {
+      "role": "salih",
+      "text": "The sea is beautiful,",
+      "paraIndex": 7,
+      "charStart": 29,
+      "charEnd": 50
+    },
+    {
+      "role": "narrator",
+      "text": "he said.",
+      "paraIndex": 7,
+      "charStart": 51,
+      "charEnd": 61
+    },
+    {
+      "role": "salih",
+      "text": "It is also deep. A person of the land cannot simply jump in and hope for the best.",
+      "paraIndex": 7,
+      "charStart": 62,
+      "charEnd": 144
+    },
+    {
+      "role": "badrbasim",
+      "text": "Then teach me the safe way,",
+      "paraIndex": 8,
+      "charStart": 1,
+      "charEnd": 28
+    },
+    {
+      "role": "narrator",
+      "text": "said Badr Basim.",
+      "paraIndex": 8,
+      "charStart": 29,
+      "charEnd": 47
+    },
+    {
+      "role": "badrbasim",
+      "text": "I am ready to learn.",
+      "paraIndex": 8,
+      "charStart": 48,
+      "charEnd": 68
+    },
+    {
+      "role": "narrator",
+      "text": "Salih thought for a moment. He knew his nephew was determined. He also knew that Julnar would worry if her son went under the sea without a word. Badr Basim saw the worry in his uncle’s face.",
+      "paraIndex": 9,
+      "charStart": 0,
+      "charEnd": 191
+    },
+    {
+      "role": "badrbasim",
+      "text": "I will tell my mother,",
+      "paraIndex": 10,
+      "charStart": 1,
+      "charEnd": 23
+    },
+    {
+      "role": "narrator",
+      "text": "he said.",
+      "paraIndex": 10,
+      "charStart": 24,
+      "charEnd": 34
+    },
+    {
+      "role": "badrbasim",
+      "text": "I will not vanish like a secret. But I do not want to wait another year. Please take me today.",
+      "paraIndex": 10,
+      "charStart": 35,
+      "charEnd": 129
+    },
+    {
+      "role": "narrator",
+      "text": "They went back to the palace and found Julnar in the cool hall. Badr Basim told her his wish. Julnar listened. She was proud, and she was careful.",
+      "paraIndex": 11,
+      "charStart": 0,
+      "charEnd": 146
+    },
+    {
+      "role": "julnar",
+      "text": "The sea is my home,",
+      "paraIndex": 12,
+      "charStart": 1,
+      "charEnd": 20
+    },
+    {
+      "role": "narrator",
+      "text": "she said,",
+      "paraIndex": 12,
+      "charStart": 21,
+      "charEnd": 32
+    },
+    {
+      "role": "julnar",
+      "text": "and it can be your home for a visit, if you go with your uncle and wear what he gives you. Promise me you will stay beside him. Promise me you will come back.",
+      "paraIndex": 12,
+      "charStart": 33,
+      "charEnd": 191
+    },
+    {
+      "role": "badrbasim",
+      "text": "I promise,",
+      "paraIndex": 13,
+      "charStart": 1,
+      "charEnd": 11
+    },
+    {
+      "role": "narrator",
+      "text": "said Badr Basim.",
+      "paraIndex": 13,
+      "charStart": 12,
+      "charEnd": 29
+    },
+    {
+      "role": "narrator",
+      "text": "Julnar turned to her brother.",
+      "paraIndex": 14,
+      "charStart": 0,
+      "charEnd": 30
+    },
+    {
+      "role": "julnar",
+      "text": "Keep him safe, Salih. Show him our mother’s house. Then bring him home.",
+      "paraIndex": 14,
+      "charStart": 31,
+      "charEnd": 102
+    },
+    {
+      "role": "salih",
+      "text": "I will,",
+      "paraIndex": 15,
+      "charStart": 1,
+      "charEnd": 8
+    },
+    {
+      "role": "narrator",
+      "text": "said Salih.",
+      "paraIndex": 15,
+      "charStart": 9,
+      "charEnd": 21
+    },
+    {
+      "role": "narrator",
+      "text": "He drew a seal-ring from his finger. Old names were written on it, names of protection. He gave the ring to Badr Basim.",
+      "paraIndex": 16,
+      "charStart": 0,
+      "charEnd": 119
+    },
+    {
+      "role": "salih",
+      "text": "Put this on,",
+      "paraIndex": 17,
+      "charStart": 1,
+      "charEnd": 13
+    },
+    {
+      "role": "narrator",
+      "text": "he said.",
+      "paraIndex": 17,
+      "charStart": 14,
+      "charEnd": 24
+    },
+    {
+      "role": "salih",
+      "text": "It will keep you safe from drowning, and from the harm of great creatures in the deep. Wear it, and the water will treat you as it treats us.",
+      "paraIndex": 17,
+      "charStart": 25,
+      "charEnd": 166
+    },
+    {
+      "role": "narrator",
+      "text": "Badr Basim set the ring on his finger. It fitted as if it had been made for him. He felt no magic spark, only a quiet steadiness, the way a good rope feels steady in the hand.",
+      "paraIndex": 18,
+      "charStart": 0,
+      "charEnd": 175
+    },
+    {
+      "role": "narrator",
+      "text": "They walked down from the palace to the shore. Servants watched from a distance. Julnar came as far as the last dry stones and stood there, shading her eyes. The sea was calm. Small waves folded and unfolded on the sand.",
+      "paraIndex": 19,
+      "charStart": 0,
+      "charEnd": 220
+    },
+    {
+      "role": "narrator",
+      "text": "Salih took off his shoes and set them on a rock. Badr Basim did the same. The water touched their feet, cool and clear.",
+      "paraIndex": 20,
+      "charStart": 0,
+      "charEnd": 119
+    },
+    {
+      "role": "salih",
+      "text": "When we dive,",
+      "paraIndex": 21,
+      "charStart": 1,
+      "charEnd": 14
+    },
+    {
+      "role": "narrator",
+      "text": "said Salih,",
+      "paraIndex": 21,
+      "charStart": 15,
+      "charEnd": 28
+    },
+    {
+      "role": "salih",
+      "text": "open your eyes. Do not hold your breath as if you were afraid. Breathe as you breathe in air. Stay close to me. If you wish to rise, tell me, and we will rise.",
+      "paraIndex": 21,
+      "charStart": 29,
+      "charEnd": 188
+    },
+    {
+      "role": "narrator",
+      "text": "Badr Basim nodded. His heart beat fast, not with fear alone, but with the feeling of a door about to open.",
+      "paraIndex": 22,
+      "charStart": 0,
+      "charEnd": 106
+    },
+    {
+      "role": "narrator",
+      "text": "They waded until the water reached their waists. Salih looked back once at Julnar. She lifted her hand. Then uncle and nephew bent together and dived.",
+      "paraIndex": 23,
+      "charStart": 0,
+      "charEnd": 150
+    },
+    {
+      "role": "narrator",
+      "text": "The sea closed over Badr Basim’s head. For one instant he remembered every warning he had ever heard about water. Then he opened his eyes.",
+      "paraIndex": 24,
+      "charStart": 0,
+      "charEnd": 138
+    },
+    {
+      "role": "narrator",
+      "text": "He could see.",
+      "paraIndex": 25,
+      "charStart": 0,
+      "charEnd": 13
+    },
+    {
+      "role": "narrator",
+      "text": "Light came down in long pale ribbons. Fish moved past him, silver and blue and gold. The ring sat quiet on his finger. He breathed, and the water did not choke him. He laughed, and bubbles rose, and Salih smiled.",
+      "paraIndex": 26,
+      "charStart": 0,
+      "charEnd": 212
+    },
+    {
+      "role": "salih",
+      "text": "Follow me,",
+      "paraIndex": 27,
+      "charStart": 1,
+      "charEnd": 11
+    },
+    {
+      "role": "narrator",
+      "text": "said Salih, though under the sea his voice sounded near and clear.",
+      "paraIndex": 27,
+      "charStart": 12,
+      "charEnd": 79
+    },
+    {
+      "role": "narrator",
+      "text": "They swam and walked by turns. Sometimes the bottom was sand. Sometimes it was rock with gardens of weed. Badr Basim saw shells, and a turtle, and a school of little fish that turned all at once like a single thought. Above them the surface shone like a ceiling of glass.",
+      "paraIndex": 28,
+      "charStart": 0,
+      "charEnd": 271
+    },
+    {
+      "role": "narrator",
+      "text": "Julnar, on the shore, watched the place where they had gone down. The water smoothed. She waited, trusting her brother, and trusting the ring.",
+      "paraIndex": 29,
+      "charStart": 0,
+      "charEnd": 142
+    },
+    {
+      "role": "narrator",
+      "text": "Under the sea, Badr Basim kept close to Salih. He was not lost. He was visiting. Ahead of them the water grew deeper and bluer, and Salih pointed towards a distant glow that might have been a city.",
+      "paraIndex": 30,
+      "charStart": 0,
+      "charEnd": 197
+    },
+    {
+      "role": "salih",
+      "text": "That way lies my mother’s house,",
+      "paraIndex": 31,
+      "charStart": 1,
+      "charEnd": 33
+    },
+    {
+      "role": "narrator",
+      "text": "he said.",
+      "paraIndex": 31,
+      "charStart": 34,
+      "charEnd": 44
+    },
+    {
+      "role": "salih",
+      "text": "We will go slowly. There is no hurry. The sea keeps its wonders for people who look.",
+      "paraIndex": 31,
+      "charStart": 45,
+      "charEnd": 129
+    },
+    {
+      "role": "narrator",
+      "text": "Badr Basim looked. He saw a ray glide over the sand like a soft kite. He saw light catch on the ring. He felt the strangeness of walking where ships sailed, and he felt safe because his uncle was beside him.",
+      "paraIndex": 32,
+      "charStart": 0,
+      "charEnd": 207
+    },
+    {
+      "role": "narrator",
+      "text": "They went on, two figures moving through the clear deep, until the shore was far behind and the sea country opened around them. The dive was done. The visit had begun. And above, on the dry stones, Julnar stood in the sun and waited for her son to come home again, as he had promised.",
+      "paraIndex": 33,
+      "charStart": 0,
+      "charEnd": 284
+    },
+    {
+      "role": "moral",
+      "text": "Keep the promise to come home. A walk in the deep is a visit, and the shore still waits in the sun.",
+      "paraIndex": 34,
+      "charStart": 0,
+      "charEnd": 99
+    }
+  ],
+  "flags": []
+}

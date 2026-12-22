@@ -1,0 +1,556 @@
+{
+  "image": 297,
+  "reviewed": true,
+  "roles": {
+    "beggar297": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-5%",
+      "pitch": "-4Hz"
+    },
+    "boy297": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-5%",
+      "pitch": "+12Hz"
+    },
+    "child": {
+      "voice": "en-GB-SoniaNeural",
+      "rate": "-5%",
+      "pitch": "+14Hz"
+    },
+    "devoutman297": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-5%",
+      "pitch": "+0Hz"
+    },
+    "fishseller297": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-5%",
+      "pitch": "+2Hz"
+    },
+    "moral": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-15%",
+      "pitch": "-30Hz"
+    },
+    "narrator": {
+      "voice": "en-GB-SoniaNeural",
+      "rate": "-5%",
+      "pitch": "+0Hz"
+    },
+    "son297": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-5%",
+      "pitch": "+14Hz"
+    },
+    "wife": {
+      "voice": "en-GB-SoniaNeural",
+      "rate": "-5%",
+      "pitch": "+4Hz"
+    },
+    "woman297": {
+      "voice": "en-GB-SoniaNeural",
+      "rate": "-5%",
+      "pitch": "+6Hz"
+    }
+  },
+  "segments": [
+    {
+      "role": "narrator",
+      "text": "There was once a devout man who lived with his family in a small house. The family spun cotton thread. Each day the man sold the yarn, bought fresh cotton, and used the profit to buy bread and oil and whatever else the household needed. It was a plain life, but it was steady, and they were grateful for it.",
+      "paraIndex": 0,
+      "charStart": 0,
+      "charEnd": 307
+    },
+    {
+      "role": "narrator",
+      "text": "One morning he sold the yarn as usual. On the way home he met a friend who was in need. The friend did not beg loudly. He only said that the cupboard was empty and the children were hungry. The devout man put the yarn money into his friend’s hand.",
+      "paraIndex": 1,
+      "charStart": 0,
+      "charEnd": 248
+    },
+    {
+      "role": "devoutman297",
+      "text": "Take it,",
+      "paraIndex": 1,
+      "charStart": 249,
+      "charEnd": 257
+    },
+    {
+      "role": "narrator",
+      "text": "he said.",
+      "paraIndex": 1,
+      "charStart": 258,
+      "charEnd": 268
+    },
+    {
+      "role": "devoutman297",
+      "text": "We will manage.",
+      "paraIndex": 1,
+      "charStart": 269,
+      "charEnd": 284
+    },
+    {
+      "role": "narrator",
+      "text": "When he reached home, his family asked,",
+      "paraIndex": 2,
+      "charStart": 0,
+      "charEnd": 40
+    },
+    {
+      "role": "wife",
+      "text": "Where is the cotton? Where is the food?",
+      "paraIndex": 2,
+      "charStart": 41,
+      "charEnd": 80
+    },
+    {
+      "role": "narrator",
+      "text": "He told them the truth. They were not angry, but they were worried.",
+      "paraIndex": 3,
+      "charStart": 0,
+      "charEnd": 68
+    },
+    {
+      "role": "wife",
+      "text": "How shall we eat?",
+      "paraIndex": 3,
+      "charStart": 69,
+      "charEnd": 86
+    },
+    {
+      "role": "narrator",
+      "text": "they said.",
+      "paraIndex": 3,
+      "charStart": 87,
+      "charEnd": 99
+    },
+    {
+      "role": "wife",
+      "text": "We have nothing left to sell.",
+      "paraIndex": 3,
+      "charStart": 100,
+      "charEnd": 129
+    },
+    {
+      "role": "narrator",
+      "text": "They looked around the house. There was a cracked trencher, a wooden plate, and a jar. The man took them to the market. No one wanted a cracked plate or an old jar. He stood there a long time, holding the unsaleable things, while buyers passed him by.",
+      "paraIndex": 4,
+      "charStart": 0,
+      "charEnd": 251
+    },
+    {
+      "role": "narrator",
+      "text": "Then a man came through the market carrying a fish. The fish was swollen and smelled so strongly that people pinched their noses and stepped aside. A boy said,",
+      "paraIndex": 5,
+      "charStart": 0,
+      "charEnd": 160
+    },
+    {
+      "role": "boy297",
+      "text": "That fish could walk home by itself.",
+      "paraIndex": 5,
+      "charStart": 161,
+      "charEnd": 197
+    },
+    {
+      "role": "narrator",
+      "text": "A woman said,",
+      "paraIndex": 5,
+      "charStart": 198,
+      "charEnd": 213
+    },
+    {
+      "role": "woman297",
+      "text": "I would not cook that if you paid me.",
+      "paraIndex": 5,
+      "charStart": 214,
+      "charEnd": 251
+    },
+    {
+      "role": "narrator",
+      "text": "The fish-seller looked discouraged. He saw the devout man with the plate and jar and said,",
+      "paraIndex": 5,
+      "charStart": 252,
+      "charEnd": 344
+    },
+    {
+      "role": "fishseller297",
+      "text": "Will you swap your unsaleable goods for mine?",
+      "paraIndex": 5,
+      "charStart": 345,
+      "charEnd": 390
+    },
+    {
+      "role": "narrator",
+      "text": "The devout man almost laughed.",
+      "paraIndex": 6,
+      "charStart": 0,
+      "charEnd": 31
+    },
+    {
+      "role": "devoutman297",
+      "text": "Yes,",
+      "paraIndex": 6,
+      "charStart": 32,
+      "charEnd": 36
+    },
+    {
+      "role": "narrator",
+      "text": "he said. He gave the trencher and the jar, took the smelly fish, and carried it home at arm’s length.",
+      "paraIndex": 6,
+      "charStart": 37,
+      "charEnd": 139
+    },
+    {
+      "role": "narrator",
+      "text": "His family met him at the door and stepped back.",
+      "paraIndex": 7,
+      "charStart": 0,
+      "charEnd": 49
+    },
+    {
+      "role": "wife",
+      "text": "What shall we do with this?",
+      "paraIndex": 7,
+      "charStart": 50,
+      "charEnd": 77
+    },
+    {
+      "role": "narrator",
+      "text": "they asked, waving the air.",
+      "paraIndex": 7,
+      "charStart": 78,
+      "charEnd": 106
+    },
+    {
+      "role": "devoutman297",
+      "text": "We will broil it,",
+      "paraIndex": 8,
+      "charStart": 1,
+      "charEnd": 18
+    },
+    {
+      "role": "narrator",
+      "text": "he said,",
+      "paraIndex": 8,
+      "charStart": 19,
+      "charEnd": 29
+    },
+    {
+      "role": "devoutman297",
+      "text": "and eat it, until a better meal comes. Hunger is a strong spice.",
+      "paraIndex": 8,
+      "charStart": 30,
+      "charEnd": 94
+    },
+    {
+      "role": "narrator",
+      "text": "They opened the windows. They held their noses. Someone fetched a pan. Someone else fetched a knife. The children giggled, because the fish looked offended, as if it knew it was not a prize. One child said,",
+      "paraIndex": 9,
+      "charStart": 0,
+      "charEnd": 207
+    },
+    {
+      "role": "child",
+      "text": "If we cook it, the whole street will know our supper.",
+      "paraIndex": 9,
+      "charStart": 208,
+      "charEnd": 261
+    },
+    {
+      "role": "narrator",
+      "text": "Another said,",
+      "paraIndex": 9,
+      "charStart": 262,
+      "charEnd": 277
+    },
+    {
+      "role": "son297",
+      "text": "Then the street will also know we are brave.",
+      "paraIndex": 9,
+      "charStart": 278,
+      "charEnd": 322
+    },
+    {
+      "role": "narrator",
+      "text": "Their mother tied a cloth over her nose and laughed in spite of herself. The devout man rolled up his sleeves.",
+      "paraIndex": 9,
+      "charStart": 323,
+      "charEnd": 435
+    },
+    {
+      "role": "devoutman297",
+      "text": "A gift that smells bad is still a gift,",
+      "paraIndex": 9,
+      "charStart": 436,
+      "charEnd": 475
+    },
+    {
+      "role": "narrator",
+      "text": "he said.",
+      "paraIndex": 9,
+      "charStart": 476,
+      "charEnd": 486
+    },
+    {
+      "role": "devoutman297",
+      "text": "Let us see what it is willing to become.",
+      "paraIndex": 9,
+      "charStart": 487,
+      "charEnd": 527
+    },
+    {
+      "role": "narrator",
+      "text": "Then they cut it open.",
+      "paraIndex": 9,
+      "charStart": 528,
+      "charEnd": 551
+    },
+    {
+      "role": "narrator",
+      "text": "Inside the fish lay a great pearl.",
+      "paraIndex": 10,
+      "charStart": 0,
+      "charEnd": 34
+    },
+    {
+      "role": "narrator",
+      "text": "The laughter stopped. The smell was forgotten for a moment. The pearl shone, round and pale, as if the sea had hidden a moon in the most unlikely parcel. The family stared at the pearl, and the man came closer and looked.",
+      "paraIndex": 11,
+      "charStart": 0,
+      "charEnd": 221
+    },
+    {
+      "role": "devoutman297",
+      "text": "See if it is pierced,",
+      "paraIndex": 12,
+      "charStart": 1,
+      "charEnd": 22
+    },
+    {
+      "role": "narrator",
+      "text": "he said.",
+      "paraIndex": 12,
+      "charStart": 23,
+      "charEnd": 33
+    },
+    {
+      "role": "devoutman297",
+      "text": "If it has a hole, it may belong to someone who lost it. If it has no hole, it may be a gift meant for us.",
+      "paraIndex": 12,
+      "charStart": 34,
+      "charEnd": 139
+    },
+    {
+      "role": "narrator",
+      "text": "They examined it carefully. It was not pierced. No string had ever run through it. It was whole.",
+      "paraIndex": 13,
+      "charStart": 0,
+      "charEnd": 96
+    },
+    {
+      "role": "narrator",
+      "text": "The next day the man took the pearl to a friend who knew a little about jewels. The friend said it was worth a good sum, but advised him to take it to a more skilful jeweller. The jeweller weighed it with his eyes, named a high price, and paid it. The man hired porters to carry the money home, because there was too much for one pair of arms.",
+      "paraIndex": 14,
+      "charStart": 0,
+      "charEnd": 343
+    },
+    {
+      "role": "narrator",
+      "text": "At the door a beggar met him and asked for help. The devout man remembered the empty cupboard, and the friend he had helped, and the fish no one wanted.",
+      "paraIndex": 15,
+      "charStart": 0,
+      "charEnd": 153
+    },
+    {
+      "role": "devoutman297",
+      "text": "Yesterday we were as you are,",
+      "paraIndex": 15,
+      "charStart": 154,
+      "charEnd": 183
+    },
+    {
+      "role": "narrator",
+      "text": "he said.",
+      "paraIndex": 15,
+      "charStart": 184,
+      "charEnd": 194
+    },
+    {
+      "role": "devoutman297",
+      "text": "Take half.",
+      "paraIndex": 15,
+      "charStart": 195,
+      "charEnd": 205
+    },
+    {
+      "role": "narrator",
+      "text": "He divided the money. The beggar took his half, then smiled and gave it back.",
+      "paraIndex": 16,
+      "charStart": 0,
+      "charEnd": 78
+    },
+    {
+      "role": "beggar297",
+      "text": "I was sent to try you,",
+      "paraIndex": 16,
+      "charStart": 79,
+      "charEnd": 101
+    },
+    {
+      "role": "narrator",
+      "text": "he said.",
+      "paraIndex": 16,
+      "charStart": 102,
+      "charEnd": 112
+    },
+    {
+      "role": "beggar297",
+      "text": "You have been generous when you had little, and generous when you had much. Keep what you have been given.",
+      "paraIndex": 16,
+      "charStart": 113,
+      "charEnd": 219
+    },
+    {
+      "role": "narrator",
+      "text": "The devout man praised the gift and went inside. The family ate a proper meal that night, with windows open for a different reason: not to let a smell out, but to let the evening in. They bought cotton. They spun again. They lived with enough, and they did not become proud.",
+      "paraIndex": 17,
+      "charStart": 0,
+      "charEnd": 274
+    },
+    {
+      "role": "narrator",
+      "text": "Sometimes, when a fisherman passed with a basket, the children would wrinkle their noses and then grin.",
+      "paraIndex": 18,
+      "charStart": 0,
+      "charEnd": 104
+    },
+    {
+      "role": "child",
+      "text": "You never know,",
+      "paraIndex": 18,
+      "charStart": 105,
+      "charEnd": 120
+    },
+    {
+      "role": "narrator",
+      "text": "they would say.",
+      "paraIndex": 18,
+      "charStart": 121,
+      "charEnd": 138
+    },
+    {
+      "role": "child",
+      "text": "The worst fish may hold the best surprise.",
+      "paraIndex": 18,
+      "charStart": 139,
+      "charEnd": 181
+    },
+    {
+      "role": "narrator",
+      "text": "Their father would nod.",
+      "paraIndex": 19,
+      "charStart": 0,
+      "charEnd": 24
+    },
+    {
+      "role": "devoutman297",
+      "text": "And the best surprise,",
+      "paraIndex": 19,
+      "charStart": 25,
+      "charEnd": 47
+    },
+    {
+      "role": "narrator",
+      "text": "he would add,",
+      "paraIndex": 19,
+      "charStart": 48,
+      "charEnd": 63
+    },
+    {
+      "role": "devoutman297",
+      "text": "is not only the pearl. It is that we helped a friend when we had little, and that we were ready to share when we had more.",
+      "paraIndex": 19,
+      "charStart": 64,
+      "charEnd": 186
+    },
+    {
+      "role": "narrator",
+      "text": "The cracked trencher was gone. The smelly fish was gone. The pearl had become bread, cotton, and peace. In the small house the lamps burned quietly, and the family slept, glad of a day that had begun with worry and ended with wonder.",
+      "paraIndex": 20,
+      "charStart": 0,
+      "charEnd": 233
+    },
+    {
+      "role": "narrator",
+      "text": "Before sleep, the youngest child asked to hear the market part again: the fish that nobody wanted, the swap, the smell, and the sudden shine. The father told it softly, and the child laughed at the smell and grew quiet at the pearl.",
+      "paraIndex": 21,
+      "charStart": 0,
+      "charEnd": 233
+    },
+    {
+      "role": "child",
+      "text": "Tomorrow,",
+      "paraIndex": 21,
+      "charStart": 234,
+      "charEnd": 243
+    },
+    {
+      "role": "narrator",
+      "text": "the child said,",
+      "paraIndex": 21,
+      "charStart": 244,
+      "charEnd": 261
+    },
+    {
+      "role": "child",
+      "text": "if I see something ugly, I will look twice.",
+      "paraIndex": 21,
+      "charStart": 262,
+      "charEnd": 305
+    },
+    {
+      "role": "devoutman297",
+      "text": "Look twice,",
+      "paraIndex": 21,
+      "charStart": 308,
+      "charEnd": 319
+    },
+    {
+      "role": "narrator",
+      "text": "said the father,",
+      "paraIndex": 21,
+      "charStart": 320,
+      "charEnd": 338
+    },
+    {
+      "role": "devoutman297",
+      "text": "and be kind the first time. That is the better half of the story.",
+      "paraIndex": 21,
+      "charStart": 339,
+      "charEnd": 404
+    },
+    {
+      "role": "narrator",
+      "text": "Then the lamp was turned low, and the house rested.",
+      "paraIndex": 21,
+      "charStart": 405,
+      "charEnd": 457
+    },
+    {
+      "role": "narrator",
+      "text": "In the morning the windows were opened wide, and the last of the fish smell went out into the street. The pearl was gone to the jeweller, but the wonder stayed. The family spun their cotton, ate their bread, and kept the story like a small lamp: useful, bright, and easy to share.",
+      "paraIndex": 22,
+      "charStart": 0,
+      "charEnd": 280
+    },
+    {
+      "role": "moral",
+      "text": "An unwanted fish can hide a pearl. Keep the wonder like a small lamp, useful, bright, and easy to share.",
+      "paraIndex": 23,
+      "charStart": 0,
+      "charEnd": 104
+    }
+  ],
+  "flags": []
+}

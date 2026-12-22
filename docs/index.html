@@ -97,14 +97,15 @@
   <div id="lock" hidden>
     <form id="lock-form">
       <p id="lock-title">Secret code</p>
+      <div id="lock-message" role="status"></div>
       <label>
-        Type the code
+        Enter code
         <input id="lock-input" type="password" inputmode="numeric" autocomplete="off">
       </label>
-      <div id="lock-message" role="status"></div>
       <div class="lock-actions">
-        <button type="submit">Go!</button>
-        <button type="button" id="lock-cancel">Not now</button>
+        <button type="submit">Enter code</button>
+        <button type="button" id="lock-preview" hidden>Preview</button>
+        <button type="button" id="lock-cancel">Go back</button>
       </div>
     </form>
   </div>

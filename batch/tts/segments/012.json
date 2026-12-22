@@ -12,6 +12,11 @@
       "rate": "-5%",
       "pitch": "-14Hz"
     },
+    "moral": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-15%",
+      "pitch": "-30Hz"
+    },
     "narrator": {
       "voice": "en-GB-SoniaNeural",
       "rate": "-5%",
@@ -354,6 +359,13 @@
       "paraIndex": 26,
       "charStart": 0,
       "charEnd": 190
+    },
+    {
+      "role": "moral",
+      "text": "A giant who answers kindness with boasts can go back under the seal. Keep the cap shut, and carry the quiet jar home.",
+      "paraIndex": 27,
+      "charStart": 0,
+      "charEnd": 117
     }
   ],
   "flags": []

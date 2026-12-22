@@ -1,0 +1,90 @@
+{
+  "image": 184,
+  "title": "The Hidden Jars of Gold",
+  "age": "5+",
+  "burton": "184-v03-kamar-raises-trap-door-carob.png",
+  "characters": {
+    "prince": "Kamar al-Zaman: short brown hair, a small silver crown with jewels, a royal blue tunic with gold trim and a gold collar, a brown belt, and black trousers.",
+    "gardener": "The old gardener: a long white beard, a straw-coloured turban, a green work robe, and a brown apron.",
+    "birds": "Two small quarrelling birds, one yellow and one grey.",
+    "jewel": "The red jewel: a shiny red stone the size of a plum."
+  },
+  "places": {
+    "garden": "A garden by the sea: fruit trees, flowers, bees, stone paths, and a low wall with the shining sea beyond.",
+    "carob": "The far end of the garden: a big carob tree with thick roots, a patch of bare soil, a garden hoe, and the sea beyond the wall.",
+    "vault": "An ancient stone vault under the garden: a winding stone stair, wall torches, and twenty big round golden jars full of gold coins.",
+    "olive_yard": "The garden at evening under the carob tree: baskets of small olives and rows of leather bottles."
+  },
+  "slides": [
+    {
+      "slide": 1,
+      "paragraph": 1,
+      "camera": "Medium shot.",
+      "place": "garden",
+      "cast": ["prince", "gardener"],
+      "state": "Kamar al-Zaman looks dusty from travel.",
+      "moment": "The kind old gardener welcomes tired Kamar al-Zaman into his garden by the sea and hands him a loaf of bread.",
+      "caption": "An old gardener takes in Kamar al-Zaman."
+    },
+    {
+      "slide": 2,
+      "paragraph": 5,
+      "camera": "Medium shot.",
+      "place": "garden",
+      "cast": ["prince", "birds"],
+      "state": "",
+      "moment": "Kamar al-Zaman brushes the dust off his knees after tripping on a root. Above him two small birds squabble in a tree, and something red sparkles among the leaves.",
+      "caption": "Something gleams among the leaves."
+    },
+    {
+      "slide": 3,
+      "paragraph": 6,
+      "camera": "Close shot.",
+      "place": "garden",
+      "cast": ["prince", "jewel"],
+      "state": "",
+      "moment": "Kamar al-Zaman holds the red jewel to his forehead with his eyes closed, smiling with new hope.",
+      "caption": "Budur's red jewel has come back!"
+    },
+    {
+      "slide": 4,
+      "paragraph": 9,
+      "camera": "Medium shot.",
+      "place": "carob",
+      "cast": ["prince"],
+      "state": "",
+      "moment": "Kamar al-Zaman kneels by the carob tree roots and lifts an old wooden trap-door by its iron ring. Cool air and a winding stair are below.",
+      "caption": "A trap-door under the carob tree!"
+    },
+    {
+      "slide": 5,
+      "paragraph": 11,
+      "camera": "Wide shot.",
+      "place": "vault",
+      "cast": ["prince"],
+      "state": "",
+      "moment": "In the glowing vault, Kamar al-Zaman lets a handful of gold coins run through his fingers, amazed. Jar after jar is full of gold.",
+      "caption": "Twenty jars, all full of gold!"
+    },
+    {
+      "slide": 6,
+      "paragraph": 16,
+      "camera": "Medium shot.",
+      "place": "vault",
+      "cast": ["prince", "gardener"],
+      "state": "",
+      "moment": "Kamar al-Zaman proudly shows the old gardener the jars of gold. The gardener stares with his mouth open and his hands on his cheeks.",
+      "caption": "Ten jars for you, and ten for me."
+    },
+    {
+      "slide": 7,
+      "paragraph": 21,
+      "camera": "Medium shot.",
+      "place": "olive_yard",
+      "cast": ["prince", "gardener", "jewel"],
+      "state": "",
+      "moment": "Kamar al-Zaman and the gardener hide gold under small olives in leather bottles. The prince tucks the red jewel into one bottle while the gardener winks.",
+      "caption": "Gold hidden under the olives."
+    }
+  ]
+}

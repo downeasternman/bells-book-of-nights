@@ -61,3 +61,5 @@ Fatimah looked at the purse. She looked at Ma’aruf’s tired face. Her fussing
 “With honey,” said Ma’aruf.
 
 The lamp was lit. The little house grew quiet. Outside, Cairo went on walking in shoes that sometimes needed mending. Inside, a cobbler and his wife sat with an empty purse and a wish, and the honey cake remained a hope for another day.
+
+Moral: An empty purse cannot buy tonight’s cake. Try again tomorrow, and keep the wish.

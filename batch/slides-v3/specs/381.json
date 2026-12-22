@@ -1,0 +1,104 @@
+{
+  "image": 381,
+  "title": "Gold from the Ceiling",
+  "age": "6+",
+  "burton": "381-v05-voice-asks-ali-if-shall.png",
+  "characters": {
+    "ali": "Ali the Cairene: spiky black hair, a bright blue tunic with red, orange, and yellow embroidery, red trousers, and black shoes.",
+    "wife": "Ali's wife: a green headscarf and a long orange dress.",
+    "children": "Ali's two small children: a boy in a yellow tunic and a girl in a pink dress.",
+    "friends": "Ali's party friends in bright silk robes and turbans.",
+    "gatekeepers": "Two friendly Baghdad gatekeepers in brown tunics and helmets.",
+    "servant": "The merchant's servant: a nervous young man in a tan tunic and a little white cap."
+  },
+  "places": {
+    "garden": "A pretty Cairo garden with a fountain, carpets, and a feast of food.",
+    "cairo_door": "The doorway of Ali's house in Cairo in the morning.",
+    "gate": "The big Baghdad city gate at sundown, with a small fire and a cooking pot.",
+    "haunted_street": "A Baghdad street outside a large, grand, shut-up house with a heavy closed door.",
+    "saloon": "A fine upstairs saloon: a gilded ceiling, colourful patterned marble walls, tall arches, pillars, and patterned rugs.",
+    "saloon_night": "The same fine saloon at night: a gilded ceiling, colourful marble walls, and arches, lit only by a small oil lamp."
+  },
+  "slides": [
+    {
+      "slide": 1,
+      "paragraph": 1,
+      "camera": "Medium shot.",
+      "place": "garden",
+      "cast": ["ali", "friends"],
+      "state": "",
+      "moment": "At a garden feast, Ali happily hands out coins from a fast-emptying purse while his friends laugh and eat.",
+      "caption": "Little by little the money went."
+    },
+    {
+      "slide": 2,
+      "paragraph": 2,
+      "camera": "Medium shot.",
+      "place": "cairo_door",
+      "cast": ["ali", "wife", "children"],
+      "state": "Ali carries a small travel bag.",
+      "moment": "Ali kneels and hugs his two children goodbye at the door while his wife watches, hopeful and a little sad.",
+      "caption": "A fresh start."
+    },
+    {
+      "slide": 3,
+      "paragraph": 3,
+      "camera": "Medium shot.",
+      "place": "gate",
+      "cast": ["ali", "gatekeepers"],
+      "state": "Ali's tunic is dusty and torn.",
+      "moment": "At sundown the kind gatekeepers sit by their little fire and share their supper with tired, dusty Ali.",
+      "caption": "Just as the gates were closing."
+    },
+    {
+      "slide": 4,
+      "paragraph": 5,
+      "camera": "Medium shot.",
+      "place": "haunted_street",
+      "cast": ["servant", "ali"],
+      "state": "Ali's tunic is clean again.",
+      "moment": "The nervous servant whispers to Ali beside the shut house. A big thought bubble shows lodgers in nightcaps running out of the door, tripping over their slippers.",
+      "caption": "That house is said to be haunted!"
+    },
+    {
+      "slide": 5,
+      "paragraph": 7,
+      "camera": "Medium shot.",
+      "place": "saloon_night",
+      "cast": ["ali"],
+      "state": "",
+      "moment": "Ali sits calmly on his bedding in the grand saloon, reciting quietly. A small oil lamp makes a gold circle on the floor, and an empty supper bowl sits beside him.",
+      "caption": "A quiet night in the haunted house."
+    },
+    {
+      "slide": 6,
+      "paragraph": 10,
+      "camera": "Medium shot.",
+      "place": "saloon_night",
+      "cast": ["ali"],
+      "state": "",
+      "moment": "Ali looks up at the gilded ceiling, puzzled, with one eyebrow raised and a little smile. There is no one there.",
+      "caption": "Shall I send down the gold?"
+    },
+    {
+      "slide": 7,
+      "paragraph": 12,
+      "camera": "Wide shot.",
+      "place": "saloon_night",
+      "cast": ["ali"],
+      "state": "",
+      "moment": "A bright shower of gold coins pours from the ceiling, bouncing and rolling across the marble. Ali laughs with his arms open, and one coin lands in his supper bowl.",
+      "caption": "Gold from the ceiling!"
+    },
+    {
+      "slide": 8,
+      "paragraph": 21,
+      "camera": "Medium shot.",
+      "place": "saloon",
+      "cast": ["ali", "wife", "children"],
+      "state": "The saloon is tidy, with just a few coins in a dish.",
+      "moment": "Ali, his wife, and the two children sit together in the tidy saloon. The children toss one coin gently and listen to it ring, laughing.",
+      "caption": "The ceiling rained gold!"
+    }
+  ]
+}

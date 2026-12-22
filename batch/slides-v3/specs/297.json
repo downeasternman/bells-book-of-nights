@@ -1,0 +1,97 @@
+{
+  "image": 297,
+  "title": "The Pearl in the Fish",
+  "age": "5+",
+  "burton": "297-v04-devout-man-carries-home-stinking.png",
+  "characters": {
+    "father": "The father: short brown hair and an olive-green tunic.",
+    "mother": "The mother: brown hair in a bun, freckles, and a brown dress with a cream apron.",
+    "boy": "The son: messy brown hair and a cream tunic and trousers.",
+    "girl": "The little daughter: brown pigtails and a cream dress.",
+    "friend": "The friend in need: a thin man in a grey cap and a grey tunic.",
+    "fish_seller": "The fish-seller: a gloomy man in a blue cap and a striped apron.",
+    "fish": "The fish: a big swollen grey-green fish with big round eyes and pouty pink lips.",
+    "pearl": "The pearl: a big round shining white pearl.",
+    "beggar": "The beggar: an old man with a long white beard and a patched brown cloak.",
+    "porters": "Porters in tan tunics carrying heavy sacks.",
+    "shoppers": "Market shoppers in bright robes and headscarves."
+  },
+  "places": {
+    "home": "The family's small cosy home: a spinning wheel, piles of cotton, shelves with colourful pots and painted eggs, a brick fireplace, a window, and a wooden table.",
+    "street": "A quiet town street by day.",
+    "market": "A busy town market with stalls and awnings.",
+    "door": "The front door of the family's small house."
+  },
+  "slides": [
+    {
+      "slide": 1,
+      "paragraph": 1,
+      "camera": "Medium shot.",
+      "place": "home",
+      "cast": ["father", "mother", "boy", "girl"],
+      "state": "",
+      "moment": "The family spins cotton thread together. The mother turns the spinning wheel, the children wind yarn, and the father ties it into bundles to sell.",
+      "caption": "A family who spins cotton."
+    },
+    {
+      "slide": 2,
+      "paragraph": 2,
+      "camera": "Medium shot.",
+      "place": "street",
+      "cast": ["father", "friend"],
+      "state": "",
+      "moment": "The father presses his coins into his sad friend's hand. Take it, we will manage.",
+      "caption": "He gives the money to a friend in need."
+    },
+    {
+      "slide": 3,
+      "paragraph": 6,
+      "camera": "Medium-wide shot.",
+      "place": "market",
+      "cast": ["father", "fish_seller", "fish", "shoppers"],
+      "state": "The father holds a cracked wooden plate and an old jar.",
+      "moment": "The fish-seller carries the big swollen fish through the market with green stink lines rising off it. Shoppers pinch their noses and step aside. The father holds his cracked plate and old jar.",
+      "caption": "That fish could walk home by itself!"
+    },
+    {
+      "slide": 4,
+      "paragraph": 7,
+      "camera": "Medium shot.",
+      "place": "market",
+      "cast": ["father", "fish_seller", "fish"],
+      "state": "",
+      "moment": "The father swaps his cracked plate and old jar for the stinky fish, holding it at arm's length with a funny face.",
+      "caption": "A swap nobody else wanted."
+    },
+    {
+      "slide": 5,
+      "paragraph": 10,
+      "camera": "Medium shot.",
+      "place": "home",
+      "cast": ["father", "mother", "boy", "girl", "fish"],
+      "state": "The windows are flung open. The mother has a cloth tied over her nose.",
+      "moment": "The whole family holds their noses around the table as the father rolls up his sleeves. The children giggle at the grumpy-looking fish.",
+      "caption": "Open the windows!"
+    },
+    {
+      "slide": 6,
+      "paragraph": 11,
+      "camera": "Close shot.",
+      "place": "home",
+      "cast": ["fish", "pearl", "mother", "father", "boy"],
+      "state": "",
+      "moment": "A great shining pearl pops out of the fish's mouth onto the table. Everyone gasps, and sparkles fill the air.",
+      "caption": "Inside the fish lay a great pearl!"
+    },
+    {
+      "slide": 7,
+      "paragraph": 17,
+      "camera": "Medium shot.",
+      "place": "door",
+      "cast": ["father", "beggar", "porters"],
+      "state": "",
+      "moment": "At the door the old beggar smiles and hands the father's half of the money back. The father looks surprised, and the porters set down their sacks.",
+      "caption": "Keep what you have been given."
+    }
+  ]
+}

@@ -35,3 +35,5 @@ The Flea hopped back to her and bounced on a fold of cloth, pleased with himself
 The Mouse nodded. “You did. The merchant is asleep outside, and the gold is here.”
 
 When morning came, the merchant woke on the bench, stretched, and went inside. He looked under his pillow and found no gold. He frowned, wondered, and searched the room, but the Mouse and the Flea stayed hidden and quiet. The house grew still again. The merchant went about his day, and in the wall the two small friends rested beside their glittering store, safe until night.
+
+Moral: A small friend can repay a kindness in the night. By morning the gold is gone from the pillow, and the two of them rest beside it in the wall.

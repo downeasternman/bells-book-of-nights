@@ -17,6 +17,11 @@
       "rate": "-5%",
       "pitch": "-2Hz"
     },
+    "moral": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-15%",
+      "pitch": "-30Hz"
+    },
     "narrator": {
       "voice": "en-GB-SoniaNeural",
       "rate": "-5%",
@@ -301,6 +306,13 @@
       "paraIndex": 23,
       "charStart": 0,
       "charEnd": 407
+    },
+    {
+      "role": "moral",
+      "text": "Careful moves, one after another, can beat a proud expert. Being careful is better than being nervous.",
+      "paraIndex": 24,
+      "charStart": 0,
+      "charEnd": 102
     }
   ],
   "flags": []

@@ -1,0 +1,357 @@
+{
+  "image": 18,
+  "reviewed": true,
+  "roles": {
+    "figure018": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-5%",
+      "pitch": "-12Hz"
+    },
+    "fish018": {
+      "voice": "en-GB-SoniaNeural",
+      "rate": "-5%",
+      "pitch": "+12Hz"
+    },
+    "jinni": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-5%",
+      "pitch": "-14Hz"
+    },
+    "lady018": {
+      "voice": "en-GB-SoniaNeural",
+      "rate": "-5%",
+      "pitch": "+4Hz"
+    },
+    "moral": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-15%",
+      "pitch": "-30Hz"
+    },
+    "narrator": {
+      "voice": "en-GB-SoniaNeural",
+      "rate": "-5%",
+      "pitch": "+0Hz"
+    },
+    "sultan": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-5%",
+      "pitch": "-8Hz"
+    },
+    "wazir": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-5%",
+      "pitch": "-4Hz"
+    }
+  },
+  "segments": [
+    {
+      "role": "narrator",
+      "text": "After the fisherman had met the spirit from the copper jar, the spirit led him past the city and into a wide, quiet country. In the middle of that country lay a mountain lake, blue and still, with four hills standing round it like chairs round a table.",
+      "paraIndex": 0,
+      "charStart": 0,
+      "charEnd": 252
+    },
+    {
+      "role": "jinni",
+      "text": "Cast your net here,",
+      "paraIndex": 1,
+      "charStart": 1,
+      "charEnd": 20
+    },
+    {
+      "role": "narrator",
+      "text": "said the spirit,",
+      "paraIndex": 1,
+      "charStart": 21,
+      "charEnd": 39
+    },
+    {
+      "role": "jinni",
+      "text": "and take what you catch to the Sultan. He will pay you well. Come only once a day.",
+      "paraIndex": 1,
+      "charStart": 40,
+      "charEnd": 122
+    },
+    {
+      "role": "narrator",
+      "text": "The fisherman looked into the water and stared. The fish were not plain silver fish. They were white and red, blue and yellow, bright as painted toys. He cast his net, drew it in, and found four fish, one of each colour. He thanked the spirit, who stamped the ground and vanished, and then he carried the fish home in a bowl of water.",
+      "paraIndex": 2,
+      "charStart": 0,
+      "charEnd": 334
+    },
+    {
+      "role": "narrator",
+      "text": "At the palace the Sultan wondered at the colours. He had never seen fish like them. They lay in the bowl as bright as sweets, white and red, blue and yellow, and they moved as if they still heard the lake. He paid the fisherman four hundred gold pieces and sent the fish to the kitchen, where a new cook-maiden was frying the day’s meals. The fisherman ran home with the gold, bought food for his family, and told them the whole strange day.",
+      "paraIndex": 3,
+      "charStart": 0,
+      "charEnd": 441
+    },
+    {
+      "role": "narrator",
+      "text": "The cook-maiden cleaned the four bright fish and laid them in a pan with oil. One side cooked. She turned them. Then the kitchen wall split open, as neatly as a curtain, and a young lady stepped through. She wore a blue kerchief with tassels, and rings, and bracelets, and she carried a long cane.",
+      "paraIndex": 4,
+      "charStart": 0,
+      "charEnd": 297
+    },
+    {
+      "role": "narrator",
+      "text": "The cook-maiden was so astonished that she sat down on the floor.",
+      "paraIndex": 5,
+      "charStart": 0,
+      "charEnd": 65
+    },
+    {
+      "role": "narrator",
+      "text": "The young lady tapped the pan with her cane.",
+      "paraIndex": 6,
+      "charStart": 0,
+      "charEnd": 45
+    },
+    {
+      "role": "lady018",
+      "text": "O fish, O fish,",
+      "paraIndex": 6,
+      "charStart": 46,
+      "charEnd": 61
+    },
+    {
+      "role": "narrator",
+      "text": "she said,",
+      "paraIndex": 6,
+      "charStart": 62,
+      "charEnd": 73
+    },
+    {
+      "role": "lady018",
+      "text": "are you true to your old promise?",
+      "paraIndex": 6,
+      "charStart": 74,
+      "charEnd": 107
+    },
+    {
+      "role": "narrator",
+      "text": "The fish lifted their heads from the pan. In clear voices they answered,",
+      "paraIndex": 7,
+      "charStart": 0,
+      "charEnd": 73
+    },
+    {
+      "role": "fish018",
+      "text": "Yes, yes.",
+      "paraIndex": 7,
+      "charStart": 74,
+      "charEnd": 83
+    },
+    {
+      "role": "narrator",
+      "text": "Then they spoke together, as if they were reciting a rhyme:",
+      "paraIndex": 7,
+      "charStart": 84,
+      "charEnd": 144
+    },
+    {
+      "role": "fish018",
+      "text": "Come back, and so will I. Keep faith, and so will I. If you turn away, I will answer until we are even.",
+      "paraIndex": 8,
+      "charStart": 1,
+      "charEnd": 104
+    },
+    {
+      "role": "narrator",
+      "text": "The young lady tipped the pan, and the fish slid. Then she went back into the wall, and the wall closed as if it had never opened. The cook-maiden sat blinking at a pan of spoiled fish and a kitchen that looked ordinary again.",
+      "paraIndex": 9,
+      "charStart": 0,
+      "charEnd": 226
+    },
+    {
+      "role": "narrator",
+      "text": "When the wazir came for the Sultan’s supper, he found the cook-maiden still sitting there. She told him everything. The wazir frowned in wonder. He sent for the fisherman.",
+      "paraIndex": 10,
+      "charStart": 0,
+      "charEnd": 172
+    },
+    {
+      "role": "wazir",
+      "text": "This is a strange matter,",
+      "paraIndex": 10,
+      "charStart": 173,
+      "charEnd": 198
+    },
+    {
+      "role": "narrator",
+      "text": "he said.",
+      "paraIndex": 10,
+      "charStart": 199,
+      "charEnd": 209
+    },
+    {
+      "role": "wazir",
+      "text": "Bring four more fish like those.",
+      "paraIndex": 10,
+      "charStart": 210,
+      "charEnd": 242
+    },
+    {
+      "role": "narrator",
+      "text": "The fisherman went back to the lake and caught four more, white, red, blue, and yellow. The wazir stood in the kitchen and watched. The cook-maiden set the fish in the pan. Before long the wall opened again. The young lady came through with her cane, asked the same question, and the fish answered in the same clear voices. Then she tipped the pan and went away, and the wall shut.",
+      "paraIndex": 11,
+      "charStart": 0,
+      "charEnd": 381
+    },
+    {
+      "role": "narrator",
+      "text": "The wazir went straight to the Sultan.",
+      "paraIndex": 12,
+      "charStart": 0,
+      "charEnd": 39
+    },
+    {
+      "role": "wazir",
+      "text": "My lord,",
+      "paraIndex": 12,
+      "charStart": 40,
+      "charEnd": 48
+    },
+    {
+      "role": "narrator",
+      "text": "he said,",
+      "paraIndex": 12,
+      "charStart": 49,
+      "charEnd": 59
+    },
+    {
+      "role": "wazir",
+      "text": "this cannot be hidden. The fish talk.",
+      "paraIndex": 12,
+      "charStart": 60,
+      "charEnd": 97
+    },
+    {
+      "role": "sultan",
+      "text": "Then I will see it with my own eyes,",
+      "paraIndex": 13,
+      "charStart": 1,
+      "charEnd": 37
+    },
+    {
+      "role": "narrator",
+      "text": "said the Sultan.",
+      "paraIndex": 13,
+      "charStart": 38,
+      "charEnd": 55
+    },
+    {
+      "role": "narrator",
+      "text": "He sent for the fisherman, paid him again, and asked for four more coloured fish and three witnesses. When the fish came, the Sultan told the wazir to fry them there before him.",
+      "paraIndex": 14,
+      "charStart": 0,
+      "charEnd": 177
+    },
+    {
+      "role": "narrator",
+      "text": "The wazir cleaned the fish, laid them in the pan, and set the pan on the fire. The kitchen grew quiet. The Sultan leaned forward. The witnesses held their breath. The oil began to sing.",
+      "paraIndex": 15,
+      "charStart": 0,
+      "charEnd": 185
+    },
+    {
+      "role": "narrator",
+      "text": "Then the wall split open.",
+      "paraIndex": 16,
+      "charStart": 0,
+      "charEnd": 25
+    },
+    {
+      "role": "narrator",
+      "text": "This time it was not the young lady who stepped through. A tall figure came out of the wall, dark as a shadow and large as a doorway, holding a green branch in one hand. The cook-maiden jumped. The witnesses jumped. Even the Sultan sat up straighter. The figure looked more like a walking hill than like a guest, and his voice filled the kitchen.",
+      "paraIndex": 17,
+      "charStart": 0,
+      "charEnd": 346
+    },
+    {
+      "role": "figure018",
+      "text": "O fish, O fish,",
+      "paraIndex": 18,
+      "charStart": 1,
+      "charEnd": 16
+    },
+    {
+      "role": "narrator",
+      "text": "he cried,",
+      "paraIndex": 18,
+      "charStart": 17,
+      "charEnd": 28
+    },
+    {
+      "role": "figure018",
+      "text": "are you all true to your old promise?",
+      "paraIndex": 18,
+      "charStart": 29,
+      "charEnd": 66
+    },
+    {
+      "role": "narrator",
+      "text": "The four fish lifted their heads from the pan. Their colours shone in the firelight: white, red, blue, and yellow. They looked at the figure from the wall, and they answered together, loud enough for every person in the room to hear.",
+      "paraIndex": 19,
+      "charStart": 0,
+      "charEnd": 233
+    },
+    {
+      "role": "fish018",
+      "text": "Yes, yes,",
+      "paraIndex": 20,
+      "charStart": 1,
+      "charEnd": 10
+    },
+    {
+      "role": "narrator",
+      "text": "they said.",
+      "paraIndex": 20,
+      "charStart": 11,
+      "charEnd": 23
+    },
+    {
+      "role": "fish018",
+      "text": "We are true to our vow.",
+      "paraIndex": 20,
+      "charStart": 24,
+      "charEnd": 47
+    },
+    {
+      "role": "narrator",
+      "text": "Then they recited the same rhyme, the rhyme about coming back and keeping faith. Their voices were small and clear, like children answering a teacher. The figure listened, nodded once, and stood with the green branch in his hand, as if the answer were exactly what he had come to hear.",
+      "paraIndex": 21,
+      "charStart": 0,
+      "charEnd": 285
+    },
+    {
+      "role": "narrator",
+      "text": "The Sultan stared. The wazir stared. The cook-maiden held the pan handle with both hands. The three witnesses looked at one another, as if to make sure they had all heard the same thing. No one spoke. The talking fish had answered, and the answer hung in the warm kitchen air like a bell that had just been struck. A coal settled in the fire. The green branch in the figure’s hand did not wilt. The four small voices had been as clear as a question answered in school.",
+      "paraIndex": 22,
+      "charStart": 0,
+      "charEnd": 468
+    },
+    {
+      "role": "narrator",
+      "text": "Outside, the palace went about its ordinary day. Cooks in other rooms chopped onions. A fountain ticked in the courtyard. Inside, four coloured fish sat up in a frying pan and kept a promise to a figure who had come out of the wall. The Sultan knew then that the lake, and the fish, and the closed wall were the beginning of a mystery, and that he would not rest until he understood it.",
+      "paraIndex": 23,
+      "charStart": 0,
+      "charEnd": 386
+    },
+    {
+      "role": "narrator",
+      "text": "For that evening, though, the wonder was enough. The fish had answered. The figure had heard them. And everyone in the kitchen had seen, with their own eyes, that a pan of supper could speak. The Sultan sat down, still listening, and the kitchen grew quiet around the cooling pan.",
+      "paraIndex": 24,
+      "charStart": 0,
+      "charEnd": 280
+    },
+    {
+      "role": "moral",
+      "text": "Even a pan of supper can speak if you listen. The fish kept their promise, and the kitchen saw it.",
+      "paraIndex": 25,
+      "charStart": 0,
+      "charEnd": 98
+    }
+  ],
+  "flags": []
+}

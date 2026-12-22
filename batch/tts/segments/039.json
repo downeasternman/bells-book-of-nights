@@ -1,0 +1,328 @@
+{
+  "image": 39,
+  "reviewed": true,
+  "roles": {
+    "ajib039": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-5%",
+      "pitch": "+12Hz"
+    },
+    "badraldin": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-5%",
+      "pitch": "+0Hz"
+    },
+    "eunuch039": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-5%",
+      "pitch": "+2Hz"
+    },
+    "moral": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-15%",
+      "pitch": "-30Hz"
+    },
+    "narrator": {
+      "voice": "en-GB-SoniaNeural",
+      "rate": "-5%",
+      "pitch": "+0Hz"
+    }
+  },
+  "segments": [
+    {
+      "role": "narrator",
+      "text": "In Damascus there was a cook who kept a small shop near the western road. He sold sweet dishes, and the best of them was a conserve of pomegranate grains, cooked with almonds and sugar. People came for the smell of it. Children stopped at the door. Travellers bought little pots to take on the road. The cook himself was quiet. His beard was long. His eyes were kind. His name, though few in Damascus knew it, was Badr al-Din Hasan. He measured sugar, stirred the pan, and greeted each customer as if the shop were a small harbour.",
+      "paraIndex": 0,
+      "charStart": 0,
+      "charEnd": 531
+    },
+    {
+      "role": "narrator",
+      "text": "Years before, he had lived in Bassorah. He had been carried by spirits to Cairo on a wedding night, and then lost again, and after many turns of fortune he had come to Damascus and learned to cook. He did not know that he had a son. He did not know that the son was travelling the world to find him.",
+      "paraIndex": 1,
+      "charStart": 0,
+      "charEnd": 299
+    },
+    {
+      "role": "narrator",
+      "text": "The son’s name was Ajib. He was a handsome boy, and he travelled with his grandfather, the wazir Shams al-Din, who was searching for a nephew lost long ago. They camped outside Damascus for two days. Ajib went into the city with an attendant, a tall eunuch who carried a heavy staff and kept strangers at a distance.",
+      "paraIndex": 2,
+      "charStart": 0,
+      "charEnd": 316
+    },
+    {
+      "role": "narrator",
+      "text": "People in the streets turned to look at Ajib. Some walked ahead and waited, just to see him pass. Destiny, or luck, or the smell of sugar, brought the boy and the eunuch to a stop in front of the cook’s shop.",
+      "paraIndex": 3,
+      "charStart": 0,
+      "charEnd": 208
+    },
+    {
+      "role": "narrator",
+      "text": "Badr al-Din Hasan looked up from his work. He saw the boy, and his heart gave a great jump. He did not know why. He only knew that the boy’s face pulled at him, as a song pulls at a memory. He had just finished a dish of pomegranate conserve. His eyes filled, and he could not stop the tears.",
+      "paraIndex": 4,
+      "charStart": 0,
+      "charEnd": 292
+    },
+    {
+      "role": "badraldin",
+      "text": "O my lord,",
+      "paraIndex": 5,
+      "charStart": 1,
+      "charEnd": 11
+    },
+    {
+      "role": "narrator",
+      "text": "he said,",
+      "paraIndex": 5,
+      "charStart": 12,
+      "charEnd": 22
+    },
+    {
+      "role": "badraldin",
+      "text": "will you come in and eat? It would gladden me.",
+      "paraIndex": 5,
+      "charStart": 23,
+      "charEnd": 69
+    },
+    {
+      "role": "narrator",
+      "text": "Ajib felt the same strange pull.",
+      "paraIndex": 6,
+      "charStart": 0,
+      "charEnd": 33
+    },
+    {
+      "role": "ajib039",
+      "text": "My heart yearns towards this cook,",
+      "paraIndex": 6,
+      "charStart": 34,
+      "charEnd": 68
+    },
+    {
+      "role": "narrator",
+      "text": "he told the eunuch.",
+      "paraIndex": 6,
+      "charStart": 69,
+      "charEnd": 90
+    },
+    {
+      "role": "ajib039",
+      "text": "He looks like a man who has a son far away. Let us go in and cheer him. Perhaps kindness will help me find my own father.",
+      "paraIndex": 6,
+      "charStart": 91,
+      "charEnd": 212
+    },
+    {
+      "role": "narrator",
+      "text": "The eunuch frowned.",
+      "paraIndex": 7,
+      "charStart": 0,
+      "charEnd": 20
+    },
+    {
+      "role": "eunuch039",
+      "text": "The sons of wazirs do not eat in common cookshops. I keep people off you with this staff. I will not have you sit at that counter.",
+      "paraIndex": 7,
+      "charStart": 21,
+      "charEnd": 151
+    },
+    {
+      "role": "narrator",
+      "text": "Ajib said,",
+      "paraIndex": 8,
+      "charStart": 0,
+      "charEnd": 11
+    },
+    {
+      "role": "ajib039",
+      "text": "Please.",
+      "paraIndex": 8,
+      "charStart": 12,
+      "charEnd": 19
+    },
+    {
+      "role": "narrator",
+      "text": "The cook spoke politely to the eunuch and praised his manners. The eunuch, who liked to be praised, laughed, and at last he took Ajib by the hand and went in.",
+      "paraIndex": 8,
+      "charStart": 20,
+      "charEnd": 179
+    },
+    {
+      "role": "narrator",
+      "text": "Badr al-Din set the pomegranate dish before them.",
+      "paraIndex": 9,
+      "charStart": 0,
+      "charEnd": 50
+    },
+    {
+      "role": "badraldin",
+      "text": "You honour me,",
+      "paraIndex": 9,
+      "charStart": 51,
+      "charEnd": 65
+    },
+    {
+      "role": "narrator",
+      "text": "he said.",
+      "paraIndex": 9,
+      "charStart": 66,
+      "charEnd": 76
+    },
+    {
+      "role": "badraldin",
+      "text": "Eat, and health to you.",
+      "paraIndex": 9,
+      "charStart": 77,
+      "charEnd": 100
+    },
+    {
+      "role": "narrator",
+      "text": "Ajib asked him to sit and eat with them. Then he told the cook that he was searching for his father, and that he and his grandfather had come a long way. Both of them wept. The eunuch, who was not made of stone, looked down at the dish and said nothing.",
+      "paraIndex": 10,
+      "charStart": 0,
+      "charEnd": 253
+    },
+    {
+      "role": "narrator",
+      "text": "They ate until they were satisfied. The conserve was sweet and bright. Ajib thanked the cook. Then he and the eunuch rose and left the shop.",
+      "paraIndex": 11,
+      "charStart": 0,
+      "charEnd": 140
+    },
+    {
+      "role": "narrator",
+      "text": "Badr al-Din felt as if his heart had gone out of the door with them. He locked the shop and followed. He did not know the boy was his son. He only knew he could not bear to lose sight of him. He walked quickly and caught up before they reached the western gate.",
+      "paraIndex": 12,
+      "charStart": 0,
+      "charEnd": 261
+    },
+    {
+      "role": "narrator",
+      "text": "The eunuch turned.",
+      "paraIndex": 13,
+      "charStart": 0,
+      "charEnd": 19
+    },
+    {
+      "role": "eunuch039",
+      "text": "What do you want?",
+      "paraIndex": 13,
+      "charStart": 20,
+      "charEnd": 37
+    },
+    {
+      "role": "badraldin",
+      "text": "When you left,",
+      "paraIndex": 14,
+      "charStart": 1,
+      "charEnd": 15
+    },
+    {
+      "role": "narrator",
+      "text": "said the cook,",
+      "paraIndex": 14,
+      "charStart": 16,
+      "charEnd": 32
+    },
+    {
+      "role": "badraldin",
+      "text": "it seemed my soul went with you. I have business outside the gate. Let me walk with you until my errand is done.",
+      "paraIndex": 14,
+      "charStart": 33,
+      "charEnd": 145
+    },
+    {
+      "role": "narrator",
+      "text": "The eunuch was cross.",
+      "paraIndex": 15,
+      "charStart": 0,
+      "charEnd": 22
+    },
+    {
+      "role": "eunuch039",
+      "text": "This is what I feared. We ate a mouthful, and now the cook follows us.",
+      "paraIndex": 15,
+      "charStart": 23,
+      "charEnd": 93
+    },
+    {
+      "role": "narrator",
+      "text": "Ajib looked back and saw the cook close behind. He was embarrassed. He did not want his grandfather to hear that he had eaten in a cookshop and then been followed through the city.",
+      "paraIndex": 16,
+      "charStart": 0,
+      "charEnd": 181
+    },
+    {
+      "role": "ajib039",
+      "text": "Let him walk the road,",
+      "paraIndex": 16,
+      "charStart": 182,
+      "charEnd": 204
+    },
+    {
+      "role": "narrator",
+      "text": "he said.",
+      "paraIndex": 16,
+      "charStart": 205,
+      "charEnd": 215
+    },
+    {
+      "role": "ajib039",
+      "text": "If he follows us to the tents, we will send him back.",
+      "paraIndex": 16,
+      "charStart": 216,
+      "charEnd": 269
+    },
+    {
+      "role": "narrator",
+      "text": "So they walked on through Damascus, the boy in front, the eunuch behind him, and the cook a little way after, keeping them in sight. People in the market stared at Ajib and did not stare at the cook. The cook knew the boy’s walk, the turn of his head, the sound of his voice. The boy did not know the cook at all, except as a kind man who sold pomegranates.",
+      "paraIndex": 17,
+      "charStart": 0,
+      "charEnd": 357
+    },
+    {
+      "role": "narrator",
+      "text": "They passed the spice sellers, and the water carriers, and the gate. They came out onto the plain where the tents stood. Ajib turned once more and saw the cook still following, eyes fixed on him, face full of a feeling the boy could not name.",
+      "paraIndex": 18,
+      "charStart": 0,
+      "charEnd": 242
+    },
+    {
+      "role": "narrator",
+      "text": "Ajib did not throw a stone. He only lifted his hand and called,",
+      "paraIndex": 19,
+      "charStart": 0,
+      "charEnd": 64
+    },
+    {
+      "role": "ajib039",
+      "text": "Go back to your shop. The road is free, but the camp is ours.",
+      "paraIndex": 19,
+      "charStart": 65,
+      "charEnd": 126
+    },
+    {
+      "role": "narrator",
+      "text": "Badr al-Din stopped. He understood. He had followed too far. He bowed, and watched the boy walk on towards the tents, and then he turned back towards Damascus with the boy’s face still bright in his mind.",
+      "paraIndex": 20,
+      "charStart": 0,
+      "charEnd": 204
+    },
+    {
+      "role": "narrator",
+      "text": "That evening he opened his shop again and sold sweets to ordinary customers. A woman bought a pot for her children. A porter bought a spoonful and ate it standing in the doorway. Badr al-Din served them kindly, but his thoughts kept walking the western road after the boy. He did not know that the boy he had fed was his own son. Ajib did not know that the cook who followed him through the city was his own father. The knowing went only one way, and even that knowing was only a feeling, warm and unexplained, like the taste of pomegranate and sugar on a long road. The shop grew quiet. Badr al-Din wiped the counter and kept the boy’s face in his mind until the lamps were put out.",
+      "paraIndex": 21,
+      "charStart": 0,
+      "charEnd": 683
+    },
+    {
+      "role": "moral",
+      "text": "Follow a dear face only so far. Some roads belong to the child, and the cook must turn back to his shop.",
+      "paraIndex": 22,
+      "charStart": 0,
+      "charEnd": 104
+    }
+  ],
+  "flags": []
+}

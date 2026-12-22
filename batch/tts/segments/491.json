@@ -1,0 +1,471 @@
+{
+  "image": 491,
+  "reviewed": true,
+  "roles": {
+    "carpenter491": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-5%",
+      "pitch": "+2Hz"
+    },
+    "chief491": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-5%",
+      "pitch": "+0Hz"
+    },
+    "kazi491": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-5%",
+      "pitch": "-2Hz"
+    },
+    "king": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-5%",
+      "pitch": "-8Hz"
+    },
+    "lady491": {
+      "voice": "en-GB-SoniaNeural",
+      "rate": "-5%",
+      "pitch": "+4Hz"
+    },
+    "moral": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-15%",
+      "pitch": "-30Hz"
+    },
+    "narrator": {
+      "voice": "en-GB-SoniaNeural",
+      "rate": "-5%",
+      "pitch": "+0Hz"
+    }
+  },
+  "segments": [
+    {
+      "role": "narrator",
+      "text": "In a certain city there lived a clever lady, the wife of a merchant who travelled often. One season her husband was away, and a young friend of the family, a merchant’s son, was shut in prison after a street quarrel. The lady wished to help him, because he had been kind to her household. She put on a neat outdoor cloak and went first to the Chief of Police.",
+      "paraIndex": 0,
+      "charStart": 0,
+      "charEnd": 359
+    },
+    {
+      "role": "lady491",
+      "text": "My friend is locked up after a foolish quarrel,",
+      "paraIndex": 1,
+      "charStart": 1,
+      "charEnd": 48
+    },
+    {
+      "role": "narrator",
+      "text": "she said.",
+      "paraIndex": 1,
+      "charStart": 49,
+      "charEnd": 60
+    },
+    {
+      "role": "lady491",
+      "text": "Please look into the case.",
+      "paraIndex": 1,
+      "charStart": 61,
+      "charEnd": 87
+    },
+    {
+      "role": "narrator",
+      "text": "The Chief of Police listened, then smiled in a way she did not like.",
+      "paraIndex": 2,
+      "charStart": 0,
+      "charEnd": 69
+    },
+    {
+      "role": "chief491",
+      "text": "Come to my house later,",
+      "paraIndex": 2,
+      "charStart": 70,
+      "charEnd": 93
+    },
+    {
+      "role": "narrator",
+      "text": "he said,",
+      "paraIndex": 2,
+      "charStart": 94,
+      "charEnd": 104
+    },
+    {
+      "role": "chief491",
+      "text": "and we will talk.",
+      "paraIndex": 2,
+      "charStart": 105,
+      "charEnd": 122
+    },
+    {
+      "role": "narrator",
+      "text": "The lady shook her head.",
+      "paraIndex": 3,
+      "charStart": 0,
+      "charEnd": 25
+    },
+    {
+      "role": "lady491",
+      "text": "If you wish to talk, come to my house this afternoon. It is quieter, and I can offer tea.",
+      "paraIndex": 3,
+      "charStart": 26,
+      "charEnd": 115
+    },
+    {
+      "role": "narrator",
+      "text": "He agreed, and she named the hour.",
+      "paraIndex": 4,
+      "charStart": 0,
+      "charEnd": 34
+    },
+    {
+      "role": "narrator",
+      "text": "From there she went to the judge, who was called the Kazi. She told the same story. The Kazi also asked her to visit him. She invited him to her house at the same hour. Then she went to the Wazir, and last of all to the King, because the King could open any prison if he chose. Each of them agreed to come that afternoon. Each of them thought he was the only guest.",
+      "paraIndex": 5,
+      "charStart": 0,
+      "charEnd": 365
+    },
+    {
+      "role": "narrator",
+      "text": "The lady went home and thought hard. Four important men, and perhaps more, would knock at her door. She needed a hiding place, and she needed a comic plan. She walked through the sitting-room twice, measuring the wall with her eyes. A curtain would not do. A chest would be too small. A cupboard, tall and divided, would keep each visitor tidy and out of sight until the next one could be sent away. She smiled, not unkindly. Important men who forgot their manners might learn them better in borrowed clothes.",
+      "paraIndex": 6,
+      "charStart": 0,
+      "charEnd": 509
+    },
+    {
+      "role": "narrator",
+      "text": "She went to a carpenter and said,",
+      "paraIndex": 7,
+      "charStart": 0,
+      "charEnd": 34
+    },
+    {
+      "role": "lady491",
+      "text": "Please make me a tall cupboard with five compartments, one above the other, each with its own door and lock.",
+      "paraIndex": 7,
+      "charStart": 35,
+      "charEnd": 143
+    },
+    {
+      "role": "narrator",
+      "text": "The carpenter named his price. Then he, too, began to hint that he would rather be invited than paid. The lady sighed.",
+      "paraIndex": 8,
+      "charStart": 0,
+      "charEnd": 119
+    },
+    {
+      "role": "lady491",
+      "text": "Very well. Make five compartments, and come tomorrow for your pay.",
+      "paraIndex": 8,
+      "charStart": 120,
+      "charEnd": 186
+    },
+    {
+      "role": "narrator",
+      "text": "He built the cupboard that day. She had it carried home and set in the sitting-room. Then she took five plain gowns to the dyer: yellow, red, blue, a patched brown, and a simple grey. She set out tea, fruit, and cakes. She was not planning a feast of romance. She was planning a lesson in manners, and a way to keep five visitors from crowding her room at once. The kettle went on the hob. The cups stood in a row.",
+      "paraIndex": 9,
+      "charStart": 0,
+      "charEnd": 414
+    },
+    {
+      "role": "narrator",
+      "text": "When the afternoon came, the Kazi arrived first, earlier than the others, as judges sometimes do. The lady welcomed him politely and offered him a seat.",
+      "paraIndex": 10,
+      "charStart": 0,
+      "charEnd": 152
+    },
+    {
+      "role": "lady491",
+      "text": "Your official clothes look heavy for a warm room,",
+      "paraIndex": 11,
+      "charStart": 1,
+      "charEnd": 50
+    },
+    {
+      "role": "narrator",
+      "text": "she said.",
+      "paraIndex": 11,
+      "charStart": 51,
+      "charEnd": 62
+    },
+    {
+      "role": "lady491",
+      "text": "Borrow this yellow gown and this kerchief while I bring the tea. Your own clothes will be safe on the chair.",
+      "paraIndex": 11,
+      "charStart": 63,
+      "charEnd": 171
+    },
+    {
+      "role": "narrator",
+      "text": "The Kazi, wishing to seem agreeable, put on the yellow gown. He looked less like a judge and more like a man dressed for a picnic. Before the tea was poured, someone knocked.",
+      "paraIndex": 12,
+      "charStart": 0,
+      "charEnd": 174
+    },
+    {
+      "role": "kazi491",
+      "text": "Who is that?",
+      "paraIndex": 13,
+      "charStart": 1,
+      "charEnd": 13
+    },
+    {
+      "role": "narrator",
+      "text": "he asked.",
+      "paraIndex": 13,
+      "charStart": 14,
+      "charEnd": 24
+    },
+    {
+      "role": "lady491",
+      "text": "A visitor,",
+      "paraIndex": 14,
+      "charStart": 1,
+      "charEnd": 11
+    },
+    {
+      "role": "narrator",
+      "text": "said the lady.",
+      "paraIndex": 14,
+      "charStart": 12,
+      "charEnd": 28
+    },
+    {
+      "role": "lady491",
+      "text": "Please step into the cupboard for a moment, so the room is not crowded. I will send them away.",
+      "paraIndex": 14,
+      "charStart": 29,
+      "charEnd": 123
+    },
+    {
+      "role": "narrator",
+      "text": "The Kazi, a little embarrassed in the yellow gown, stepped into the lowest compartment. The lady locked the door.",
+      "paraIndex": 15,
+      "charStart": 0,
+      "charEnd": 113
+    },
+    {
+      "role": "narrator",
+      "text": "She opened the house door. There stood the Chief of Police. She welcomed him, offered the red gown, and set a patched cap on the chair. He put on the red gown. Then someone knocked again.",
+      "paraIndex": 16,
+      "charStart": 0,
+      "charEnd": 187
+    },
+    {
+      "role": "lady491",
+      "text": "A visitor,",
+      "paraIndex": 17,
+      "charStart": 1,
+      "charEnd": 11
+    },
+    {
+      "role": "narrator",
+      "text": "she said.",
+      "paraIndex": 17,
+      "charStart": 12,
+      "charEnd": 23
+    },
+    {
+      "role": "lady491",
+      "text": "Into the cupboard, please, until the room is clear.",
+      "paraIndex": 17,
+      "charStart": 24,
+      "charEnd": 75
+    },
+    {
+      "role": "narrator",
+      "text": "He went into the second compartment. She locked it. The Kazi, below, heard everything and kept very quiet.",
+      "paraIndex": 18,
+      "charStart": 0,
+      "charEnd": 106
+    },
+    {
+      "role": "narrator",
+      "text": "Next came the Wazir. He borrowed the blue gown and a tall red bonnet. He had just sat down when the knock came again. Into the third compartment he went, and the lock clicked.",
+      "paraIndex": 19,
+      "charStart": 0,
+      "charEnd": 175
+    },
+    {
+      "role": "narrator",
+      "text": "Then the King arrived. The lady bowed and said,",
+      "paraIndex": 20,
+      "charStart": 0,
+      "charEnd": 48
+    },
+    {
+      "role": "lady491",
+      "text": "You honour my house. Your royal clothes are too fine for a simple tea. Borrow this patched gown, and be comfortable.",
+      "paraIndex": 20,
+      "charStart": 49,
+      "charEnd": 165
+    },
+    {
+      "role": "narrator",
+      "text": "The King, amused and curious, put on the patched gown. He looked like a gardener at a palace picnic. Before he could ask for his tea, someone knocked.",
+      "paraIndex": 21,
+      "charStart": 0,
+      "charEnd": 150
+    },
+    {
+      "role": "lady491",
+      "text": "Into the cupboard, please,",
+      "paraIndex": 22,
+      "charStart": 1,
+      "charEnd": 27
+    },
+    {
+      "role": "narrator",
+      "text": "said the lady.",
+      "paraIndex": 22,
+      "charStart": 28,
+      "charEnd": 44
+    },
+    {
+      "role": "lady491",
+      "text": "Only for a moment.",
+      "paraIndex": 22,
+      "charStart": 45,
+      "charEnd": 63
+    },
+    {
+      "role": "narrator",
+      "text": "The King entered the fourth compartment. She locked it. Four important men now sat in a stack, each in borrowed clothes, each wondering who else had come to tea.",
+      "paraIndex": 23,
+      "charStart": 0,
+      "charEnd": 161
+    },
+    {
+      "role": "narrator",
+      "text": "The lady opened the door. The carpenter stood there, wiping his hands.",
+      "paraIndex": 24,
+      "charStart": 0,
+      "charEnd": 70
+    },
+    {
+      "role": "carpenter491",
+      "text": "I have come for my pay,",
+      "paraIndex": 25,
+      "charStart": 1,
+      "charEnd": 24
+    },
+    {
+      "role": "narrator",
+      "text": "he said.",
+      "paraIndex": 25,
+      "charStart": 25,
+      "charEnd": 35
+    },
+    {
+      "role": "carpenter491",
+      "text": "And to see if the cupboard suits you.",
+      "paraIndex": 25,
+      "charStart": 36,
+      "charEnd": 73
+    },
+    {
+      "role": "lady491",
+      "text": "The top compartment feels too narrow,",
+      "paraIndex": 26,
+      "charStart": 1,
+      "charEnd": 38
+    },
+    {
+      "role": "narrator",
+      "text": "said the lady.",
+      "paraIndex": 26,
+      "charStart": 39,
+      "charEnd": 55
+    },
+    {
+      "role": "lady491",
+      "text": "Please step in and see.",
+      "paraIndex": 26,
+      "charStart": 56,
+      "charEnd": 79
+    },
+    {
+      "role": "carpenter491",
+      "text": "It is wide enough,",
+      "paraIndex": 27,
+      "charStart": 1,
+      "charEnd": 19
+    },
+    {
+      "role": "narrator",
+      "text": "said the carpenter, but he climbed in to prove it. The lady locked the fifth door.",
+      "paraIndex": 27,
+      "charStart": 20,
+      "charEnd": 103
+    },
+    {
+      "role": "narrator",
+      "text": "Then she took the paper the Chief of Police had signed for her friend’s release, went to the prison, and brought the young merchant home by another street. She told him the comic truth: five visitors had come, five visitors had borrowed clothes, and five visitors were waiting in a cupboard.",
+      "paraIndex": 28,
+      "charStart": 0,
+      "charEnd": 291
+    },
+    {
+      "role": "lady491",
+      "text": "We should leave the city for a while,",
+      "paraIndex": 29,
+      "charStart": 1,
+      "charEnd": 38
+    },
+    {
+      "role": "narrator",
+      "text": "she said.",
+      "paraIndex": 29,
+      "charStart": 39,
+      "charEnd": 50
+    },
+    {
+      "role": "lady491",
+      "text": "When the neighbours find them, the story will be loud enough without us.",
+      "paraIndex": 29,
+      "charStart": 51,
+      "charEnd": 123
+    },
+    {
+      "role": "narrator",
+      "text": "They packed a few bags and went away quietly.",
+      "paraIndex": 30,
+      "charStart": 0,
+      "charEnd": 45
+    },
+    {
+      "role": "narrator",
+      "text": "Inside the cupboard, the five men waited. At first each thought he was alone. Then the carpenter sneezed. The King said,",
+      "paraIndex": 31,
+      "charStart": 0,
+      "charEnd": 121
+    },
+    {
+      "role": "king",
+      "text": "Who is there?",
+      "paraIndex": 31,
+      "charStart": 122,
+      "charEnd": 135
+    },
+    {
+      "role": "narrator",
+      "text": "The Wazir answered. The Chief of Police recognised the Kazi’s voice. One by one they discovered the company they kept, and the borrowed clothes they wore. The Kazi asked if anyone had a lamp. The carpenter said he had a measuring cord, which was not much use in the dark. They were cramped, and they were foolish, and they began, despite themselves, to laugh.",
+      "paraIndex": 31,
+      "charStart": 136,
+      "charEnd": 496
+    },
+    {
+      "role": "narrator",
+      "text": "The lady was already on the road with her friend, the afternoon tea untouched on the table. In the sitting-room the tall cupboard stood closed. The judge, the Chief of Police, the Wazir, and the King were locked inside with the carpenter, each in a borrowed gown. The house grew quiet. Evening came. A cat from next door sat on the step and washed its face, unaware of the famous company inside. The comic hiding was complete, and the next knock would belong to the neighbours.",
+      "paraIndex": 32,
+      "charStart": 0,
+      "charEnd": 477
+    },
+    {
+      "role": "moral",
+      "text": "Greedy visitors can lock themselves in with their own disguises. The lady can take the road while the cupboard keeps its famous company.",
+      "paraIndex": 33,
+      "charStart": 0,
+      "charEnd": 136
+    }
+  ],
+  "flags": []
+}

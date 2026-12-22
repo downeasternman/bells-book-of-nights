@@ -1,0 +1,95 @@
+{
+  "image": 49,
+  "title": "The Hunchback Stands Up",
+  "age": "5+",
+  "burton": "049-v01-king-china-pardons-company.png",
+  "characters": {
+    "hunchback": "The hunchback: grey hair, a big grin, a green tunic with a brown fur vest, a rope belt, brown trousers, and boots.",
+    "king": "The King of China: a gold crown, a short black beard, and a gold robe.",
+    "tailor": "The tailor: a black cap, a short black beard, and a red robe with black trim.",
+    "wife": "The tailor's wife: black hair in a bun with a gold pin and a pink robe.",
+    "doctor": "The doctor: a black scholar's hat and a blue robe.",
+    "reeve": "The Reeve: a round black cap, an orange robe, and a wooden ladle.",
+    "broker": "The broker: a brown hat and a teal robe.",
+    "barber": "The barber: an old man with a long white beard, a grey robe, and a small pouch on his belt.",
+    "court": "Courtiers in colourful Chinese robes."
+  },
+  "places": {
+    "street": "A city street in China at night: red lanterns, tiled roofs, and wooden doors.",
+    "home": "The tailor's home: a low table with fried fish, bread, lemons, and sweets, and lanterns.",
+    "storeroom": "The Reeve's dark storeroom by the Sultan's kitchen: shelves of pots and sacks, and one small lamp.",
+    "court": "The King's throne room: red pillars, yellow curtains, glowing lanterns, a red-and-gold carpet, and a golden throne."
+  },
+  "slides": [
+    {
+      "slide": 1,
+      "paragraph": 1,
+      "camera": "Medium shot.",
+      "place": "street",
+      "cast": ["tailor", "wife", "hunchback"],
+      "state": "",
+      "moment": "The tailor and his wife meet the hunchback in the lantern-lit street. He sings a little song with a funny face, and they laugh and invite him home.",
+      "caption": "The tailor and his wife meet a singing hunchback."
+    },
+    {
+      "slide": 2,
+      "paragraph": 2,
+      "camera": "Close shot on the table.",
+      "place": "home",
+      "cast": ["wife", "hunchback", "tailor"],
+      "state": "",
+      "moment": "The tailor's wife pops a big piece of fish into the hunchback's mouth. His cheeks bulge and his eyes go round.",
+      "caption": "Swallow it all at once!"
+    },
+    {
+      "slide": 3,
+      "paragraph": 3,
+      "camera": "Wide shot of the street.",
+      "place": "street",
+      "cast": ["tailor", "wife", "hunchback"],
+      "state": "The hunchback's eyes are shut and he is floppy and still, like someone in a very deep sleep.",
+      "moment": "The tailor and his wife tiptoe through the dark street carrying the hunchback between them toward a doctor's door, looking over their shoulders.",
+      "caption": "The worried pair carry him away in the dark."
+    },
+    {
+      "slide": 4,
+      "paragraph": 5,
+      "camera": "Medium shot.",
+      "place": "storeroom",
+      "cast": ["reeve", "hunchback"],
+      "state": "The hunchback's eyes are shut and he is floppy and still, like someone in a very deep sleep.",
+      "moment": "The Reeve jumps back with his ladle held up high when he finds the hunchback slumped in the corner of his storeroom.",
+      "caption": "The Reeve finds a stranger in his storeroom."
+    },
+    {
+      "slide": 5,
+      "paragraph": 6,
+      "camera": "Wide shot of the throne room.",
+      "place": "court",
+      "cast": ["king", "tailor", "doctor", "reeve", "broker", "hunchback", "court"],
+      "state": "The hunchback's eyes are shut and he is floppy and still, like someone in a very deep sleep.",
+      "moment": "Before the King, the tailor, the doctor, the Reeve, and the broker each point at themselves, all saying it was their fault. The hunchback lies still on the red carpet. The King scratches his head.",
+      "caption": "Everyone says it was their fault."
+    },
+    {
+      "slide": 6,
+      "paragraph": 11,
+      "camera": "Close shot.",
+      "place": "court",
+      "cast": ["barber", "hunchback", "king"],
+      "state": "",
+      "moment": "The old barber kneels and pulls a fish bone out with tweezers. The hunchback sits up with a huge sneeze.",
+      "caption": "The barber pulls out the fish bone. Achoo!"
+    },
+    {
+      "slide": 7,
+      "paragraph": 16,
+      "camera": "High view from beside the throne.",
+      "place": "court",
+      "cast": ["king", "hunchback", "tailor", "wife", "doctor", "reeve", "broker", "barber", "court"],
+      "state": "",
+      "moment": "The hunchback stands grinning in the middle of the room. The tailor shakes his hand, the Reeve wipes his forehead, and everyone laughs. The King smiles from his throne.",
+      "caption": "The hunchback stands up, and everyone laughs."
+    }
+  ]
+}

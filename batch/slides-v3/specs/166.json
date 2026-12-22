@@ -1,0 +1,93 @@
+{
+  "image": 166,
+  "title": "The Prince in the Old Tower",
+  "age": "5+",
+  "burton": "166-v03-kamar-al-zaman-shut-old.png",
+  "characters": {
+    "prince": "Kamar al-Zaman: spiky black hair, a small gold crown, an olive-green-and-gold tunic with a green collar, green trousers, and brown boots.",
+    "king": "King Shahriman: a long white beard, a big gold crown, and a purple robe with gold trim.",
+    "wazir": "The wazir: a short grey beard, a tall green turban, and a long green robe.",
+    "servant": "The quiet servant: a tan turban wrapped round his head, a brown vest over a blue shirt, and brown boots.",
+    "guards": "Palace guards in silver toy helmets and red tunics. Their spears always point straight up.",
+    "lords": "Lords and captains in bright robes and turbans."
+  },
+  "places": {
+    "library": "A palace library: tall shelves of books, a reading cushion, and a sunny window.",
+    "room": "A quiet palace room with carpets, cushions, and a lamp.",
+    "hall": "The great palace hall on a festival day: banners on the pillars, a shining floor, a throne, and a crowd of lords.",
+    "corridor": "A long palace corridor with arches and lanterns.",
+    "tower": "The old round tower room: thick mossy stone walls, a high narrow window, a dry round stone well in the middle, a red-and-orange armchair couch, a candle on a small side table, and a big brass lantern. A little mouse and a green lizard live there."
+  },
+  "slides": [
+    {
+      "slide": 1,
+      "paragraph": 1,
+      "camera": "Medium shot.",
+      "place": "library",
+      "cast": ["prince", "king"],
+      "state": "",
+      "moment": "Kamar al-Zaman reads a tall stack of books with his nose in the air, looking very sure of himself. King Shahriman watches him fondly from the doorway.",
+      "caption": "Prince Kamar al-Zaman loves his books."
+    },
+    {
+      "slide": 2,
+      "paragraph": 5,
+      "camera": "Medium shot.",
+      "place": "room",
+      "cast": ["prince", "king", "wazir"],
+      "state": "",
+      "moment": "The king asks the prince to marry. The prince frowns, folds his arms, and holds up a book as if it proves him right. The wazir raises an eyebrow.",
+      "caption": "I do not wish to marry at all!"
+    },
+    {
+      "slide": 3,
+      "paragraph": 8,
+      "camera": "Wide shot.",
+      "place": "hall",
+      "cast": ["prince", "king", "lords", "guards"],
+      "state": "",
+      "moment": "On a festival day the great hall is full of lords and captains. The prince stands before the throne with his hands behind his back, calm and handsome.",
+      "caption": "The king asks again, in front of everyone."
+    },
+    {
+      "slide": 4,
+      "paragraph": 11,
+      "camera": "Medium-wide shot.",
+      "place": "hall",
+      "cast": ["prince", "king", "lords"],
+      "state": "The king's ears have turned bright red.",
+      "moment": "The prince has just said something very rude. The lords gasp, one drops a fan, and a captain coughs into his sleeve. The king's ears glow red.",
+      "caption": "Oops! The whole court goes quiet."
+    },
+    {
+      "slide": 5,
+      "paragraph": 13,
+      "camera": "Medium shot.",
+      "place": "corridor",
+      "cast": ["prince", "guards"],
+      "state": "",
+      "moment": "Two guards gently lead the prince down the corridor by his arms. The prince hangs his head, wishing he had bitten his tongue.",
+      "caption": "Now the prince is sorry."
+    },
+    {
+      "slide": 6,
+      "paragraph": 15,
+      "camera": "Wide shot.",
+      "place": "tower",
+      "cast": ["guards", "servant"],
+      "state": "",
+      "moment": "Guards sweep the dusty tower floor with brooms and carry in the couch and the lantern. The quiet servant waits by the door. Dust puffs up in the light.",
+      "caption": "The guards make the old tower ready."
+    },
+    {
+      "slide": 7,
+      "paragraph": 18,
+      "camera": "Medium shot.",
+      "place": "tower",
+      "cast": ["prince"],
+      "state": "",
+      "moment": "The prince flops on the couch with his arms folded and groans, talking to the old well. The mouse and the lizard look up at him.",
+      "caption": "I could have said no politely."
+    }
+  ]
+}

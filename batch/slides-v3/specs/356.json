@@ -1,0 +1,103 @@
+{
+  "image": 356,
+  "title": "The Tunnel in the Pyramid",
+  "age": "6+",
+  "burton": "356-v05-al-maamuns-workmen-open-small.png",
+  "characters": {
+    "caliph": "Caliph Al-Maamun: a black beard, a gold crown, a purple robe with gold trim, and a red cape with a white fur collar.",
+    "builder": "The chief builder: a grey beard, a tan headcloth, and a striped brown robe, holding a measuring rope.",
+    "workmen": "Workmen in blue and red headcloths and plain green and cream tunics with brown belts.",
+    "scribes": "Scribes in white turbans and long tan robes, with scrolls and reed pens.",
+    "travellers": "Travellers in bright robes and turbans.",
+    "horse": "The Caliph's white horse with a red saddle cloth."
+  },
+  "places": {
+    "palace": "A palace room in Cairo with arches, cushions, and a window looking out on the city.",
+    "desert": "The desert edge outside Cairo: three huge sandy-gold pyramids of enormous stone blocks under a clear blue sky.",
+    "base": "The bottom of a huge pyramid: enormous sandy-gold stone blocks towering overhead.",
+    "tunnel": "A narrow stone tunnel inside the pyramid, lit by oil lamps.",
+    "chamber": "A small stone chamber inside the pyramid, lit by oil lamps."
+  },
+  "slides": [
+    {
+      "slide": 1,
+      "paragraph": 1,
+      "camera": "Medium shot.",
+      "place": "palace",
+      "cast": ["caliph", "travellers"],
+      "state": "",
+      "moment": "Travellers tell Caliph Al-Maamun tales of Egypt. A thought bubble above him shows three great pyramids, and his eyes shine with curiosity.",
+      "caption": "Tales of the Pyramids."
+    },
+    {
+      "slide": 2,
+      "paragraph": 2,
+      "camera": "Wide shot.",
+      "place": "desert",
+      "cast": ["caliph", "horse", "workmen"],
+      "state": "The Caliph rides his horse.",
+      "moment": "The Caliph sits still on his horse, gazing up at the three great pyramids. Workers stand tiny at the base, and a hawk circles in the sky.",
+      "caption": "Who built these?"
+    },
+    {
+      "slide": 3,
+      "paragraph": 5,
+      "camera": "Wide shot.",
+      "place": "base",
+      "cast": ["workmen", "caliph"],
+      "state": "",
+      "moment": "Workmen strain with ropes, long wooden levers, and carts against one giant stone block, puffing and sweating. Dust blows away and the block does not budge.",
+      "caption": "The Pyramids did not yield."
+    },
+    {
+      "slide": 4,
+      "paragraph": 7,
+      "camera": "Medium shot.",
+      "place": "base",
+      "cast": ["caliph", "builder"],
+      "state": "",
+      "moment": "The Caliph and the chief builder each lay a hand on the warm giant stone, looking up at it thoughtfully.",
+      "caption": "Perhaps we should not take them down."
+    },
+    {
+      "slide": 5,
+      "paragraph": 10,
+      "camera": "Medium shot.",
+      "place": "tunnel",
+      "cast": ["workmen", "caliph"],
+      "state": "",
+      "moment": "Workmen carrying oil lamps lead the way down the narrow tunnel. The Caliph follows, bending a little, one hand on the cool stone wall.",
+      "caption": "A little way in."
+    },
+    {
+      "slide": 6,
+      "paragraph": 11,
+      "camera": "Medium shot.",
+      "place": "chamber",
+      "cast": ["caliph", "workmen"],
+      "state": "",
+      "moment": "Lamplight shines on heaps of gold and silver coins and treasure chests in the stone chamber. The workmen and the Caliph stand very quiet, eyes wide.",
+      "caption": "There lay treasure."
+    },
+    {
+      "slide": 7,
+      "paragraph": 12,
+      "camera": "Medium shot.",
+      "place": "desert",
+      "cast": ["scribes", "caliph", "workmen"],
+      "state": "",
+      "moment": "In the sunshine the scribes count the coins in neat piles on a big cloth. The Caliph holds up a long scroll of numbers in amazement.",
+      "caption": "Exactly what he had spent!"
+    },
+    {
+      "slide": 8,
+      "paragraph": 15,
+      "camera": "Wide shot.",
+      "place": "desert",
+      "cast": ["caliph"],
+      "state": "It is late afternoon, with golden light on the pyramids.",
+      "moment": "The Caliph walks slowly around the great pyramids in golden evening light, his cape blowing in the desert wind.",
+      "caption": "Let them stand."
+    }
+  ]
+}

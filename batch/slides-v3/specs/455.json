@@ -1,0 +1,126 @@
+{
+  "image": 455,
+  "title": "Coconuts from the Apes",
+  "age": "6+",
+  "burton": "455-v06-city-apes-sindbad-townsfolk-pelt.png",
+  "characters": {
+    "sindbad": "Sindbad the Seaman: a man with a black beard, a blue turban, a tan vest over a green shirt, blue trousers, and a red sash.",
+    "kindman": "The kindly man of the city: an old man with a white beard, a white cap, a brown tunic, and a red sash.",
+    "townsfolk": "Townsfolk nut-gatherers in rainbow-striped robes, a pink headscarf and yellow dress, and a red turban with a cream vest.",
+    "apes": "Friendly brown monkeys with tan faces and long curly tails, sitting in the trees."
+  },
+  "places": {
+    "quay": "The quay of the City of Apes: tall houses facing the blue sea, with boats tied up.",
+    "boat": "A small boat anchored a little way off the shore at night, with the city roofs behind.",
+    "valley": "A wide green valley full of tall trees with smooth trunks and brown coconuts high in the branches.",
+    "market": "The market of the City of Apes, with stalls of fruit and nuts.",
+    "ship": "The deck of a sailing ship leaving the City of Apes, with stacked coconuts."
+  },
+  "slides": [
+    {
+      "slide": 1,
+      "paragraph": 2,
+      "camera": "Medium-wide shot.",
+      "place": "quay",
+      "cast": [
+        "sindbad"
+      ],
+      "state": "",
+      "moment": "Sindbad stands on the quay, sorry and surprised, watching his ship sail away without him.",
+      "caption": "His ship sailed without him."
+    },
+    {
+      "slide": 2,
+      "paragraph": 4,
+      "camera": "Medium-wide shot.",
+      "place": "boat",
+      "cast": [
+        "sindbad",
+        "kindman",
+        "townsfolk"
+      ],
+      "state": "",
+      "moment": "At night Sindbad sits in a boat anchored off the shore with the kindly man and the townsfolk, while far off apes chatter on the roofs of the city.",
+      "caption": "The apes came down after dark."
+    },
+    {
+      "slide": 3,
+      "paragraph": 6,
+      "camera": "Wide shot.",
+      "place": "valley",
+      "cast": [
+        "sindbad",
+        "townsfolk",
+        "apes"
+      ],
+      "state": "",
+      "moment": "Sindbad and the townsfolk walk into the valley with bags of pebbles. High in the smooth trees hang brown coconuts, and apes rest below.",
+      "caption": "A wide valley full of tall trees."
+    },
+    {
+      "slide": 4,
+      "paragraph": 8,
+      "camera": "Medium-wide shot.",
+      "place": "valley",
+      "cast": [
+        "townsfolk",
+        "apes"
+      ],
+      "state": "",
+      "moment": "The townsfolk lightly toss pebbles up into the branches, and the excited apes pluck coconuts and throw them down, as if playing a game.",
+      "caption": "If you throw things at us, we will throw things at you."
+    },
+    {
+      "slide": 5,
+      "paragraph": 10,
+      "camera": "Medium shot.",
+      "place": "valley",
+      "cast": [
+        "sindbad",
+        "apes"
+      ],
+      "state": "",
+      "moment": "Sindbad tosses pebbles up at a great tree full of apes, and coconuts rain down around him so that he hops aside, laughing. One ape hangs by one arm and throws with the other.",
+      "caption": "The apes rained coconuts around him."
+    },
+    {
+      "slide": 6,
+      "paragraph": 12,
+      "camera": "Medium shot.",
+      "place": "valley",
+      "cast": [
+        "sindbad",
+        "apes",
+        "townsfolk"
+      ],
+      "state": "",
+      "moment": "An old ape leans over a branch and drops a coconut neatly into Sindbad's arms. Sindbad bows, the ape bows back, and the townsfolk laugh so hard they sit down.",
+      "caption": "The ape bowed back."
+    },
+    {
+      "slide": 7,
+      "paragraph": 17,
+      "camera": "Medium-wide shot.",
+      "place": "market",
+      "cast": [
+        "sindbad",
+        "townsfolk"
+      ],
+      "state": "",
+      "moment": "Sindbad sells coconuts at his market stall, and children cheer beside his pile of nuts.",
+      "caption": "He sold some nuts in the market."
+    },
+    {
+      "slide": 8,
+      "paragraph": 18,
+      "camera": "Wide shot.",
+      "place": "ship",
+      "cast": [
+        "sindbad"
+      ],
+      "state": "",
+      "moment": "As the ship leaves the City of Apes, Sindbad looks back at the green valley, with his coconuts stacked on the deck and one keepsake coconut beside him.",
+      "caption": "Toss a pebble, catch a coconut."
+    }
+  ]
+}

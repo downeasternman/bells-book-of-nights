@@ -1,0 +1,134 @@
+{
+  "image": 466,
+  "title": "The City with No Gate",
+  "age": "6+",
+  "burton": "466-v06-host-sees-city-brass-black.png",
+  "characters": {
+    "musa": "The Emir Musa: a yellow face, an orange turban, and a blue robe with gold trim.",
+    "abd": "The Shaykh Abd al-Samad: an old guide with a white beard, a white turban, and an orange-brown robe, carrying a staff and a book.",
+    "talib": "Talib bin Sahl: a yellow face, a blue turban, a red robe, and a blue sash.",
+    "rider": "The rider sent to circle the city: a blue turban, a blue robe, and a brown horse.",
+    "soldiers": "Soldiers in silver helmets and chain mail, riding brown and black horses."
+  },
+  "places": {
+    "desert": "Dry desert country with pale sand and low hills under a wide sky.",
+    "horizon": "The desert plain with a great darkness on the horizon and two bright points of light shining in it.",
+    "walls": "The foot of the City of Brass: high, smooth, dark stone walls with no gate, and two tall shining brass towers rising above them, with golden domes behind.",
+    "hill": "A high hill overlooking the City of Brass.",
+    "camp": "The travellers' camp a little way from the dark wall at night, with a small cooking fire, kneeling camels, and tents."
+  },
+  "slides": [
+    {
+      "slide": 1,
+      "paragraph": 1,
+      "camera": "Wide shot.",
+      "place": "desert",
+      "cast": [
+        "musa",
+        "abd",
+        "talib",
+        "soldiers"
+      ],
+      "state": "",
+      "moment": "The travelling company crosses the quiet desert: Abd al-Samad walks ahead with his staff, Musa and Talib ride beside him, and the camels follow in a patient line.",
+      "caption": "A long road through dry country."
+    },
+    {
+      "slide": 2,
+      "paragraph": 2,
+      "camera": "Wide shot.",
+      "place": "horizon",
+      "cast": [
+        "musa",
+        "abd",
+        "talib"
+      ],
+      "state": "",
+      "moment": "One afternoon the travellers see a great darkness on the horizon with two bright points like twin fires. Musa points and asks what it is.",
+      "caption": "What is that blackness, and what are those two lights?"
+    },
+    {
+      "slide": 3,
+      "paragraph": 5,
+      "camera": "Wide shot.",
+      "place": "walls",
+      "cast": [
+        "musa",
+        "soldiers",
+        "talib"
+      ],
+      "state": "",
+      "moment": "The company walks along the high, smooth dark wall, looking for a gate. A young soldier runs his hand along the stone, and an older man taps it with his staff. The brass towers shine above.",
+      "caption": "They found none of those things."
+    },
+    {
+      "slide": 4,
+      "paragraph": 7,
+      "camera": "Medium shot.",
+      "place": "walls",
+      "cast": [
+        "musa",
+        "abd"
+      ],
+      "state": "",
+      "moment": "Musa turns a corner of the seamless wall and spreads his hands: I see no gate. Abd al-Samad opens his book beside him.",
+      "caption": "I see no gate."
+    },
+    {
+      "slide": 5,
+      "paragraph": 12,
+      "camera": "Medium-wide shot.",
+      "place": "walls",
+      "cast": [
+        "rider",
+        "musa",
+        "abd",
+        "talib"
+      ],
+      "state": "",
+      "moment": "At evening the dusty rider returns and reports that the wall is one piece all the way round, with no gate, no gap, and no stair. The company listens in the shade of the wall.",
+      "caption": "The wall is one piece all the way round."
+    },
+    {
+      "slide": 6,
+      "paragraph": 14,
+      "camera": "High angle looking down.",
+      "place": "hill",
+      "cast": [
+        "musa",
+        "talib",
+        "abd"
+      ],
+      "state": "",
+      "moment": "From the top of the high hill, Musa, Talib, and Abd al-Samad look down into the City of Brass, laid out like a map of light: streets, gardens, streams, and domes, all beautiful and empty.",
+      "caption": "The City of Brass lay below them like a map made of light."
+    },
+    {
+      "slide": 7,
+      "paragraph": 18,
+      "camera": "Wide shot.",
+      "place": "camp",
+      "cast": [
+        "musa",
+        "abd",
+        "talib",
+        "soldiers"
+      ],
+      "state": "",
+      "moment": "At dusk the company makes camp a little way from the wall and eats slowly by a small cooking fire, speaking softly, while the sky turns violet.",
+      "caption": "Ordinary talk made the wonder easier to hold."
+    },
+    {
+      "slide": 8,
+      "paragraph": 22,
+      "camera": "Wide shot.",
+      "place": "camp",
+      "cast": [
+        "musa"
+      ],
+      "state": "",
+      "moment": "Night: Musa looks once more along the seamless dark wall, where the twin brass towers keep a faint shine under the first stars.",
+      "caption": "The twin towers kept their faint shine."
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "image": 385,
+  "title": "Tawaddud Meets the Caliph",
+  "age": "6+",
+  "burton": "385-v05-abu-al-husn-brings-tawaddud.png",
+  "characters": {
+    "tawaddud": "Tawaddud: long black hair and a long blue gown with gold trim.",
+    "caliph": "Caliph Harun al-Rashid: a black beard, a big cream turban with a red jewel, and a maroon robe with gold trim.",
+    "abu": "Abu al-Husn: a young man with a short black beard, a teal turban, and a green-and-brown tunic with a red sash.",
+    "guards": "Palace guards in green tunics with crossed brown straps and tall red hats, holding tall staffs.",
+    "officers": "Court officers in bright pink, purple, and blue robes and turbans.",
+    "scholars": "Grey-bearded scholars in dark robes and white turbans, holding books and scrolls.",
+    "scribe": "A scribe in a white turban and a tan robe, writing with a reed pen.",
+    "townsfolk": "Busy Baghdad traders and shoppers in bright robes."
+  },
+  "places": {
+    "empty_house": "A big empty room in Abu al-Husn's house: bare floor, open empty chests, and one lamp.",
+    "street": "A busy Baghdad street with market stalls, donkeys carrying baskets, and sandstone houses.",
+    "hall": "The Caliph's bright hall: sandstone arches, colourful hanging lanterns, patterned rugs, and a blocky throne of red, green, and blue steps.",
+    "chamber": "The Caliph's chamber with cushions, low seats, a small stool, lanterns, and afternoon light through the arches.",
+    "guest_room": "A quiet palace guest room at night with a lamp, cushions, and a window onto a courtyard with shining fountains."
+  },
+  "slides": [
+    {
+      "slide": 1,
+      "paragraph": 1,
+      "camera": "Medium shot.",
+      "place": "empty_house",
+      "cast": ["abu"],
+      "state": "",
+      "moment": "Abu al-Husn sits glumly on the bare floor beside his empty open chests, with no supper in front of him.",
+      "caption": "At last the chests were empty."
+    },
+    {
+      "slide": 2,
+      "paragraph": 4,
+      "camera": "Medium shot.",
+      "place": "empty_house",
+      "cast": ["tawaddud", "abu"],
+      "state": "",
+      "moment": "Tawaddud kneels beside him holding a book and speaks kindly, pointing toward the window. Abu al-Husn looks up in surprise.",
+      "caption": "Take me to the Caliph."
+    },
+    {
+      "slide": 3,
+      "paragraph": 5,
+      "camera": "Wide shot.",
+      "place": "street",
+      "cast": ["tawaddud", "abu", "townsfolk"],
+      "state": "Tawaddud wears a neat grey cloak over her blue gown.",
+      "moment": "Tawaddud walks calmly through the busy street as if going to a lesson. Abu al-Husn hurries nervously beside her past donkeys and traders.",
+      "caption": "Off to the palace."
+    },
+    {
+      "slide": 4,
+      "paragraph": 6,
+      "camera": "Wide shot.",
+      "place": "hall",
+      "cast": ["caliph", "abu", "tawaddud", "guards", "officers"],
+      "state": "",
+      "moment": "Guards lead them into the bright hall. Abu al-Husn bows low before the Caliph on his throne, and Tawaddud stands tall beside him.",
+      "caption": "Please test her."
+    },
+    {
+      "slide": 5,
+      "paragraph": 11,
+      "camera": "Medium shot.",
+      "place": "hall",
+      "cast": ["tawaddud", "caliph", "officers"],
+      "state": "",
+      "moment": "Tawaddud speaks clearly with one hand raised. Thought bubbles around her show stars, numbers, a lute, and a stack of books. The Caliph's eyebrows rise in wonder.",
+      "caption": "So much from one so young!"
+    },
+    {
+      "slide": 6,
+      "paragraph": 16,
+      "camera": "Wide shot.",
+      "place": "chamber",
+      "cast": ["tawaddud", "scholars", "caliph"],
+      "state": "",
+      "moment": "Tawaddud sits on a small stool facing a row of grey-bearded scholars holding books. The Caliph watches from his seat.",
+      "caption": "Ask me what you will."
+    },
+    {
+      "slide": 7,
+      "paragraph": 27,
+      "camera": "Medium shot.",
+      "place": "chamber",
+      "cast": ["tawaddud", "abu", "scholars", "scribe", "caliph"],
+      "state": "",
+      "moment": "The scholars lean forward, impressed, as Tawaddud answers. A scribe writes busily, and Abu al-Husn stands just behind her, proud and relieved.",
+      "caption": "The beginning is good."
+    },
+    {
+      "slide": 8,
+      "paragraph": 33,
+      "camera": "Medium shot.",
+      "place": "guest_room",
+      "cast": ["tawaddud", "abu"],
+      "state": "",
+      "moment": "Tawaddud reads a page of poetry by the lamp, calm and happy. Abu al-Husn sits nearby, smiling, as the fountains shine outside.",
+      "caption": "Ready for tomorrow's questions."
+    }
+  ]
+}

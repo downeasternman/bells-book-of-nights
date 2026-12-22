@@ -7,6 +7,11 @@
       "rate": "-5%",
       "pitch": "+2Hz"
     },
+    "moral": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-15%",
+      "pitch": "-30Hz"
+    },
     "narrator": {
       "voice": "en-GB-SoniaNeural",
       "rate": "-5%",
@@ -233,6 +238,13 @@
       "paraIndex": 22,
       "charStart": 0,
       "charEnd": 91
+    },
+    {
+      "role": "moral",
+      "text": "Fortune can visit without asking, and a kite can carry the visit away. Go back to the rope, turn after turn.",
+      "paraIndex": 23,
+      "charStart": 0,
+      "charEnd": 108
     }
   ],
   "flags": []

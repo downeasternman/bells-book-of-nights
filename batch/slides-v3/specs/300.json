@@ -1,0 +1,92 @@
+{
+  "image": 300,
+  "title": "Dig Under the Fountain",
+  "age": "5+",
+  "burton": "300-v04-baghdad-man-digs-fountain-own.png",
+  "characters": {
+    "man": "The man from Baghdad: a short black beard, a cream turban, a cream shirt with a brown-and-orange vest, and tan trousers.",
+    "chief": "The chief of police: a big black moustache, a tall red hat, and a long blue robe with a gold sash.",
+    "neighbours": "Two neighbour women in blue and pink headscarves and gowns, and an old neighbour with a white beard and a white turban.",
+    "watchmen": "Night watchmen in grey tunics carrying lanterns.",
+    "thieves": "Two sneaky thieves in dark grey clothes and headscarves, running away."
+  },
+  "places": {
+    "courtyard_dry": "The man's Baghdad courtyard in hard times: sandstone arches, palm trees, dusty stones, weeds, and a dry silent fountain.",
+    "courtyard_night": "The same dusty courtyard at night under the stars, with the dry fountain.",
+    "mosque": "A quiet Cairo mosque at night: arches, a lamp, and a woven mat.",
+    "office": "The chief of police's office in Cairo: a desk, a lamp, and a window.",
+    "courtyard_wet": "The same Baghdad courtyard mended and happy: sandstone arches, palm trees, potted plants, and a fountain splashing with clear water."
+  },
+  "slides": [
+    {
+      "slide": 1,
+      "paragraph": 1,
+      "camera": "Medium shot.",
+      "place": "courtyard_dry",
+      "cast": ["man"],
+      "state": "",
+      "moment": "The tired man sits on the edge of his dry, silent fountain with an empty bowl, looking sadly at his dusty courtyard.",
+      "caption": "A man who had lost his fortune."
+    },
+    {
+      "slide": 2,
+      "paragraph": 2,
+      "camera": "Medium shot.",
+      "place": "courtyard_night",
+      "cast": ["man"],
+      "state": "",
+      "moment": "The man sleeps on a mat with a Zzz. A big dream bubble above him shows the pyramids and a glowing gold coin.",
+      "caption": "Your fortune is in Cairo!"
+    },
+    {
+      "slide": 3,
+      "paragraph": 4,
+      "camera": "Medium shot.",
+      "place": "mosque",
+      "cast": ["man", "watchmen", "thieves", "chief"],
+      "state": "",
+      "moment": "The chief of police holds up a lantern over the sleepy, puzzled man on his mat. Outside the doorway, two thieves run off unnoticed.",
+      "caption": "The wrong man gets caught."
+    },
+    {
+      "slide": 4,
+      "paragraph": 8,
+      "camera": "Medium shot.",
+      "place": "office",
+      "cast": ["chief", "man"],
+      "state": "",
+      "moment": "The chief laughs so hard his eyes water. A dream bubble above him shows a courtyard with a fountain and a chest of gold underneath. The man stares at the bubble, amazed.",
+      "caption": "That is my fountain!"
+    },
+    {
+      "slide": 5,
+      "paragraph": 12,
+      "camera": "Medium shot.",
+      "place": "courtyard_dry",
+      "cast": ["man", "neighbours"],
+      "state": "",
+      "moment": "The man digs hard beside the dry fountain with a spade and his sleeves rolled up. The neighbours peek over the wall, curious.",
+      "caption": "He digs under the fountain."
+    },
+    {
+      "slide": 6,
+      "paragraph": 13,
+      "camera": "Medium shot.",
+      "place": "courtyard_dry",
+      "cast": ["man"],
+      "state": "",
+      "moment": "The man lifts the lid of an old chest in the hole. It overflows with gold coins and jewels that sparkle in the sun.",
+      "caption": "Treasure under his own fountain!"
+    },
+    {
+      "slide": 7,
+      "paragraph": 16,
+      "camera": "Wide shot.",
+      "place": "courtyard_wet",
+      "cast": ["man", "neighbours"],
+      "state": "",
+      "moment": "The fountain splashes with water again. The man sits in the shade smiling, and the neighbours wave from the gate.",
+      "caption": "Water runs in the fountain again."
+    }
+  ]
+}

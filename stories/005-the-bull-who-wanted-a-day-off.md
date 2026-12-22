@@ -37,3 +37,5 @@ Later that night the merchant sat outside with his family. The moon was bright o
 The Bull believed him. He ate every bean and licked the manger clean. The merchant listened, and he smiled, because he knew the Ass had changed his tune.
 
 In the morning the Bull went out gladly and pulled the plough. The Ass had his clean stall again. The merchant kept his secret. The children played in the yard, the cow-house was quiet, and both animals rested when the day was done.
+
+Moral: A trick that shifts your work onto a friend can come back to your own stall. Eat, stand up, and do the day’s work.

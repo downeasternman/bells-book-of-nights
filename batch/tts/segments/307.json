@@ -17,6 +17,11 @@
       "rate": "-5%",
       "pitch": "+0Hz"
     },
+    "moral": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-15%",
+      "pitch": "-30Hz"
+    },
     "narrator": {
       "voice": "en-GB-SoniaNeural",
       "rate": "-5%",
@@ -252,6 +257,13 @@
       "paraIndex": 19,
       "charStart": 0,
       "charEnd": 298
+    },
+    {
+      "role": "moral",
+      "text": "A wooden horse can leave the ground and still come home. The gifts were real, and the sky held a wonder at noon.",
+      "paraIndex": 20,
+      "charStart": 0,
+      "charEnd": 112
     }
   ],
   "flags": []

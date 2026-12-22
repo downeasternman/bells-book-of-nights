@@ -7,6 +7,11 @@
       "rate": "-5%",
       "pitch": "+0Hz"
     },
+    "moral": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-15%",
+      "pitch": "-30Hz"
+    },
     "narrator": {
       "voice": "en-GB-SoniaNeural",
       "rate": "-5%",
@@ -221,6 +226,13 @@
       "paraIndex": 17,
       "charStart": 0,
       "charEnd": 421
+    },
+    {
+      "role": "moral",
+      "text": "A clever hold on falling meat can lift you out of a deadly valley. Walk on with the merchants, no longer alone.",
+      "paraIndex": 18,
+      "charStart": 0,
+      "charEnd": 111
     }
   ],
   "flags": []

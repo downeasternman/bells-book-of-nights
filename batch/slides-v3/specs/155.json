@@ -1,0 +1,92 @@
+{
+  "image": 155,
+  "title": "The Sparrow Who Tried to Help",
+  "age": "5+",
+  "burton": "155-v03-sparrow-flies-down-part.png",
+  "characters": {
+    "helper": "The helper sparrow: a bright little bird with a blue head, red cheeks, orange-and-red speckled wings, and a blue tail.",
+    "peacock": "The peacock king: a blue-green peacock with a huge shining tail of eye-spots and a tiny gold crown.",
+    "young_sparrows": "Two young brown sparrows with white chests and fluffy feathers.",
+    "fowler": "The fowler: brown hair, a green tunic under a long brown robe, and sandals.",
+    "companion": "The fowler's companion: a young man with short black hair and a grey tunic.",
+    "swallow": "A swallow: a dark blue bird with a white chest and a forked tail.",
+    "birds": "Mountain birds: finches, doves, and a hoopoe."
+  },
+  "places": {
+    "tree": "The peacock's big green tree on a sunny mountainside.",
+    "hollow": "A sandy hollow among brick houses and palm trees, with a twig nest and a big leafy tree.",
+    "camp": "The fowler's small evening camp: a campfire, a light wicker cage, and a bush."
+  },
+  "slides": [
+    {
+      "slide": 1,
+      "paragraph": 1,
+      "camera": "Medium shot.",
+      "place": "tree",
+      "cast": ["helper", "peacock"],
+      "state": "The peacock has no crown yet.",
+      "moment": "The little helper sparrow flies up to the peacock's tree carrying a seed. The peacock fans his shining tail proudly.",
+      "caption": "The sparrow serves the proud peacock."
+    },
+    {
+      "slide": 2,
+      "paragraph": 3,
+      "camera": "Wide shot.",
+      "place": "tree",
+      "cast": ["peacock", "helper", "birds"],
+      "state": "The peacock now wears his tiny gold crown.",
+      "moment": "The mountain birds cheer as the peacock becomes king. The helper sparrow stands proudly beside him holding a little scroll.",
+      "caption": "The peacock becomes king of the birds."
+    },
+    {
+      "slide": 3,
+      "paragraph": 6,
+      "camera": "Medium shot.",
+      "place": "tree",
+      "cast": ["helper", "peacock"],
+      "state": "",
+      "moment": "The worried helper sparrow tells the peacock king about a net. A thought bubble above him shows a net pegged down with grain in the middle.",
+      "caption": "I saw a net near my nest!"
+    },
+    {
+      "slide": 4,
+      "paragraph": 10,
+      "camera": "Medium shot.",
+      "place": "hollow",
+      "cast": ["young_sparrows", "fowler"],
+      "state": "",
+      "moment": "The two young sparrows squabble over a pile of grain with feathers flying. The net's pegs lie half hidden in the sand. The fowler peeks out from behind a bush.",
+      "caption": "Two young sparrows quarrel over grain."
+    },
+    {
+      "slide": 5,
+      "paragraph": 13,
+      "camera": "Close shot.",
+      "place": "hollow",
+      "cast": ["helper", "young_sparrows"],
+      "state": "",
+      "moment": "The helper sparrow lands between the two young sparrows with his wings spread wide. Stop! There is grain enough!",
+      "caption": "The helper sparrow flies down to make peace."
+    },
+    {
+      "slide": 6,
+      "paragraph": 15,
+      "camera": "Wide shot.",
+      "place": "hollow",
+      "cast": ["fowler", "helper", "young_sparrows"],
+      "state": "",
+      "moment": "The fowler jumps out from behind the bush and tosses his soft net. It floats down over all three birds. The helper sparrow stands in the middle with his wings still open.",
+      "caption": "The net falls over all three birds!"
+    },
+    {
+      "slide": 7,
+      "paragraph": 24,
+      "camera": "Medium shot.",
+      "place": "camp",
+      "cast": ["fowler", "companion", "helper", "young_sparrows", "swallow"],
+      "state": "The fowler holds a small bag of seed pearls.",
+      "moment": "The young sparrows fly out of the open wicker cage. The helper sparrow stands on the fowler's palm and bows. The swallow flutters nearby, and the companion smiles.",
+      "caption": "Thank you for not hurting us."
+    }
+  ]
+}

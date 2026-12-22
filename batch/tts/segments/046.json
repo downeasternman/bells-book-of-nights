@@ -1,0 +1,316 @@
+{
+  "image": 46,
+  "reviewed": true,
+  "roles": {
+    "caliph": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-5%",
+      "pitch": "-8Hz"
+    },
+    "moral": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-15%",
+      "pitch": "-30Hz"
+    },
+    "narrator": {
+      "voice": "en-GB-SoniaNeural",
+      "rate": "-5%",
+      "pitch": "+0Hz"
+    },
+    "silentman": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-5%",
+      "pitch": "-4Hz"
+    }
+  },
+  "segments": [
+    {
+      "role": "narrator",
+      "text": "The barber of Baghdad liked to tell people that he was a quiet man. He called himself the Silent Man, to set himself apart from his six noisy brothers. In truth he talked a great deal, and he was very sure of his own good manners.",
+      "paraIndex": 0,
+      "charStart": 0,
+      "charEnd": 230
+    },
+    {
+      "role": "narrator",
+      "text": "In the days of the Caliph Al-Mustansir bi'llah, the barber went out one morning by the river. The Caliph had been angry with ten men who robbed travellers on the highway. He had ordered the prefect of Baghdad to bring them to the palace on the day of the Great Festival. The prefect caught them and put them in a boat, so that they could be rowed across the water. The landing was busy with ordinary boats, fruit sellers, and people going about their work. The prisoners’ boat sat among them, plain and quiet.",
+      "paraIndex": 1,
+      "charStart": 0,
+      "charEnd": 509
+    },
+    {
+      "role": "narrator",
+      "text": "The barber saw the boat at the landing. He saw the ten men sitting in a row. He saw the prefect’s people with them. He did not ask questions. He did not notice that no one was laughing, and that no one carried a basket of food. He looked at the boat, and at the river, and at the bright morning, and he made up his mind at once.",
+      "paraIndex": 2,
+      "charStart": 0,
+      "charEnd": 328
+    },
+    {
+      "role": "silentman",
+      "text": "These people are going to a feast,",
+      "paraIndex": 3,
+      "charStart": 1,
+      "charEnd": 35
+    },
+    {
+      "role": "narrator",
+      "text": "he said to himself.",
+      "paraIndex": 3,
+      "charStart": 36,
+      "charEnd": 57
+    },
+    {
+      "role": "silentman",
+      "text": "They will spend the day eating and drinking. A courteous man should not leave them without company. I will go with them, and I will be the life of the party.",
+      "paraIndex": 3,
+      "charStart": 58,
+      "charEnd": 215
+    },
+    {
+      "role": "narrator",
+      "text": "He stepped down onto the landing. He smiled. He lifted his robe so it would not trail in the wet, and he boarded the prisoners’ boat, sure that he was going to a feast.",
+      "paraIndex": 4,
+      "charStart": 0,
+      "charEnd": 168
+    },
+    {
+      "role": "silentman",
+      "text": "Good morning, friends,",
+      "paraIndex": 5,
+      "charStart": 1,
+      "charEnd": 23
+    },
+    {
+      "role": "narrator",
+      "text": "he said.",
+      "paraIndex": 5,
+      "charStart": 24,
+      "charEnd": 34
+    },
+    {
+      "role": "silentman",
+      "text": "What a fine day for an outing. I hope there will be music, and perhaps a dish of dates.",
+      "paraIndex": 5,
+      "charStart": 35,
+      "charEnd": 122
+    },
+    {
+      "role": "narrator",
+      "text": "The ten men looked at him. They did not look like men on their way to a picnic. They looked glum. They sat close together. No one offered him a date or a cup. The barber decided they were shy.",
+      "paraIndex": 6,
+      "charStart": 0,
+      "charEnd": 192
+    },
+    {
+      "role": "silentman",
+      "text": "Do not mind me,",
+      "paraIndex": 7,
+      "charStart": 1,
+      "charEnd": 16
+    },
+    {
+      "role": "narrator",
+      "text": "he said.",
+      "paraIndex": 7,
+      "charStart": 17,
+      "charEnd": 27
+    },
+    {
+      "role": "silentman",
+      "text": "I am an easy guest. I can talk enough for everyone.",
+      "paraIndex": 7,
+      "charStart": 28,
+      "charEnd": 79
+    },
+    {
+      "role": "narrator",
+      "text": "He sat down among them and began to talk. He talked about the weather. He talked about his brothers. He talked about the proper way to shave a head. The boat pushed off. The oars dipped. The far bank came nearer. The barber enjoyed the breeze, the slap of the oars, and the sound of his own voice.",
+      "paraIndex": 8,
+      "charStart": 0,
+      "charEnd": 297
+    },
+    {
+      "role": "narrator",
+      "text": "When they landed, the watch came down to the water with chains. They put the chains on the ten robbers, one by one. Then, because the barber was sitting in the same row and talking as if he belonged there, they put a chain on him too.",
+      "paraIndex": 9,
+      "charStart": 0,
+      "charEnd": 234
+    },
+    {
+      "role": "narrator",
+      "text": "The barber felt the chain and nodded wisely.",
+      "paraIndex": 10,
+      "charStart": 0,
+      "charEnd": 45
+    },
+    {
+      "role": "silentman",
+      "text": "A strange custom at feasts,",
+      "paraIndex": 10,
+      "charStart": 46,
+      "charEnd": 73
+    },
+    {
+      "role": "narrator",
+      "text": "he said,",
+      "paraIndex": 10,
+      "charStart": 74,
+      "charEnd": 84
+    },
+    {
+      "role": "silentman",
+      "text": "but every city has its own manners. I will not complain. Courtesy is my rule.",
+      "paraIndex": 10,
+      "charStart": 85,
+      "charEnd": 162
+    },
+    {
+      "role": "narrator",
+      "text": "He held his peace for almost a whole minute, which for him was a long time. Then he began to explain to the watch that he was a barber, and a silent man, and a person of excellent understanding. The watch, who had heard many stories, walked him along with the others.",
+      "paraIndex": 11,
+      "charStart": 0,
+      "charEnd": 267
+    },
+    {
+      "role": "narrator",
+      "text": "They were kept overnight and brought in the morning before the Caliph. The hall was grand, with carpets and guards and a high seat. The Caliph looked at the ten robbers and at the extra man in the chain. He ordered that the robbers should be punished, not with any cruel harm, but with a public scolding and a term of hard work on the city walls. The barber, still sure that a feast was about to begin, waited for the tables to be brought in. He even straightened his turban, ready to be introduced.",
+      "paraIndex": 12,
+      "charStart": 0,
+      "charEnd": 499
+    },
+    {
+      "role": "narrator",
+      "text": "No tables came. The Caliph looked at him.",
+      "paraIndex": 13,
+      "charStart": 0,
+      "charEnd": 42
+    },
+    {
+      "role": "caliph",
+      "text": "And who are you?",
+      "paraIndex": 13,
+      "charStart": 43,
+      "charEnd": 59
+    },
+    {
+      "role": "narrator",
+      "text": "he asked.",
+      "paraIndex": 13,
+      "charStart": 60,
+      "charEnd": 71
+    },
+    {
+      "role": "caliph",
+      "text": "Why did you keep company with these men?",
+      "paraIndex": 13,
+      "charStart": 72,
+      "charEnd": 112
+    },
+    {
+      "role": "narrator",
+      "text": "The barber sprang up, chain and all.",
+      "paraIndex": 14,
+      "charStart": 0,
+      "charEnd": 37
+    },
+    {
+      "role": "silentman",
+      "text": "O Prince of the Faithful,",
+      "paraIndex": 14,
+      "charStart": 38,
+      "charEnd": 63
+    },
+    {
+      "role": "narrator",
+      "text": "he said,",
+      "paraIndex": 14,
+      "charStart": 64,
+      "charEnd": 74
+    },
+    {
+      "role": "silentman",
+      "text": "I am the Silent Man. I saw these people boarding a boat, and I thought they were going to a marriage feast. I joined them out of courtesy. When the watch put chains on us, I went along, out of courtesy. When we were brought here, I still hoped a feast would begin, out of courtesy. All my life I have been generous, and people repay me strangely.",
+      "paraIndex": 14,
+      "charStart": 75,
+      "charEnd": 421
+    },
+    {
+      "role": "narrator",
+      "text": "The Caliph stared. Then he laughed, and laughed, until he had to sit back on his cushions. The court tried to look solemn and failed.",
+      "paraIndex": 15,
+      "charStart": 0,
+      "charEnd": 134
+    },
+    {
+      "role": "caliph",
+      "text": "O Silent Man,",
+      "paraIndex": 15,
+      "charStart": 135,
+      "charEnd": 148
+    },
+    {
+      "role": "narrator",
+      "text": "he said,",
+      "paraIndex": 15,
+      "charStart": 149,
+      "charEnd": 159
+    },
+    {
+      "role": "caliph",
+      "text": "you boarded the wrong boat, and you talked your way into a chain. Tell me the rest, if you can do it without calling yourself quiet.",
+      "paraIndex": 15,
+      "charStart": 160,
+      "charEnd": 292
+    },
+    {
+      "role": "narrator",
+      "text": "The barber was glad to be asked. He told how he had been sure of the feast, and how the glum faces had not shaken him, and how a courteous guest should never abandon a party. The ten robbers were led away to their work. The barber’s chain was taken off. He was not hurt. He was only embarrassed, and even embarrassment could not stop his tongue.",
+      "paraIndex": 16,
+      "charStart": 0,
+      "charEnd": 345
+    },
+    {
+      "role": "narrator",
+      "text": "He went home by the river, talking to anyone who would listen.",
+      "paraIndex": 17,
+      "charStart": 0,
+      "charEnd": 63
+    },
+    {
+      "role": "silentman",
+      "text": "I boarded that boat,",
+      "paraIndex": 17,
+      "charStart": 64,
+      "charEnd": 84
+    },
+    {
+      "role": "narrator",
+      "text": "he said,",
+      "paraIndex": 17,
+      "charStart": 85,
+      "charEnd": 95
+    },
+    {
+      "role": "silentman",
+      "text": "because I thought it was a feast. A man of my manners could do no less. Next time I shall ask whether the guests are wearing chains before I sit down.",
+      "paraIndex": 17,
+      "charStart": 96,
+      "charEnd": 246
+    },
+    {
+      "role": "narrator",
+      "text": "The boatmen on the landing smiled when they saw him coming. A fruit seller offered him a date, as if to make up for the feast he had never found. The barber accepted it with a bow and began the story again from the beginning. They knew the tale already. The barber had boarded the prisoners’ boat, sure that he was going to a feast, and Baghdad had a new joke to tell by the evening lamps. He walked on, still talking, and the river kept its quiet beside him.",
+      "paraIndex": 18,
+      "charStart": 0,
+      "charEnd": 459
+    },
+    {
+      "role": "moral",
+      "text": "Ask before you board. Not every boat on the river is a feast, and fine manners will not find the guests.",
+      "paraIndex": 19,
+      "charStart": 0,
+      "charEnd": 104
+    }
+  ],
+  "flags": []
+}

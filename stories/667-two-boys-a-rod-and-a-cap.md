@@ -65,3 +65,5 @@ The brothers walked towards the mountain path, side by side, not quite friends y
 Then he was alone again beside the river. The flat stones still showed the scuff marks of the fight. The water shone. Hasan shouldered his bag and went on, thinking of two boys, a copper rod, and a leather cap, and of how a quarrel can stop when someone steps in and asks a calm question.
 
 By evening he found a sheltered place to rest. The wild country grew quiet. Hasan lay down under his cloak and remembered the brothers sitting on the stones, telling the secrets of their father’s gifts. The story of that meeting ended there, with the fight over, the treasures named, and the traveller ready for sleep.
+
+Moral: Treasures named in a fight still leave the listener to walk on. Remember the rod and the cap, and keep to your own road.

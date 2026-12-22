@@ -1,0 +1,92 @@
+{
+  "image": 260,
+  "title": "Lazybones and the Bowing Palace",
+  "age": "5+",
+  "burton": "260-v04-caliph-abu-mohammed-moves-lips.png",
+  "characters": {
+    "abu": "Abu Mohammed Lazybones: clean-shaven with a big smile, a big cream turban with a red jewel, and a red robe with gold trim over a cream inner robe.",
+    "caliph": "Caliph Harun al-Rashid: a black beard, a red-and-gold turban, and a purple robe.",
+    "masrur": "Masrur the chamberlain: a silver toy helmet, a black beard, and a red tunic over grey toy armour.",
+    "courtiers": "Courtiers and ladies in green, pink, and blue robes and headscarves.",
+    "guard": "A roof guard in a silver toy helmet and red tunic.",
+    "mule": "A brown mule with shiny gold trappings."
+  },
+  "places": {
+    "sunny_yard": "A plain sunny yard in Bassorah outside a small bath-house, with a patch of shade under a palm.",
+    "house_door": "Abu Mohammed's fine house in Bassorah: a carved door, blue brocade hangings, and palm trees.",
+    "road": "A sandy road to Baghdad under a blue sky.",
+    "palace_court": "The Caliph's palace court: sandstone walls with red trim, battlements along the top, golden domes and towers, a gold throne, and a red carpet."
+  },
+  "slides": [
+    {
+      "slide": 1,
+      "paragraph": 1,
+      "camera": "Medium shot.",
+      "place": "sunny_yard",
+      "cast": ["abu"],
+      "state": "Long ago, Abu Mohammed is a young lazy boy in a plain patched tunic and a plain cream turban, without the red jewel.",
+      "moment": "Young Abu Mohammed lies sprawled in the hot sun, too lazy to roll into the shade just beside him. He sweats and snores with a big Zzz.",
+      "caption": "Too lazy to move into the shade!"
+    },
+    {
+      "slide": 2,
+      "paragraph": 3,
+      "camera": "Medium shot.",
+      "place": "house_door",
+      "cast": ["masrur", "abu"],
+      "state": "",
+      "moment": "Masrur knocks at the carved door. Grown-up Abu Mohammed opens it and bows warmly, waving him in.",
+      "caption": "The Caliph sends for Lazybones."
+    },
+    {
+      "slide": 3,
+      "paragraph": 4,
+      "camera": "Wide shot.",
+      "place": "road",
+      "cast": ["abu", "masrur", "mule"],
+      "state": "",
+      "moment": "Abu Mohammed rides to Baghdad on his mule with sparkling gold trappings, waving happily. Masrur rides beside him.",
+      "caption": "Off to Baghdad on a golden mule."
+    },
+    {
+      "slide": 4,
+      "paragraph": 6,
+      "camera": "Medium shot.",
+      "place": "palace_court",
+      "cast": ["abu", "caliph", "courtiers"],
+      "state": "",
+      "moment": "Abu Mohammed opens a chest before the Caliph. Inside are golden trees with green-stone leaves and jewel fruit. The Caliph leans forward, amazed.",
+      "caption": "Golden trees with jewel fruit!"
+    },
+    {
+      "slide": 5,
+      "paragraph": 9,
+      "camera": "Wide shot.",
+      "place": "palace_court",
+      "cast": ["abu", "caliph", "courtiers"],
+      "state": "",
+      "moment": "Abu Mohammed beckons with one finger, and the palace battlements and a tall tower lean down politely in a bow. The courtiers gasp, and a page drops a fan.",
+      "caption": "The palace bows!"
+    },
+    {
+      "slide": 6,
+      "paragraph": 10,
+      "camera": "Medium shot on the rooftop.",
+      "place": "palace_court",
+      "cast": ["guard"],
+      "state": "The battlement under the guard is leaning in a bow.",
+      "moment": "The roof guard plops down in surprise as the wall under his hand bows, and then he laughs. No stone cracks and nothing falls.",
+      "caption": "Even the guard laughs."
+    },
+    {
+      "slide": 7,
+      "paragraph": 11,
+      "camera": "Medium shot.",
+      "place": "palace_court",
+      "cast": ["abu", "caliph", "courtiers"],
+      "state": "The battlements stand straight again.",
+      "moment": "Gold cabinets stand open, and music notes and bird songs float out of them. The Caliph claps with delight, and Abu Mohammed smiles.",
+      "caption": "Cabinets full of birdsong."
+    }
+  ]
+}

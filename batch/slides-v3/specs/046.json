@@ -1,0 +1,92 @@
+{
+  "image": 46,
+  "title": "The Wrong Boat",
+  "age": "5+",
+  "burton": "046-v01-barber-joins-boat-prisoners-thinking.png",
+  "characters": {
+    "barber": "The barber: a striped turban in blue, orange, and teal, a black beard, a cream shirt, a blue vest with orange trim, brown trousers, and a belt with scissors and a comb. He carries a woven picnic basket.",
+    "prisoners": "Ten glum men in plain grey tunics with brown hair.",
+    "guards": "The prefect's guards: silver helmets and blue armour.",
+    "caliph": "The Caliph: a white turban with a green jewel, a neat black beard, and a green-and-gold robe.",
+    "courtiers": "Courtiers in colourful robes.",
+    "seller": "A fruit seller in a purple robe with a tray of dates."
+  },
+  "places": {
+    "landing": "The busy Baghdad river landing in the morning: bright blue water, little boats, fruit stalls, palm trees, and sandstone domes.",
+    "river": "The wide blue river, with the far bank and palm trees ahead.",
+    "far_bank": "The far river bank: a stone quay and a sandstone city wall.",
+    "hall": "The Caliph's grand hall: carpets, tall arches, and a high cushioned seat."
+  },
+  "slides": [
+    {
+      "slide": 1,
+      "paragraph": 1,
+      "camera": "Wide shot of the landing.",
+      "place": "landing",
+      "cast": ["barber", "seller"],
+      "state": "",
+      "moment": "The barber strolls along the busy landing with his basket, chatting cheerfully to a fruit seller who cannot get a word in.",
+      "caption": "The barber calls himself the Silent Man."
+    },
+    {
+      "slide": 2,
+      "paragraph": 3,
+      "camera": "Medium shot.",
+      "place": "landing",
+      "cast": ["barber", "prisoners", "guards"],
+      "state": "The ten men have no chains yet.",
+      "moment": "The barber spots a boat with ten glum men and the guards. His eyes light up. A thought bubble above his head shows a feast with dates, cakes, and music.",
+      "caption": "The barber thinks the boat is going to a feast."
+    },
+    {
+      "slide": 3,
+      "paragraph": 5,
+      "camera": "Medium shot from inside the boat.",
+      "place": "landing",
+      "cast": ["barber", "prisoners", "guards"],
+      "state": "The ten men have no chains yet.",
+      "moment": "The barber lifts his robe and steps into the boat, waving good morning. The ten glum men stare at him.",
+      "caption": "He climbs into the wrong boat."
+    },
+    {
+      "slide": 4,
+      "paragraph": 9,
+      "camera": "Wide shot of the river.",
+      "place": "river",
+      "cast": ["barber", "prisoners", "guards"],
+      "state": "The ten men have no chains yet.",
+      "moment": "The boat crosses the river with oars dipping. The barber talks with both hands while the ten men look bored and a guard rolls his eyes.",
+      "caption": "The barber talks all the way across the river."
+    },
+    {
+      "slide": 5,
+      "paragraph": 10,
+      "camera": "Medium shot.",
+      "place": "far_bank",
+      "cast": ["guards", "prisoners", "barber"],
+      "state": "Everyone in the line, the barber too, now has a light toy chain linking their wrists.",
+      "moment": "On the far bank the guards link the men with light toy chains, one by one, and add the barber at the end of the line. The barber nods happily.",
+      "caption": "Chains for everyone, even the barber!"
+    },
+    {
+      "slide": 6,
+      "paragraph": 13,
+      "camera": "Wide shot of the hall.",
+      "place": "hall",
+      "cast": ["caliph", "courtiers", "guards", "prisoners", "barber"],
+      "state": "Everyone in the line, the barber too, has a light toy chain linking their wrists.",
+      "moment": "The ten men stand in a row before the Caliph. The barber straightens his turban and looks around for the feast tables.",
+      "caption": "The barber waits for a feast that never comes."
+    },
+    {
+      "slide": 7,
+      "paragraph": 16,
+      "camera": "Medium shot.",
+      "place": "hall",
+      "cast": ["caliph", "barber", "courtiers", "guards"],
+      "state": "A guard is lifting the chain off the barber's wrists.",
+      "moment": "The Caliph laughs so hard he leans back on his cushions. The courtiers laugh too. A guard lifts the chain off the barber, who keeps talking.",
+      "caption": "The Caliph laughs, and the barber goes free."
+    }
+  ]
+}

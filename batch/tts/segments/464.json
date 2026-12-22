@@ -1,0 +1,363 @@
+{
+  "image": 464,
+  "reviewed": true,
+  "roles": {
+    "abdalsamad": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-5%",
+      "pitch": "-4Hz"
+    },
+    "moral": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-15%",
+      "pitch": "-30Hz"
+    },
+    "musa": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-5%",
+      "pitch": "-8Hz"
+    },
+    "narrator": {
+      "voice": "en-GB-SoniaNeural",
+      "rate": "-5%",
+      "pitch": "+0Hz"
+    },
+    "talib": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-5%",
+      "pitch": "+0Hz"
+    }
+  },
+  "segments": [
+    {
+      "role": "narrator",
+      "text": "The Emir Musa bin Nusayr set out from the west with a company of travellers, seeking the wonders of old roads and the copper bottles of Solomon. With him went Talib bin Sahl, who carried the Caliph’s letters, and the Shaykh Abd al-Samad, an old guide who knew deserts, stars, and the names of forgotten places. They had camels, water, and patience. They needed all three.",
+      "paraIndex": 0,
+      "charStart": 0,
+      "charEnd": 371
+    },
+    {
+      "role": "narrator",
+      "text": "For many days they travelled through dry country. The sun was bright. The sand was pale. At night Abd al-Samad read the sky and set their course. Then came a stretch of cloudy nights. The stars hid. In the morning the shaykh looked around and said, with honest worry,",
+      "paraIndex": 1,
+      "charStart": 0,
+      "charEnd": 268
+    },
+    {
+      "role": "abdalsamad",
+      "text": "We have wandered from our road. I do not know this land.",
+      "paraIndex": 1,
+      "charStart": 269,
+      "charEnd": 325
+    },
+    {
+      "role": "narrator",
+      "text": "Musa did not scold him.",
+      "paraIndex": 2,
+      "charStart": 0,
+      "charEnd": 24
+    },
+    {
+      "role": "musa",
+      "text": "Then we will go on carefully,",
+      "paraIndex": 2,
+      "charStart": 25,
+      "charEnd": 54
+    },
+    {
+      "role": "narrator",
+      "text": "he said.",
+      "paraIndex": 2,
+      "charStart": 55,
+      "charEnd": 65
+    },
+    {
+      "role": "musa",
+      "text": "A lost road can still lead to a true one.",
+      "paraIndex": 2,
+      "charStart": 66,
+      "charEnd": 107
+    },
+    {
+      "role": "narrator",
+      "text": "They pushed forward until noon. The land opened into a wide, level plain. Far off they saw a high castle of black stone, empty and silent, with a shining door. Abd al-Samad knew it from his father’s tales.",
+      "paraIndex": 3,
+      "charStart": 0,
+      "charEnd": 206
+    },
+    {
+      "role": "abdalsamad",
+      "text": "This castle stands on the way,",
+      "paraIndex": 3,
+      "charStart": 207,
+      "charEnd": 237
+    },
+    {
+      "role": "narrator",
+      "text": "he said.",
+      "paraIndex": 3,
+      "charStart": 238,
+      "charEnd": 248
+    },
+    {
+      "role": "abdalsamad",
+      "text": "Beyond it, if we keep to the shore road, lies the country of the City of Brass.",
+      "paraIndex": 3,
+      "charStart": 249,
+      "charEnd": 328
+    },
+    {
+      "role": "narrator",
+      "text": "They did not linger long among the empty halls. Musa copied a few lines of old writing for the Caliph, drank from a cool cistern, and led the company out again. The castle had given them water and a landmark. The road still needed a clearer sign.",
+      "paraIndex": 3,
+      "charStart": 329,
+      "charEnd": 576
+    },
+    {
+      "role": "narrator",
+      "text": "They rested, filled their water skins, and went on. For three days they followed Abd al-Samad across quiet hills. The company grew used to the sound of camel bells and the creak of saddles. Musa rode at the front, not as a man in a hurry, but as a man who wished to see clearly.",
+      "paraIndex": 4,
+      "charStart": 0,
+      "charEnd": 278
+    },
+    {
+      "role": "narrator",
+      "text": "On the third day they came to a high hill. On the hill stood a horseman of brass.",
+      "paraIndex": 5,
+      "charStart": 0,
+      "charEnd": 81
+    },
+    {
+      "role": "narrator",
+      "text": "The figure was life-sized and wonderfully made. Horse and rider shone in the sun. The rider held a lance with a broad bright head. He faced the way the travellers had been going, as if he had been waiting a very long time. Wind moved around him. Sand whispered at the horse’s feet. No bird sat on the lance. The brass was clean, as if someone polished it with the morning light.",
+      "paraIndex": 6,
+      "charStart": 0,
+      "charEnd": 378
+    },
+    {
+      "role": "narrator",
+      "text": "Musa dismounted and walked up the hill with Talib and Abd al-Samad. The rest of the company waited below, shading their eyes.",
+      "paraIndex": 7,
+      "charStart": 0,
+      "charEnd": 125
+    },
+    {
+      "role": "narrator",
+      "text": "On the lance were letters, cut deep and clear. Abd al-Samad read them aloud.",
+      "paraIndex": 8,
+      "charStart": 0,
+      "charEnd": 76
+    },
+    {
+      "role": "abdalsamad",
+      "text": "O you who come to me, if you do not know the way to the City of Brass, rub the hand of this rider. He will turn round and then stop. Take the direction he faces, and go without fear. That road will bring you to the city.",
+      "paraIndex": 9,
+      "charStart": 1,
+      "charEnd": 221
+    },
+    {
+      "role": "narrator",
+      "text": "Talib looked at the brass hand. It was smooth and closed around the lance, yet the other hand, the free one, rested on the rider’s thigh, open and waiting.",
+      "paraIndex": 10,
+      "charStart": 0,
+      "charEnd": 155
+    },
+    {
+      "role": "talib",
+      "text": "Shall we try it?",
+      "paraIndex": 11,
+      "charStart": 1,
+      "charEnd": 17
+    },
+    {
+      "role": "narrator",
+      "text": "asked Talib.",
+      "paraIndex": 11,
+      "charStart": 18,
+      "charEnd": 31
+    },
+    {
+      "role": "narrator",
+      "text": "Musa nodded.",
+      "paraIndex": 12,
+      "charStart": 0,
+      "charEnd": 13
+    },
+    {
+      "role": "musa",
+      "text": "The writing is plain. We asked for a road. Here is a guide who does not need food or sleep.",
+      "paraIndex": 12,
+      "charStart": 14,
+      "charEnd": 105
+    },
+    {
+      "role": "narrator",
+      "text": "He climbed the last steps of the hill. The brass horseman was taller than he had seemed from below. Musa could see his own face, small and brown, in the shining chest of the horse. He reached out and rubbed the rider’s hand, firmly and politely, as one greets a helper.",
+      "paraIndex": 13,
+      "charStart": 0,
+      "charEnd": 269
+    },
+    {
+      "role": "narrator",
+      "text": "At once the horseman turned.",
+      "paraIndex": 14,
+      "charStart": 0,
+      "charEnd": 28
+    },
+    {
+      "role": "narrator",
+      "text": "He did not creak like an old gate. He turned smoothly, quickly, as a dancer turns, until he faced a new direction, away from the path the company had been following. Then he stopped. The lance pointed down a long slope towards a beaten track that none of them had noticed before. Dust lay quiet on that track. Low bushes marked its edges. It ran on between the hills as if it had been waiting too.",
+      "paraIndex": 15,
+      "charStart": 0,
+      "charEnd": 397
+    },
+    {
+      "role": "narrator",
+      "text": "The company below cried out in surprise. Some laughed. Some clapped. A camel lifted its head and snorted, as if brass horses were a new kind of animal and not entirely to be trusted.",
+      "paraIndex": 16,
+      "charStart": 0,
+      "charEnd": 182
+    },
+    {
+      "role": "narrator",
+      "text": "Abd al-Samad shaded his eyes and looked along the pointing lance.",
+      "paraIndex": 17,
+      "charStart": 0,
+      "charEnd": 66
+    },
+    {
+      "role": "abdalsamad",
+      "text": "This is the right way,",
+      "paraIndex": 17,
+      "charStart": 67,
+      "charEnd": 89
+    },
+    {
+      "role": "narrator",
+      "text": "he said.",
+      "paraIndex": 17,
+      "charStart": 90,
+      "charEnd": 100
+    },
+    {
+      "role": "abdalsamad",
+      "text": "The old books speak of a guide of brass. I had thought the tale was only a tale. The road is real.",
+      "paraIndex": 17,
+      "charStart": 101,
+      "charEnd": 199
+    },
+    {
+      "role": "narrator",
+      "text": "Musa rubbed the hand once more, gently, to thank the rider. The horseman did not turn again. He kept his new direction, faithful as a signpost.",
+      "paraIndex": 18,
+      "charStart": 0,
+      "charEnd": 143
+    },
+    {
+      "role": "narrator",
+      "text": "They went down the hill and took the track. The going was easier than the sand had been. There were stones set at the side, old markers, half buried. Now and then they found a dry well with a little water if one dug. A boy in the company ran ahead and called back that the track stayed firm even where the sand tried to cover it. Abd al-Samad’s spirits rose.",
+      "paraIndex": 19,
+      "charStart": 0,
+      "charEnd": 359
+    },
+    {
+      "role": "abdalsamad",
+      "text": "We are on a made road,",
+      "paraIndex": 19,
+      "charStart": 360,
+      "charEnd": 382
+    },
+    {
+      "role": "narrator",
+      "text": "he said.",
+      "paraIndex": 19,
+      "charStart": 383,
+      "charEnd": 393
+    },
+    {
+      "role": "abdalsamad",
+      "text": "Someone long ago wished travellers to arrive.",
+      "paraIndex": 19,
+      "charStart": 394,
+      "charEnd": 439
+    },
+    {
+      "role": "narrator",
+      "text": "Musa ordered a short rest at the first well, so the camels could drink and the men could look back at the hill while the brass still shone.",
+      "paraIndex": 19,
+      "charStart": 440,
+      "charEnd": 580
+    },
+    {
+      "role": "narrator",
+      "text": "As they rode, Musa looked back once. The brass horseman still stood on the hill, lance pointing after them, bright against the sky. He looked like a guardian who had done his work and was content to wait for the next lost company.",
+      "paraIndex": 20,
+      "charStart": 0,
+      "charEnd": 230
+    },
+    {
+      "role": "narrator",
+      "text": "Talib said,",
+      "paraIndex": 21,
+      "charStart": 0,
+      "charEnd": 12
+    },
+    {
+      "role": "talib",
+      "text": "If we had not rubbed his hand, we might have wandered for another month.",
+      "paraIndex": 21,
+      "charStart": 13,
+      "charEnd": 85
+    },
+    {
+      "role": "musa",
+      "text": "Then we were right to trust the writing,",
+      "paraIndex": 22,
+      "charStart": 1,
+      "charEnd": 41
+    },
+    {
+      "role": "narrator",
+      "text": "said Musa.",
+      "paraIndex": 22,
+      "charStart": 42,
+      "charEnd": 54
+    },
+    {
+      "role": "musa",
+      "text": "A good guide is a gift, even a guide of metal.",
+      "paraIndex": 22,
+      "charStart": 55,
+      "charEnd": 101
+    },
+    {
+      "role": "narrator",
+      "text": "They travelled on through the afternoon. The track held. The hills opened. Far ahead the land grew wider, and the air smelled faintly of the sea. The company made camp while the light was still gold. They ate bread and dates. They watered the camels. Musa sat where he could see the hill behind them, though the horseman was now too far to shine.",
+      "paraIndex": 23,
+      "charStart": 0,
+      "charEnd": 346
+    },
+    {
+      "role": "narrator",
+      "text": "Night came quietly. Stars returned, clear at last. Abd al-Samad named a few of them for the younger men, then wrapped himself in his cloak. Musa lay awake a little while, thinking of the brass hand under his palm and the sudden, certain turn of the rider.",
+      "paraIndex": 24,
+      "charStart": 0,
+      "charEnd": 255
+    },
+    {
+      "role": "narrator",
+      "text": "In the morning they would follow the road the horseman had shown. For now the camp was still, the track was sure, and the brass horseman on the hill kept pointing the way, even in the dark.",
+      "paraIndex": 25,
+      "charStart": 0,
+      "charEnd": 189
+    },
+    {
+      "role": "moral",
+      "text": "Rub the brass hand, and the horseman will point the true road. Follow the way he shows, even after dark.",
+      "paraIndex": 26,
+      "charStart": 0,
+      "charEnd": 104
+    }
+  ],
+  "flags": []
+}

@@ -17,6 +17,11 @@
       "rate": "-5%",
       "pitch": "-4Hz"
     },
+    "moral": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-15%",
+      "pitch": "-30Hz"
+    },
     "narrator": {
       "voice": "en-GB-SoniaNeural",
       "rate": "-5%",
@@ -268,6 +273,13 @@
       "paraIndex": 27,
       "charStart": 0,
       "charEnd": 125
+    },
+    {
+      "role": "moral",
+      "text": "Open the bag. Wild boasts cannot put treasure where only bread, cheese, and olives sit.",
+      "paraIndex": 28,
+      "charStart": 0,
+      "charEnd": 87
     }
   ],
   "flags": []

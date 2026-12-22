@@ -95,20 +95,27 @@ def generate_slide(client, story: dict, slide: dict, previous: Path | None) -> P
         image_config=types.ImageConfig(aspect_ratio=slide["ratio"], image_size="1K"),
         thinking_config=types.ThinkingConfig(thinking_level="minimal"),
     )
-    response = client.models.generate_content(model=MODEL, contents=parts, config=config)
     png = PNG_DIR / f"{sid}-slide-{slide['slide']}.png"
     saved = False
-    candidates = response.candidates or []
-    response_parts = candidates[0].content.parts if candidates else []
-    for part in response_parts:
-        found = image_bytes(part)
-        if found is None:
-            continue
-        save_png(found[0], found[1], png)
-        saved = True
-        break
+    last_error = "no image"
+    for attempt in range(1, 4):
+        response = client.models.generate_content(model=MODEL, contents=parts, config=config)
+        candidates = response.candidates or []
+        content = candidates[0].content if candidates else None
+        response_parts = content.parts if content is not None and content.parts else []
+        for part in response_parts:
+            found = image_bytes(part)
+            if found is None:
+                continue
+            save_png(found[0], found[1], png)
+            saved = True
+            break
+        if saved:
+            break
+        last_error = f"empty response on attempt {attempt}"
+        print(f"Retry {sid} slide {slide['slide']}: {last_error}")
     if not saved:
-        raise SystemExit(f"No image returned for {sid} slide {slide['slide']}")
+        raise SystemExit(f"No image returned for {sid} slide {slide['slide']} ({last_error})")
     jpg = OUT / f"{sid}-slide-{slide['slide']}.jpg"
     OUT.mkdir(parents=True, exist_ok=True)
     with Image.open(png) as image:

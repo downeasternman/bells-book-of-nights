@@ -1,0 +1,107 @@
+{
+  "image": 315,
+  "title": "Two Riders on the Ebony Horse",
+  "age": "6+",
+  "burton": "315-v05-prince-binds-shams-al-nahar.png",
+  "characters": {
+    "prince": "Prince Kamar al-Akmar: a black beard, a dark grey turban and scarf, and a long dark grey-green robe.",
+    "shams": "Princess Shams al-Nahar: long black hair and a red gown with gold patterns and a red scarf.",
+    "horse": "The ebony horse: a blocky black wooden horse with no wings and a black saddle.",
+    "sanaa_king": "The King of Sana'a: a long white beard, a white headcloth, and a blue robe.",
+    "sanaa_queen": "The Queen of Sana'a: long black hair and a red-and-gold gown.",
+    "women": "Shams al-Nahar's waiting-women in tan and blue robes and headscarves.",
+    "sabur": "King Sabur: a short black beard, a gold crown, and a purple robe.",
+    "sabur_queen": "King Sabur's queen: a gold tiara and a green gown.",
+    "crowd": "Happy townsfolk in bright robes."
+  },
+  "places": {
+    "home_city": "King Sabur's city at daytime: palace gates, drums, and banners.",
+    "home_roof": "The palace roof at home at night, under the stars.",
+    "sanaa_roof": "The flat roof of the palace of Sana'a in warm morning light, with domes and minarets around.",
+    "sanaa_room": "A lamplit room in the palace of Sana'a with cushions and low tables.",
+    "meadow": "A green meadow with a spring of running water and birds.",
+    "garden": "A garden outside King Sabur's city at evening, full of lanterns, with a little domed summer-house."
+  },
+  "slides": [
+    {
+      "slide": 1,
+      "paragraph": 1,
+      "camera": "Wide shot.",
+      "place": "home_city",
+      "cast": ["prince", "crowd"],
+      "state": "",
+      "moment": "Drums sound in the streets as happy crowds gather at the palace gates to welcome the prince home.",
+      "caption": "The prince is home safe."
+    },
+    {
+      "slide": 2,
+      "paragraph": 2,
+      "camera": "Medium shot.",
+      "place": "home_roof",
+      "cast": ["prince", "horse"],
+      "state": "",
+      "moment": "At night, thinking of a faraway friend, the prince climbs onto the ebony horse on the palace roof under the stars.",
+      "caption": "He could not forget Shams al-Nahar."
+    },
+    {
+      "slide": 3,
+      "paragraph": 3,
+      "camera": "Wide shot.",
+      "place": "sanaa_roof",
+      "cast": ["prince", "horse"],
+      "state": "The prince rides the horse.",
+      "moment": "In the morning light the horse settles gently onto the palace roof in Sana'a, like a tired bird.",
+      "caption": "Back to the roof in Sana'a."
+    },
+    {
+      "slide": 4,
+      "paragraph": 6,
+      "camera": "Medium shot.",
+      "place": "sanaa_room",
+      "cast": ["prince", "shams", "women"],
+      "state": "",
+      "moment": "The prince and Shams al-Nahar sit and talk happily while her waiting-women bring bread, fruit, and cool water.",
+      "caption": "You came back!"
+    },
+    {
+      "slide": 5,
+      "paragraph": 10,
+      "camera": "Medium shot.",
+      "place": "sanaa_roof",
+      "cast": ["prince", "shams", "horse"],
+      "state": "It is night. Shams al-Nahar wears a travelling cloak over her red gown.",
+      "moment": "On the starlit roof the prince helps Shams al-Nahar up behind him and ties a strong sash around them both so she sits steady.",
+      "caption": "Hold on tight!"
+    },
+    {
+      "slide": 6,
+      "paragraph": 13,
+      "camera": "Wide shot.",
+      "place": "sanaa_roof",
+      "cast": ["prince", "shams", "horse", "sanaa_king", "sanaa_queen", "women"],
+      "state": "It is night. Both ride the horse together.",
+      "moment": "The horse flies off from the roof with both riders. The King, the Queen, and the waiting-women rush up and point at the sky.",
+      "caption": "Two riders on one black horse."
+    },
+    {
+      "slide": 7,
+      "paragraph": 18,
+      "camera": "Medium shot.",
+      "place": "meadow",
+      "cast": ["prince", "shams", "horse"],
+      "state": "",
+      "moment": "In the green meadow the two riders rest, drinking from the spring and eating fruit. The ebony horse stands patiently beside them, and birds hop by the water.",
+      "caption": "A rest in a green meadow."
+    },
+    {
+      "slide": 8,
+      "paragraph": 23,
+      "camera": "Wide shot.",
+      "place": "garden",
+      "cast": ["shams", "sabur", "sabur_queen", "prince"],
+      "state": "",
+      "moment": "In the lantern-lit garden, King Sabur and his queen warmly greet Shams al-Nahar outside the little summer-house while the prince smiles.",
+      "caption": "Welcome, Shams al-Nahar!"
+    }
+  ]
+}

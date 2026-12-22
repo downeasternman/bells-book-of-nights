@@ -27,3 +27,5 @@ Taj al-Muluk slept, woke, and slept again, as babies do. The queen rested with h
 When the first week ended, the palace grew calm again. The banners were taken down. The queen grew stronger. The baby learned the sound of his mother’s voice and the feel of his father’s kiss. In the Green City, merchants opened their shops, children ran in the lanes, and the king sat in the hall of justice with a lighter heart.
 
 Years later, Taj al-Muluk would learn letters, riding, and the duties of a prince. Teachers would come, and the king would watch him grow. On the night of his birth, none of that mattered yet. What mattered was a warm room, a tired and smiling queen, and a king who kissed his newborn son and whispered the name that would stay with him all his life. The midwives dimmed the lamps. The queen slept. The baby slept. Outside, the dawn finished rising over the mountains, and the Green City woke to a new day, with a prince in the palace and peace in the streets.
+
+Moral: On the night of a birth, a warm room and a kiss matter more than later duties. The baby prince is enough.

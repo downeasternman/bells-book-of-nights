@@ -1,0 +1,94 @@
+{
+  "image": 177,
+  "title": "The Bird Who Stole the Jewel",
+  "age": "5+",
+  "burton": "177-v03-bird-swoops-down-snatches-red.png",
+  "characters": {
+    "prince": "Kamar al-Zaman: a cream turban with a red top and a gold jewel, a cream scarf, a short black beard, a teal coat with red and orange zigzag patterns, a red sash, and sandals.",
+    "budur": "Princess Budur: long wavy dark hair, a thin gold head chain, and a cream gown with gold trim and a gold sash.",
+    "ghayur": "King Ghayur: a long white beard, a gold crown, and a sea-blue robe.",
+    "bird": "The bird: a big brown bird with a yellow beak, yellow feet, and round cartoon eyes.",
+    "jewel": "The red jewel: a shiny red stone the size of a plum, cut with two lines of tiny writing.",
+    "servants": "Camp servants in green, blue, and brown robes and turbans."
+  },
+  "places": {
+    "shore": "The edge of the islands: a sandy road by a blue sea, with camels, horses, and pack mules.",
+    "camp": "The travelling camp in a wide meadow: a red royal tent, orange and red tents, a campfire, pack bags, and a clear stream.",
+    "tent": "Inside the red royal tent: patterned rugs, cushions, and soft daylight.",
+    "hills": "Rolling sandy hills with low bushes.",
+    "night_tree": "A tall lone tree on a hill under a starry night sky.",
+    "city_view": "The edge of green fields looking at a walled city with towers and chimney smoke."
+  },
+  "slides": [
+    {
+      "slide": 1,
+      "paragraph": 1,
+      "camera": "Wide shot.",
+      "place": "shore",
+      "cast": ["ghayur", "prince", "budur", "servants"],
+      "state": "",
+      "moment": "King Ghayur waves goodbye to Kamar al-Zaman and Budur on their horses, with a long line of camels and servants behind them.",
+      "caption": "Kamar al-Zaman and Budur set out together."
+    },
+    {
+      "slide": 2,
+      "paragraph": 2,
+      "camera": "Medium shot.",
+      "place": "tent",
+      "cast": ["budur", "jewel"],
+      "state": "Budur is fast asleep. The red jewel is tied to her sash.",
+      "moment": "Budur sleeps peacefully on cushions in the royal tent with a little Zzz. The red jewel shines on her sash.",
+      "caption": "Budur sleeps with her red jewel."
+    },
+    {
+      "slide": 3,
+      "paragraph": 4,
+      "camera": "Medium shot.",
+      "place": "camp",
+      "cast": ["prince", "jewel"],
+      "state": "",
+      "moment": "Kamar al-Zaman stands by the tent flap and holds the red jewel up to the sun, squinting at the tiny writing. Red light dances on his hand.",
+      "caption": "What secret does the jewel hold?"
+    },
+    {
+      "slide": 4,
+      "paragraph": 5,
+      "camera": "Medium-wide shot.",
+      "place": "camp",
+      "cast": ["bird", "prince", "jewel"],
+      "state": "",
+      "moment": "The brown bird swoops down and snatches the red jewel in its beak. Kamar al-Zaman jumps in surprise with his mouth wide open.",
+      "caption": "A bird snatches the jewel!"
+    },
+    {
+      "slide": 5,
+      "paragraph": 8,
+      "camera": "Wide shot.",
+      "place": "hills",
+      "cast": ["prince", "bird", "jewel"],
+      "state": "The bird holds the jewel in its beak.",
+      "moment": "Kamar al-Zaman runs over the hills after the bird, which waits on a rock just out of reach. The camp tents are tiny dots far behind.",
+      "caption": "Come back! That is not yours!"
+    },
+    {
+      "slide": 6,
+      "paragraph": 10,
+      "camera": "Wide shot.",
+      "place": "night_tree",
+      "cast": ["prince", "bird"],
+      "state": "The bird holds the jewel in its beak.",
+      "moment": "The bird roosts high in the tree. Kamar al-Zaman sleeps at the bottom wrapped in his cloak, with a little Zzz. Crickets and stars.",
+      "caption": "The prince sleeps under the bird's tree."
+    },
+    {
+      "slide": 7,
+      "paragraph": 14,
+      "camera": "Wide shot.",
+      "place": "city_view",
+      "cast": ["prince", "bird", "jewel"],
+      "state": "Kamar al-Zaman is dusty from ten days of walking.",
+      "moment": "Kamar al-Zaman stands at the edge of the fields and stares at a city. The bird darts away over the walls like a spark.",
+      "caption": "On the tenth day, a city!"
+    }
+  ]
+}

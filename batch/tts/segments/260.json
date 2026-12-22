@@ -1,0 +1,293 @@
+{
+  "image": 260,
+  "reviewed": true,
+  "roles": {
+    "caliph": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-5%",
+      "pitch": "-8Hz"
+    },
+    "lazybones": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-5%",
+      "pitch": "+2Hz"
+    },
+    "moral": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-15%",
+      "pitch": "-30Hz"
+    },
+    "narrator": {
+      "voice": "en-GB-SoniaNeural",
+      "rate": "-5%",
+      "pitch": "+0Hz"
+    },
+    "servant260": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-5%",
+      "pitch": "+12Hz"
+    }
+  },
+  "segments": [
+    {
+      "role": "narrator",
+      "text": "In Bassorah there lived a man named Abu Mohammed, whom everyone called Lazybones. In his youth he had been so idle that, if the sun moved onto his sleeping place, he would rather grow hot than roll into the shade. His father had been a humble worker in a bath-house and had left him little. People laughed at the nickname, and Abu Mohammed did not trouble himself to argue.",
+      "paraIndex": 0,
+      "charStart": 0,
+      "charEnd": 373
+    },
+    {
+      "role": "narrator",
+      "text": "Years passed, and a strange change came over his fortune. He grew rich, not by hurry, but by a chain of wonders that began with five small silver coins and a voyage to China. By the time this story reaches the palace, Abu Mohammed lived in a fine house, gave generously, and kept his old nickname as a joke. The Caliph Harun al-Rashid heard that the one jewel large enough for a crown could be found with a man of Bassorah called Lazybones. So he sent for him.",
+      "paraIndex": 1,
+      "charStart": 0,
+      "charEnd": 460
+    },
+    {
+      "role": "narrator",
+      "text": "Masrur, the Caliph’s chamberlain, travelled to Bassorah and knocked at Abu Mohammed’s door. Abu Mohammed came out, greeted him with honour, and asked the guests to enter and rest. Masrur said they must hurry, because the Caliph was waiting. Abu Mohammed asked for a little patience, so that he might set his house in order. After kind persuasion, the guests came in.",
+      "paraIndex": 2,
+      "charStart": 0,
+      "charEnd": 366
+    },
+    {
+      "role": "narrator",
+      "text": "They found a vestibule hung with blue brocade. They were led to a private bath of marble, with water scented like roses. They were given robes of honour. Then they sat with Abu Mohammed in an upper room under curtains of gold cloth, and they ate from dishes so fine that Masrur said he had not seen their like even in the Caliph’s palace. On the next days Abu Mohammed gave gifts, delayed politely until he was ready, and then rode to Baghdad on a mule with trappings of gold.",
+      "paraIndex": 3,
+      "charStart": 0,
+      "charEnd": 476
+    },
+    {
+      "role": "narrator",
+      "text": "When he stood before Harun al-Rashid, he spoke courteously.",
+      "paraIndex": 4,
+      "charStart": 0,
+      "charEnd": 60
+    },
+    {
+      "role": "lazybones",
+      "text": "I have brought a humble offering,",
+      "paraIndex": 4,
+      "charStart": 61,
+      "charEnd": 94
+    },
+    {
+      "role": "narrator",
+      "text": "he said.",
+      "paraIndex": 4,
+      "charStart": 95,
+      "charEnd": 105
+    },
+    {
+      "role": "lazybones",
+      "text": "May I show it?",
+      "paraIndex": 4,
+      "charStart": 106,
+      "charEnd": 120
+    },
+    {
+      "role": "narrator",
+      "text": "The Caliph agreed. Servants brought chests. From the first came golden trees with leaves of green stone and fruit of red and bright jewels. From the second came a tent of brocade, crowned with pearls, its poles of sweet wood, its sides shining with green gems. Animals and birds were pictured on it in coloured stones. The Caliph marvelled.",
+      "paraIndex": 5,
+      "charStart": 0,
+      "charEnd": 340
+    },
+    {
+      "role": "narrator",
+      "text": "Abu Mohammed said,",
+      "paraIndex": 6,
+      "charStart": 0,
+      "charEnd": 19
+    },
+    {
+      "role": "lazybones",
+      "text": "Do not think I bring these because I fear anything, or because I want anything. I am a man of the people, and such things belong in the presence of the Commander of the Faithful. And now, if you permit, I will show you something for your amusement.",
+      "paraIndex": 6,
+      "charStart": 20,
+      "charEnd": 268
+    },
+    {
+      "role": "caliph",
+      "text": "Do as you wish,",
+      "paraIndex": 7,
+      "charStart": 1,
+      "charEnd": 16
+    },
+    {
+      "role": "narrator",
+      "text": "said Harun al-Rashid,",
+      "paraIndex": 7,
+      "charStart": 17,
+      "charEnd": 40
+    },
+    {
+      "role": "caliph",
+      "text": "so that we may see.",
+      "paraIndex": 7,
+      "charStart": 41,
+      "charEnd": 60
+    },
+    {
+      "role": "narrator",
+      "text": "Abu Mohammed moved his lips. Then he beckoned towards the palace battlements, the high stone edges of the roof where guards sometimes stood. The battlements inclined towards him. They bowed, as a person bows, slowly and clearly, not breaking, not falling, only leaning in greeting. Courtiers gasped. A page dropped a fan. The Caliph leaned forward on his throne.",
+      "paraIndex": 8,
+      "charStart": 0,
+      "charEnd": 362
+    },
+    {
+      "role": "narrator",
+      "text": "For a breath the whole court forgot to speak. The stone did not crack. No dust fell. The battlements simply bent, as if the palace itself had decided to be polite to a guest from Bassorah. A guard on the roof sat down suddenly, then laughed, because the wall under his hand had bowed and he had not fallen. Abu Mohammed waited until everyone had seen it. Wonder, he knew, should not be rushed.",
+      "paraIndex": 9,
+      "charStart": 0,
+      "charEnd": 393
+    },
+    {
+      "role": "narrator",
+      "text": "Abu Mohammed made another sign. The battlements returned to their place, straight and calm, as if they had never moved. Then he made a sign with his eye, and closed cabinets appeared. He spoke to them, and from inside came the voices of birds, singing as if a garden had been folded into wood and gold.",
+      "paraIndex": 10,
+      "charStart": 0,
+      "charEnd": 302
+    },
+    {
+      "role": "narrator",
+      "text": "Harun al-Rashid said,",
+      "paraIndex": 11,
+      "charStart": 0,
+      "charEnd": 22
+    },
+    {
+      "role": "caliph",
+      "text": "How did you come by all this? People know you only as Abu Mohammed Lazybones, and they say your father left you nothing.",
+      "paraIndex": 11,
+      "charStart": 23,
+      "charEnd": 143
+    },
+    {
+      "role": "narrator",
+      "text": "Abu Mohammed smiled.",
+      "paraIndex": 12,
+      "charStart": 0,
+      "charEnd": 21
+    },
+    {
+      "role": "lazybones",
+      "text": "That report is true,",
+      "paraIndex": 12,
+      "charStart": 22,
+      "charEnd": 42
+    },
+    {
+      "role": "narrator",
+      "text": "he said.",
+      "paraIndex": 12,
+      "charStart": 43,
+      "charEnd": 53
+    },
+    {
+      "role": "lazybones",
+      "text": "If you wish, I will tell you the story from the beginning: the five coins, the ship, and the wonders that followed. But tonight you have seen the bowing palace, and that is enough for one evening.",
+      "paraIndex": 12,
+      "charStart": 54,
+      "charEnd": 250
+    },
+    {
+      "role": "narrator",
+      "text": "The Caliph was pleased. He did not mock the nickname. He saw that a man may look idle to the world and still carry a hidden gift. He ordered that Abu Mohammed be treated as an honoured guest. Food was brought. Lamps were lit. The battlements stood quiet against the sky, ordinary stone again, and yet everyone who had watched them lean would never look at a roof in quite the same way.",
+      "paraIndex": 13,
+      "charStart": 0,
+      "charEnd": 385
+    },
+    {
+      "role": "narrator",
+      "text": "Later, when the court had gone, a young servant asked Abu Mohammed,",
+      "paraIndex": 14,
+      "charStart": 0,
+      "charEnd": 68
+    },
+    {
+      "role": "lazybones",
+      "text": "Were you ever really so lazy that you would not move out of the sun?",
+      "paraIndex": 14,
+      "charStart": 69,
+      "charEnd": 137
+    },
+    {
+      "role": "lazybones",
+      "text": "I was,",
+      "paraIndex": 15,
+      "charStart": 1,
+      "charEnd": 7
+    },
+    {
+      "role": "narrator",
+      "text": "said Abu Mohammed.",
+      "paraIndex": 15,
+      "charStart": 8,
+      "charEnd": 28
+    },
+    {
+      "role": "lazybones",
+      "text": "Laziness is a poor blanket. It may feel warm, but it keeps you small. I am glad I learned to rise. But I keep the old name, so that I remember the boy I was, and so that no one thinks wonder belongs only to people who were busy from the start.",
+      "paraIndex": 15,
+      "charStart": 29,
+      "charEnd": 272
+    },
+    {
+      "role": "narrator",
+      "text": "The servant looked up at the battlements.",
+      "paraIndex": 16,
+      "charStart": 0,
+      "charEnd": 42
+    },
+    {
+      "role": "servant260",
+      "text": "They bowed to you.",
+      "paraIndex": 16,
+      "charStart": 43,
+      "charEnd": 61
+    },
+    {
+      "role": "lazybones",
+      "text": "They bowed because they were asked kindly,",
+      "paraIndex": 17,
+      "charStart": 1,
+      "charEnd": 43
+    },
+    {
+      "role": "narrator",
+      "text": "said Abu Mohammed.",
+      "paraIndex": 17,
+      "charStart": 44,
+      "charEnd": 64
+    },
+    {
+      "role": "lazybones",
+      "text": "Even stone can be polite, if the asking is right.",
+      "paraIndex": 17,
+      "charStart": 65,
+      "charEnd": 114
+    },
+    {
+      "role": "narrator",
+      "text": "Night settled over Baghdad. In the palace, Harun al-Rashid thought of golden trees, a jewelled tent, and a roof that had inclined like a guest. In the guest rooms, Abu Mohammed Lazybones slept without hurry, rich, calm, and ready, if morning asked it, to tell the longer tale. For this night, the wonder was enough: a man called Lazybones had beckoned, and the palace had bowed.",
+      "paraIndex": 18,
+      "charStart": 0,
+      "charEnd": 378
+    },
+    {
+      "role": "narrator",
+      "text": "Outside, the guards changed watch under battlements that stood straight again. One of them looked up and smiled, remembering the bow. Baghdad slept. The Caliph slept. And the man from Bassorah slept too, no longer the boy who would not leave the sun, but still, and always, Abu Mohammed Lazybones.",
+      "paraIndex": 19,
+      "charStart": 0,
+      "charEnd": 297
+    },
+    {
+      "role": "moral",
+      "text": "Even a lazy youth can grow into a guest a palace will honour. The roof can bow, and the idle boy can sleep as a man.",
+      "paraIndex": 20,
+      "charStart": 0,
+      "charEnd": 116
+    }
+  ],
+  "flags": []
+}

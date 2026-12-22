@@ -2,6 +2,11 @@
   "image": 20,
   "reviewed": true,
   "roles": {
+    "moral": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-15%",
+      "pitch": "-30Hz"
+    },
     "narrator": {
       "voice": "en-GB-SoniaNeural",
       "rate": "-5%",
@@ -228,6 +233,13 @@
       "paraIndex": 18,
       "charStart": 0,
       "charEnd": 281
+    },
+    {
+      "role": "moral",
+      "text": "A hidden wrong can be undone. The fish can become people again, and the city can come back into the day.",
+      "paraIndex": 19,
+      "charStart": 0,
+      "charEnd": 104
     }
   ],
   "flags": []

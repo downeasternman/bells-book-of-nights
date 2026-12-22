@@ -33,3 +33,5 @@ He put his hand on the stone. It was cold, and it hummed faintly, as if the iron
 At last he reached the top. The dome stood there, yellow and quiet. The brass horseman sat his brass horse and held his lance. Ajib did not touch him. He walked once around the dome and saw the sea on every side, and the glitter of nails on the black slopes, and the small broken shapes of wood far below. He only stood on the Magnet Mountain, breathing hard, alive, with the torn sea below and the wide sky above.
 
 The voyage had gone wrong. The ships were gone. The mountain had called every nail out of the wood. Yet Ajib had reached the summit, and for that hour the climb was enough. He sat in the lee of the dome, looked out over the water, and waited for what the morning would bring. The brass horseman kept his silent watch. The sea shone. Ajib rested his back against the yellow dome and let the wind dry the last of the spray from his hair.
+
+Moral: Some shores pull every nail from the wood. Climb on, rest by the dome, and wait for what morning brings.

@@ -37,3 +37,5 @@ He sold some nuts in the market. He stored the best ones. He learned which trees
 At last a ship came, and merchants bought coconuts. Sindbad had a store ready. He thanked the kindly man, paid his passage, and loaded his nuts. As the ship left the City of Apes, he looked back at the green valley. Somewhere in those smooth trees, apes were waiting for the next pebble.
 
 Sindbad smiled. He had come as a stranded stranger. He had learned a comic trade: toss a pebble, catch a coconut, and let the apes have the last chatter. The sea was calm. The nuts were stacked. He kept one coconut unopened, as a keepsake of the valley, and set it beside him on the deck. The city faded behind him, and the voyage home began in good humour. That night he slept without needing a boat, and in his dream the apes still threw, and he still laughed, and every coconut landed kindly in his arms.
+
+Moral: A comic trade can fill a stranded man’s store. Toss a pebble, catch a coconut, and let the apes have the last chatter.

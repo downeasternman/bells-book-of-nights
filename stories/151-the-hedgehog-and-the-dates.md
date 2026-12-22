@@ -29,3 +29,5 @@ The pigeons looked down from the tree and flapped their wings, pleased with the 
 When the work was done, the palm stood lighter, and the ground was clear. The Hedgehog sat at the mouth of his den, round and satisfied, with dates piled behind him. The pigeons settled in their nest. The evening wind moved the long leaves. No one hurried. The day of shaking and gathering was over.
 
 The Hedgehog’s wife tasted one date and smiled. The pigeons cooed softly to each other. The Hedgehog looked up at the tree, then back at his store, and closed his eyes. Night came over the palm, quiet and warm, and all of them rested until morning.
+
+Moral: Soft holy talk can hide a hungry plan. The dates that fall may fill another creature’s den.

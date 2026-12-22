@@ -41,3 +41,5 @@ When the lamps were lit, a young page asked if he might touch the stirrup. The k
 The page looked. The horse looked back with carved eyes. Somewhere above the palace the first stars came out, the same sky that had held a wooden horse at noon. The festival day ended calmly. The gifts were real. The horse had flown. And King Sabur, who loved wise making, went to his rest with the picture of a black horse circling in the bright air, then coming down, safe, into the waiting court.
 
 In the morning the story would be told again in kitchens and courtyards: how a wooden horse left the ground, how a sage rode the air, and how both came home. For tonight, the telling could wait. The horse stood still. The palace slept. And the sky, which had held a wonder at noon, held only stars.
+
+Moral: A wooden horse can leave the ground and still come home. The gifts were real, and the sky held a wonder at noon.

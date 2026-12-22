@@ -1,0 +1,111 @@
+{
+  "image": 313,
+  "title": "Away Over the Army",
+  "age": "6+",
+  "burton": "313-v05-prince-mounts-horse-drawn-up.png",
+  "characters": {
+    "prince": "Prince Kamar al-Akmar: a short black beard, a cream turban with a gold jewel, a blue jacket with gold trim, a purple-and-red cape, cream trousers, and brown boots.",
+    "horse": "The ebony horse: a black wooden horse with no wings, a gold bridle, gold trim, and a gold saddle.",
+    "sabur": "King Sabur: a short black beard, a gold crown, and a purple robe.",
+    "sister": "The prince's youngest sister: long black hair and a lilac gown.",
+    "sage": "The Persian sage: a long grey beard, a tall black hat, and a dark robe.",
+    "indian": "The Indian sage: black hair and a brown robe with gold patterns, holding a small gold trumpeter figure.",
+    "greek": "The Greek sage: a short brown beard, a gold headband, and a cream toga, holding a silver basin with a gold peacock.",
+    "shams": "Princess Shams al-Nahar: long black hair and a red gown with gold patterns and a red scarf.",
+    "sanaa_king": "The King of Sana'a: a long white beard, a red-and-gold turban with a small crown, and a red robe with gold trim.",
+    "army": "Soldiers in grey helmets and chain mail, with turbans and colourful banners. Their spears and bows always point straight up.",
+    "servants": "Palace servants and musicians in bright robes."
+  },
+  "places": {
+    "festival": "King Sabur's palace courtyard at festival time: lamps hung along the walls, trees, and musicians.",
+    "hall": "King Sabur's palace hall with a throne and banners.",
+    "sister_room": "A quiet princess's room with cushions and a window.",
+    "courtyard": "King Sabur's sunny palace courtyard, looking up at a blue sky.",
+    "clouds": "High in the sky among fluffy clouds.",
+    "moon_room": "A moonlit room in the palace of Sana'a: a marble floor, cushions, and a lamp.",
+    "roof": "The flat roof of the palace of Sana'a at dawn, with mud-brick towers around.",
+    "parade": "A wide sandy parade ground outside Sana'a: tall mud-brick tower houses, mountains, and rows of soldiers with banners."
+  },
+  "slides": [
+    {
+      "slide": 1,
+      "paragraph": 1,
+      "camera": "Wide shot.",
+      "place": "festival",
+      "cast": ["prince", "servants"],
+      "state": "",
+      "moment": "The prince rides home as servants hang festival lamps along the walls and carry trays of fruit. Musicians tune their instruments under the trees.",
+      "caption": "Festival time at the palace."
+    },
+    {
+      "slide": 2,
+      "paragraph": 3,
+      "camera": "Wide shot.",
+      "place": "hall",
+      "cast": ["sabur", "indian", "greek", "sage", "horse"],
+      "state": "",
+      "moment": "Three sages present their gifts to King Sabur: the golden trumpeter, the gold peacock in its basin, and the black ebony horse.",
+      "caption": "Three gifts for the king."
+    },
+    {
+      "slide": 3,
+      "paragraph": 6,
+      "camera": "Medium shot.",
+      "place": "sister_room",
+      "cast": ["prince", "sister"],
+      "state": "",
+      "moment": "The prince sits beside his youngest sister, who is crying into a cushion, and pats her shoulder kindly.",
+      "caption": "His sister did not want to be promised away."
+    },
+    {
+      "slide": 4,
+      "paragraph": 10,
+      "camera": "Low angle looking up.",
+      "place": "courtyard",
+      "cast": ["prince", "horse", "sabur", "sage"],
+      "state": "The prince rides the horse.",
+      "moment": "The prince turns the pin and the horse shoots up into the sky. King Sabur clutches his crown in worry, and the sage shrugs.",
+      "caption": "He did not ask about the other pin!"
+    },
+    {
+      "slide": 5,
+      "paragraph": 13,
+      "camera": "Medium shot.",
+      "place": "clouds",
+      "cast": ["prince", "horse"],
+      "state": "The prince rides the horse.",
+      "moment": "Among the clouds the prince finds a second pin on the horse's left shoulder and turns it with a big happy grin.",
+      "caption": "A pin for coming down!"
+    },
+    {
+      "slide": 6,
+      "paragraph": 15,
+      "camera": "Medium shot.",
+      "place": "moon_room",
+      "cast": ["shams", "prince"],
+      "state": "",
+      "moment": "Princess Shams al-Nahar looks up from her book, surprised, as the polite prince bows in the moonlit doorway.",
+      "caption": "A wooden horse carried me here."
+    },
+    {
+      "slide": 7,
+      "paragraph": 23,
+      "camera": "Medium-wide shot.",
+      "place": "roof",
+      "cast": ["horse", "army"],
+      "state": "",
+      "moment": "Amazed soldiers find the ebony horse standing on the palace roof and carefully carry it down the stairs.",
+      "caption": "A horse on the roof?"
+    },
+    {
+      "slide": 8,
+      "paragraph": 26,
+      "camera": "Wide shot.",
+      "place": "parade",
+      "cast": ["prince", "horse", "sanaa_king", "army"],
+      "state": "The prince rides the horse.",
+      "moment": "The horse rises up and away over the army with the prince cheering in the saddle. Soldiers and the King of Sana'a point up, mouths open.",
+      "caption": "Away over the army!"
+    }
+  ]
+}

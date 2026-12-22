@@ -1,0 +1,258 @@
+{
+  "image": 150,
+  "reviewed": true,
+  "roles": {
+    "child": {
+      "voice": "en-GB-SoniaNeural",
+      "rate": "-5%",
+      "pitch": "+14Hz"
+    },
+    "moral": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-15%",
+      "pitch": "-30Hz"
+    },
+    "narrator": {
+      "voice": "en-GB-SoniaNeural",
+      "rate": "-5%",
+      "pitch": "+0Hz"
+    },
+    "shepherd150": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-5%",
+      "pitch": "+0Hz"
+    },
+    "sparrow150": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-5%",
+      "pitch": "+8Hz"
+    }
+  },
+  "segments": [
+    {
+      "role": "narrator",
+      "text": "Once there was a sparrow who lived near a sheepfold at the edge of a wide field. He was small, quick, and very sure of himself. In the mornings he hopped along the fence, picked up seeds, and sang as if the whole farm belonged to him. The sheep knew him and paid him no mind. The shepherd knew him too, and sometimes left a few crumbs by the water trough. At dusk the sparrow told the other small birds that he was the cleverest creature in the fold. They listened politely and went back to their own nests.",
+      "paraIndex": 0,
+      "charStart": 0,
+      "charEnd": 507
+    },
+    {
+      "role": "narrator",
+      "text": "One bright day the sparrow was flitting over the fold when a shadow crossed the grass. He looked up. A great eagle dropped from the sky, seized a young lamb in its claws, and flew away over the hill. The lamb bleated, the ewes called, and the shepherd ran after the bird, waving his staff. Far off, the eagle set the lamb down on a rocky ledge and flew on. The shepherd climbed, found the lamb frightened but unhurt, and carried it home in his arms.",
+      "paraIndex": 1,
+      "charStart": 0,
+      "charEnd": 449
+    },
+    {
+      "role": "narrator",
+      "text": "The sparrow watched all this from a post. His heart beat fast. Then a proud thought came into his small head.",
+      "paraIndex": 2,
+      "charStart": 0,
+      "charEnd": 109
+    },
+    {
+      "role": "sparrow150",
+      "text": "If that eagle can lift a lamb,",
+      "paraIndex": 3,
+      "charStart": 1,
+      "charEnd": 31
+    },
+    {
+      "role": "narrator",
+      "text": "he said,",
+      "paraIndex": 3,
+      "charStart": 32,
+      "charEnd": 42
+    },
+    {
+      "role": "sparrow150",
+      "text": "surely I can do as much. I am a bird too. I have wings. I have claws. Why should I live on seeds when I might be grand?",
+      "paraIndex": 3,
+      "charStart": 43,
+      "charEnd": 162
+    },
+    {
+      "role": "narrator",
+      "text": "He puffed out his chest. He practised a fierce look, which on a sparrow was not very fierce at all. A hen by the fence clucked, as if to say he should think again. The sparrow ignored her. He flew in a wide circle, the way he imagined an eagle would fly, and looked down for something large enough to prove his courage.",
+      "paraIndex": 4,
+      "charStart": 0,
+      "charEnd": 319
+    },
+    {
+      "role": "narrator",
+      "text": "In the fold stood a fat ram with a thick fleece. The ram had been lying in the dust and the grass, and his wool was tangled and matted, almost like a felt mat. He chewed slowly and blinked in the sun. To the sparrow he looked like a mountain that could be conquered.",
+      "paraIndex": 5,
+      "charStart": 0,
+      "charEnd": 266
+    },
+    {
+      "role": "sparrow150",
+      "text": "That one will do,",
+      "paraIndex": 6,
+      "charStart": 1,
+      "charEnd": 18
+    },
+    {
+      "role": "narrator",
+      "text": "said the sparrow.",
+      "paraIndex": 6,
+      "charStart": 19,
+      "charEnd": 38
+    },
+    {
+      "role": "sparrow150",
+      "text": "If I can lift him, everyone will know I am as mighty as the eagle.",
+      "paraIndex": 6,
+      "charStart": 39,
+      "charEnd": 105
+    },
+    {
+      "role": "narrator",
+      "text": "He folded his wings and dropped. He landed on the ram’s back with a small thump. The ram stopped chewing, surprised, but he did not run. He was used to birds landing on him to pick at seeds in his wool. A lamb nearby bleated, as if asking what the fuss was about. The sparrow dug in his feet, flapped hard, and tried to rise, certain that the ram would soon be swinging through the air.",
+      "paraIndex": 7,
+      "charStart": 0,
+      "charEnd": 386
+    },
+    {
+      "role": "narrator",
+      "text": "His claws caught in the matted fleece. He flapped again. The wool held him. He tugged with one foot, then the other. The more he struggled, the tighter the tangle became. His wings beat the air. His tail jerked. The ram turned his head, looked at the fuss on his back, and went on chewing, as calm as a hill.",
+      "paraIndex": 8,
+      "charStart": 0,
+      "charEnd": 308
+    },
+    {
+      "role": "narrator",
+      "text": "The shepherd had seen the eagle, and now he saw the sparrow. He came across the fold, not with a shout of anger, but with a puzzled frown. He had watched the little bird copy a hunter many times his size, and he knew how the morning would end.",
+      "paraIndex": 9,
+      "charStart": 0,
+      "charEnd": 243
+    },
+    {
+      "role": "shepherd150",
+      "text": "Well,",
+      "paraIndex": 10,
+      "charStart": 1,
+      "charEnd": 6
+    },
+    {
+      "role": "narrator",
+      "text": "said the shepherd,",
+      "paraIndex": 10,
+      "charStart": 7,
+      "charEnd": 27
+    },
+    {
+      "role": "shepherd150",
+      "text": "here is a sparrow who thinks he is an eagle.",
+      "paraIndex": 10,
+      "charStart": 28,
+      "charEnd": 72
+    },
+    {
+      "role": "narrator",
+      "text": "He shook his head, more amused than angry.",
+      "paraIndex": 10,
+      "charStart": 73,
+      "charEnd": 116
+    },
+    {
+      "role": "narrator",
+      "text": "He reached out and seized the bird. His hand was large and warm. The sparrow cheeped and wriggled, but the shepherd held him gently, the way he held a lamb that had wandered. With careful fingers he untangled the tiny claws from the wool. A few tufts of fleece came away. The sparrow was rumpled and cross, but he was not hurt.",
+      "paraIndex": 11,
+      "charStart": 0,
+      "charEnd": 327
+    },
+    {
+      "role": "narrator",
+      "text": "The shepherd did not throw him to anyone. He carried him to the fence where his children were watching. The children leaned close.",
+      "paraIndex": 12,
+      "charStart": 0,
+      "charEnd": 130
+    },
+    {
+      "role": "child",
+      "text": "What is this?",
+      "paraIndex": 13,
+      "charStart": 1,
+      "charEnd": 14
+    },
+    {
+      "role": "narrator",
+      "text": "asked one.",
+      "paraIndex": 13,
+      "charStart": 15,
+      "charEnd": 26
+    },
+    {
+      "role": "shepherd150",
+      "text": "This is a bird who copied a greater bird and got stuck,",
+      "paraIndex": 14,
+      "charStart": 1,
+      "charEnd": 56
+    },
+    {
+      "role": "narrator",
+      "text": "said the shepherd.",
+      "paraIndex": 14,
+      "charStart": 57,
+      "charEnd": 77
+    },
+    {
+      "role": "shepherd150",
+      "text": "Look at his feet. They are made for twigs and seeds, not for carrying rams.",
+      "paraIndex": 14,
+      "charStart": 78,
+      "charEnd": 153
+    },
+    {
+      "role": "narrator",
+      "text": "The children laughed, not unkindly. The sparrow hid his face under his wing. One child asked if they might keep him. The shepherd shook his head.",
+      "paraIndex": 15,
+      "charStart": 0,
+      "charEnd": 146
+    },
+    {
+      "role": "shepherd150",
+      "text": "A sparrow belongs in the hedge, not in a pocket,",
+      "paraIndex": 15,
+      "charStart": 147,
+      "charEnd": 195
+    },
+    {
+      "role": "narrator",
+      "text": "he said. He opened his hand. For a moment the sparrow stayed there, ashamed. Then he hopped to the fence, shook his feathers straight, and looked at the ram, who was still chewing. The ram flicked an ear, as if the whole adventure had been a fly.",
+      "paraIndex": 15,
+      "charStart": 196,
+      "charEnd": 443
+    },
+    {
+      "role": "narrator",
+      "text": "The eagle’s shadow did not return. The lamb slept by its mother. The sparrow sat on the post and thought about size, and about pride, and about the difference between a grand idea and a sensible breakfast. A breeze moved the grass. The ram lay down in the shade.",
+      "paraIndex": 16,
+      "charStart": 0,
+      "charEnd": 262
+    },
+    {
+      "role": "narrator",
+      "text": "When the children went in, the shepherd left a few crumbs by the trough, as he always did. The sparrow ate them. They tasted better than any dream of being an eagle. He flew to his nest in the hedge, tucked his feet under him, and listened to the evening sounds of the fold: the sheep settling, the gate clicking, the wind in the dry grass.",
+      "paraIndex": 17,
+      "charStart": 0,
+      "charEnd": 340
+    },
+    {
+      "role": "narrator",
+      "text": "He did not try to lift a ram again. Sometimes he still looked at the sky when a large bird passed, but then he looked at his own small feet and remembered the wool. The next morning he sang a quieter song. The hen by the fence clucked, and this time the sparrow nodded back. The shepherd, counting his flock at dusk, saw the sparrow and nodded. The ram dozed. The fold grew quiet, and the little bird who had tried to be huge slept safely in his ordinary nest, with the crumbs of an ordinary day still sweet in his memory.",
+      "paraIndex": 18,
+      "charStart": 0,
+      "charEnd": 522
+    },
+    {
+      "role": "moral",
+      "text": "A small bird is safest with small feet. Do not try to lift a ram, and do not borrow an eagle’s dream.",
+      "paraIndex": 19,
+      "charStart": 0,
+      "charEnd": 101
+    }
+  ],
+  "flags": []
+}

@@ -1,0 +1,117 @@
+{
+  "image": 308,
+  "title": "The Prince Turns the Pin",
+  "age": "5+",
+  "burton": "308-v05-prince-kamar-al-akmar-trills.png",
+  "characters": {
+    "prince": "Prince Kamar al-Akmar: a blue turban with a gold jewel, a royal blue robe with gold trim, a gold sash, and brown boots.",
+    "horse": "The ebony horse: a black wooden horse with small carved black wings, a gold saddle, and a red pin shaped like a winding key on its right shoulder.",
+    "king": "King Sabur: a black beard, a big gold crown, and a red robe with gold trim.",
+    "sage": "The Persian sage: a long white beard, a tan turban, and an olive-green robe.",
+    "court": "Courtiers and ladies in bright robes and headscarves.",
+    "gardener": "A palace gardener in a straw hat holding a watering pot."
+  },
+  "places": {
+    "courtyard": "The sandstone palace courtyard: towers, arches, palm trees, and a sunny tiled floor.",
+    "sky_city": "High above the festival city, looking down at rooftops with washing lines, gardens, and a glittering river.",
+    "clouds": "High in the sky among fluffy white clouds, with fields and rivers tiny far below.",
+    "window": "Inside the palace at evening, beside a tall arched palace window: a cosy room with a warm golden glow and a view of the dusky blue evening sky with the first stars."
+  },
+  "slides": [
+    {
+      "slide": 1,
+      "paragraph": 1,
+      "camera": "Medium shot.",
+      "place": "courtyard",
+      "cast": [
+        "horse",
+        "court"
+      ],
+      "state": "",
+      "moment": "The ebony horse stands quietly in the courtyard while courtiers walk around it, admiring and whispering.",
+      "caption": "A horse of wood that can fly."
+    },
+    {
+      "slide": 2,
+      "paragraph": 3,
+      "camera": "Medium shot.",
+      "place": "courtyard",
+      "cast": [
+        "prince",
+        "horse",
+        "king"
+      ],
+      "state": "",
+      "moment": "The prince walks around the horse, touching its saddle and peering at its carved eyes. King Sabur watches proudly.",
+      "caption": "Beauty is not flight. May I try?"
+    },
+    {
+      "slide": 3,
+      "paragraph": 4,
+      "camera": "Medium shot.",
+      "place": "courtyard",
+      "cast": [
+        "sage",
+        "prince",
+        "horse"
+      ],
+      "state": "",
+      "moment": "The Persian sage points to the red pin on the horse's right shoulder. The prince swings up into the saddle, eager and unafraid.",
+      "caption": "Turn this."
+    },
+    {
+      "slide": 4,
+      "paragraph": 8,
+      "camera": "Low angle looking up.",
+      "place": "courtyard",
+      "cast": [
+        "prince",
+        "horse",
+        "king",
+        "court"
+      ],
+      "state": "The prince rides the horse.",
+      "moment": "The prince turns the pin and the horse soars straight up in a puff of swirling cloud. The king and courtiers point up, amazed.",
+      "caption": "The horse soared!"
+    },
+    {
+      "slide": 5,
+      "paragraph": 9,
+      "camera": "High angle looking down.",
+      "place": "sky_city",
+      "cast": [
+        "prince",
+        "horse",
+        "gardener"
+      ],
+      "state": "The prince rides the horse.",
+      "moment": "The prince flies high over the rooftops with his cloak flapping. Far below, a gardener looks up with his watering pot still in his hand.",
+      "caption": "The whole city like a map."
+    },
+    {
+      "slide": 6,
+      "paragraph": 11,
+      "camera": "Medium shot.",
+      "place": "clouds",
+      "cast": [
+        "prince",
+        "horse"
+      ],
+      "state": "The prince rides the horse.",
+      "moment": "High among the clouds, the prince calmly feels along the horse's carved shoulders, searching for another pin.",
+      "caption": "There may be a pin for coming down."
+    },
+    {
+      "slide": 7,
+      "paragraph": 19,
+      "camera": "Medium shot.",
+      "place": "window",
+      "cast": [
+        "king"
+      ],
+      "state": "",
+      "moment": "King Sabur stands calmly beside the tall palace window at evening and gently sets a small glowing brass oil lamp on the windowsill, then smiles hopefully as he looks out at the first evening stars.",
+      "caption": "A lamp in the window, and hope."
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "image": 425,
+  "title": "Sewn Up for the Great Bird",
+  "age": "6+",
+  "burton": "425-v05-huge-bird-snatches-up-sewn.png",
+  "characters": {
+    "janshah": "Janshah: a young traveller with spiky brown hair and no turban, a tunic with rainbow vertical stripes of red, yellow, green, and blue, a red sash, and brown boots.",
+    "bird": "The great bird: a huge brown eagle-like bird with a golden head and neck, a grey hooked beak, wide brown wings, and big yellow talons.",
+    "merchant": "The merchant: a black beard, a cream head-cloth with an orange band, and a long robe with rainbow vertical stripes.",
+    "bundle": "The bundle: a big round brown leather-and-cloth bundle with visible stitched seams and leather straps."
+  },
+  "places": {
+    "city": "A busy old city street in the morning, with stone houses, market stalls, and townspeople.",
+    "mountain_foot": "The foot of a tall mountain with cliffs rising straight up, a bright empty meadow, and scattered rocks.",
+    "meadow": "The bright meadow at the foot of the steep mountain cliffs, with the bundle lying in the grass.",
+    "sky": "High in the air beside the steep mountain cliffs, with clouds and the meadow tiny far below.",
+    "ledge": "A high rocky ledge near the mountain top, with thin bright air and peaks all around.",
+    "ridge": "The mountain ridge at evening, with a sheltered hollow, clouds passing below the peaks, and the first stars."
+  },
+  "slides": [
+    {
+      "slide": 1,
+      "paragraph": 2,
+      "camera": "Medium-wide shot.",
+      "place": "city",
+      "cast": [
+        "janshah"
+      ],
+      "state": "",
+      "moment": "In the busy morning street a crier calls for workers, and Janshah steps forward with a hopeful smile, needing food for the next part of his journey.",
+      "caption": "Who will do half a day's work?"
+    },
+    {
+      "slide": 2,
+      "paragraph": 5,
+      "camera": "Medium shot.",
+      "place": "mountain_foot",
+      "cast": [
+        "merchant",
+        "janshah",
+        "bundle"
+      ],
+      "state": "",
+      "moment": "At the foot of the tall mountain the merchant opens a bundle of thick cloth, leather straps, and strong thread, and explains his strange plan. Janshah looks up at the steep cliffs where birds circle.",
+      "caption": "On the top of this mountain there are bright stones."
+    },
+    {
+      "slide": 3,
+      "paragraph": 9,
+      "camera": "Medium shot.",
+      "place": "meadow",
+      "cast": [
+        "janshah",
+        "bundle",
+        "merchant"
+      ],
+      "state": "Janshah is curled up inside the bundle, peeking out.",
+      "moment": "Janshah sits curled inside the big brown bundle while the merchant sews it shut with long, careful stitches, leaving a few gaps for air.",
+      "caption": "Sew it loosely enough for air."
+    },
+    {
+      "slide": 4,
+      "paragraph": 11,
+      "camera": "Wide shot.",
+      "place": "sky",
+      "cast": [
+        "bird",
+        "bundle"
+      ],
+      "state": "",
+      "moment": "The great bird rises higher and higher towards the mountain top, carrying the sewn brown bundle in its big yellow talons. Wings beat slow and heavy.",
+      "caption": "The great bird rose, carrying the sewn bundle."
+    },
+    {
+      "slide": 5,
+      "paragraph": 14,
+      "camera": "Medium shot.",
+      "place": "ledge",
+      "cast": [
+        "janshah",
+        "bundle"
+      ],
+      "state": "The bundle is open and Janshah sits beside it.",
+      "moment": "Janshah has cut the stitches and pushed the cloth aside. He sits up on the high ledge, breathing the thin bright air, with the meadow a small green patch far below.",
+      "caption": "Only then did Janshah open the seam."
+    },
+    {
+      "slide": 6,
+      "paragraph": 16,
+      "camera": "Wide shot.",
+      "place": "ledge",
+      "cast": [
+        "janshah",
+        "merchant"
+      ],
+      "state": "",
+      "moment": "Janshah waves down from the high ledge, and far below, tiny at the foot of the mountain, the merchant waves back.",
+      "caption": "Janshah waved back."
+    },
+    {
+      "slide": 7,
+      "paragraph": 17,
+      "camera": "Medium shot.",
+      "place": "ridge",
+      "cast": [
+        "janshah",
+        "bundle"
+      ],
+      "state": "",
+      "moment": "In a sheltered hollow on the ridge, Janshah sits eating a crust from his pocket and watching clouds pass below the peaks. The folded cloth and straps lie beside him.",
+      "caption": "He ate a crust he had kept in his pocket."
+    },
+    {
+      "slide": 8,
+      "paragraph": 19,
+      "camera": "Medium-wide shot.",
+      "place": "ridge",
+      "cast": [
+        "janshah",
+        "bundle"
+      ],
+      "state": "The cloth is wrapped around Janshah's shoulders.",
+      "moment": "Evening on the mountain: Janshah sleeps safely in the hollow with the sewn bundle beside him, the cloth around his shoulders, and stars coming out one by one.",
+      "caption": "The stars came out, one by one."
+    }
+  ]
+}

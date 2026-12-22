@@ -1,0 +1,440 @@
+{
+  "image": 667,
+  "reviewed": true,
+  "roles": {
+    "elderboy667": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-5%",
+      "pitch": "+12Hz"
+    },
+    "hasan635": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-5%",
+      "pitch": "+2Hz"
+    },
+    "moral": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-15%",
+      "pitch": "-30Hz"
+    },
+    "narrator": {
+      "voice": "en-GB-SoniaNeural",
+      "rate": "-5%",
+      "pitch": "+0Hz"
+    },
+    "youngerboy667": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-5%",
+      "pitch": "+14Hz"
+    }
+  },
+  "segments": [
+    {
+      "role": "narrator",
+      "text": "Hasan of Bassorah had travelled a long way from home. He had crossed dry country and strange hills, and one morning he found himself alone beside a river in a wild place. The land was quiet. No caravan bells sounded. No shepherd called to a flock. Hasan walked on, following the water, because a river often leads towards people.",
+      "paraIndex": 0,
+      "charStart": 0,
+      "charEnd": 329
+    },
+    {
+      "role": "narrator",
+      "text": "After a little while he heard voices. They were young voices, sharp with argument. Hasan stopped and listened. Two boys were shouting at each other, and under the shouting there was the scuffle of feet on stones.",
+      "paraIndex": 1,
+      "charStart": 0,
+      "charEnd": 212
+    },
+    {
+      "role": "narrator",
+      "text": "He went forward carefully and came around a bend. There, on a flat place beside the river, two boys were fighting. They were not large boys. They tugged and pushed and stumbled, and both of them were red in the face from temper. Between them, on the ground, lay a copper rod and a leather cap.",
+      "paraIndex": 2,
+      "charStart": 0,
+      "charEnd": 293
+    },
+    {
+      "role": "narrator",
+      "text": "The rod was not grand to look at. It might have been a walking stick, except that small signs were cut along its length. The cap was a plain leather cap, made of three pieces, with faint marks worked into it. Neither object looked worth a quarrel. Yet the boys fought as if the whole world sat in those two things.",
+      "paraIndex": 3,
+      "charStart": 0,
+      "charEnd": 314
+    },
+    {
+      "role": "elderboy667",
+      "text": "The rod is mine!",
+      "paraIndex": 4,
+      "charStart": 1,
+      "charEnd": 17
+    },
+    {
+      "role": "narrator",
+      "text": "cried one.",
+      "paraIndex": 4,
+      "charStart": 18,
+      "charEnd": 29
+    },
+    {
+      "role": "youngerboy667",
+      "text": "The cap is mine, and the rod as well!",
+      "paraIndex": 5,
+      "charStart": 1,
+      "charEnd": 38
+    },
+    {
+      "role": "narrator",
+      "text": "cried the other.",
+      "paraIndex": 5,
+      "charStart": 39,
+      "charEnd": 56
+    },
+    {
+      "role": "narrator",
+      "text": "They grabbed at the same moment. The rod rolled. The cap tipped over. Hasan stepped in and parted them, holding one boy gently by each shoulder until they stopped pulling.",
+      "paraIndex": 6,
+      "charStart": 0,
+      "charEnd": 171
+    },
+    {
+      "role": "hasan635",
+      "text": "What is this quarrel about?",
+      "paraIndex": 7,
+      "charStart": 1,
+      "charEnd": 28
+    },
+    {
+      "role": "narrator",
+      "text": "he asked.",
+      "paraIndex": 7,
+      "charStart": 29,
+      "charEnd": 39
+    },
+    {
+      "role": "narrator",
+      "text": "The boys looked up at him. They were brothers, that much was plain. They had the same dark eyes and the same stubborn mouths. Dust marked their sleeves. One had a torn hem. Neither was badly hurt. They were tired, and cross, and glad that someone older had arrived.",
+      "paraIndex": 8,
+      "charStart": 0,
+      "charEnd": 265
+    },
+    {
+      "role": "elderboy667",
+      "text": "O uncle,",
+      "paraIndex": 9,
+      "charStart": 1,
+      "charEnd": 9
+    },
+    {
+      "role": "narrator",
+      "text": "said the elder,",
+      "paraIndex": 9,
+      "charStart": 10,
+      "charEnd": 27
+    },
+    {
+      "role": "elderboy667",
+      "text": "be our judge. God has sent you to settle this.",
+      "paraIndex": 9,
+      "charStart": 28,
+      "charEnd": 74
+    },
+    {
+      "role": "hasan635",
+      "text": "Tell me the case,",
+      "paraIndex": 10,
+      "charStart": 1,
+      "charEnd": 18
+    },
+    {
+      "role": "narrator",
+      "text": "said Hasan,",
+      "paraIndex": 10,
+      "charStart": 19,
+      "charEnd": 32
+    },
+    {
+      "role": "hasan635",
+      "text": "and I will listen.",
+      "paraIndex": 10,
+      "charStart": 33,
+      "charEnd": 51
+    },
+    {
+      "role": "narrator",
+      "text": "The younger boy spoke first, quickly, before his brother could interrupt.",
+      "paraIndex": 11,
+      "charStart": 0,
+      "charEnd": 74
+    },
+    {
+      "role": "youngerboy667",
+      "text": "We are brothers. Our father was a wise man who lived in a cave on that mountain. He died, and he left us this cap and this rod. My brother says no one shall have the rod but him. I say the same. Judge between us, and stop us from fighting.",
+      "paraIndex": 11,
+      "charStart": 75,
+      "charEnd": 314
+    },
+    {
+      "role": "narrator",
+      "text": "Hasan looked at the rod and the cap again.",
+      "paraIndex": 12,
+      "charStart": 0,
+      "charEnd": 43
+    },
+    {
+      "role": "hasan635",
+      "text": "What is the difference between them?",
+      "paraIndex": 12,
+      "charStart": 44,
+      "charEnd": 80
+    },
+    {
+      "role": "narrator",
+      "text": "he asked.",
+      "paraIndex": 12,
+      "charStart": 81,
+      "charEnd": 92
+    },
+    {
+      "role": "hasan635",
+      "text": "And what are they worth? The rod looks as if it might buy a few copper coins. The cap looks as if it might buy even less.",
+      "paraIndex": 12,
+      "charStart": 93,
+      "charEnd": 214
+    },
+    {
+      "role": "narrator",
+      "text": "The boys shook their heads together, for once in agreement.",
+      "paraIndex": 13,
+      "charStart": 0,
+      "charEnd": 59
+    },
+    {
+      "role": "elderboy667",
+      "text": "You do not know their properties,",
+      "paraIndex": 14,
+      "charStart": 1,
+      "charEnd": 34
+    },
+    {
+      "role": "narrator",
+      "text": "said the elder.",
+      "paraIndex": 14,
+      "charStart": 35,
+      "charEnd": 51
+    },
+    {
+      "role": "hasan635",
+      "text": "Then tell me,",
+      "paraIndex": 15,
+      "charStart": 1,
+      "charEnd": 14
+    },
+    {
+      "role": "narrator",
+      "text": "said Hasan.",
+      "paraIndex": 15,
+      "charStart": 15,
+      "charEnd": 27
+    },
+    {
+      "role": "narrator",
+      "text": "They sat down on the stones, still watching each other, and told him. Their father had worked for many years to make the rod and the cap. He had written secret names on them. He had finished them, and then he had died, leaving the two treasures and two sons who both wanted both things.",
+      "paraIndex": 16,
+      "charStart": 0,
+      "charEnd": 286
+    },
+    {
+      "role": "youngerboy667",
+      "text": "The cap has a hidden virtue,",
+      "paraIndex": 17,
+      "charStart": 1,
+      "charEnd": 29
+    },
+    {
+      "role": "narrator",
+      "text": "said the younger boy.",
+      "paraIndex": 17,
+      "charStart": 30,
+      "charEnd": 53
+    },
+    {
+      "role": "youngerboy667",
+      "text": "Whoever puts it on cannot be seen, so long as it stays on his head.",
+      "paraIndex": 17,
+      "charStart": 54,
+      "charEnd": 121
+    },
+    {
+      "role": "elderboy667",
+      "text": "The rod has a hidden virtue too,",
+      "paraIndex": 18,
+      "charStart": 1,
+      "charEnd": 33
+    },
+    {
+      "role": "narrator",
+      "text": "said the elder.",
+      "paraIndex": 18,
+      "charStart": 34,
+      "charEnd": 51
+    },
+    {
+      "role": "elderboy667",
+      "text": "Whoever owns it can call the servants of the rod, and they will come and do what is asked. If the owner strikes the ground with it, the kings of those servants come to greet him.",
+      "paraIndex": 18,
+      "charStart": 52,
+      "charEnd": 230
+    },
+    {
+      "role": "narrator",
+      "text": "Hasan listened without laughing. He had seen enough strange things on his travels to know that a plain object may hold a great secret. He also saw two tired boys who needed a fair word more than they needed another tug-of-war.",
+      "paraIndex": 19,
+      "charStart": 0,
+      "charEnd": 226
+    },
+    {
+      "role": "hasan635",
+      "text": "These are wonderful claims,",
+      "paraIndex": 20,
+      "charStart": 1,
+      "charEnd": 28
+    },
+    {
+      "role": "narrator",
+      "text": "he said.",
+      "paraIndex": 20,
+      "charStart": 29,
+      "charEnd": 39
+    },
+    {
+      "role": "hasan635",
+      "text": "If they are true, then the rod and the cap are worth more than gold. If they are not true, then you have been fighting over a stick and a hat. Either way, brothers should not spend the morning pushing each other into the dust.",
+      "paraIndex": 20,
+      "charStart": 40,
+      "charEnd": 266
+    },
+    {
+      "role": "narrator",
+      "text": "The boys looked down. The river went on talking over the stones.",
+      "paraIndex": 21,
+      "charStart": 0,
+      "charEnd": 64
+    },
+    {
+      "role": "youngerboy667",
+      "text": "Our father told us not to quarrel,",
+      "paraIndex": 22,
+      "charStart": 1,
+      "charEnd": 35
+    },
+    {
+      "role": "narrator",
+      "text": "said the younger boy.",
+      "paraIndex": 22,
+      "charStart": 36,
+      "charEnd": 59
+    },
+    {
+      "role": "youngerboy667",
+      "text": "We forgot.",
+      "paraIndex": 22,
+      "charStart": 60,
+      "charEnd": 70
+    },
+    {
+      "role": "narrator",
+      "text": "Hasan picked up the rod and the cap and held them where both boys could see them. He did not put the cap on. He did not strike the ground. He only kept the treasures still, so the fight could not start again while they talked.",
+      "paraIndex": 23,
+      "charStart": 0,
+      "charEnd": 226
+    },
+    {
+      "role": "hasan635",
+      "text": "I will not snatch your father’s gifts,",
+      "paraIndex": 24,
+      "charStart": 1,
+      "charEnd": 39
+    },
+    {
+      "role": "narrator",
+      "text": "he said.",
+      "paraIndex": 24,
+      "charStart": 40,
+      "charEnd": 50
+    },
+    {
+      "role": "hasan635",
+      "text": "I will sit with you until you can speak without shouting. Then we will think of a fair way. One of you may keep the rod for a day, and the other the cap, and tomorrow you may change. Or you may keep both things in a shared place and use them only together. A judge who has just arrived should not pretend to know your whole lives in a minute.",
+      "paraIndex": 24,
+      "charStart": 51,
+      "charEnd": 393
+    },
+    {
+      "role": "narrator",
+      "text": "The elder boy frowned, then nodded. The younger boy rubbed his dusty knee and nodded too. They were still rivals, but the heat had gone out of the quarrel. Hasan handed the rod to one and the cap to the other, and he made them promise not to grab.",
+      "paraIndex": 25,
+      "charStart": 0,
+      "charEnd": 247
+    },
+    {
+      "role": "narrator",
+      "text": "They sat by the river and ate the bread Hasan shared from his bag. The boys told him about the cave on the mountain, and about their father’s long work, and about the lonely days since he had died. Hasan told them he was a traveller looking for his way. The sun climbed. A bird drank at the edge of the water and flew off.",
+      "paraIndex": 26,
+      "charStart": 0,
+      "charEnd": 322
+    },
+    {
+      "role": "narrator",
+      "text": "When the bread was gone, the boys stood up. They still held the rod and the cap, but they held them quietly. Hasan brushed dust from his clothes.",
+      "paraIndex": 27,
+      "charStart": 0,
+      "charEnd": 145
+    },
+    {
+      "role": "hasan635",
+      "text": "Go home without fighting,",
+      "paraIndex": 28,
+      "charStart": 1,
+      "charEnd": 26
+    },
+    {
+      "role": "narrator",
+      "text": "he said.",
+      "paraIndex": 28,
+      "charStart": 27,
+      "charEnd": 37
+    },
+    {
+      "role": "hasan635",
+      "text": "If you must argue, argue with words. The rod and the cap will still be there when you have cooled.",
+      "paraIndex": 28,
+      "charStart": 38,
+      "charEnd": 136
+    },
+    {
+      "role": "narrator",
+      "text": "The brothers walked towards the mountain path, side by side, not quite friends yet, but no longer wrestling. Once the younger boy looked back and lifted the leather cap in a small salute. Hasan lifted a hand in answer.",
+      "paraIndex": 29,
+      "charStart": 0,
+      "charEnd": 218
+    },
+    {
+      "role": "narrator",
+      "text": "Then he was alone again beside the river. The flat stones still showed the scuff marks of the fight. The water shone. Hasan shouldered his bag and went on, thinking of two boys, a copper rod, and a leather cap, and of how a quarrel can stop when someone steps in and asks a calm question.",
+      "paraIndex": 30,
+      "charStart": 0,
+      "charEnd": 288
+    },
+    {
+      "role": "narrator",
+      "text": "By evening he found a sheltered place to rest. The wild country grew quiet. Hasan lay down under his cloak and remembered the brothers sitting on the stones, telling the secrets of their father’s gifts. The story of that meeting ended there, with the fight over, the treasures named, and the traveller ready for sleep.",
+      "paraIndex": 31,
+      "charStart": 0,
+      "charEnd": 318
+    },
+    {
+      "role": "moral",
+      "text": "Treasures named in a fight still leave the listener to walk on. Remember the rod and the cap, and keep to your own road.",
+      "paraIndex": 32,
+      "charStart": 0,
+      "charEnd": 120
+    }
+  ],
+  "flags": []
+}

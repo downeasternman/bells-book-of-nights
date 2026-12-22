@@ -7,6 +7,11 @@
       "rate": "-5%",
       "pitch": "-6Hz"
     },
+    "moral": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-15%",
+      "pitch": "-30Hz"
+    },
     "narrator": {
       "voice": "en-GB-SoniaNeural",
       "rate": "-5%",
@@ -214,6 +219,13 @@
       "paraIndex": 18,
       "charStart": 0,
       "charEnd": 246
+    },
+    {
+      "role": "moral",
+      "text": "Cling to the simple mercy. Not every green shore is land, and a wooden tub can keep you afloat.",
+      "paraIndex": 19,
+      "charStart": 0,
+      "charEnd": 95
     }
   ],
   "flags": []

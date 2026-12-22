@@ -2,6 +2,11 @@
   "image": 343,
   "reviewed": true,
   "roles": {
+    "moral": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-15%",
+      "pitch": "-30Hz"
+    },
     "narrator": {
       "voice": "en-GB-SoniaNeural",
       "rate": "-5%",
@@ -373,6 +378,13 @@
       "paraIndex": 30,
       "charStart": 0,
       "charEnd": 140
+    },
+    {
+      "role": "moral",
+      "text": "A simple heart can be fooled by a clever tale. Yesterday he led a donkey; today a man stood in the halter.",
+      "paraIndex": 31,
+      "charStart": 0,
+      "charEnd": 106
     }
   ],
   "flags": []

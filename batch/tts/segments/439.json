@@ -1,0 +1,426 @@
+{
+  "image": 439,
+  "reviewed": true,
+  "roles": {
+    "hammal": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-5%",
+      "pitch": "+0Hz"
+    },
+    "moral": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-15%",
+      "pitch": "-30Hz"
+    },
+    "narrator": {
+      "voice": "en-GB-SoniaNeural",
+      "rate": "-5%",
+      "pitch": "+0Hz"
+    },
+    "page439": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-5%",
+      "pitch": "+12Hz"
+    },
+    "sindbad": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-5%",
+      "pitch": "-2Hz"
+    }
+  },
+  "segments": [
+    {
+      "role": "narrator",
+      "text": "In the city of Baghdad, in the days of the Commander of the Faithful, Harun al-Rashid, there lived a porter named Sindbad. People called him Sindbad the Hammal, because a hammal is a man who carries other people’s goods on his head for hire. He was poor, and his work was hard. Each morning he stood in the market with a pad on his crown and waited for someone to say,",
+      "paraIndex": 0,
+      "charStart": 0,
+      "charEnd": 369
+    },
+    {
+      "role": "narrator",
+      "text": "Carry this.",
+      "paraIndex": 0,
+      "charStart": 370,
+      "charEnd": 381
+    },
+    {
+      "role": "narrator",
+      "text": "If the day was kind, he earned enough for bread. If the day was empty, he went home with tired feet and a light purse.",
+      "paraIndex": 0,
+      "charStart": 382,
+      "charEnd": 501
+    },
+    {
+      "role": "narrator",
+      "text": "One day the heat sat on Baghdad like a heavy blanket. The streets shone. The walls gave back the sun. Sindbad the Hammal walked with a load on his head, and the load seemed to grow with every step. Sweat ran down his neck. His shoulders ached. He wanted a little shade, a little rest, and a drink of cool air.",
+      "paraIndex": 1,
+      "charStart": 0,
+      "charEnd": 309
+    },
+    {
+      "role": "narrator",
+      "text": "As he came along a quiet street, he saw a merchant’s house with a wide gate. The ground before the gate had been swept and watered, so the dust lay still and the air felt gentle. A broad bench stood beside the door. Sindbad set his load on the bench. He sat on the edge of it, wiped his face with his sleeve, and breathed.",
+      "paraIndex": 2,
+      "charStart": 0,
+      "charEnd": 322
+    },
+    {
+      "role": "narrator",
+      "text": "From the court inside came a pleasant breeze. It smelled of flowers, of rose-water, and of good food. Then he heard music. Lutes and other stringed instruments played a soft tune. Voices sang. Birds answered from a garden he could not yet see: turtle-doves and mocking-birds, nightingales and cushats, each one singing in its own way. Sindbad the Hammal sat very still. The street had been hot and noisy. This place was cool and full of song.",
+      "paraIndex": 3,
+      "charStart": 0,
+      "charEnd": 442
+    },
+    {
+      "role": "narrator",
+      "text": "He stood up and looked through the gate. Inside was a great flower-garden. Pages and servants walked among the trees. There were more attendants than a poor porter had ever seen in one house. The smell of meats, fruits, and sweet dishes drifted out to him. Sindbad lifted his eyes and said quietly,",
+      "paraIndex": 4,
+      "charStart": 0,
+      "charEnd": 299
+    },
+    {
+      "role": "hammal",
+      "text": "Glory to the Lord, who gives to whom He will. Some people rest in shade, and some people carry loads in the heat. I thank Him for this cool bench, even if the garden is not mine.",
+      "paraIndex": 4,
+      "charStart": 300,
+      "charEnd": 478
+    },
+    {
+      "role": "narrator",
+      "text": "He thought of his own days. Every morning he woke to work. Every evening he went home weary. Other men sat in honour among friends and ate their fill. He did not rail against Heaven. He only wondered, as tired people sometimes do, why one life should be so full of labour and another so full of ease. Then he made a little verse under his breath, not loud enough for the street, but clear enough for anyone near the gate:",
+      "paraIndex": 5,
+      "charStart": 0,
+      "charEnd": 421
+    },
+    {
+      "role": "hammal",
+      "text": "How many live by labour, while others sit in shade? I wake to toil each morning, and still the work is made. Some walk in luck and comfort, and never bear my load. I thank the Lord who made us, and keep the dusty road.",
+      "paraIndex": 6,
+      "charStart": 1,
+      "charEnd": 219
+    },
+    {
+      "role": "narrator",
+      "text": "When he had finished, he took up his burden again. He was about to go on, because a porter cannot sit all day, when a little foot-page came out of the gate. The boy was neatly dressed and kind of face. He caught Sindbad by the hand.",
+      "paraIndex": 7,
+      "charStart": 0,
+      "charEnd": 232
+    },
+    {
+      "role": "page439",
+      "text": "Come in and speak with my lord,",
+      "paraIndex": 8,
+      "charStart": 1,
+      "charEnd": 32
+    },
+    {
+      "role": "narrator",
+      "text": "said the page.",
+      "paraIndex": 8,
+      "charStart": 33,
+      "charEnd": 49
+    },
+    {
+      "role": "page439",
+      "text": "He calls for you.",
+      "paraIndex": 8,
+      "charStart": 50,
+      "charEnd": 67
+    },
+    {
+      "role": "narrator",
+      "text": "Sindbad the Hammal stepped back.",
+      "paraIndex": 9,
+      "charStart": 0,
+      "charEnd": 33
+    },
+    {
+      "role": "hammal",
+      "text": "I am only a porter,",
+      "paraIndex": 9,
+      "charStart": 34,
+      "charEnd": 53
+    },
+    {
+      "role": "narrator",
+      "text": "he said.",
+      "paraIndex": 9,
+      "charStart": 54,
+      "charEnd": 64
+    },
+    {
+      "role": "hammal",
+      "text": "My clothes are dusty. My load is waiting. I should not go into a house like this.",
+      "paraIndex": 9,
+      "charStart": 65,
+      "charEnd": 146
+    },
+    {
+      "role": "narrator",
+      "text": "The page would take no refusal. He smiled and kept hold of Sindbad’s hand.",
+      "paraIndex": 10,
+      "charStart": 0,
+      "charEnd": 75
+    },
+    {
+      "role": "page439",
+      "text": "My lord heard you at the gate,",
+      "paraIndex": 10,
+      "charStart": 76,
+      "charEnd": 106
+    },
+    {
+      "role": "narrator",
+      "text": "he said.",
+      "paraIndex": 10,
+      "charStart": 107,
+      "charEnd": 117
+    },
+    {
+      "role": "page439",
+      "text": "He wishes to see you. Leave the load with the doorkeeper. It will be safe.",
+      "paraIndex": 10,
+      "charStart": 118,
+      "charEnd": 192
+    },
+    {
+      "role": "narrator",
+      "text": "So Sindbad set the burden down in the vestibule. The doorkeeper nodded, as if porters came in every day, though Sindbad was sure they did not. He followed the boy through the garden. The path was cool under his feet. Water ran in a little channel. Birds hopped on the branches and did not fly away. The house beyond the garden was bright and spacious, full of quiet dignity.",
+      "paraIndex": 11,
+      "charStart": 0,
+      "charEnd": 374
+    },
+    {
+      "role": "narrator",
+      "text": "The page brought him to a grand sitting-room. Nobles and great lords sat at tables dressed with flowers and sweet herbs. There were fruits, fresh and dried, and dishes of many kinds. Musicians played. The company sat in order of rank. In the highest place sat a man of noble aspect, with a little silver in his beard. He was tall and calm, and he looked at Sindbad without scorn.",
+      "paraIndex": 12,
+      "charStart": 0,
+      "charEnd": 379
+    },
+    {
+      "role": "narrator",
+      "text": "Sindbad the Hammal stopped in the doorway. He said in his heart,",
+      "paraIndex": 13,
+      "charStart": 0,
+      "charEnd": 65
+    },
+    {
+      "role": "hammal",
+      "text": "This must be a king’s palace, or a piece of a garden from a dream.",
+      "paraIndex": 13,
+      "charStart": 66,
+      "charEnd": 132
+    },
+    {
+      "role": "narrator",
+      "text": "He greeted the company with respect. Then he stood with his head bowed, because he did not know where a porter ought to stand in such a room.",
+      "paraIndex": 13,
+      "charStart": 133,
+      "charEnd": 275
+    },
+    {
+      "role": "narrator",
+      "text": "The master of the house beckoned.",
+      "paraIndex": 14,
+      "charStart": 0,
+      "charEnd": 34
+    },
+    {
+      "role": "sindbad",
+      "text": "Draw near,",
+      "paraIndex": 14,
+      "charStart": 35,
+      "charEnd": 45
+    },
+    {
+      "role": "narrator",
+      "text": "he said kindly.",
+      "paraIndex": 14,
+      "charStart": 46,
+      "charEnd": 63
+    },
+    {
+      "role": "sindbad",
+      "text": "Be seated. You are welcome.",
+      "paraIndex": 14,
+      "charStart": 64,
+      "charEnd": 91
+    },
+    {
+      "role": "narrator",
+      "text": "Sindbad sat on the edge of a cushion, still unsure. Servants set food before him, rich and good. He said his blessing, ate until he was no longer hungry, and washed his hands. Then he thanked the company for the meal.",
+      "paraIndex": 15,
+      "charStart": 0,
+      "charEnd": 217
+    },
+    {
+      "role": "narrator",
+      "text": "The host smiled.",
+      "paraIndex": 16,
+      "charStart": 0,
+      "charEnd": 17
+    },
+    {
+      "role": "sindbad",
+      "text": "You are welcome, and your day is a blessed one,",
+      "paraIndex": 16,
+      "charStart": 18,
+      "charEnd": 65
+    },
+    {
+      "role": "narrator",
+      "text": "he said.",
+      "paraIndex": 16,
+      "charStart": 66,
+      "charEnd": 76
+    },
+    {
+      "role": "sindbad",
+      "text": "But tell me your name and your calling.",
+      "paraIndex": 16,
+      "charStart": 77,
+      "charEnd": 116
+    },
+    {
+      "role": "hammal",
+      "text": "O my lord,",
+      "paraIndex": 17,
+      "charStart": 1,
+      "charEnd": 11
+    },
+    {
+      "role": "narrator",
+      "text": "said the porter,",
+      "paraIndex": 17,
+      "charStart": 12,
+      "charEnd": 30
+    },
+    {
+      "role": "hammal",
+      "text": "my name is Sindbad the Hammal. I carry folk’s goods on my head for hire.",
+      "paraIndex": 17,
+      "charStart": 31,
+      "charEnd": 103
+    },
+    {
+      "role": "narrator",
+      "text": "The merchant’s smile grew warmer.",
+      "paraIndex": 18,
+      "charStart": 0,
+      "charEnd": 34
+    },
+    {
+      "role": "sindbad",
+      "text": "Know, O Porter,",
+      "paraIndex": 18,
+      "charStart": 35,
+      "charEnd": 50
+    },
+    {
+      "role": "narrator",
+      "text": "he said,",
+      "paraIndex": 18,
+      "charStart": 51,
+      "charEnd": 61
+    },
+    {
+      "role": "sindbad",
+      "text": "that your name is the same as mine. I am Sindbad the Seaman. A little while ago I heard you recite verses at my gate. I would like to hear them again, if you will.",
+      "paraIndex": 18,
+      "charStart": 62,
+      "charEnd": 225
+    },
+    {
+      "role": "narrator",
+      "text": "Sindbad the Hammal felt his face grow hot.",
+      "paraIndex": 19,
+      "charStart": 0,
+      "charEnd": 43
+    },
+    {
+      "role": "hammal",
+      "text": "Please excuse me,",
+      "paraIndex": 19,
+      "charStart": 44,
+      "charEnd": 61
+    },
+    {
+      "role": "narrator",
+      "text": "he said.",
+      "paraIndex": 19,
+      "charStart": 62,
+      "charEnd": 72
+    },
+    {
+      "role": "hammal",
+      "text": "Toil and an empty hand can make a man speak more freely than he should. I did not mean to trouble a house like yours.",
+      "paraIndex": 19,
+      "charStart": 73,
+      "charEnd": 190
+    },
+    {
+      "role": "sindbad",
+      "text": "Do not be ashamed,",
+      "paraIndex": 20,
+      "charStart": 1,
+      "charEnd": 19
+    },
+    {
+      "role": "narrator",
+      "text": "said the host.",
+      "paraIndex": 20,
+      "charStart": 20,
+      "charEnd": 36
+    },
+    {
+      "role": "sindbad",
+      "text": "You are a guest now. Repeat the verses, for they pleased me when I heard them at the gate.",
+      "paraIndex": 20,
+      "charStart": 37,
+      "charEnd": 127
+    },
+    {
+      "role": "narrator",
+      "text": "So the porter repeated them, more softly than before. The merchant listened, and the company listened too. When the verses were done, Sindbad the Seaman looked at his namesake with friendly eyes.",
+      "paraIndex": 21,
+      "charStart": 0,
+      "charEnd": 195
+    },
+    {
+      "role": "sindbad",
+      "text": "Sit at ease, Sindbad the Hammal,",
+      "paraIndex": 22,
+      "charStart": 1,
+      "charEnd": 33
+    },
+    {
+      "role": "narrator",
+      "text": "he said.",
+      "paraIndex": 22,
+      "charStart": 34,
+      "charEnd": 44
+    },
+    {
+      "role": "sindbad",
+      "text": "Eat, rest, and hear a little of how a merchant and a porter can share one name. I did not come to this house by a smooth road. I have travelled far, and I have a story. For now, though, you are welcome inside, and the heat of the street can wait.",
+      "paraIndex": 22,
+      "charStart": 45,
+      "charEnd": 291
+    },
+    {
+      "role": "narrator",
+      "text": "Sindbad the Porter sat among the flowers and the quiet music. His load rested with the doorkeeper. His namesake, Sindbad the Seaman, poured him a cup of cool water. Outside, Baghdad went on with its noise and sun. Inside, two men named Sindbad sat together, and the evening began in peace.",
+      "paraIndex": 23,
+      "charStart": 0,
+      "charEnd": 289
+    },
+    {
+      "role": "moral",
+      "text": "Two men can share one name. A porter can rest, eat, and hear how a merchant came by a harder road.",
+      "paraIndex": 24,
+      "charStart": 0,
+      "charEnd": 98
+    }
+  ],
+  "flags": []
+}

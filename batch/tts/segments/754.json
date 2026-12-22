@@ -12,6 +12,11 @@
       "rate": "-5%",
       "pitch": "+2Hz"
     },
+    "moral": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-15%",
+      "pitch": "-30Hz"
+    },
     "narrator": {
       "voice": "en-GB-SoniaNeural",
       "rate": "-5%",
@@ -371,6 +376,13 @@
       "paraIndex": 27,
       "charStart": 0,
       "charEnd": 176
+    },
+    {
+      "role": "moral",
+      "text": "Each friend can lend what the other lacks. Together they can pick the fruit, carefully, gladly, and in peace.",
+      "paraIndex": 28,
+      "charStart": 0,
+      "charEnd": 109
     }
   ],
   "flags": []

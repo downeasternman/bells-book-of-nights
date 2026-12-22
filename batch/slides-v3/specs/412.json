@@ -1,0 +1,100 @@
+{
+  "image": 412,
+  "title": "The Queen of the Serpents",
+  "age": "6+",
+  "burton": "412-v05-hasib-wakes-golden-throne.png",
+  "characters": {
+    "hasib": "Hasib: a boy with a tan wrapped turban, an orange-brown tunic over a cream shirt, and brown trousers. He is a boy, not a king, with no crown.",
+    "serpents": "Friendly big serpents: cartoon snakes with big round googly eyes, in rainbow stripes, orange, blue, pink, and green.",
+    "small_snakes": "Little ribbon-sized snakes glinting in the water.",
+    "queen": "The Queen of the Serpents: a small shining pale-green serpent like crystal, with a tiny gold crown and a gentle face.",
+    "tortoise": "The tray-bearer: a big blocky green tortoise with a brown-and-green shell, carrying a wide golden tray on its back."
+  },
+  "places": {
+    "cistern": "Inside a round stone cistern with sticky honey-smeared walls and a square of daylight high above.",
+    "gallery": "A long dim stone gallery ending in a huge black iron door with a silver padlock and a golden key.",
+    "lake_hall": "A huge underground hall: a glowing green lake, stone pillars, hanging lanterns, little fire bowls, and a hillock of green stone with a golden jewelled throne and many stone stools around it."
+  },
+  "slides": [
+    {
+      "slide": 1,
+      "paragraph": 1,
+      "camera": "Medium shot.",
+      "place": "cistern",
+      "cast": ["hasib"],
+      "state": "Hasib is sticky with honey.",
+      "moment": "Hasib sits in the bottom of the empty cistern, sticky and cross, arms folded, looking up at the square of daylight.",
+      "caption": "Left in the cistern."
+    },
+    {
+      "slide": 2,
+      "paragraph": 2,
+      "camera": "Medium shot.",
+      "place": "cistern",
+      "cast": ["hasib"],
+      "state": "Hasib is sticky with honey.",
+      "moment": "Hasib scrapes at a crack in the wall with a flat stone. A bright beam of daylight shines through, and he grins.",
+      "caption": "Daylight through a crack!"
+    },
+    {
+      "slide": 3,
+      "paragraph": 3,
+      "camera": "Medium shot.",
+      "place": "gallery",
+      "cast": ["hasib"],
+      "state": "",
+      "moment": "Hasib reaches up and turns the golden key in the silver padlock of the huge black iron door.",
+      "caption": "A door of black iron."
+    },
+    {
+      "slide": 4,
+      "paragraph": 4,
+      "camera": "Wide shot.",
+      "place": "lake_hall",
+      "cast": ["hasib"],
+      "state": "All the stools are empty.",
+      "moment": "Tired Hasib sits on the big golden throne on the green hillock and falls asleep, with a Zzz above him and empty stools all around.",
+      "caption": "Soon he fell asleep."
+    },
+    {
+      "slide": 5,
+      "paragraph": 5,
+      "camera": "Wide shot.",
+      "place": "lake_hall",
+      "cast": ["hasib", "serpents", "small_snakes"],
+      "state": "",
+      "moment": "Hasib wakes with a jump. A big friendly serpent sits neatly on every stool, eyes shining like little lamps, and little snakes glitter in the lake.",
+      "caption": "A serpent on every stool!"
+    },
+    {
+      "slide": 6,
+      "paragraph": 7,
+      "camera": "Medium-wide shot.",
+      "place": "lake_hall",
+      "cast": ["tortoise", "queen", "hasib", "serpents"],
+      "state": "",
+      "moment": "The big tortoise walks carefully toward the throne carrying the golden tray. On it sits the shining crystal Queen. Hasib stares, more amazed than afraid.",
+      "caption": "The Queen arrives on a golden tray."
+    },
+    {
+      "slide": 7,
+      "paragraph": 14,
+      "camera": "Medium shot.",
+      "place": "lake_hall",
+      "cast": ["hasib", "serpents", "queen"],
+      "state": "",
+      "moment": "Serpents bring golden dishes heaped with apples, grapes, pomegranates, nuts, and bananas. Hasib eats happily while the serpents watch politely.",
+      "caption": "We do not harm guests."
+    },
+    {
+      "slide": 8,
+      "paragraph": 22,
+      "camera": "Medium shot.",
+      "place": "lake_hall",
+      "cast": ["queen", "hasib", "serpents"],
+      "state": "",
+      "moment": "The Queen begins her tale. Hasib sits on a folded cloth, chin in hands, listening, and the serpents settle quietly on their stools.",
+      "caption": "The Queen begins her tale."
+    }
+  ]
+}

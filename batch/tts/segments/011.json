@@ -12,6 +12,11 @@
       "rate": "-5%",
       "pitch": "-14Hz"
     },
+    "moral": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-15%",
+      "pitch": "-30Hz"
+    },
     "narrator": {
       "voice": "en-GB-SoniaNeural",
       "rate": "-5%",
@@ -298,6 +303,13 @@
       "paraIndex": 22,
       "charStart": 0,
       "charEnd": 175
+    },
+    {
+      "role": "moral",
+      "text": "The fourth cast may bring a sealed jar, not fish. Smoke from copper can rise until it becomes a giant.",
+      "paraIndex": 23,
+      "charStart": 0,
+      "charEnd": 102
     }
   ],
   "flags": []

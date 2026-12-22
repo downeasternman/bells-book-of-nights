@@ -57,3 +57,5 @@ He flew home to the peacock. The king looked at him for a long moment.
 “You tried to help,” said the peacock. “That was good. Next time, look for the net before you land.”
 
 The sparrow bowed. He ate a little seed, drank a little water, and went to his nest. The moon rose over the mountain. The two young sparrows slept in separate bushes, too tired to quarrel. The fowler counted his pearls by the fire. And the sparrow who had tried to help closed his eyes, wiser, unhurt, and glad that a quarrel had ended without harm. In the morning he would fly to the peacock again, and this time he would look at the ground before he landed.
+
+Moral: Trying to help is good. Next time, look for the net before you land.

@@ -12,6 +12,11 @@
       "rate": "-5%",
       "pitch": "-2Hz"
     },
+    "moral": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-15%",
+      "pitch": "-30Hz"
+    },
     "narrator": {
       "voice": "en-GB-SoniaNeural",
       "rate": "-5%",
@@ -340,6 +345,13 @@
       "paraIndex": 29,
       "charStart": 0,
       "charEnd": 165
+    },
+    {
+      "role": "moral",
+      "text": "An empty net can still bring a riddle. Listen before you strike, and cast once more when the ape asks.",
+      "paraIndex": 30,
+      "charStart": 0,
+      "charEnd": 102
     }
   ],
   "flags": []

@@ -1,0 +1,96 @@
+{
+  "image": 101,
+  "title": "The Baby Prince",
+  "age": "5+",
+  "burton": "101-v02-queen-gives-birth-boy-king.png",
+  "characters": {
+    "king": "King Sulayman Shah: a black beard, a white turban with a blue top and a gold crown, a royal blue robe with gold swirls, and a red cape.",
+    "queen": "The queen: long black hair, a gold crown, and a red gown with gold trim.",
+    "wazir": "The wazir: a short grey beard, a tall green turban, and a long green robe.",
+    "zahr": "King Zahr Shah of the White Land: a long white beard, a silver crown, and a white-and-silver robe.",
+    "midwives": "Kind palace women in tan, cream, and light blue robes with soft headscarves.",
+    "baby": "Baby Taj al-Muluk: one small baby with a round face and dark hair, wrapped in soft white cloth.",
+    "people": "Cheerful people of the Green City in bright robes."
+  },
+  "places": {
+    "hall": "The king's hall in the Green City: rainbow-painted arches, hanging lanterns, and a throne.",
+    "road": "A desert road with green fields ahead and mountains far away.",
+    "riverbank": "The riverbank outside King Zahr Shah's white palace.",
+    "gate": "The Green City's palace gate: banners in the windows, swept streets, and a crowd.",
+    "garden": "The palace garden: fruit trees, flowers, a fountain, and soft cushions.",
+    "room": "The queen's room: rainbow-painted arches, hanging lanterns, a block-built chair, and soft cushions.",
+    "city": "The Green City at evening: lamps hung over the lanes and the palace kitchens' door open."
+  },
+  "slides": [
+    {
+      "slide": 1,
+      "paragraph": 1,
+      "camera": "Medium shot.",
+      "place": "hall",
+      "cast": ["king", "wazir"],
+      "state": "",
+      "moment": "King Sulayman Shah sits on his throne with his chin in his hand, looking a little lonely, and talks to the bowing wazir.",
+      "caption": "The king wishes for a family."
+    },
+    {
+      "slide": 2,
+      "paragraph": 4,
+      "camera": "Wide shot.",
+      "place": "road",
+      "cast": ["wazir"],
+      "state": "",
+      "moment": "The wazir rides at the front of a long line of camels and mules loaded with gift chests and fine cloth, with green banners waving over the road.",
+      "caption": "The wazir sets off with gifts."
+    },
+    {
+      "slide": 3,
+      "paragraph": 6,
+      "camera": "Medium shot.",
+      "place": "riverbank",
+      "cast": ["zahr", "queen", "wazir"],
+      "state": "The queen is still a princess, in the same red gown and gold crown.",
+      "moment": "King Zahr Shah kisses his daughter goodbye beside a golden litter. The wazir waits politely beside the camels.",
+      "caption": "The princess says goodbye to her father."
+    },
+    {
+      "slide": 4,
+      "paragraph": 7,
+      "camera": "Wide shot.",
+      "place": "gate",
+      "cast": ["king", "queen", "people"],
+      "state": "The queen rides in the golden litter.",
+      "moment": "Drums play and banners wave as the golden litter arrives at the palace gate. King Sulayman Shah waits there, smiling wide.",
+      "caption": "The whole city welcomes the bride."
+    },
+    {
+      "slide": 5,
+      "paragraph": 8,
+      "camera": "Medium shot.",
+      "place": "garden",
+      "cast": ["queen", "midwives"],
+      "state": "",
+      "moment": "The queen rests on soft cushions in the garden while the palace women bring her fruit, more cushions, and a storybook.",
+      "caption": "The palace women count the weeks with her."
+    },
+    {
+      "slide": 6,
+      "paragraph": 10,
+      "camera": "Close shot.",
+      "place": "room",
+      "cast": ["king", "queen", "baby", "midwives"],
+      "state": "There is only one baby. The queen sits tired and happy in the block-built chair.",
+      "moment": "King Sulayman Shah bends down and kisses the newborn baby between the eyes, with happy tears in his eyes. The palace women smile.",
+      "caption": "Welcome, little prince!"
+    },
+    {
+      "slide": 7,
+      "paragraph": 11,
+      "camera": "Wide shot.",
+      "place": "city",
+      "cast": ["wazir", "people"],
+      "state": "",
+      "moment": "Lamps glow over every lane. Children hold up honey cakes, people share sweets, and the wazir stands smiling at the palace door.",
+      "caption": "The Green City celebrates the baby prince."
+    }
+  ]
+}

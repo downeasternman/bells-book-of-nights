@@ -1,0 +1,375 @@
+{
+  "image": 611,
+  "reviewed": true,
+  "roles": {
+    "julnar": {
+      "voice": "en-GB-SoniaNeural",
+      "rate": "-5%",
+      "pitch": "+2Hz"
+    },
+    "moral": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-15%",
+      "pitch": "-30Hz"
+    },
+    "mother": {
+      "voice": "en-GB-SoniaNeural",
+      "rate": "-5%",
+      "pitch": "-2Hz"
+    },
+    "narrator": {
+      "voice": "en-GB-SoniaNeural",
+      "rate": "-5%",
+      "pitch": "+0Hz"
+    },
+    "salih": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-5%",
+      "pitch": "+0Hz"
+    },
+    "shahriman": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-5%",
+      "pitch": "-8Hz"
+    }
+  },
+  "segments": [
+    {
+      "role": "narrator",
+      "text": "In the land of Khorasan there was a king named Shahriman. His city, the White City, stood on the shore of the sea. For many years the king had wished for a child, and no child had come. Then a merchant brought a young woman to the palace. She was quiet and beautiful, and she did not speak at first. The king treated her with honour. He gave her a room whose windows looked over the water, and he waited.",
+      "paraIndex": 0,
+      "charStart": 0,
+      "charEnd": 404
+    },
+    {
+      "role": "narrator",
+      "text": "The young woman’s name was Julnar. She was called Julnar the Sea-Born, though the king did not know that yet. For a long time she kept silent. She ate when food was brought. She watched the sea. She did not answer questions. The king was patient. He hoped that kindness would open the door of her voice.",
+      "paraIndex": 1,
+      "charStart": 0,
+      "charEnd": 303
+    },
+    {
+      "role": "narrator",
+      "text": "At last, one morning, Julnar smiled and spoke. Her voice was clear, like water over stones.",
+      "paraIndex": 2,
+      "charStart": 0,
+      "charEnd": 91
+    },
+    {
+      "role": "julnar",
+      "text": "O King,",
+      "paraIndex": 3,
+      "charStart": 1,
+      "charEnd": 8
+    },
+    {
+      "role": "narrator",
+      "text": "she said,",
+      "paraIndex": 3,
+      "charStart": 9,
+      "charEnd": 20
+    },
+    {
+      "role": "julnar",
+      "text": "I can tell you now why I was silent. I am far from my mother and my brother and my family. I come from the sea. My father was a king of the sea. After he died, trouble came to our country, and I left. I have lived here, and you have been gentle with me. Now I have news that will please you. A child is coming. Before the child is born, I wish my family to be with me, because the women of the land do not know the ways of the women of the sea.",
+      "paraIndex": 3,
+      "charStart": 21,
+      "charEnd": 465
+    },
+    {
+      "role": "narrator",
+      "text": "King Shahriman was full of joy.",
+      "paraIndex": 4,
+      "charStart": 0,
+      "charEnd": 32
+    },
+    {
+      "role": "shahriman",
+      "text": "If your family can come, let them come,",
+      "paraIndex": 4,
+      "charStart": 33,
+      "charEnd": 72
+    },
+    {
+      "role": "narrator",
+      "text": "he said.",
+      "paraIndex": 4,
+      "charStart": 73,
+      "charEnd": 83
+    },
+    {
+      "role": "shahriman",
+      "text": "Tell me how the people of the sea live in the water.",
+      "paraIndex": 4,
+      "charStart": 84,
+      "charEnd": 136
+    },
+    {
+      "role": "julnar",
+      "text": "We walk in the sea as you walk on land,",
+      "paraIndex": 5,
+      "charStart": 1,
+      "charEnd": 40
+    },
+    {
+      "role": "narrator",
+      "text": "said Julnar.",
+      "paraIndex": 5,
+      "charStart": 41,
+      "charEnd": 55
+    },
+    {
+      "role": "julnar",
+      "text": "We open our eyes. We see the fish and the light. The blessing of old names keeps the water from harming us.",
+      "paraIndex": 5,
+      "charStart": 56,
+      "charEnd": 163
+    },
+    {
+      "role": "narrator",
+      "text": "The king marvelled, and he told her to do whatever seemed right.",
+      "paraIndex": 6,
+      "charStart": 0,
+      "charEnd": 64
+    },
+    {
+      "role": "narrator",
+      "text": "Julnar asked him to wait in a side room, where he could see without being seen at first. She said her family might feel shy if a strange king stood in the middle of the welcome. Shahriman agreed. He stepped into the little room and left the door open a crack.",
+      "paraIndex": 7,
+      "charStart": 0,
+      "charEnd": 259
+    },
+    {
+      "role": "narrator",
+      "text": "Julnar took two pieces of sweet wood from a small box. She lit a dish of fire and laid the wood on it. Smoke rose, thin and fragrant. She whistled once, a clear whistle, and spoke words the king did not know. The smoke thickened. Outside the window, the sea began to stir.",
+      "paraIndex": 8,
+      "charStart": 0,
+      "charEnd": 272
+    },
+    {
+      "role": "narrator",
+      "text": "First the water foamed. Then a young man rose from the waves. He had a bright face, and he looked so like Julnar that the king knew at once this must be her brother. The young man did not swim. He walked. His feet touched the sea as if it were a road, and the water held him up.",
+      "paraIndex": 9,
+      "charStart": 0,
+      "charEnd": 278
+    },
+    {
+      "role": "narrator",
+      "text": "After him came an older woman with hair touched by grey. Then came five young women, walking together, their dresses dry, their steps light. They were Julnar’s mother and her cousins. They walked on the sea towards the palace window, and they waved when they saw Julnar waiting.",
+      "paraIndex": 10,
+      "charStart": 0,
+      "charEnd": 278
+    },
+    {
+      "role": "narrator",
+      "text": "King Shahriman watched with wide eyes. He had seen ships, and gulls, and storms. He had never seen people stroll across the water as if they were crossing a courtyard.",
+      "paraIndex": 11,
+      "charStart": 0,
+      "charEnd": 167
+    },
+    {
+      "role": "narrator",
+      "text": "The visitors came to the window and stepped in. Julnar rose and met them. They held her and wept a little, because they had missed her for a long time. Then they laughed, because finding someone is better than missing them.",
+      "paraIndex": 12,
+      "charStart": 0,
+      "charEnd": 223
+    },
+    {
+      "role": "mother",
+      "text": "O Julnar,",
+      "paraIndex": 13,
+      "charStart": 1,
+      "charEnd": 10
+    },
+    {
+      "role": "narrator",
+      "text": "said her mother,",
+      "paraIndex": 13,
+      "charStart": 11,
+      "charEnd": 29
+    },
+    {
+      "role": "mother",
+      "text": "how could you leave us without a word? We looked for you on every shore we knew.",
+      "paraIndex": 13,
+      "charStart": 30,
+      "charEnd": 110
+    },
+    {
+      "role": "narrator",
+      "text": "Julnar kissed her mother’s hands, and her brother’s hands, and her cousins’ hands.",
+      "paraIndex": 14,
+      "charStart": 0,
+      "charEnd": 83
+    },
+    {
+      "role": "julnar",
+      "text": "I am sorry,",
+      "paraIndex": 14,
+      "charStart": 84,
+      "charEnd": 95
+    },
+    {
+      "role": "narrator",
+      "text": "she said.",
+      "paraIndex": 14,
+      "charStart": 96,
+      "charEnd": 107
+    },
+    {
+      "role": "julnar",
+      "text": "I was far away, and I did not know how to send news. Now you are here, and I can tell you everything.",
+      "paraIndex": 14,
+      "charStart": 108,
+      "charEnd": 209
+    },
+    {
+      "role": "narrator",
+      "text": "They sat together. Julnar told them how she had come to the White City, and how the king had given her a safe room and patient kindness. She told them a child was coming. Her brother’s face grew glad.",
+      "paraIndex": 15,
+      "charStart": 0,
+      "charEnd": 200
+    },
+    {
+      "role": "salih",
+      "text": "Praised be God, who has brought us together again,",
+      "paraIndex": 16,
+      "charStart": 1,
+      "charEnd": 51
+    },
+    {
+      "role": "narrator",
+      "text": "he said.",
+      "paraIndex": 16,
+      "charStart": 52,
+      "charEnd": 62
+    },
+    {
+      "role": "salih",
+      "text": "If you are happy here, we are happy too.",
+      "paraIndex": 16,
+      "charStart": 63,
+      "charEnd": 103
+    },
+    {
+      "role": "narrator",
+      "text": "Julnar said she was happy. She said the king was a good man, and that she wished to stay. Her family listened. They looked around the room, at the cushions and the open window and the sea beyond, and they saw that she spoke the truth.",
+      "paraIndex": 17,
+      "charStart": 0,
+      "charEnd": 234
+    },
+    {
+      "role": "narrator",
+      "text": "Then they asked to meet the king.",
+      "paraIndex": 18,
+      "charStart": 0,
+      "charEnd": 34
+    },
+    {
+      "role": "salih",
+      "text": "We have eaten in his house,",
+      "paraIndex": 18,
+      "charStart": 35,
+      "charEnd": 62
+    },
+    {
+      "role": "narrator",
+      "text": "they said,",
+      "paraIndex": 18,
+      "charStart": 63,
+      "charEnd": 75
+    },
+    {
+      "role": "salih",
+      "text": "and we have not yet greeted the master of it. That is not polite.",
+      "paraIndex": 18,
+      "charStart": 76,
+      "charEnd": 141
+    },
+    {
+      "role": "narrator",
+      "text": "Julnar went to the side room and brought Shahriman out. He greeted the visitors with the best greeting he knew. They rose and welcomed him. The brother of Julnar, whose name was Salih, bowed. The mother smiled. The cousins nodded. The king sat with them, and food was brought, and they ate together like people who mean to be friends.",
+      "paraIndex": 19,
+      "charStart": 0,
+      "charEnd": 334
+    },
+    {
+      "role": "narrator",
+      "text": "For many days the sea family stayed in the palace. They walked on the shore in the evening. Sometimes they walked out onto the water itself, and the palace servants watched from the walls and whispered. King Shahriman grew used to the wonder. He liked Salih, who spoke calmly and knew the names of winds. He liked Julnar’s mother, who asked after the baby and gave gentle advice.",
+      "paraIndex": 20,
+      "charStart": 0,
+      "charEnd": 379
+    },
+    {
+      "role": "narrator",
+      "text": "When the visit ended, the family took leave. They walked back across the sea, waving until the waves hid them. Julnar stood at the window and watched. The king stood beside her.",
+      "paraIndex": 21,
+      "charStart": 0,
+      "charEnd": 177
+    },
+    {
+      "role": "julnar",
+      "text": "They will come again,",
+      "paraIndex": 22,
+      "charStart": 1,
+      "charEnd": 22
+    },
+    {
+      "role": "narrator",
+      "text": "she said.",
+      "paraIndex": 22,
+      "charStart": 23,
+      "charEnd": 34
+    },
+    {
+      "role": "julnar",
+      "text": "When the child is born, they will want to see the child.",
+      "paraIndex": 22,
+      "charStart": 35,
+      "charEnd": 91
+    },
+    {
+      "role": "shahriman",
+      "text": "Then they will be welcome,",
+      "paraIndex": 23,
+      "charStart": 1,
+      "charEnd": 27
+    },
+    {
+      "role": "narrator",
+      "text": "said the king.",
+      "paraIndex": 23,
+      "charStart": 28,
+      "charEnd": 43
+    },
+    {
+      "role": "narrator",
+      "text": "That night the sea was smooth. Lamps shone in the palace. Julnar sat by the window and listened to the small sound of water against stone. She was no longer silent, and she was no longer alone. Her brother and her mother and her cousins knew where she lived. They could walk to her window whenever the smoke and the whistle called them.",
+      "paraIndex": 24,
+      "charStart": 0,
+      "charEnd": 336
+    },
+    {
+      "role": "narrator",
+      "text": "King Shahriman slept well. In his dream he saw people walking on the sea, dry-footed and smiling, coming home to a window full of light. When he woke, the dream felt almost ordinary, because he had seen it with his own eyes.",
+      "paraIndex": 25,
+      "charStart": 0,
+      "charEnd": 224
+    },
+    {
+      "role": "narrator",
+      "text": "The White City woke to another clear day. Julnar opened the window. Far out, the water shone. Somewhere under that shine lived her family, and they knew the way to her door.",
+      "paraIndex": 26,
+      "charStart": 0,
+      "charEnd": 173
+    },
+    {
+      "role": "moral",
+      "text": "Family can come walking on the sea, dry-footed, to a window full of light. The White City can welcome visitors from under the water.",
+      "paraIndex": 27,
+      "charStart": 0,
+      "charEnd": 132
+    }
+  ],
+  "flags": []
+}

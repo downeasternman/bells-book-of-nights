@@ -1,0 +1,134 @@
+{
+  "image": 686,
+  "title": "What Was in the Chest",
+  "age": "6+",
+  "burton": "686-v08-chest-stirs-khalifah-breaks-lock.png",
+  "characters": {
+    "khalifah": "Khalifah the fisherman: a wide-eyed man with a black beard, a cream turban, a dark brown robe with a brown belt, and brown trousers.",
+    "girl": "The girl: long dark hair, a colourful dress with pink, turquoise, and yellow patterns, and pink sleeves.",
+    "seller": "The old seller: a grey beard and a plain robe, standing by the chest.",
+    "merchants": "Merchants in bright robes and turbans.",
+    "neighbours": "Sleepy neighbours in nightcaps and simple robes, carrying lamps and food.",
+    "cat": "A small grey-and-white kitten.",
+    "chest": "The chest: a large wooden chest with gold bands and a big lock."
+  },
+  "places": {
+    "market": "A busy market street in Baghdad with stalls and a crowd.",
+    "room": "Khalifah's small, poor lodging room at night: a mat, a water jar, bare walls, and a glowing lantern."
+  },
+  "slides": [
+    {
+      "slide": 1,
+      "paragraph": 3,
+      "camera": "Medium-wide shot.",
+      "place": "market",
+      "cast": [
+        "seller",
+        "merchants",
+        "chest",
+        "khalifah"
+      ],
+      "state": "",
+      "moment": "An old seller shouts beside a large wooden chest, and merchants crowd around to bid. Curious Khalifah pushes through the crowd.",
+      "caption": "Who will buy this chest of unknown contents?"
+    },
+    {
+      "slide": 2,
+      "paragraph": 4,
+      "camera": "Medium shot.",
+      "place": "market",
+      "cast": [
+        "khalifah",
+        "seller",
+        "merchants",
+        "chest"
+      ],
+      "state": "",
+      "moment": "Khalifah hears himself bid a hundred dinars and one, and the merchants laugh, thinking he is joking. The seller does not laugh.",
+      "caption": "Mine for a hundred dinars and one dinar."
+    },
+    {
+      "slide": 3,
+      "paragraph": 6,
+      "camera": "Medium shot.",
+      "place": "room",
+      "cast": [
+        "khalifah",
+        "chest"
+      ],
+      "state": "",
+      "moment": "Khalifah drags the heavy chest into his small room, his neck aching. The chest fills almost the whole room.",
+      "caption": "The chest was heavy."
+    },
+    {
+      "slide": 4,
+      "paragraph": 10,
+      "camera": "Medium shot.",
+      "place": "room",
+      "cast": [
+        "khalifah",
+        "chest"
+      ],
+      "state": "Khalifah sits on top of the chest.",
+      "moment": "Khalifah sits up on top of the chest in alarm as something stirs under him, his eyes wide.",
+      "caption": "Something stirred under him."
+    },
+    {
+      "slide": 5,
+      "paragraph": 13,
+      "camera": "Medium shot.",
+      "place": "room",
+      "cast": [
+        "khalifah",
+        "chest"
+      ],
+      "state": "",
+      "moment": "By lantern light Khalifah lifts a heavy rock and strikes the lock until it breaks, ready to lift the lid.",
+      "caption": "He struck the lock until it broke."
+    },
+    {
+      "slide": 6,
+      "paragraph": 15,
+      "camera": "Medium shot.",
+      "place": "room",
+      "cast": [
+        "khalifah",
+        "girl",
+        "chest",
+        "cat"
+      ],
+      "state": "",
+      "moment": "The lid is open, and inside lies a girl in fine clothes, fast asleep. Khalifah holds the lantern higher, amazed.",
+      "caption": "Inside lay a girl."
+    },
+    {
+      "slide": 7,
+      "paragraph": 17,
+      "camera": "Medium shot.",
+      "place": "room",
+      "cast": [
+        "girl",
+        "khalifah",
+        "chest"
+      ],
+      "state": "",
+      "moment": "The girl sits up slowly in the chest, blinking at the lamplight, and asks, Where am I? Khalifah explains kindly.",
+      "caption": "Where am I?"
+    },
+    {
+      "slide": 8,
+      "paragraph": 30,
+      "camera": "Medium shot.",
+      "place": "room",
+      "cast": [
+        "khalifah",
+        "girl",
+        "neighbours",
+        "chest"
+      ],
+      "state": "",
+      "moment": "The neighbours bring bread, cheese, and bits of supper, and Khalifah sets the food before the girl by the steady lantern.",
+      "caption": "Then we must ask the neighbours."
+    }
+  ]
+}

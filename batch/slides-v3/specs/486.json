@@ -1,0 +1,124 @@
+{
+  "image": 486,
+  "title": "Carried Off by an Eagle",
+  "age": "6+",
+  "burton": "486-v06-great-eagle-seizes-young-man.png",
+  "characters": {
+    "youth": "The young man: a young man with brown hair and a small moustache, a bright blue robe with gold trim over a yellow tunic, a brown belt, and brown boots. He carries a small loaf of bread.",
+    "oldman": "The kind old man: a white beard, a neat white turban, and a dark robe.",
+    "oldmen": "Old men in dark robes, gentle and sad.",
+    "eagle": "The great eagle: a huge golden-brown eagle with wide spread wings, a yellow beak, and big yellow talons."
+  },
+  "places": {
+    "wall": "A street beside a city wall, with a shady spot where workers wait to be hired.",
+    "house": "The tall, quiet house of the old men: fountains, gardens, and rooms of coloured marble.",
+    "door": "A far corner of the house with a small locked door covered in quiet dust.",
+    "shore": "The shore of a wide, shining sea with clean sand and rocks.",
+    "sky": "High in the sky over the blue sea, with islands like green plates and clouds close enough to touch.",
+    "island": "A quiet island in the middle of the sea, with trees, shade, a spring, and a sandy beach.",
+    "hill": "A low hill on the island, looking out over the sea in every direction."
+  },
+  "slides": [
+    {
+      "slide": 1,
+      "paragraph": 2,
+      "camera": "Medium shot.",
+      "place": "wall",
+      "cast": [
+        "youth",
+        "oldman"
+      ],
+      "state": "",
+      "moment": "The kind old man stops and greets the young man sitting under the wall, offering him work serving eleven old men.",
+      "caption": "I see good breeding in you."
+    },
+    {
+      "slide": 2,
+      "paragraph": 3,
+      "camera": "Medium-wide shot.",
+      "place": "house",
+      "cast": [
+        "youth",
+        "oldmen"
+      ],
+      "state": "",
+      "moment": "The young man serves the gentle old men in their quiet house, bringing water and setting out meals among the fountains and coloured marble.",
+      "caption": "He served them faithfully."
+    },
+    {
+      "slide": 3,
+      "paragraph": 8,
+      "camera": "Medium-wide shot.",
+      "place": "shore",
+      "cast": [
+        "youth"
+      ],
+      "state": "",
+      "moment": "The young man steps out of a narrow passage onto the shore of a wide sea he has never seen, looking around in amazement.",
+      "caption": "A wide sea he had never seen."
+    },
+    {
+      "slide": 4,
+      "paragraph": 10,
+      "camera": "Wide shot.",
+      "place": "shore",
+      "cast": [
+        "eagle",
+        "youth"
+      ],
+      "state": "The eagle carries the young man carefully in its talons.",
+      "moment": "The great eagle comes down and lifts the young man carefully in its talons, rising between heaven and earth as the shore falls away.",
+      "caption": "It caught him up carefully."
+    },
+    {
+      "slide": 5,
+      "paragraph": 12,
+      "camera": "Wide shot.",
+      "place": "sky",
+      "cast": [
+        "eagle",
+        "youth"
+      ],
+      "state": "The eagle carries the young man carefully in its talons.",
+      "moment": "The eagle flies steady and sure over the blue water, with islands below like green plates, while the young man keeps his arms close and his cloak flaps in the wind.",
+      "caption": "The sea for a floor and the sky for a roof."
+    },
+    {
+      "slide": 6,
+      "paragraph": 13,
+      "camera": "Medium-wide shot.",
+      "place": "island",
+      "cast": [
+        "eagle",
+        "youth"
+      ],
+      "state": "",
+      "moment": "The eagle sets the young man down gently on the island sand and folds its great wings for a moment, as if to make sure he is steady.",
+      "caption": "It set him down gently on the sand."
+    },
+    {
+      "slide": 7,
+      "paragraph": 15,
+      "camera": "Medium-wide shot.",
+      "place": "island",
+      "cast": [
+        "youth"
+      ],
+      "state": "",
+      "moment": "Evening on the island: the young man sits by his simple shelter of branches and watches the sun go down into the sea, the sky turning gold, then rose.",
+      "caption": "The sky turned gold, then rose."
+    },
+    {
+      "slide": 8,
+      "paragraph": 18,
+      "camera": "Wide shot.",
+      "place": "hill",
+      "cast": [
+        "youth"
+      ],
+      "state": "",
+      "moment": "In the morning the young man stands on the low hill and sees, far off, a speck that might be a ship. His heart lifts.",
+      "caption": "A speck that might be a ship."
+    }
+  ]
+}

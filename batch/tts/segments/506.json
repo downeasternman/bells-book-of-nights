@@ -1,0 +1,505 @@
+{
+  "image": 506,
+  "reviewed": true,
+  "roles": {
+    "abdalsamad506": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-5%",
+      "pitch": "-4Hz"
+    },
+    "judar": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-5%",
+      "pitch": "+0Hz"
+    },
+    "moral": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-15%",
+      "pitch": "-30Hz"
+    },
+    "narrator": {
+      "voice": "en-GB-SoniaNeural",
+      "rate": "-5%",
+      "pitch": "+0Hz"
+    }
+  },
+  "segments": [
+    {
+      "role": "narrator",
+      "text": "Once, in Cairo, there lived a young fisherman named Judar. He had a kind heart and a quiet house, and he looked after his mother with whatever the river gave him. Some days the net came up heavy with silver fish. Some days it came up light. On the light days they ate bread and greens and thanked God for the little they had.",
+      "paraIndex": 0,
+      "charStart": 0,
+      "charEnd": 325
+    },
+    {
+      "role": "narrator",
+      "text": "One morning Judar went down to Lake Karun, because the river had given him nothing for a week. He stood on the bank with his net over his shoulder and watched the water shine. Then a stranger rode up on a handsome mule. The stranger wore fine clothes, and gold thread ran along the edges of his saddle-bags. He greeted Judar by name, which was surprising, because Judar had never seen him before.",
+      "paraIndex": 1,
+      "charStart": 0,
+      "charEnd": 396
+    },
+    {
+      "role": "abdalsamad506",
+      "text": "Peace be upon you, O Judar, son of Omar,",
+      "paraIndex": 2,
+      "charStart": 1,
+      "charEnd": 41
+    },
+    {
+      "role": "narrator",
+      "text": "said the stranger.",
+      "paraIndex": 2,
+      "charStart": 42,
+      "charEnd": 62
+    },
+    {
+      "role": "abdalsamad506",
+      "text": "My name is Abd al-Samad. I have come a long way, and I need a helper I can trust.",
+      "paraIndex": 2,
+      "charStart": 63,
+      "charEnd": 144
+    },
+    {
+      "role": "narrator",
+      "text": "Judar returned the greeting. Abd al-Samad asked him to wait on the bank while he went into the lake on a private errand of magic. Judar waited. After a little while Abd al-Samad came up again, wet and smiling, with two red fish in his hands. He put the fish into small caskets in the saddle-bags and thanked Judar for keeping watch.",
+      "paraIndex": 3,
+      "charStart": 0,
+      "charEnd": 332
+    },
+    {
+      "role": "abdalsamad506",
+      "text": "You have been patient and honest,",
+      "paraIndex": 4,
+      "charStart": 1,
+      "charEnd": 34
+    },
+    {
+      "role": "narrator",
+      "text": "said Abd al-Samad.",
+      "paraIndex": 4,
+      "charStart": 35,
+      "charEnd": 55
+    },
+    {
+      "role": "abdalsamad506",
+      "text": "Come with me to the west. I will pay you well, and your mother will have money enough while you are gone.",
+      "paraIndex": 4,
+      "charStart": 56,
+      "charEnd": 161
+    },
+    {
+      "role": "narrator",
+      "text": "Judar went home and told his mother. She blessed him, though she was sorry to see him leave. Abd al-Samad had given him gold for his mother. Judar gave her that gold, kissed her hands, and rode away behind the magician on the mule.",
+      "paraIndex": 5,
+      "charStart": 0,
+      "charEnd": 231
+    },
+    {
+      "role": "narrator",
+      "text": "They travelled from noon until the middle of the afternoon. The road ran through dry country, and the sun sat high. Judar’s stomach began to speak louder than his manners. He looked at the saddle-bags and saw no basket of bread, no jar of water, no smell of cooking at all.",
+      "paraIndex": 6,
+      "charStart": 0,
+      "charEnd": 273
+    },
+    {
+      "role": "judar",
+      "text": "O my lord the pilgrim,",
+      "paraIndex": 7,
+      "charStart": 1,
+      "charEnd": 23
+    },
+    {
+      "role": "narrator",
+      "text": "he said,",
+      "paraIndex": 7,
+      "charStart": 24,
+      "charEnd": 34
+    },
+    {
+      "role": "judar",
+      "text": "perhaps you forgot to bring food for the road.",
+      "paraIndex": 7,
+      "charStart": 35,
+      "charEnd": 81
+    },
+    {
+      "role": "narrator",
+      "text": "Abd al-Samad turned in the saddle.",
+      "paraIndex": 8,
+      "charStart": 0,
+      "charEnd": 35
+    },
+    {
+      "role": "abdalsamad506",
+      "text": "Are you hungry, Judar?",
+      "paraIndex": 8,
+      "charStart": 36,
+      "charEnd": 58
+    },
+    {
+      "role": "judar",
+      "text": "Yes,",
+      "paraIndex": 9,
+      "charStart": 1,
+      "charEnd": 5
+    },
+    {
+      "role": "narrator",
+      "text": "said Judar.",
+      "paraIndex": 9,
+      "charStart": 6,
+      "charEnd": 19
+    },
+    {
+      "role": "judar",
+      "text": "Very hungry.",
+      "paraIndex": 9,
+      "charStart": 20,
+      "charEnd": 32
+    },
+    {
+      "role": "narrator",
+      "text": "They got down. Abd al-Samad told Judar to lift the saddle-bags from the mule and set them on the ground. The bags looked ordinary enough, though they were embroidered with gold. There was no kitchen near them, and no servant with a tray.",
+      "paraIndex": 10,
+      "charStart": 0,
+      "charEnd": 237
+    },
+    {
+      "role": "abdalsamad506",
+      "text": "What would you like to eat?",
+      "paraIndex": 11,
+      "charStart": 1,
+      "charEnd": 28
+    },
+    {
+      "role": "narrator",
+      "text": "asked Abd al-Samad.",
+      "paraIndex": 11,
+      "charStart": 29,
+      "charEnd": 49
+    },
+    {
+      "role": "judar",
+      "text": "Anything,",
+      "paraIndex": 12,
+      "charStart": 1,
+      "charEnd": 10
+    },
+    {
+      "role": "narrator",
+      "text": "said Judar.",
+      "paraIndex": 12,
+      "charStart": 11,
+      "charEnd": 24
+    },
+    {
+      "role": "judar",
+      "text": "Bread and cheese would be a feast.",
+      "paraIndex": 12,
+      "charStart": 25,
+      "charEnd": 59
+    },
+    {
+      "role": "narrator",
+      "text": "Abd al-Samad smiled.",
+      "paraIndex": 13,
+      "charStart": 0,
+      "charEnd": 21
+    },
+    {
+      "role": "abdalsamad506",
+      "text": "Bread and cheese is too small a wish for a hungry traveller. Tell me what you truly like.",
+      "paraIndex": 13,
+      "charStart": 22,
+      "charEnd": 111
+    },
+    {
+      "role": "narrator",
+      "text": "Judar felt shy, then he grew bolder, because hunger makes a person honest.",
+      "paraIndex": 14,
+      "charStart": 0,
+      "charEnd": 75
+    },
+    {
+      "role": "judar",
+      "text": "I like browned chicken,",
+      "paraIndex": 14,
+      "charStart": 76,
+      "charEnd": 99
+    },
+    {
+      "role": "narrator",
+      "text": "he said.",
+      "paraIndex": 14,
+      "charStart": 100,
+      "charEnd": 110
+    },
+    {
+      "role": "judar",
+      "text": "And rice with honey. And kabobs. And soup. And stuffed vine leaves. And sweet cakes.",
+      "paraIndex": 14,
+      "charStart": 111,
+      "charEnd": 195
+    },
+    {
+      "role": "narrator",
+      "text": "Abd al-Samad kept asking, and Judar kept naming dishes, until he had named four-and-twenty kinds of food. Then he stopped, embarrassed.",
+      "paraIndex": 15,
+      "charStart": 0,
+      "charEnd": 136
+    },
+    {
+      "role": "judar",
+      "text": "That is enough,",
+      "paraIndex": 15,
+      "charStart": 137,
+      "charEnd": 152
+    },
+    {
+      "role": "narrator",
+      "text": "he said.",
+      "paraIndex": 15,
+      "charStart": 153,
+      "charEnd": 163
+    },
+    {
+      "role": "judar",
+      "text": "You are making me long for all these things, and I can see none of them. There is no cook here, and no fire.",
+      "paraIndex": 15,
+      "charStart": 164,
+      "charEnd": 272
+    },
+    {
+      "role": "abdalsamad506",
+      "text": "You are welcome, O Judar,",
+      "paraIndex": 16,
+      "charStart": 1,
+      "charEnd": 26
+    },
+    {
+      "role": "narrator",
+      "text": "said Abd al-Samad.",
+      "paraIndex": 16,
+      "charStart": 27,
+      "charEnd": 46
+    },
+    {
+      "role": "narrator",
+      "text": "He put his hand into one saddle-bag. The bag was not deep. Judar could see that. Yet Abd al-Samad drew out a golden dish, and on the dish sat two hot browned chickens, steaming as if they had just left the oven. He put his hand in a second time and drew out another golden dish, full of kabobs. Then he drew out rice, and honey, and soup, and vine leaves, and cakes, and every other dish Judar had named. He set them on a cloth on the ground, one after another, until the cloth looked like a royal table.",
+      "paraIndex": 17,
+      "charStart": 0,
+      "charEnd": 504
+    },
+    {
+      "role": "narrator",
+      "text": "Judar stared. The chicken was hot. The rice shone. The cakes smelled of sugar and rose water. He looked from the food to the saddle-bags and back again.",
+      "paraIndex": 18,
+      "charStart": 0,
+      "charEnd": 152
+    },
+    {
+      "role": "abdalsamad506",
+      "text": "Fall to, my friend,",
+      "paraIndex": 19,
+      "charStart": 1,
+      "charEnd": 20
+    },
+    {
+      "role": "narrator",
+      "text": "said Abd al-Samad.",
+      "paraIndex": 19,
+      "charStart": 21,
+      "charEnd": 41
+    },
+    {
+      "role": "abdalsamad506",
+      "text": "A hungry man should eat while the food is hot.",
+      "paraIndex": 19,
+      "charStart": 42,
+      "charEnd": 88
+    },
+    {
+      "role": "narrator",
+      "text": "Judar sat down, still wondering.",
+      "paraIndex": 20,
+      "charStart": 0,
+      "charEnd": 33
+    },
+    {
+      "role": "judar",
+      "text": "O my lord,",
+      "paraIndex": 20,
+      "charStart": 34,
+      "charEnd": 44
+    },
+    {
+      "role": "narrator",
+      "text": "he said,",
+      "paraIndex": 20,
+      "charStart": 45,
+      "charEnd": 55
+    },
+    {
+      "role": "judar",
+      "text": "you carry a whole kitchen in those bags, and the kitcheners as well.",
+      "paraIndex": 20,
+      "charStart": 56,
+      "charEnd": 124
+    },
+    {
+      "role": "narrator",
+      "text": "Abd al-Samad laughed.",
+      "paraIndex": 21,
+      "charStart": 0,
+      "charEnd": 22
+    },
+    {
+      "role": "abdalsamad506",
+      "text": "These are magical saddle-bags,",
+      "paraIndex": 21,
+      "charStart": 23,
+      "charEnd": 53
+    },
+    {
+      "role": "narrator",
+      "text": "he said.",
+      "paraIndex": 21,
+      "charStart": 54,
+      "charEnd": 64
+    },
+    {
+      "role": "abdalsamad506",
+      "text": "They have a servant who lives to bring food. If we asked for a thousand dishes in an hour, the servant would bring them.",
+      "paraIndex": 21,
+      "charStart": 65,
+      "charEnd": 185
+    },
+    {
+      "role": "judar",
+      "text": "By God,",
+      "paraIndex": 22,
+      "charStart": 1,
+      "charEnd": 8
+    },
+    {
+      "role": "narrator",
+      "text": "said Judar,",
+      "paraIndex": 22,
+      "charStart": 9,
+      "charEnd": 22
+    },
+    {
+      "role": "judar",
+      "text": "that is a useful thing to keep in a saddle-bag.",
+      "paraIndex": 22,
+      "charStart": 23,
+      "charEnd": 70
+    },
+    {
+      "role": "narrator",
+      "text": "They ate until they were full. Judar had never tasted chicken so tender, or rice so sweet. When they had finished, Abd al-Samad put the empty dishes back into the bags. Then he drew out a ewer of cool water. They drank, washed, and rested in the shade of a thorn tree. The mule cropped a little dry grass and flicked her ears, as if magical dinners were an ordinary part of the day.",
+      "paraIndex": 23,
+      "charStart": 0,
+      "charEnd": 382
+    },
+    {
+      "role": "narrator",
+      "text": "After the rest, Abd al-Samad threw the saddle-bags over the mule again.",
+      "paraIndex": 24,
+      "charStart": 0,
+      "charEnd": 72
+    },
+    {
+      "role": "abdalsamad506",
+      "text": "Do you know how far we have come since Cairo?",
+      "paraIndex": 24,
+      "charStart": 73,
+      "charEnd": 118
+    },
+    {
+      "role": "narrator",
+      "text": "he asked.",
+      "paraIndex": 24,
+      "charStart": 119,
+      "charEnd": 129
+    },
+    {
+      "role": "judar",
+      "text": "Not I,",
+      "paraIndex": 25,
+      "charStart": 1,
+      "charEnd": 7
+    },
+    {
+      "role": "narrator",
+      "text": "said Judar.",
+      "paraIndex": 25,
+      "charStart": 8,
+      "charEnd": 20
+    },
+    {
+      "role": "abdalsamad506",
+      "text": "A whole month’s journey,",
+      "paraIndex": 26,
+      "charStart": 1,
+      "charEnd": 25
+    },
+    {
+      "role": "narrator",
+      "text": "said the magician.",
+      "paraIndex": 26,
+      "charStart": 26,
+      "charEnd": 46
+    },
+    {
+      "role": "abdalsamad506",
+      "text": "This mule is no ordinary mule. She can travel farther in a day than most beasts travel in a year. For your sake she has gone at an easy pace.",
+      "paraIndex": 26,
+      "charStart": 47,
+      "charEnd": 188
+    },
+    {
+      "role": "narrator",
+      "text": "Judar looked at the mule with new respect. Then he looked at the saddle-bags, which hung quietly against her sides, as if they held nothing more exciting than spare clothes.",
+      "paraIndex": 27,
+      "charStart": 0,
+      "charEnd": 173
+    },
+    {
+      "role": "narrator",
+      "text": "They rode on until nightfall. When they stopped, Abd al-Samad brought supper out of the bags: bread, meat, fruit, and a little dish of sweets. In the morning he brought breakfast the same way. For four days they travelled, and whatever Judar wished to eat, Abd al-Samad drew from the saddle-bags. Judar learned not to be shy about asking. He asked for fish one evening, because he missed the river, and the servant of the bags brought fish cooked with lemon. He asked for dates, and the dates came sticky and warm.",
+      "paraIndex": 28,
+      "charStart": 0,
+      "charEnd": 514
+    },
+    {
+      "role": "narrator",
+      "text": "On the fifth day they came to a city of the west, and people in the streets greeted Abd al-Samad as if he were a well-known friend. Judar rode behind him and thought of his mother in Cairo. He hoped she was eating well. He hoped she would laugh when he came home and told her about the dinner that lived in two embroidered bags.",
+      "paraIndex": 29,
+      "charStart": 0,
+      "charEnd": 328
+    },
+    {
+      "role": "narrator",
+      "text": "That night, before sleep, Judar lay on a clean mat and remembered the first meal on the road: the empty-looking bags, the magician’s hand going in, and the hot chickens coming out into the afternoon light. His stomach was full. His heart was quiet. Outside, the mule stood in the courtyard, and the saddle-bags rested beside her, ready for morning.",
+      "paraIndex": 30,
+      "charStart": 0,
+      "charEnd": 348
+    },
+    {
+      "role": "narrator",
+      "text": "Judar closed his eyes. Tomorrow there would be another road, and another meal, and the same kind wonder. For now it was enough to be warm, and fed, and safe beside a friend who could draw dinner out of a saddle-bag.",
+      "paraIndex": 31,
+      "charStart": 0,
+      "charEnd": 215
+    },
+    {
+      "role": "moral",
+      "text": "A friend can draw dinner out of empty-looking bags. Rest, fed and safe, beside the one who shared the road.",
+      "paraIndex": 32,
+      "charStart": 0,
+      "charEnd": 107
+    }
+  ],
+  "flags": []
+}

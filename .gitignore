@@ -8,3 +8,8 @@ batch/tts/out/
 batch/tts/__pycache__/
 .DS_Store
 parent/unlock-codes.md
+batch/**/results*.jsonl
+batch/slides-v3/png/
+batch/slides-v3/jpg/
+batch/abc-045/png/
+batch/play-slides-v2-png/

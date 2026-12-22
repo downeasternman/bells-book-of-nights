@@ -1,0 +1,95 @@
+{
+  "image": 218,
+  "title": "First Day in the Market",
+  "age": "5+",
+  "burton": "218-v04-shams-al-din-rides-market.png",
+  "characters": {
+    "father": "Shams al-Din: a black beard, a white turban with a pink top and a red jewel, and a long patterned robe in green, red, purple, and gold.",
+    "boy": "Ala al-Din: short black hair, a white turban, a red coat with blue, green, and yellow stripes over a yellow tunic, and sandals.",
+    "mother": "Ala al-Din's mother: a white headscarf and a red gown with gold patterns.",
+    "samsam": "Shaykh Mohammed Samsam: a black beard, a blue turban, and a blue robe over a white tunic.",
+    "cloth_seller": "An old cloth seller: a white beard, an orange turban with a teal scarf, and a green robe.",
+    "servant": "The servant: a brown cap and a tan tunic. He carries papers and a small bag of weights.",
+    "mules": "Two friendly tan mules with big ears and brown saddles.",
+    "townsfolk": "Cairo townsfolk in bright robes and headscarves."
+  },
+  "places": {
+    "home": "A Cairo home: cushions, a carpet, and a lamp on a low table.",
+    "street": "A Cairo street at morning: water-sellers, donkeys with baskets of greens, and a baker at his oven.",
+    "market": "Cairo's busy market: sandstone arches, coloured awnings, cloth stalls, sacks of bright spices, and clay pots.",
+    "shop": "Shams al-Din's shop: shelves of folded cloth, sealed jars, and a shiny brass scale.",
+    "sunset_street": "A Cairo street at sunset, glowing honey-gold."
+  },
+  "slides": [
+    {
+      "slide": 1,
+      "paragraph": 1,
+      "camera": "Medium shot.",
+      "place": "home",
+      "cast": ["boy", "father", "mother"],
+      "state": "",
+      "moment": "Ala al-Din tugs his father's sleeve, asking to come to the market. His mother smiles from her cushion.",
+      "caption": "Take me to the market!"
+    },
+    {
+      "slide": 2,
+      "paragraph": 4,
+      "camera": "Wide shot.",
+      "place": "street",
+      "cast": ["father", "boy", "mules", "servant"],
+      "state": "",
+      "moment": "Shams al-Din and Ala al-Din set out on two mules, with the servant walking behind. Ala al-Din bounces in his saddle with excitement.",
+      "caption": "Off to the market at last."
+    },
+    {
+      "slide": 3,
+      "paragraph": 5,
+      "camera": "Medium-wide shot.",
+      "place": "street",
+      "cast": ["boy", "mules", "townsfolk"],
+      "state": "",
+      "moment": "Ala al-Din turns this way and that on his mule. A water-seller rings his cups, a donkey carries greens, and a baker slides out flat loaves.",
+      "caption": "Cairo is wide awake!"
+    },
+    {
+      "slide": 4,
+      "paragraph": 7,
+      "camera": "Wide shot.",
+      "place": "market",
+      "cast": ["father", "boy", "mules", "townsfolk"],
+      "state": "",
+      "moment": "Shams al-Din rides through the market greeting people. Traders peek out from their stalls and whisper behind their hands about the boy.",
+      "caption": "Who is that boy?"
+    },
+    {
+      "slide": 5,
+      "paragraph": 12,
+      "camera": "Medium shot.",
+      "place": "shop",
+      "cast": ["boy", "father", "samsam", "cloth_seller"],
+      "state": "",
+      "moment": "The old cloth seller puts a date in Ala al-Din's hand. Shaykh Samsam smiles, and Shams al-Din looks proud.",
+      "caption": "First day. Eat something sweet!"
+    },
+    {
+      "slide": 6,
+      "paragraph": 13,
+      "camera": "Close shot.",
+      "place": "shop",
+      "cast": ["father", "boy"],
+      "state": "",
+      "moment": "Shams al-Din shows Ala al-Din how to measure blue cloth along a measuring rod. The boy counts carefully with his tongue sticking out.",
+      "caption": "Learning to measure fairly."
+    },
+    {
+      "slide": 7,
+      "paragraph": 18,
+      "camera": "Wide shot.",
+      "place": "sunset_street",
+      "cast": ["father", "boy", "mules", "servant"],
+      "state": "Ala al-Din is tired and happy.",
+      "moment": "Father and son ride home side by side through the honey-gold street. Ala al-Din yawns and smiles.",
+      "caption": "A good tired, after a good day."
+    }
+  ]
+}

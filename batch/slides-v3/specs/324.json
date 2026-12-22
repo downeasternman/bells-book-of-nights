@@ -1,0 +1,103 @@
+{
+  "image": 324,
+  "title": "The Lion Who Showed the Way",
+  "age": "6+",
+  "burton": "324-v05-lion-mane-like-dome.png",
+  "characters": {
+    "uns": "Uns al-Wujud: a kind smile, a turban striped orange, blue, green, and red, and a long brown robe with tan stripes.",
+    "lion": "The lion: a blocky golden-yellow lion with a huge rounded brown mane, a friendly face, and a brown tail tuft.",
+    "rose": "Rose-in-Hood: long black hair, a rose-pink hood, and a pink gown.",
+    "wazir": "The wazir, Rose-in-Hood's father: a grey beard, a white turban, and a dark green robe.",
+    "fisherman": "The old fisherman: a white beard, a straw hat, and a faded blue tunic."
+  },
+  "places": {
+    "city_street": "A sunny palace city street with sandstone houses, balconies, and windows.",
+    "wazir_door": "The front door of the wazir's grand house at night, with a lamp and a waiting camel caravan.",
+    "wazir_door_day": "The front door of the wazir's grand house in the morning, closed and quiet.",
+    "desert": "A wide yellow desert with soft dunes, green cactuses, pale rocks, and a dusty path.",
+    "ridge": "The top of a low rocky mountain looking down over the desert, where a long caravan track of hoof marks and wheel ruts runs into the distance.",
+    "sea": "Bright calm blue water with a small wooden fishing boat, and a far mountain with pale cliffs and trees across the sea."
+  },
+  "slides": [
+    {
+      "slide": 1,
+      "paragraph": 1,
+      "camera": "Medium-wide shot.",
+      "place": "city_street",
+      "cast": ["uns", "rose"],
+      "state": "",
+      "moment": "Uns al-Wujud walks down the street smiling. Above him, Rose-in-Hood watches from her window with a book in her hands.",
+      "caption": "A kind young guard and a clever girl."
+    },
+    {
+      "slide": 2,
+      "paragraph": 3,
+      "camera": "Medium shot.",
+      "place": "wazir_door",
+      "cast": ["rose", "wazir"],
+      "state": "",
+      "moment": "At night Rose-in-Hood quickly writes squiggly lines on her front door while her father calls her toward the waiting camels.",
+      "caption": "A message on the door."
+    },
+    {
+      "slide": 3,
+      "paragraph": 4,
+      "camera": "Medium shot.",
+      "place": "wazir_door_day",
+      "cast": ["uns"],
+      "state": "Uns al-Wujud wears a plain brown traveller's cloak over his robe.",
+      "moment": "In the morning Uns al-Wujud stops at the door and reads the writing, his face falling. He grips his traveller's cloak, ready to set out.",
+      "caption": "She has been taken away."
+    },
+    {
+      "slide": 4,
+      "paragraph": 6,
+      "camera": "Medium-wide shot.",
+      "place": "desert",
+      "cast": ["uns", "lion"],
+      "state": "Uns al-Wujud wears a plain brown traveller's cloak over his robe, and his shoes are dusty.",
+      "moment": "A great lion steps out onto the path in front of him. Uns al-Wujud stops, holds up his open hands, and speaks softly.",
+      "caption": "O lion of the wide land."
+    },
+    {
+      "slide": 5,
+      "paragraph": 8,
+      "camera": "Medium shot.",
+      "place": "desert",
+      "cast": ["lion", "uns"],
+      "state": "Uns al-Wujud wears a plain brown traveller's cloak over his robe.",
+      "moment": "The lion sits back on his hind legs, head tilted, flicking his tail like a curious cat. Uns al-Wujud stands very still.",
+      "caption": "The desert held its breath."
+    },
+    {
+      "slide": 6,
+      "paragraph": 10,
+      "camera": "Medium-wide shot.",
+      "place": "desert",
+      "cast": ["lion", "uns"],
+      "state": "Uns al-Wujud wears a plain brown traveller's cloak over his robe.",
+      "moment": "The lion walks ahead along the path and looks back over his shoulder. Uns al-Wujud follows, no longer afraid.",
+      "caption": "Follow me."
+    },
+    {
+      "slide": 7,
+      "paragraph": 12,
+      "camera": "Wide shot.",
+      "place": "ridge",
+      "cast": ["uns", "lion"],
+      "state": "Uns al-Wujud wears a plain brown traveller's cloak over his robe.",
+      "moment": "Uns al-Wujud kneels by the caravan track, touching a hoof print, and waves thank you to the lion, who is walking away among the rocks.",
+      "caption": "The lion goes his own way."
+    },
+    {
+      "slide": 8,
+      "paragraph": 18,
+      "camera": "Wide shot.",
+      "place": "sea",
+      "cast": ["uns", "fisherman"],
+      "state": "Uns al-Wujud wears a plain brown traveller's cloak over his robe.",
+      "moment": "The old fisherman rows his little boat across the bright water. Uns al-Wujud sits in the front, looking hopefully at the far mountain.",
+      "caption": "The way still lay open."
+    }
+  ]
+}

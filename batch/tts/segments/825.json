@@ -12,6 +12,11 @@
       "rate": "-5%",
       "pitch": "+2Hz"
     },
+    "moral": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-15%",
+      "pitch": "-30Hz"
+    },
     "narrator": {
       "voice": "en-GB-SoniaNeural",
       "rate": "-5%",
@@ -408,6 +413,13 @@
       "paraIndex": 29,
       "charStart": 0,
       "charEnd": 236
+    },
+    {
+      "role": "moral",
+      "text": "An empty purse cannot buy tonight’s cake. Try again tomorrow, and keep the wish.",
+      "paraIndex": 30,
+      "charStart": 0,
+      "charEnd": 80
     }
   ],
   "flags": []

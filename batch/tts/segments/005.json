@@ -17,6 +17,11 @@
       "rate": "-5%",
       "pitch": "+0Hz"
     },
+    "moral": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-15%",
+      "pitch": "-30Hz"
+    },
     "narrator": {
       "voice": "en-GB-SoniaNeural",
       "rate": "-5%",
@@ -282,6 +287,13 @@
       "paraIndex": 17,
       "charStart": 0,
       "charEnd": 232
+    },
+    {
+      "role": "moral",
+      "text": "A trick that shifts your work onto a friend can come back to your own stall. Eat, stand up, and do the day’s work.",
+      "paraIndex": 18,
+      "charStart": 0,
+      "charEnd": 114
     }
   ],
   "flags": []

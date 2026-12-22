@@ -7,6 +7,11 @@
       "rate": "-5%",
       "pitch": "+10Hz"
     },
+    "moral": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-15%",
+      "pitch": "-30Hz"
+    },
     "narrator": {
       "voice": "en-GB-SoniaNeural",
       "rate": "-5%",
@@ -357,6 +362,13 @@
       "paraIndex": 27,
       "charStart": 0,
       "charEnd": 172
+    },
+    {
+      "role": "moral",
+      "text": "Keep a promise, even a whispered one. Tomorrow ask plain questions, and do not buy a donkey on a tale alone.",
+      "paraIndex": 28,
+      "charStart": 0,
+      "charEnd": 108
     }
   ],
   "flags": []

@@ -7,6 +7,11 @@
       "rate": "-5%",
       "pitch": "-4Hz"
     },
+    "moral": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-15%",
+      "pitch": "-30Hz"
+    },
     "narrator": {
       "voice": "en-GB-SoniaNeural",
       "rate": "-5%",
@@ -296,6 +301,13 @@
       "paraIndex": 16,
       "charStart": 0,
       "charEnd": 283
+    },
+    {
+      "role": "moral",
+      "text": "A small tube can show a far palace. Pay the honest price, and keep the wonder for the evening lamp.",
+      "paraIndex": 17,
+      "charStart": 0,
+      "charEnd": 99
     }
   ],
   "flags": []

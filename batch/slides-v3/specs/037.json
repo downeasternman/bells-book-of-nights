@@ -1,0 +1,93 @@
+{
+  "image": 37,
+  "title": "The Night the Ifrits Helped",
+  "age": "5+",
+  "burton": "037-v01-ifrit-ifritah-carry-badr-al.png",
+  "characters": {
+    "badr": "Badr al-Din Hasan: a young man with black hair and a kind face, wearing a dark navy robe and trousers.",
+    "jinniyah": "The jinniyah: big grey-white wings, long dark wavy hair with a gold circlet, a blue robe with gold patterns, a gold skirt, and bare feet.",
+    "ifrit": "The ifrit: big grey wings, a smooth bald brown block head, a friendly grin, and a black robe with gold patterns.",
+    "groom": "The groom: a small man with a rounded back, a brown cap, and a plain tan robe, riding a grey donkey.",
+    "bride": "The bride, Sitt al-Husn: long black hair under a sheer gold veil and a pink-and-gold wedding gown with pearl trim.",
+    "singers": "Three wedding singers in bright yellow, green, and pink robes with tambourines."
+  },
+  "places": {
+    "garden": "A quiet garden of old trees outside Bassorah at night, with soft grass and a big round moon.",
+    "sky": "The night sky high over dark country: stars, a bright moon, a silver river, and a few town lamps far below.",
+    "cairo": "A Cairo street at night: domes, lamp-lit windows, and a stone bench.",
+    "procession": "A Cairo street at night full of the wedding crowd with torches and lanterns.",
+    "hall": "The wazir's wedding hall: many hanging lamps, carpets, and a high window."
+  },
+  "slides": [
+    {
+      "slide": 1,
+      "paragraph": 1,
+      "camera": "Medium-wide shot.",
+      "place": "garden",
+      "cast": ["badr"],
+      "state": "",
+      "moment": "Badr al-Din walks sadly into the quiet garden of old trees, carrying nothing at all.",
+      "caption": "Badr al-Din walks away from Bassorah with nothing."
+    },
+    {
+      "slide": 2,
+      "paragraph": 2,
+      "camera": "Medium shot from above.",
+      "place": "garden",
+      "cast": ["badr", "jinniyah"],
+      "state": "Badr al-Din is fast asleep.",
+      "moment": "Badr al-Din sleeps under an old tree in the moonlight. The jinniyah hovers above him and looks down, smiling.",
+      "caption": "A jinniyah stops to look at the sleeping youth."
+    },
+    {
+      "slide": 3,
+      "paragraph": 4,
+      "camera": "Wide shot of the sky.",
+      "place": "sky",
+      "cast": ["jinniyah", "ifrit"],
+      "state": "",
+      "moment": "The jinniyah and the ifrit fly side by side among the stars and argue playfully, each pointing a different way.",
+      "caption": "The two spirits argue about who is fairer."
+    },
+    {
+      "slide": 4,
+      "paragraph": 11,
+      "camera": "Wide shot from below, looking up.",
+      "place": "sky",
+      "cast": ["ifrit", "jinniyah", "badr"],
+      "state": "Badr al-Din is still fast asleep.",
+      "moment": "The ifrit carries the sleeping Badr al-Din gently in his arms across the night sky, with the jinniyah flying beside them. A river and town lamps slide past far below.",
+      "caption": "The ifrit carries him to Cairo in his sleep."
+    },
+    {
+      "slide": 5,
+      "paragraph": 13,
+      "camera": "Medium shot.",
+      "place": "cairo",
+      "cast": ["badr", "ifrit"],
+      "state": "Badr al-Din is awake.",
+      "moment": "Badr al-Din sits up on the stone bench, blinking. The ifrit holds a finger to his lips and hands him a fine red-and-gold coat and a lit torch.",
+      "caption": "The ifrit gives him a coat and a torch."
+    },
+    {
+      "slide": 6,
+      "paragraph": 15,
+      "camera": "Wide shot of the street.",
+      "place": "procession",
+      "cast": ["badr", "groom", "singers"],
+      "state": "Badr al-Din now wears the fine red-and-gold coat over his navy robe and holds the torch.",
+      "moment": "The groom rides his donkey in the procession, looking small and glum. Badr al-Din walks with the crowd and tosses gold coins into the singers' tambourines. The singers beam.",
+      "caption": "Badr al-Din throws gold to the singers."
+    },
+    {
+      "slide": 7,
+      "paragraph": 16,
+      "camera": "Medium-wide shot of the hall.",
+      "place": "hall",
+      "cast": ["bride", "badr", "groom", "ifrit", "jinniyah"],
+      "state": "Badr al-Din wears the fine red-and-gold coat and holds the torch.",
+      "moment": "The bride walks toward Badr al-Din instead of the groom. Guests laugh in surprise. The groom stands alone, puzzled. The ifrit and the jinniyah peek in from a high window, pleased.",
+      "caption": "The bride walks toward Badr al-Din."
+    }
+  ]
+}

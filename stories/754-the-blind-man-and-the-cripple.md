@@ -57,3 +57,5 @@ Later the overseer brought them water. “You kept the garden whole,” he said.
 The two friends thanked him. They rested until the heat eased. Then they made ready to travel on, the cripple seeing the road, the blind man walking it, each lending what the other lacked.
 
 And the picture of that garden stayed with them: a blind man carrying his friend through the trees, and the two of them picking fruit together, carefully, gladly, and in peace.
+
+Moral: Each friend can lend what the other lacks. Together they can pick the fruit, carefully, gladly, and in peace.

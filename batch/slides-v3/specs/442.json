@@ -1,0 +1,125 @@
+{
+  "image": 442,
+  "title": "The Giant Egg",
+  "age": "6+",
+  "burton": "442-v06-sindbad-wakes-alone-desert-island.png",
+  "characters": {
+    "sindbad": "Sindbad the Seaman: a clean-shaven young man with short brown hair under a grey wrapped turban, a navy-blue tunic with a grey sash, navy trousers, and brown boots.",
+    "merchants": "Merchants and sailors in bright robes and turbans.",
+    "egg": "The Rukh's egg: a huge smooth white dome, fifty paces around, with no door and no window.",
+    "rukh": "The Rukh: an enormous bird, so wide of wing that it hides the sun, with brown and cream feathers."
+  },
+  "places": {
+    "island": "A green island with fruit trees, flowers, a clear spring, and a sandy shore by the blue sea.",
+    "clearing": "A clear ring of ground in the middle of the island, with the huge white egg-dome standing in the centre.",
+    "sunset": "The island clearing at sunset, with an orange sky over the sea.",
+    "night": "The island clearing at night under the stars, with fireflies and the pale curve of the egg."
+  },
+  "slides": [
+    {
+      "slide": 1,
+      "paragraph": 2,
+      "camera": "Wide shot.",
+      "place": "island",
+      "cast": [
+        "sindbad",
+        "merchants"
+      ],
+      "state": "",
+      "moment": "The ship is made fast at the green, empty island. Sindbad and the other merchants go ashore to enjoy the shade, the fruit trees, and the streams.",
+      "caption": "A green island, empty of people."
+    },
+    {
+      "slide": 2,
+      "paragraph": 4,
+      "camera": "Medium-wide shot.",
+      "place": "island",
+      "cast": [
+        "sindbad"
+      ],
+      "state": "",
+      "moment": "Sindbad runs to the empty shore and sees only water. The ship has sailed away without him, and he stares after it in dismay.",
+      "caption": "The ship had sailed."
+    },
+    {
+      "slide": 3,
+      "paragraph": 6,
+      "camera": "Wide shot.",
+      "place": "island",
+      "cast": [
+        "sindbad"
+      ],
+      "state": "Sindbad stands high in the branches of a tall tree.",
+      "moment": "From the top of a tall tree Sindbad looks in every direction and spots a great white thing far off, shining like a pale hill.",
+      "caption": "A great white thing, far off."
+    },
+    {
+      "slide": 4,
+      "paragraph": 7,
+      "camera": "Medium-wide shot.",
+      "place": "clearing",
+      "cast": [
+        "sindbad",
+        "egg"
+      ],
+      "state": "",
+      "moment": "Sindbad stands tiny beside the huge white dome and knocks gently on it with his knuckles, wondering who could have built it. A lizard runs across the warm ground.",
+      "caption": "A huge white dome, smooth and high."
+    },
+    {
+      "slide": 5,
+      "paragraph": 10,
+      "camera": "Wide shot.",
+      "place": "clearing",
+      "cast": [
+        "sindbad",
+        "egg",
+        "rukh"
+      ],
+      "state": "",
+      "moment": "The light suddenly goes dim as an enormous bird crosses the sky, hiding the sun. Sindbad steps back into the shade of a tree and watches, amazed.",
+      "caption": "The cloud was not a cloud."
+    },
+    {
+      "slide": 6,
+      "paragraph": 13,
+      "camera": "Wide shot.",
+      "place": "sunset",
+      "cast": [
+        "rukh",
+        "egg",
+        "sindbad"
+      ],
+      "state": "",
+      "moment": "The great Rukh settles gently over the egg and covers it with its wings, then grows still and sleeps. Sindbad watches quietly from the shade.",
+      "caption": "This is a Rukh's egg."
+    },
+    {
+      "slide": 7,
+      "paragraph": 14,
+      "camera": "Medium shot.",
+      "place": "sunset",
+      "cast": [
+        "sindbad",
+        "rukh"
+      ],
+      "state": "",
+      "moment": "Sindbad picks up one enormous feather, longer than a man, marvels at its weight, and sets it down again on the grass. The sleeping Rukh rests behind him.",
+      "caption": "One feather, longer than a man."
+    },
+    {
+      "slide": 8,
+      "paragraph": 17,
+      "camera": "Wide shot.",
+      "place": "night",
+      "cast": [
+        "sindbad",
+        "egg",
+        "rukh"
+      ],
+      "state": "",
+      "moment": "At night Sindbad rests in the grass, looking at the pale curve of the egg glowing like a moon, while the great bird sleeps beside it under the stars.",
+      "caption": "Good night, great egg."
+    }
+  ]
+}

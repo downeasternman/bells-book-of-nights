@@ -12,6 +12,11 @@
       "rate": "-5%",
       "pitch": "-2Hz"
     },
+    "moral": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-15%",
+      "pitch": "-30Hz"
+    },
     "narrator": {
       "voice": "en-GB-SoniaNeural",
       "rate": "-5%",
@@ -291,6 +296,13 @@
       "paraIndex": 27,
       "charStart": 0,
       "charEnd": 119
+    },
+    {
+      "role": "moral",
+      "text": "A strange catch can empty the basket and still leave a smile. Mend the net, and try the bright water again.",
+      "paraIndex": 28,
+      "charStart": 0,
+      "charEnd": 107
     }
   ],
   "flags": []

@@ -37,3 +37,5 @@ They did not speak of anyone lost. They spoke of the steep walls, the long climb
 That night the company camped in a safe place beyond the peaks. They shared bread and dates. Sindbad told them of the island, the egg, and the Rukh, and they told him of markets beyond the mountains. The valley lay below, glittering and silent. The eagles roosted somewhere in the dark, ordinary birds again after their day’s work.
 
 In the morning they set out together over the range. Sindbad walked with them, no longer alone. He had come out of the Valley of Diamonds as he had hoped: the eagle had carried the meat, and Sindbad with it, up to the mountain top. The merchants welcomed him. The road ahead led towards towns, and towards home. For that evening, though, it was enough to sit by a small fire, feel the diamonds safe in his sash, and rest.
+
+Moral: A clever hold on falling meat can lift you out of a deadly valley. Walk on with the merchants, no longer alone.

@@ -1,0 +1,7188 @@
+{
+  "image": 686,
+  "voice": "multi",
+  "rate": "-5%",
+  "durationMs": 486838,
+  "speakText": "Khalifah the fisherman of Baghdad had one lucky day that left him with a purse of gold. He was not used to gold. He walked home through the markets with the coins tied in a cloth, feeling rich and a little dizzy, as if the street had tilted. On the way he saw a crowd. People were packed around a stall, and a crier was calling out in a loud voice. Khalifah pushed through, because a crowd always made him curious. In the middle stood a large wooden chest. An old man beside it was shouting. Who will buy this chest of unknown contents? Who will try his luck? Merchants bid. One offered twenty dinars. Another offered fifty. The price climbed until it reached a hundred. Khalifah, who had never bid for anything grander than a loaf, heard himself say, Mine for a hundred dinars and one dinar. The merchants laughed. They thought he was joking. The seller did not laugh. He sold the chest to Khalifah, took the gold, and went away. Khalifah stood beside his purchase and wondered what he had done. The chest was heavy. He tried to carry it on his shoulder and could not. He set it on his head and walked slowly to his lodging. By the time he arrived, his neck ached and his arms shook. He dragged the chest inside. It filled almost the whole room. What folly made me buy this? he said. I must open it and see. He tried the lock. The lock held. He tried again, and still it held. Evening came. Khalifah was tired. He decided to leave the chest until morning. There was no room to lie on the floor, so he lay down on top of the chest, using it as a bed. He had just begun to doze when something stirred under him. Khalifah sat up so fast that he nearly fell off. The chest was still. He listened. Nothing. He lay down again, telling himself that old wood creaks. After a little while the chest stirred a second time, more clearly than before. Khalifah jumped to his feet. His heart beat hard. He looked for a lamp and could not find one. He went to the door and called to the neighbours. Bring me a light! Something is moving in my room! The neighbours were sleepy, but they laughed and gave him a lamp. Khalifah carried it back. The chest sat in the middle of the floor, quiet as a stone. He set the lamp down, found a heavy rock, and struck the lock until it broke. Then he lifted the lid. Inside lay a girl. She was dressed in fine clothes, and she was asleep. Her face was calm. One hand rested near her cheek. She looked as if she had lain down for a nap and forgotten to wake. Khalifah held the lamp higher. The girl breathed. She was alive. He did not shout. He did not shake her roughly. He set the lamp on a shelf and waited, because a sleeping person should be allowed to wake in peace. After a moment the girl stirred. She opened her eyes, blinked at the lamplight, and sat up slowly, cramped from the narrow chest. She looked at the wooden walls around her, then at Khalifah, then at the little room. Where am I? she asked. You are in my lodging, said Khalifah. I bought this chest today. I could not open it. In the night it moved, and I thought some strange creature was inside. Then I broke the lock, and I found you asleep. The girl put a hand to her forehead, as if she were gathering her thoughts. I remember being tired, she said. I remember lying down in a quiet place to hide and rest. Then I must have fallen asleep. I did not mean to be shut in. I did not know the chest would be carried away. Khalifah nodded. That made sense to him. People hide when they are weary. People sleep. A chest with a lid can look like a safe corner until someone closes it by mistake and sells it in a market. You are safe now, he said. The lid is open. You can step out whenever you like. The girl climbed out carefully. She stood, smoothed her dress, and looked around the poor room. There was a mat, a water jar, and very little else. Khalifah felt ashamed of the bare walls, but the girl did not complain. What is your name? she asked. Khalifah. I am a fisherman. She smiled, a small tired smile. Thank you for opening the chest, Khalifah. If you had left it shut until morning, I would have woken in the dark. I almost did, he admitted. Then the chest moved, and I was too curious to wait. She asked if there was anything to eat. Khalifah spread his hands. I spent all my gold on the chest. I have no food. The girl laughed softly. Then we must ask the neighbours. Khalifah went out and called again. This time he said he was hungry. The neighbours, who were used to his night-time shouting by now, brought bread, cheese, a cucumber, and bits of supper. He carried the food in and set it before the girl. She ate a little. He fetched water. The lamp burned steadily. When she had eaten, she sat on the mat and looked less pale. Khalifah sat by the empty chest and shook his head at it. I thought I had bought trouble, he said. Instead I bought a locked nap. You bought a chance to help, said the girl. That is a better bargain. They talked a little longer. She told him she would need to find her way in the morning. He promised to walk with her as far as the main street, so she would not be lost in the lanes. The night grew late. The neighbours’ windows went dark. Khalifah gave the girl the mat and lay down near the door, with the broken chest pushed against the wall. He left the lid open, so no one could ever think of shutting her in again. The girl slept, this time in the open air of the room, safe and warm. Khalifah stayed awake a little while, listening to the quiet. The chest that had stirred in the dark was only wood now. The mystery had become a simple kindness: a girl had been asleep, the lock had broken, and she had woken safe. He closed his eyes. Outside, Baghdad slept. Inside, the lamp burned low, and the two of them rested until morning. A stirring chest may hide a sleeping guest, not a monster. A broken lock can still end in a simple kindness.",
+  "roles": {
+    "girl686": {
+      "voice": "en-GB-SoniaNeural",
+      "rate": "-5%",
+      "pitch": "+14Hz"
+    },
+    "khalifah": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-5%",
+      "pitch": "-2Hz"
+    },
+    "moral": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-15%",
+      "pitch": "-30Hz"
+    },
+    "narrator": {
+      "voice": "en-GB-SoniaNeural",
+      "rate": "-5%",
+      "pitch": "+0Hz"
+    },
+    "oldman686": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-5%",
+      "pitch": "-4Hz"
+    }
+  },
+  "paragraphs": [
+    {
+      "text": "Khalifah the fisherman of Baghdad had one lucky day that left him with a purse of gold. He was not used to gold. He walked home through the markets with the coins tied in a cloth, feeling rich and a little dizzy, as if the street had tilted.",
+      "startChar": 0,
+      "endChar": 241,
+      "startMs": 102,
+      "endMs": 15692,
+      "words": [
+        {
+          "text": "Khalifah",
+          "startMs": 102,
+          "endMs": 643,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 656,
+          "endMs": 774,
+          "role": "narrator"
+        },
+        {
+          "text": "fisherman",
+          "startMs": 787,
+          "endMs": 1328,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 1341,
+          "endMs": 1486,
+          "role": "narrator"
+        },
+        {
+          "text": "Baghdad",
+          "startMs": 1499,
+          "endMs": 2039,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 2053,
+          "endMs": 2224,
+          "role": "narrator"
+        },
+        {
+          "text": "one",
+          "startMs": 2237,
+          "endMs": 2500,
+          "role": "narrator"
+        },
+        {
+          "text": "lucky",
+          "startMs": 2513,
+          "endMs": 2882,
+          "role": "narrator"
+        },
+        {
+          "text": "day",
+          "startMs": 2896,
+          "endMs": 3172,
+          "role": "narrator"
+        },
+        {
+          "text": "that",
+          "startMs": 3185,
+          "endMs": 3356,
+          "role": "narrator"
+        },
+        {
+          "text": "left",
+          "startMs": 3369,
+          "endMs": 3647,
+          "role": "narrator"
+        },
+        {
+          "text": "him",
+          "startMs": 3660,
+          "endMs": 3805,
+          "role": "narrator"
+        },
+        {
+          "text": "with",
+          "startMs": 3818,
+          "endMs": 3949,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 3962,
+          "endMs": 4028,
+          "role": "narrator"
+        },
+        {
+          "text": "purse",
+          "startMs": 4041,
+          "endMs": 4398,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 4411,
+          "endMs": 4529,
+          "role": "narrator"
+        },
+        {
+          "text": "gold",
+          "startMs": 4542,
+          "endMs": 5043,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 5968,
+          "endMs": 6100,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 6113,
+          "endMs": 6310,
+          "role": "narrator"
+        },
+        {
+          "text": "not",
+          "startMs": 6323,
+          "endMs": 6627,
+          "role": "narrator"
+        },
+        {
+          "text": "used",
+          "startMs": 6640,
+          "endMs": 6956,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 6969,
+          "endMs": 7061,
+          "role": "narrator"
+        },
+        {
+          "text": "gold",
+          "startMs": 7074,
+          "endMs": 7588,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 8497,
+          "endMs": 8655,
+          "role": "narrator"
+        },
+        {
+          "text": "walked",
+          "startMs": 8668,
+          "endMs": 8998,
+          "role": "narrator"
+        },
+        {
+          "text": "home",
+          "startMs": 9012,
+          "endMs": 9314,
+          "role": "narrator"
+        },
+        {
+          "text": "through",
+          "startMs": 9327,
+          "endMs": 9565,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 9578,
+          "endMs": 9670,
+          "role": "narrator"
+        },
+        {
+          "text": "markets",
+          "startMs": 9684,
+          "endMs": 10224,
+          "role": "narrator"
+        },
+        {
+          "text": "with",
+          "startMs": 10237,
+          "endMs": 10369,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 10382,
+          "endMs": 10474,
+          "role": "narrator"
+        },
+        {
+          "text": "coins",
+          "startMs": 10487,
+          "endMs": 10869,
+          "role": "narrator"
+        },
+        {
+          "text": "tied",
+          "startMs": 10882,
+          "endMs": 11199,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 11212,
+          "endMs": 11330,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 11343,
+          "endMs": 11396,
+          "role": "narrator"
+        },
+        {
+          "text": "cloth",
+          "startMs": 11409,
+          "endMs": 11897,
+          "role": "narrator"
+        },
+        {
+          "text": "feeling",
+          "startMs": 12173,
+          "endMs": 12569,
+          "role": "narrator"
+        },
+        {
+          "text": "rich",
+          "startMs": 12582,
+          "endMs": 12859,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 12872,
+          "endMs": 12964,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 12977,
+          "endMs": 13030,
+          "role": "narrator"
+        },
+        {
+          "text": "little",
+          "startMs": 13043,
+          "endMs": 13373,
+          "role": "narrator"
+        },
+        {
+          "text": "dizzy",
+          "startMs": 13386,
+          "endMs": 13781,
+          "role": "narrator"
+        },
+        {
+          "text": "as",
+          "startMs": 14097,
+          "endMs": 14242,
+          "role": "narrator"
+        },
+        {
+          "text": "if",
+          "startMs": 14255,
+          "endMs": 14413,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 14426,
+          "endMs": 14545,
+          "role": "narrator"
+        },
+        {
+          "text": "street",
+          "startMs": 14558,
+          "endMs": 14941,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 14954,
+          "endMs": 15098,
+          "role": "narrator"
+        },
+        {
+          "text": "tilted",
+          "startMs": 15112,
+          "endMs": 15692,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "On the way he saw a crowd. People were packed around a stall, and a crier was calling out in a loud voice. Khalifah pushed through, because a crowd always made him curious. In the middle stood a large wooden chest. An old man beside it was shouting.",
+      "startChar": 242,
+      "endChar": 491,
+      "startMs": 16708,
+      "endMs": 35034,
+      "words": [
+        {
+          "text": "On",
+          "startMs": 16708,
+          "endMs": 16892,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 16906,
+          "endMs": 16998,
+          "role": "narrator"
+        },
+        {
+          "text": "way",
+          "startMs": 17011,
+          "endMs": 17262,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 17275,
+          "endMs": 17433,
+          "role": "narrator"
+        },
+        {
+          "text": "saw",
+          "startMs": 17446,
+          "endMs": 17656,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 17670,
+          "endMs": 17735,
+          "role": "narrator"
+        },
+        {
+          "text": "crowd",
+          "startMs": 17749,
+          "endMs": 18315,
+          "role": "narrator"
+        },
+        {
+          "text": "People",
+          "startMs": 19227,
+          "endMs": 19648,
+          "role": "narrator"
+        },
+        {
+          "text": "were",
+          "startMs": 19661,
+          "endMs": 19794,
+          "role": "narrator"
+        },
+        {
+          "text": "packed",
+          "startMs": 19807,
+          "endMs": 20188,
+          "role": "narrator"
+        },
+        {
+          "text": "around",
+          "startMs": 20202,
+          "endMs": 20517,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 20531,
+          "endMs": 20597,
+          "role": "narrator"
+        },
+        {
+          "text": "stall",
+          "startMs": 20611,
+          "endMs": 21071,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 21347,
+          "endMs": 21439,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 21454,
+          "endMs": 21519,
+          "role": "narrator"
+        },
+        {
+          "text": "crier",
+          "startMs": 21533,
+          "endMs": 21940,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 21954,
+          "endMs": 22125,
+          "role": "narrator"
+        },
+        {
+          "text": "calling",
+          "startMs": 22138,
+          "endMs": 22547,
+          "role": "narrator"
+        },
+        {
+          "text": "out",
+          "startMs": 22560,
+          "endMs": 22770,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 22784,
+          "endMs": 22889,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 22902,
+          "endMs": 22968,
+          "role": "narrator"
+        },
+        {
+          "text": "loud",
+          "startMs": 22981,
+          "endMs": 23311,
+          "role": "narrator"
+        },
+        {
+          "text": "voice",
+          "startMs": 23324,
+          "endMs": 23863,
+          "role": "narrator"
+        },
+        {
+          "text": "Khalifah",
+          "startMs": 24786,
+          "endMs": 25352,
+          "role": "narrator"
+        },
+        {
+          "text": "pushed",
+          "startMs": 25366,
+          "endMs": 25734,
+          "role": "narrator"
+        },
+        {
+          "text": "through",
+          "startMs": 25747,
+          "endMs": 26156,
+          "role": "narrator"
+        },
+        {
+          "text": "because",
+          "startMs": 26393,
+          "endMs": 26682,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 26695,
+          "endMs": 26762,
+          "role": "narrator"
+        },
+        {
+          "text": "crowd",
+          "startMs": 26775,
+          "endMs": 27196,
+          "role": "narrator"
+        },
+        {
+          "text": "always",
+          "startMs": 27210,
+          "endMs": 27591,
+          "role": "narrator"
+        },
+        {
+          "text": "made",
+          "startMs": 27604,
+          "endMs": 27855,
+          "role": "narrator"
+        },
+        {
+          "text": "him",
+          "startMs": 27869,
+          "endMs": 28026,
+          "role": "narrator"
+        },
+        {
+          "text": "curious",
+          "startMs": 28040,
+          "endMs": 28791,
+          "role": "narrator"
+        },
+        {
+          "text": "In",
+          "startMs": 29699,
+          "endMs": 29844,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 29857,
+          "endMs": 29963,
+          "role": "narrator"
+        },
+        {
+          "text": "middle",
+          "startMs": 29976,
+          "endMs": 30332,
+          "role": "narrator"
+        },
+        {
+          "text": "stood",
+          "startMs": 30345,
+          "endMs": 30621,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 30635,
+          "endMs": 30700,
+          "role": "narrator"
+        },
+        {
+          "text": "large",
+          "startMs": 30714,
+          "endMs": 31108,
+          "role": "narrator"
+        },
+        {
+          "text": "wooden",
+          "startMs": 31122,
+          "endMs": 31438,
+          "role": "narrator"
+        },
+        {
+          "text": "chest",
+          "startMs": 31451,
+          "endMs": 31991,
+          "role": "narrator"
+        },
+        {
+          "text": "An",
+          "startMs": 32901,
+          "endMs": 33059,
+          "role": "narrator"
+        },
+        {
+          "text": "old",
+          "startMs": 33072,
+          "endMs": 33348,
+          "role": "narrator"
+        },
+        {
+          "text": "man",
+          "startMs": 33361,
+          "endMs": 33651,
+          "role": "narrator"
+        },
+        {
+          "text": "beside",
+          "startMs": 33664,
+          "endMs": 34112,
+          "role": "narrator"
+        },
+        {
+          "text": "it",
+          "startMs": 34126,
+          "endMs": 34204,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 34218,
+          "endMs": 34362,
+          "role": "narrator"
+        },
+        {
+          "text": "shouting",
+          "startMs": 34376,
+          "endMs": 35034,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "“Who will buy this chest of unknown contents? Who will try his luck?”",
+      "startChar": 492,
+      "endChar": 559,
+      "startMs": 36074,
+      "endMs": 40766,
+      "words": [
+        {
+          "text": "Who",
+          "startMs": 36074,
+          "endMs": 36233,
+          "role": "oldman686"
+        },
+        {
+          "text": "will",
+          "startMs": 36246,
+          "endMs": 36445,
+          "role": "oldman686"
+        },
+        {
+          "text": "buy",
+          "startMs": 36458,
+          "endMs": 36630,
+          "role": "oldman686"
+        },
+        {
+          "text": "this",
+          "startMs": 36643,
+          "endMs": 36867,
+          "role": "oldman686"
+        },
+        {
+          "text": "chest",
+          "startMs": 36881,
+          "endMs": 37263,
+          "role": "oldman686"
+        },
+        {
+          "text": "of",
+          "startMs": 37277,
+          "endMs": 37369,
+          "role": "oldman686"
+        },
+        {
+          "text": "unknown",
+          "startMs": 37382,
+          "endMs": 37844,
+          "role": "oldman686"
+        },
+        {
+          "text": "contents",
+          "startMs": 37857,
+          "endMs": 38571,
+          "role": "oldman686"
+        },
+        {
+          "text": "Who",
+          "startMs": 39499,
+          "endMs": 39643,
+          "role": "oldman686"
+        },
+        {
+          "text": "will",
+          "startMs": 39657,
+          "endMs": 39842,
+          "role": "oldman686"
+        },
+        {
+          "text": "try",
+          "startMs": 39855,
+          "endMs": 40119,
+          "role": "oldman686"
+        },
+        {
+          "text": "his",
+          "startMs": 40132,
+          "endMs": 40357,
+          "role": "oldman686"
+        },
+        {
+          "text": "luck",
+          "startMs": 40370,
+          "endMs": 40766,
+          "role": "oldman686"
+        }
+      ]
+    },
+    {
+      "text": "Merchants bid. One offered twenty dinars. Another offered fifty. The price climbed until it reached a hundred. Khalifah, who had never bid for anything grander than a loaf, heard himself say, “Mine for a hundred dinars and one dinar.”",
+      "startChar": 560,
+      "endChar": 792,
+      "startMs": 41784,
+      "endMs": 60705,
+      "words": [
+        {
+          "text": "Merchants",
+          "startMs": 41784,
+          "endMs": 42417,
+          "role": "narrator"
+        },
+        {
+          "text": "bid",
+          "startMs": 42430,
+          "endMs": 42826,
+          "role": "narrator"
+        },
+        {
+          "text": "One",
+          "startMs": 43737,
+          "endMs": 44066,
+          "role": "narrator"
+        },
+        {
+          "text": "offered",
+          "startMs": 44079,
+          "endMs": 44422,
+          "role": "narrator"
+        },
+        {
+          "text": "twenty",
+          "startMs": 44436,
+          "endMs": 44843,
+          "role": "narrator"
+        },
+        {
+          "text": "dinars",
+          "startMs": 44857,
+          "endMs": 45647,
+          "role": "narrator"
+        },
+        {
+          "text": "Another",
+          "startMs": 46556,
+          "endMs": 46978,
+          "role": "narrator"
+        },
+        {
+          "text": "offered",
+          "startMs": 46991,
+          "endMs": 47334,
+          "role": "narrator"
+        },
+        {
+          "text": "fifty",
+          "startMs": 47347,
+          "endMs": 47874,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 48783,
+          "endMs": 48915,
+          "role": "narrator"
+        },
+        {
+          "text": "price",
+          "startMs": 48928,
+          "endMs": 49310,
+          "role": "narrator"
+        },
+        {
+          "text": "climbed",
+          "startMs": 49323,
+          "endMs": 49732,
+          "role": "narrator"
+        },
+        {
+          "text": "until",
+          "startMs": 49745,
+          "endMs": 50087,
+          "role": "narrator"
+        },
+        {
+          "text": "it",
+          "startMs": 50100,
+          "endMs": 50219,
+          "role": "narrator"
+        },
+        {
+          "text": "reached",
+          "startMs": 50232,
+          "endMs": 50575,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 50588,
+          "endMs": 50628,
+          "role": "narrator"
+        },
+        {
+          "text": "hundred",
+          "startMs": 50641,
+          "endMs": 51221,
+          "role": "narrator"
+        },
+        {
+          "text": "Khalifah",
+          "startMs": 52130,
+          "endMs": 52762,
+          "role": "narrator"
+        },
+        {
+          "text": "who",
+          "startMs": 52999,
+          "endMs": 53118,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 53131,
+          "endMs": 53302,
+          "role": "narrator"
+        },
+        {
+          "text": "never",
+          "startMs": 53316,
+          "endMs": 53684,
+          "role": "narrator"
+        },
+        {
+          "text": "bid",
+          "startMs": 53698,
+          "endMs": 53961,
+          "role": "narrator"
+        },
+        {
+          "text": "for",
+          "startMs": 53974,
+          "endMs": 54120,
+          "role": "narrator"
+        },
+        {
+          "text": "anything",
+          "startMs": 54133,
+          "endMs": 54580,
+          "role": "narrator"
+        },
+        {
+          "text": "grander",
+          "startMs": 54593,
+          "endMs": 55094,
+          "role": "narrator"
+        },
+        {
+          "text": "than",
+          "startMs": 55107,
+          "endMs": 55278,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 55292,
+          "endMs": 55357,
+          "role": "narrator"
+        },
+        {
+          "text": "loaf",
+          "startMs": 55371,
+          "endMs": 55858,
+          "role": "narrator"
+        },
+        {
+          "text": "heard",
+          "startMs": 56082,
+          "endMs": 56293,
+          "role": "narrator"
+        },
+        {
+          "text": "himself",
+          "startMs": 56306,
+          "endMs": 56780,
+          "role": "narrator"
+        },
+        {
+          "text": "say",
+          "startMs": 56794,
+          "endMs": 57268,
+          "role": "narrator"
+        },
+        {
+          "text": "Mine",
+          "startMs": 58295,
+          "endMs": 58626,
+          "role": "khalifah"
+        },
+        {
+          "text": "for",
+          "startMs": 58639,
+          "endMs": 58785,
+          "role": "khalifah"
+        },
+        {
+          "text": "a",
+          "startMs": 58798,
+          "endMs": 58824,
+          "role": "khalifah"
+        },
+        {
+          "text": "hundred",
+          "startMs": 58838,
+          "endMs": 59222,
+          "role": "khalifah"
+        },
+        {
+          "text": "dinars",
+          "startMs": 59235,
+          "endMs": 59765,
+          "role": "khalifah"
+        },
+        {
+          "text": "and",
+          "startMs": 59778,
+          "endMs": 59897,
+          "role": "khalifah"
+        },
+        {
+          "text": "one",
+          "startMs": 59910,
+          "endMs": 60176,
+          "role": "khalifah"
+        },
+        {
+          "text": "dinar",
+          "startMs": 60189,
+          "endMs": 60705,
+          "role": "khalifah"
+        }
+      ]
+    },
+    {
+      "text": "The merchants laughed. They thought he was joking. The seller did not laugh. He sold the chest to Khalifah, took the gold, and went away. Khalifah stood beside his purchase and wondered what he had done.",
+      "startChar": 793,
+      "endChar": 996,
+      "startMs": 61724,
+      "endMs": 77458,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 61724,
+          "endMs": 61869,
+          "role": "narrator"
+        },
+        {
+          "text": "merchants",
+          "startMs": 61882,
+          "endMs": 62515,
+          "role": "narrator"
+        },
+        {
+          "text": "laughed",
+          "startMs": 62528,
+          "endMs": 63081,
+          "role": "narrator"
+        },
+        {
+          "text": "They",
+          "startMs": 63993,
+          "endMs": 64164,
+          "role": "narrator"
+        },
+        {
+          "text": "thought",
+          "startMs": 64177,
+          "endMs": 64520,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 64533,
+          "endMs": 64639,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 64652,
+          "endMs": 64810,
+          "role": "narrator"
+        },
+        {
+          "text": "joking",
+          "startMs": 64823,
+          "endMs": 65455,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 66378,
+          "endMs": 66522,
+          "role": "narrator"
+        },
+        {
+          "text": "seller",
+          "startMs": 66535,
+          "endMs": 66931,
+          "role": "narrator"
+        },
+        {
+          "text": "did",
+          "startMs": 66944,
+          "endMs": 67142,
+          "role": "narrator"
+        },
+        {
+          "text": "not",
+          "startMs": 67155,
+          "endMs": 67393,
+          "role": "narrator"
+        },
+        {
+          "text": "laugh",
+          "startMs": 67406,
+          "endMs": 67919,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 68828,
+          "endMs": 68987,
+          "role": "narrator"
+        },
+        {
+          "text": "sold",
+          "startMs": 69000,
+          "endMs": 69289,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 69303,
+          "endMs": 69395,
+          "role": "narrator"
+        },
+        {
+          "text": "chest",
+          "startMs": 69408,
+          "endMs": 69751,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 69764,
+          "endMs": 69856,
+          "role": "narrator"
+        },
+        {
+          "text": "Khalifah",
+          "startMs": 69869,
+          "endMs": 70541,
+          "role": "narrator"
+        },
+        {
+          "text": "took",
+          "startMs": 70818,
+          "endMs": 71068,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 71081,
+          "endMs": 71187,
+          "role": "narrator"
+        },
+        {
+          "text": "gold",
+          "startMs": 71200,
+          "endMs": 71661,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 71858,
+          "endMs": 72030,
+          "role": "narrator"
+        },
+        {
+          "text": "went",
+          "startMs": 72043,
+          "endMs": 72346,
+          "role": "narrator"
+        },
+        {
+          "text": "away",
+          "startMs": 72359,
+          "endMs": 72847,
+          "role": "narrator"
+        },
+        {
+          "text": "Khalifah",
+          "startMs": 73769,
+          "endMs": 74388,
+          "role": "narrator"
+        },
+        {
+          "text": "stood",
+          "startMs": 74402,
+          "endMs": 74717,
+          "role": "narrator"
+        },
+        {
+          "text": "beside",
+          "startMs": 74731,
+          "endMs": 75140,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 75153,
+          "endMs": 75311,
+          "role": "narrator"
+        },
+        {
+          "text": "purchase",
+          "startMs": 75324,
+          "endMs": 75917,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 75930,
+          "endMs": 76048,
+          "role": "narrator"
+        },
+        {
+          "text": "wondered",
+          "startMs": 76062,
+          "endMs": 76470,
+          "role": "narrator"
+        },
+        {
+          "text": "what",
+          "startMs": 76484,
+          "endMs": 76694,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 76707,
+          "endMs": 76865,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 76878,
+          "endMs": 77036,
+          "role": "narrator"
+        },
+        {
+          "text": "done",
+          "startMs": 77049,
+          "endMs": 77458,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "The chest was heavy. He tried to carry it on his shoulder and could not. He set it on his head and walked slowly to his lodging. By the time he arrived, his neck ached and his arms shook. He dragged the chest inside. It filled almost the whole room.",
+      "startChar": 997,
+      "endChar": 1246,
+      "startMs": 78474,
+      "endMs": 96985,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 78474,
+          "endMs": 78606,
+          "role": "narrator"
+        },
+        {
+          "text": "chest",
+          "startMs": 78619,
+          "endMs": 79028,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 79041,
+          "endMs": 79199,
+          "role": "narrator"
+        },
+        {
+          "text": "heavy",
+          "startMs": 79212,
+          "endMs": 79672,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 80584,
+          "endMs": 80743,
+          "role": "narrator"
+        },
+        {
+          "text": "tried",
+          "startMs": 80756,
+          "endMs": 81072,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 81085,
+          "endMs": 81177,
+          "role": "narrator"
+        },
+        {
+          "text": "carry",
+          "startMs": 81190,
+          "endMs": 81533,
+          "role": "narrator"
+        },
+        {
+          "text": "it",
+          "startMs": 81547,
+          "endMs": 81691,
+          "role": "narrator"
+        },
+        {
+          "text": "on",
+          "startMs": 81704,
+          "endMs": 81810,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 81823,
+          "endMs": 81981,
+          "role": "narrator"
+        },
+        {
+          "text": "shoulder",
+          "startMs": 81994,
+          "endMs": 82495,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 82508,
+          "endMs": 82666,
+          "role": "narrator"
+        },
+        {
+          "text": "could",
+          "startMs": 82679,
+          "endMs": 82877,
+          "role": "narrator"
+        },
+        {
+          "text": "not",
+          "startMs": 82890,
+          "endMs": 83364,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 84273,
+          "endMs": 84418,
+          "role": "narrator"
+        },
+        {
+          "text": "set",
+          "startMs": 84431,
+          "endMs": 84694,
+          "role": "narrator"
+        },
+        {
+          "text": "it",
+          "startMs": 84707,
+          "endMs": 84826,
+          "role": "narrator"
+        },
+        {
+          "text": "on",
+          "startMs": 84839,
+          "endMs": 84957,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 84971,
+          "endMs": 85130,
+          "role": "narrator"
+        },
+        {
+          "text": "head",
+          "startMs": 85143,
+          "endMs": 85406,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 85419,
+          "endMs": 85537,
+          "role": "narrator"
+        },
+        {
+          "text": "walked",
+          "startMs": 85551,
+          "endMs": 85933,
+          "role": "narrator"
+        },
+        {
+          "text": "slowly",
+          "startMs": 85946,
+          "endMs": 86394,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 86407,
+          "endMs": 86538,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 86552,
+          "endMs": 86709,
+          "role": "narrator"
+        },
+        {
+          "text": "lodging",
+          "startMs": 86723,
+          "endMs": 87263,
+          "role": "narrator"
+        },
+        {
+          "text": "By",
+          "startMs": 88172,
+          "endMs": 88317,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 88330,
+          "endMs": 88448,
+          "role": "narrator"
+        },
+        {
+          "text": "time",
+          "startMs": 88461,
+          "endMs": 88752,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 88765,
+          "endMs": 88897,
+          "role": "narrator"
+        },
+        {
+          "text": "arrived",
+          "startMs": 88910,
+          "endMs": 89436,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 89635,
+          "endMs": 89832,
+          "role": "narrator"
+        },
+        {
+          "text": "neck",
+          "startMs": 89845,
+          "endMs": 90121,
+          "role": "narrator"
+        },
+        {
+          "text": "ached",
+          "startMs": 90135,
+          "endMs": 90464,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 90478,
+          "endMs": 90557,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 90570,
+          "endMs": 90754,
+          "role": "narrator"
+        },
+        {
+          "text": "arms",
+          "startMs": 90767,
+          "endMs": 91070,
+          "role": "narrator"
+        },
+        {
+          "text": "shook",
+          "startMs": 91083,
+          "endMs": 91558,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 92466,
+          "endMs": 92624,
+          "role": "narrator"
+        },
+        {
+          "text": "dragged",
+          "startMs": 92638,
+          "endMs": 93006,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 93019,
+          "endMs": 93112,
+          "role": "narrator"
+        },
+        {
+          "text": "chest",
+          "startMs": 93125,
+          "endMs": 93507,
+          "role": "narrator"
+        },
+        {
+          "text": "inside",
+          "startMs": 93520,
+          "endMs": 94139,
+          "role": "narrator"
+        },
+        {
+          "text": "It",
+          "startMs": 95048,
+          "endMs": 95259,
+          "role": "narrator"
+        },
+        {
+          "text": "filled",
+          "startMs": 95272,
+          "endMs": 95588,
+          "role": "narrator"
+        },
+        {
+          "text": "almost",
+          "startMs": 95601,
+          "endMs": 96076,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 96089,
+          "endMs": 96168,
+          "role": "narrator"
+        },
+        {
+          "text": "whole",
+          "startMs": 96181,
+          "endMs": 96549,
+          "role": "narrator"
+        },
+        {
+          "text": "room",
+          "startMs": 96563,
+          "endMs": 96985,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "“What folly made me buy this?” he said. “I must open it and see.”",
+      "startChar": 1247,
+      "endChar": 1308,
+      "startMs": 98009,
+      "endMs": 103912,
+      "words": [
+        {
+          "text": "What",
+          "startMs": 98009,
+          "endMs": 98222,
+          "role": "khalifah"
+        },
+        {
+          "text": "folly",
+          "startMs": 98235,
+          "endMs": 98526,
+          "role": "khalifah"
+        },
+        {
+          "text": "made",
+          "startMs": 98539,
+          "endMs": 98806,
+          "role": "khalifah"
+        },
+        {
+          "text": "me",
+          "startMs": 98819,
+          "endMs": 98951,
+          "role": "khalifah"
+        },
+        {
+          "text": "buy",
+          "startMs": 98965,
+          "endMs": 99164,
+          "role": "khalifah"
+        },
+        {
+          "text": "this",
+          "startMs": 99177,
+          "endMs": 99588,
+          "role": "khalifah"
+        },
+        {
+          "text": "he",
+          "startMs": 100623,
+          "endMs": 100783,
+          "role": "narrator"
+        },
+        {
+          "text": "said",
+          "startMs": 100796,
+          "endMs": 101222,
+          "role": "narrator"
+        },
+        {
+          "text": "I",
+          "startMs": 102517,
+          "endMs": 102623,
+          "role": "khalifah"
+        },
+        {
+          "text": "must",
+          "startMs": 102637,
+          "endMs": 102916,
+          "role": "khalifah"
+        },
+        {
+          "text": "open",
+          "startMs": 102929,
+          "endMs": 103220,
+          "role": "khalifah"
+        },
+        {
+          "text": "it",
+          "startMs": 103234,
+          "endMs": 103340,
+          "role": "khalifah"
+        },
+        {
+          "text": "and",
+          "startMs": 103354,
+          "endMs": 103459,
+          "role": "khalifah"
+        },
+        {
+          "text": "see",
+          "startMs": 103474,
+          "endMs": 103912,
+          "role": "khalifah"
+        }
+      ]
+    },
+    {
+      "text": "He tried the lock. The lock held. He tried again, and still it held. Evening came. Khalifah was tired. He decided to leave the chest until morning. There was no room to lie on the floor, so he lay down on top of the chest, using it as a bed.",
+      "startChar": 1309,
+      "endChar": 1550,
+      "startMs": 104938,
+      "endMs": 125264,
+      "words": [
+        {
+          "text": "He",
+          "startMs": 104938,
+          "endMs": 105096,
+          "role": "narrator"
+        },
+        {
+          "text": "tried",
+          "startMs": 105109,
+          "endMs": 105505,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 105518,
+          "endMs": 105623,
+          "role": "narrator"
+        },
+        {
+          "text": "lock",
+          "startMs": 105637,
+          "endMs": 106097,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 107009,
+          "endMs": 107166,
+          "role": "narrator"
+        },
+        {
+          "text": "lock",
+          "startMs": 107180,
+          "endMs": 107470,
+          "role": "narrator"
+        },
+        {
+          "text": "held",
+          "startMs": 107483,
+          "endMs": 107983,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 108905,
+          "endMs": 109050,
+          "role": "narrator"
+        },
+        {
+          "text": "tried",
+          "startMs": 109063,
+          "endMs": 109393,
+          "role": "narrator"
+        },
+        {
+          "text": "again",
+          "startMs": 109406,
+          "endMs": 109854,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 110117,
+          "endMs": 110263,
+          "role": "narrator"
+        },
+        {
+          "text": "still",
+          "startMs": 110276,
+          "endMs": 110605,
+          "role": "narrator"
+        },
+        {
+          "text": "it",
+          "startMs": 110618,
+          "endMs": 110723,
+          "role": "narrator"
+        },
+        {
+          "text": "held",
+          "startMs": 110736,
+          "endMs": 111185,
+          "role": "narrator"
+        },
+        {
+          "text": "Evening",
+          "startMs": 112106,
+          "endMs": 112554,
+          "role": "narrator"
+        },
+        {
+          "text": "came",
+          "startMs": 112567,
+          "endMs": 113028,
+          "role": "narrator"
+        },
+        {
+          "text": "Khalifah",
+          "startMs": 113937,
+          "endMs": 114490,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 114503,
+          "endMs": 114701,
+          "role": "narrator"
+        },
+        {
+          "text": "tired",
+          "startMs": 114714,
+          "endMs": 115281,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 116203,
+          "endMs": 116361,
+          "role": "narrator"
+        },
+        {
+          "text": "decided",
+          "startMs": 116374,
+          "endMs": 116966,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 116980,
+          "endMs": 117098,
+          "role": "narrator"
+        },
+        {
+          "text": "leave",
+          "startMs": 117112,
+          "endMs": 117362,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 117375,
+          "endMs": 117467,
+          "role": "narrator"
+        },
+        {
+          "text": "chest",
+          "startMs": 117480,
+          "endMs": 117875,
+          "role": "narrator"
+        },
+        {
+          "text": "until",
+          "startMs": 117888,
+          "endMs": 118244,
+          "role": "narrator"
+        },
+        {
+          "text": "morning",
+          "startMs": 118257,
+          "endMs": 118810,
+          "role": "narrator"
+        },
+        {
+          "text": "There",
+          "startMs": 119719,
+          "endMs": 119850,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 119864,
+          "endMs": 120062,
+          "role": "narrator"
+        },
+        {
+          "text": "no",
+          "startMs": 120075,
+          "endMs": 120325,
+          "role": "narrator"
+        },
+        {
+          "text": "room",
+          "startMs": 120338,
+          "endMs": 120615,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 120628,
+          "endMs": 120773,
+          "role": "narrator"
+        },
+        {
+          "text": "lie",
+          "startMs": 120786,
+          "endMs": 121010,
+          "role": "narrator"
+        },
+        {
+          "text": "on",
+          "startMs": 121024,
+          "endMs": 121155,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 121168,
+          "endMs": 121247,
+          "role": "narrator"
+        },
+        {
+          "text": "floor",
+          "startMs": 121260,
+          "endMs": 121668,
+          "role": "narrator"
+        },
+        {
+          "text": "so",
+          "startMs": 121932,
+          "endMs": 122103,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 122117,
+          "endMs": 122261,
+          "role": "narrator"
+        },
+        {
+          "text": "lay",
+          "startMs": 122275,
+          "endMs": 122472,
+          "role": "narrator"
+        },
+        {
+          "text": "down",
+          "startMs": 122485,
+          "endMs": 122788,
+          "role": "narrator"
+        },
+        {
+          "text": "on",
+          "startMs": 122802,
+          "endMs": 122920,
+          "role": "narrator"
+        },
+        {
+          "text": "top",
+          "startMs": 122933,
+          "endMs": 123170,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 123183,
+          "endMs": 123302,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 123315,
+          "endMs": 123420,
+          "role": "narrator"
+        },
+        {
+          "text": "chest",
+          "startMs": 123433,
+          "endMs": 123921,
+          "role": "narrator"
+        },
+        {
+          "text": "using",
+          "startMs": 124119,
+          "endMs": 124474,
+          "role": "narrator"
+        },
+        {
+          "text": "it",
+          "startMs": 124487,
+          "endMs": 124619,
+          "role": "narrator"
+        },
+        {
+          "text": "as",
+          "startMs": 124632,
+          "endMs": 124737,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 124751,
+          "endMs": 124817,
+          "role": "narrator"
+        },
+        {
+          "text": "bed",
+          "startMs": 124830,
+          "endMs": 125264,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "He had just begun to doze when something stirred under him.",
+      "startChar": 1551,
+      "endChar": 1610,
+      "startMs": 126297,
+      "endMs": 129655,
+      "words": [
+        {
+          "text": "He",
+          "startMs": 126297,
+          "endMs": 126468,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 126481,
+          "endMs": 126653,
+          "role": "narrator"
+        },
+        {
+          "text": "just",
+          "startMs": 126667,
+          "endMs": 126984,
+          "role": "narrator"
+        },
+        {
+          "text": "begun",
+          "startMs": 126998,
+          "endMs": 127328,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 127342,
+          "endMs": 127460,
+          "role": "narrator"
+        },
+        {
+          "text": "doze",
+          "startMs": 127473,
+          "endMs": 127910,
+          "role": "narrator"
+        },
+        {
+          "text": "when",
+          "startMs": 127924,
+          "endMs": 128109,
+          "role": "narrator"
+        },
+        {
+          "text": "something",
+          "startMs": 128122,
+          "endMs": 128571,
+          "role": "narrator"
+        },
+        {
+          "text": "stirred",
+          "startMs": 128584,
+          "endMs": 129007,
+          "role": "narrator"
+        },
+        {
+          "text": "under",
+          "startMs": 129021,
+          "endMs": 129258,
+          "role": "narrator"
+        },
+        {
+          "text": "him",
+          "startMs": 129272,
+          "endMs": 129655,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "Khalifah sat up so fast that he nearly fell off. The chest was still. He listened. Nothing. He lay down again, telling himself that old wood creaks. After a little while the chest stirred a second time, more clearly than before.",
+      "startChar": 1611,
+      "endChar": 1839,
+      "startMs": 130686,
+      "endMs": 149499,
+      "words": [
+        {
+          "text": "Khalifah",
+          "startMs": 130686,
+          "endMs": 131253,
+          "role": "narrator"
+        },
+        {
+          "text": "sat",
+          "startMs": 131266,
+          "endMs": 131595,
+          "role": "narrator"
+        },
+        {
+          "text": "up",
+          "startMs": 131608,
+          "endMs": 131779,
+          "role": "narrator"
+        },
+        {
+          "text": "so",
+          "startMs": 131792,
+          "endMs": 132043,
+          "role": "narrator"
+        },
+        {
+          "text": "fast",
+          "startMs": 132057,
+          "endMs": 132609,
+          "role": "narrator"
+        },
+        {
+          "text": "that",
+          "startMs": 132622,
+          "endMs": 132780,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 132793,
+          "endMs": 132952,
+          "role": "narrator"
+        },
+        {
+          "text": "nearly",
+          "startMs": 132965,
+          "endMs": 133321,
+          "role": "narrator"
+        },
+        {
+          "text": "fell",
+          "startMs": 133334,
+          "endMs": 133610,
+          "role": "narrator"
+        },
+        {
+          "text": "off",
+          "startMs": 133623,
+          "endMs": 134032,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 134944,
+          "endMs": 135075,
+          "role": "narrator"
+        },
+        {
+          "text": "chest",
+          "startMs": 135089,
+          "endMs": 135483,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 135496,
+          "endMs": 135642,
+          "role": "narrator"
+        },
+        {
+          "text": "still",
+          "startMs": 135655,
+          "endMs": 136142,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 137051,
+          "endMs": 137235,
+          "role": "narrator"
+        },
+        {
+          "text": "listened",
+          "startMs": 137248,
+          "endMs": 137868,
+          "role": "narrator"
+        },
+        {
+          "text": "Nothing",
+          "startMs": 138777,
+          "endMs": 139449,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 140345,
+          "endMs": 140516,
+          "role": "narrator"
+        },
+        {
+          "text": "lay",
+          "startMs": 140529,
+          "endMs": 140726,
+          "role": "narrator"
+        },
+        {
+          "text": "down",
+          "startMs": 140739,
+          "endMs": 141003,
+          "role": "narrator"
+        },
+        {
+          "text": "again",
+          "startMs": 141017,
+          "endMs": 141464,
+          "role": "narrator"
+        },
+        {
+          "text": "telling",
+          "startMs": 141714,
+          "endMs": 142070,
+          "role": "narrator"
+        },
+        {
+          "text": "himself",
+          "startMs": 142083,
+          "endMs": 142623,
+          "role": "narrator"
+        },
+        {
+          "text": "that",
+          "startMs": 142636,
+          "endMs": 142834,
+          "role": "narrator"
+        },
+        {
+          "text": "old",
+          "startMs": 142848,
+          "endMs": 143111,
+          "role": "narrator"
+        },
+        {
+          "text": "wood",
+          "startMs": 143124,
+          "endMs": 143282,
+          "role": "narrator"
+        },
+        {
+          "text": "creaks",
+          "startMs": 143295,
+          "endMs": 143901,
+          "role": "narrator"
+        },
+        {
+          "text": "After",
+          "startMs": 144810,
+          "endMs": 145165,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 145178,
+          "endMs": 145244,
+          "role": "narrator"
+        },
+        {
+          "text": "little",
+          "startMs": 145257,
+          "endMs": 145679,
+          "role": "narrator"
+        },
+        {
+          "text": "while",
+          "startMs": 145693,
+          "endMs": 145943,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 145956,
+          "endMs": 146074,
+          "role": "narrator"
+        },
+        {
+          "text": "chest",
+          "startMs": 146087,
+          "endMs": 146483,
+          "role": "narrator"
+        },
+        {
+          "text": "stirred",
+          "startMs": 146496,
+          "endMs": 146812,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 146825,
+          "endMs": 146891,
+          "role": "narrator"
+        },
+        {
+          "text": "second",
+          "startMs": 146904,
+          "endMs": 147366,
+          "role": "narrator"
+        },
+        {
+          "text": "time",
+          "startMs": 147379,
+          "endMs": 147787,
+          "role": "narrator"
+        },
+        {
+          "text": "more",
+          "startMs": 148050,
+          "endMs": 148235,
+          "role": "narrator"
+        },
+        {
+          "text": "clearly",
+          "startMs": 148248,
+          "endMs": 148748,
+          "role": "narrator"
+        },
+        {
+          "text": "than",
+          "startMs": 148761,
+          "endMs": 148946,
+          "role": "narrator"
+        },
+        {
+          "text": "before",
+          "startMs": 148959,
+          "endMs": 149499,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "Khalifah jumped to his feet. His heart beat hard. He looked for a lamp and could not find one. He went to the door and called to the neighbours.",
+      "startChar": 1840,
+      "endChar": 1984,
+      "startMs": 150532,
+      "endMs": 161397,
+      "words": [
+        {
+          "text": "Khalifah",
+          "startMs": 150532,
+          "endMs": 151099,
+          "role": "narrator"
+        },
+        {
+          "text": "jumped",
+          "startMs": 151112,
+          "endMs": 151508,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 151521,
+          "endMs": 151626,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 151639,
+          "endMs": 151838,
+          "role": "narrator"
+        },
+        {
+          "text": "feet",
+          "startMs": 151851,
+          "endMs": 152326,
+          "role": "narrator"
+        },
+        {
+          "text": "His",
+          "startMs": 153237,
+          "endMs": 153449,
+          "role": "narrator"
+        },
+        {
+          "text": "heart",
+          "startMs": 153462,
+          "endMs": 153804,
+          "role": "narrator"
+        },
+        {
+          "text": "beat",
+          "startMs": 153817,
+          "endMs": 154042,
+          "role": "narrator"
+        },
+        {
+          "text": "hard",
+          "startMs": 154055,
+          "endMs": 154556,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 155465,
+          "endMs": 155624,
+          "role": "narrator"
+        },
+        {
+          "text": "looked",
+          "startMs": 155637,
+          "endMs": 155940,
+          "role": "narrator"
+        },
+        {
+          "text": "for",
+          "startMs": 155953,
+          "endMs": 156084,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 156097,
+          "endMs": 156164,
+          "role": "narrator"
+        },
+        {
+          "text": "lamp",
+          "startMs": 156177,
+          "endMs": 156559,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 156572,
+          "endMs": 156718,
+          "role": "narrator"
+        },
+        {
+          "text": "could",
+          "startMs": 156731,
+          "endMs": 156941,
+          "role": "narrator"
+        },
+        {
+          "text": "not",
+          "startMs": 156955,
+          "endMs": 157258,
+          "role": "narrator"
+        },
+        {
+          "text": "find",
+          "startMs": 157271,
+          "endMs": 157653,
+          "role": "narrator"
+        },
+        {
+          "text": "one",
+          "startMs": 157666,
+          "endMs": 158115,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 159024,
+          "endMs": 159182,
+          "role": "narrator"
+        },
+        {
+          "text": "went",
+          "startMs": 159196,
+          "endMs": 159420,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 159433,
+          "endMs": 159525,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 159539,
+          "endMs": 159670,
+          "role": "narrator"
+        },
+        {
+          "text": "door",
+          "startMs": 159683,
+          "endMs": 159974,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 159987,
+          "endMs": 160119,
+          "role": "narrator"
+        },
+        {
+          "text": "called",
+          "startMs": 160132,
+          "endMs": 160475,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 160488,
+          "endMs": 160593,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 160606,
+          "endMs": 160725,
+          "role": "narrator"
+        },
+        {
+          "text": "neighbours",
+          "startMs": 160738,
+          "endMs": 161397,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "“Bring me a light! Something is moving in my room!”",
+      "startChar": 1985,
+      "endChar": 2034,
+      "startMs": 162410,
+      "endMs": 166286,
+      "words": [
+        {
+          "text": "Bring",
+          "startMs": 162410,
+          "endMs": 162662,
+          "role": "khalifah"
+        },
+        {
+          "text": "me",
+          "startMs": 162675,
+          "endMs": 162807,
+          "role": "khalifah"
+        },
+        {
+          "text": "a",
+          "startMs": 162820,
+          "endMs": 162874,
+          "role": "khalifah"
+        },
+        {
+          "text": "light",
+          "startMs": 162887,
+          "endMs": 163389,
+          "role": "khalifah"
+        },
+        {
+          "text": "Something",
+          "startMs": 164317,
+          "endMs": 164819,
+          "role": "khalifah"
+        },
+        {
+          "text": "is",
+          "startMs": 164832,
+          "endMs": 164977,
+          "role": "khalifah"
+        },
+        {
+          "text": "moving",
+          "startMs": 164991,
+          "endMs": 165414,
+          "role": "khalifah"
+        },
+        {
+          "text": "in",
+          "startMs": 165427,
+          "endMs": 165532,
+          "role": "khalifah"
+        },
+        {
+          "text": "my",
+          "startMs": 165546,
+          "endMs": 165730,
+          "role": "khalifah"
+        },
+        {
+          "text": "room",
+          "startMs": 165744,
+          "endMs": 166286,
+          "role": "khalifah"
+        }
+      ]
+    },
+    {
+      "text": "The neighbours were sleepy, but they laughed and gave him a lamp. Khalifah carried it back. The chest sat in the middle of the floor, quiet as a stone. He set the lamp down, found a heavy rock, and struck the lock until it broke. Then he lifted the lid.",
+      "startChar": 2035,
+      "endChar": 2288,
+      "startMs": 167304,
+      "endMs": 185920,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 167304,
+          "endMs": 167449,
+          "role": "narrator"
+        },
+        {
+          "text": "neighbours",
+          "startMs": 167462,
+          "endMs": 167910,
+          "role": "narrator"
+        },
+        {
+          "text": "were",
+          "startMs": 167924,
+          "endMs": 168029,
+          "role": "narrator"
+        },
+        {
+          "text": "sleepy",
+          "startMs": 168042,
+          "endMs": 168635,
+          "role": "narrator"
+        },
+        {
+          "text": "but",
+          "startMs": 168898,
+          "endMs": 169043,
+          "role": "narrator"
+        },
+        {
+          "text": "they",
+          "startMs": 169056,
+          "endMs": 169188,
+          "role": "narrator"
+        },
+        {
+          "text": "laughed",
+          "startMs": 169201,
+          "endMs": 169662,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 169676,
+          "endMs": 169794,
+          "role": "narrator"
+        },
+        {
+          "text": "gave",
+          "startMs": 169807,
+          "endMs": 170083,
+          "role": "narrator"
+        },
+        {
+          "text": "him",
+          "startMs": 170097,
+          "endMs": 170215,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 170228,
+          "endMs": 170294,
+          "role": "narrator"
+        },
+        {
+          "text": "lamp",
+          "startMs": 170307,
+          "endMs": 170808,
+          "role": "narrator"
+        },
+        {
+          "text": "Khalifah",
+          "startMs": 171720,
+          "endMs": 172247,
+          "role": "narrator"
+        },
+        {
+          "text": "carried",
+          "startMs": 172260,
+          "endMs": 172668,
+          "role": "narrator"
+        },
+        {
+          "text": "it",
+          "startMs": 172681,
+          "endMs": 172813,
+          "role": "narrator"
+        },
+        {
+          "text": "back",
+          "startMs": 172826,
+          "endMs": 173301,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 174223,
+          "endMs": 174381,
+          "role": "narrator"
+        },
+        {
+          "text": "chest",
+          "startMs": 174394,
+          "endMs": 174842,
+          "role": "narrator"
+        },
+        {
+          "text": "sat",
+          "startMs": 174855,
+          "endMs": 175105,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 175118,
+          "endMs": 175211,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 175224,
+          "endMs": 175316,
+          "role": "narrator"
+        },
+        {
+          "text": "middle",
+          "startMs": 175329,
+          "endMs": 175618,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 175632,
+          "endMs": 175725,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 175738,
+          "endMs": 175830,
+          "role": "narrator"
+        },
+        {
+          "text": "floor",
+          "startMs": 175843,
+          "endMs": 176238,
+          "role": "narrator"
+        },
+        {
+          "text": "quiet",
+          "startMs": 176514,
+          "endMs": 176976,
+          "role": "narrator"
+        },
+        {
+          "text": "as",
+          "startMs": 176989,
+          "endMs": 177094,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 177107,
+          "endMs": 177173,
+          "role": "narrator"
+        },
+        {
+          "text": "stone",
+          "startMs": 177186,
+          "endMs": 177740,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 178662,
+          "endMs": 178807,
+          "role": "narrator"
+        },
+        {
+          "text": "set",
+          "startMs": 178820,
+          "endMs": 179096,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 179109,
+          "endMs": 179215,
+          "role": "narrator"
+        },
+        {
+          "text": "lamp",
+          "startMs": 179228,
+          "endMs": 179571,
+          "role": "narrator"
+        },
+        {
+          "text": "down",
+          "startMs": 179584,
+          "endMs": 180031,
+          "role": "narrator"
+        },
+        {
+          "text": "found",
+          "startMs": 180230,
+          "endMs": 180585,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 180598,
+          "endMs": 180638,
+          "role": "narrator"
+        },
+        {
+          "text": "heavy",
+          "startMs": 180651,
+          "endMs": 180993,
+          "role": "narrator"
+        },
+        {
+          "text": "rock",
+          "startMs": 181006,
+          "endMs": 181415,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 181678,
+          "endMs": 181810,
+          "role": "narrator"
+        },
+        {
+          "text": "struck",
+          "startMs": 181823,
+          "endMs": 182205,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 182219,
+          "endMs": 182337,
+          "role": "narrator"
+        },
+        {
+          "text": "lock",
+          "startMs": 182350,
+          "endMs": 182653,
+          "role": "narrator"
+        },
+        {
+          "text": "until",
+          "startMs": 182666,
+          "endMs": 182996,
+          "role": "narrator"
+        },
+        {
+          "text": "it",
+          "startMs": 183009,
+          "endMs": 183127,
+          "role": "narrator"
+        },
+        {
+          "text": "broke",
+          "startMs": 183141,
+          "endMs": 183614,
+          "role": "narrator"
+        },
+        {
+          "text": "Then",
+          "startMs": 184536,
+          "endMs": 184748,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 184761,
+          "endMs": 184906,
+          "role": "narrator"
+        },
+        {
+          "text": "lifted",
+          "startMs": 184919,
+          "endMs": 185379,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 185393,
+          "endMs": 185499,
+          "role": "narrator"
+        },
+        {
+          "text": "lid",
+          "startMs": 185512,
+          "endMs": 185920,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "Inside lay a girl.",
+      "startChar": 2289,
+      "endChar": 2307,
+      "startMs": 186935,
+      "endMs": 188369,
+      "words": [
+        {
+          "text": "Inside",
+          "startMs": 186935,
+          "endMs": 187532,
+          "role": "narrator"
+        },
+        {
+          "text": "lay",
+          "startMs": 187545,
+          "endMs": 187771,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 187784,
+          "endMs": 187851,
+          "role": "narrator"
+        },
+        {
+          "text": "girl",
+          "startMs": 187864,
+          "endMs": 188369,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "She was dressed in fine clothes, and she was asleep. Her face was calm. One hand rested near her cheek. She looked as if she had lain down for a nap and forgotten to wake. Khalifah held the lamp higher. The girl breathed. She was alive.",
+      "startChar": 2308,
+      "endChar": 2544,
+      "startMs": 189404,
+      "endMs": 208849,
+      "words": [
+        {
+          "text": "She",
+          "startMs": 189404,
+          "endMs": 189615,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 189628,
+          "endMs": 189800,
+          "role": "narrator"
+        },
+        {
+          "text": "dressed",
+          "startMs": 189813,
+          "endMs": 190208,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 190221,
+          "endMs": 190352,
+          "role": "narrator"
+        },
+        {
+          "text": "fine",
+          "startMs": 190366,
+          "endMs": 190722,
+          "role": "narrator"
+        },
+        {
+          "text": "clothes",
+          "startMs": 190735,
+          "endMs": 191327,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 191551,
+          "endMs": 191670,
+          "role": "narrator"
+        },
+        {
+          "text": "she",
+          "startMs": 191683,
+          "endMs": 191828,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 191841,
+          "endMs": 191999,
+          "role": "narrator"
+        },
+        {
+          "text": "asleep",
+          "startMs": 192012,
+          "endMs": 192539,
+          "role": "narrator"
+        },
+        {
+          "text": "Her",
+          "startMs": 193450,
+          "endMs": 193635,
+          "role": "narrator"
+        },
+        {
+          "text": "face",
+          "startMs": 193649,
+          "endMs": 193991,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 194004,
+          "endMs": 194175,
+          "role": "narrator"
+        },
+        {
+          "text": "calm",
+          "startMs": 194188,
+          "endMs": 194702,
+          "role": "narrator"
+        },
+        {
+          "text": "One",
+          "startMs": 195611,
+          "endMs": 195901,
+          "role": "narrator"
+        },
+        {
+          "text": "hand",
+          "startMs": 195914,
+          "endMs": 196243,
+          "role": "narrator"
+        },
+        {
+          "text": "rested",
+          "startMs": 196256,
+          "endMs": 196717,
+          "role": "narrator"
+        },
+        {
+          "text": "near",
+          "startMs": 196731,
+          "endMs": 196941,
+          "role": "narrator"
+        },
+        {
+          "text": "her",
+          "startMs": 196954,
+          "endMs": 197099,
+          "role": "narrator"
+        },
+        {
+          "text": "cheek",
+          "startMs": 197112,
+          "endMs": 197653,
+          "role": "narrator"
+        },
+        {
+          "text": "She",
+          "startMs": 198562,
+          "endMs": 198785,
+          "role": "narrator"
+        },
+        {
+          "text": "looked",
+          "startMs": 198798,
+          "endMs": 199076,
+          "role": "narrator"
+        },
+        {
+          "text": "as",
+          "startMs": 199089,
+          "endMs": 199181,
+          "role": "narrator"
+        },
+        {
+          "text": "if",
+          "startMs": 199194,
+          "endMs": 199312,
+          "role": "narrator"
+        },
+        {
+          "text": "she",
+          "startMs": 199326,
+          "endMs": 199484,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 199497,
+          "endMs": 199628,
+          "role": "narrator"
+        },
+        {
+          "text": "lain",
+          "startMs": 199641,
+          "endMs": 199931,
+          "role": "narrator"
+        },
+        {
+          "text": "down",
+          "startMs": 199944,
+          "endMs": 200261,
+          "role": "narrator"
+        },
+        {
+          "text": "for",
+          "startMs": 200274,
+          "endMs": 200419,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 200432,
+          "endMs": 200511,
+          "role": "narrator"
+        },
+        {
+          "text": "nap",
+          "startMs": 200524,
+          "endMs": 200840,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 200853,
+          "endMs": 200946,
+          "role": "narrator"
+        },
+        {
+          "text": "forgotten",
+          "startMs": 200959,
+          "endMs": 201459,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 201472,
+          "endMs": 201604,
+          "role": "narrator"
+        },
+        {
+          "text": "wake",
+          "startMs": 201617,
+          "endMs": 202158,
+          "role": "narrator"
+        },
+        {
+          "text": "Khalifah",
+          "startMs": 203067,
+          "endMs": 203645,
+          "role": "narrator"
+        },
+        {
+          "text": "held",
+          "startMs": 203659,
+          "endMs": 204002,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 204015,
+          "endMs": 204107,
+          "role": "narrator"
+        },
+        {
+          "text": "lamp",
+          "startMs": 204120,
+          "endMs": 204436,
+          "role": "narrator"
+        },
+        {
+          "text": "higher",
+          "startMs": 204449,
+          "endMs": 204976,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 205885,
+          "endMs": 206030,
+          "role": "narrator"
+        },
+        {
+          "text": "girl",
+          "startMs": 206043,
+          "endMs": 206398,
+          "role": "narrator"
+        },
+        {
+          "text": "breathed",
+          "startMs": 206412,
+          "endMs": 206952,
+          "role": "narrator"
+        },
+        {
+          "text": "She",
+          "startMs": 207861,
+          "endMs": 208058,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 208072,
+          "endMs": 208243,
+          "role": "narrator"
+        },
+        {
+          "text": "alive",
+          "startMs": 208256,
+          "endMs": 208849,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "He did not shout. He did not shake her roughly. He set the lamp on a shelf and waited, because a sleeping person should be allowed to wake in peace.",
+      "startChar": 2545,
+      "endChar": 2693,
+      "startMs": 209874,
+      "endMs": 220186,
+      "words": [
+        {
+          "text": "He",
+          "startMs": 209874,
+          "endMs": 210046,
+          "role": "narrator"
+        },
+        {
+          "text": "did",
+          "startMs": 210059,
+          "endMs": 210270,
+          "role": "narrator"
+        },
+        {
+          "text": "not",
+          "startMs": 210283,
+          "endMs": 210520,
+          "role": "narrator"
+        },
+        {
+          "text": "shout",
+          "startMs": 210533,
+          "endMs": 211101,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 212026,
+          "endMs": 212171,
+          "role": "narrator"
+        },
+        {
+          "text": "did",
+          "startMs": 212184,
+          "endMs": 212369,
+          "role": "narrator"
+        },
+        {
+          "text": "not",
+          "startMs": 212382,
+          "endMs": 212620,
+          "role": "narrator"
+        },
+        {
+          "text": "shake",
+          "startMs": 212633,
+          "endMs": 212975,
+          "role": "narrator"
+        },
+        {
+          "text": "her",
+          "startMs": 212988,
+          "endMs": 213106,
+          "role": "narrator"
+        },
+        {
+          "text": "roughly",
+          "startMs": 213121,
+          "endMs": 213661,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 214570,
+          "endMs": 214716,
+          "role": "narrator"
+        },
+        {
+          "text": "set",
+          "startMs": 214729,
+          "endMs": 214979,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 214992,
+          "endMs": 215097,
+          "role": "narrator"
+        },
+        {
+          "text": "lamp",
+          "startMs": 215110,
+          "endMs": 215454,
+          "role": "narrator"
+        },
+        {
+          "text": "on",
+          "startMs": 215467,
+          "endMs": 215572,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 215585,
+          "endMs": 215638,
+          "role": "narrator"
+        },
+        {
+          "text": "shelf",
+          "startMs": 215651,
+          "endMs": 216033,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 216047,
+          "endMs": 216152,
+          "role": "narrator"
+        },
+        {
+          "text": "waited",
+          "startMs": 216165,
+          "endMs": 216719,
+          "role": "narrator"
+        },
+        {
+          "text": "because",
+          "startMs": 216970,
+          "endMs": 217247,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 217260,
+          "endMs": 217326,
+          "role": "narrator"
+        },
+        {
+          "text": "sleeping",
+          "startMs": 217339,
+          "endMs": 217814,
+          "role": "narrator"
+        },
+        {
+          "text": "person",
+          "startMs": 217827,
+          "endMs": 218288,
+          "role": "narrator"
+        },
+        {
+          "text": "should",
+          "startMs": 218302,
+          "endMs": 218538,
+          "role": "narrator"
+        },
+        {
+          "text": "be",
+          "startMs": 218552,
+          "endMs": 218670,
+          "role": "narrator"
+        },
+        {
+          "text": "allowed",
+          "startMs": 218683,
+          "endMs": 219040,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 219053,
+          "endMs": 219184,
+          "role": "narrator"
+        },
+        {
+          "text": "wake",
+          "startMs": 219197,
+          "endMs": 219475,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 219488,
+          "endMs": 219619,
+          "role": "narrator"
+        },
+        {
+          "text": "peace",
+          "startMs": 219633,
+          "endMs": 220186,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "After a moment the girl stirred. She opened her eyes, blinked at the lamplight, and sat up slowly, cramped from the narrow chest. She looked at the wooden walls around her, then at Khalifah, then at the little room.",
+      "startChar": 2694,
+      "endChar": 2909,
+      "startMs": 221200,
+      "endMs": 236026,
+      "words": [
+        {
+          "text": "After",
+          "startMs": 221200,
+          "endMs": 221570,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 221583,
+          "endMs": 221662,
+          "role": "narrator"
+        },
+        {
+          "text": "moment",
+          "startMs": 221675,
+          "endMs": 222175,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 222189,
+          "endMs": 222307,
+          "role": "narrator"
+        },
+        {
+          "text": "girl",
+          "startMs": 222321,
+          "endMs": 222649,
+          "role": "narrator"
+        },
+        {
+          "text": "stirred",
+          "startMs": 222663,
+          "endMs": 223216,
+          "role": "narrator"
+        },
+        {
+          "text": "She",
+          "startMs": 224128,
+          "endMs": 224405,
+          "role": "narrator"
+        },
+        {
+          "text": "opened",
+          "startMs": 224418,
+          "endMs": 224787,
+          "role": "narrator"
+        },
+        {
+          "text": "her",
+          "startMs": 224800,
+          "endMs": 224971,
+          "role": "narrator"
+        },
+        {
+          "text": "eyes",
+          "startMs": 224984,
+          "endMs": 225432,
+          "role": "narrator"
+        },
+        {
+          "text": "blinked",
+          "startMs": 225604,
+          "endMs": 225960,
+          "role": "narrator"
+        },
+        {
+          "text": "at",
+          "startMs": 225973,
+          "endMs": 226052,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 226065,
+          "endMs": 226157,
+          "role": "narrator"
+        },
+        {
+          "text": "lamplight",
+          "startMs": 226170,
+          "endMs": 226855,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 227079,
+          "endMs": 227225,
+          "role": "narrator"
+        },
+        {
+          "text": "sat",
+          "startMs": 227238,
+          "endMs": 227541,
+          "role": "narrator"
+        },
+        {
+          "text": "up",
+          "startMs": 227554,
+          "endMs": 227699,
+          "role": "narrator"
+        },
+        {
+          "text": "slowly",
+          "startMs": 227712,
+          "endMs": 228239,
+          "role": "narrator"
+        },
+        {
+          "text": "cramped",
+          "startMs": 228502,
+          "endMs": 228937,
+          "role": "narrator"
+        },
+        {
+          "text": "from",
+          "startMs": 228951,
+          "endMs": 229135,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 229148,
+          "endMs": 229253,
+          "role": "narrator"
+        },
+        {
+          "text": "narrow",
+          "startMs": 229266,
+          "endMs": 229662,
+          "role": "narrator"
+        },
+        {
+          "text": "chest",
+          "startMs": 229675,
+          "endMs": 230229,
+          "role": "narrator"
+        },
+        {
+          "text": "She",
+          "startMs": 231138,
+          "endMs": 231361,
+          "role": "narrator"
+        },
+        {
+          "text": "looked",
+          "startMs": 231375,
+          "endMs": 231639,
+          "role": "narrator"
+        },
+        {
+          "text": "at",
+          "startMs": 231652,
+          "endMs": 231731,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 231744,
+          "endMs": 231836,
+          "role": "narrator"
+        },
+        {
+          "text": "wooden",
+          "startMs": 231849,
+          "endMs": 232205,
+          "role": "narrator"
+        },
+        {
+          "text": "walls",
+          "startMs": 232218,
+          "endMs": 232508,
+          "role": "narrator"
+        },
+        {
+          "text": "around",
+          "startMs": 232521,
+          "endMs": 232877,
+          "role": "narrator"
+        },
+        {
+          "text": "her",
+          "startMs": 232890,
+          "endMs": 233167,
+          "role": "narrator"
+        },
+        {
+          "text": "then",
+          "startMs": 233430,
+          "endMs": 233654,
+          "role": "narrator"
+        },
+        {
+          "text": "at",
+          "startMs": 233667,
+          "endMs": 233800,
+          "role": "narrator"
+        },
+        {
+          "text": "Khalifah",
+          "startMs": 233813,
+          "endMs": 234459,
+          "role": "narrator"
+        },
+        {
+          "text": "then",
+          "startMs": 234761,
+          "endMs": 234972,
+          "role": "narrator"
+        },
+        {
+          "text": "at",
+          "startMs": 234985,
+          "endMs": 235157,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 235170,
+          "endMs": 235262,
+          "role": "narrator"
+        },
+        {
+          "text": "little",
+          "startMs": 235275,
+          "endMs": 235657,
+          "role": "narrator"
+        },
+        {
+          "text": "room",
+          "startMs": 235670,
+          "endMs": 236026,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "“Where am I?” she asked.",
+      "startChar": 2910,
+      "endChar": 2932,
+      "startMs": 237039,
+      "endMs": 239759,
+      "words": [
+        {
+          "text": "Where",
+          "startMs": 237039,
+          "endMs": 237253,
+          "role": "girl686"
+        },
+        {
+          "text": "am",
+          "startMs": 237266,
+          "endMs": 237439,
+          "role": "girl686"
+        },
+        {
+          "text": "I",
+          "startMs": 237452,
+          "endMs": 237731,
+          "role": "girl686"
+        },
+        {
+          "text": "she",
+          "startMs": 238933,
+          "endMs": 239160,
+          "role": "narrator"
+        },
+        {
+          "text": "asked",
+          "startMs": 239173,
+          "endMs": 239759,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "“You are in my lodging,” said Khalifah. “I bought this chest today. I could not open it. In the night it moved, and I thought some strange creature was inside. Then I broke the lock, and I found you asleep.”",
+      "startChar": 2933,
+      "endChar": 3136,
+      "startMs": 240827,
+      "endMs": 256702,
+      "words": [
+        {
+          "text": "You",
+          "startMs": 240827,
+          "endMs": 241040,
+          "role": "khalifah"
+        },
+        {
+          "text": "are",
+          "startMs": 241053,
+          "endMs": 241172,
+          "role": "khalifah"
+        },
+        {
+          "text": "in",
+          "startMs": 241186,
+          "endMs": 241306,
+          "role": "khalifah"
+        },
+        {
+          "text": "my",
+          "startMs": 241319,
+          "endMs": 241491,
+          "role": "khalifah"
+        },
+        {
+          "text": "lodging",
+          "startMs": 241505,
+          "endMs": 242050,
+          "role": "khalifah"
+        },
+        {
+          "text": "said",
+          "startMs": 243081,
+          "endMs": 243400,
+          "role": "narrator"
+        },
+        {
+          "text": "Khalifah",
+          "startMs": 243414,
+          "endMs": 244132,
+          "role": "narrator"
+        },
+        {
+          "text": "I",
+          "startMs": 245166,
+          "endMs": 245298,
+          "role": "khalifah"
+        },
+        {
+          "text": "bought",
+          "startMs": 245311,
+          "endMs": 245575,
+          "role": "khalifah"
+        },
+        {
+          "text": "this",
+          "startMs": 245588,
+          "endMs": 245772,
+          "role": "khalifah"
+        },
+        {
+          "text": "chest",
+          "startMs": 245786,
+          "endMs": 246089,
+          "role": "khalifah"
+        },
+        {
+          "text": "today",
+          "startMs": 246102,
+          "endMs": 246616,
+          "role": "khalifah"
+        },
+        {
+          "text": "I",
+          "startMs": 247528,
+          "endMs": 247647,
+          "role": "khalifah"
+        },
+        {
+          "text": "could",
+          "startMs": 247661,
+          "endMs": 247832,
+          "role": "khalifah"
+        },
+        {
+          "text": "not",
+          "startMs": 247845,
+          "endMs": 248042,
+          "role": "khalifah"
+        },
+        {
+          "text": "open",
+          "startMs": 248055,
+          "endMs": 248372,
+          "role": "khalifah"
+        },
+        {
+          "text": "it",
+          "startMs": 248385,
+          "endMs": 248635,
+          "role": "khalifah"
+        },
+        {
+          "text": "In",
+          "startMs": 249558,
+          "endMs": 249716,
+          "role": "khalifah"
+        },
+        {
+          "text": "the",
+          "startMs": 249729,
+          "endMs": 249822,
+          "role": "khalifah"
+        },
+        {
+          "text": "night",
+          "startMs": 249835,
+          "endMs": 250086,
+          "role": "khalifah"
+        },
+        {
+          "text": "it",
+          "startMs": 250099,
+          "endMs": 250204,
+          "role": "khalifah"
+        },
+        {
+          "text": "moved",
+          "startMs": 250217,
+          "endMs": 250652,
+          "role": "khalifah"
+        },
+        {
+          "text": "and",
+          "startMs": 250876,
+          "endMs": 250968,
+          "role": "khalifah"
+        },
+        {
+          "text": "I",
+          "startMs": 250981,
+          "endMs": 251101,
+          "role": "khalifah"
+        },
+        {
+          "text": "thought",
+          "startMs": 251114,
+          "endMs": 251430,
+          "role": "khalifah"
+        },
+        {
+          "text": "some",
+          "startMs": 251443,
+          "endMs": 251654,
+          "role": "khalifah"
+        },
+        {
+          "text": "strange",
+          "startMs": 251668,
+          "endMs": 252102,
+          "role": "khalifah"
+        },
+        {
+          "text": "creature",
+          "startMs": 252115,
+          "endMs": 252498,
+          "role": "khalifah"
+        },
+        {
+          "text": "was",
+          "startMs": 252511,
+          "endMs": 252655,
+          "role": "khalifah"
+        },
+        {
+          "text": "inside",
+          "startMs": 252669,
+          "endMs": 253341,
+          "role": "khalifah"
+        },
+        {
+          "text": "Then",
+          "startMs": 254251,
+          "endMs": 254435,
+          "role": "khalifah"
+        },
+        {
+          "text": "I",
+          "startMs": 254448,
+          "endMs": 254541,
+          "role": "khalifah"
+        },
+        {
+          "text": "broke",
+          "startMs": 254554,
+          "endMs": 254830,
+          "role": "khalifah"
+        },
+        {
+          "text": "the",
+          "startMs": 254844,
+          "endMs": 254949,
+          "role": "khalifah"
+        },
+        {
+          "text": "lock",
+          "startMs": 254962,
+          "endMs": 255305,
+          "role": "khalifah"
+        },
+        {
+          "text": "and",
+          "startMs": 255476,
+          "endMs": 255555,
+          "role": "khalifah"
+        },
+        {
+          "text": "I",
+          "startMs": 255568,
+          "endMs": 255675,
+          "role": "khalifah"
+        },
+        {
+          "text": "found",
+          "startMs": 255688,
+          "endMs": 256043,
+          "role": "khalifah"
+        },
+        {
+          "text": "you",
+          "startMs": 256056,
+          "endMs": 256188,
+          "role": "khalifah"
+        },
+        {
+          "text": "asleep",
+          "startMs": 256201,
+          "endMs": 256702,
+          "role": "khalifah"
+        }
+      ]
+    },
+    {
+      "text": "The girl put a hand to her forehead, as if she were gathering her thoughts. “I remember being tired,” she said. “I remember lying down in a quiet place to hide and rest. Then I must have fallen asleep. I did not mean to be shut in. I did not know the chest would be carried away.”",
+      "startChar": 3137,
+      "endChar": 3413,
+      "startMs": 257740,
+      "endMs": 279381,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 257740,
+          "endMs": 257886,
+          "role": "narrator"
+        },
+        {
+          "text": "girl",
+          "startMs": 257899,
+          "endMs": 258217,
+          "role": "narrator"
+        },
+        {
+          "text": "put",
+          "startMs": 258230,
+          "endMs": 258414,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 258427,
+          "endMs": 258494,
+          "role": "narrator"
+        },
+        {
+          "text": "hand",
+          "startMs": 258507,
+          "endMs": 258837,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 258850,
+          "endMs": 258917,
+          "role": "narrator"
+        },
+        {
+          "text": "her",
+          "startMs": 258930,
+          "endMs": 259075,
+          "role": "narrator"
+        },
+        {
+          "text": "forehead",
+          "startMs": 259088,
+          "endMs": 259683,
+          "role": "narrator"
+        },
+        {
+          "text": "as",
+          "startMs": 259921,
+          "endMs": 260067,
+          "role": "narrator"
+        },
+        {
+          "text": "if",
+          "startMs": 260080,
+          "endMs": 260212,
+          "role": "narrator"
+        },
+        {
+          "text": "she",
+          "startMs": 260225,
+          "endMs": 260384,
+          "role": "narrator"
+        },
+        {
+          "text": "were",
+          "startMs": 260397,
+          "endMs": 260503,
+          "role": "narrator"
+        },
+        {
+          "text": "gathering",
+          "startMs": 260516,
+          "endMs": 260992,
+          "role": "narrator"
+        },
+        {
+          "text": "her",
+          "startMs": 261005,
+          "endMs": 261124,
+          "role": "narrator"
+        },
+        {
+          "text": "thoughts",
+          "startMs": 261137,
+          "endMs": 261745,
+          "role": "narrator"
+        },
+        {
+          "text": "I",
+          "startMs": 262779,
+          "endMs": 262885,
+          "role": "girl686"
+        },
+        {
+          "text": "remember",
+          "startMs": 262899,
+          "endMs": 263403,
+          "role": "girl686"
+        },
+        {
+          "text": "being",
+          "startMs": 263416,
+          "endMs": 263708,
+          "role": "girl686"
+        },
+        {
+          "text": "tired",
+          "startMs": 263721,
+          "endMs": 264292,
+          "role": "girl686"
+        },
+        {
+          "text": "she",
+          "startMs": 265321,
+          "endMs": 265522,
+          "role": "narrator"
+        },
+        {
+          "text": "said",
+          "startMs": 265535,
+          "endMs": 265920,
+          "role": "narrator"
+        },
+        {
+          "text": "I",
+          "startMs": 267214,
+          "endMs": 267319,
+          "role": "girl686"
+        },
+        {
+          "text": "remember",
+          "startMs": 267333,
+          "endMs": 267807,
+          "role": "girl686"
+        },
+        {
+          "text": "lying",
+          "startMs": 267820,
+          "endMs": 268190,
+          "role": "girl686"
+        },
+        {
+          "text": "down",
+          "startMs": 268203,
+          "endMs": 268492,
+          "role": "girl686"
+        },
+        {
+          "text": "in",
+          "startMs": 268506,
+          "endMs": 268625,
+          "role": "girl686"
+        },
+        {
+          "text": "a",
+          "startMs": 268638,
+          "endMs": 268691,
+          "role": "girl686"
+        },
+        {
+          "text": "quiet",
+          "startMs": 268704,
+          "endMs": 269178,
+          "role": "girl686"
+        },
+        {
+          "text": "place",
+          "startMs": 269191,
+          "endMs": 269547,
+          "role": "girl686"
+        },
+        {
+          "text": "to",
+          "startMs": 269560,
+          "endMs": 269652,
+          "role": "girl686"
+        },
+        {
+          "text": "hide",
+          "startMs": 269666,
+          "endMs": 270074,
+          "role": "girl686"
+        },
+        {
+          "text": "and",
+          "startMs": 270088,
+          "endMs": 270166,
+          "role": "girl686"
+        },
+        {
+          "text": "rest",
+          "startMs": 270180,
+          "endMs": 270707,
+          "role": "girl686"
+        },
+        {
+          "text": "Then",
+          "startMs": 271633,
+          "endMs": 271869,
+          "role": "girl686"
+        },
+        {
+          "text": "I",
+          "startMs": 271883,
+          "endMs": 271962,
+          "role": "girl686"
+        },
+        {
+          "text": "must",
+          "startMs": 271975,
+          "endMs": 272305,
+          "role": "girl686"
+        },
+        {
+          "text": "have",
+          "startMs": 272318,
+          "endMs": 272476,
+          "role": "girl686"
+        },
+        {
+          "text": "fallen",
+          "startMs": 272489,
+          "endMs": 272858,
+          "role": "girl686"
+        },
+        {
+          "text": "asleep",
+          "startMs": 272872,
+          "endMs": 273425,
+          "role": "girl686"
+        },
+        {
+          "text": "I",
+          "startMs": 274334,
+          "endMs": 274452,
+          "role": "girl686"
+        },
+        {
+          "text": "did",
+          "startMs": 274466,
+          "endMs": 274638,
+          "role": "girl686"
+        },
+        {
+          "text": "not",
+          "startMs": 274651,
+          "endMs": 274901,
+          "role": "girl686"
+        },
+        {
+          "text": "mean",
+          "startMs": 274914,
+          "endMs": 275111,
+          "role": "girl686"
+        },
+        {
+          "text": "to",
+          "startMs": 275125,
+          "endMs": 275231,
+          "role": "girl686"
+        },
+        {
+          "text": "be",
+          "startMs": 275244,
+          "endMs": 275375,
+          "role": "girl686"
+        },
+        {
+          "text": "shut",
+          "startMs": 275389,
+          "endMs": 275691,
+          "role": "girl686"
+        },
+        {
+          "text": "in",
+          "startMs": 275704,
+          "endMs": 275969,
+          "role": "girl686"
+        },
+        {
+          "text": "I",
+          "startMs": 276878,
+          "endMs": 276996,
+          "role": "girl686"
+        },
+        {
+          "text": "did",
+          "startMs": 277009,
+          "endMs": 277181,
+          "role": "girl686"
+        },
+        {
+          "text": "not",
+          "startMs": 277194,
+          "endMs": 277444,
+          "role": "girl686"
+        },
+        {
+          "text": "know",
+          "startMs": 277457,
+          "endMs": 277643,
+          "role": "girl686"
+        },
+        {
+          "text": "the",
+          "startMs": 277656,
+          "endMs": 277787,
+          "role": "girl686"
+        },
+        {
+          "text": "chest",
+          "startMs": 277801,
+          "endMs": 278208,
+          "role": "girl686"
+        },
+        {
+          "text": "would",
+          "startMs": 278223,
+          "endMs": 278354,
+          "role": "girl686"
+        },
+        {
+          "text": "be",
+          "startMs": 278367,
+          "endMs": 278473,
+          "role": "girl686"
+        },
+        {
+          "text": "carried",
+          "startMs": 278486,
+          "endMs": 278855,
+          "role": "girl686"
+        },
+        {
+          "text": "away",
+          "startMs": 278868,
+          "endMs": 279381,
+          "role": "girl686"
+        }
+      ]
+    },
+    {
+      "text": "Khalifah nodded. That made sense to him. People hide when they are weary. People sleep. A chest with a lid can look like a safe corner until someone closes it by mistake and sells it in a market.",
+      "startChar": 3414,
+      "endChar": 3609,
+      "startMs": 280412,
+      "endMs": 295423,
+      "words": [
+        {
+          "text": "Khalifah",
+          "startMs": 280412,
+          "endMs": 280953,
+          "role": "narrator"
+        },
+        {
+          "text": "nodded",
+          "startMs": 280966,
+          "endMs": 281493,
+          "role": "narrator"
+        },
+        {
+          "text": "That",
+          "startMs": 282405,
+          "endMs": 282641,
+          "role": "narrator"
+        },
+        {
+          "text": "made",
+          "startMs": 282655,
+          "endMs": 282932,
+          "role": "narrator"
+        },
+        {
+          "text": "sense",
+          "startMs": 282945,
+          "endMs": 283287,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 283300,
+          "endMs": 283419,
+          "role": "narrator"
+        },
+        {
+          "text": "him",
+          "startMs": 283432,
+          "endMs": 283814,
+          "role": "narrator"
+        },
+        {
+          "text": "People",
+          "startMs": 284723,
+          "endMs": 285132,
+          "role": "narrator"
+        },
+        {
+          "text": "hide",
+          "startMs": 285145,
+          "endMs": 285501,
+          "role": "narrator"
+        },
+        {
+          "text": "when",
+          "startMs": 285514,
+          "endMs": 285672,
+          "role": "narrator"
+        },
+        {
+          "text": "they",
+          "startMs": 285685,
+          "endMs": 285817,
+          "role": "narrator"
+        },
+        {
+          "text": "are",
+          "startMs": 285831,
+          "endMs": 285910,
+          "role": "narrator"
+        },
+        {
+          "text": "weary",
+          "startMs": 285923,
+          "endMs": 286462,
+          "role": "narrator"
+        },
+        {
+          "text": "People",
+          "startMs": 287385,
+          "endMs": 287767,
+          "role": "narrator"
+        },
+        {
+          "text": "sleep",
+          "startMs": 287780,
+          "endMs": 288268,
+          "role": "narrator"
+        },
+        {
+          "text": "A",
+          "startMs": 289177,
+          "endMs": 289295,
+          "role": "narrator"
+        },
+        {
+          "text": "chest",
+          "startMs": 289308,
+          "endMs": 289704,
+          "role": "narrator"
+        },
+        {
+          "text": "with",
+          "startMs": 289717,
+          "endMs": 289849,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 289862,
+          "endMs": 289915,
+          "role": "narrator"
+        },
+        {
+          "text": "lid",
+          "startMs": 289928,
+          "endMs": 290192,
+          "role": "narrator"
+        },
+        {
+          "text": "can",
+          "startMs": 290205,
+          "endMs": 290363,
+          "role": "narrator"
+        },
+        {
+          "text": "look",
+          "startMs": 290376,
+          "endMs": 290600,
+          "role": "narrator"
+        },
+        {
+          "text": "like",
+          "startMs": 290613,
+          "endMs": 290797,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 290810,
+          "endMs": 290889,
+          "role": "narrator"
+        },
+        {
+          "text": "safe",
+          "startMs": 290903,
+          "endMs": 291285,
+          "role": "narrator"
+        },
+        {
+          "text": "corner",
+          "startMs": 291298,
+          "endMs": 291733,
+          "role": "narrator"
+        },
+        {
+          "text": "until",
+          "startMs": 291747,
+          "endMs": 292115,
+          "role": "narrator"
+        },
+        {
+          "text": "someone",
+          "startMs": 292128,
+          "endMs": 292511,
+          "role": "narrator"
+        },
+        {
+          "text": "closes",
+          "startMs": 292524,
+          "endMs": 293024,
+          "role": "narrator"
+        },
+        {
+          "text": "it",
+          "startMs": 293037,
+          "endMs": 293183,
+          "role": "narrator"
+        },
+        {
+          "text": "by",
+          "startMs": 293196,
+          "endMs": 293327,
+          "role": "narrator"
+        },
+        {
+          "text": "mistake",
+          "startMs": 293341,
+          "endMs": 293868,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 293881,
+          "endMs": 294000,
+          "role": "narrator"
+        },
+        {
+          "text": "sells",
+          "startMs": 294013,
+          "endMs": 294434,
+          "role": "narrator"
+        },
+        {
+          "text": "it",
+          "startMs": 294447,
+          "endMs": 294579,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 294593,
+          "endMs": 294698,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 294711,
+          "endMs": 294751,
+          "role": "narrator"
+        },
+        {
+          "text": "market",
+          "startMs": 294764,
+          "endMs": 295423,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "“You are safe now,” he said. “The lid is open. You can step out whenever you like.”",
+      "startChar": 3610,
+      "endChar": 3689,
+      "startMs": 296467,
+      "endMs": 304201,
+      "words": [
+        {
+          "text": "You",
+          "startMs": 296467,
+          "endMs": 296653,
+          "role": "khalifah"
+        },
+        {
+          "text": "are",
+          "startMs": 296667,
+          "endMs": 296773,
+          "role": "khalifah"
+        },
+        {
+          "text": "safe",
+          "startMs": 296786,
+          "endMs": 297132,
+          "role": "khalifah"
+        },
+        {
+          "text": "now",
+          "startMs": 297145,
+          "endMs": 297544,
+          "role": "khalifah"
+        },
+        {
+          "text": "he",
+          "startMs": 298577,
+          "endMs": 298737,
+          "role": "narrator"
+        },
+        {
+          "text": "said",
+          "startMs": 298750,
+          "endMs": 299176,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 300470,
+          "endMs": 300603,
+          "role": "khalifah"
+        },
+        {
+          "text": "lid",
+          "startMs": 300616,
+          "endMs": 300841,
+          "role": "khalifah"
+        },
+        {
+          "text": "is",
+          "startMs": 300854,
+          "endMs": 300986,
+          "role": "khalifah"
+        },
+        {
+          "text": "open",
+          "startMs": 300999,
+          "endMs": 301436,
+          "role": "khalifah"
+        },
+        {
+          "text": "You",
+          "startMs": 302350,
+          "endMs": 302496,
+          "role": "khalifah"
+        },
+        {
+          "text": "can",
+          "startMs": 302509,
+          "endMs": 302668,
+          "role": "khalifah"
+        },
+        {
+          "text": "step",
+          "startMs": 302681,
+          "endMs": 303011,
+          "role": "khalifah"
+        },
+        {
+          "text": "out",
+          "startMs": 303024,
+          "endMs": 303223,
+          "role": "khalifah"
+        },
+        {
+          "text": "whenever",
+          "startMs": 303236,
+          "endMs": 303606,
+          "role": "khalifah"
+        },
+        {
+          "text": "you",
+          "startMs": 303619,
+          "endMs": 303765,
+          "role": "khalifah"
+        },
+        {
+          "text": "like",
+          "startMs": 303778,
+          "endMs": 304201,
+          "role": "khalifah"
+        }
+      ]
+    },
+    {
+      "text": "The girl climbed out carefully. She stood, smoothed her dress, and looked around the poor room. There was a mat, a water jar, and very little else. Khalifah felt ashamed of the bare walls, but the girl did not complain.",
+      "startChar": 3690,
+      "endChar": 3909,
+      "startMs": 305244,
+      "endMs": 321702,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 305244,
+          "endMs": 305389,
+          "role": "narrator"
+        },
+        {
+          "text": "girl",
+          "startMs": 305402,
+          "endMs": 305732,
+          "role": "narrator"
+        },
+        {
+          "text": "climbed",
+          "startMs": 305745,
+          "endMs": 306179,
+          "role": "narrator"
+        },
+        {
+          "text": "out",
+          "startMs": 306193,
+          "endMs": 306404,
+          "role": "narrator"
+        },
+        {
+          "text": "carefully",
+          "startMs": 306417,
+          "endMs": 307062,
+          "role": "narrator"
+        },
+        {
+          "text": "She",
+          "startMs": 307974,
+          "endMs": 308198,
+          "role": "narrator"
+        },
+        {
+          "text": "stood",
+          "startMs": 308211,
+          "endMs": 308645,
+          "role": "narrator"
+        },
+        {
+          "text": "smoothed",
+          "startMs": 308818,
+          "endMs": 309252,
+          "role": "narrator"
+        },
+        {
+          "text": "her",
+          "startMs": 309265,
+          "endMs": 309396,
+          "role": "narrator"
+        },
+        {
+          "text": "dress",
+          "startMs": 309410,
+          "endMs": 309897,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 310148,
+          "endMs": 310253,
+          "role": "narrator"
+        },
+        {
+          "text": "looked",
+          "startMs": 310266,
+          "endMs": 310530,
+          "role": "narrator"
+        },
+        {
+          "text": "around",
+          "startMs": 310543,
+          "endMs": 310885,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 310899,
+          "endMs": 311004,
+          "role": "narrator"
+        },
+        {
+          "text": "poor",
+          "startMs": 311017,
+          "endMs": 311307,
+          "role": "narrator"
+        },
+        {
+          "text": "room",
+          "startMs": 311321,
+          "endMs": 311821,
+          "role": "narrator"
+        },
+        {
+          "text": "There",
+          "startMs": 312744,
+          "endMs": 312875,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 312888,
+          "endMs": 313046,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 313059,
+          "endMs": 313125,
+          "role": "narrator"
+        },
+        {
+          "text": "mat",
+          "startMs": 313138,
+          "endMs": 313574,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 313837,
+          "endMs": 313876,
+          "role": "narrator"
+        },
+        {
+          "text": "water",
+          "startMs": 313889,
+          "endMs": 314271,
+          "role": "narrator"
+        },
+        {
+          "text": "jar",
+          "startMs": 314285,
+          "endMs": 314667,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 314943,
+          "endMs": 315102,
+          "role": "narrator"
+        },
+        {
+          "text": "very",
+          "startMs": 315115,
+          "endMs": 315431,
+          "role": "narrator"
+        },
+        {
+          "text": "little",
+          "startMs": 315444,
+          "endMs": 315812,
+          "role": "narrator"
+        },
+        {
+          "text": "else",
+          "startMs": 315826,
+          "endMs": 316287,
+          "role": "narrator"
+        },
+        {
+          "text": "Khalifah",
+          "startMs": 317209,
+          "endMs": 317789,
+          "role": "narrator"
+        },
+        {
+          "text": "felt",
+          "startMs": 317802,
+          "endMs": 318118,
+          "role": "narrator"
+        },
+        {
+          "text": "ashamed",
+          "startMs": 318131,
+          "endMs": 318566,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 318580,
+          "endMs": 318672,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 318685,
+          "endMs": 318790,
+          "role": "narrator"
+        },
+        {
+          "text": "bare",
+          "startMs": 318803,
+          "endMs": 319001,
+          "role": "narrator"
+        },
+        {
+          "text": "walls",
+          "startMs": 319014,
+          "endMs": 319554,
+          "role": "narrator"
+        },
+        {
+          "text": "but",
+          "startMs": 319791,
+          "endMs": 319937,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 319950,
+          "endMs": 320055,
+          "role": "narrator"
+        },
+        {
+          "text": "girl",
+          "startMs": 320068,
+          "endMs": 320411,
+          "role": "narrator"
+        },
+        {
+          "text": "did",
+          "startMs": 320424,
+          "endMs": 320635,
+          "role": "narrator"
+        },
+        {
+          "text": "not",
+          "startMs": 320648,
+          "endMs": 320964,
+          "role": "narrator"
+        },
+        {
+          "text": "complain",
+          "startMs": 320977,
+          "endMs": 321702,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "“What is your name?” she asked.",
+      "startChar": 3910,
+      "endChar": 3939,
+      "startMs": 322715,
+      "endMs": 325627,
+      "words": [
+        {
+          "text": "What",
+          "startMs": 322715,
+          "endMs": 322981,
+          "role": "girl686"
+        },
+        {
+          "text": "is",
+          "startMs": 322994,
+          "endMs": 323127,
+          "role": "girl686"
+        },
+        {
+          "text": "your",
+          "startMs": 323141,
+          "endMs": 323274,
+          "role": "girl686"
+        },
+        {
+          "text": "name",
+          "startMs": 323287,
+          "endMs": 323766,
+          "role": "girl686"
+        },
+        {
+          "text": "she",
+          "startMs": 324801,
+          "endMs": 325028,
+          "role": "narrator"
+        },
+        {
+          "text": "asked",
+          "startMs": 325041,
+          "endMs": 325627,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "“Khalifah. I am a fisherman.”",
+      "startChar": 3940,
+      "endChar": 3967,
+      "startMs": 326695,
+      "endMs": 329305,
+      "words": [
+        {
+          "text": "Khalifah",
+          "startMs": 326695,
+          "endMs": 327410,
+          "role": "khalifah"
+        },
+        {
+          "text": "I",
+          "startMs": 328339,
+          "endMs": 328484,
+          "role": "khalifah"
+        },
+        {
+          "text": "am",
+          "startMs": 328497,
+          "endMs": 328643,
+          "role": "khalifah"
+        },
+        {
+          "text": "a",
+          "startMs": 328656,
+          "endMs": 328723,
+          "role": "khalifah"
+        },
+        {
+          "text": "fisherman",
+          "startMs": 328736,
+          "endMs": 329305,
+          "role": "khalifah"
+        }
+      ]
+    },
+    {
+      "text": "She smiled, a small tired smile. “Thank you for opening the chest, Khalifah. If you had left it shut until morning, I would have woken in the dark.”",
+      "startChar": 3968,
+      "endChar": 4114,
+      "startMs": 330341,
+      "endMs": 341178,
+      "words": [
+        {
+          "text": "She",
+          "startMs": 330341,
+          "endMs": 330566,
+          "role": "narrator"
+        },
+        {
+          "text": "smiled",
+          "startMs": 330579,
+          "endMs": 331149,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 331360,
+          "endMs": 331413,
+          "role": "narrator"
+        },
+        {
+          "text": "small",
+          "startMs": 331426,
+          "endMs": 331811,
+          "role": "narrator"
+        },
+        {
+          "text": "tired",
+          "startMs": 331824,
+          "endMs": 332261,
+          "role": "narrator"
+        },
+        {
+          "text": "smile",
+          "startMs": 332274,
+          "endMs": 332830,
+          "role": "narrator"
+        },
+        {
+          "text": "Thank",
+          "startMs": 333866,
+          "endMs": 334236,
+          "role": "girl686"
+        },
+        {
+          "text": "you",
+          "startMs": 334249,
+          "endMs": 334381,
+          "role": "girl686"
+        },
+        {
+          "text": "for",
+          "startMs": 334394,
+          "endMs": 334539,
+          "role": "girl686"
+        },
+        {
+          "text": "opening",
+          "startMs": 334552,
+          "endMs": 334988,
+          "role": "girl686"
+        },
+        {
+          "text": "the",
+          "startMs": 335001,
+          "endMs": 335094,
+          "role": "girl686"
+        },
+        {
+          "text": "chest",
+          "startMs": 335107,
+          "endMs": 335595,
+          "role": "girl686"
+        },
+        {
+          "text": "Khalifah",
+          "startMs": 335766,
+          "endMs": 336505,
+          "role": "girl686"
+        },
+        {
+          "text": "If",
+          "startMs": 337431,
+          "endMs": 337602,
+          "role": "girl686"
+        },
+        {
+          "text": "you",
+          "startMs": 337616,
+          "endMs": 337721,
+          "role": "girl686"
+        },
+        {
+          "text": "had",
+          "startMs": 337734,
+          "endMs": 337867,
+          "role": "girl686"
+        },
+        {
+          "text": "left",
+          "startMs": 337880,
+          "endMs": 338170,
+          "role": "girl686"
+        },
+        {
+          "text": "it",
+          "startMs": 338183,
+          "endMs": 338315,
+          "role": "girl686"
+        },
+        {
+          "text": "shut",
+          "startMs": 338328,
+          "endMs": 338658,
+          "role": "girl686"
+        },
+        {
+          "text": "until",
+          "startMs": 338671,
+          "endMs": 338988,
+          "role": "girl686"
+        },
+        {
+          "text": "morning",
+          "startMs": 339001,
+          "endMs": 339463,
+          "role": "girl686"
+        },
+        {
+          "text": "I",
+          "startMs": 339661,
+          "endMs": 339727,
+          "role": "girl686"
+        },
+        {
+          "text": "would",
+          "startMs": 339740,
+          "endMs": 339872,
+          "role": "girl686"
+        },
+        {
+          "text": "have",
+          "startMs": 339885,
+          "endMs": 340003,
+          "role": "girl686"
+        },
+        {
+          "text": "woken",
+          "startMs": 340017,
+          "endMs": 340413,
+          "role": "girl686"
+        },
+        {
+          "text": "in",
+          "startMs": 340426,
+          "endMs": 340505,
+          "role": "girl686"
+        },
+        {
+          "text": "the",
+          "startMs": 340518,
+          "endMs": 340610,
+          "role": "girl686"
+        },
+        {
+          "text": "dark",
+          "startMs": 340624,
+          "endMs": 341178,
+          "role": "girl686"
+        }
+      ]
+    },
+    {
+      "text": "“I almost did,” he admitted. “Then the chest moved, and I was too curious to wait.”",
+      "startChar": 4115,
+      "endChar": 4194,
+      "startMs": 342193,
+      "endMs": 349161,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 342193,
+          "endMs": 342327,
+          "role": "khalifah"
+        },
+        {
+          "text": "almost",
+          "startMs": 342340,
+          "endMs": 342766,
+          "role": "khalifah"
+        },
+        {
+          "text": "did",
+          "startMs": 342779,
+          "endMs": 343125,
+          "role": "khalifah"
+        },
+        {
+          "text": "he",
+          "startMs": 344159,
+          "endMs": 344360,
+          "role": "narrator"
+        },
+        {
+          "text": "admitted",
+          "startMs": 344373,
+          "endMs": 345011,
+          "role": "narrator"
+        },
+        {
+          "text": "Then",
+          "startMs": 346053,
+          "endMs": 346265,
+          "role": "khalifah"
+        },
+        {
+          "text": "the",
+          "startMs": 346278,
+          "endMs": 346383,
+          "role": "khalifah"
+        },
+        {
+          "text": "chest",
+          "startMs": 346396,
+          "endMs": 346754,
+          "role": "khalifah"
+        },
+        {
+          "text": "moved",
+          "startMs": 346767,
+          "endMs": 347204,
+          "role": "khalifah"
+        },
+        {
+          "text": "and",
+          "startMs": 347429,
+          "endMs": 347521,
+          "role": "khalifah"
+        },
+        {
+          "text": "I",
+          "startMs": 347534,
+          "endMs": 347627,
+          "role": "khalifah"
+        },
+        {
+          "text": "was",
+          "startMs": 347640,
+          "endMs": 347825,
+          "role": "khalifah"
+        },
+        {
+          "text": "too",
+          "startMs": 347838,
+          "endMs": 348063,
+          "role": "khalifah"
+        },
+        {
+          "text": "curious",
+          "startMs": 348076,
+          "endMs": 348566,
+          "role": "khalifah"
+        },
+        {
+          "text": "to",
+          "startMs": 348579,
+          "endMs": 348699,
+          "role": "khalifah"
+        },
+        {
+          "text": "wait",
+          "startMs": 348712,
+          "endMs": 349161,
+          "role": "khalifah"
+        }
+      ]
+    },
+    {
+      "text": "She asked if there was anything to eat. Khalifah spread his hands. “I spent all my gold on the chest. I have no food.”",
+      "startChar": 4195,
+      "endChar": 4311,
+      "startMs": 350178,
+      "endMs": 359952,
+      "words": [
+        {
+          "text": "She",
+          "startMs": 350178,
+          "endMs": 350416,
+          "role": "narrator"
+        },
+        {
+          "text": "asked",
+          "startMs": 350429,
+          "endMs": 350800,
+          "role": "narrator"
+        },
+        {
+          "text": "if",
+          "startMs": 350813,
+          "endMs": 350957,
+          "role": "narrator"
+        },
+        {
+          "text": "there",
+          "startMs": 350971,
+          "endMs": 351077,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 351090,
+          "endMs": 351275,
+          "role": "narrator"
+        },
+        {
+          "text": "anything",
+          "startMs": 351288,
+          "endMs": 351710,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 351724,
+          "endMs": 351830,
+          "role": "narrator"
+        },
+        {
+          "text": "eat",
+          "startMs": 351843,
+          "endMs": 352265,
+          "role": "narrator"
+        },
+        {
+          "text": "Khalifah",
+          "startMs": 353180,
+          "endMs": 353747,
+          "role": "narrator"
+        },
+        {
+          "text": "spread",
+          "startMs": 353761,
+          "endMs": 354130,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 354143,
+          "endMs": 354328,
+          "role": "narrator"
+        },
+        {
+          "text": "hands",
+          "startMs": 354342,
+          "endMs": 354963,
+          "role": "narrator"
+        },
+        {
+          "text": "I",
+          "startMs": 355984,
+          "endMs": 356090,
+          "role": "khalifah"
+        },
+        {
+          "text": "spent",
+          "startMs": 356104,
+          "endMs": 356407,
+          "role": "khalifah"
+        },
+        {
+          "text": "all",
+          "startMs": 356420,
+          "endMs": 356566,
+          "role": "khalifah"
+        },
+        {
+          "text": "my",
+          "startMs": 356579,
+          "endMs": 356738,
+          "role": "khalifah"
+        },
+        {
+          "text": "gold",
+          "startMs": 356751,
+          "endMs": 357121,
+          "role": "khalifah"
+        },
+        {
+          "text": "on",
+          "startMs": 357134,
+          "endMs": 357240,
+          "role": "khalifah"
+        },
+        {
+          "text": "the",
+          "startMs": 357253,
+          "endMs": 357345,
+          "role": "khalifah"
+        },
+        {
+          "text": "chest",
+          "startMs": 357359,
+          "endMs": 357901,
+          "role": "khalifah"
+        },
+        {
+          "text": "I",
+          "startMs": 358829,
+          "endMs": 358934,
+          "role": "khalifah"
+        },
+        {
+          "text": "have",
+          "startMs": 358947,
+          "endMs": 359146,
+          "role": "khalifah"
+        },
+        {
+          "text": "no",
+          "startMs": 359159,
+          "endMs": 359370,
+          "role": "khalifah"
+        },
+        {
+          "text": "food",
+          "startMs": 359383,
+          "endMs": 359952,
+          "role": "khalifah"
+        }
+      ]
+    },
+    {
+      "text": "The girl laughed softly. “Then we must ask the neighbours.”",
+      "startChar": 4312,
+      "endChar": 4369,
+      "startMs": 360999,
+      "endMs": 365395,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 360999,
+          "endMs": 361145,
+          "role": "narrator"
+        },
+        {
+          "text": "girl",
+          "startMs": 361158,
+          "endMs": 361503,
+          "role": "narrator"
+        },
+        {
+          "text": "laughed",
+          "startMs": 361516,
+          "endMs": 361915,
+          "role": "narrator"
+        },
+        {
+          "text": "softly",
+          "startMs": 361928,
+          "endMs": 362525,
+          "role": "narrator"
+        },
+        {
+          "text": "Then",
+          "startMs": 363565,
+          "endMs": 363777,
+          "role": "girl686"
+        },
+        {
+          "text": "we",
+          "startMs": 363791,
+          "endMs": 363909,
+          "role": "girl686"
+        },
+        {
+          "text": "must",
+          "startMs": 363923,
+          "endMs": 364241,
+          "role": "girl686"
+        },
+        {
+          "text": "ask",
+          "startMs": 364254,
+          "endMs": 364599,
+          "role": "girl686"
+        },
+        {
+          "text": "the",
+          "startMs": 364613,
+          "endMs": 364706,
+          "role": "girl686"
+        },
+        {
+          "text": "neighbours",
+          "startMs": 364719,
+          "endMs": 365395,
+          "role": "girl686"
+        }
+      ]
+    },
+    {
+      "text": "Khalifah went out and called again. This time he said he was hungry. The neighbours, who were used to his night-time shouting by now, brought bread, cheese, a cucumber, and bits of supper. He carried the food in and set it before the girl. She ate a little. He fetched water. The lamp burned steadily.",
+      "startChar": 4370,
+      "endChar": 4671,
+      "startMs": 366418,
+      "endMs": 389705,
+      "words": [
+        {
+          "text": "Khalifah",
+          "startMs": 366418,
+          "endMs": 366998,
+          "role": "narrator"
+        },
+        {
+          "text": "went",
+          "startMs": 367011,
+          "endMs": 367288,
+          "role": "narrator"
+        },
+        {
+          "text": "out",
+          "startMs": 367301,
+          "endMs": 367564,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 367577,
+          "endMs": 367682,
+          "role": "narrator"
+        },
+        {
+          "text": "called",
+          "startMs": 367695,
+          "endMs": 368025,
+          "role": "narrator"
+        },
+        {
+          "text": "again",
+          "startMs": 368039,
+          "endMs": 368525,
+          "role": "narrator"
+        },
+        {
+          "text": "This",
+          "startMs": 369437,
+          "endMs": 369674,
+          "role": "narrator"
+        },
+        {
+          "text": "time",
+          "startMs": 369687,
+          "endMs": 369976,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 369990,
+          "endMs": 370108,
+          "role": "narrator"
+        },
+        {
+          "text": "said",
+          "startMs": 370121,
+          "endMs": 370359,
+          "role": "narrator"
+        },
+        {
+          "text": "he",
+          "startMs": 370372,
+          "endMs": 370477,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 370491,
+          "endMs": 370635,
+          "role": "narrator"
+        },
+        {
+          "text": "hungry",
+          "startMs": 370648,
+          "endMs": 371227,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 372136,
+          "endMs": 372281,
+          "role": "narrator"
+        },
+        {
+          "text": "neighbours",
+          "startMs": 372294,
+          "endMs": 372874,
+          "role": "narrator"
+        },
+        {
+          "text": "who",
+          "startMs": 373045,
+          "endMs": 373150,
+          "role": "narrator"
+        },
+        {
+          "text": "were",
+          "startMs": 373164,
+          "endMs": 373256,
+          "role": "narrator"
+        },
+        {
+          "text": "used",
+          "startMs": 373269,
+          "endMs": 373625,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 373638,
+          "endMs": 373704,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 373717,
+          "endMs": 373901,
+          "role": "narrator"
+        },
+        {
+          "text": "night-time",
+          "startMs": 373915,
+          "endMs": 374415,
+          "role": "narrator"
+        },
+        {
+          "text": "shouting",
+          "startMs": 374428,
+          "endMs": 374902,
+          "role": "narrator"
+        },
+        {
+          "text": "by",
+          "startMs": 374916,
+          "endMs": 375060,
+          "role": "narrator"
+        },
+        {
+          "text": "now",
+          "startMs": 375074,
+          "endMs": 375468,
+          "role": "narrator"
+        },
+        {
+          "text": "brought",
+          "startMs": 375746,
+          "endMs": 376088,
+          "role": "narrator"
+        },
+        {
+          "text": "bread",
+          "startMs": 376101,
+          "endMs": 376469,
+          "role": "narrator"
+        },
+        {
+          "text": "cheese",
+          "startMs": 376680,
+          "endMs": 377181,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 377391,
+          "endMs": 377444,
+          "role": "narrator"
+        },
+        {
+          "text": "cucumber",
+          "startMs": 377457,
+          "endMs": 378142,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 378445,
+          "endMs": 378629,
+          "role": "narrator"
+        },
+        {
+          "text": "bits",
+          "startMs": 378642,
+          "endMs": 378879,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 378892,
+          "endMs": 378998,
+          "role": "narrator"
+        },
+        {
+          "text": "supper",
+          "startMs": 379011,
+          "endMs": 379485,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 380394,
+          "endMs": 380578,
+          "role": "narrator"
+        },
+        {
+          "text": "carried",
+          "startMs": 380592,
+          "endMs": 380986,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 381000,
+          "endMs": 381105,
+          "role": "narrator"
+        },
+        {
+          "text": "food",
+          "startMs": 381118,
+          "endMs": 381448,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 381461,
+          "endMs": 381698,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 381711,
+          "endMs": 381829,
+          "role": "narrator"
+        },
+        {
+          "text": "set",
+          "startMs": 381843,
+          "endMs": 382106,
+          "role": "narrator"
+        },
+        {
+          "text": "it",
+          "startMs": 382119,
+          "endMs": 382251,
+          "role": "narrator"
+        },
+        {
+          "text": "before",
+          "startMs": 382264,
+          "endMs": 382607,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 382620,
+          "endMs": 382738,
+          "role": "narrator"
+        },
+        {
+          "text": "girl",
+          "startMs": 382752,
+          "endMs": 383252,
+          "role": "narrator"
+        },
+        {
+          "text": "She",
+          "startMs": 384174,
+          "endMs": 384476,
+          "role": "narrator"
+        },
+        {
+          "text": "ate",
+          "startMs": 384489,
+          "endMs": 384688,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 384701,
+          "endMs": 384754,
+          "role": "narrator"
+        },
+        {
+          "text": "little",
+          "startMs": 384767,
+          "endMs": 385280,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 386189,
+          "endMs": 386360,
+          "role": "narrator"
+        },
+        {
+          "text": "fetched",
+          "startMs": 386373,
+          "endMs": 386741,
+          "role": "narrator"
+        },
+        {
+          "text": "water",
+          "startMs": 386755,
+          "endMs": 387269,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 388178,
+          "endMs": 388322,
+          "role": "narrator"
+        },
+        {
+          "text": "lamp",
+          "startMs": 388336,
+          "endMs": 388704,
+          "role": "narrator"
+        },
+        {
+          "text": "burned",
+          "startMs": 388717,
+          "endMs": 389073,
+          "role": "narrator"
+        },
+        {
+          "text": "steadily",
+          "startMs": 389087,
+          "endMs": 389705,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "When she had eaten, she sat on the mat and looked less pale. Khalifah sat by the empty chest and shook his head at it.",
+      "startChar": 4672,
+      "endChar": 4790,
+      "startMs": 390728,
+      "endMs": 398461,
+      "words": [
+        {
+          "text": "When",
+          "startMs": 390728,
+          "endMs": 390953,
+          "role": "narrator"
+        },
+        {
+          "text": "she",
+          "startMs": 390966,
+          "endMs": 391137,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 391150,
+          "endMs": 391296,
+          "role": "narrator"
+        },
+        {
+          "text": "eaten",
+          "startMs": 391309,
+          "endMs": 391810,
+          "role": "narrator"
+        },
+        {
+          "text": "she",
+          "startMs": 392074,
+          "endMs": 392245,
+          "role": "narrator"
+        },
+        {
+          "text": "sat",
+          "startMs": 392258,
+          "endMs": 392536,
+          "role": "narrator"
+        },
+        {
+          "text": "on",
+          "startMs": 392549,
+          "endMs": 392641,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 392654,
+          "endMs": 392746,
+          "role": "narrator"
+        },
+        {
+          "text": "mat",
+          "startMs": 392759,
+          "endMs": 393063,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 393076,
+          "endMs": 393168,
+          "role": "narrator"
+        },
+        {
+          "text": "looked",
+          "startMs": 393182,
+          "endMs": 393485,
+          "role": "narrator"
+        },
+        {
+          "text": "less",
+          "startMs": 393498,
+          "endMs": 393749,
+          "role": "narrator"
+        },
+        {
+          "text": "pale",
+          "startMs": 393762,
+          "endMs": 394263,
+          "role": "narrator"
+        },
+        {
+          "text": "Khalifah",
+          "startMs": 395189,
+          "endMs": 395757,
+          "role": "narrator"
+        },
+        {
+          "text": "sat",
+          "startMs": 395770,
+          "endMs": 396087,
+          "role": "narrator"
+        },
+        {
+          "text": "by",
+          "startMs": 396100,
+          "endMs": 396218,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 396232,
+          "endMs": 396376,
+          "role": "narrator"
+        },
+        {
+          "text": "empty",
+          "startMs": 396390,
+          "endMs": 396706,
+          "role": "narrator"
+        },
+        {
+          "text": "chest",
+          "startMs": 396719,
+          "endMs": 397181,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 397194,
+          "endMs": 397300,
+          "role": "narrator"
+        },
+        {
+          "text": "shook",
+          "startMs": 397314,
+          "endMs": 397643,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 397657,
+          "endMs": 397788,
+          "role": "narrator"
+        },
+        {
+          "text": "head",
+          "startMs": 397801,
+          "endMs": 398039,
+          "role": "narrator"
+        },
+        {
+          "text": "at",
+          "startMs": 398052,
+          "endMs": 398184,
+          "role": "narrator"
+        },
+        {
+          "text": "it",
+          "startMs": 398197,
+          "endMs": 398461,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "“I thought I had bought trouble,” he said. “Instead I bought a locked nap.”",
+      "startChar": 4791,
+      "endChar": 4862,
+      "startMs": 399487,
+      "endMs": 405507,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 399487,
+          "endMs": 399620,
+          "role": "khalifah"
+        },
+        {
+          "text": "thought",
+          "startMs": 399633,
+          "endMs": 399899,
+          "role": "khalifah"
+        },
+        {
+          "text": "I",
+          "startMs": 399912,
+          "endMs": 400004,
+          "role": "khalifah"
+        },
+        {
+          "text": "had",
+          "startMs": 400018,
+          "endMs": 400217,
+          "role": "khalifah"
+        },
+        {
+          "text": "bought",
+          "startMs": 400230,
+          "endMs": 400456,
+          "role": "khalifah"
+        },
+        {
+          "text": "trouble",
+          "startMs": 400470,
+          "endMs": 400961,
+          "role": "khalifah"
+        },
+        {
+          "text": "he",
+          "startMs": 401981,
+          "endMs": 402141,
+          "role": "narrator"
+        },
+        {
+          "text": "said",
+          "startMs": 402154,
+          "endMs": 402580,
+          "role": "narrator"
+        },
+        {
+          "text": "Instead",
+          "startMs": 403875,
+          "endMs": 404353,
+          "role": "khalifah"
+        },
+        {
+          "text": "I",
+          "startMs": 404366,
+          "endMs": 404459,
+          "role": "khalifah"
+        },
+        {
+          "text": "bought",
+          "startMs": 404472,
+          "endMs": 404724,
+          "role": "khalifah"
+        },
+        {
+          "text": "a",
+          "startMs": 404737,
+          "endMs": 404790,
+          "role": "khalifah"
+        },
+        {
+          "text": "locked",
+          "startMs": 404803,
+          "endMs": 405096,
+          "role": "khalifah"
+        },
+        {
+          "text": "nap",
+          "startMs": 405109,
+          "endMs": 405507,
+          "role": "khalifah"
+        }
+      ]
+    },
+    {
+      "text": "“You bought a chance to help,” said the girl. “That is a better bargain.”",
+      "startChar": 4863,
+      "endChar": 4932,
+      "startMs": 406561,
+      "endMs": 412519,
+      "words": [
+        {
+          "text": "You",
+          "startMs": 406561,
+          "endMs": 406720,
+          "role": "girl686"
+        },
+        {
+          "text": "bought",
+          "startMs": 406733,
+          "endMs": 406986,
+          "role": "girl686"
+        },
+        {
+          "text": "a",
+          "startMs": 406999,
+          "endMs": 407065,
+          "role": "girl686"
+        },
+        {
+          "text": "chance",
+          "startMs": 407078,
+          "endMs": 407464,
+          "role": "girl686"
+        },
+        {
+          "text": "to",
+          "startMs": 407477,
+          "endMs": 407583,
+          "role": "girl686"
+        },
+        {
+          "text": "help",
+          "startMs": 407596,
+          "endMs": 408048,
+          "role": "girl686"
+        },
+        {
+          "text": "said",
+          "startMs": 409079,
+          "endMs": 409399,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 409412,
+          "endMs": 409518,
+          "role": "narrator"
+        },
+        {
+          "text": "girl",
+          "startMs": 409532,
+          "endMs": 410011,
+          "role": "narrator"
+        },
+        {
+          "text": "That",
+          "startMs": 411045,
+          "endMs": 411297,
+          "role": "girl686"
+        },
+        {
+          "text": "is",
+          "startMs": 411310,
+          "endMs": 411443,
+          "role": "girl686"
+        },
+        {
+          "text": "a",
+          "startMs": 411456,
+          "endMs": 411549,
+          "role": "girl686"
+        },
+        {
+          "text": "better",
+          "startMs": 411562,
+          "endMs": 411907,
+          "role": "girl686"
+        },
+        {
+          "text": "bargain",
+          "startMs": 411922,
+          "endMs": 412519,
+          "role": "girl686"
+        }
+      ]
+    },
+    {
+      "text": "They talked a little longer. She told him she would need to find her way in the morning. He promised to walk with her as far as the main street, so she would not be lost in the lanes. The night grew late. The neighbours’ windows went dark.",
+      "startChar": 4933,
+      "endChar": 5172,
+      "startMs": 413562,
+      "endMs": 430257,
+      "words": [
+        {
+          "text": "They",
+          "startMs": 413562,
+          "endMs": 413707,
+          "role": "narrator"
+        },
+        {
+          "text": "talked",
+          "startMs": 413720,
+          "endMs": 414142,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 414155,
+          "endMs": 414221,
+          "role": "narrator"
+        },
+        {
+          "text": "little",
+          "startMs": 414234,
+          "endMs": 414603,
+          "role": "narrator"
+        },
+        {
+          "text": "longer",
+          "startMs": 414616,
+          "endMs": 415143,
+          "role": "narrator"
+        },
+        {
+          "text": "She",
+          "startMs": 416068,
+          "endMs": 416292,
+          "role": "narrator"
+        },
+        {
+          "text": "told",
+          "startMs": 416306,
+          "endMs": 416595,
+          "role": "narrator"
+        },
+        {
+          "text": "him",
+          "startMs": 416608,
+          "endMs": 416753,
+          "role": "narrator"
+        },
+        {
+          "text": "she",
+          "startMs": 416766,
+          "endMs": 416937,
+          "role": "narrator"
+        },
+        {
+          "text": "would",
+          "startMs": 416950,
+          "endMs": 417122,
+          "role": "narrator"
+        },
+        {
+          "text": "need",
+          "startMs": 417136,
+          "endMs": 417293,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 417307,
+          "endMs": 417412,
+          "role": "narrator"
+        },
+        {
+          "text": "find",
+          "startMs": 417425,
+          "endMs": 417767,
+          "role": "narrator"
+        },
+        {
+          "text": "her",
+          "startMs": 417780,
+          "endMs": 417900,
+          "role": "narrator"
+        },
+        {
+          "text": "way",
+          "startMs": 417913,
+          "endMs": 418163,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 418176,
+          "endMs": 418294,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 418308,
+          "endMs": 418387,
+          "role": "narrator"
+        },
+        {
+          "text": "morning",
+          "startMs": 418400,
+          "endMs": 418953,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 419875,
+          "endMs": 420007,
+          "role": "narrator"
+        },
+        {
+          "text": "promised",
+          "startMs": 420020,
+          "endMs": 420469,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 420482,
+          "endMs": 420574,
+          "role": "narrator"
+        },
+        {
+          "text": "walk",
+          "startMs": 420587,
+          "endMs": 420890,
+          "role": "narrator"
+        },
+        {
+          "text": "with",
+          "startMs": 420903,
+          "endMs": 421034,
+          "role": "narrator"
+        },
+        {
+          "text": "her",
+          "startMs": 421047,
+          "endMs": 421219,
+          "role": "narrator"
+        },
+        {
+          "text": "as",
+          "startMs": 421233,
+          "endMs": 421391,
+          "role": "narrator"
+        },
+        {
+          "text": "far",
+          "startMs": 421404,
+          "endMs": 421693,
+          "role": "narrator"
+        },
+        {
+          "text": "as",
+          "startMs": 421706,
+          "endMs": 421838,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 421851,
+          "endMs": 421944,
+          "role": "narrator"
+        },
+        {
+          "text": "main",
+          "startMs": 421957,
+          "endMs": 422286,
+          "role": "narrator"
+        },
+        {
+          "text": "street",
+          "startMs": 422299,
+          "endMs": 422721,
+          "role": "narrator"
+        },
+        {
+          "text": "so",
+          "startMs": 422972,
+          "endMs": 423156,
+          "role": "narrator"
+        },
+        {
+          "text": "she",
+          "startMs": 423169,
+          "endMs": 423314,
+          "role": "narrator"
+        },
+        {
+          "text": "would",
+          "startMs": 423327,
+          "endMs": 423485,
+          "role": "narrator"
+        },
+        {
+          "text": "not",
+          "startMs": 423498,
+          "endMs": 423801,
+          "role": "narrator"
+        },
+        {
+          "text": "be",
+          "startMs": 423815,
+          "endMs": 423933,
+          "role": "narrator"
+        },
+        {
+          "text": "lost",
+          "startMs": 423946,
+          "endMs": 424315,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 424329,
+          "endMs": 424421,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 424434,
+          "endMs": 424513,
+          "role": "narrator"
+        },
+        {
+          "text": "lanes",
+          "startMs": 424526,
+          "endMs": 425159,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 426081,
+          "endMs": 426226,
+          "role": "narrator"
+        },
+        {
+          "text": "night",
+          "startMs": 426239,
+          "endMs": 426594,
+          "role": "narrator"
+        },
+        {
+          "text": "grew",
+          "startMs": 426607,
+          "endMs": 426871,
+          "role": "narrator"
+        },
+        {
+          "text": "late",
+          "startMs": 426884,
+          "endMs": 427384,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 428293,
+          "endMs": 428439,
+          "role": "narrator"
+        },
+        {
+          "text": "neighbours’",
+          "startMs": 428452,
+          "endMs": 428913,
+          "role": "narrator"
+        },
+        {
+          "text": "windows",
+          "startMs": 428926,
+          "endMs": 429466,
+          "role": "narrator"
+        },
+        {
+          "text": "went",
+          "startMs": 429480,
+          "endMs": 429716,
+          "role": "narrator"
+        },
+        {
+          "text": "dark",
+          "startMs": 429730,
+          "endMs": 430257,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "Khalifah gave the girl the mat and lay down near the door, with the broken chest pushed against the wall. He left the lid open, so no one could ever think of shutting her in again. The girl slept, this time in the open air of the room, safe and warm.",
+      "startChar": 5173,
+      "endChar": 5423,
+      "startMs": 431272,
+      "endMs": 447822,
+      "words": [
+        {
+          "text": "Khalifah",
+          "startMs": 431272,
+          "endMs": 431865,
+          "role": "narrator"
+        },
+        {
+          "text": "gave",
+          "startMs": 431878,
+          "endMs": 432181,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 432194,
+          "endMs": 432299,
+          "role": "narrator"
+        },
+        {
+          "text": "girl",
+          "startMs": 432313,
+          "endMs": 432629,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 432643,
+          "endMs": 432761,
+          "role": "narrator"
+        },
+        {
+          "text": "mat",
+          "startMs": 432774,
+          "endMs": 433090,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 433103,
+          "endMs": 433196,
+          "role": "narrator"
+        },
+        {
+          "text": "lay",
+          "startMs": 433209,
+          "endMs": 433407,
+          "role": "narrator"
+        },
+        {
+          "text": "down",
+          "startMs": 433420,
+          "endMs": 433749,
+          "role": "narrator"
+        },
+        {
+          "text": "near",
+          "startMs": 433762,
+          "endMs": 433920,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 433933,
+          "endMs": 434052,
+          "role": "narrator"
+        },
+        {
+          "text": "door",
+          "startMs": 434066,
+          "endMs": 434368,
+          "role": "narrator"
+        },
+        {
+          "text": "with",
+          "startMs": 434671,
+          "endMs": 434817,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 434830,
+          "endMs": 434948,
+          "role": "narrator"
+        },
+        {
+          "text": "broken",
+          "startMs": 434961,
+          "endMs": 435409,
+          "role": "narrator"
+        },
+        {
+          "text": "chest",
+          "startMs": 435422,
+          "endMs": 435831,
+          "role": "narrator"
+        },
+        {
+          "text": "pushed",
+          "startMs": 435844,
+          "endMs": 436173,
+          "role": "narrator"
+        },
+        {
+          "text": "against",
+          "startMs": 436186,
+          "endMs": 436595,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 436608,
+          "endMs": 436687,
+          "role": "narrator"
+        },
+        {
+          "text": "wall",
+          "startMs": 436700,
+          "endMs": 437175,
+          "role": "narrator"
+        },
+        {
+          "text": "He",
+          "startMs": 438086,
+          "endMs": 438231,
+          "role": "narrator"
+        },
+        {
+          "text": "left",
+          "startMs": 438244,
+          "endMs": 438507,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 438521,
+          "endMs": 438626,
+          "role": "narrator"
+        },
+        {
+          "text": "lid",
+          "startMs": 438639,
+          "endMs": 438851,
+          "role": "narrator"
+        },
+        {
+          "text": "open",
+          "startMs": 438864,
+          "endMs": 439311,
+          "role": "narrator"
+        },
+        {
+          "text": "so",
+          "startMs": 439548,
+          "endMs": 439733,
+          "role": "narrator"
+        },
+        {
+          "text": "no",
+          "startMs": 439746,
+          "endMs": 439996,
+          "role": "narrator"
+        },
+        {
+          "text": "one",
+          "startMs": 440009,
+          "endMs": 440286,
+          "role": "narrator"
+        },
+        {
+          "text": "could",
+          "startMs": 440299,
+          "endMs": 440471,
+          "role": "narrator"
+        },
+        {
+          "text": "ever",
+          "startMs": 440484,
+          "endMs": 440721,
+          "role": "narrator"
+        },
+        {
+          "text": "think",
+          "startMs": 440734,
+          "endMs": 441010,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 441024,
+          "endMs": 441129,
+          "role": "narrator"
+        },
+        {
+          "text": "shutting",
+          "startMs": 441142,
+          "endMs": 441590,
+          "role": "narrator"
+        },
+        {
+          "text": "her",
+          "startMs": 441604,
+          "endMs": 441788,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 441801,
+          "endMs": 441932,
+          "role": "narrator"
+        },
+        {
+          "text": "again",
+          "startMs": 441946,
+          "endMs": 442447,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 443369,
+          "endMs": 443513,
+          "role": "narrator"
+        },
+        {
+          "text": "girl",
+          "startMs": 443527,
+          "endMs": 443857,
+          "role": "narrator"
+        },
+        {
+          "text": "slept",
+          "startMs": 443870,
+          "endMs": 444371,
+          "role": "narrator"
+        },
+        {
+          "text": "this",
+          "startMs": 444608,
+          "endMs": 444818,
+          "role": "narrator"
+        },
+        {
+          "text": "time",
+          "startMs": 444831,
+          "endMs": 445174,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 445188,
+          "endMs": 445280,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 445293,
+          "endMs": 445398,
+          "role": "narrator"
+        },
+        {
+          "text": "open",
+          "startMs": 445411,
+          "endMs": 445753,
+          "role": "narrator"
+        },
+        {
+          "text": "air",
+          "startMs": 445766,
+          "endMs": 445885,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 445898,
+          "endMs": 446044,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 446057,
+          "endMs": 446149,
+          "role": "narrator"
+        },
+        {
+          "text": "room",
+          "startMs": 446162,
+          "endMs": 446531,
+          "role": "narrator"
+        },
+        {
+          "text": "safe",
+          "startMs": 446821,
+          "endMs": 447203,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 447216,
+          "endMs": 447334,
+          "role": "narrator"
+        },
+        {
+          "text": "warm",
+          "startMs": 447347,
+          "endMs": 447822,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "Khalifah stayed awake a little while, listening to the quiet. The chest that had stirred in the dark was only wood now. The mystery had become a simple kindness: a girl had been asleep, the lock had broken, and she had woken safe.",
+      "startChar": 5424,
+      "endChar": 5654,
+      "startMs": 448838,
+      "endMs": 464480,
+      "words": [
+        {
+          "text": "Khalifah",
+          "startMs": 448838,
+          "endMs": 449444,
+          "role": "narrator"
+        },
+        {
+          "text": "stayed",
+          "startMs": 449458,
+          "endMs": 449786,
+          "role": "narrator"
+        },
+        {
+          "text": "awake",
+          "startMs": 449800,
+          "endMs": 450130,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 450143,
+          "endMs": 450209,
+          "role": "narrator"
+        },
+        {
+          "text": "little",
+          "startMs": 450222,
+          "endMs": 450603,
+          "role": "narrator"
+        },
+        {
+          "text": "while",
+          "startMs": 450616,
+          "endMs": 450960,
+          "role": "narrator"
+        },
+        {
+          "text": "listening",
+          "startMs": 451210,
+          "endMs": 451684,
+          "role": "narrator"
+        },
+        {
+          "text": "to",
+          "startMs": 451697,
+          "endMs": 451803,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 451816,
+          "endMs": 451921,
+          "role": "narrator"
+        },
+        {
+          "text": "quiet",
+          "startMs": 451934,
+          "endMs": 452580,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 453505,
+          "endMs": 453636,
+          "role": "narrator"
+        },
+        {
+          "text": "chest",
+          "startMs": 453649,
+          "endMs": 454019,
+          "role": "narrator"
+        },
+        {
+          "text": "that",
+          "startMs": 454032,
+          "endMs": 454177,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 454190,
+          "endMs": 454335,
+          "role": "narrator"
+        },
+        {
+          "text": "stirred",
+          "startMs": 454348,
+          "endMs": 454744,
+          "role": "narrator"
+        },
+        {
+          "text": "in",
+          "startMs": 454757,
+          "endMs": 454849,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 454862,
+          "endMs": 454967,
+          "role": "narrator"
+        },
+        {
+          "text": "dark",
+          "startMs": 454980,
+          "endMs": 455337,
+          "role": "narrator"
+        },
+        {
+          "text": "was",
+          "startMs": 455350,
+          "endMs": 455508,
+          "role": "narrator"
+        },
+        {
+          "text": "only",
+          "startMs": 455521,
+          "endMs": 455837,
+          "role": "narrator"
+        },
+        {
+          "text": "wood",
+          "startMs": 455850,
+          "endMs": 456022,
+          "role": "narrator"
+        },
+        {
+          "text": "now",
+          "startMs": 456035,
+          "endMs": 456482,
+          "role": "narrator"
+        },
+        {
+          "text": "The",
+          "startMs": 457404,
+          "endMs": 457537,
+          "role": "narrator"
+        },
+        {
+          "text": "mystery",
+          "startMs": 457550,
+          "endMs": 458090,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 458103,
+          "endMs": 458288,
+          "role": "narrator"
+        },
+        {
+          "text": "become",
+          "startMs": 458301,
+          "endMs": 458617,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 458630,
+          "endMs": 458696,
+          "role": "narrator"
+        },
+        {
+          "text": "simple",
+          "startMs": 458709,
+          "endMs": 459184,
+          "role": "narrator"
+        },
+        {
+          "text": "kindness",
+          "startMs": 459197,
+          "endMs": 459856,
+          "role": "narrator"
+        },
+        {
+          "text": "a",
+          "startMs": 460053,
+          "endMs": 460119,
+          "role": "narrator"
+        },
+        {
+          "text": "girl",
+          "startMs": 460132,
+          "endMs": 460488,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 460502,
+          "endMs": 460673,
+          "role": "narrator"
+        },
+        {
+          "text": "been",
+          "startMs": 460686,
+          "endMs": 460844,
+          "role": "narrator"
+        },
+        {
+          "text": "asleep",
+          "startMs": 460857,
+          "endMs": 461371,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 461621,
+          "endMs": 461726,
+          "role": "narrator"
+        },
+        {
+          "text": "lock",
+          "startMs": 461739,
+          "endMs": 462017,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 462030,
+          "endMs": 462188,
+          "role": "narrator"
+        },
+        {
+          "text": "broken",
+          "startMs": 462201,
+          "endMs": 462754,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 462952,
+          "endMs": 463070,
+          "role": "narrator"
+        },
+        {
+          "text": "she",
+          "startMs": 463083,
+          "endMs": 463268,
+          "role": "narrator"
+        },
+        {
+          "text": "had",
+          "startMs": 463281,
+          "endMs": 463439,
+          "role": "narrator"
+        },
+        {
+          "text": "woken",
+          "startMs": 463452,
+          "endMs": 463887,
+          "role": "narrator"
+        },
+        {
+          "text": "safe",
+          "startMs": 463900,
+          "endMs": 464480,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "He closed his eyes. Outside, Baghdad slept. Inside, the lamp burned low, and the two of them rested until morning.",
+      "startChar": 5655,
+      "endChar": 5769,
+      "startMs": 465516,
+      "endMs": 475262,
+      "words": [
+        {
+          "text": "He",
+          "startMs": 465516,
+          "endMs": 465688,
+          "role": "narrator"
+        },
+        {
+          "text": "closed",
+          "startMs": 465701,
+          "endMs": 466176,
+          "role": "narrator"
+        },
+        {
+          "text": "his",
+          "startMs": 466189,
+          "endMs": 466347,
+          "role": "narrator"
+        },
+        {
+          "text": "eyes",
+          "startMs": 466360,
+          "endMs": 466848,
+          "role": "narrator"
+        },
+        {
+          "text": "Outside",
+          "startMs": 467761,
+          "endMs": 468367,
+          "role": "narrator"
+        },
+        {
+          "text": "Baghdad",
+          "startMs": 468577,
+          "endMs": 469093,
+          "role": "narrator"
+        },
+        {
+          "text": "slept",
+          "startMs": 469106,
+          "endMs": 469672,
+          "role": "narrator"
+        },
+        {
+          "text": "Inside",
+          "startMs": 470596,
+          "endMs": 471254,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 471478,
+          "endMs": 471598,
+          "role": "narrator"
+        },
+        {
+          "text": "lamp",
+          "startMs": 471611,
+          "endMs": 471966,
+          "role": "narrator"
+        },
+        {
+          "text": "burned",
+          "startMs": 471979,
+          "endMs": 472335,
+          "role": "narrator"
+        },
+        {
+          "text": "low",
+          "startMs": 472349,
+          "endMs": 472771,
+          "role": "narrator"
+        },
+        {
+          "text": "and",
+          "startMs": 473048,
+          "endMs": 473193,
+          "role": "narrator"
+        },
+        {
+          "text": "the",
+          "startMs": 473206,
+          "endMs": 473324,
+          "role": "narrator"
+        },
+        {
+          "text": "two",
+          "startMs": 473337,
+          "endMs": 473575,
+          "role": "narrator"
+        },
+        {
+          "text": "of",
+          "startMs": 473588,
+          "endMs": 473694,
+          "role": "narrator"
+        },
+        {
+          "text": "them",
+          "startMs": 473707,
+          "endMs": 473878,
+          "role": "narrator"
+        },
+        {
+          "text": "rested",
+          "startMs": 473891,
+          "endMs": 474300,
+          "role": "narrator"
+        },
+        {
+          "text": "until",
+          "startMs": 474313,
+          "endMs": 474696,
+          "role": "narrator"
+        },
+        {
+          "text": "morning",
+          "startMs": 474709,
+          "endMs": 475262,
+          "role": "narrator"
+        }
+      ]
+    },
+    {
+      "text": "A stirring chest may hide a sleeping guest, not a monster. A broken lock can still end in a simple kindness.",
+      "startChar": 5770,
+      "endChar": 5878,
+      "startMs": 476296,
+      "endMs": 484310,
+      "words": [
+        {
+          "text": "A",
+          "startMs": 476296,
+          "endMs": 476400,
+          "role": "moral"
+        },
+        {
+          "text": "stirring",
+          "startMs": 476415,
+          "endMs": 476887,
+          "role": "moral"
+        },
+        {
+          "text": "chest",
+          "startMs": 476901,
+          "endMs": 477299,
+          "role": "moral"
+        },
+        {
+          "text": "may",
+          "startMs": 477314,
+          "endMs": 477490,
+          "role": "moral"
+        },
+        {
+          "text": "hide",
+          "startMs": 477505,
+          "endMs": 477844,
+          "role": "moral"
+        },
+        {
+          "text": "a",
+          "startMs": 477859,
+          "endMs": 477933,
+          "role": "moral"
+        },
+        {
+          "text": "sleeping",
+          "startMs": 477947,
+          "endMs": 478463,
+          "role": "moral"
+        },
+        {
+          "text": "guest",
+          "startMs": 478479,
+          "endMs": 478936,
+          "role": "moral"
+        },
+        {
+          "text": "not",
+          "startMs": 479171,
+          "endMs": 479363,
+          "role": "moral"
+        },
+        {
+          "text": "a",
+          "startMs": 479378,
+          "endMs": 479437,
+          "role": "moral"
+        },
+        {
+          "text": "monster",
+          "startMs": 479451,
+          "endMs": 480041,
+          "role": "moral"
+        },
+        {
+          "text": "A",
+          "startMs": 481082,
+          "endMs": 481199,
+          "role": "moral"
+        },
+        {
+          "text": "broken",
+          "startMs": 481214,
+          "endMs": 481671,
+          "role": "moral"
+        },
+        {
+          "text": "lock",
+          "startMs": 481686,
+          "endMs": 481937,
+          "role": "moral"
+        },
+        {
+          "text": "can",
+          "startMs": 481952,
+          "endMs": 482128,
+          "role": "moral"
+        },
+        {
+          "text": "still",
+          "startMs": 482143,
+          "endMs": 482585,
+          "role": "moral"
+        },
+        {
+          "text": "end",
+          "startMs": 482600,
+          "endMs": 482806,
+          "role": "moral"
+        },
+        {
+          "text": "in",
+          "startMs": 482821,
+          "endMs": 482939,
+          "role": "moral"
+        },
+        {
+          "text": "a",
+          "startMs": 482954,
+          "endMs": 483027,
+          "role": "moral"
+        },
+        {
+          "text": "simple",
+          "startMs": 483042,
+          "endMs": 483514,
+          "role": "moral"
+        },
+        {
+          "text": "kindness",
+          "startMs": 483529,
+          "endMs": 484310,
+          "role": "moral"
+        }
+      ]
+    }
+  ]
+}

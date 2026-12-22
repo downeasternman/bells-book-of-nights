@@ -7,6 +7,11 @@
       "rate": "-5%",
       "pitch": "-2Hz"
     },
+    "moral": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-15%",
+      "pitch": "-30Hz"
+    },
     "narrator": {
       "voice": "en-GB-SoniaNeural",
       "rate": "-5%",
@@ -340,6 +345,13 @@
       "paraIndex": 27,
       "charStart": 0,
       "charEnd": 162
+    },
+    {
+      "role": "moral",
+      "text": "Grand plans built on unsold butter can smash the real jar. Keep today’s gift for today.",
+      "paraIndex": 28,
+      "charStart": 0,
+      "charEnd": 87
     }
   ],
   "flags": []

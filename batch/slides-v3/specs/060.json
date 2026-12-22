@@ -1,0 +1,92 @@
+{
+  "image": 60,
+  "title": "The Caliph Fries the Fish",
+  "age": "5+",
+  "burton": "060-v02-caliph-disguised-karims-lice-ridden.png",
+  "characters": {
+    "caliph": "The Caliph, Harun al-Rashid: the title card's cheerful man with a smooth block face and no beard.",
+    "karim": "Karim the fisherman: an older fisherman with a short grey beard.",
+    "nur": "Nur al-Din: a young man with black hair and a teal robe with a gold sash.",
+    "anis": "Anis al-Jalis: long dark hair under a sheer rose veil, a rose-pink gown, and a wooden lute.",
+    "ibrahim": "Shaykh Ibrahim: an old gardener with a white beard, a straw-coloured cap, and a brown robe.",
+    "jafar": "Ja'afar the wazir: a black beard, a tall white turban, and a dark blue robe."
+  },
+  "places": {
+    "river": "The river Tigris at sunset, wide and calm, with Baghdad's domes ahead.",
+    "garden": "The Caliph's walled garden by the Tigris at evening: fruit trees, a walnut tree, a grape trellis, a lit pavilion with lattice windows, and an open gate.",
+    "hut": "The gardener's hut in the garden at night: a brazier with a fire, a frying pan, fallen limes on the grass, and the lit pavilion above.",
+    "pavilion": "Inside the pavilion at night: lamps in lattice windows, cushions, and a low table."
+  },
+  "slides": [
+    {
+      "slide": 1,
+      "paragraph": 1,
+      "camera": "Wide shot of the river.",
+      "place": "river",
+      "cast": ["nur", "anis"],
+      "state": "",
+      "moment": "Nur al-Din and Anis al-Jalis sail a small boat toward Baghdad at sunset. Anis holds her lute.",
+      "caption": "Nur al-Din and Anis al-Jalis sail to Baghdad."
+    },
+    {
+      "slide": 2,
+      "paragraph": 3,
+      "camera": "Medium shot at the gate.",
+      "place": "garden",
+      "cast": ["ibrahim", "nur", "anis"],
+      "state": "",
+      "moment": "Old Shaykh Ibrahim stands at the open garden gate and waves the pair inside toward the lit pavilion.",
+      "caption": "The old gardener lets them rest in the garden."
+    },
+    {
+      "slide": 3,
+      "paragraph": 6,
+      "camera": "Medium-wide shot from a low angle.",
+      "place": "garden",
+      "cast": ["caliph", "jafar"],
+      "state": "The Caliph wears a plain merchant's robe in deep blue and a white turban.",
+      "moment": "The Caliph climbs the walnut tree and peeks into the pavilion's lit window, smiling at the music. Ja'afar waits below, looking worried.",
+      "caption": "The Caliph peeks in from a walnut tree."
+    },
+    {
+      "slide": 4,
+      "paragraph": 7,
+      "camera": "Wide shot by the river under the pavilion.",
+      "place": "garden",
+      "cast": ["karim", "caliph", "jafar"],
+      "state": "Karim wears the title card's outfit: a rainbow-striped turban in orange, teal, blue, and green with an orange jewel, a brown neck scarf, a cream patched shirt, a green vest, a red sash, patched green trousers, and brown boots. The Caliph wears a plain merchant's robe in deep blue and a white turban.",
+      "moment": "Under the pavilion windows Karim hauls up his net with a basket of bright, lively fish. The Caliph and Ja'afar watch, pleased.",
+      "caption": "Karim catches a basket of fine fish."
+    },
+    {
+      "slide": 5,
+      "paragraph": 9,
+      "camera": "Medium shot.",
+      "place": "garden",
+      "cast": ["caliph", "karim", "jafar"],
+      "state": "The Caliph pulls on Karim's outfit from the title card over his merchant robe: the rainbow-striped turban with an orange jewel, the brown neck scarf, the cream patched shirt, the green vest, and the red sash. Karim now holds the Caliph's handsome red cloak.",
+      "moment": "The Caliph swaps clothes with Karim. Karim holds up the handsome cloak, puzzled. Ja'afar's jaw drops.",
+      "caption": "The Caliph borrows the fisherman's clothes."
+    },
+    {
+      "slide": 6,
+      "paragraph": 16,
+      "camera": "Wide shot at night.",
+      "place": "hut",
+      "cast": ["caliph", "nur", "anis", "ibrahim"],
+      "state": "The Caliph wears the title card's outfit: a rainbow-striped turban in orange, teal, blue, and green with an orange jewel, a brown neck scarf, a cream patched shirt, a green vest, a red sash, patched green trousers, and brown boots.",
+      "moment": "The Caliph fries the fish in a pan over the brazier. A spark jumps and he laughs. Nur al-Din, Anis al-Jalis, and Shaykh Ibrahim lean out of the pavilion windows above, smiling at the smell.",
+      "caption": "The Caliph fries the fish with his own hands."
+    },
+    {
+      "slide": 7,
+      "paragraph": 18,
+      "camera": "Medium-wide shot inside the pavilion.",
+      "place": "pavilion",
+      "cast": ["anis", "caliph", "nur", "ibrahim"],
+      "state": "The Caliph wears the title card's outfit: a rainbow-striped turban in orange, teal, blue, and green with an orange jewel, a brown neck scarf, a cream patched shirt, a green vest, a red sash, patched green trousers, and brown boots.",
+      "moment": "Anis al-Jalis sings with her lute. The disguised Caliph claps and cheers. Nur al-Din and Shaykh Ibrahim laugh. An empty fish dish sits on the low table.",
+      "caption": "The fisherman cheers, “Good! Good! Good!”"
+    }
+  ]
+}

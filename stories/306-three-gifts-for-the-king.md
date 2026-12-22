@@ -45,3 +45,5 @@ This story stops at the gifts, because the gifts are wonder enough for one night
 Before the hall emptied, the king walked from gift to gift. He touched the golden trumpet, then the peacock’s wing, then the horse’s carved mane. “Today,” he said, “my kingdom has been given eyes, a clock, and wings.” The people cheered, not too loudly, because evening was coming and even a festival must end. The sages were led to guest rooms. The gifts were set where they could be guarded kindly. And King Sabur, who had begun the day on a throne, ended it among three wonders, content to let tomorrow ask its own questions.
 
 A child at the edge of the hall asked his mother which gift she liked best. She said the peacock, because it kept time. The child said the horse, because it flew. The king, overhearing, smiled and said both answers were good. A kingdom needs warning, and hours, and wonder. That night the three gifts stood together, and the festival slept.
+
+Moral: A kingdom needs warning, hours, and wonder. Both the peacock and the flying horse can be the right gift.

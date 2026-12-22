@@ -7,6 +7,11 @@
       "rate": "-5%",
       "pitch": "+8Hz"
     },
+    "moral": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-15%",
+      "pitch": "-30Hz"
+    },
     "narrator": {
       "voice": "en-GB-SoniaNeural",
       "rate": "-5%",
@@ -422,6 +427,13 @@
       "paraIndex": 24,
       "charStart": 0,
       "charEnd": 311
+    },
+    {
+      "role": "moral",
+      "text": "Courage and a well-told tale can stand up to a harsh rule. Shahrazad is ready to try.",
+      "paraIndex": 25,
+      "charStart": 0,
+      "charEnd": 85
     }
   ],
   "flags": []

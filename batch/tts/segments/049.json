@@ -1,0 +1,305 @@
+{
+  "image": 49,
+  "reviewed": true,
+  "roles": {
+    "hunchback049": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-5%",
+      "pitch": "+0Hz"
+    },
+    "king": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-5%",
+      "pitch": "-8Hz"
+    },
+    "moral": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-15%",
+      "pitch": "-30Hz"
+    },
+    "narrator": {
+      "voice": "en-GB-SoniaNeural",
+      "rate": "-5%",
+      "pitch": "+0Hz"
+    },
+    "silentman": {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-5%",
+      "pitch": "-4Hz"
+    },
+    "wife": {
+      "voice": "en-GB-SoniaNeural",
+      "rate": "-5%",
+      "pitch": "+4Hz"
+    }
+  },
+  "segments": [
+    {
+      "role": "narrator",
+      "text": "In a city of China there lived a tailor who loved a merry evening. He and his wife liked music, and lanterns, and a table with friends around it. One night, coming home from a walk, they met a hunchback in the street. The hunchback’s face was so comic that even a sad person might smile. He was singing a little song about cups and moonlight. They invited him home. The tailor went to the market and bought fried fish, bread, lemons, and sweets.",
+      "paraIndex": 0,
+      "charStart": 0,
+      "charEnd": 445
+    },
+    {
+      "role": "narrator",
+      "text": "They sat down to supper. The tailor’s wife, meaning to be jolly, put a large piece of fish into the hunchback’s mouth and said,",
+      "paraIndex": 1,
+      "charStart": 0,
+      "charEnd": 128
+    },
+    {
+      "role": "wife",
+      "text": "Swallow it all at once.",
+      "paraIndex": 1,
+      "charStart": 129,
+      "charEnd": 152
+    },
+    {
+      "role": "narrator",
+      "text": "The hunchback swallowed. A fish bone stuck in his throat. He coughed, and hiccuped, and then he sat very still, with his eyes shut, and did not answer when they spoke.",
+      "paraIndex": 1,
+      "charStart": 153,
+      "charEnd": 321
+    },
+    {
+      "role": "narrator",
+      "text": "The tailor and his wife were frightened. They thought he had choked and would not wake. They did not want the neighbours to blame them, so they carried him through the streets, saying he was ill and needed a doctor. They left him at the house of a Jewish doctor and hurried away.",
+      "paraIndex": 2,
+      "charStart": 0,
+      "charEnd": 279
+    },
+    {
+      "role": "narrator",
+      "text": "The doctor came downstairs in the dark and bumped into the hunchback, who toppled over and lay still. The doctor thought the fall had made things worse. He and his wife carried the hunchback to the roof and lowered him into the house of their neighbour, the Reeve, who looked after the Sultan’s kitchen.",
+      "paraIndex": 3,
+      "charStart": 0,
+      "charEnd": 303
+    },
+    {
+      "role": "narrator",
+      "text": "The Reeve came home, saw a figure in the corner, and thought a thief had come for the kitchen scraps. He shouted. The hunchback did not answer. The Reeve pushed him, and the hunchback slid down the wall. The Reeve, sure he had caused a terrible accident, carried him out and left him in the street, where a Nazarene broker stumbled over him in the dark.",
+      "paraIndex": 4,
+      "charStart": 0,
+      "charEnd": 353
+    },
+    {
+      "role": "narrator",
+      "text": "By morning the tailor, the doctor, the Reeve, and the broker were all in a muddle, each sure that he was the one who had harmed the hunchback. They were brought before the King of China. Each told his story. Each blamed himself. The tailor spoke of the supper. The doctor spoke of the dark stairs. The Reeve spoke of the kitchen scraps. The broker spoke of the street. The hunchback lay among them, still and silent, and the court was full of worried faces. Nobody thought to look closely, or to listen for a breath.",
+      "paraIndex": 5,
+      "charStart": 0,
+      "charEnd": 516
+    },
+    {
+      "role": "narrator",
+      "text": "The King listened, and shook his head.",
+      "paraIndex": 6,
+      "charStart": 0,
+      "charEnd": 39
+    },
+    {
+      "role": "king",
+      "text": "This is a tangle,",
+      "paraIndex": 6,
+      "charStart": 40,
+      "charEnd": 57
+    },
+    {
+      "role": "narrator",
+      "text": "he said.",
+      "paraIndex": 6,
+      "charStart": 58,
+      "charEnd": 68
+    },
+    {
+      "role": "king",
+      "text": "Before I decide anything, bring me the barber who was locked up yesterday for talking too much at a feast. I wish to hear him. Perhaps a new voice will untie the knot.",
+      "paraIndex": 6,
+      "charStart": 69,
+      "charEnd": 236
+    },
+    {
+      "role": "narrator",
+      "text": "The barber was brought. He was an old man with a white beard, and he looked at the company with great interest.",
+      "paraIndex": 7,
+      "charStart": 0,
+      "charEnd": 112
+    },
+    {
+      "role": "silentman",
+      "text": "Why is everyone so solemn?",
+      "paraIndex": 7,
+      "charStart": 113,
+      "charEnd": 139
+    },
+    {
+      "role": "narrator",
+      "text": "he asked.",
+      "paraIndex": 7,
+      "charStart": 140,
+      "charEnd": 151
+    },
+    {
+      "role": "silentman",
+      "text": "And why is that hunchback lying there as if he were asleep at a party?",
+      "paraIndex": 7,
+      "charStart": 152,
+      "charEnd": 222
+    },
+    {
+      "role": "narrator",
+      "text": "They told him the story of the supper, and the fish, and the dark stairs, and the rooftop, and the street. The barber knelt beside the hunchback, looked at his face, and began to laugh.",
+      "paraIndex": 8,
+      "charStart": 0,
+      "charEnd": 185
+    },
+    {
+      "role": "silentman",
+      "text": "There is wonder in every quiet hour,",
+      "paraIndex": 9,
+      "charStart": 1,
+      "charEnd": 37
+    },
+    {
+      "role": "narrator",
+      "text": "he said,",
+      "paraIndex": 9,
+      "charStart": 38,
+      "charEnd": 48
+    },
+    {
+      "role": "silentman",
+      "text": "but this quiet is not what you think. There is still breath in him.",
+      "paraIndex": 9,
+      "charStart": 49,
+      "charEnd": 116
+    },
+    {
+      "role": "narrator",
+      "text": "He took a little pot of ointment from his belt and rubbed the hunchback’s neck. Then he used a pair of tweezers, gently, and drew out the piece of fish with the bone still in it. The hunchback sneezed a huge sneeze. He sat up. He rubbed his face. He looked around at the King, and the tailor, and the doctor, and the Reeve, and the broker, and the barber, and he said,",
+      "paraIndex": 10,
+      "charStart": 0,
+      "charEnd": 369
+    },
+    {
+      "role": "hunchback049",
+      "text": "What a strange place for a nap.",
+      "paraIndex": 10,
+      "charStart": 370,
+      "charEnd": 401
+    },
+    {
+      "role": "narrator",
+      "text": "Everyone stared. Then everyone laughed. The King of China laughed until he had to wipe his eyes. The hunchback stood up among them, alive and grinning, a little hoarse, and very hungry. He asked if there was any bread left from the night before, and the tailor, still amazed, said there was a lemon and a sweet.",
+      "paraIndex": 11,
+      "charStart": 0,
+      "charEnd": 311
+    },
+    {
+      "role": "hunchback049",
+      "text": "You thought I was gone,",
+      "paraIndex": 12,
+      "charStart": 1,
+      "charEnd": 24
+    },
+    {
+      "role": "narrator",
+      "text": "he said.",
+      "paraIndex": 12,
+      "charStart": 25,
+      "charEnd": 35
+    },
+    {
+      "role": "hunchback049",
+      "text": "I was only stuck. That fish was too big for one swallow.",
+      "paraIndex": 12,
+      "charStart": 36,
+      "charEnd": 92
+    },
+    {
+      "role": "narrator",
+      "text": "The tailor’s wife, who had been sent for, covered her face and then laughed too.",
+      "paraIndex": 13,
+      "charStart": 0,
+      "charEnd": 81
+    },
+    {
+      "role": "wife",
+      "text": "I meant it as a joke,",
+      "paraIndex": 13,
+      "charStart": 82,
+      "charEnd": 103
+    },
+    {
+      "role": "narrator",
+      "text": "she said.",
+      "paraIndex": 13,
+      "charStart": 104,
+      "charEnd": 115
+    },
+    {
+      "role": "wife",
+      "text": "I will never stuff a guest’s mouth again.",
+      "paraIndex": 13,
+      "charStart": 116,
+      "charEnd": 157
+    },
+    {
+      "role": "narrator",
+      "text": "The King lifted his hand.",
+      "paraIndex": 14,
+      "charStart": 0,
+      "charEnd": 26
+    },
+    {
+      "role": "king",
+      "text": "No one here meant harm,",
+      "paraIndex": 14,
+      "charStart": 27,
+      "charEnd": 50
+    },
+    {
+      "role": "narrator",
+      "text": "he said.",
+      "paraIndex": 14,
+      "charStart": 51,
+      "charEnd": 61
+    },
+    {
+      "role": "king",
+      "text": "You were all confused, and you all tried to hide a fright. I pardon the company. Go home in peace. Tailor, you shall sew for the palace. Hunchback, you shall have a new coat, and a supper with no bones. Barber, you have talked to some purpose today.",
+      "paraIndex": 14,
+      "charStart": 62,
+      "charEnd": 311
+    },
+    {
+      "role": "narrator",
+      "text": "The company bowed. The hunchback stood in the middle of them, alive, while the King smiled from his throne. The tailor shook the hunchback’s hand. The doctor bowed. The Reeve wiped his forehead. The broker laughed with relief. The muddle was over. The blame had been only a misunderstanding. The fish bone was gone, and the court that had gathered in worry went out into the sunlight talking and laughing. Children in the street heard the news and ran to tell their friends that the hunchback had stood up.",
+      "paraIndex": 15,
+      "charStart": 0,
+      "charEnd": 506
+    },
+    {
+      "role": "narrator",
+      "text": "That night the tailor and his wife sat quietly at home. The hunchback sent them a message: he was well, and he hoped they would invite him again, if the fish was cut small. They sent back a loaf of bread and a promise to chew slowly. The King of China had the story written down, because a hunchback who stood up after everyone had given him up was a wonder worth remembering.",
+      "paraIndex": 16,
+      "charStart": 0,
+      "charEnd": 376
+    },
+    {
+      "role": "narrator",
+      "text": "And so the pardon held, and the hunchback stood alive among them, and the city slept more easily for knowing that a fright can end in a sneeze, a laugh, and a king’s kind word.",
+      "paraIndex": 17,
+      "charStart": 0,
+      "charEnd": 176
+    },
+    {
+      "role": "moral",
+      "text": "A fright can end in a sneeze, a laugh, and a king’s kind word. The hunchback can stand up alive among them.",
+      "paraIndex": 18,
+      "charStart": 0,
+      "charEnd": 107
+    }
+  ],
+  "flags": []
+}

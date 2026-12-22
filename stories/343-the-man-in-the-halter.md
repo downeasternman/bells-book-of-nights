@@ -63,3 +63,5 @@ He did not chase anyone. He did not shout. He only shook his head slowly, the wa
 He started back along the road, the empty halter over his arm, already thinking of the tale he would tell.
 
 The dust settled. And that moment stayed clear: a simple man turning on the road, and a stranger standing where the donkey should have been.
+
+Moral: A simple heart can be fooled by a clever tale. Yesterday he led a donkey; today a man stood in the halter.

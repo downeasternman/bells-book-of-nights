@@ -1,0 +1,91 @@
+{
+  "image": 187,
+  "title": "The Laugh That Gave Her Away",
+  "age": "5+",
+  "burton": "187-v03-budur-still-dressed-king.png",
+  "characters": {
+    "budur": "Budur dressed as the king: a big gold crown with coloured jewels, round black glasses, a stick-on curly brown beard, curly dark hair, a long silver-grey patterned king's coat with gold trim, and brown sandals.",
+    "hayat": "Hayat al-Nufus: long black hair and a royal blue robe with gold trim.",
+    "prince": "Kamar al-Zaman: short brown hair, clean-shaven, and a plain green gardener's tunic.",
+    "armanus": "Old King Armanus: a long white beard, a tall gold crown, and a gold robe.",
+    "guards": "Palace guards in silver toy helmets and red tunics. Their spears always point straight up.",
+    "servants": "Palace servants in tan and white robes."
+  },
+  "places": {
+    "tent": "A travelling tent: patterned rugs, cushions, and a lantern.",
+    "throne_room": "The City of Ebony throne room at night: tall arched windows with starry skies, a golden throne, red and blue cushions, a soft red sofa, and a gold lamp on a little table.",
+    "court": "A palace garden court in daylight with a fountain, arches, and potted palms."
+  },
+  "slides": [
+    {
+      "slide": 1,
+      "paragraph": 1,
+      "camera": "Medium shot.",
+      "place": "tent",
+      "cast": ["budur"],
+      "state": "Budur has not put on the disguise yet: long wavy dark hair and a cream gown. She holds up the patterned king's coat and the stick-on beard, with a sneaky grin.",
+      "moment": "Alone in the tent, Budur holds up her husband's coat and a curly stick-on beard, getting ready to pretend to be him.",
+      "caption": "Budur makes a plan."
+    },
+    {
+      "slide": 2,
+      "paragraph": 2,
+      "camera": "Wide shot.",
+      "place": "throne_room",
+      "cast": ["armanus", "budur", "hayat", "guards"],
+      "state": "It is daytime, and sunlight comes through the windows.",
+      "moment": "Old King Armanus happily places the big jewelled crown on Budur's head. Hayat al-Nufus watches and claps.",
+      "caption": "Budur becomes the king of Ebony."
+    },
+    {
+      "slide": 3,
+      "paragraph": 4,
+      "camera": "Medium shot.",
+      "place": "throne_room",
+      "cast": ["budur", "prince", "servants"],
+      "state": "It is daytime. Kamar al-Zaman is dusty from the road.",
+      "moment": "Dusty Kamar al-Zaman stands before the throne scratching his head, puzzled. Budur, on the throne, hides a big smile behind her hand.",
+      "caption": "Budur knows him at once. He does not know her."
+    },
+    {
+      "slide": 4,
+      "paragraph": 5,
+      "camera": "Medium shot.",
+      "place": "court",
+      "cast": ["budur", "hayat", "prince"],
+      "state": "Kamar al-Zaman now wears a clean blue robe with gold trim.",
+      "moment": "Budur and Hayat al-Nufus peek around a pillar, whispering and giggling, while Kamar al-Zaman waters the palms in the court.",
+      "caption": "How long will you keep him guessing?"
+    },
+    {
+      "slide": 5,
+      "paragraph": 13,
+      "camera": "Medium shot.",
+      "place": "throne_room",
+      "cast": ["budur", "prince", "hayat"],
+      "state": "Kamar al-Zaman wears the clean blue robe with gold trim. Hayat al-Nufus peeks out from behind a curtain.",
+      "moment": "Budur on the throne asks a riddle, with a thought bubble showing a tent, a sash, and a red jewel. Kamar al-Zaman's eyes go wide.",
+      "caption": "Do you remember a tent in a meadow?"
+    },
+    {
+      "slide": 6,
+      "paragraph": 15,
+      "camera": "Close shot.",
+      "place": "throne_room",
+      "cast": ["budur", "prince"],
+      "state": "Kamar al-Zaman wears the clean blue robe with gold trim. The stick-on beard slips sideways as Budur laughs.",
+      "moment": "Budur bursts out laughing and holds the arm of the throne. Her stick-on beard slides sideways. Kamar al-Zaman stares with his mouth open.",
+      "caption": "Then Budur laughed!"
+    },
+    {
+      "slide": 7,
+      "paragraph": 19,
+      "camera": "Medium shot.",
+      "place": "throne_room",
+      "cast": ["budur", "prince", "hayat"],
+      "state": "Kamar al-Zaman wears the clean blue robe with gold trim. Budur is still in the king's coat, with the beard hanging off one ear.",
+      "moment": "Budur and Kamar al-Zaman hug tightly. Her big crown tips sideways. Hayat al-Nufus comes out from behind the curtain, laughing and clapping.",
+      "caption": "Together again at last!"
+    }
+  ]
+}

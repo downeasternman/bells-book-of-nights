@@ -50,3 +50,5 @@ They were given supper and a quiet room. Outside, Baghdad settled into evening. 
 In the morning a servant folded the hat and cloak and put them in a chest. The chess expert sent a short note, thanking the Caliph for the fresh cloak and admitting that he had been fairly beaten. Tawaddud read the note and smiled. She asked that the hat be returned, if the expert wished. Harun al-Rashid said that was kindly done. The board was set away. The pieces slept in their box. The palace day began again, ordinary and bright.
 
 Abu al-Husn asked Tawaddud whether she had been nervous. She said she had been careful, which was better than nervous. They walked in the palace garden before the next lesson. The game was finished. Tawaddud looked at the fountain and thought of quiet moves, one after another, until the pattern was clear. Then she went in to breakfast, and the court remembered the girl who had said checkmate three times.
+
+Moral: Careful moves, one after another, can beat a proud expert. Being careful is better than being nervous.
