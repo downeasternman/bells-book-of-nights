@@ -43,7 +43,7 @@ const Kingdom = (() => {
   function mountJewel(button, item) {
     const cover = new Image();
     cover.src = item.tile;
-    cover.alt = item.title;
+    cover.alt = storyTitle(item);
     cover.loading = "lazy";
     button.append(cover);
     const token = keepsakes[item.image];
@@ -228,7 +228,7 @@ const Kingdom = (() => {
         cheer(hub.querySelector(".jewel"));
       },"");
       mountJewel(b,item);
-      b.append(named("b","book-name",item.title),
+      b.append(named("b","book-name",storyTitle(item)),
         named("em","book-actions",[read.has(item.image) && "Read", heard.has(item.image) && "Heard", quizzes.has(item.image) && "Quiz ✓"].filter(Boolean).join(" · ")));
       grid.append(b);
     }

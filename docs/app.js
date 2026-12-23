@@ -299,7 +299,7 @@ function openLockedStory(item) {
   lockVersion++;
   pendingStory = item;
   lock.hidden = false;
-  lockTitle.textContent = item ? item.title : "Parent mode";
+  lockTitle.textContent = item ? storyTitle(item) : "Parent mode";
   lockInput.value = "";
   lockFeedback.textContent = "";
   lockForm.querySelector("button[type=submit]").disabled = false;
@@ -468,23 +468,29 @@ function renderLeaderboard() {
 function continueId() {
   return Number(localStorage.getItem(playerKey("continue")) || "0");
 }
+// Format only at display time. Catalog titles and narration stay unchanged.
+function storyTitle(item, title = item.title) {
+  const prefix = String(item.image).padStart(3, "0") + " ";
+  return title.startsWith(prefix) ? title : prefix + title;
+}
 function addTile(item, greyed, target) {
+  const label = storyTitle(item);
   const read = readSet();
   const played = finishedSet();
   const button = document.createElement("button");
   button.type = "button";
   button.className = greyed ? "tile greyed" : "tile";
   if (!greyed && item.image === continueId()) button.classList.add("glow");
-  button.setAttribute("aria-label", greyed ? `${item.title}, locked` : item.title);
+  button.setAttribute("aria-label", greyed ? `${label}, locked` : label);
   const img = document.createElement("img");
   img.src = item.tile;
-  img.alt = item.title;
+  img.alt = label;
   const badge = document.createElement("span");
   badge.className = "age-badge";
   badge.textContent = item.age;
   const title = document.createElement("span");
   title.className = "tile-title";
-  title.textContent = item.title;
+  title.textContent = label;
   button.append(img, badge, title);
   if (greyed) {
     const mark = document.createElement("span");
@@ -675,7 +681,7 @@ function renderFeatured(open) {
   img.src = choice.item.tile;
   img.alt = "";
   const text = document.createElement("span");
-  text.textContent = `${choice.label} ${choice.item.title}`;
+  text.textContent = `${choice.label} ${storyTitle(choice.item)}`;
   featuredBtn.append(img, text);
   featuredBtn.onclick = () => {
     playSfx("whoosh");
@@ -797,7 +803,8 @@ function renderPips() {
 }
 function setSlideCaption(slide) {
   const caption = document.getElementById("slide-caption");
-  caption.textContent = (slide && slide.caption) || (playItem && playItem.title) || "";
+  const text = slide?.caption;
+  caption.textContent = playItem && (!text || slide.src === playItem.tile || text === playItem.title) ? storyTitle(playItem) : text || "";
 }
 let slideVersion = 0;
 function showSlide(index) {
@@ -913,7 +920,7 @@ function finishStory(item, listened, quiz) {
   extras.id = "story-prizes";
   const cover = new Image();
   cover.src = item.tile;
-  cover.alt = item.title;
+  cover.alt = storyTitle(item);
   extras.append(cover);
   if (kingdomPlayer() && first) {
     const jewel = document.createElement("p");
@@ -1014,7 +1021,7 @@ async function openPlay(item, prepared) {
   shelfView.hidden = true;
   storyView.hidden = true;
   playView.hidden = false;
-  document.getElementById("play-title").textContent = item.title;
+  document.getElementById("play-title").textContent = storyTitle(item);
   document.getElementById("play-age").textContent = item.age;
   musicToggle.textContent = musicOn ? "Music on!" : "Music off!";
   progress.disabled = true;
@@ -1162,14 +1169,15 @@ async function openStory(item) {
   const head = document.createElement("div");
   head.className = "story-head";
   const title = document.createElement("h2");
-  title.textContent = story.title;
+  const displayTitle = storyTitle(item, story.title);
+  title.textContent = displayTitle;
   const badge = document.createElement("span");
   badge.className = "age-badge";
   badge.textContent = item.age;
   head.append(title, badge);
   storyEl.appendChild(head);
 
-  addPictureFrame(item.tile, "title-card", item.title, item.slides ? item.title : "The picture!");
+  addPictureFrame(item.tile, "title-card", displayTitle, item.slides ? displayTitle : "The picture!");
   const slides = loadSlides(item);
   if (!preview && hasVoice(item)) storyEl.appendChild(makePlayButton(item, slides));
   for (const label of story.labels) {
@@ -1190,11 +1198,11 @@ async function openStory(item) {
     storySlides
       .filter((slide) => slide.paragraph === paragraphNumber)
       .forEach((slide) => {
-        addPictureFrame(slide.src, "scene", item.title, slide.caption || item.title);
+        addPictureFrame(slide.src, "scene", displayTitle, slide.caption || displayTitle);
       });
   });
   if (!storySlides.length) {
-    addPictureFrame(item.fallbackScene || item.scene, "scene", item.title, "The scene!");
+    addPictureFrame(item.fallbackScene || item.scene, "scene", displayTitle, "The scene!");
   }
 
   if (preview) {
@@ -1218,7 +1226,7 @@ async function openStory(item) {
     note.textContent = story.note;
     storyEl.appendChild(note);
   }
-  addPictureFrame(item.original, "original", item.title, "The old picture!");
+  addPictureFrame(item.original, "original", displayTitle, "The old picture!");
 
   if (story.moral) {
     const moral = document.createElement("div");

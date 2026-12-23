@@ -1122,7 +1122,8 @@ test("Story jewels, quiz and palace islands keep independent progress", async t=
   await wait("#challenge-records:has-text('1 quiz won')");
   await wait("#album .book-actions:has-text('Read · Heard · Quiz')");
   assert.equal(await page.locator("#album .jewels button").count(),1);
-  assert.equal(await page.locator("#album .jewels img").getAttribute("alt"), catalog.find(item => item.image === 5).title);
+  assert.equal(await page.locator("#album .jewels img").getAttribute("alt"), "005 The Bull Who Wanted a Day Off");
+  assert.equal(await page.locator("#album .book-name").textContent(),"005 The Bull Who Wanted a Day Off");
   await click(".jewels button");
   await wait(".jewel");
   for (const island of ["Palace","Oasis","Sky"]) {
@@ -1556,4 +1557,33 @@ test("Finn stacks five and five, earns once, then starts fresh",async t=>{
   await click(".magic-towers > button");
   assert.equal(await page.evaluate(()=>Games.wallet().counts),1);
   assert.equal(await page.evaluate(()=>Games.wallet().coins),"3");
+});
+
+test("stable story IDs appear once on the shelf, preview, page and player", async t => {
+  const { page, click, age, pick, submit, wait, state } = await setup(t, undefined, true);
+  await page.goto(base);
+  await pick("bell");
+  await wait('.tile[aria-label="908 The Ivory Tube"]');
+  assert.match(await page.locator("#featured").textContent(), /005 The Bull Who Wanted a Day Off/);
+  await age("5+");
+  await wait('.tile[aria-label="004 Shahrazad’s Brave Offer, locked"]');
+  const title = "046 The Wrong Boat";
+  await click('.tile[aria-label="046 The Wrong Boat, locked"]');
+  assert.equal(await page.locator("#lock-title").textContent(), title);
+  await submit("B");
+  await click("#lock-preview");
+  await wait("#unlock-story");
+  assert.equal(await page.locator(".story-head h2").textContent(), title);
+  assert.equal(await page.locator("#play-story").count(), 0);
+  await click("#unlock-story");
+  await submit("R46");
+  await click("#celebrate-ok");
+  await wait("#play-story");
+  assert.deepEqual((await state()).bell.earned,[46]);
+  assert.equal(await page.locator(".pic-caption").first().textContent(), title);
+  await click("#play-story");
+  await wait("#play-toggle:has-text('Pause')");
+  assert.equal(await page.locator("#play-title").textContent(), title);
+  assert.ok(await page.evaluate(()=>playAudio.src.endsWith("/audio/046.mp3")));
+  assert.deepEqual(await page.evaluate(()=>[playItem.title,storyTitle(playItem,storyTitle(playItem))]),["The Wrong Boat",title]);
 });
