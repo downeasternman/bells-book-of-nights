@@ -1,5 +1,5 @@
 // Bump the release here and in index.html together for each deployment.
-const RELEASE = "worlds2";
+const RELEASE = "worlds3";
 const ROOT = self.registration.scope;
 const PREFIX = "bell-nights:" + ROOT + ":";
 const CACHE = PREFIX + RELEASE;
@@ -15,6 +15,7 @@ const assets = new Set([
   ...code.map(file => file + "?v=" + RELEASE),
   "catalog.json", "unlocks.json", "app.webmanifest", "friends.webmanifest",
   "icons/chest-180.png", "icons/chest-192.png", "icons/chest-512.png",
+  "kingdom/finn.webp", "kingdom/ruby.webp", "kingdom/violet.webp",
   ...[2,5,6,70,71,72,73,74,75,76,77,78,80,81,82,83,84,85,86,87,88].map(id => "kingdom/" + id + ".webp"),
   ...["005","148","149","151","908"].map(id => "tiles/" + id + ".jpg")
 ].map(path => new URL(path, ROOT).href));

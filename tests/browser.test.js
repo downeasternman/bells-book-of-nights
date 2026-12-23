@@ -1343,7 +1343,12 @@ test("Finn earns, spends and reuses a dome without touching Bell’s wallet",asy
   await page.evaluate(s=>localStorage.setItem("bell-nights-rush-v1-bell",s),bell);
   await click('[data-player="finn"]');
   await click("#gift-ok");
-  await wait(".tiger .bell img[alt='Tiger']");
+  await wait(".tiger .bell img[alt='Finn'][src='kingdom/finn.webp']");
+  await page.emulateMedia({reducedMotion:"reduce"});
+  await click(".bell");
+  await wait("#album img[src='kingdom/finn.webp']");
+  assert.equal(await page.locator("#album .avatar-choices").count(),0);
+  await click("#back-plaza");
   assert.equal(await page.isVisible("#claim-gift"),false);
   await click(".pin:has-text('Animal Friends')");
   for (let i=0;i<4;i++) {
@@ -1485,3 +1490,49 @@ test("old 1B named claim stays spent and guests cannot open a refill",async t=>{
   assert.equal(await page.evaluate(()=>Games.wallet().coins),"1000000000");
   assert.equal(await page.evaluate(()=>localStorage.getItem("bell-nights-access-v2")),null);
 });
+
+for (const [width,height] of [[1024,768],[390,844]]) {
+  test("four avatars follow their own reader on the shelf, map and after reload at "+width,async t=>{
+    const {page,click,wait}=await setup(t,undefined,true);
+    await page.setViewportSize({width,height});
+    await page.goto(base);
+    await wait('#family-readers [data-player=bell] img[src="kingdom/2.webp"]');
+    await wait('#family-readers [data-player=finn] img[src="kingdom/finn.webp"]');
+    await click("#add-reader");
+    await wait("#reader-form .avatar-choices");
+    assert.equal(await page.locator("#reader-form .avatar-choices input").count(),4);
+    assert.ok(await page.locator("#reader-form .avatar-choices").evaluate(el=>el.scrollWidth<=el.clientWidth+1));
+    await page.locator("#reader-form .avatar-choices img").evaluateAll(images=>Promise.all(images.map(i=>i.decode())));
+    await page.fill("#reader-name","Sky");
+    await click('#reader-form [value="ruby"] + span');
+    await click('#reader-form button[type=submit]');
+    await click("#gift-ok");
+    await wait('.bell > img[src="kingdom/ruby.webp"]');
+    const id=await page.evaluate(()=>currentPlayer);
+    // Tap the middle of the floating character while it is still moving.
+    const box = await page.locator(".bell").boundingBox();
+    await page.touchscreen.tap(box.x+box.width/2,box.y+box.height/2);
+    await click('#album [value="violet"] + span');
+    await wait(".avatar-status:has-text('Saved')");
+    await click("#back-plaza");
+    await wait('.bell > img[src="kingdom/violet.webp"]');
+    await click(".pin:has-text('Story Portals')");
+    await wait('#hud-face img[src="kingdom/violet.webp"]');
+    await page.reload();
+    await wait('.bell > img[src="kingdom/violet.webp"]');
+    await click("header button:has-text('Switch reader')");
+    await wait('[data-player="'+id+'"] img[src="kingdom/violet.webp"]');
+    await click('#friend-reader-list [data-player="guest"]');
+    await click("#gift-ok");
+    await wait('.bell > img[src="kingdom/2.webp"]');
+    await click("footer button:has-text('My stats')");
+    await click('#album [value="finn"] + span');
+    await click("#back-plaza");
+    await wait('.bell > img[src="kingdom/finn.webp"]');
+    await wait(".pin:has-text('Puzzle Arena')");
+    assert.equal(await page.evaluate(()=>currentPlayer),"guest");
+    await click("header button:has-text('Switch reader')");
+    await click('[data-player="'+id+'"]');
+    await wait('.bell > img[src="kingdom/violet.webp"]');
+  });
+}

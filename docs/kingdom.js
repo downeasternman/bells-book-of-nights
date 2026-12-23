@@ -102,7 +102,7 @@ const Kingdom = (() => {
     const panel = document.createElement("section");
     if (little()) {
       panel.id = "album";
-      panel.append(named("h2","","🐯 Finn’s stats"),art(84,"Tiger"),
+      panel.append(named("h2","","🐯 Finn’s stats"),readerImage(currentPlayer,"Finn"),
         named("p","",books.length+" stories · "+(data.matches || 0)+" matches"),
         named("p","",data.owned.length+" decorations · "+data.coins+" coins"),
         button("Animal Friends",pals),button("My Kingdom",()=>palace()));
@@ -114,6 +114,23 @@ const Kingdom = (() => {
     panel.innerHTML = '<h2 id="stats-title" tabindex="-1"></h2><div class="stats-totals"></div><p class="star-count"></p><div id="challenge-records"></div><h3>My badges</h3><p class="ribbons"></p><h3>Today’s adventure</h3><p class="daily-progress"></p><h3>My treasures</h3><div class="loot"></div>';
     const title = panel.querySelector("h2");
     title.textContent = "🏆 " + playerName() + "’s stats";
+    if (GuestReaders.isGuest(currentPlayer)) {
+      const status = named("p","avatar-status","");
+      status.setAttribute("role","status");
+      let saved = GuestReaders.avatar(localStorage,currentPlayer);
+      const choices = avatarChoices(saved, choice => {
+        try {
+          if (!GuestReaders.setAvatar(localStorage,currentPlayer,choice)) throw Error("Avatar not saved");
+          saved = choice;
+          renderHud();
+          status.textContent = "Saved! See your avatar in the plaza.";
+        } catch {
+          choices.querySelector('input[value="'+saved+'"]').checked = true;
+          status.textContent = "Couldn’t save your avatar. Try again.";
+        }
+      });
+      title.after(choices,status);
+    }
     const wins = data.cozyWins || 0;
     const quizzes = loadSet(playerKey("quiz"));
     const passed = books.filter(book => quizzes.has(book.image)).length;
@@ -349,7 +366,7 @@ const Kingdom = (() => {
     const bell = button("",album,"bell");
     const description = "Open "+playerName()+"’s stats";
     bell.setAttribute("aria-label",description);
-    bell.append(art(little() ? 84 : 2,little() ? "Tiger" : playerName()));
+    bell.append(readerImage(currentPlayer,playerName()));
     if (!little() && treasures[data.treasure - 80]) {
       const gear = document.createElement("span");
       gear.className = "gear";
@@ -405,7 +422,7 @@ const Kingdom = (() => {
     const welcome = document.createElement("span");
     welcome.textContent = (currentTheme === "night" ? "Good night, " : "Welcome, ") +
       (currentPlayer === "guest" ? "adventurer" : PLAYER_NAMES[currentPlayer]) + "!";
-    footer.append(welcome,button("🏆 My stats",album));
+    footer.append(welcome,button(GuestReaders.isGuest(currentPlayer) ? "🏆 My stats & avatar" : "🏆 My stats",album));
     if (!GuestReaders.isGuest(currentPlayer)) {
       const adults = button("🔒 Grown-ups", () => {
         shelf();
