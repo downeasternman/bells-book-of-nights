@@ -4,9 +4,15 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Bell's Book of Nights</title>
-  <link rel="stylesheet" href="styles.css">
-  <link rel="stylesheet" href="games.css?v=world2">
-  <link rel="stylesheet" href="kingdom.css?v=world2">
+  <meta name="theme-color" content="#172955">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <link rel="apple-touch-icon" sizes="180x180" href="icons/chest-180.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="icons/chest-192.png">
+  <script src="install.js?v=kingdom1" defer></script>
+  <link rel="stylesheet" href="styles.css?v=kingdom1">
+  <link rel="stylesheet" href="games.css?v=kingdom1">
+  <link rel="stylesheet" href="kingdom.css?v=kingdom1">
 </head>
 <body class="theme-day">
   <div id="picker" hidden>
@@ -78,6 +84,7 @@
       <main id="shelf-view">
         <button id="little-pals" hidden>🐯 Animal friends</button>
         <button id="plaza-home" hidden>✦ Treasure Kingdom</button>
+        <p id="connection-note" role="status" hidden>You’re offline. Connect to the internet for stories and voices.</p>
         <div id="shelf-status" aria-live="polite"></div>
         <p id="rush-help" hidden>For caregivers · In Beat the Clock or Extreme, tap the seconds to pause. Choose Resume to restart the clock or No clock to keep this puzzle and play without time or life limits. Cozy Five starts untimed.</p>
         <button id="rush-open" hidden>⚡ Puzzle Rush <span></span></button>
@@ -188,17 +195,17 @@
     </div>
     <div id="game-content"></div>
   </dialog>
-  <script src="puzzle-languages.js?v=adaptive1"></script>
-  <script src="puzzle-generator.js?v=adaptive1"></script>
-  <script src="puzzle-rush.js?v=adaptive1"></script>
-  <script src="story-quiz.js"></script>
-  <script src="guest-readers.js"></script>
-  <script src="christmas-gift.js?v=readers1"></script>
-  <script src="adventure.js"></script>
-  <script src="games.js?v=world2"></script>
-  <script src="access.js?v=readers1"></script>
-  <script src="read-along.js"></script>
-  <script src="kingdom.js?v=world2"></script>
-  <script src="app.js?v=world2"></script>
+  <script src="puzzle-languages.js?v=kingdom1"></script>
+  <script src="puzzle-generator.js?v=kingdom1"></script>
+  <script src="puzzle-rush.js?v=kingdom1"></script>
+  <script src="story-quiz.js?v=kingdom1"></script>
+  <script src="guest-readers.js?v=kingdom1"></script>
+  <script src="christmas-gift.js?v=kingdom1"></script>
+  <script src="adventure.js?v=kingdom1"></script>
+  <script src="games.js?v=kingdom1"></script>
+  <script src="access.js?v=kingdom1"></script>
+  <script src="read-along.js?v=kingdom1"></script>
+  <script src="kingdom.js?v=kingdom1"></script>
+  <script src="app.js?v=kingdom1"></script>
 </body>
 </html>

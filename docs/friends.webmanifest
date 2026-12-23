@@ -1,0 +1,23 @@
+{
+  "name": "Treasure Kingdom Friends",
+  "short_name": "Treasure Pals",
+  "description": "Read stories, solve puzzles and build your kingdom.",
+  "lang": "en-GB",
+  "start_url": "./?guest=1&choose=1",
+  "scope": "./",
+  "display": "standalone",
+  "theme_color": "#172955",
+  "background_color": "#172955",
+  "icons": [
+    {
+      "src": "icons/chest-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/chest-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

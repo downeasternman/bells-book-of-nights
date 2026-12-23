@@ -1145,3 +1145,58 @@ body.theme-night .story-moral {
   .story-head h2 { font-size: 1.65rem; }
   body.play-open #sidebar { display: none; }
 }
+
+/* The same story card follows a read-aloud, a listen or a replay. */
+body:has(#celebrate:not([hidden])) { overflow: hidden; }
+#celebrate .picker-card { min-width: 0; overflow-wrap: anywhere; overscroll-behavior: contain; }
+#celebrate-text { font-size: clamp(1.2rem, 4.2vw, 1.6rem); }
+#story-prizes {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 4px;
+  margin-bottom: 10px;
+}
+#celebrate #story-prizes img {
+  grid-column: 1 / -1;
+  max-width: 100%;
+  margin: 2px auto 10px;
+  border: 4px solid var(--gold);
+  box-shadow: 0 3px 0 #865b34;
+}
+#story-prizes p { grid-column: 1 / -1; margin: 0 0 6px; }
+#celebrate #story-prizes button {
+  min-width: 0;
+  padding: 8px 4px;
+  touch-action: manipulation;
+  box-shadow: 0 3px 0 #352044;
+}
+#celebrate #story-prizes button:only-of-type { grid-column: 1 / -1; }
+#story-prizes .replay::before { content: "↻ "; }
+#celebrate #story-prizes button:active { transform: translateY(2px); box-shadow: none; }
+#story-prizes + #celebrate-ok { width: 100%; }
+
+/* Leave the story and the controls visible without game prompts at bedtime. */
+.theme-night #play-quiz,
+.theme-night .story-quiz,
+.theme-night #rush-open span { display: none; }
+.theme-night #celebrate { background: #070523cc; }
+.theme-night #celebrate .picker-card {
+  border: 3px solid #9d9ad9;
+  background: var(--card);
+  color: var(--night-ink);
+  box-shadow: 0 6px 0 #151137;
+}
+.theme-night #celebrate #story-prizes button,
+.theme-night #rush-open:not([hidden]),
+.theme-night #featured {
+  color: var(--night-ink);
+  background: #413b7d;
+  border: 2px solid #9d9ad9;
+  box-shadow: 0 3px 0 #110d38;
+}
+.theme-night #story-prizes + #celebrate-ok { background: #ded9fa; }
+@media (max-height: 480px) {
+  #celebrate .picker-card { padding: 10px 14px; }
+  #celebrate #story-prizes img { max-height: 14dvh; margin-bottom: 4px; }
+  #celebrate-text, #story-prizes { margin-bottom: 4px; }
+}

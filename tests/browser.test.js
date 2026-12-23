@@ -18,7 +18,9 @@ after(async () => { await browser?.close(); });
 
 async function setup(t, date = "2026-12-25T12:00:00", landscape = false) {
   const page = await browser.newPage({
-    timezoneId: "America/New_York", hasTouch: true, isMobile: true,
+    // Keep media stubs and route failures deterministic. The installed shell
+    // has independent coverage in install.test.js.
+    timezoneId: "America/New_York", hasTouch: true, isMobile: true, serviceWorkers: "block",
     viewport: landscape ? { width: 1024, height: 768 } : { width: 768, height: 1024 },
   });
   page.setDefaultTimeout(process.env.BOOK_CHROME_PATH ? 15000 : 4500);
@@ -48,11 +50,21 @@ async function setup(t, date = "2026-12-25T12:00:00", landscape = false) {
     return route.fulfill({ path: path.join(__dirname, "../docs", file) });
   });
   await page.clock.setFixedTime(new Date(date + "-05:00"));
-  const click = selector => page.locator(selector).first().tap();
+  const click = async selector => {
+    await page.locator(selector).first().tap();
+    // The island flashes briefly before the destination appears.
+    if (selector.startsWith(".pin")) await page.locator(".pin.entering").waitFor({state:"hidden"});
+  };
   const pick = async player => {
     await click('[data-player="' + player + '"]');
-    await click("#gift-ok");
-    if (player === "bell") await click(".pin:has-text('Story Portals')");
+    if (await page.evaluate(() => currentTheme === "night")) {
+      assert.equal(await page.isVisible("#gift"), false);
+      assert.equal(await page.isVisible("#kingdom"), false);
+      await page.waitForSelector("#shelf-view");
+    } else {
+      await click("#gift-ok");
+      if (player === "bell") await click(".pin:has-text('Story Portals')");
+    }
   };
   const age = label => page.locator("#ages button").filter({hasText:label}).tap();
   const submit = async code => {
@@ -290,6 +302,7 @@ test("Day playback pauses with its music, seeks both ways, and rewards a finish 
   assert.equal(await page.evaluate(() => sentenceIndex), 0);
   assert.equal(await page.evaluate(() => playSlideIndex), 0);
   await click("#music-toggle");
+  await click("#play-theme"); // Return to Day so the quiz can be offered.
   await click("#play-toggle");
   await wait("#play-toggle:has-text('Pause')");
   assert.equal(await page.evaluate(() => playMusic), null);
@@ -297,11 +310,15 @@ test("Day playback pauses with its music, seeks both ways, and rewards a finish 
     await page.evaluate(() => { playAudio.currentTime = playAudio.duration - 0.3; });
     await wait("#play-toggle:has-text('Play again')");
     assert.equal(await page.evaluate(() => localStorage.getItem("bell-nights-stars-bell")), "4");
+    await wait("#story-prizes button:has-text('Play again')");
+    assert.equal(await page.isVisible("#story-prizes:has-text('Story jewel saved')"), run === 0);
+    assert.equal(await page.isVisible("#story-prizes:has-text('Moon Coins')"), run === 0);
     if (!run) {
+      await click("#story-prizes button:has-text('Play again')");
+      await wait("#play-toggle:has-text('Pause')");
+    } else {
       await click("#celebrate-ok");
       await wait("#play-quiz");
-      await click("#play-toggle");
-      await wait("#play-toggle:has-text('Pause')");
     }
   }
   await click("#play-back");
@@ -440,6 +457,10 @@ test("a continuous Night story reaches every slide and the spoken moral", { time
   const { page, pick, click, wait } = await setup(t, "2026-12-25T21:00:00", true);
   await page.goto(base);
   await pick("bell");
+  await click("#rush-open");
+  await wait('#game [data-mode="calm"]');
+  assert.deepEqual(await page.locator("#game [data-mode]").evaluateAll(nodes => nodes.map(n => n.dataset.mode)), ["calm"]);
+  await click("#game-back");
   await page.getByRole("button", { name: "The Ivory Tube", exact: true }).tap();
   // The first scene starts 102 ms in. Observe the displayed images before
   // tapping Play so WebKit cannot advance past the cover before we subscribe.
@@ -461,6 +482,9 @@ test("a continuous Night story reaches every slide and the spoken moral", { time
   assert.deepEqual(await page.evaluate(() => [...seenSlides]),
     require("../docs/slides/908.json").map(slide => slide.src));
   assert.ok(await page.evaluate(() => sawMoral && playMusic.paused && playAudio.ended));
+  await wait("#story-prizes button:has-text('Play again')");
+  assert.doesNotMatch(await page.locator("#story-prizes").innerText(), /quiz|plaza|Moon Coins/i);
+  assert.equal(await page.isVisible("#play-quiz"), false);
   await click("#celebrate-ok");
   await click("#play-back");
   await wait(".story-moral");
@@ -572,7 +596,8 @@ test("Story quiz allows retries and one gold star across reloads", async t => {
   await pick("bell");
   await click(".tile");
   await click(".story-actions button");
-  await click(".story-actions button:has-text('Quiz')");
+  await wait("#story-prizes:has-text('Story jewel saved')");
+  await click("#story-prizes button:has-text('Play quiz')");
   await fitsGame(page);
   const correct = await page.evaluate(() => StoryQuiz[lastStoryItem.image][1]);
   const wrong = await page.evaluate(() => StoryQuiz[lastStoryItem.image][2]);
@@ -592,7 +617,7 @@ test("Story quiz allows retries and one gold star across reloads", async t => {
 });
 
 test("Rush picture puzzles only use finished accessible books", async t => {
-  const {page,click,pick,wait} = await setup(t, "2026-12-25T21:00:00",true);
+  const {page,click,pick,wait} = await setup(t, undefined, true);
   await page.goto(base);
   await pick("bell");
   await observeRush(page, ["order","match"]);
@@ -652,22 +677,31 @@ test("Cozy play, clock controls, hints, badges and sticker purchases survive rel
     await wait("#result:has-text('silver')");
   }
   await wait("#game:has-text('Well done')");
-  assert.equal((await wallet()).coins,"1003001000000");
+  assert.equal((await wallet()).coins,"2100000000");
   assert.equal((await wallet()).silver,6);
   await click('#game button:has-text("Sticker shop")');
   await fitsGame(page);
   await click('#game button:has-text("🏰")');
-  assert.equal((await wallet()).coins,"3001000000");
+  assert.equal((await wallet()).coins,"310000000");
   await click('#game button:has-text("Take off")');
   await click('#game button:has-text("Wear")');
   await page.reload();
   await click(".pin:has-text('Story Portals')");
   await wait('#rush-open:has-text("🏰")');
-  assert.equal((await wallet()).coins,"3001000000");
+  assert.equal((await wallet()).coins,"310000000");
   await click("#rush-open");
   await wait('#game:has-text("Five in a row")');
   await fitsGame(page);
   await click("#game-back");
+  await click("#plaza-home");
+  await click("footer button:has-text('My stats')");
+  await wait("#album .win-count:has-text('1 Cozy Five win')");
+  await wait("#challenge-records .record:has-text('Cozy Five'):has-text('Best 5')");
+  await wait("#challenge-records:has-text('5 puzzles solved')");
+  await wait("#album .loot .sticker:has-text('🏰')");
+  assert.equal((await wallet()).cozyWins,1);
+  await click("#back-plaza");
+  await click(".pin:has-text('Story Portals')");
   await click("#switch-player");
   await pick("finn");
   assert.equal(await page.evaluate(()=>localStorage.getItem("bell-nights-rush-v1-finn")),null);
@@ -714,7 +748,7 @@ for (const width of [1024,390]) {
     const wallet = () => page.evaluate(k=>JSON.parse(localStorage.getItem(k)),key);
     await page.goto(base);
     await page.evaluate(k=>localStorage.setItem(k,JSON.stringify({
-      sticker:"🐉",owned:["🐉"],coins:"2000000",silver:0,best:{both:12},ko:false
+      sticker:"🐉",owned:["🐉"],coins:"721000000",silver:0,best:{both:12},ko:false
     })),key);
     await click('[data-player="bell"]');
     await click("#gift-ok");
@@ -734,17 +768,17 @@ for (const width of [1024,390]) {
     await page.locator("#answers button").nth(await answerIndex(page)).tap();
     await wait("#result:has-text('silver')");
     await click("#game-back");
-    assert.equal((await wallet()).coins,"3000000");
+    assert.equal((await wallet()).coins,"1038000000");
     await click(".pin:has-text('Treasure Bazaar')");
     await click(".cards button:has-text('Tiger')");
     await click(".cards button:has-text('Tiger')");
-    assert.equal((await wallet()).coins,"2000000");
-    await click("#kingdom header button");
+    assert.equal((await wallet()).coins,"599000000");
+    await click("#back-plaza");
     await wait(".gear");
     await click(".pin:has-text('My Kingdom')");
-    await click(".tray button");
-    await click(".tray button");
-    assert.equal((await wallet()).coins,"1000000");
+    await click('.tray [data-item="70"]');
+    await click('.tray [data-item="70"]');
+    assert.equal((await wallet()).coins,"282000000");
     await page.reload();
     await wait(".gear");
     await click(".pin:has-text('My Kingdom')");
@@ -754,13 +788,13 @@ for (const width of [1024,390]) {
     assert.ok(data.owned.includes("🐉"));
     assert.equal(data.best.both,12);
     assert.equal(data.ko,false);
-    await click("#kingdom header button");
+    await click("#back-plaza");
     await click(".pin:has-text('Story Portals')");
     await click(".tile");
     await wait("#play-story");
     await click("#back");
     await click("#plaza-home");
-    await click("#kingdom header button");
+    await click('#kingdom header button:has-text("Switch reader")');
     await pick("finn");
     assert.equal(await page.isVisible("#kingdom"),false);
     assert.equal(await page.isVisible("#plaza-home"),false);
@@ -795,16 +829,20 @@ test("Bell's Christmas QR preserves real wallet, purchases and profile; friend c
   await wait("#christmas-status:has-text('doesn’t match')");
   assert.deepEqual(await wallet(), original);
   await redeem("bell-1001");
-  await wait("#christmas-status:has-text('1,000,000,000,000')");
+  await wait("#christmas-status:has-text('1 trillion')");
+  // Even before the gift closes, the counter is current and preserves exact coins.
+  assert.equal(await page.locator("#kingdom .coin strong").textContent(),"1 trillion");
+  assert.equal(await page.locator("#kingdom .coin strong").getAttribute("title"),"1,000,000,000,025 Moon Coins");
   await click(".unwrap");
   await wait(".unwrap:has-text('North Star')");
   const result = await wallet();
   assert.equal(result.coins,"1000000000025");
+  assert.equal(result.northStar,true);
   for (const [field,value] of Object.entries(original)) if(field!=="coins") assert.deepEqual(result[field],value);
   assert.equal(await page.evaluate(()=>localStorage.getItem("bell-nights-stars-bell")),"14");
   assert.equal(await page.evaluate(()=>localStorage.getItem("bell-nights-read-bell")),"[5]");
   await click("#christmas-play");
-  await wait("#kingdom .coin strong:has-text('1,000,000,000,025')");
+  await wait("#kingdom .coin strong:has-text('1 trillion')");
   await page.reload();
   await wait("#kingdom[open]");
   assert.equal(await page.isVisible("#christmas-gift"),false);
@@ -813,7 +851,11 @@ test("Bell's Christmas QR preserves real wallet, purchases and profile; friend c
   await wait("#christmas-status:has-text('already')");
   assert.deepEqual(await wallet(), result);
   await click("#christmas-play");
-  await click("footer button:has-text('Album')");
+  await wait(".north-star");
+  await click("footer button:has-text('My stats')");
+  await click("#album button:has-text('Put away North Star')");
+  assert.equal(await page.isVisible(".north-star"),false);
+  await click("footer button:has-text('My stats')");
   await click("#album button:has-text('Wear North Star')");
   await wait(".north-star");
   assert.equal((await wallet()).coins,result.coins);
@@ -838,34 +880,35 @@ for(const width of [1024,390]) {
     await redeem("BELL-1001");
     await wait("#christmas-status:has-text('doesn’t match')");
     await redeem("MOON-OWL");
-    await wait("#christmas-status:has-text('1,000,000,000')");
+    await wait("#christmas-status:has-text('1 billion')");
     await click("#christmas-play");
-    await wait("#kingdom .coin strong:has-text('1,000,000,000')");
+    await wait("#kingdom .coin strong:has-text('1 billion')");
+    assert.equal(await page.locator("#grown-ups").count(),0);
     await observeRush(page);
     await click(".pin:has-text('Puzzle Arena')");
     await click('[data-mode="calm"]');
     await wait("#answers button:enabled");
     await page.locator("#answers button").nth(await answerIndex(page)).tap();
     await wait("#result:has-text('silver')");
-    assert.equal((await wallet()).coins,"1001000000");
+    assert.equal((await wallet()).coins,"1317000000");
     await click("#game-back");
     await click(".pin:has-text('Treasure Bazaar')");
     await click(".cards button:has-text('Tiger')");
-    assert.equal((await wallet()).coins,"1000000000");
-    await click("#kingdom header button");
+    assert.equal((await wallet()).coins,"878000000");
+    await click("#back-plaza");
     await click(".pin:has-text('My Kingdom')");
-    await click(".tray button");
-    assert.equal((await wallet()).coins,"999000000");
+    await click('.tray [data-item="70"]');
+    assert.equal((await wallet()).coins,"561000000");
     await page.reload();
     await wait("#kingdom[open]");
     assert.equal(await page.evaluate(()=>currentPlayer),"guest");
     await click(".pin:has-text('My Kingdom')");
     assert.equal(await page.locator(".slot img").count(),1);
-    await click("#kingdom header button");
+    await click("#back-plaza");
     await click("#claim-gift");
     await redeem("RUBY-CROWN");
     await wait("#christmas-status:has-text('already')");
-    assert.equal((await wallet()).coins,"999000000");
+    assert.equal((await wallet()).coins,"561000000");
     await click("#christmas-play");
     await click(".pin:has-text('Story Portals')");
     assert.deepEqual(await page.locator("#ages button").allTextContents(),["2+","3+"]);
@@ -876,6 +919,8 @@ for(const width of [1024,390]) {
     await click(".tile");
     await wait("#play-story");
     await click(".story-actions button:has-text('I read it!')");
+    await wait("#story-prizes button:has-text('Play quiz')");
+    await click("#celebrate-ok");
     await wait(".story-actions button:has-text('Quiz')");
     assert.deepEqual(await family(),{});
   });
@@ -898,7 +943,7 @@ test("a friend's QR on an existing family browser leaves both reader profiles an
   await wait("#christmas-gift[open]");
   await page.fill("#christmas-code","PALACE-KEY");
   await click("#christmas-gift button[type=submit]");
-  await wait("#christmas-status:has-text('1,000,000,000')");
+  await wait("#christmas-status:has-text('1 billion')");
   await click("#christmas-play");
   await click(".pin:has-text('Story Portals')");
   assert.equal(await page.locator("#leaderboard-list").textContent(),"Guest: 1 star, 0 stories");
@@ -934,7 +979,7 @@ test("named friend readers from QR have independent gifts, purchases, game and s
   await redeem("BELL-1001");
   await wait("#christmas-status:has-text('doesn’t match')");
   await redeem("GOLD-TIGER");
-  await wait("#christmas-status:has-text('1,000,000,000')");
+  await wait("#christmas-status:has-text('1 billion')");
   await click("#christmas-play");
   await wait("#kingdom footer:has-text('Welcome, Ava!')");
   await observeRush(page);
@@ -945,17 +990,19 @@ test("named friend readers from QR have independent gifts, purchases, game and s
   await wait("#result:has-text('silver')");
   await click("#game-back");
   await click(".pin:has-text('My Kingdom')");
-  await click(".tray button");
-  await click("#kingdom header button");
+  await click('.tray [data-item="70"]');
+  await click("#back-plaza");
   await click(".pin:has-text('Story Portals')");
   await click(".tile");
   await wait("#play-story");
   await click(".story-actions button:has-text('I read it!')");
+  await wait("#story-prizes button:has-text('Play quiz')");
+  await click("#celebrate-ok");
   await wait(".story-actions button:has-text('Quiz')");
   await click("#back");
   assert.equal(await page.locator("#hud-name").textContent(),"Ava");
   const original = await wallet(ava);
-  assert.equal(original.coins,"11000000000");
+  assert.equal(original.coins,"30285000000");
   assert.equal(original.christmasGiftCode2026,"GOLD-TIGER");
   assert.equal(original.silver,1);
   assert.equal(original.places[0],70);
@@ -966,6 +1013,10 @@ test("named friend readers from QR have independent gifts, purchases, game and s
   await create("Kai");
   await click("#gift-ok");
   await wait("#kingdom footer:has-text('Welcome, Kai!')");
+  await click("footer button:has-text('My stats')");
+  await wait("#stats-title:has-text('Kai')");
+  assert.equal(await page.locator("#album .jewels button, #album .loot [data-item]").count(),0);
+  await click("#back-plaza");
   const kai = await id();
   assert.notEqual(kai,ava);
   await click("#claim-gift");
@@ -974,7 +1025,7 @@ test("named friend readers from QR have independent gifts, purchases, game and s
   await redeem("BELL-1001");
   await wait("#christmas-status:has-text('doesn’t match')");
   await redeem("MOON-OWL");
-  await wait("#christmas-status:has-text('1,000,000,000')");
+  await wait("#christmas-status:has-text('1 billion')");
   await redeem("RUBY-CROWN");
   await wait("#christmas-status:has-text('already')");
   await click("#christmas-play");
@@ -1040,12 +1091,12 @@ test("Story jewels, quiz and palace islands keep independent progress", async t=
   await pick("bell");
   await click(".tile");
   await click(".story-actions button");
-  assert.equal((await wallet()).coins,"10000000000");
-  await click(".story-actions button:has-text('Quiz')");
+  assert.equal((await wallet()).coins,"29285000000");
+  await click("#story-prizes button:has-text('Play quiz')");
   const answer = await page.evaluate(()=>StoryQuiz[lastStoryItem.image][1]);
   await page.getByRole("button",{name:answer,exact:true}).tap();
   await click("#game-back");
-  assert.equal((await wallet()).coins,"11000000000");
+  assert.equal((await wallet()).coins,"54370000000");
   await click("#play-story");
   await wait("#play-toggle:has-text('Pause')");
   await page.evaluate(()=>{playAudio.currentTime=playAudio.duration-10});
@@ -1057,16 +1108,21 @@ test("Story jewels, quiz and palace islands keep independent progress", async t=
   await page.evaluate(()=>{playAudio.currentTime=playAudio.duration-1});
   await click("#play-toggle");
   await click("#story-prizes button:has-text('My plaza')");
-  assert.equal((await wallet()).coins,"11000000000");
-  await click("footer button:has-text('Album')");
-  await wait("#album:has-text('1 of 91')");
+  assert.equal((await wallet()).coins,"54370000000");
+  await click("footer button:has-text('My stats')");
+  await wait("#album .book-count:has-text('1 story')");
+  await wait("#album h3:has-text('1 of 5 open stories')");
+  await wait("#challenge-records:has-text('1 quiz won')");
+  await wait("#album .book-actions:has-text('Read · Heard · Quiz')");
+  assert.equal(await page.locator("#album .jewels button").count(),1);
+  assert.equal(await page.locator("#album .jewels img").getAttribute("alt"), catalog.find(item => item.image === 5).title);
   await click(".jewels button");
   await wait(".jewel");
   for (const island of ["Palace","Oasis","Sky"]) {
     await click(".islands button:has-text('"+island+"')");
-    await click(".tray button");
+    await click('.tray [data-item="70"]');
   }
-  assert.equal((await wallet()).coins,"10999000000");
+  assert.equal((await wallet()).coins,"54053000000");
   await page.reload();
   await click(".pin:has-text('My Kingdom')");
   for (const island of ["Palace","Oasis","Sky"]) {
@@ -1085,4 +1141,122 @@ test("Finn can match a friendly animal without a wallet",async t=>{
   await click("#side-game button:has-text('Again')");
   await click("#side-game button:has-text('Back')");
   assert.equal(await page.evaluate(()=>localStorage.getItem("bell-nights-rush-v1-finn")),null);
+});
+
+// A control can be in the DOM yet covered by the Bazaar or outside the
+// viewport. Test what a finger actually hits before allowing auto-scroll.
+async function tapVisible(page, selector) {
+  const target = page.locator(selector);
+  const shown = await target.evaluate(el => {
+    const r = el.getBoundingClientRect();
+    const center = document.elementFromPoint(r.left + r.width/2, r.top + r.height/2);
+    return r.width >= 44 && r.height >= 44 && r.top >= 0 && r.left >= 0 &&
+      r.bottom <= innerHeight + 1 && r.right <= innerWidth + 1 && el.contains(center);
+  });
+  assert.ok(shown,selector + " needs a reachable 44px tap target");
+  await target.tap();
+}
+
+for (const [width,height] of [[1024,768],[768,1024],[390,844]]) {
+  test("Wallet returns to the same screen, both Bazaar exits work and grown-ups require a code at " + width, async t => {
+    const {page,click,wait,submit} = await setup(t);
+    await page.setViewportSize({width,height});
+    await page.goto(base);
+    await page.evaluate(() => localStorage.setItem("bell-nights-rush-v1-bell",JSON.stringify({coins:"1000000000025"})));
+    await click('[data-player="bell"]');
+    await click("#gift-ok");
+    const inspectWallet = async underlying => {
+      await tapVisible(page,"#kingdom button.coin");
+      await wait("#moon-wallet[open]");
+      assert.equal(await page.locator("#moon-wallet .exact-balance").textContent(),"1,000,000,000,025");
+      await click("#moon-wallet .wallet-close");
+      await page.locator("#moon-wallet").waitFor({state:"hidden"});
+      await wait(underlying);
+    };
+    await inspectWallet("#kingdom.map");
+    await click("#kingdom button.coin");
+    await click("#moon-wallet .view-stats");
+    await wait("#stats-title:has-text('Bell')");
+    assert.equal(await page.isVisible("#moon-wallet"),false);
+    await click("#back-plaza");
+    await click(".pin:has-text('Treasure Bazaar')");
+    await wait(".cards");
+    await page.evaluate(() => {
+      window.purchaseSounds = [];
+      const original = playSfx;
+      playSfx = name => { window.purchaseSounds.push(name); original(name); };
+    });
+    await click('.cards [data-item="88"]'); // Insufficient funds for the shield.
+    await wait("#kingdom section [role=status]:has-text('earn more')");
+    assert.equal(await page.evaluate(() => window.purchaseSounds.includes("sparkle")),false);
+    assert.equal(await page.evaluate(() => Games.wallet().owned.length),0);
+    await inspectWallet("#kingdom.bazaar .cards");
+    await tapVisible(page,"#back-plaza");
+    await wait("#kingdom.map");
+    await click(".pin:has-text('Treasure Bazaar')");
+    await click("#kingdom section .back-plaza");
+    await wait("#kingdom.map");
+    await click(".pin:has-text('Story Portals')");
+    await wait("#shelf-view .tile");
+    assert.equal(await page.isVisible("#lock"),false);
+    await click("#plaza-home");
+    await tapVisible(page,"#grown-ups");
+    await wait("#lock-title:has-text('Parent mode')");
+    assert.equal(await page.isVisible("#lock-preview"),false);
+    await submit("wrong");
+    await wait("#lock-feedback:has-text('Try another')");
+    await submit("P");
+    await wait('#parent-toggle[aria-pressed="true"]');
+    assert.equal(await page.isVisible("#kingdom"),false);
+    await click("#parent-toggle");
+    await wait('#parent-toggle[aria-pressed="false"]');
+    assert.equal(await page.evaluate(() => Games.wallet().coins),"1000000000025");
+  });
+}
+
+test("Unwrap the North Star, build a Dome, upgrade, put away and redecorate for free",async t => {
+  const {page,click,wait} = await setup(t,undefined,true);
+  const wallet = () => page.evaluate(() => Games.wallet());
+  await page.goto(base+"?gift=bell");
+  await page.fill("#christmas-code","BELL-1001");
+  await click("#christmas-gift button[type=submit]");
+  await click(".unwrap");
+  await click(".build-gift");
+  await wait("#kingdom.palace");
+  assert.equal((await wallet()).northStar,true);
+  const prices = await page.locator(".tray [data-item]").evaluateAll(nodes =>
+    nodes.map(node=>Number(Adventure.price(Number(node.dataset.item)))));
+  assert.equal(prices.length,9);
+  assert.deepEqual(prices,[...prices].sort((a,b)=>a-b));
+  await click('.tray [data-item="70"]');
+  assert.equal((await wallet()).coins,"999683000000");
+  await click('.tray [aria-label="Level up Dome"]');
+  assert.equal((await wallet()).coins,"999683000000");
+  await click(".level-up .confirm-upgrade");
+  await wait(".slot .rank:has-text('2')");
+  assert.equal((await wallet()).coins,"926383000000");
+  await click('.tray [aria-label="Level up Dome"]');
+  assert.equal(await page.locator(".level-up .confirm-upgrade").isDisabled(),true);
+  await click(".level-up button:has-text('Back')");
+  await click('.slot[aria-label^="Spot 1 "]');
+  await click(".tray .put-away");
+  assert.equal((await wallet()).places[0],null);
+  await click(".islands button:has-text('Sky')");
+  await click('.tray [data-item="70"]');
+  assert.equal((await wallet()).places[6],70);
+  assert.equal((await wallet()).coins,"926383000000");
+  await page.reload();
+  await click("footer button:has-text('My stats')");
+  await wait("#stats-title:has-text('Bell')");
+  await wait('#album .loot [data-item="70"] .rank:has-text("2")');
+  await click("#back-plaza");
+  await click(".pin:has-text('My Kingdom')");
+  await click(".islands button:has-text('Sky')");
+  await wait('.slot[aria-label="Spot 7 Dome · Level 2"]');
+  await tapVisible(page, "#kingdom button.coin");
+  await wait("#moon-wallet[open]");
+  assert.equal(await page.locator("#moon-wallet .exact-balance").textContent(),"926,383,000,000");
+  await click("#moon-wallet .wallet-close");
+  await wait('.slot[aria-label="Spot 7 Dome · Level 2"]');
+  assert.equal((await wallet()).coins,"926383000000");
 });

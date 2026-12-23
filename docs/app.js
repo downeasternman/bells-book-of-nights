@@ -123,6 +123,7 @@ async function sha256(text) {
   return [...new Uint8Array(hash)].map((b) => b.toString(16).padStart(2, "0")).join("");
 }
 function playSfx(name) {
+  if (currentTheme === "night") return;
   const audio = new Audio(`sfx/${name}.wav`);
   audio.volume = name === "tap" || name === "pop" ? 0.35 : 0.42;
   audio.play().catch(() => {});
@@ -152,6 +153,11 @@ function applyTheme(theme, chime) {
   document.body.classList.toggle("theme-day", currentTheme === "day");
   document.body.classList.toggle("theme-night", currentTheme === "night");
   const label = currentTheme === "day" ? "Day" : "Night";
+  // At bedtime the first large target should open a book, even on phones.
+  const rush = document.getElementById("rush-open");
+  rush.firstChild.textContent = currentTheme === "night" ? "☾ Cozy Five " : "⚡ Puzzle Rush ";
+  if (currentTheme === "night") shelfView.prepend(featuredBtn);
+  else rush.after(featuredBtn);
   themeToggle.textContent = label;
   hudTheme.textContent = label;
   playTheme.textContent = currentTheme === "day" ? "Night" : "Day";
@@ -190,6 +196,8 @@ function maybeDailyGift() {
   localStorage.setItem(playerKey("streak"), String(streak));
   localStorage.setItem(playerKey("gift-day"), today);
   addStars(1);
+  // The star still counts. Skip an extra tap (and an extra chime) at bedtime.
+  if (currentTheme === "night") return;
   playSfx("gift");
   burst("sparkle");
   document.getElementById("gift-text").textContent = `Daily star! Streak ${streak}`;
@@ -277,6 +285,7 @@ function closeLock() {
   lockVersion++;
   pendingStory = null;
   lock.hidden = true;
+  delete lock.dataset.returnTo;
   lockInput.value = "";
   lockMessage.innerHTML = "";
   document.getElementById("app").inert = false;
@@ -350,6 +359,9 @@ function addStars(amount) {
 function finishedSet() {
   return loadSet(playerKey("played"));
 }
+function storyCount(player = currentPlayer) {
+  return new Set([...loadSet(`bell-nights-played-${player}`), ...loadSet(`bell-nights-read-${player}`)]).size;
+}
 function readSet() {
   return loadSet(playerKey("read"));
 }
@@ -362,7 +374,7 @@ const BADGE_PICS = {
   "Day reader": "☀️",
 };
 function badgeState() {
-  const finished = finishedSet().size;
+  const finished = storyCount();
   const badges = [];
   if (finished >= 1) badges.push("First story");
   if (finished >= 5) badges.push("5 stories");
@@ -377,7 +389,8 @@ function renderHud() {
   const stars = starsFor(currentPlayer || "bell");
   document.getElementById("hud-name").textContent = name;
   document.getElementById("hud-stars").textContent = `${stars} ${stars === 1 ? "star" : "stars"}`;
-  document.getElementById("hud-collected").textContent = `${finishedSet().size} stories`;
+  const count = storyCount();
+  document.getElementById("hud-collected").textContent = count + (count === 1 ? " story" : " stories");
   document.getElementById("hud-streak").textContent = `Streak ${streakCount()}`;
   document.getElementById("hud-face").textContent = name.slice(0, 1);
   document.getElementById("hud-face").classList.toggle("finn-face", currentPlayer === "finn");
@@ -391,7 +404,7 @@ function renderLeaderboard() {
   const rows = visiblePlayers().map((player) => ({
     player,
     stars: starsFor(player),
-    finished: loadSet(`bell-nights-played-${player}`).size,
+    finished: storyCount(player),
   })).sort((a, b) => b.stars - a.stars || b.finished - a.finished);
   list.innerHTML = "";
   for (const row of rows) {
@@ -590,7 +603,7 @@ function choosePlayer(player, claim = false) {
     gift.hidden = true;
     Kingdom.home();
     Kingdom.openGift();
-  } else if (gift.hidden) Kingdom.home();
+  } else if (gift.hidden && currentTheme === "day") Kingdom.home();
 }
 
 function shelfStories() {
@@ -604,7 +617,8 @@ function shelfStories() {
 function featuredChoice(open) {
   const cont = open.find((item) => item.image === continueId());
   if (cont) return { item: cont, label: "Continue!" };
-  const nextPlay = open.find((item) => hasVoice(item) && !finishedSet().has(item.image));
+  const done = new Set([...finishedSet(), ...readSet()]);
+  const nextPlay = open.find((item) => hasVoice(item) && !done.has(item.image));
   if (nextPlay) return { item: nextPlay, label: "Play next!" };
   if (open[0]) return { item: open[0], label: "Start here!" };
   return null;
@@ -823,47 +837,79 @@ function markModeBadge() {
   if (currentTheme === "night") localStorage.setItem(playerKey("night-owl"), "1");
   else localStorage.setItem(playerKey("day-reader"), "1");
 }
-function awardPlayFinish(item) {
-  Games.offerQuiz(item, document.getElementById("play-quiz"));
-  const played = finishedSet();
-  const coins = Games.storyBonus(item,"story",!played.has(item.image) && !readSet().has(item.image));
+function finishStory(item, listened, quiz) {
+  if (parentMode || !storyUnlocked(item)) return;
+  const read = readSet(), played = finishedSet();
+  const first = !read.has(item.image) && !played.has(item.image);
+  const completed = listened ? played : read;
+  // Reading and listening each earn stars once. Both share the same jewel
+  // and coin award. A replay can still finish today's reading task.
+  const coins = Games.storyBonus(item, "story", first);
+  const stars = completed.has(item.image) ? 0 : listened ? 3 : 1;
   markModeBadge();
-  if (played.has(item.image)) {
+  if (stars) {
+    completed.add(item.image);
+    saveSet(playerKey(listened ? "played" : "read"), completed);
+    addStars(stars);
+    playSfx("star");
     burst("star");
-    return;
-  }
-  played.add(item.image);
-  saveSet(playerKey("played"), played);
-  addStars(3);
-  if (currentTheme !== "night") playSfx("star");
-  burst("star");
+  } else renderLeaderboard();
+  Games.offerQuiz(item, quiz);
+
+  const night = currentTheme === "night";
   const text = document.getElementById("celebrate-text");
-  text.textContent = (currentTheme === "night" ? "Good night! " : "Story complete! ") +
-    "★★★" + (coins ? " · +10 billion Moon Coins" : "");
-  if (kingdomPlayer()) {
-    const extras = document.createElement("div");
-    extras.id = "story-prizes";
-    const cover = new Image();
-    cover.src = item.tile;
-    cover.alt = item.title;
-    extras.append(cover);
-    const action = (label, run) => {
-      const button = document.createElement("button");
-      button.textContent = label;
-      button.onclick = () => {
-        document.getElementById("celebrate-ok").click();
-        run();
-      };
-      extras.append(button);
-    };
-    action("Play quiz",()=>document.getElementById("play-quiz").click());
-    const open = shelfStories().filter(storyUnlocked);
-    const next = open[(open.indexOf(item)+1)%open.length];
-    if (next && next !== item) action("Next story",()=>openStory(next));
-    action("My plaza",()=>{showShelf(); Kingdom.home();});
-    text.after(extras);
+  const done = document.getElementById("celebrate-ok");
+  const name = currentPlayer === "guest" ? "" : ", " + PLAYER_NAMES[currentPlayer];
+  text.textContent = night ? "☾ Good night" + name + "!" : first ? "Story complete!" : "The end!";
+  const extras = document.createElement("div");
+  extras.id = "story-prizes";
+  const cover = new Image();
+  cover.src = item.tile;
+  cover.alt = item.title;
+  extras.append(cover);
+  if (kingdomPlayer() && first) {
+    const jewel = document.createElement("p");
+    jewel.textContent = "💎 Story jewel saved!";
+    extras.append(jewel);
   }
+  if (!night && (stars || coins)) {
+    const reward = document.createElement("p");
+    reward.textContent = ["★".repeat(stars), coins ? "+" + Adventure.label(coins) + " Moon Coins" : ""].filter(Boolean).join(" · ");
+    extras.append(reward);
+  }
+  const action = (label, run) => {
+    const button = document.createElement("button");
+    button.type = "button";
+    button.textContent = label;
+    button.onclick = () => {
+      done.click();
+      run();
+    };
+    extras.append(button);
+    return button;
+  };
+  // Trigger the existing audio control on the tap. Reusing the prepared
+  // audio/timeline keeps the user gesture intact on iOS.
+  if (hasVoice(item)) action("Play again", () => {
+    if (listened) playToggle.click();
+    else document.getElementById("play-story").click();
+  }).className = "replay";
+  const open = shelfStories().filter(storyUnlocked);
+  const next = open[(open.indexOf(item) + 1) % open.length];
+  if (next && next !== item) action("Next story", () => openStory(next));
+  if (!night && kingdomPlayer()) {
+    action("Play quiz", () => quiz.click());
+    action("My plaza", () => { showShelf(); Kingdom.home(); });
+  }
+  document.getElementById("story-prizes")?.remove();
+  text.after(extras);
+  done.textContent = "Done";
+  celebrate.setAttribute("role", "dialog");
+  celebrate.setAttribute("aria-modal", "true");
+  celebrate.setAttribute("aria-labelledby", "celebrate-text");
+  document.getElementById("app").inert = true;
   celebrate.hidden = false;
+  done.focus({preventScroll: true});
 }
 
 function showPlayError(message) {
@@ -974,7 +1020,7 @@ async function openPlay(item, prepared) {
       updateKaraoke();
       setPlayButton("Play again!");
       playMusic?.pause();
-      if (!parentMode && storyUnlocked(item)) awardPlayFinish(item);
+      finishStory(item, true, document.getElementById("play-quiz"));
     });
     audio.addEventListener("timeupdate", updateKaraoke);
     audio.addEventListener("loadedmetadata", () => {
@@ -1150,25 +1196,8 @@ async function openStory(item) {
   const already = readSet().has(item.image);
   readBtn.textContent = already ? "Read!" : "I read it!";
   readBtn.addEventListener("click", () => {
-    const read = readSet();
-    if (!read.has(item.image)) {
-      const coins = Games.storyBonus(item,"story",!finishedSet().has(item.image));
-      if (coins) {
-        const note = document.createElement("p");
-        note.setAttribute("role","status");
-        note.textContent = "★ +10 billion Moon Coins · Story jewel saved!";
-        actions.after(note);
-      }
-      read.add(item.image);
-      saveSet(playerKey("read"), read);
-      addStars(1);
-      if (currentTheme !== "night") playSfx("star");
-      burst("star");
-      markModeBadge();
-    }
+    finishStory(item, false, quizBtn);
     readBtn.textContent = "Read!";
-    Games.offerQuiz(item, quizBtn);
-    renderLeaderboard();
   });
   const trashBtn = document.createElement("button");
   trashBtn.type = "button";
@@ -1179,6 +1208,7 @@ async function openStory(item) {
     hideConfirm.hidden = false;
   });
   const quizBtn = document.createElement("button");
+  quizBtn.className = "story-quiz";
   quizBtn.hidden = true;
   if (already || finishedSet().has(item.image)) Games.offerQuiz(item, quizBtn);
   actions.append(readBtn, quizBtn, trashBtn);
@@ -1238,19 +1268,29 @@ lockForm.addEventListener("submit", async (event) => {
     if (version === lockVersion) submit.disabled = false;
   }
 });
-document.getElementById("lock-cancel").addEventListener("click", closeLock);
+document.getElementById("lock-cancel").addEventListener("click", () => {
+  const plaza = lock.dataset.returnTo === "plaza";
+  closeLock();
+  if (plaza) Kingdom.home();
+});
 document.getElementById("lock-preview").addEventListener("click", () => {
   const story = pendingStory;
   closeLock();
   if (story) openStory(story);
 });
 document.getElementById("celebrate-ok").addEventListener("click", () => {
-  document.getElementById("story-prizes")?.remove();
   celebrate.hidden = true;
+  const prizes = document.getElementById("story-prizes");
+  if (prizes) {
+    prizes.remove();
+    document.getElementById("app").inert = false;
+    document.getElementById("celebrate-ok").textContent = "Yay!";
+    (playView.hidden ? storyEl.querySelector(".story-actions button") : playToggle)?.focus({preventScroll: true});
+  }
 });
 document.getElementById("gift-ok").addEventListener("click", () => {
   gift.hidden = true;
-  Kingdom.home();
+  if (currentTheme === "day") Kingdom.home();
   playSfx("sparkle");
 });
 document.getElementById("hide-keep").addEventListener("click", () => {
