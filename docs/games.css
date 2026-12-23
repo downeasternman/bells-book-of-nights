@@ -88,11 +88,17 @@ body:has(#game[open]) { overflow: hidden; }
 #game .hit { background: #69e7a3 !important; }
 #game .miss { background: #ffb6bd !important; }
 #result { min-height: 1.3em; font-weight: bold; }
-.languages { justify-content: center; margin: 14px auto 4px; font-weight: 800; }
-#game .languages button { background: #e8e5ff; }
-#game .languages button[aria-pressed=true] { background: #65edb1; }
-.languages button::before { content: "○ "; }
-.languages button[aria-pressed=true]::before { content: "✓ "; }
+.languages {
+  display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:8px;
+  max-width:540px; margin:14px auto 4px;
+}
+#game .languages button {
+  padding:6px 2px; background:#e8e5ff; font-size:clamp(14px,2vw,20px);
+}
+#game .languages button[aria-pressed=true] {
+  background:#65edb1; box-shadow:0 2px var(--outline), inset 0 0 0 2px white;
+}
+.languages button[aria-pressed=true]::before { content:"✓ "; }
 #game.paused #game-content { visibility: hidden; }
 #game.paused::after { content: "Paused"; position: absolute; inset: 50% 0 auto; font-size: 2em; font-weight: bold; }
 @media (max-height: 700px) {
@@ -115,18 +121,17 @@ body:has(#game[open]) { overflow: hidden; }
 #game #clock { padding: 4px 12px; min-height: 44px; font-variant-numeric: tabular-nums; }
 #game #game-content > p { margin: 12px 0; }
 
-#game #english-hint { background: #ffe490; font-size: .85em; }
 #clue.story, #clue.money {
   max-width: 32em;
   font-size: clamp(21px, 3vw, 32px);
   line-height: 1.34;
   text-wrap: balance;
 }
-#clue.translate + #answers {
+#answers.words {
   display: grid;
   grid-template-columns: repeat(2, minmax(0,1fr));
 }
-#game #clue.translate + #answers button {
+#game #answers.words button {
   font-size: clamp(18px, 3vw, 30px);
   overflow-wrap: anywhere;
 }
@@ -136,4 +141,16 @@ body:has(#game[open]) { overflow: hidden; }
   #clue.match img { height: 19vh; }
   #answers img { height: 16vh; }
   #prompt { font-size: 1em; }
+}
+
+#clue[data-language="es"]:not(.count), #clue[data-language="ko"]:not(.count) {
+  overflow-wrap:anywhere; text-wrap:balance;
+}
+#clue:is(.add,.subtract,.multiply,.divide,.missing,.sequence,.number):not([data-language="en"]) {
+  font-size:clamp(21px,3.6vw,38px);
+}
+#clue span[lang] {font-weight:900}
+@media (max-width:380px) {
+  #game .languages button {font-size:13px}
+  #game #answers.words button {font-size:16px}
 }

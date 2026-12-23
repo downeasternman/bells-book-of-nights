@@ -556,23 +556,29 @@ test("Rush tablet play, languages, pause, silver, and reader separation", async 
   await click("#rush-open");
   await fitsGame(page);
   await click('[data-mode="clock"]');
-  await click('.languages [lang="ko"]');
-  await wait("#prompt[lang=en]");
+  const selected = async lang => {
+    await wait('.languages [data-lang="'+lang+'"][aria-pressed=true]');
+    assert.equal(await page.locator(".languages [aria-pressed=true]").count(),1);
+    await wait("#prompt[lang=en]");
+  };
+  await selected("en");
+  await click('.languages [data-lang=ko]');
+  await selected("ko");
   await fitsGame(page);
-  await page.evaluate(() =>
-    document.querySelector("#answers button").click());
+  await page.locator("#answers button").nth(await answerIndex(page)).tap();
+  await wait("#answers button:enabled");
+  assert.equal(await page.evaluate(()=>rushState.q.lang),"ko");
   await click("#game-back");
   await click("#rush-open");
   await click('[data-mode="both"]');
+  await selected("ko");
   const options = await page.evaluate(()=>rushState.q.options);
-  await click('.languages [lang=ko]');
-  await wait("#prompt[lang=ko]");
-  await click('.languages [lang=es]');
-  await click('.languages [lang=es]');
-  await wait("#prompt[lang=es]");
+  await click('.languages [data-lang=es]');
+  await click('.languages [data-lang=es]');
+  await selected("es");
   assert.deepEqual(await page.evaluate(()=>rushState.q.options),options);
-  await click("#english-hint");
-  await wait("#prompt[lang=en]");
+  await click('.languages [data-lang=en]');
+  await selected("en");
   await page.evaluate(() => window.dispatchEvent(new Event("pagehide")));
   await wait("#game-pause:has-text('Resume')");
   await click("#game-pause");
@@ -707,7 +713,7 @@ test("Cozy play, clock controls, hints, badges and sticker purchases survive rel
   assert.equal(await page.evaluate(()=>localStorage.getItem("bell-nights-rush-v1-finn")),null);
 });
 
-test("Rush Hint translates words in place and the third miss ends competitive play", async t => {
+test("Rush switches number words in place and the third miss ends competitive play", async t => {
   const {page,click,pick,wait} = await setup(t,undefined,true);
   await page.goto(base);
   await pick("bell");
@@ -717,17 +723,18 @@ test("Rush Hint translates words in place and the third miss ends competitive pl
   for (const [mode,lang] of [["strikes","ko"],["both","es"]]) {
     await click("#rush-open");
     await click('[data-mode="'+mode+'"]');
-    await click(".languages [lang="+lang+"]");
-    await wait("#prompt[lang="+lang+"]");
+    await click(".languages [data-lang="+lang+"]");
+    await wait("#prompt[lang=en]");
+    await wait(".languages [data-lang="+lang+"][aria-pressed=true]");
     await fitsGame(page);
     const before = await page.evaluate(()=>JSON.stringify(rushState.q));
     const original = await page.locator("#clue").textContent();
     const labels = await page.locator("#answers button").allTextContents();
-    await click("#english-hint");
+    await click(".languages [data-lang=en]");
     await wait("#prompt[lang=en]");
     assert.equal(await page.evaluate(()=>JSON.stringify(rushState.q)),before);
     assert.equal(await page.evaluate(()=>rushState.score),0);
-    assert.equal(await page.getAttribute(".languages [lang="+lang+"]","aria-pressed"),"true");
+    assert.equal(await page.getAttribute(".languages [data-lang="+lang+"]","aria-pressed"),"false");
     if (mode==="strikes") assert.notDeepEqual(await page.locator("#answers button").allTextContents(),labels);
     else assert.notEqual(await page.locator("#clue").textContent(),original);
     const correct = await answerIndex(page);

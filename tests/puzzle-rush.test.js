@@ -49,24 +49,61 @@ test("paused time is free, expired answers do not count, all end conditions work
     assert.equal(other.state.over, mode !== "clock");
   }
 });
-test("language changes preserve the puzzle, first rush and combo rewards", () => {
-  const prefs = {day:"today",es:true,ko:true};
-  const r = create("clock","today",prefs,()=>0);
+test("Language selection works on the first question and survives rounds, days and reloads", () => {
+  const prefs = {es:false,ko:false,coins:"17"};
+  let now = 0;
+  const r = create("clock","today",prefs,()=>now);
+  assert.equal(r.state.lang,"en");
   for (let i=0;i<10;i++) {
     const q = r.next([]);
-    assert.equal(new Set(q.options).size,q.type === "compare" ? 2 : 4);
+    assert.equal(q.lang,i===0 ? "en" : "ko");
+    const before = structuredClone(q);
     r.begin(q);
-    r.toggle("ko");
-    r.toggle("ko");
+    r.selectLanguage("ko");
+    r.selectLanguage("ko");
+    now+=100;
     assert.equal(r.state.lang,"ko");
-    assert.equal(r.state.q,q);
-    r.answer(q.answer);
+    assert.deepEqual(r.state.q,before);
+    assert.equal(r.answer(q.answer),"right");
   }
   assert.equal(r.state.silver,12);
-  const first = create("both","tomorrow",prefs);
-  first.begin(first.next([]));
-  first.toggle("es");
-  assert.equal(first.state.lang,"en");
+  assert.equal(r.state.ms,59000);
+  assert.equal(prefs.coins,"17");
+  const restored = create("both","tomorrow",JSON.parse(JSON.stringify(prefs)));
+  assert.equal(restored.next([]).lang,"ko");
+  const pending = restored.next([]);
+  restored.selectLanguage("es");
+  restored.begin(pending);
+  assert.equal(restored.state.lang,"es");
+  assert.equal(restored.fallback().lang,"es");
+  assert.equal(restored.next([]).lang,"es");
+  restored.selectLanguage("en");
+  assert.equal(restored.next([]).lang,"en");
+  assert.equal(create("calm","today",{}).state.lang,"en");
+});
+
+test("Only number words switch. Directions, operations, picture paths and English nouns stay put",()=>{
+  const base={a:12,b:3,answer:4,options:[2,3,4,5]};
+  const show=(type,lang,extra={})=>describe({...base,type,...extra},lang);
+  assert.equal(show("story","es").clue,"Sindbad shares doce jewels equally among tres sailors.");
+  assert.equal(show("money","ko").clue,"삼 cakes cost 십이 coins in total.");
+  assert.equal(show("divide","ko").clue,"십이 ÷ 삼 = ?");
+  assert.equal(show("missing","es").clue,"tres × □ = doce");
+  assert.equal(show("sequence","es",{sequence:[1,3,5,7]}).clue,"uno, tres, cinco, siete, ?");
+  assert.equal(show("number","ko").clue,"사");
+  assert.deepEqual(show("number","es").labels,["2","3","4","5"]);
+  assert.equal(show("translate","ko").clue,"4");
+  assert.deepEqual(show("translate","ko").labels,["이","삼","사","오"]);
+  assert.deepEqual(show("compare","es",{rule:"larger",options:["3 × 4","5 × 2"]}).labels,["tres × cuatro","cinco × dos"]);
+  assert.deepEqual(show("odd","ko",{rule:"even"}).labels,["이","삼","사","오"]);
+  assert.deepEqual(show("count","es").labels,["dos","tres","cuatro","cinco"]);
+  for(const type of ["order","match"]) {
+    const images=["tiles/005.jpg","tiles/008.jpg"];
+    assert.deepEqual(show(type,"ko",{options:images}).labels,images);
+    assert.equal(show(type,"ko").prompt,show(type,"en").prompt);
+  }
+  assert.equal(show("add","es").speech,"What’s the answer? doce plus tres");
+  assert.deepEqual(show("add","ko").spoken.map(p=>p.lang),["en","ko","en","ko"]);
 });
 test("story order takes all steps and rejects repeated taps", () => {
   const r = create("both","a",{});
@@ -76,6 +113,8 @@ test("story order takes all steps and rejects repeated taps", () => {
   assert.equal(q.type,"order");
   r.begin(q);
   assert.equal(r.answer(q.answer[0]),"step");
+  r.selectLanguage("es");
+  assert.equal(r.state.step,1);
   assert.equal(r.answer(q.answer[0]),undefined);
   assert.equal(r.state.silver,0);
   assert.equal(r.answer(q.answer[1]),"right");
@@ -119,8 +158,11 @@ test("all skills generate solvable puzzles with distinct translations and no rep
   const random = seeded();
   const prefs = {day:"today",es:true,ko:true};
   const seen = new Set();
+  const vocabulary = Object.fromEntries(["es","ko"].map(lang=>[lang,
+    new Set(Array.from({length:145},(_,n)=>number(n,lang))) ]));
   for (let i=0;i<1000;i++) {
     const r = create("calm","today",prefs,()=>0,random);
+    r.selectLanguage(["en","ko","es"][i%3]);
     for (let j=0;j<5;j++) {
       const q = r.next([]);
       assert.ok(!prefs.recent.includes(q.id),q.id);
@@ -130,6 +172,15 @@ test("all skills generate solvable puzzles with distinct translations and no rep
       for (const lang of ["en","es","ko"]) {
         const text = describe(q,lang);
         assert.ok(text.prompt && !text.speech.includes("undefined"));
+        assert.equal(text.prompt,describe(q,"en").prompt);
+        if(lang!=="en") {
+          for(const part of [...text.parts,...text.spoken]) if(part.lang!== "en") {
+            for (const word of part.text.replace(/[ ,.?!]+$/,"").split(", ")) {
+              assert.ok(vocabulary[lang].has(word),part.text);
+            }
+          }
+          assert.notDeepEqual([text.clue,text.labels],[describe(q,"en").clue,describe(q,"en").labels]);
+        }
         assert.equal(new Set(text.labels).size,options.length);
       }
       if (type==="add") assert.equal(answer,a+b);
@@ -163,13 +214,15 @@ test("misses ease one skill, hints and retries cannot increase mastery, missed q
   for (let i=0;i<3;i++) g.assess(q,true);
   assert.equal(prefs.skills[key].level,1);
   const r = create("clock","today",prefs,()=>0,random);
+  r.selectLanguage("ko");
   r.begin(q);
-  r.hint();
+  r.selectLanguage("en");
   assert.equal(r.state.lang,"en");
   assert.equal(r.state.q,q);
-  assert.ok(prefs.ko);
+  assert.equal(prefs.numberLanguage,"en");
   r.answer(q.answer);
   assert.equal(prefs.skills[key].streak,0);
+  r.selectLanguage("ko");
   r.begin(q);
   r.answer(q.options.find(v=>v!==q.answer));
   r.answer(q.answer);

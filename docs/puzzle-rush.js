@@ -11,25 +11,20 @@ const PuzzleRush = (() => {
 
   function create(mode, day, prefs, now = () => performance.now(), random = Math.random) {
     const state = {
-      mode, day, goal: 5, english: prefs.day !== day, score: 0, combo: 0, silver: 0,
+      mode, day, goal: 5, score: 0, combo: 0, silver: 0,
       lives: ["clock","calm"].includes(mode) ? Infinity : 3, ms: ["strikes","calm"].includes(mode) ? Infinity : 60000,
-      over: false, active: false, lang: "en", step: 0,
+      over: false, active: false, lang: ["es","ko"].includes(prefs.numberLanguage) ? prefs.numberLanguage : "en", step: 0,
     };
     let start = null;
     let assessed = false;
-    const pick = items => items[Math.floor(random() * items.length)];
     const mix = items => shuffle(items, random);
     const practice = generator.create(prefs, random, mix);
-    const languages = () => state.english ? ["en"] : ["en", "es", "ko"].filter(l => l === "en" || prefs[l]);
-    function toggle(lang) {
-      if (lang === "en") {
-        hint();
-        return;
-      }
-      prefs[lang] = !prefs[lang];
-      if (state.english) return;
-      if (prefs[lang]) state.lang = lang;
-      else if (state.lang === lang) state.lang = pick(languages());
+    function selectLanguage(lang) {
+      if (!["en","es","ko"].includes(lang) || state.lang === lang) return;
+      // Seeing the same puzzle in two languages can be a hint. It still
+      // earns coins, but should not count toward independent mastery.
+      if (state.active) state.hinted = true;
+      state.lang = prefs.numberLanguage = lang;
     }
     function tick() {
       if (start === null) return;
@@ -52,18 +47,13 @@ const PuzzleRush = (() => {
       state.over = false;
       resume();
     }
-    function hint() {
-      if (!state.active || state.lang === "en") return;
-      state.lang = "en";
-      state.hinted = true;
-    }
     function next(books) {
-      return practice.next(pick(languages()), books);
+      return practice.next(state.lang, books);
     }
     function begin(q) {
       state.q = q;
-      state.lang = languages().includes(q.lang) ? q.lang : "en";
-      state.hinted = false;
+      // A language button can be tapped while a picture is decoding.
+      state.hinted = q.lang !== state.lang;
       assessed = false;
       practice.remember(q);
       state.step = 0;
@@ -97,7 +87,7 @@ const PuzzleRush = (() => {
       }
       return right ? "right" : "wrong";
     }
-    return { state, relax, tick, pause, resume, toggle, hint, next, begin, answer, fallback: () => practice.next(pick(languages()), [], true) };
+    return { state, relax, tick, pause, resume, selectLanguage, next, begin, answer, fallback: () => practice.next(state.lang, [], true) };
   }
   return { create, shuffle };
 })();

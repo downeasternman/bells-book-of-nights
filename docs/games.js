@@ -10,7 +10,7 @@ const Games = (() => {
   const key = player => "bell-nights-rush-v1-" + player;
   let prefs, run, interval, delay, books, paused, generation = 0;
   function load(player) {
-    return { es: true, ko: true, silver: 0, best: {}, coins: "0", owned: [], sticker: "", ...JSON.parse(localStorage.getItem(key(player)) || "{}") };
+    return { silver: 0, best: {}, coins: "0", owned: [], sticker: "", ...JSON.parse(localStorage.getItem(key(player)) || "{}") };
   }
   function save() {
     localStorage.setItem(key(currentPlayer), JSON.stringify(prefs));
@@ -141,7 +141,7 @@ const Games = (() => {
   function menu() {
     stop();
     content.innerHTML = '<h3>Pick a challenge</h3><div class="rush-modes"></div><p id="daily"></p><p>Solve five puzzles to open a chest. Get five in a row for an extra star!</p>';
-    get("daily").textContent = prefs.day !== todayKey() ? "First rush today · English only" : "Mix languages as you play";
+    get("daily").textContent = "Choose a number language any time. Directions stay in English.";
     if (Adventure.progress(prefs) === Adventure.limit) {
       get("daily").nextElementSibling.textContent = "All 1,001 chests found! Keep playing for stars.";
     }
@@ -197,28 +197,27 @@ const Games = (() => {
     content.innerHTML = `
       <div class="rush-stats"><span id="score"></span><span id="combo"></span><button id="clock" aria-label="Pause clock"></button><span id="lives"></span></div>
       <div class="rush-board">
-        <div><strong id="prompt"></strong> <button id="listen" aria-label="Hear the question">▶ Listen</button> <button id="english-hint" hidden>Hint · English</button></div>
+        <div><strong id="prompt"></strong> <button id="listen" aria-label="Hear the question">▶ Listen</button></div>
         <div id="clue"></div><div id="answers"></div>
         <div id="result" role="status"></div>
       </div>
-      <div class="languages"><span></span><button lang="en">English</button><button lang="es">Español</button><button lang="ko">한국어</button></div>`;
-    content.querySelector(".languages span").textContent = run.state.english ? "Next rush" : "";
-    content.querySelector("[lang=en]").hidden = run.state.english;
+      <div class="languages" role="group" aria-label="Number language">
+        <button data-lang="en">English</button>
+        <button data-lang="es">Spanish</button>
+        <button data-lang="ko">Korean</button>
+      </div>`;
     for (const b of content.querySelectorAll(".languages button")) {
       b.onclick = () => {
-        run.toggle(b.lang);
-        save();
+        run.selectLanguage(b.dataset.lang);
         translate();
+        save();
       };
     }
+    translate();
     get("clock").onclick = () => setPaused(true);
     get("clock").hidden = !Number.isFinite(run.state.ms);
     get("listen").hidden = !window.speechSynthesis;
     get("listen").onclick = speak;
-    get("english-hint").onclick = () => {
-      run.hint();
-      translate();
-    };
     interval = setInterval(() => {
       if (paused) return;
       run.tick();
@@ -243,31 +242,43 @@ const Games = (() => {
   function translate() {
     window.speechSynthesis?.cancel();
     const { lang, q } = run.state;
-    for (const b of content.querySelectorAll(".languages button")) b.setAttribute("aria-pressed", b.lang === "en" ? lang === "en" : prefs[b.lang]);
+    for (const b of content.querySelectorAll(".languages button")) {
+      b.setAttribute("aria-pressed", b.dataset.lang === lang);
+    }
     if (!q) return;
     const text = PuzzleLanguages.describe(q, lang);
-    get("english-hint").hidden = lang === "en";
-    get("prompt").lang = lang;
+    get("prompt").lang = "en";
     get("prompt").textContent = text.prompt;
-    get("clue").lang = lang;
-    if (text.clue) get("clue").textContent = text.clue;
-    if (q.type === "translate") {
-      Array.from(get("answers").children).forEach((b,i) => {
-        b.lang = lang;
-        b.textContent = text.labels[i];
-      });
+    const clue = get("clue");
+    clue.dataset.language = lang;
+    if (text.parts.length) {
+      clue.replaceChildren(...text.parts.map(part => {
+        if (part.lang === "en") return part.text;
+        const word = document.createElement("span");
+        word.lang = part.lang;
+        word.textContent = part.text;
+        return word;
+      }));
     }
+    if (q.type === "order" || q.type === "match") return;
+    get("answers").classList.toggle("words",text.answerLang !== "en" || q.type === "translate");
+    Array.from(get("answers").children).forEach((b,i) => {
+      b.lang = text.answerLang;
+      b.textContent = text.labels[i];
+    });
   }
   function speak() {
     const { lang, q } = run.state;
     if (!q) return;
-    const locale = {en:"en-US", es:"es-ES", ko:"ko-KR"}[lang];
-    const utterance = new SpeechSynthesisUtterance(PuzzleLanguages.describe(q,lang).speech);
-    utterance.lang = locale;
-    utterance.voice = speechSynthesis.getVoices().find(v => v.lang.startsWith(lang)) || null;
-    utterance.rate = 0.85;
     speechSynthesis.cancel();
-    speechSynthesis.speak(utterance);
+    const voices = speechSynthesis.getVoices();
+    for (const part of PuzzleLanguages.describe(q,lang).spoken) {
+      const utterance = new SpeechSynthesisUtterance(part.text);
+      utterance.lang = {en:"en-US", es:"es-ES", ko:"ko-KR"}[part.lang];
+      utterance.voice = voices.find(v => v.lang.startsWith(part.lang)) || null;
+      utterance.rate = 0.85;
+      speechSynthesis.speak(utterance);
+    }
   }
   async function question() {
     const id = generation;
@@ -306,6 +317,7 @@ const Games = (() => {
     }
     const answers = get("answers");
     answers.replaceChildren();
+    answers.classList.remove("words");
     for (const [i, value] of puzzle.options.entries()) {
       const b = button(value, () => choose(b, value));
       if (images.has(value)) {
