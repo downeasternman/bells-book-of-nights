@@ -443,11 +443,11 @@ const Games = (() => {
       return true;
     });
   }
-  function finnWin() {
+  function finnWin(game) {
     if (currentPlayer !== "finn") return 0n;
     let coins = 0n;
     const saved = changeKingdom(data => {
-      coins = Adventure.match(data,todayKey());
+      coins = Adventure.match(data,todayKey(),game);
       return true;
     });
     return saved ? coins : 0n;

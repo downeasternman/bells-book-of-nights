@@ -120,9 +120,10 @@ const Adventure = (() => {
     a.reward = String(bonus);
     return bonus;
   }
-  function match(data,day) {
+  function match(data,day,game = "animals") {
     if (data.palsDay !== day) { data.palsDay = day; data.palsPaid = 0; }
-    data.matches = (data.matches || 0) + 1;
+    const stat = game === "count" ? "counts" : "matches";
+    data[stat] = (data[stat] || 0) + 1;
     if (data.palsPaid >= 10) return 0n;
     data.palsPaid++;
     data.coins = String(BigInt(data.coins) + 3n);

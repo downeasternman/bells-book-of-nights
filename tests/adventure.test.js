@@ -157,3 +157,14 @@ test("Finn earns 3 per match for ten daily wins and 8 for a first story",()=>{
   assert.equal(data.coins,"41");
   assert.equal(data.steps,undefined);
 });
+
+test("Finn counts separately from matches and shares the daily coin limit",()=>{
+  const data={coins:"0"};
+  for(let i=0;i<9;i++) A.match(data,"a");
+  assert.equal(A.match(data,"a","count"),3n);
+  assert.equal(A.match(data,"a","count"),0n);
+  assert.equal(data.matches,9);
+  assert.equal(data.counts,2);
+  assert.equal(data.coins,"30");
+  assert.equal(A.match(data,"b","count"),3n);
+});

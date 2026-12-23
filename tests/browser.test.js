@@ -1536,3 +1536,24 @@ for (const [width,height] of [[1024,768],[390,844]]) {
     await wait('.bell > img[src="kingdom/violet.webp"]');
   });
 }
+
+test("Finn stacks five and five, earns once, then starts fresh",async t=>{
+  const {page,click}=await setup(t);
+  await page.goto(base);
+  await click('[data-player="finn"]');
+  await click("#gift-ok");
+  await click(".count-launch");
+  for (let i=1;i<=10;i++) {
+    await click(i%2 ? ".tower-sky" : ".tower-next");
+    assert.equal(await page.locator(".tower-total").textContent(),String(i));
+    assert.equal(await page.locator(".moon-block").count(),i);
+    assert.equal(await page.locator(".crowned").count(),Math.floor(i/5));
+    assert.equal(await page.evaluate(()=>Games.wallet().coins),i===10?"3":"0");
+  }
+  assert.ok(await page.locator(".tower-sky").isDisabled());
+  await click(".tower-next");
+  assert.equal(await page.locator(".moon-block").count(),0);
+  await click(".magic-towers > button");
+  assert.equal(await page.evaluate(()=>Games.wallet().counts),1);
+  assert.equal(await page.evaluate(()=>Games.wallet().coins),"3");
+});

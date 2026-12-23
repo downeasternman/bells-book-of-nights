@@ -81,7 +81,7 @@ const Kingdom = (() => {
     const steps = Adventure.progress(data);
     const chest = named("div","next-chest",Adventure.journeyLabel(data));
     if (little()) {
-      chest.textContent = "🐯 Match animals for 3 coins. Four wins buy a dome!";
+      chest.textContent = "🐯 Match animals or count to 10 for 3 coins. Four wins buy a dome!";
     } else if (steps < Adventure.limit) {
       chest.append(named("p","", "Five puzzles open a chest. A new story opens three. A new quiz win opens one!"));
     }
@@ -103,7 +103,7 @@ const Kingdom = (() => {
     if (little()) {
       panel.id = "album";
       panel.append(named("h2","","🐯 Finn’s stats"),readerImage(currentPlayer,"Finn"),
-        named("p","",books.length+" stories · "+(data.matches || 0)+" matches"),
+        named("p","",books.length+" stories · "+(data.matches || 0)+" matches · "+(data.counts || 0)+" counts to ten"),
         named("p","",data.owned.length+" decorations · "+data.coins+" coins"),
         button("Animal Friends",pals),button("My Kingdom",()=>palace()));
       hub.append(panel);
@@ -277,6 +277,61 @@ const Kingdom = (() => {
     side.append(close,prompt,answer.cloneNode(),row,status);
     if (!side.open) side.showModal();
   }
+  function magicTowers() {
+    if (!little() || parentMode || currentTheme === "night") return;
+    let count = 0;
+    const game = named("section","magic-towers","");
+    const back = button("‹ Back",()=>side.close());
+    const title = named("h2","","Finn’s Magic Towers");
+    const sky = button("",addBlock,"tower-sky");
+    sky.setAttribute("aria-label","Add one block");
+    const towers = [named("span","minaret",""),named("span","minaret","")];
+    const total = named("span","tower-total","★");
+    total.setAttribute("role","status");
+    const center = named("span","tower-center","");
+    center.append(total,art(84,""));
+    sky.append(towers[0],center,towers[1]);
+    const next = button("Tap to build! +1",addBlock,"tower-next");
+    const controls = named("div","tower-controls","");
+    controls.append(next);
+    game.append(back,title,sky,controls);
+    side.replaceChildren(game);
+    if (!side.open) side.showModal();
+    next.focus({preventScroll:true});
+
+    function addBlock() {
+      if (count >= 10 || !side.open || !game.isConnected || !little() || parentMode) return;
+      const tower = towers[Math.floor(count / 5)];
+      const tile = named("span","moon-block","");
+      tile.setAttribute("aria-hidden","true");
+      tile.style.backgroundColor = ["#ff987e","#ffd360","#74edce","#80cbff","#d5a1ff"][count % 5];
+      tower.append(tile);
+      total.textContent = String(++count);
+      if (count % 5 === 0) tower.classList.add("crowned");
+      if (count < 10) {
+        next.textContent = "One more! ✦";
+        playSfx("tap");
+        return;
+      }
+      sky.disabled = true;
+      game.classList.add("complete");
+      const prize = Games.finnWin("count");
+      const data = Games.wallet();
+      const counter = hub.querySelector(".coin");
+      if (counter && hub.open) {
+        const amount = counter.querySelector("strong");
+        coins(amount,data.coins);
+        counter.setAttribute("aria-label","Open my Moon Coins · " + amount.title);
+      }
+      title.textContent = "Ten! Well done, Finn!" + (prize ? " +3 🪙" : "");
+      controls.replaceChildren(button("↻ Again!",magicTowers,"tower-next"));
+      if (BigInt(data.coins) >= priceOf(70) || data.owned.length) {
+        controls.append(button("🏰 Build!",()=>{side.close();build();}));
+      }
+      cheer(total,"star");
+    }
+  }
+  document.getElementById("little-count").onclick = magicTowers;
   function pals() {
     if (currentPlayer !== "finn" || parentMode) return;
     matchPictures([art(84,"Tiger"),art(85,"Falcon"),art(87,"Camel")],"Find my twin!",pals);
@@ -422,7 +477,7 @@ const Kingdom = (() => {
     const welcome = document.createElement("span");
     welcome.textContent = (currentTheme === "night" ? "Good night, " : "Welcome, ") +
       (currentPlayer === "guest" ? "adventurer" : PLAYER_NAMES[currentPlayer]) + "!";
-    footer.append(welcome,button(GuestReaders.isGuest(currentPlayer) ? "🏆 My stats & avatar" : "🏆 My stats",album));
+    footer.append(little() ? button("🔢 Count to 10",magicTowers,"pill count-launch") : welcome,button(GuestReaders.isGuest(currentPlayer) ? "🏆 My stats & avatar" : "🏆 My stats",album));
     if (!GuestReaders.isGuest(currentPlayer)) {
       const adults = button("🔒 Grown-ups", () => {
         shelf();
@@ -509,7 +564,7 @@ const Kingdom = (() => {
         if (!Games.collect(id,building ? spot : null)) {
           const status = hub.querySelector('section [role="status"]');
           const shortfall = priceOf(id) - BigInt(Games.wallet().coins);
-          status.textContent = shortfall > 0n ? (little() ? "Match animals! " : "Read or play to earn more! ") + Adventure.label(shortfall) + " to go." : "Couldn’t save. Please try again.";
+          status.textContent = shortfall > 0n ? (little() ? "Match animals or count! " : "Read or play to earn more! ") + Adventure.label(shortfall) + " to go." : "Couldn’t save. Please try again.";
           nudge(b);
           return;
         }

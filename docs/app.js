@@ -685,6 +685,7 @@ function renderFeatured(open) {
 
 function updateDayLinks() {
   const quiet = currentTheme === "night" || parentMode;
+  document.getElementById("little-count").hidden = currentPlayer !== "finn" || quiet;
   document.getElementById("little-pals").hidden = currentPlayer !== "finn" || quiet;
   document.getElementById("plaza-home").hidden = !plazaPlayer() || quiet;
 }
