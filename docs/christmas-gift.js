@@ -5,11 +5,16 @@ const ChristmasGift = (() => {
     "GOLD-TIGER", "MOON-OWL", "RUBY-CROWN",
     "MAGIC-LAMP", "SILK-CARPET", "PALACE-KEY"
   ]);
+  function amountFor(player) {
+    if (player === "bell") return 1_000_000_000_000n;
+    return guestReaders.isGuest(player) ? 400_000_000_000n : 0n;
+  }
   function redeem(player, wallet, code, usedCodes = []) {
     const value = String(code).trim().toUpperCase().replace(/\s+/g, "-");
-    const credit = player === "bell" && value === "BELL-1001" ? 1000000000000n :
-      guestReaders.isGuest(player) && friendCodes.has(value) ? 1000000000n : 0n;
-    if (!credit) return { status: "wrong" };
+    const credit = amountFor(player);
+    if (!credit || (player === "bell" ? value !== "BELL-1001" : !friendCodes.has(value))) {
+      return { status: "wrong" };
+    }
     if (wallet.christmasGift2026) return { status: "already" };
     if (guestReaders.isGuest(player) && usedCodes.includes(value)) return {status: "used"};
     wallet.coins = String(BigInt(wallet.coins) + credit);
@@ -17,6 +22,6 @@ const ChristmasGift = (() => {
     if (guestReaders.isGuest(player)) wallet.christmasGiftCode2026 = value;
     return { status: "success", credit: String(credit) };
   }
-  return { redeem };
+  return { redeem, amountFor };
 })();
 if (typeof module !== "undefined") module.exports = ChristmasGift;

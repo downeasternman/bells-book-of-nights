@@ -105,6 +105,8 @@ function storyUnlocked(item) {
 }
 function setParentMode(active) {
   parentMode = active;
+  document.getElementById("refill-open").hidden = !active || !PLAYERS.includes(currentPlayer);
+  if (!active) document.getElementById("refill").close();
   document.getElementById("rush-help").hidden = !active;
   parentToggle.textContent = active ? "Exit parent mode" : "Parent mode";
   parentToggle.setAttribute("aria-pressed", String(active));

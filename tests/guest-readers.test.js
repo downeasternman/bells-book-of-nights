@@ -36,6 +36,6 @@ test("one card per local reader and one use of recorded card code across readers
  assert.equal(two.coins,"0");
  assert.equal(redeem(b,two,"MOON-OWL",readers.usedGiftCodes(storage)).status,"success");
  assert.equal(redeem(b,two,"RUBY-CROWN").status,"already");
- assert.equal(two.coins,"1000000000");
+ assert.equal(two.coins,"400000000000");
  assert.equal(redeem("guest",JSON.parse(storage.getItem("bell-nights-rush-v1-guest")),"PALACE-KEY").status,"already");
 });

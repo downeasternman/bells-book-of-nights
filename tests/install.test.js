@@ -32,6 +32,9 @@ test("family and friend shortcuts launch inside Pages without replaying a gift",
     assert.equal(note.hidden, true);
     const link = links.find(el => el.rel === "manifest");
     const manifest = JSON.parse(read(link.href));
+    assert.match(html, /<title>Bell’s 1001 Worlds<\/title>/);
+    assert.equal(manifest.name, "Bell’s 1001 Worlds" + (friend ? " · Friends" : ""));
+    assert.match(manifest.description, /Treasure Kingdom/);
     assert.equal(manifest.display, "standalone");
     assert.equal(new URL(manifest.scope, root).href, root);
     assert.equal(new URL(manifest.start_url, root).href, root + (friend ? "?guest=1&choose=1" : ""));

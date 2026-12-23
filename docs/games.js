@@ -473,6 +473,76 @@ const Games = (() => {
     data.northStar = !data.northStar;
     localStorage.setItem(key(currentPlayer), JSON.stringify(data));
   }
+  // These denominations are public. Only the temporary parent session can
+  // authorize a refill, and only for the reader shown at review time.
+  const refills = new Map([
+    ["CARE-1T", 10n ** 12n], ["CARE-100T", 10n ** 14n],
+    ["CARE-1Q", 10n ** 15n], ["CARE-1QT", 10n ** 18n]
+  ]);
+  const refill = get("refill"), refillForm = get("refill-form");
+  const codeInput = get("refill-code"), confirmRefill = get("refill-add");
+  const message = get("refill-status");
+  let recipient = null, pending = 0n;
+  function canRefill() {
+    return parentMode && PLAYERS.includes(currentPlayer) && !dialog.open;
+  }
+  function clearReview() {
+    pending = 0n;
+    codeInput.value = "";
+    confirmRefill.hidden = true;
+    refillForm.hidden = false;
+    message.textContent = "";
+  }
+  get("refill-open").onclick = () => {
+    if (!canRefill() || refill.open) return;
+    clearReview();
+    recipient = currentPlayer;
+    get("refill-title").textContent = "Refill coins for " + PLAYER_NAMES[recipient];
+    refill.showModal();
+    codeInput.focus();
+  };
+  get("refill-close").onclick = () => refill.close();
+  refill.onclose = () => {
+    recipient = null;
+    clearReview();
+  };
+  refillForm.onsubmit = event => {
+    event.preventDefault();
+    if (!canRefill() || !refill.open || recipient !== currentPlayer || pending) return;
+    pending = refills.get(codeInput.value.trim().toUpperCase()) || 0n;
+    codeInput.value = "";
+    if (!pending) {
+      message.textContent = "Enter a caregiver refill code. Gift cards are separate.";
+      codeInput.focus();
+      return;
+    }
+    message.textContent = "Add " + amount(pending) + " (" + pending.toLocaleString("en-US") +
+      ") Moon Coins to " + PLAYER_NAMES[recipient] + "’s wallet?";
+    refillForm.hidden = true;
+    confirmRefill.hidden = false;
+    get("refill-close").focus();
+  };
+  confirmRefill.onclick = () => {
+    if (!canRefill() || !refill.open || !pending || currentPlayer !== recipient) return;
+    const credit = pending;
+    clearReview(); // Consume the confirmation before a second tap can run.
+    try {
+      const id = key(recipient);
+      const data = JSON.parse(localStorage.getItem(id) ?? "{}");
+      const balance = String(data.coins ?? "0");
+      if (Array.isArray(data) || typeof data !== "object" || !/^\d+$/.test(balance)) throw Error("Invalid wallet");
+      data.coins = String(BigInt(balance) + credit);
+      const saved = JSON.stringify(data);
+      localStorage.setItem(id, saved);
+      if (localStorage.getItem(id) !== saved) throw Error("Could not verify wallet");
+      message.textContent = "Added " + amount(credit) + ". " + PLAYER_NAMES[recipient] +
+        " now has " + BigInt(data.coins).toLocaleString("en-US") + " Moon Coins.";
+    } catch {
+      message.textContent = "Couldn’t confirm the refill. Check the wallet before trying again.";
+    }
+    get("refill-close").focus();
+  };
+
   function claimGift(code) {
     if (!kingdomPlayer() || parentMode) return { status: "wrong" };
     const data = wallet();

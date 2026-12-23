@@ -622,8 +622,9 @@ const Kingdom = (() => {
   }
   function openGift() {
     if (!kingdomPlayer() || parentMode || giftDialog.open) return;
-    const amount = Adventure.label(currentPlayer === "bell" ? 1000000000000n : 1000000000n);
-    document.getElementById("christmas-promise").textContent = "Your gift is " + amount + " Moon Coins!";
+    const amount = Adventure.label(ChristmasGift.amountFor(currentPlayer));
+    document.getElementById("christmas-promise").textContent = Games.wallet().christmasGift2026 ?
+      "Your Christmas gift was already added." : "Your gift is " + amount + " Moon Coins!";
     giftDialog.querySelector(".unwrap")?.remove();
     giftDialog.querySelector(".build-gift")?.remove();
     giftDialog.returnValue = "";
