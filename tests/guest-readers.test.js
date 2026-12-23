@@ -39,3 +39,24 @@ test("one card per local reader and one use of recorded card code across readers
  assert.equal(two.coins,"1000000000");
  assert.equal(redeem("guest",JSON.parse(storage.getItem("bell-nights-rush-v1-guest")),"PALACE-KEY").status,"already");
 });
+
+test("avatars are local to each guest, and never change the family readers",()=>{
+ const storage=memory({"bell-nights-avatar-guest":"../../bad","bell-nights-avatar-finn":"ruby"});
+ readers.add(storage,"Ava",a,"violet");
+ readers.add(storage,"Kai",b);
+ assert.equal(readers.avatar(storage,"guest"),"bell");
+ assert.equal(readers.avatar(storage,a),"violet");
+ assert.equal(readers.avatar(storage,b),"bell");
+ for(const choice of ["bell","finn","ruby","violet"]) {
+   assert.ok(readers.setAvatar(storage,"guest",choice));
+   assert.equal(readers.avatar(storage,"guest"),choice);
+ }
+ assert.ok(readers.setAvatar(storage,b,"ruby"));
+ assert.equal(readers.setAvatar(storage,a,"unknown"),false);
+ assert.equal(readers.avatar(storage,a),"violet");
+ assert.equal(readers.avatar(storage,b),"ruby");
+ for(const id of ["bell","finn"]) {
+   assert.equal(readers.setAvatar(storage,id,"ruby"),false);
+   assert.equal(readers.avatar(storage,id),id);
+ }
+});

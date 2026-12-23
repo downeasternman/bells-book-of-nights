@@ -386,6 +386,38 @@ function badgeState() {
   if (localStorage.getItem(playerKey("day-reader")) === "1") badges.push("Day reader");
   return badges;
 }
+function avatarImage(choice, alt = "") {
+  const image = new Image();
+  image.src = "kingdom/" + (choice === "bell" ? "2" : choice) + ".webp";
+  image.alt = alt;
+  return image;
+}
+function readerImage(player, alt = "") {
+  return avatarImage(GuestReaders.avatar(localStorage,player), alt);
+}
+function avatarChoices(selected, onPick) {
+  const group = document.createElement("fieldset");
+  group.className = "avatar-choices";
+  const legend = document.createElement("legend");
+  legend.textContent = "Choose your avatar";
+  group.append(legend);
+  const names = {bell:"Red adventurer", finn:"Teal prince", ruby:"Ruby princess", violet:"Violet princess"};
+  for (const choice of GuestReaders.avatars) {
+    const label = document.createElement("label");
+    const radio = document.createElement("input");
+    radio.type = "radio";
+    radio.name = "avatar";
+    radio.value = choice;
+    radio.checked = choice === selected;
+    radio.setAttribute("aria-label", names[choice]);
+    if (onPick) radio.onchange = () => onPick(choice);
+    const tile = document.createElement("span");
+    tile.append(avatarImage(choice));
+    label.append(radio,tile);
+    group.append(label);
+  }
+  return group;
+}
 function renderHud() {
   const name = PLAYER_NAMES[currentPlayer] || "Bell";
   const stars = starsFor(currentPlayer || "bell");
@@ -394,7 +426,7 @@ function renderHud() {
   const count = storyCount();
   document.getElementById("hud-collected").textContent = count + (count === 1 ? " story" : " stories");
   document.getElementById("hud-streak").textContent = `Streak ${streakCount()}`;
-  document.getElementById("hud-face").textContent = name.slice(0, 1);
+  document.getElementById("hud-face").replaceChildren(readerImage(currentPlayer));
   document.getElementById("hud-face").classList.toggle("finn-face", currentPlayer === "finn");
   const fill = Math.min(100, Math.max(stars > 0 ? 12 : 0, (stars / 10) * 100));
   document.getElementById("hud-star-fill").style.width = `${fill}%`;
@@ -527,7 +559,12 @@ function goReaderArea(add = false) {
 }
 function openReaderForm() {
   if (!guestMode) return goReaderArea(true);
-  document.getElementById("reader-form").hidden = false;
+  document.getElementById("friend-reader-list").hidden = true;
+  document.getElementById("add-reader").hidden = true;
+  const form = document.getElementById("reader-form");
+  form.querySelector(".avatar-choices")?.remove();
+  document.getElementById("reader-name").after(avatarChoices("bell"));
+  form.hidden = false;
   document.getElementById("reader-form-status").textContent = "";
   document.getElementById("reader-name").value = "";
   document.getElementById("reader-name").focus();
@@ -538,6 +575,8 @@ function knownFriend(player) {
 function showPicker(add = false) {
   document.getElementById("app").inert = true;
   document.getElementById("family-readers").hidden = guestMode;
+  document.getElementById("friend-reader-list").hidden = false;
+  document.getElementById("add-reader").hidden = false;
   document.getElementById("friend-readers").hidden = !guestMode;
   document.getElementById("friend-reader-link").hidden = guestMode;
   document.getElementById("back-family").hidden = !guestMode;
@@ -555,7 +594,7 @@ function showPicker(add = false) {
       const face = document.createElement("span");
       face.className = "player-face";
       face.setAttribute("aria-hidden","true");
-      face.textContent = name.slice(0,1).toUpperCase();
+      face.append(readerImage(id));
       const label = document.createElement("span");
       label.textContent = id === "guest" ? "Play as Guest" : name;
       b.append(face,label);
@@ -1326,6 +1365,7 @@ document.getElementById("switch-player").addEventListener("click", () => {
   showPicker();
 });
 document.querySelectorAll("#family-readers [data-player]").forEach((button) => {
+  button.querySelector(".player-face").append(avatarImage(button.dataset.player));
   button.addEventListener("click", () => choosePlayer(button.dataset.player));
 });
 document.getElementById("add-reader").onclick = openReaderForm;
@@ -1335,15 +1375,14 @@ document.getElementById("back-family").onclick = () => {
   url.search = "";
   location.assign(url);
 };
-document.getElementById("reader-cancel").onclick = () => {
-  document.getElementById("reader-form").hidden = true;
-};
+document.getElementById("reader-cancel").onclick = () => showPicker();
 document.getElementById("reader-form").onsubmit = event => {
   event.preventDefault();
   if (!guestMode) return;
   const status = document.getElementById("reader-form-status");
   try {
-    const result = GuestReaders.add(localStorage, document.getElementById("reader-name").value);
+    const choice = event.currentTarget.elements.avatar.value;
+    const result = GuestReaders.add(localStorage, document.getElementById("reader-name").value, undefined, choice);
     if (result.status !== "success") {
       status.textContent = result.status === "duplicate" ? "That reader name already exists. Pick the reader or try another name." : "Enter a first name or nickname (up to 24 characters).";
       return;

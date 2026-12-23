@@ -105,7 +105,7 @@ test("one complete small game installs, launches offline and ignores media, rang
   for (const [,src] of html.matchAll(/(?:href|src)="([^"]+\.(?:css|js)\?[^"]+)"/g)) {
     assert.ok((await w.get(src)).ok, src);
   }
-  for (const url of ["catalog.json", "unlocks.json", "kingdom/5.webp", "kingdom/6.webp", "friends.webmanifest", "app.webmanifest"]) {
+  for (const url of ["catalog.json", "unlocks.json", "kingdom/5.webp", "kingdom/6.webp", "kingdom/2.webp", "kingdom/finn.webp", "kingdom/ruby.webp", "kingdom/violet.webp", "friends.webmanifest", "app.webmanifest"]) {
     assert.ok((await w.get(url)).ok, url);
   }
   for (const url of ["", "?gift=bell", "index.html?gift=friend", "?guest=1&choose=1"]) {
