@@ -85,7 +85,7 @@ test("Manual reading and replay show the card, award a single jewel and never do
   }
 });
 
-test("Bedtime cards skip shopping and quiz prompts. Finn keeps a separate book-only experience", () => {
+test("Bedtime cards skip shopping and quiz prompts, including Finn's own rewards", () => {
   for (const player of ["bell", "finn", "guest"]) {
     const { finish, get, sounds, saved } = reader("night", player);
     const card = finish(true);
@@ -93,7 +93,7 @@ test("Bedtime cards skip shopping and quiz prompts. Finn keeps a separate book-o
     assert.match(card, /Play again.*Next story/);
     assert.doesNotMatch(card, /Play quiz|plaza|Moon Coins/);
     assert.deepEqual(sounds, []);
-    assert.equal(saved.has("bell-nights-rush-v1-" + player), player !== "finn");
+    assert.ok(saved.has("bell-nights-rush-v1-" + player));
     if (player === "finn") assert.doesNotMatch(card, /jewel/);
   }
 });

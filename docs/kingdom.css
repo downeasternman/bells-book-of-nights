@@ -352,3 +352,27 @@ body:has(#kingdom[open]) { overflow:hidden }
   #kingdom.palace .islands button {padding:3px 6px}
   #kingdom .jewel {top:32%}
 }
+
+/* Five visual badge grades are independent of an item's numeric level. */
+#album .achievement small {font-weight:850; font-size:.83em}
+#album [data-grade] > span {box-shadow:0 3px 0 #522959; border:3px solid #fff3c8}
+#album [data-grade="Bronze"] > span {background:linear-gradient(135deg,#f6b679,#853a13)}
+#album [data-grade="Silver"] > span {background:linear-gradient(135deg,#fff,#758696)}
+#album [data-grade="Gold"] > span {background:linear-gradient(135deg,#fff59d,#f59605)}
+#album [data-grade="Diamond"] > span {background:linear-gradient(135deg,#afffff,#1c80d3); border-radius:30%}
+#album [data-grade="Royal"] > span {background:radial-gradient(#da6aff,#612291); border-color:gold; box-shadow:0 0 9px #faac09}
+#kingdom .cards .upgrade {white-space:normal; overflow-wrap:anywhere}
+#kingdom .upgrade small {display:block; font-size:.92em; font-weight:800}
+#kingdom .level-up {overflow:auto; overflow-wrap:anywhere}
+#kingdom .level-up summary {cursor:pointer; padding:10px; color:#542795}
+#kingdom .level-up details p {font-size:15px; font-variant-numeric:tabular-nums}
+#kingdom .level-up button {max-width:94%; white-space:normal; overflow-wrap:anywhere}
+#kingdom .rank {max-width:10ch; overflow:hidden; text-overflow:ellipsis}
+#kingdom.tiger .bell > img {filter:drop-shadow(0 0 8px #ffdf72)}
+#kingdom.tiger #album > img {width:min(36vw,135px)}
+#kingdom.tiger .tray .offer {max-width:170px}
+#kingdom.tiger .tray .offers {justify-content:center}
+#kingdom.tiger .tray .offer {flex-basis:28%}
+#kingdom.tiger .tray .icon {max-width:84px}
+#kingdom.tiger .pill {border-color:#ffdd83}
+#kingdom.tiger .cards .action {font-size:1.15em}

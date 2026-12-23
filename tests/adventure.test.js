@@ -24,20 +24,23 @@ test("The daily adventure resets without wiping progress or paying twice",()=>{
   A.mark(data,"A","story");
   A.mark(data,"A","placed");
   for(let i=0;i<10;i++) A.mark(data,"A","puzzle");
-  assert.deepEqual(data.adventure,{day:"A",story:true,placed:true,puzzles:5});
+  assert.deepEqual(data.adventure,{day:"A",story:true,placed:true,puzzles:5,paid:true,reward:"25085000000"});
   A.mark(data,"B","puzzle");
   assert.deepEqual(data.adventure,{day:"B",puzzles:1});
-  assert.equal(data.coins,"5000");
-  assert.equal(data.steps,13);
+  assert.equal(data.coins,"25085005000");
+  assert.equal(data.steps,18);
 });
 
-test("One answer buys a Dome. Cozy Five pays 2.1 billion. Bell has five starter choices",()=>{
+test("One answer buys a Dome. Cozy Five pays 2.1 billion. Bell can build four different decorations from his gift",()=>{
   const data={coins:"0"};
   assert.equal(A.puzzle(data,"day"),A.price(70));
   for(let i=1;i<5;i++) A.puzzle(data,"day");
   assert.equal(data.coins,"2100000000");
   assert.equal(data.solved,5);
-  assert.equal(ids.filter(id => A.price(id) <= gift).length,5);
+  const decor = ids.filter(id=>id<80).map(id=>A.price(id)).sort((a,b)=>a<b?-1:1);
+  const four = decor.slice(0,4).reduce((a,b)=>a+b);
+  assert.equal(four,954617000000n);
+  assert.ok(four<=gift && four+decor[4]>gift);
   assert.ok(A.price(70) + A.price(84) <= 1_000_000_000n);
   assert.equal(A.price(79),null);
   assert.equal(A.price(78,6),null);
@@ -62,7 +65,7 @@ test("All 93 charges fit only at the final chest, with under 0.1 percent left",(
   A.puzzle(data,"today");
   const maximum = BigInt(data.coins);
   assert.equal(maximum,6264914415615000000n);
-  assert.equal(total,6260959573706000000n);
+  assert.equal(total,6260958746706000000n);
   assert.ok(maximum > total && 1000n*(maximum+gift-total) < maximum);
   assert.equal(A.puzzle(data,"tomorrow"),0n);
   assert.equal(A.credit(data,"story",4,"tomorrow",true),0n);
@@ -100,8 +103,57 @@ test("Old saves start at level one. Only affordable, owned upgrades change the w
       assert.equal(A.level(wallet,id),n);
       assert.equal(previous-BigInt(wallet.coins),A.price(id,n));
     }
-    const saved=JSON.stringify(wallet);
-    assert.equal(A.upgrade(wallet,id),false);
-    assert.equal(JSON.stringify(wallet),saved);
+    if (id >= 80) {
+      assert.equal(A.price(id,6),A.price(id,5)*2n);
+      assert.equal(A.upgrade(wallet,id),true);
+      assert.equal(A.level(wallet,id),6);
+    } else {
+      const saved=JSON.stringify(wallet);
+      assert.equal(A.upgrade(wallet,id),false);
+      assert.equal(JSON.stringify(wallet),saved);
+    }
   }
+});
+
+test("Every Bazaar piece doubles after five and spends exact decimal strings at 100",()=>{
+  for (let id=80;id<=88;id++) {
+    const cost = A.price(id,5) * 2n**95n;
+    assert.equal(A.price(id,100),cost);
+    assert.equal(A.price(id,101),cost*2n);
+    const data = {coins:String(cost-1n), owned:["kingdom-"+id],levels:{[id]:99}};
+    const old = JSON.stringify(data);
+    assert.equal(A.upgrade(data,id),false);
+    assert.equal(JSON.stringify(data),old);
+    data.coins = String(cost);
+    assert.ok(A.upgrade(data,id));
+    assert.equal(data.coins,"0");
+    assert.equal(A.level(JSON.parse(JSON.stringify(data)),id),100);
+    assert.ok(A.label(A.price(id,1000)).length<22);
+  }
+  assert.equal(A.price(80,Infinity),null);
+  assert.equal(A.price(80,Number.MAX_SAFE_INTEGER),null);
+});
+
+test("Daily progress can finish in any order and cannot mint beyond chest 1,001",()=>{
+  for(const last of ["placed","story","puzzle"]) {
+    const data = {coins:"0",steps:A.limit-3};
+    for(const event of ["placed","story","puzzle"]) {
+      for(let i=0;i<(event==="puzzle"?5:1)-(last===event?1:0);i++) A.mark(data,"today",event);
+    }
+    assert.equal(data.steps,A.limit-3);
+    assert.ok(A.mark(data,"today",last)>0n);
+    assert.equal(data.steps,A.limit);
+    assert.equal(A.mark(data,"today",last),0n);
+    assert.equal(data.coins,data.adventure.reward);
+  }
+});
+test("Finn earns 3 per match for ten daily wins and 8 for a first story",()=>{
+  const data={coins:"0"};
+  for(let i=0;i<10;i++) assert.equal(A.match(data,"a"),3n);
+  assert.equal(A.match(data,"a"),0n);
+  assert.equal(A.match(data,"b"),3n);
+  assert.equal(A.credit(data,"story",5,"b",true,true),8n);
+  assert.equal(A.credit(data,"story",5,"b",true,true),0n);
+  assert.equal(data.coins,"41");
+  assert.equal(data.steps,undefined);
 });

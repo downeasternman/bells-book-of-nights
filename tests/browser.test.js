@@ -63,7 +63,7 @@ async function setup(t, date = "2026-12-25T12:00:00", landscape = false) {
       await page.waitForSelector("#shelf-view");
     } else {
       await click("#gift-ok");
-      if (player === "bell") await click(".pin:has-text('Story Portals')");
+      await click(".pin:has-text('Story Portals')");
     }
   };
   const age = label => page.locator("#ages button").filter({hasText:label}).tap();
@@ -797,7 +797,7 @@ for (const width of [1024,390]) {
     await click('#kingdom header button:has-text("Switch reader")');
     await pick("finn");
     assert.equal(await page.isVisible("#kingdom"),false);
-    assert.equal(await page.isVisible("#plaza-home"),false);
+    assert.equal(await page.isVisible("#plaza-home"),true);
     assert.equal(await page.evaluate(()=>localStorage.getItem("bell-nights-rush-v1-finn")),null);
     assert.deepEqual(await wallet(),data);
   });
@@ -1131,7 +1131,7 @@ test("Story jewels, quiz and palace islands keep independent progress", async t=
   }
 });
 
-test("Finn can match a friendly animal without a wallet",async t=>{
+test("Finn can match a friendly animal for three coins",async t=>{
   const {page,click,pick} = await setup(t);
   await page.goto(base);
   await pick("finn");
@@ -1140,7 +1140,7 @@ test("Finn can match a friendly animal without a wallet",async t=>{
   await click('#side-game div img[alt="'+animal+'"]');
   await click("#side-game button:has-text('Again')");
   await click("#side-game button:has-text('Back')");
-  assert.equal(await page.evaluate(()=>localStorage.getItem("bell-nights-rush-v1-finn")),null);
+  assert.equal(await page.evaluate(()=>Games.wallet().coins),"3");
 });
 
 // A control can be in the DOM yet covered by the Bazaar or outside the
@@ -1259,4 +1259,131 @@ test("Unwrap the North Star, build a Dome, upgrade, put away and redecorate for 
   await click("#moon-wallet .wallet-close");
   await wait('.slot[aria-label="Spot 7 Dome · Level 2"]');
   assert.equal((await wallet()).coins,"926383000000");
+});
+
+for (const [width,height] of [[1024,768],[390,844]]) {
+  test("Bell avatar, pet and Crown upgrades through 101 at "+width,async t=>{
+    const {page,click,wait}=await setup(t,undefined,true);
+    await page.setViewportSize({width,height});
+    const key="bell-nights-rush-v1-bell";
+    const crown = '[data-item="80"]';
+    const next = '.confirm-upgrade';
+    const wallet=()=>page.evaluate(()=>Games.wallet());
+    const cost6 = 768000000000000000n, cost100 = cost6 * 2n**94n;
+    await page.goto(base);
+    await page.evaluate(({key,coins})=>{
+      localStorage.setItem(key,JSON.stringify({coins,owned:["kingdom-80","kingdom-84"],treasure:84,levels:{80:5},cozyWins:3,best:{calm:5},solved:17}));
+      localStorage.setItem("bell-nights-played-bell","[5]");
+    },{key,coins:String(cost6)});
+    await click('[data-player="bell"]');
+    await click("#gift-ok");
+    await page.emulateMedia({reducedMotion:"reduce"});
+    await click(".bell .gear");
+    await wait("#kingdom footer:has-text('Purr!')");
+    await click(".bell");
+    await wait("#stats-title:has-text('Bell')");
+    await wait(".book-count:has-text('1 story')");
+    await wait(".win-count:has-text('3 Cozy Five')");
+    await wait("#challenge-records:has-text('17 puzzles')");
+    await wait("#challenge-records:has-text('Best 5')");
+    await click("#album "+crown);
+    await click(next);
+    assert.equal((await wallet()).levels[80],6);
+    assert.equal((await wallet()).coins,"0");
+    await page.reload();
+    await click(".pin:has-text('Treasure Bazaar')");
+    await click(".cards "+crown+" + .upgrade");
+    await wait("#level-title:has-text('Level 6')");
+    assert.equal(await page.locator(next).isDisabled(),true);
+    await click(".level-up button:has-text('Back')");
+    await click("#back-plaza");
+    await click(".bell");
+    await wait("#album "+crown+" .rank:has-text('6')");
+    await click("#album "+crown);
+    await wait(".confirm-upgrade:has-text('Level 7')");
+    const seed = coins => page.evaluate(({key,coins})=>{
+      const data=Games.wallet();
+      data.levels[80]=99;
+      localStorage.setItem(key,JSON.stringify({...data,coins}));
+    },{key,coins:String(coins)});
+    for(const coins of [cost100-1n,cost100]){
+      await seed(coins);
+      await page.reload();
+      await click(".pin:has-text('Treasure Bazaar')");
+      await click(".cards "+crown+" + .upgrade");
+      await wait(".confirm-upgrade:has-text('Level 100')");
+      assert.equal(await page.locator(next).getAttribute("title"),cost100.toLocaleString("en-US")+" Moon Coins");
+      await click(".level-up summary");
+      assert.ok(await page.locator(".level-up").evaluate(el=>el.scrollWidth<=el.clientWidth+1));
+      if(coins<cost100) {
+        assert.ok(await page.locator(next).isDisabled());
+        assert.equal((await wallet()).coins,String(coins));
+        assert.equal((await wallet()).levels[80],99);
+      } else await click(next);
+    }
+    await page.reload();
+    await click(".bell");
+    assert.equal((await wallet()).coins,"0");
+    assert.equal((await wallet()).levels[80],100);
+    await click("#album "+crown);
+    await wait(".confirm-upgrade:has-text('Level 101')");
+  });
+}
+test("Finn earns, spends and reuses a dome without touching Bell’s wallet",async t=>{
+  const {page,click,wait}=await setup(t,undefined,true);
+  const bell=JSON.stringify({coins:"123456789",owned:["kingdom-84"]});
+  await page.goto(base);
+  await page.evaluate(s=>localStorage.setItem("bell-nights-rush-v1-bell",s),bell);
+  await click('[data-player="finn"]');
+  await click("#gift-ok");
+  await wait(".tiger .bell img[alt='Tiger']");
+  assert.equal(await page.isVisible("#claim-gift"),false);
+  await click(".pin:has-text('Animal Friends')");
+  for (let i=0;i<4;i++) {
+    if(i) await click("#side-game button:has-text('Again')");
+    const animal=await page.locator("#side-game > img").getAttribute("alt");
+    await click('#side-game div img[alt="'+animal+'"]');
+    assert.equal(await page.evaluate(()=>Games.wallet().coins),String(3*(i+1)));
+  }
+  await click("#side-game button:has-text('Build')");
+  await wait(".tray");
+  assert.equal(await page.locator(".tray [data-item]").count(),3);
+  await click('.tray [data-item="70"]');
+  assert.equal(await page.evaluate(()=>Games.wallet().coins),"0");
+  await page.reload();
+  await click(".pin:has-text('Treasure Bazaar')");
+  await click('.cards [data-item="70"]');
+  await wait(".slot img");
+  assert.equal(await page.evaluate(()=>Games.wallet().coins),"0");
+  assert.equal(await page.evaluate(()=>localStorage.getItem("bell-nights-rush-v1-bell")),bell);
+});
+test("Finish today's adventure by placing, once per day, and return to a quiet shelf",async t=>{
+  const {page,click,wait,pick}=await setup(t,undefined,true);
+  await page.goto(base);
+  await pick("bell");
+  await page.evaluate(()=>localStorage.setItem("bell-nights-rush-v1-bell",JSON.stringify({
+    owned:["kingdom-70"],coins:"0",adventure:{day:todayKey(),story:true,puzzles:5}
+  })));
+  await click("#plaza-home");
+  await click(".pin:has-text('My Kingdom')");
+  await click('.tray [data-item="70"]');
+  await wait(".tray:has-text('Bonus chest')");
+  await click('.tray [data-item="70"]');
+  assert.equal(await page.evaluate(()=>Games.wallet().coins),"2100000000");
+  await click("#back-plaza");
+  await page.emulateMedia({reducedMotion:"reduce"});
+  await click(".bell");
+  await wait(".daily-progress:has-text('Bonus chest')");
+  await wait('.achievement[data-grade="Bronze"]');
+  await click("#back-plaza");
+  await click(".pin:has-text('Story Portals')");
+  await click("#theme-toggle");
+  assert.equal(await page.isVisible("#plaza-home"),false);
+  await page.reload();
+  await wait(".tile");
+  assert.equal(await page.isVisible("#kingdom"),false);
+  assert.equal(await page.isVisible("#little-pals"),false);
+  assert.equal(await page.evaluate(()=>Games.wallet().steps),5);
+  await click("#theme-toggle");
+  await wait("#plaza-home");
 });

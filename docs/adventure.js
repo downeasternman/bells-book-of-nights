@@ -1,6 +1,6 @@
 // One shared purse per reader. Only decimal strings go into localStorage.
 // Each row is a permanent item ID. Prices are fixed, in millions of Moon Coins.
-// Purchase once, then choose each of four optional upgrades independently.
+// Five standard levels fit the finite chest track. Bazaar prestige is optional.
 const Adventure = (() => {
   const M = 1_000_000n, B = 1000n*M, T = 1000n*B, Q = 1000n*T;
   const costs = {
@@ -8,7 +8,7 @@ const Adventure = (() => {
     70: [      317,      73_300,     4_290_000,     68_500_000,      2_730_000_000], // Dome
     71: [4_780_000,  52_600_000,   317_000_000,  9_450_000_000,    108_000_000_000], // Tower
     72: [  216_000,   6_880_000,    77_400_000,  1_170_000_000,     42_900_000_000], // Garden
-    73: [1_520_000,  19_400_000,   129_000_000,  4_730_000_000,     63_200_000_000], // Fountain
+    73: [  693_000,  19_400_000,   129_000_000,  4_730_000_000,     63_200_000_000], // Fountain
     74: [   45_300,   2_710_000,    33_700_000,    585_000_000,     14_300_000_000], // Palm
     75: [9_460_000,  87_200_000,   973_000_000, 16_900_000_000,    237_000_000_000], // Lantern
     76:[38_700_000, 226_000_000, 3_650_000_000, 53_100_000_000,    493_000_000_000], // Lion
@@ -26,15 +26,20 @@ const Adventure = (() => {
     88:[257_000_000,1_520_000_000,31_700_000_000,274_000_000_000,   937_000_000_000], // Shield
   };
   const stickers = [["🐉", 173n*M], ["🚀", 687n*M], ["🏰", 1790n*M]];
+  const finnPrices = {70:12n, 74:48n, 75:125n};
+  const grades = ["","Bronze","Silver","Gold","Diamond","Royal"];
+  // Keep malformed saves from allocating an enormous bigint.
+  const validTier = (id,n) => Number.isSafeInteger(n) && n > 0 && n <= (id >= 80 ? 1_000_000 : 5);
   function price(id, target = 1) {
     const row = Number.isInteger(id) && costs[id];
-    if (!row || !Number.isInteger(target) || target < 1 || target > row.length) return null;
-    return BigInt(row[target - 1]) * M;
+    if (!row || !validTier(id,target)) return null;
+    if (target <= row.length) return BigInt(row[target - 1]) * M;
+    return BigInt(row.at(-1)) * M * 2n ** BigInt(target - row.length);
   }
   function level(data, id) {
     if (!price(id) || !data.owned?.includes("kingdom-" + id)) return 0;
     const rank = data.levels?.[id];
-    return Number.isInteger(rank) && rank >= 1 && rank <= 5 ? rank : 1;
+    return validTier(id,rank) ? rank : 1;
   }
   function upgrade(data, id) {
     const rank = level(data, id);
@@ -44,10 +49,13 @@ const Adventure = (() => {
     (data.levels ??= {})[id] = rank + 1;
     return true;
   }
-  // Never show a higher balance than the reader can spend. All price labels
-  // are exact to three significant figures. The header also has the full count.
+  // Short balances round down. Upgrade dialogs include the full price.
   function label(n) {
     n = BigInt(n);
+    if (n >= 10n ** 21n) {
+      const digits = String(n);
+      return digits[0] + "." + digits.slice(1,3) + " × 10^" + (digits.length - 1);
+    }
     const units = [[1000n*Q,"quintillion"],[Q,"quadrillion"],[T,"trillion"],[B,"billion"],[M,"million"]];
     for (const [unit, word] of units) {
       if (n < unit) continue;
@@ -105,20 +113,37 @@ const Adventure = (() => {
     const a = data.adventure;
     if (event === "puzzle") a.puzzles = Math.min(5,a.puzzles + 1);
     else a[event] = true;
+    // Whichever task came last earns one extra chest on the same finite path.
+    if (!a.story || a.puzzles !== 5 || !a.placed || a.paid) return 0n;
+    a.paid = true;
+    const bonus = advance(data,5);
+    a.reward = String(bonus);
+    return bonus;
+  }
+  function match(data,day) {
+    if (data.palsDay !== day) { data.palsDay = day; data.palsPaid = 0; }
+    data.matches = (data.matches || 0) + 1;
+    if (data.palsPaid >= 10) return 0n;
+    data.palsPaid++;
+    data.coins = String(BigInt(data.coins) + 3n);
+    return 3n;
   }
   function puzzle(data, day) {
-    mark(data, day, "puzzle");
     data.solved = (data.solved || 0) + 1;
-    return advance(data, 1);
+    return advance(data,1) + mark(data,day,"puzzle");
   }
-  function credit(data, event, image, day, first) {
+  function credit(data, event, image, day, first, finn = false) {
     if (event !== "story" && event !== "quiz") return 0n;
-    if (event === "story") mark(data, day, "story");
+    const daily = event === "story" && !finn ? mark(data,day,"story") : 0n;
     const id = event + "-" + image;
-    if (!first || data.bonuses?.includes(id)) return 0n;
+    if (!first || data.bonuses?.includes(id) || (finn && event !== "story")) return daily;
     (data.bonuses ??= []).push(id);
-    return advance(data, event === "story" ? 15 : 5);
+    if (finn) {
+      data.coins = String(BigInt(data.coins) + 8n);
+      return 8n;
+    }
+    return daily + advance(data,event === "story" ? 15 : 5);
   }
-  return { price, label, mark, credit, level, upgrade, stickers, badges, journeyLabel, puzzle, limit, progress, stepPay };
+  return { price, finnPrices, match, grades, label, mark, credit, level, upgrade, stickers, badges, journeyLabel, puzzle, limit, progress, stepPay };
 })();
 if (typeof module !== "undefined") module.exports = Adventure;

@@ -9,6 +9,7 @@ let friendReaders = [];
 let pendingFriendGift = giftRoute === "friend";
 const PLAYERS = ["bell", "finn"];
 const PLAYER_NAMES = { bell: "Bell", finn: "Finn", guest: "Guest" };
+function plazaPlayer() { return kingdomPlayer() || currentPlayer === "finn"; }
 function kingdomPlayer() { return currentPlayer === "bell" || GuestReaders.isGuest(currentPlayer); }
 function visiblePlayers() { return GuestReaders.isGuest(currentPlayer) ? [currentPlayer] : PLAYERS; }
 
@@ -156,6 +157,7 @@ function applyTheme(theme, chime) {
   // At bedtime the first large target should open a book, even on phones.
   const rush = document.getElementById("rush-open");
   rush.firstChild.textContent = currentTheme === "night" ? "☾ Cozy Five " : "⚡ Puzzle Rush ";
+  updateDayLinks();
   if (currentTheme === "night") shelfView.prepend(featuredBtn);
   else rush.after(featuredBtn);
   themeToggle.textContent = label;
@@ -640,13 +642,17 @@ function renderFeatured(open) {
   };
 }
 
+function updateDayLinks() {
+  const quiet = currentTheme === "night" || parentMode;
+  document.getElementById("little-pals").hidden = currentPlayer !== "finn" || quiet;
+  document.getElementById("plaza-home").hidden = !plazaPlayer() || quiet;
+}
 function showShelf() {
   stopPlay();
   playView.hidden = true;
   storyView.hidden = true;
   shelfView.hidden = false;
-  document.getElementById("little-pals").hidden = currentPlayer !== "finn" || parentMode;
-  document.getElementById("plaza-home").hidden = !kingdomPlayer() || parentMode;
+  updateDayLinks();
   lastStoryItem = null;
   lastStoryData = null;
   storyEl.replaceChildren();
@@ -897,8 +903,8 @@ function finishStory(item, listened, quiz) {
   const open = shelfStories().filter(storyUnlocked);
   const next = open[(open.indexOf(item) + 1) % open.length];
   if (next && next !== item) action("Next story", () => openStory(next));
-  if (!night && kingdomPlayer()) {
-    action("Play quiz", () => quiz.click());
+  if (!night && plazaPlayer()) {
+    if (kingdomPlayer()) action("Play quiz", () => quiz.click());
     action("My plaza", () => { showShelf(); Kingdom.home(); });
   }
   document.getElementById("story-prizes")?.remove();

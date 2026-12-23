@@ -402,14 +402,14 @@ const Games = (() => {
     return { places: [null, null, null], treasure: null, ...load(currentPlayer) };
   }
   function storyBonus(item, event, first = true) {
-    if (!kingdomPlayer() || parentMode || !storyUnlocked(item)) return 0n;
+    if (!plazaPlayer() || parentMode || !storyUnlocked(item)) return 0n;
     const data = wallet();
-    const coins = Adventure.credit(data,event,item.image,todayKey(),first);
+    const coins = Adventure.credit(data,event,item.image,todayKey(),first,currentPlayer === "finn");
     localStorage.setItem(key(currentPlayer), JSON.stringify(data));
     return coins;
   }
   function changeKingdom(change) {
-    if (!kingdomPlayer() || parentMode || dialog.open) return false;
+    if (!plazaPlayer() || parentMode || dialog.open) return false;
     try {
       const data = wallet();
       if (!change(data)) return false;
@@ -424,7 +424,17 @@ const Games = (() => {
       return true;
     });
   }
+  function finnWin() {
+    if (currentPlayer !== "finn") return 0n;
+    let coins = 0n;
+    const saved = changeKingdom(data => {
+      coins = Adventure.match(data,todayKey());
+      return true;
+    });
+    return saved ? coins : 0n;
+  }
   function upgrade(id) {
+    if (!kingdomPlayer()) return false;
     return changeKingdom(data => Adventure.upgrade(data, id));
   }
   function validSpot(spot) {
@@ -438,7 +448,7 @@ const Games = (() => {
     });
   }
   function collect(id, spot) {
-    const price = Adventure.price(id);
+    const price = currentPlayer === "finn" ? Adventure.finnPrices[id] : Adventure.price(id);
     if (!price || (id < 80 ? !validSpot(spot) : spot !== null)) return false;
     return changeKingdom(data => {
       const item = "kingdom-" + id;
@@ -451,7 +461,7 @@ const Games = (() => {
       }
       if (spot !== null) {
         data.places[spot] = id;
-        Adventure.mark(data,todayKey(),"placed");
+        if (currentPlayer !== "finn") Adventure.mark(data,todayKey(),"placed");
       }
       return true;
     });
@@ -479,5 +489,5 @@ const Games = (() => {
     }
     return result;
   }
-  return { modes, recordPicture, reset, offerQuiz, renderScores, arena, wallet, collect, upgrade, clearSpot, storyBonus, toggleStar, claimGift };
+  return { modes, finnWin, recordPicture, reset, offerQuiz, renderScores, arena, wallet, collect, upgrade, clearSpot, storyBonus, toggleStar, claimGift };
 })();
