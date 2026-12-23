@@ -121,6 +121,13 @@ body:has(#game[open]) { overflow: hidden; }
 #game #clock { padding: 4px 12px; min-height: 44px; font-variant-numeric: tabular-nums; }
 #game #game-content > p { margin: 12px 0; }
 
+#prompt.word-problem, #clue.story, #clue.money { font-weight: 400; }
+#prompt.word-problem strong, #clue strong { font-weight: 900; }
+#clue u {
+  text-decoration-thickness: .09em;
+  text-underline-offset: .14em;
+  text-decoration-skip-ink: none;
+}
 #clue.story, #clue.money {
   max-width: 32em;
   font-size: clamp(21px, 3vw, 32px);

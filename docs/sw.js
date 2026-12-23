@@ -1,5 +1,5 @@
 // Bump the release here and in index.html together for each deployment.
-const RELEASE = "worlds1";
+const RELEASE = "worlds2";
 const ROOT = self.registration.scope;
 const PREFIX = "bell-nights:" + ROOT + ":";
 const CACHE = PREFIX + RELEASE;

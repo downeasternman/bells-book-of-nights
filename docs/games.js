@@ -247,14 +247,21 @@ const Games = (() => {
     }
     if (!q) return;
     const text = PuzzleLanguages.describe(q, lang);
-    get("prompt").lang = "en";
-    get("prompt").textContent = text.prompt;
+    const prompt = get("prompt");
+    prompt.lang = "en";
+    prompt.classList.toggle("word-problem", Boolean(text.problem));
+    if (text.problem) {
+      const action = document.createElement("strong");
+      action.textContent = text.problem.verb;
+      prompt.replaceChildren(text.problem.lead, action, "?");
+    } else prompt.textContent = text.prompt;
     const clue = get("clue");
     clue.dataset.language = lang;
     if (text.parts.length) {
       clue.replaceChildren(...text.parts.map(part => {
-        if (part.lang === "en") return part.text;
-        const word = document.createElement("span");
+        const tag = part.role === "quantity" ? "u" : part.role === "verb" ? "strong" : null;
+        if (!tag && part.lang === "en") return part.text;
+        const word = document.createElement(tag || "span");
         word.lang = part.lang;
         word.textContent = part.text;
         return word;

@@ -105,6 +105,21 @@ test("Only number words switch. Directions, operations, picture paths and Englis
   assert.equal(show("add","es").speech,"What’s the answer? doce plus tres");
   assert.deepEqual(show("add","ko").spoken.map(p=>p.lang),["en","ko","en","ko"]);
 });
+test("Word problems mark entire quantities and action verbs in all three languages",()=>{
+  for(const [lang,total,group] of [["en","42","6"],["es","cuarenta y dos","seis"],["ko","사십이","육"]]) {
+    for(const type of ["story","money"]) {
+      const q = {type,a:42,b:6,answer:7,options:[6,7,8,9]};
+      const text = describe(q,lang);
+      const marked = role => text.parts.filter(p=>p.role===role).map(p=>p.text);
+      assert.deepEqual(marked("quantity"),type==="story" ? [total,group] : [group,total]);
+      assert.deepEqual(marked("verb"),[type==="story" ? "shares" : "cost"]);
+      assert.equal(text.problem.verb,type==="story" ? "get" : "cost");
+      assert.doesNotMatch(text.speech,/[<>]/);
+      assert.deepEqual(text.labels,["6","7","8","9"]);
+    }
+  }
+});
+
 test("story order takes all steps and rejects repeated taps", () => {
   const r = create("both","a",{});
   const books = [{scenes:["a","b","c"], tile:"x"},{scenes:["d","e"], tile:"y"}];

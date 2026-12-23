@@ -25,18 +25,24 @@ const PuzzleLanguages = (() => {
     order:"Tap the pictures in story order", translate:"Which word matches the number?",
     missing:"Find the missing number", sequence:"What comes next?",
     larger:"Which is greater?", smaller:"Which is smaller?", odd:"Find the odd number", even:"Find the even number",
-    money:"What does each cake cost?", story:"How many jewels does each sailor get?"
+  };
+  const wordProblems = {
+    money: {lead:"What does each cake ", verb:"cost"},
+    story: {lead:"How many jewels does each sailor ", verb:"get"}
   };
   const operators = {add:"+", subtract:"−", multiply:"×", divide:"÷"};
   const signs = {"+":"plus","−":"minus","×":"times","÷":"divided by","□":"what number","=":"equals"};
   function describe(q, lang) {
     const {a,b,type,answer} = q;
-    const prompt = prompts[q.rule || type] || "What’s the answer?";
+    const problem = wordProblems[type];
+    const prompt = problem ? problem.lead + problem.verb + "?" : prompts[q.rule || type] || "What’s the answer?";
     // Keep one side in digits. The other side teaches number words.
     // Never substitute numbers in a picture path or in the answer model.
     const parts = [];
     const literal = text => parts.push({text,lang:"en"});
-    const operand = n => parts.push({text:lang === "en" ? String(n) : number(n,lang),lang});
+    const verb = text => parts.push({text,lang:"en",role:"verb"});
+    const operand = n => parts.push({text:lang === "en" ? String(n) : number(n,lang),lang,
+      role:problem ? "quantity" : "operand"});
     if (operators[type]) {
       operand(a); literal(" " + operators[type] + " "); operand(b); literal(" = ?");
     } else if (type === "number") {
@@ -49,9 +55,9 @@ const PuzzleLanguages = (() => {
       for (const n of q.sequence) { operand(n); literal(", "); }
       literal("?");
     } else if (type === "money") {
-      operand(b); literal(" cakes cost "); operand(a); literal(" coins in total.");
+      operand(b); literal(" cakes "); verb("cost"); literal(" "); operand(a); literal(" coins in total.");
     } else if (type === "story") {
-      literal("Sindbad shares "); operand(a); literal(" jewels equally among "); operand(b); literal(" sailors.");
+      literal("Sindbad "); verb("shares"); literal(" "); operand(a); literal(" jewels equally among "); operand(b); literal(" sailors.");
     }
     const wordChoices = type === "translate" || (lang !== "en" && ["count","compare","odd"].includes(type));
     const labels = q.options.map(value => wordChoices
@@ -65,7 +71,7 @@ const PuzzleLanguages = (() => {
       else if (part.lang === last.lang) last.text += " " + text.trim();
       else spoken.push({lang:part.lang,text:text.trim()});
     }
-    return {prompt, parts, clue:parts.map(p=>p.text).join(""), labels,
+    return {prompt, problem, parts, clue:parts.map(p=>p.text).join(""), labels,
       answerLang:wordChoices ? lang : "en", spoken, speech:spoken.map(p=>p.text).join(" ").trim()};
   }
   return { number, describe };
