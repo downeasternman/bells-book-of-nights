@@ -376,3 +376,19 @@ body:has(#kingdom[open]) { overflow:hidden }
 #kingdom.tiger .tray .icon {max-width:84px}
 #kingdom.tiger .pill {border-color:#ffdd83}
 #kingdom.tiger .cards .action {font-size:1.15em}
+
+#picker .world-label {margin:0 auto 10px; font-weight:850; line-height:1.3; color:#56358d}
+#refill {width:min(92vw,420px); max-height:90dvh; overflow:auto; overflow-wrap:anywhere;
+  color:#30204b; background:#fff6d8; border:4px solid #ffcb55; border-radius:24px;
+  text-align:center; padding:18px; font:600 17px/1.4 system-ui}
+#refill::backdrop {background:#121535bd}
+#refill h2 {margin:0}
+#refill input, #refill button, #refill-open {font:inherit; font-weight:800; padding:10px 14px;
+  min-height:48px; border:2px solid #352044; border-radius:14px; color:#352044; background:#ffda61}
+#refill input {width:100%; background:white; margin:8px 0; text-align:center}
+#refill button, #refill-open {cursor:pointer; touch-action:manipulation}
+#refill button {margin:4px}
+#refill #refill-add {background:#09625e; color:#fff}
+#refill #refill-close {background:white}
+#refill-status {font-weight:800}
+#refill-open[hidden], #refill [hidden] {display:none}

@@ -3,20 +3,22 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Bell's Book of Nights</title>
+  <title>Bell’s 1001 Worlds</title>
+  <meta name="apple-mobile-web-app-title" content="Bell’s 1001 Worlds">
   <meta name="theme-color" content="#172955">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="mobile-web-app-capable" content="yes">
   <link rel="apple-touch-icon" sizes="180x180" href="icons/chest-180.png">
   <link rel="icon" type="image/png" sizes="192x192" href="icons/chest-192.png">
-  <script src="install.js?v=kingdom3" defer></script>
-  <link rel="stylesheet" href="styles.css?v=kingdom3">
-  <link rel="stylesheet" href="games.css?v=kingdom3">
-  <link rel="stylesheet" href="kingdom.css?v=kingdom3">
+  <script src="install.js?v=worlds1" defer></script>
+  <link rel="stylesheet" href="styles.css?v=worlds1">
+  <link rel="stylesheet" href="games.css?v=worlds1">
+  <link rel="stylesheet" href="kingdom.css?v=worlds1">
 </head>
 <body class="theme-day">
   <div id="picker" hidden>
     <div class="picker-card picker-wide">
+      <p class="world-label">Bell’s 1001 Worlds · World 1<br>Treasure Kingdom</p>
       <h1>Who is reading?</h1>
       <p id="reader-intro">Pick Bell or Finn.</p>
       <div id="family-readers" class="picker-actions">
@@ -50,7 +52,7 @@
 
   <div id="app">
     <aside id="sidebar">
-      <h1>Bell's Book of Nights</h1>
+      <h1>Bell’s 1001 Worlds</h1>
       <p id="welcome">Pick a story!</p>
       <button type="button" id="theme-toggle">Day</button>
       <button type="button" id="switch-player">Switch reader</button>
@@ -82,6 +84,7 @@
         <button type="button" id="hud-theme">Day</button>
       </header>
       <main id="shelf-view">
+        <button type="button" id="refill-open" hidden>Refill coins</button>
         <button id="little-pals" hidden>🐯 Animal friends</button>
         <button id="plaza-home" hidden>✦ Treasure Kingdom</button>
         <p id="connection-note" role="status" hidden>You’re offline. Connect to the internet for stories and voices.</p>
@@ -175,6 +178,18 @@
 
   <dialog id="side-game" aria-label="Picture games"></dialog>
   <dialog id="kingdom" aria-label="Treasure Kingdom"></dialog>
+  <dialog id="refill" aria-labelledby="refill-title">
+    <h2 id="refill-title">Refill coins</h2>
+    <p>Game coins only. Each confirmation adds more coins.</p>
+    <form id="refill-form">
+      <label for="refill-code">Caregiver code</label>
+      <input id="refill-code" required maxlength="32" autocapitalize="characters" autocomplete="off" spellcheck="false">
+      <button type="submit">Review</button>
+    </form>
+    <p id="refill-status" role="status"></p>
+    <button type="button" id="refill-add" hidden>Add coins</button>
+    <button type="button" id="refill-close">Close</button>
+  </dialog>
   <dialog id="christmas-gift" aria-labelledby="christmas-title">
     <h2 id="christmas-title">🎁 Merry Christmas!</h2>
     <p id="christmas-promise"></p>
@@ -195,17 +210,17 @@
     </div>
     <div id="game-content"></div>
   </dialog>
-  <script src="puzzle-languages.js?v=kingdom3"></script>
-  <script src="puzzle-generator.js?v=kingdom3"></script>
-  <script src="puzzle-rush.js?v=kingdom3"></script>
-  <script src="story-quiz.js?v=kingdom3"></script>
-  <script src="guest-readers.js?v=kingdom3"></script>
-  <script src="christmas-gift.js?v=kingdom3"></script>
-  <script src="adventure.js?v=kingdom3"></script>
-  <script src="games.js?v=kingdom3"></script>
-  <script src="access.js?v=kingdom3"></script>
-  <script src="read-along.js?v=kingdom3"></script>
-  <script src="kingdom.js?v=kingdom3"></script>
-  <script src="app.js?v=kingdom3"></script>
+  <script src="puzzle-languages.js?v=worlds1"></script>
+  <script src="puzzle-generator.js?v=worlds1"></script>
+  <script src="puzzle-rush.js?v=worlds1"></script>
+  <script src="story-quiz.js?v=worlds1"></script>
+  <script src="guest-readers.js?v=worlds1"></script>
+  <script src="christmas-gift.js?v=worlds1"></script>
+  <script src="adventure.js?v=worlds1"></script>
+  <script src="games.js?v=worlds1"></script>
+  <script src="access.js?v=worlds1"></script>
+  <script src="read-along.js?v=worlds1"></script>
+  <script src="kingdom.js?v=worlds1"></script>
+  <script src="app.js?v=worlds1"></script>
 </body>
 </html>

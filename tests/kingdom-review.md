@@ -1,16 +1,20 @@
-# Treasure Kingdom | Christmas review
+# Bell’s 1001 Worlds · Treasure Kingdom | Christmas review
 
-Test with disposable data on a separate browser profile. Wallets are shared across paths on the same origin. Check that age thresholds, shelf codes, individual story codes, gift values and reader IDs are unchanged.
+Test with disposable data on a separate browser profile. Wallets are shared across paths on the same origin. Check that age thresholds, shelf codes, individual story codes and reader IDs are unchanged.
 
 ## Let Bell be the builder
 
 For a fresh holiday save, choose Bell, unwrap the North Star and tap **Build my palace**. Let him decide which piece belongs on the gold spot. The colored check shows what he can afford. Move to another spot or island to use an owned piece again for free. To clear a spot, tap the placed piece and choose **Put away**. Only the separate gold **Level up** action charges for a higher rank, after a confirmation showing the price. Every copy of that piece wears the same rank.
 
-Without a gift, one correct puzzle answer pays for a Dome. Finishing the first Cozy Five earns 2.1 billion altogether and offers a direct build button. A friend can buy a Dome and Tiger with the 1 billion gift. Bell’s 1 trillion buys a Dome, Palm, Garden and Fountain together with 45,383,000,000 left.
+Without a gift, one correct puzzle answer pays for a Dome. Finishing the first Cozy Five earns 2.1 billion altogether and offers a direct build button. Each new friend claim earns 400 billion. A saved 1 billion claim remains spent at its current balance. Bell’s 1 trillion buys a Dome, Palm, Garden and Fountain together with 45,383,000,000 left.
 
 Tap Bell to open **My stats**. Tap the equipped pet separately to play with it. All nine Bazaar items can go past level 5. Each further level doubles the previous price. Open **Exact price** for every digit. Palace decorations still have five levels. Extra Bazaar levels are optional and can use up money for the standard collection. A level 100 Crown is far beyond this year’s chests. Test it with a synthetic balance in a disposable profile. Christmas gifts are one-time claims.
 
 Finn has his own tiger plaza. Four matching wins buy the 12-coin Dome. The first ten wins per day pay three coins each. Each new story pays eight once. Check that his pieces stay put across a reader switch.
+
+## Caregiver refills
+
+Choose Bell or Finn, tap **Grown-ups** on the plaza or **Parent mode** on the shelf, then enter the private parent code. On the shelf choose **Refill coins**. Type CARE-1T (1 trillion), CARE-100T (100 trillion), CARE-1Q (1 quadrillion) or CARE-1QT (1 quintillion). Tap **Review**, check the child and amount, then **Add coins**. Each confirmed refill counts, even when repeating a denomination. Close the panel and exit Parent mode. Test that leaving the app cancels a pending refill. Friends have no access to family controls. These refills do not affect the one-time Christmas claim or the chest budget.
 
 ## Where each tap goes
 

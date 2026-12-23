@@ -887,9 +887,9 @@ for(const width of [1024,390]) {
     await redeem("BELL-1001");
     await wait("#christmas-status:has-text('doesn’t match')");
     await redeem("MOON-OWL");
-    await wait("#christmas-status:has-text('1 billion')");
+    await wait("#christmas-status:has-text('400 billion')");
     await click("#christmas-play");
-    await wait("#kingdom .coin strong:has-text('1 billion')");
+    await wait("#kingdom .coin strong:has-text('400 billion')");
     assert.equal(await page.locator("#grown-ups").count(),0);
     await observeRush(page);
     await click(".pin:has-text('Puzzle Arena')");
@@ -897,15 +897,15 @@ for(const width of [1024,390]) {
     await wait("#answers button:enabled");
     await page.locator("#answers button").nth(await answerIndex(page)).tap();
     await wait("#result:has-text('silver')");
-    assert.equal((await wallet()).coins,"1317000000");
+    assert.equal((await wallet()).coins,"400317000000");
     await click("#game-back");
     await click(".pin:has-text('Treasure Bazaar')");
     await click(".cards button:has-text('Tiger')");
-    assert.equal((await wallet()).coins,"878000000");
+    assert.equal((await wallet()).coins,"399878000000");
     await click("#back-plaza");
     await click(".pin:has-text('My Kingdom')");
     await click('.tray [data-item="70"]');
-    assert.equal((await wallet()).coins,"561000000");
+    assert.equal((await wallet()).coins,"399561000000");
     await page.reload();
     await wait("#kingdom[open]");
     assert.equal(await page.evaluate(()=>currentPlayer),"guest");
@@ -915,7 +915,7 @@ for(const width of [1024,390]) {
     await click("#claim-gift");
     await redeem("RUBY-CROWN");
     await wait("#christmas-status:has-text('already')");
-    assert.equal((await wallet()).coins,"561000000");
+    assert.equal((await wallet()).coins,"399561000000");
     await click("#christmas-play");
     await click(".pin:has-text('Story Portals')");
     assert.deepEqual(await page.locator("#ages button").allTextContents(),["2+","3+"]);
@@ -950,7 +950,7 @@ test("a friend's QR on an existing family browser leaves both reader profiles an
   await wait("#christmas-gift[open]");
   await page.fill("#christmas-code","PALACE-KEY");
   await click("#christmas-gift button[type=submit]");
-  await wait("#christmas-status:has-text('1 billion')");
+  await wait("#christmas-status:has-text('400 billion')");
   await click("#christmas-play");
   await click(".pin:has-text('Story Portals')");
   assert.equal(await page.locator("#leaderboard-list").textContent(),"Guest: 1 star, 0 stories");
@@ -986,7 +986,7 @@ test("named friend readers from QR have independent gifts, purchases, game and s
   await redeem("BELL-1001");
   await wait("#christmas-status:has-text('doesn’t match')");
   await redeem("GOLD-TIGER");
-  await wait("#christmas-status:has-text('1 billion')");
+  await wait("#christmas-status:has-text('400 billion')");
   await click("#christmas-play");
   await wait("#kingdom footer:has-text('Welcome, Ava!')");
   await observeRush(page);
@@ -1009,7 +1009,7 @@ test("named friend readers from QR have independent gifts, purchases, game and s
   await click("#back");
   assert.equal(await page.locator("#hud-name").textContent(),"Ava");
   const original = await wallet(ava);
-  assert.equal(original.coins,"30285000000");
+  assert.equal(original.coins,String(400_000_000_000n + 29_285_000_000n));
   assert.equal(original.christmasGiftCode2026,"GOLD-TIGER");
   assert.equal(original.silver,1);
   assert.equal(original.places[0],70);
@@ -1032,11 +1032,11 @@ test("named friend readers from QR have independent gifts, purchases, game and s
   await redeem("BELL-1001");
   await wait("#christmas-status:has-text('doesn’t match')");
   await redeem("MOON-OWL");
-  await wait("#christmas-status:has-text('1 billion')");
+  await wait("#christmas-status:has-text('400 billion')");
   await redeem("RUBY-CROWN");
   await wait("#christmas-status:has-text('already')");
   await click("#christmas-play");
-  assert.equal((await wallet(kai)).coins,"1000000000");
+  assert.equal((await wallet(kai)).coins,"400000000000");
   assert.deepEqual((await wallet(kai)).places,[null,null,null]);
   assert.deepEqual(await wallet(ava),original);
   assert.equal(await page.evaluate(p=>localStorage.getItem("bell-nights-read-"+p),kai),null);
@@ -1393,4 +1393,95 @@ test("Finish today's adventure by placing, once per day, and return to a quiet s
   assert.equal(await page.evaluate(()=>Games.wallet().steps),5);
   await click("#theme-toggle");
   await wait("#plaza-home");
+});
+
+for(const [width,height] of [[1024,768],[390,844]]) {
+  test("parent-only refills confirm the selected child and exact balance at "+width,async t=>{
+    const {page,click,wait,submit}=await setup(t,undefined,true);
+    await page.setViewportSize({width,height});
+    const original={coins:"9007199254740993",owned:["kingdom-80"],levels:{80:7},steps:32,christmasGift2026:true};
+    const key="bell-nights-rush-v1-bell";
+    const read=()=>page.evaluate(k=>JSON.parse(localStorage.getItem(k)),key);
+    await page.goto(base);
+    await page.evaluate(([k,v])=>localStorage.setItem(k,JSON.stringify(v)),[key,original]);
+    await click("[data-player=bell]");
+    await click("#gift-ok");
+    await page.evaluate(()=>document.getElementById("refill-open").click());
+    assert.equal(await page.isVisible("#refill"),false);
+    await click("#grown-ups");
+    await submit("CARE-1T");
+    await wait("#lock-feedback:has-text('Try another')");
+    await submit("P");
+    await click("#refill-open");
+    await wait("#refill-title:has-text('Bell')");
+    const review=async code=>{
+      await page.fill("#refill-code",code);
+      await click("#refill-form button");
+    };
+    await review("BELL-1001");
+    await wait("#refill-status:has-text('caregiver')");
+    assert.equal(await page.isVisible("#refill-add"),false);
+    assert.deepEqual(await read(),original);
+    let balance=BigInt(original.coins);
+    for (const [code,credit] of [["CARE-1T",10n**12n],["CARE-100T",10n**14n],["care-1q",10n**15n],["CARE-1QT",10n**18n],["CARE-1QT",10n**18n]]) {
+      await review(code);
+      await wait("#refill-add");
+      const message=await page.locator("#refill-status").textContent();
+      assert.ok(message.includes("Bell") && message.includes(credit.toLocaleString("en-US")));
+      assert.equal((await read()).coins,String(balance));
+      assert.ok(await page.locator("#refill").evaluate(el=>el.scrollWidth<=el.clientWidth+1));
+      await click("#refill-add");
+      await page.evaluate(()=>document.getElementById("refill-add").click());
+      balance+=credit;
+      assert.deepEqual(await read(),{...original,coins:String(balance)});
+    }
+    await review("CARE-100T");
+    await click("#refill-close");
+    await click("#refill-open");
+    assert.equal(await page.isVisible("#refill-add"),false);
+    await review("CARE-1QT");
+    await page.evaluate(()=>window.dispatchEvent(new Event("pagehide")));
+    assert.equal(await page.isVisible("#refill"),false);
+    await page.evaluate(()=>document.getElementById("refill-add").click());
+    await click("#switch-player");
+    await click("[data-player=finn]");
+    await click("#gift-ok");
+    await click("#grown-ups");
+    await submit("P");
+    await click("#refill-open");
+    await wait("#refill-title:has-text('Finn')");
+    await review("CARE-1T");
+    await click("#refill-add");
+    await click("#refill-close");
+    await click("#parent-toggle");
+    await page.reload();
+    await wait("#kingdom.map");
+    assert.equal(await page.evaluate(()=>Games.wallet().coins),"1000000000000");
+    assert.deepEqual(await read(),{...original,coins:String(balance)});
+  });
+}
+
+test("old 1B named claim stays spent and guests cannot open a refill",async t=>{
+  const {page,click,wait}=await setup(t);
+  await page.goto(base+"?guest=1&choose=1");
+  const id=await page.evaluate(()=>{
+    const id=GuestReaders.add(localStorage,"Sky").reader.id;
+    localStorage.setItem("bell-nights-rush-v1-"+id,JSON.stringify({
+      coins:"1000000000",christmasGift2026:true,christmasGiftCode2026:"GOLD-TIGER",owned:["kingdom-84"]
+    }));
+    return id;
+  });
+  await page.goto(base+"?gift=friend");
+  await click('[data-player="'+id+'"]');
+  await wait("#christmas-promise:has-text('already added')");
+  await page.fill("#christmas-code","MOON-OWL");
+  await click("#christmas-gift button[type=submit]");
+  await wait("#christmas-status:has-text('already')");
+  await click("#christmas-play");
+  await click(".pin:has-text('Story Portals')");
+  await page.evaluate(()=>document.getElementById("refill-open").click());
+  assert.equal(await page.isVisible("#refill"),false);
+  assert.equal(await page.isVisible("#refill-open"),false);
+  assert.equal(await page.evaluate(()=>Games.wallet().coins),"1000000000");
+  assert.equal(await page.evaluate(()=>localStorage.getItem("bell-nights-access-v2")),null);
 });
