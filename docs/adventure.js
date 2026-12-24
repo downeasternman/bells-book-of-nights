@@ -129,7 +129,11 @@ const Adventure = (() => {
     data.coins = String(BigInt(data.coins) + 3n);
     return 3n;
   }
-  function puzzle(data, day) {
+  function puzzle(data, day, language) {
+    if (["en","ko","es"].includes(language)) {
+      const counts = data.solvedByLanguage ??= {};
+      counts[language] = (counts[language] || 0) + 1;
+    }
     data.solved = (data.solved || 0) + 1;
     return advance(data,1) + mark(data,day,"puzzle");
   }

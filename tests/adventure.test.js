@@ -168,3 +168,13 @@ test("Finn counts separately from matches and shares the daily coin limit",()=>{
   assert.equal(data.coins,"30");
   assert.equal(A.match(data,"b","count"),3n);
 });
+
+test("Rush language totals preserve earlier solves and remain reader-specific",()=>{
+  const bell = {coins:"0",solved:17};
+  const guest = {coins:"0"};
+  for (const lang of ["ko","es","en","ko","en"]) A.puzzle(bell,"today",lang);
+  A.puzzle(guest,"today","es");
+  assert.equal(bell.solved,22);
+  assert.deepEqual(bell.solvedByLanguage,{en:2,ko:2,es:1});
+  assert.deepEqual(guest.solvedByLanguage,{es:1});
+});

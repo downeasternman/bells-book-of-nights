@@ -348,6 +348,9 @@ body:has(#kingdom[open]) { overflow:hidden }
 #kingdom #album .star-count {margin:12px 0}
 #album #challenge-records {background:#fffaf0; border-radius:18px; padding:5px 8px 12px}
 #challenge-records > div {grid-template-columns:repeat(4,minmax(0,1fr))}
+#album #challenge-records .puzzle-languages {grid-template-columns:repeat(3,minmax(0,1fr)); margin-bottom:10px}
+#album .puzzle-languages > span {padding:9px 2px; background:#12665f; overflow-wrap:anywhere}
+#album .earlier-solves {font-size:.85em}
 #album .record {font-size:.8em; background:#e9e3ff; color:#392467; gap:4px}
 #album .record b {font-size:1.2em}
 #album .loot .token {display:grid; justify-items:center; padding:5px 9px; border:2px solid #edc572}

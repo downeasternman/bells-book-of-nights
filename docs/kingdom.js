@@ -150,6 +150,17 @@ const Kingdom = (() => {
     records.append(named("h3","","My challenges"),
       named("p","",solved + (solved === 1 ? " puzzle solved" : " puzzles solved") + " · " + passed +
         (passed === 1 ? " quiz won" : " quizzes won") + " · " + pictures + (pictures === 1 ? " picture found" : " pictures found")));
+    const languages = named("div","stats-totals puzzle-languages","");
+    languages.setAttribute("role","group");
+    languages.setAttribute("aria-label","Puzzles solved by language");
+    let earlier = solved;
+    for (const [key,label] of [["en","English"],["ko","Korean"],["es","Spanish"]]) {
+      const count = data.solvedByLanguage?.[key] || 0;
+      languages.append(named("span","",count+" "+label));
+      earlier -= count;
+    }
+    records.append(languages);
+    if (earlier > 0) records.append(named("p","earlier-solves","Earlier puzzles · "+earlier+" (language unknown)"));
     const scores = document.createElement("div");
     for (const [mode,label] of Object.entries(Games.modes)) {
       const record = named("span","record",label);

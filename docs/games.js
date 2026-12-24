@@ -366,7 +366,7 @@ const Games = (() => {
       return;
     }
     const reward = s.combo % 5 ? 1 : 2;
-    const coins = Adventure.puzzle(prefs, todayKey());
+    const coins = Adventure.puzzle(prefs, todayKey(), s.lang);
     if (s.over && s.mode === "calm") prefs.cozyWins = (prefs.cozyWins || 0) + 1;
     if (reward === 2) prefs.comboBadge = true;
     prefs.silver += reward;

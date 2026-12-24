@@ -673,6 +673,8 @@ test("Cozy play, clock controls, hints, badges and sticker purchases survive rel
   await click('[data-mode="calm"]');
   for (let i=0;i<5;i++) {
     await wait("#answers button:enabled");
+    const lang = ["ko","es","en","ko","en"][i];
+    await click('.languages [data-lang="'+lang+'"]');
     const index = await answerIndex(page);
     if (!i) {
       await page.locator("#answers button").nth(index===0 ? 1 : 0).tap();
@@ -704,6 +706,8 @@ test("Cozy play, clock controls, hints, badges and sticker purchases survive rel
   await wait("#album .win-count:has-text('1 Cozy Five win')");
   await wait("#challenge-records .record:has-text('Cozy Five'):has-text('Best 5')");
   await wait("#challenge-records:has-text('5 puzzles solved')");
+  assert.deepEqual(await page.locator(".puzzle-languages span").allTextContents(),["2 English","2 Korean","1 Spanish"]);
+  assert.equal(await page.locator(".earlier-solves").count(),0);
   await wait("#album .loot .sticker:has-text('🏰')");
   assert.equal((await wallet()).cozyWins,1);
   await click("#back-plaza");
@@ -1293,6 +1297,8 @@ for (const [width,height] of [[1024,768],[390,844]]) {
     await wait(".book-count:has-text('1 story')");
     await wait(".win-count:has-text('3 Cozy Five')");
     await wait("#challenge-records:has-text('17 puzzles')");
+    await wait(".earlier-solves:has-text('17')");
+    assert.deepEqual(await page.locator(".puzzle-languages span").allTextContents(),["0 English","0 Korean","0 Spanish"]);
     await wait("#challenge-records:has-text('Best 5')");
     await click("#album "+crown);
     await click(next);
